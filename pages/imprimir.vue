@@ -1,10 +1,17 @@
 <template>
   <div class="imprimir-page">
-    <!-- Header (não imprime) -->
-    <div class="imprimir-header no-print">
-      <button class="back-btn" @click="$router.back()">‹ Voltar</button>
+    <!-- Topbar (não imprime) -->
+    <header class="imprimir-topbar no-print">
+      <NuxtLink to="/" class="topbar-logo">🎵 Cantos Litúrgicos</NuxtLink>
+      <div class="topbar-actions">
+        <button class="back-btn" @click="$router.back()">‹ Voltar</button>
+        <button class="btn btn-primary" @click="imprimir">🖨️ Imprimir</button>
+      </div>
+    </header>
+
+    <!-- Título (não imprime) -->
+    <div class="imprimir-titulo no-print">
       <h1>Preparar impressão</h1>
-      <button class="btn btn-primary" @click="imprimir">🖨️ Imprimir</button>
     </div>
 
     <!-- Opções de impressão (não imprime) -->
@@ -143,10 +150,30 @@ useHead({ title: 'Imprimir cantos' })
 </script>
 
 <style scoped>
-.imprimir-page { max-width: 800px; margin: 0 auto; padding: 1.5rem 1rem; }
+.imprimir-page { max-width: 800px; margin: 0 auto; padding: 0 1rem 1.5rem; }
 
-.imprimir-header { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.25rem; }
-.imprimir-header h1 { font-family: var(--font-display); font-size: 1.5rem; margin: 0; flex: 1; }
+.imprimir-topbar {
+  background: var(--bg-primary);
+  border-bottom: 1px solid var(--border-color);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.875rem 1.5rem;
+  margin: 0 -1rem 1.5rem;
+}
+.topbar-logo {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  text-decoration: none;
+}
+.topbar-actions { display: flex; align-items: center; gap: 0.75rem; }
+.imprimir-titulo h1 { font-family: var(--font-display); font-size: 1.5rem; margin: 0 0 1.25rem; }
+
 .back-btn { font-size: 0.875rem; color: var(--text-muted); padding: 0.4rem 0.75rem; border: 1px solid var(--border-color); border-radius: var(--radius-sm); background: none; cursor: pointer; }
 .back-btn:hover { background: var(--bg-hover); }
 

@@ -18,21 +18,22 @@
   --color-primary-soft: #f5ede6;
   --color-primary-dark: #5a3520;
 
-  /* Tempos litúrgicos — cores mais fortes */
-  --color-advento: #4a1d6e;
-  --color-advento-soft: #dcc8f0;
-  --color-natal: #b8860b;
-  --color-natal-soft: #faeab0;
-  --color-quaresma: #8b2020;
-  --color-quaresma-soft: #f5c6c6;
-  --color-semana-santa: #5a0a0a;
-  --color-semana-santa-soft: #eea8a8;
-  --color-pascal: #b06010;
-  --color-pascal-soft: #fad89a;
-  --color-tempo-comum: #1e6b32;
-  --color-tempo-comum-soft: #b8dfc4;
+  /* Tempos litúrgicos — cores litúrgicas oficiais */
+  --color-advento: #5b2d8e;
+  --color-advento-soft: #e8d5f5;
+  --color-natal: #888888;
+  --color-natal-soft: #f0f0f0;
+  --color-quaresma: #6b2d8e;
+  --color-quaresma-soft: #ead5f5;
+  --color-semana-santa: #8b1a1a;
+  --color-semana-santa-soft: #f5d0d0;
+  --color-pascal: #888888;
+  --color-pascal-soft: #f0f0f0;
+  --color-tempo-comum: #1a6b2d;
+  --color-tempo-comum-soft: #c8e8d0;
   --color-destaque: #d4781a;
   --color-destaque-soft: #fddcaa;
+  --color-destaque-num: #b8860b;
 
   --color-danger: #c0392b;
   --color-success: #27ae60;

@@ -36,43 +36,40 @@
     <div v-else class="cantos-tabela card">
       <table>
         <thead>
-          <tr>
-            <th>Nome</th>
-            <th>Artistas</th>
-            <th>Momentos</th>
-            <th>Status</th>
-            <th>Ações</th>
-          </tr>
+        <tr>
+          <th>Nome</th>
+          <th>Momentos</th>
+          <th>Status</th>
+          <th>Ações</th>
+        </tr>
         </thead>
         <tbody>
-          <tr v-for="canto in cantosFiltrados" :key="canto.id" :class="{ rascunho: canto.rascunho }">
-            <td class="td-nome">
-              <NuxtLink :to="`/admin/cantos/${canto.id}`">{{ canto.nome }}</NuxtLink>
-            </td>
-            <td class="td-meta">
-              {{ parseArray(canto.artistas).join(', ') || '—' }}
-            </td>
-            <td class="td-meta">
+        <tr v-for="canto in cantosFiltrados" :key="canto.id" :class="{ rascunho: canto.rascunho }">
+          <td class="td-nome">
+            <NuxtLink :to="`/admin/cantos/${canto.id}`">{{ canto.nome }}</NuxtLink>
+            <div v-if="parseArray(canto.artistas).length" class="td-artistas">
+              {{ parseArray(canto.artistas).join(', ') }}
+            </div>
+          </td>
+          <td class="td-meta">
               <span
                 v-for="m in parseArray(canto.momentos)"
                 :key="m"
                 class="tag tag-momento"
               >{{ m }}</span>
-              <span v-if="!parseArray(canto.momentos).length">—</span>
-            </td>
-            <td>
-              <span v-if="canto.rascunho" class="badge-pendente">Pendente</span>
-              <span v-else class="badge-ok">OK</span>
-            </td>
-            <td class="td-acoes">
-              <NuxtLink :to="`/admin/cantos/${canto.id}`" class="btn btn-secondary btn-sm">
-                Editar
-              </NuxtLink>
-              <button class="btn btn-danger btn-sm" @click="confirmarExcluir(canto)">
-                Excluir
-              </button>
-            </td>
-          </tr>
+            <span v-if="!parseArray(canto.momentos).length">—</span>
+          </td>
+          <td>
+            <span v-if="canto.rascunho" class="badge-pendente">Pendente</span>
+            <span v-else class="badge-ok">OK</span>
+          </td>
+          <td>
+            <div class="td-acoes">
+              <NuxtLink :to="`/admin/cantos/${canto.id}`" class="btn-icon" title="Editar">✏️</NuxtLink>
+              <button class="btn-icon btn-icon-danger" title="Excluir" @click="confirmarExcluir(canto)">🗑️</button>
+            </div>
+          </td>
+        </tr>
         </tbody>
       </table>
     </div>
@@ -170,23 +167,24 @@ useHead({ title: 'Cantos — Admin' })
 }
 .total-label { font-size: 0.8rem; color: var(--text-muted); }
 
-.cantos-tabela { padding: 0; overflow: hidden; }
-table { width: 100%; border-collapse: collapse; }
+.cantos-tabela { padding: 0; overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; min-width: 500px; }
 th {
   text-align: left;
-  padding: 0.75rem 1rem;
-  font-size: 0.72rem;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.68rem;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.05em;
   color: var(--text-muted);
   border-bottom: 1px solid var(--border-color);
   background: var(--bg-secondary);
+  white-space: nowrap;
 }
 td {
-  padding: 0.75rem 1rem;
+  padding: 0.5rem 0.75rem;
   border-bottom: 1px solid var(--border-color);
-  font-size: 0.875rem;
+  font-size: 0.85rem;
   vertical-align: middle;
 }
 tr:last-child td { border-bottom: none; }
@@ -195,8 +193,12 @@ tr:hover td { background: var(--bg-hover); }
 
 .td-nome a { font-weight: 500; color: var(--text-primary); }
 .td-nome a:hover { color: var(--color-primary); }
+.td-artistas { font-size: 0.72rem; color: var(--text-muted); margin-top: 0.15rem; }
 .td-meta { color: var(--text-secondary); font-size: 0.8rem; }
-.td-acoes { display: flex; gap: 0.4rem; }
+.td-acoes { display: flex; gap: 0.25rem; align-items: center; white-space: nowrap; }
+.btn-icon { background: none; border: 1px solid var(--border-color); border-radius: var(--radius-sm); width: 1.875rem; height: 1.875rem; display: flex; align-items: center; justify-content: center; cursor: pointer; font-size: 0.875rem; transition: all 0.15s; text-decoration: none; }
+.btn-icon:hover { background: var(--bg-hover); }
+.btn-icon-danger:hover { background: #fdf0f0; border-color: var(--color-danger); }
 
 .tag { padding: 0.1rem 0.4rem; border-radius: 4px; font-size: 0.65rem; font-weight: 600; }
 .tag-momento { background: var(--color-primary-soft); color: var(--color-primary); margin-right: 0.2rem; }

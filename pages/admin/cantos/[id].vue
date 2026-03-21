@@ -106,7 +106,7 @@
 
       <!-- ── USO LITÚRGICO ── -->
       <section class="form-section card">
-        <h2 class="section-title">Uso litúrgico</h2>
+        <h2 class="section-title">Uso litúrgico <small>(Usado para exibir no calendário)</small></h2>
         <p class="section-hint">Define quando este canto aparece no calendário. Todos os campos são opcionais.</p>
 
         <div class="form-group">
@@ -171,6 +171,14 @@
         </div>
       </section>
     </form>
+
+    <!-- Botões rodapé -->
+    <div class="form-footer">
+      <NuxtLink to="/admin/cantos" class="btn btn-secondary">‹ Cantos</NuxtLink>
+      <button class="btn btn-primary" :disabled="salvando" @click="salvar">
+        {{ salvando ? 'Salvando...' : 'Salvar' }}
+      </button>
+    </div>
   </div>
 </template>
 
@@ -372,6 +380,17 @@ useHead({ title: `${isNovo ? 'Novo canto' : 'Editar canto'} — Admin` })
 .multi-select-item:hover { background: var(--bg-hover); }
 .multi-select-item.checked { background: var(--color-primary-soft); color: var(--color-primary); }
 .empty-select { padding: 0.75rem; font-size: 0.8rem; color: var(--text-muted); text-align: center; }
+
+.section-title small { font-size: 0.7rem; font-weight: 400; color: var(--text-muted); text-transform: none; letter-spacing: 0; }
+
+.form-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 0.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border-color);
+}
 
 .erro-banner {
   background: #fdf0f0;

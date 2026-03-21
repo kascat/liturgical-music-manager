@@ -1,12 +1,5 @@
 <template>
   <div class="home-layout">
-    <header class="home-header">
-      <div class="header-content">
-        <h1 class="site-title">🎵 Cantos Litúrgicos</h1>
-        <NuxtLink to="/admin" class="admin-link">Admin</NuxtLink>
-      </div>
-    </header>
-
     <!-- Calendário -->
     <section class="calendario-section">
       <div class="calendario-nav">
@@ -151,12 +144,6 @@ useHead({ title: 'Cantos Litúrgicos' })
 <style scoped>
 .home-layout { min-height: 100vh; background: var(--bg-secondary); padding-bottom: 3rem; }
 
-.home-header { background: var(--bg-primary); border-bottom: 1px solid var(--border-color); position: sticky; top: 0; z-index: 50; }
-.header-content { max-width: 680px; margin: 0 auto; padding: 0.875rem 1.5rem; display: flex; align-items: center; justify-content: space-between; }
-.site-title { font-family: var(--font-display); font-size: 1.25rem; margin: 0; color: var(--color-primary); }
-.admin-link { font-size: 0.8rem; color: var(--text-muted); padding: 0.35rem 0.75rem; border: 1px solid var(--border-color); border-radius: var(--radius-sm); }
-.admin-link:hover { background: var(--bg-hover); text-decoration: none; }
-
 .calendario-section { max-width: 480px; margin: 1.75rem auto 0; padding: 0 1rem; }
 .calendario-nav { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.25rem; }
 .mes-titulo { font-family: var(--font-display); font-size: 1.2rem; margin: 0; text-transform: capitalize; }
@@ -184,17 +171,17 @@ useHead({ title: 'Cantos Litúrgicos' })
 .dia-btn:hover { filter: brightness(0.92); }
 
 .dia-btn.tempo-advento { background: var(--color-advento-soft); color: var(--color-advento); }
-.dia-btn.tempo-natal { background: var(--color-natal-soft); color: var(--color-natal); }
+.dia-btn.tempo-natal { background: var(--color-natal-soft); color: #555; border: 1px solid #ddd; }
 .dia-btn.tempo-quaresma { background: var(--color-quaresma-soft); color: var(--color-quaresma); }
 .dia-btn.tempo-semana_santa { background: var(--color-semana-santa-soft); color: var(--color-semana-santa); }
-.dia-btn.tempo-pascal { background: var(--color-pascal-soft); color: var(--color-pascal); }
+.dia-btn.tempo-pascal { background: var(--color-pascal-soft); color: #555; border: 1px solid #ddd; }
 .dia-btn.tempo-tempo_comum { background: var(--color-tempo-comum-soft); color: var(--color-tempo-comum); }
 
 .dia-btn.hoje { outline: 2px solid var(--color-primary); outline-offset: 1px; font-weight: 700; }
 .dia-btn.selecionado { outline: 2px solid var(--text-primary); outline-offset: 1px; }
 
 .dia-numero { line-height: 1; }
-.dia-destaque-num { color: #c0392b !important; font-weight: 700; }
+.dia-destaque-num { color: var(--color-destaque-num) !important; font-weight: 700; }
 
 .legenda { display: flex; flex-wrap: wrap; gap: 0.4rem; max-width: 480px; margin: 0.75rem auto 0; padding: 0 1rem; }
 .legenda-item { padding: 0.2rem 0.55rem; border-radius: 999px; font-size: 0.65rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; }

@@ -1,70 +1,111 @@
 <template>
-  <div class="admin-layout">
+  <div v-if="verificando" class="auth-loading">
+    <div class="auth-loading-inner">
+      <span class="auth-loading-icon">🎵</span>
+      <span class="auth-loading-text">Carregando...</span>
+    </div>
+  </div>
+
+  <div v-else class="admin-layout">
+    <!-- Overlay mobile -->
+    <div v-if="sidebarAberta" class="sidebar-overlay" @click="sidebarAberta = false" />
+
     <!-- Sidebar -->
-    <aside class="admin-sidebar">
+    <aside class="admin-sidebar" :class="{ open: sidebarAberta }">
       <div class="sidebar-logo">
-        <NuxtLink to="/" class="logo-link">
+        <NuxtLink to="/" class="logo-link" @click="sidebarAberta = false">
           <span class="logo-icon">🎵</span>
           <span class="logo-text">Cantos<br><small>Litúrgicos</small></span>
         </NuxtLink>
       </div>
 
       <nav class="sidebar-nav">
-        <NuxtLink to="/admin" class="nav-item" exact-active-class="active">
+        <NuxtLink to="/admin" class="nav-item" exact-active-class="active" @click="sidebarAberta = false">
           <span class="nav-icon">📊</span>
           <span>Dashboard</span>
         </NuxtLink>
-        <NuxtLink to="/admin/cantos" class="nav-item" active-class="active">
+        <NuxtLink to="/admin/cantos" class="nav-item" active-class="active" @click="sidebarAberta = false">
           <span class="nav-icon">🎵</span>
           <span>Cantos</span>
         </NuxtLink>
-        <NuxtLink to="/admin/dias" class="nav-item" active-class="active">
+        <NuxtLink to="/admin/dias" class="nav-item" active-class="active" @click="sidebarAberta = false">
           <span class="nav-icon">📅</span>
           <span>Dias Litúrgicos</span>
         </NuxtLink>
-        <NuxtLink to="/admin/destaques" class="nav-item" active-class="active">
+        <NuxtLink to="/admin/destaques" class="nav-item" active-class="active" @click="sidebarAberta = false">
           <span class="nav-icon">⭐</span>
           <span>Destaques</span>
         </NuxtLink>
-        <NuxtLink to="/admin/backup" class="nav-item" active-class="active">
+        <NuxtLink to="/admin/backup" class="nav-item" active-class="active" @click="sidebarAberta = false">
           <span class="nav-icon">💾</span>
           <span>Backup</span>
         </NuxtLink>
       </nav>
-
-      <div class="sidebar-footer">
-        <div class="user-info">
-          <span class="user-name">{{ user?.name }}</span>
-          <button class="logout-btn" @click="logout">Sair</button>
-        </div>
-      </div>
     </aside>
 
-    <!-- Main Content -->
-    <main class="admin-main">
-      <slot />
-    </main>
+    <!-- Main -->
+    <div class="admin-body">
+      <!-- Top bar -->
+      <header class="admin-topbar">
+        <div class="topbar-left">
+          <button class="hamburger" @click="sidebarAberta = !sidebarAberta">☰</button>
+          <NuxtLink to="/" class="topbar-logo">🎵 Cantos Litúrgicos</NuxtLink>
+        </div>
+        <div class="topbar-right">
+          <span class="topbar-user">{{ user?.name }}</span>
+          <button class="btn btn-secondary btn-sm" @click="logout">Sair</button>
+        </div>
+      </header>
+
+      <main class="admin-main">
+        <slot />
+      </main>
+    </div>
   </div>
 </template>
 
 <script setup lang="ts">
 const { user, logout, fetchUser } = useAuth()
+const verificando = ref(true)
+const sidebarAberta = ref(false)
 
 onMounted(async () => {
   await fetchUser()
   if (!user.value) {
     await navigateTo('/admin/login')
+  } else {
+    verificando.value = false
   }
 })
 </script>
 
 <style scoped>
+/* Loading de verificação */
+.auth-loading {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-secondary);
+}
+.auth-loading-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--text-muted);
+}
+.auth-loading-icon { font-size: 2rem; }
+.auth-loading-text { font-size: 0.875rem; }
+
+/* Layout */
 .admin-layout {
   display: flex;
   min-height: 100vh;
   background: var(--bg-secondary);
 }
 
+/* Sidebar */
 .admin-sidebar {
   width: 240px;
   min-height: 100vh;
@@ -76,26 +117,21 @@ onMounted(async () => {
   top: 0;
   left: 0;
   bottom: 0;
-  z-index: 100;
+  z-index: 200;
+  transition: left 0.25s ease;
 }
 
 .sidebar-logo {
-  padding: 1.5rem;
+  padding: 1.25rem 1.5rem;
   border-bottom: 1px solid var(--border-color);
 }
-
 .logo-link {
   display: flex;
   align-items: center;
   gap: 0.75rem;
   text-decoration: none;
-  color: var(--text-primary);
 }
-
-.logo-icon {
-  font-size: 1.5rem;
-}
-
+.logo-icon { font-size: 1.5rem; }
 .logo-text {
   font-family: var(--font-display);
   font-size: 0.95rem;
@@ -103,12 +139,7 @@ onMounted(async () => {
   line-height: 1.2;
   color: var(--color-primary);
 }
-
-.logo-text small {
-  font-weight: 400;
-  font-size: 0.75rem;
-  color: var(--text-muted);
-}
+.logo-text small { font-weight: 400; font-size: 0.75rem; color: var(--text-muted); }
 
 .sidebar-nav {
   flex: 1;
@@ -117,7 +148,6 @@ onMounted(async () => {
   flex-direction: column;
   gap: 0.25rem;
 }
-
 .nav-item {
   display: flex;
   align-items: center;
@@ -130,63 +160,91 @@ onMounted(async () => {
   font-weight: 500;
   transition: all 0.15s;
 }
+.nav-item:hover { background: var(--bg-hover); color: var(--text-primary); text-decoration: none; }
+.nav-item.active { background: var(--color-primary-soft); color: var(--color-primary); }
+.nav-icon { font-size: 1rem; width: 1.25rem; text-align: center; }
 
-.nav-item:hover {
-  background: var(--bg-hover);
-  color: var(--text-primary);
+/* Overlay mobile */
+.sidebar-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  z-index: 150;
 }
 
-.nav-item.active {
-  background: var(--color-primary-soft);
-  color: var(--color-primary);
+/* Body (topbar + main) */
+.admin-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-left: 240px;
+  min-height: 100vh;
 }
 
-.nav-icon {
-  font-size: 1rem;
-  width: 1.25rem;
-  text-align: center;
-}
-
-.sidebar-footer {
-  padding: 1rem 1.25rem;
-  border-top: 1px solid var(--border-color);
-}
-
-.user-info {
+/* Top bar */
+.admin-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--bg-primary);
+  border-bottom: 1px solid var(--border-color);
+  height: 56px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 0.5rem;
+  padding: 0 1.5rem;
+  gap: 1rem;
 }
+.topbar-left { display: flex; align-items: center; gap: 0.875rem; }
+.topbar-right { display: flex; align-items: center; gap: 0.75rem; }
 
-.user-name {
-  font-size: 0.8rem;
-  color: var(--text-muted);
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-
-.logout-btn {
-  font-size: 0.75rem;
-  color: var(--text-muted);
+.hamburger {
+  display: none;
   background: none;
   border: none;
+  font-size: 1.25rem;
   cursor: pointer;
-  padding: 0.25rem 0.5rem;
-  border-radius: 4px;
-  transition: all 0.15s;
+  color: var(--text-secondary);
+  padding: 0.25rem;
 }
 
-.logout-btn:hover {
-  background: var(--bg-hover);
-  color: var(--color-danger);
+.topbar-logo {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  text-decoration: none;
+}
+.topbar-logo:hover { text-decoration: none; opacity: 0.85; }
+
+.topbar-user {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 160px;
 }
 
-.admin-main {
-  flex: 1;
-  margin-left: 240px;
-  padding: 2rem;
-  min-height: 100vh;
+.admin-main { flex: 1; padding: 2rem; }
+
+/* ── MOBILE ── */
+@media (max-width: 768px) {
+  .admin-sidebar {
+    left: -240px;
+  }
+  .admin-sidebar.open {
+    left: 0;
+    box-shadow: var(--shadow-lg);
+  }
+  .admin-body {
+    margin-left: 0;
+  }
+  .hamburger {
+    display: flex;
+  }
+  .admin-main {
+    padding: 1rem;
+  }
 }
 </style>

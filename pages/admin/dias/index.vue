@@ -17,26 +17,30 @@
     <div v-else class="dias-tabela card">
       <table>
         <thead>
-          <tr>
-            <th>Nome</th><th>Semana</th><th>Tempo</th><th>Data fixa</th><th>Destaque</th><th>Ações</th>
-          </tr>
+        <tr>
+          <th>Nome</th><th>Tempo</th><th>Data fixa</th><th>Destaque</th><th>Ações</th>
+        </tr>
         </thead>
         <tbody>
-          <tr v-for="dia in diasFiltrados" :key="dia.id">
-            <td class="td-nome">{{ dia.nome }}</td>
-            <td class="td-meta">{{ dia.semana?.nome || '—' }}</td>
-            <td>
+        <tr v-for="dia in diasFiltrados" :key="dia.id">
+          <td class="td-nome">
+            <div>{{ dia.nome }}</div>
+            <div v-if="dia.semana?.nome" class="td-semana">{{ dia.semana.nome }}</div>
+          </td>
+          <td>
               <span v-if="dia.semana?.tempo || dia.tempo" :class="`tempo-badge tempo-${dia.semana?.tempo || dia.tempo}`">
                 {{ tempoLabel(dia.semana?.tempo || dia.tempo || '') }}
               </span>
-            </td>
-            <td class="td-meta">{{ dia.dataFixa || '—' }}</td>
-            <td><span v-if="dia.ordemDestaque > 0" class="badge-destaque">⭐ {{ dia.ordemDestaque }}</span></td>
-            <td class="td-acoes">
-              <button class="btn btn-secondary btn-sm" @click="abrirForm(dia)">Editar</button>
-              <button class="btn btn-danger btn-sm" @click="confirmarExcluir(dia)">Excluir</button>
-            </td>
-          </tr>
+          </td>
+          <td class="td-meta">{{ dia.dataFixa || '—' }}</td>
+          <td><span v-if="dia.ordemDestaque > 0" class="badge-destaque">⭐ {{ dia.ordemDestaque }}</span></td>
+          <td>
+            <div class="td-acoes">
+              <button class="btn-icon" title="Editar" @click="abrirForm(dia)">✏️</button>
+              <button class="btn-icon btn-icon-danger" title="Excluir" @click="confirmarExcluir(dia)">🗑️</button>
+            </div>
+          </td>
+        </tr>
         </tbody>
       </table>
       <div v-if="diasFiltrados.length === 0" class="empty-table">Nenhum dia encontrado.</div>
@@ -223,15 +227,19 @@ useHead({ title: 'Dias Litúrgicos — Admin' })
 .page-header h1 { font-family: var(--font-display); font-size: 1.75rem; margin: 0; }
 .filtros { display: flex; gap: 1rem; margin-bottom: 1.25rem; flex-wrap: wrap; }
 .filtros .form-input, .filtros .form-select { flex: 1; min-width: 180px; }
-.dias-tabela { padding: 0; overflow: hidden; }
-table { width: 100%; border-collapse: collapse; }
-th { text-align: left; padding: 0.75rem 1rem; font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted); border-bottom: 1px solid var(--border-color); background: var(--bg-secondary); }
-td { padding: 0.65rem 1rem; border-bottom: 1px solid var(--border-color); font-size: 0.875rem; vertical-align: middle; }
+.dias-tabela { padding: 0; overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; min-width: 580px; }
+th { text-align: left; padding: 0.5rem 0.75rem; font-size: 0.68rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted); border-bottom: 1px solid var(--border-color); background: var(--bg-secondary); white-space: nowrap; }
+td { padding: 0.5rem 0.75rem; border-bottom: 1px solid var(--border-color); font-size: 0.85rem; vertical-align: middle; }
 tr:last-child td { border-bottom: none; }
 tr:hover td { background: var(--bg-hover); }
 .td-nome { font-weight: 500; }
+.td-semana { font-size: 0.72rem; color: var(--text-muted); margin-top: 0.15rem; }
 .td-meta { color: var(--text-secondary); font-size: 0.8rem; }
-.td-acoes { display: flex; gap: 0.4rem; }
+.td-acoes { display: flex; gap: 0.25rem; align-items: center; white-space: nowrap; }
+.btn-icon { background: none; border: 1px solid var(--border-color); border-radius: var(--radius-sm); width: 1.875rem; height: 1.875rem; display: flex; align-items: center; justify-content: center; cursor: pointer; font-size: 0.875rem; transition: all 0.15s; }
+.btn-icon:hover { background: var(--bg-hover); }
+.btn-icon-danger:hover { background: #fdf0f0; border-color: var(--color-danger); }
 .badge-destaque { font-size: 0.7rem; color: var(--color-destaque); font-weight: 600; }
 .empty-table { text-align: center; padding: 2rem; color: var(--text-muted); font-size: 0.875rem; }
 .loading-state { text-align: center; padding: 3rem; color: var(--text-muted); }
