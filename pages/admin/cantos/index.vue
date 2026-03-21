@@ -1,0 +1,248 @@
+<template>
+  <div class="cantos-list-page">
+    <div class="page-header">
+      <h1>Cantos</h1>
+      <NuxtLink to="/admin/cantos/novo" class="btn btn-primary">
+        + Novo canto
+      </NuxtLink>
+    </div>
+
+    <!-- Filtros -->
+    <div class="filtros card">
+      <input
+        v-model="busca"
+        type="search"
+        class="form-input"
+        placeholder="Buscar por nome..."
+        @input="filtrar"
+      />
+      <div class="filtros-row">
+        <label class="checkbox-label">
+          <input v-model="soRascunhos" type="checkbox" @change="filtrar" />
+          <span>Somente pendentes</span>
+        </label>
+        <span class="total-label">{{ cantosFiltrados.length }} cantos</span>
+      </div>
+    </div>
+
+    <!-- Lista -->
+    <div v-if="loading" class="loading-state">Carregando...</div>
+
+    <div v-else-if="cantosFiltrados.length === 0" class="empty-state">
+      <p>Nenhum canto encontrado.</p>
+      <NuxtLink to="/admin/cantos/novo" class="btn btn-primary">Criar primeiro canto</NuxtLink>
+    </div>
+
+    <div v-else class="cantos-tabela card">
+      <table>
+        <thead>
+          <tr>
+            <th>Nome</th>
+            <th>Artistas</th>
+            <th>Momentos</th>
+            <th>Status</th>
+            <th>Ações</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr v-for="canto in cantosFiltrados" :key="canto.id" :class="{ rascunho: canto.rascunho }">
+            <td class="td-nome">
+              <NuxtLink :to="`/admin/cantos/${canto.id}`">{{ canto.nome }}</NuxtLink>
+            </td>
+            <td class="td-meta">
+              {{ parseArray(canto.artistas).join(', ') || '—' }}
+            </td>
+            <td class="td-meta">
+              <span
+                v-for="m in parseArray(canto.momentos)"
+                :key="m"
+                class="tag tag-momento"
+              >{{ m }}</span>
+              <span v-if="!parseArray(canto.momentos).length">—</span>
+            </td>
+            <td>
+              <span v-if="canto.rascunho" class="badge-pendente">Pendente</span>
+              <span v-else class="badge-ok">OK</span>
+            </td>
+            <td class="td-acoes">
+              <NuxtLink :to="`/admin/cantos/${canto.id}`" class="btn btn-secondary btn-sm">
+                Editar
+              </NuxtLink>
+              <button class="btn btn-danger btn-sm" @click="confirmarExcluir(canto)">
+                Excluir
+              </button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Modal confirmar exclusão -->
+    <div v-if="cantoParaExcluir" class="modal-overlay" @click.self="cantoParaExcluir = null">
+      <div class="modal-box">
+        <h3>Excluir canto?</h3>
+        <p>Tem certeza que deseja excluir <strong>{{ cantoParaExcluir.nome }}</strong>? Esta ação não pode ser desfeita.</p>
+        <div class="modal-actions">
+          <button class="btn btn-secondary" @click="cantoParaExcluir = null">Cancelar</button>
+          <button class="btn btn-danger" @click="excluir">Excluir</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>
+
+<script setup lang="ts">
+definePageMeta({ layout: 'admin' })
+
+const route = useRoute()
+const busca = ref('')
+const soRascunhos = ref(route.query.rascunho === 'true')
+const loading = ref(true)
+const cantos = ref<{ id: number; nome: string; artistas: string; momentos: string; rascunho: boolean }[]>([])
+const cantoParaExcluir = ref<{ id: number; nome: string } | null>(null)
+
+const cantosFiltrados = computed(() => {
+  let lista = cantos.value
+  if (soRascunhos.value) lista = lista.filter((c) => c.rascunho)
+  if (busca.value) {
+    const q = busca.value.toLowerCase()
+    lista = lista.filter((c) => c.nome.toLowerCase().includes(q))
+  }
+  return lista
+})
+
+async function carregar() {
+  loading.value = true
+  cantos.value = await $fetch('/api/cantos')
+  loading.value = false
+}
+
+function filtrar() { /* reativo via computed */ }
+
+function parseArray(json: string): string[] {
+  try { return JSON.parse(json) } catch { return [] }
+}
+
+function confirmarExcluir(canto: { id: number; nome: string }) {
+  cantoParaExcluir.value = canto
+}
+
+async function excluir() {
+  if (!cantoParaExcluir.value) return
+  await $fetch(`/api/cantos/${cantoParaExcluir.value.id}`, { method: 'DELETE' })
+  cantoParaExcluir.value = null
+  await carregar()
+}
+
+onMounted(carregar)
+useHead({ title: 'Cantos — Admin' })
+</script>
+
+<style scoped>
+.cantos-list-page { max-width: 1000px; }
+
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+.page-header h1 { font-family: var(--font-display); font-size: 1.75rem; margin: 0; }
+
+.filtros {
+  margin-bottom: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.filtros-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+.total-label { font-size: 0.8rem; color: var(--text-muted); }
+
+.cantos-tabela { padding: 0; overflow: hidden; }
+table { width: 100%; border-collapse: collapse; }
+th {
+  text-align: left;
+  padding: 0.75rem 1rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  border-bottom: 1px solid var(--border-color);
+  background: var(--bg-secondary);
+}
+td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--border-color);
+  font-size: 0.875rem;
+  vertical-align: middle;
+}
+tr:last-child td { border-bottom: none; }
+tr.rascunho { background: #fffbf0; }
+tr:hover td { background: var(--bg-hover); }
+
+.td-nome a { font-weight: 500; color: var(--text-primary); }
+.td-nome a:hover { color: var(--color-primary); }
+.td-meta { color: var(--text-secondary); font-size: 0.8rem; }
+.td-acoes { display: flex; gap: 0.4rem; }
+
+.tag { padding: 0.1rem 0.4rem; border-radius: 4px; font-size: 0.65rem; font-weight: 600; }
+.tag-momento { background: var(--color-primary-soft); color: var(--color-primary); margin-right: 0.2rem; }
+
+.badge-pendente {
+  padding: 0.2rem 0.5rem;
+  background: #fff4e0;
+  color: #b45309;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+.badge-ok {
+  padding: 0.2rem 0.5rem;
+  background: #f0faf4;
+  color: #166534;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+.loading-state, .empty-state {
+  text-align: center;
+  padding: 3rem;
+  color: var(--text-muted);
+}
+
+/* Modal */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  z-index: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.modal-box {
+  background: var(--bg-primary);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  max-width: 400px;
+  width: 90%;
+  box-shadow: var(--shadow-lg);
+}
+.modal-box h3 { margin: 0 0 0.75rem; font-family: var(--font-display); }
+.modal-box p { font-size: 0.875rem; color: var(--text-secondary); margin: 0 0 1.5rem; }
+.modal-actions { display: flex; gap: 0.75rem; justify-content: flex-end; }
+</style>

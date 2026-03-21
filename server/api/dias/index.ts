@@ -1,0 +1,33 @@
+import { prisma } from '~/server/utils/prisma'
+import { requireAuth } from '~/server/utils/auth'
+
+export default defineEventHandler(async (event) => {
+  const method = event.method
+  const query = getQuery(event)
+
+  if (method === 'GET') {
+    const where: Record<string, unknown> = {}
+    if (query.tempo) where.tempo = query.tempo
+    if (query.semanaId) where.semanaId = Number(query.semanaId)
+    if (query.busca) where.nome = { contains: query.busca as string }
+
+    return prisma.diasLiturgicos.findMany({ where, include: { semana: true }, orderBy: { nome: 'asc' } })
+  }
+
+  if (method === 'POST') {
+    await requireAuth(event)
+    const body = await readBody(event)
+    return prisma.diasLiturgicos.create({
+      data: {
+        nome: body.nome,
+        semanaId: body.semanaId || null,
+        diaSemana: body.diaSemana ?? null,
+        tempo: body.tempo || null,
+        dataFixa: body.dataFixa || null,
+        ordemDestaque: body.ordemDestaque ?? 0,
+        imagemUrl: body.imagemUrl || null,
+      },
+      include: { semana: true },
+    })
+  }
+})

@@ -1,0 +1,138 @@
+<template>
+  <div class="canto-page">
+    <header class="canto-header">
+      <button class="back-btn" @click="$router.back()">‹ Voltar</button>
+    </header>
+
+    <div v-if="pending" class="loading-state">Carregando...</div>
+
+    <div v-else-if="canto" class="canto-content">
+      <!-- Cabeçalho do canto -->
+      <div class="canto-meta-header">
+        <h1 class="canto-titulo">{{ canto.nome }}</h1>
+        <div class="canto-tags">
+          <span v-for="a in artistas" :key="a" class="tag tag-artista">{{ a }}</span>
+          <span v-for="m in momentos" :key="m" class="tag tag-momento">{{ m }}</span>
+          <span v-for="ano in anos" :key="ano" class="tag tag-ano">Ano {{ ano }}</span>
+          <span v-for="t in tempos" :key="t" :class="`tempo-badge tempo-${t}`">{{ tempoLabel(t) }}</span>
+        </div>
+        <div v-if="canto.fonteBiblica" class="fonte-biblica">📖 {{ canto.fonteBiblica }}</div>
+      </div>
+
+      <!-- Player YouTube -->
+      <div v-if="videoEmbed" class="video-wrap">
+        <iframe
+          :src="videoEmbed"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+          class="video-iframe"
+        />
+      </div>
+
+      <!-- Cifra -->
+      <div v-if="canto.cifra" class="cifra-section">
+        <pre class="cifra" v-html="cifraRenderizada" />
+      </div>
+      <div v-else class="sem-cifra">Cifra não cadastrada.</div>
+
+      <!-- Links -->
+      <div v-if="outrosLinks.length" class="links-section">
+        <h3 class="links-titulo">Links</h3>
+        <div class="links-lista">
+          <a
+            v-for="link in outrosLinks"
+            :key="link.id"
+            :href="link.url"
+            target="_blank"
+            rel="noopener"
+            class="link-item"
+          >
+            <span class="link-icon">{{ tipoIcon(link.tipo) }}</span>
+            <div class="link-info">
+              <span class="link-tipo">{{ link.tipo }}</span>
+              <span v-if="link.descricao" class="link-desc">{{ link.descricao }}</span>
+            </div>
+            <span class="link-externo">↗</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>
+
+<script setup lang="ts">
+import { renderCifra } from '~/composables/useCifra'
+
+const route = useRoute()
+const id = route.params.id as string
+
+const { data: canto, pending } = await useFetch<any>(`/api/cantos/${id}`)
+
+const artistas = computed(() => { try { return JSON.parse(canto.value?.artistas || '[]') } catch { return [] } })
+const momentos = computed(() => { try { return JSON.parse(canto.value?.momentos || '[]') } catch { return [] } })
+const anos = computed(() => { try { return JSON.parse(canto.value?.anos || '[]') } catch { return [] } })
+const tempos = computed(() => { try { return JSON.parse(canto.value?.tempos || '[]') } catch { return [] } })
+
+const cifraRenderizada = computed(() => canto.value?.cifra ? renderCifra(canto.value.cifra) : '')
+
+const videoEmbed = computed(() => {
+  if (!canto.value?.links) return null
+  const videoLink = canto.value.links.find((l: any) => l.tipo === 'Video' && l.exibirVisualizacao)
+  if (!videoLink) return null
+  const match = videoLink.url.match(/(?:youtube\.com\/watch\?v=|youtu\.be\/)([a-zA-Z0-9_-]{11})/)
+  if (!match) return null
+  return `https://www.youtube.com/embed/${match[1]}`
+})
+
+const outrosLinks = computed(() => {
+  if (!canto.value?.links) return []
+  return canto.value.links.filter((l: any) => !(l.tipo === 'Video' && l.exibirVisualizacao))
+})
+
+function tempoLabel(t: string) {
+  const labels: Record<string, string> = { advento: 'Advento', natal: 'Natal', quaresma: 'Quaresma', semana_santa: 'Semana Santa', pascal: 'Páscoa', tempo_comum: 'Tempo Comum' }
+  return labels[t] || t
+}
+
+function tipoIcon(tipo: string) {
+  const icons: Record<string, string> = { Cifra: '🎸', Partitura: '📄', Audio: '🔊', Video: '▶️' }
+  return icons[tipo] || '🔗'
+}
+
+useHead({ title: canto.value ? `${canto.value.nome} — Cantos Litúrgicos` : 'Canto' })
+</script>
+
+<style scoped>
+.canto-page { max-width: 680px; margin: 0 auto; padding: 1.5rem 1rem; }
+.canto-header { margin-bottom: 1.25rem; }
+.back-btn { font-size: 0.875rem; color: var(--text-muted); padding: 0.4rem 0.75rem; border: 1px solid var(--border-color); border-radius: var(--radius-sm); background: none; cursor: pointer; }
+.back-btn:hover { background: var(--bg-hover); }
+
+.canto-meta-header { background: var(--bg-primary); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.5rem; margin-bottom: 1rem; }
+.canto-titulo { font-family: var(--font-display); font-size: 1.75rem; margin: 0 0 0.875rem; }
+.canto-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.75rem; }
+.tag { padding: 0.2rem 0.6rem; border-radius: 999px; font-size: 0.72rem; font-weight: 600; }
+.tag-artista { background: var(--bg-hover); color: var(--text-secondary); }
+.tag-momento { background: var(--color-primary-soft); color: var(--color-primary); }
+.tag-ano { background: #e8f0fe; color: #1a56db; }
+.fonte-biblica { font-size: 0.85rem; color: var(--text-muted); }
+
+.video-wrap { margin-bottom: 1rem; border-radius: var(--radius-lg); overflow: hidden; aspect-ratio: 16/9; background: #000; }
+.video-iframe { width: 100%; height: 100%; display: block; }
+
+.cifra-section { margin-bottom: 1rem; }
+.sem-cifra { text-align: center; padding: 2rem; color: var(--text-muted); font-style: italic; }
+
+.links-section { background: var(--bg-primary); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.25rem; }
+.links-titulo { font-family: var(--font-display); font-size: 1rem; margin: 0 0 0.875rem; color: var(--text-secondary); }
+.links-lista { display: flex; flex-direction: column; gap: 0.4rem; }
+.link-item { display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; border: 1px solid var(--border-color); border-radius: var(--radius-sm); text-decoration: none; color: var(--text-primary); transition: background 0.12s; }
+.link-item:hover { background: var(--bg-hover); text-decoration: none; }
+.link-icon { font-size: 1.1rem; flex-shrink: 0; }
+.link-info { flex: 1; display: flex; flex-direction: column; gap: 0.1rem; }
+.link-tipo { font-size: 0.8rem; font-weight: 600; }
+.link-desc { font-size: 0.75rem; color: var(--text-muted); }
+.link-externo { color: var(--text-muted); font-size: 0.875rem; }
+.loading-state { text-align: center; padding: 3rem; color: var(--text-muted); }
+</style>

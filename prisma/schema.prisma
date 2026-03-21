@@ -1,0 +1,102 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        Int      @id @default(autoincrement())
+  name      String
+  email     String   @unique
+  password  String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model SemanasLiturgicas {
+  id      Int    @id @default(autoincrement())
+  nome    String
+  numero  Int?
+  tempo   String
+
+  dias    DiasLiturgicos[]
+  cantos  CantoSemana[]
+}
+
+model DiasLiturgicos {
+  id             Int                @id @default(autoincrement())
+  nome           String
+  semanaId       Int?
+  semana         SemanasLiturgicas? @relation(fields: [semanaId], references: [id])
+  diaSemana      Int?
+  tempo          String?
+  dataFixa       String?
+  ordemDestaque  Int                @default(0)
+  imagemUrl      String?
+
+  cantos         CantoDia[]
+  calendario     Calendario[]
+}
+
+model Canto {
+  id             Int      @id @default(autoincrement())
+  nome           String
+  artistas       String   @default("[]")
+  cifra          String?
+  fonteBiblica   String?
+  rascunho       Boolean  @default(false)
+  anos           String   @default("[]")
+  tempos         String   @default("[]")
+  momentos       String   @default("[]")
+  genericoTempos String   @default("[]")
+  observacoes    String?
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  links          Link[]
+  dias           CantoDia[]
+  semanas        CantoSemana[]
+}
+
+model Link {
+  id                  Int     @id @default(autoincrement())
+  cantoId             Int
+  canto               Canto   @relation(fields: [cantoId], references: [id], onDelete: Cascade)
+  url                 String
+  tipo                String
+  descricao           String?
+  exibirVisualizacao  Boolean @default(false)
+}
+
+model CantoDia {
+  cantoId Int
+  diaId   Int
+  canto   Canto          @relation(fields: [cantoId], references: [id], onDelete: Cascade)
+  dia     DiasLiturgicos @relation(fields: [diaId], references: [id], onDelete: Cascade)
+
+  @@id([cantoId, diaId])
+}
+
+model CantoSemana {
+  cantoId  Int
+  semanaId Int
+  canto    Canto             @relation(fields: [cantoId], references: [id], onDelete: Cascade)
+  semana   SemanasLiturgicas @relation(fields: [semanaId], references: [id], onDelete: Cascade)
+
+  @@id([cantoId, semanaId])
+}
+
+model Calendario {
+  id             Int            @id @default(autoincrement())
+  data           String
+  ano            Int
+  diaLiturgicoId Int
+  diaLiturgico   DiasLiturgicos @relation(fields: [diaLiturgicoId], references: [id])
+
+  @@unique([data, diaLiturgicoId])
+  @@index([ano])
+  @@index([data])
+}

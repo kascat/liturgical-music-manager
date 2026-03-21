@@ -1,0 +1,207 @@
+<template>
+  <div class="imprimir-page">
+    <!-- Header (não imprime) -->
+    <div class="imprimir-header no-print">
+      <button class="back-btn" @click="$router.back()">‹ Voltar</button>
+      <h1>Preparar impressão</h1>
+      <button class="btn btn-primary" @click="imprimir">🖨️ Imprimir</button>
+    </div>
+
+    <!-- Opções de impressão (não imprime) -->
+    <div class="opcoes-card no-print">
+      <h3>Incluir nos cantos:</h3>
+      <div class="opcoes-grid">
+        <label class="opcao-label"><input v-model="opcoes.momento" type="checkbox" /> Momento da missa</label>
+        <label class="opcao-label"><input v-model="opcoes.artista" type="checkbox" /> Artista</label>
+        <label class="opcao-label"><input v-model="opcoes.fonteBiblica" type="checkbox" /> Fonte bíblica</label>
+        <label class="opcao-label"><input v-model="opcoes.links" type="checkbox" /> Links</label>
+      </div>
+    </div>
+
+    <!-- Lista de cantos para ordenar (não imprime) -->
+    <div class="ordenar-card no-print">
+      <h3>Ordenar cantos:</h3>
+      <div class="ordenar-lista">
+        <div v-for="(canto, i) in cantosOrdenados" :key="canto.id" class="ordenar-item">
+          <span class="ordenar-num">{{ i + 1 }}</span>
+          <span class="ordenar-nome">{{ canto.nome }}</span>
+          <div class="ordenar-btns">
+            <button :disabled="i === 0" @click="moverCima(i)">▲</button>
+            <button :disabled="i === cantosOrdenados.length - 1" @click="moverBaixo(i)">▼</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Conteúdo para impressão -->
+    <div class="conteudo-impressao">
+      <div v-for="canto in cantosOrdenados" :key="canto.id" class="canto-impressao">
+        <!-- Cabeçalho do canto -->
+        <div class="canto-imp-header">
+          <h2 class="canto-imp-titulo">{{ canto.nome }}</h2>
+          <div class="canto-imp-meta">
+            <span v-if="opcoes.momento && momentos(canto).length">
+              {{ momentos(canto).join(' · ') }}
+            </span>
+            <span v-if="opcoes.artista && artistas(canto).length">
+              {{ artistas(canto).join(', ') }}
+            </span>
+            <span v-if="opcoes.fonteBiblica && canto.fonteBiblica">
+              📖 {{ canto.fonteBiblica }}
+            </span>
+          </div>
+          <div v-if="opcoes.links && canto.links?.length" class="canto-imp-links">
+            <a v-for="link in canto.links" :key="link.id" :href="link.url" class="canto-imp-link">
+              {{ tipoIcon(link.tipo) }} {{ link.descricao || link.tipo }}
+            </a>
+          </div>
+        </div>
+
+        <!-- Editor de cifra -->
+        <div
+          v-if="canto.cifra"
+          class="cifra-editor"
+          contenteditable="true"
+          @mouseup="atualizarSelecao"
+          v-html="cifrasEditadas[canto.id] || renderizarCifra(canto.cifra)"
+        />
+        <div v-else class="sem-cifra-imp">Cifra não cadastrada.</div>
+
+        <!-- Toolbar negrito (não imprime) -->
+        <div class="cifra-toolbar no-print">
+          <button class="toolbar-btn" title="Negrito na seleção" @click="aplicarNegrito">
+            <strong>N</strong>
+          </button>
+          <button class="toolbar-btn" title="Restaurar cifra original" @click="restaurarCifra(canto)">
+            ↺
+          </button>
+          <span class="toolbar-hint">Selecione texto e clique N para negrito · Delete/Backspace para apagar</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>
+
+<script setup lang="ts">
+import { renderCifra } from '~/composables/useCifra'
+
+definePageMeta({ layout: false })
+
+const route = useRoute()
+const ids = (route.query.cantos as string || '').split(',').map(Number).filter(Boolean)
+
+const opcoes = reactive({ momento: true, artista: true, fonteBiblica: true, links: false })
+const cantosOrdenados = ref<any[]>([])
+const cifrasEditadas = ref<Record<number, string>>({})
+
+// Carregar cantos
+onMounted(async () => {
+  const resultados = await Promise.all(ids.map((id) => $fetch<any>(`/api/cantos/${id}`)))
+  cantosOrdenados.value = resultados.filter(Boolean)
+})
+
+function artistas(canto: any): string[] { try { return JSON.parse(canto.artistas) } catch { return [] } }
+function momentos(canto: any): string[] { try { return JSON.parse(canto.momentos) } catch { return [] } }
+function tipoIcon(tipo: string) {
+  const icons: Record<string, string> = { Cifra: '🎸', Partitura: '📄', Audio: '🔊', Video: '▶️' }
+  return icons[tipo] || '🔗'
+}
+
+function renderizarCifra(cifra: string) {
+  return renderCifra(cifra)
+}
+
+function moverCima(i: number) {
+  const arr = [...cantosOrdenados.value]
+  ;[arr[i - 1], arr[i]] = [arr[i], arr[i - 1]]
+  cantosOrdenados.value = arr
+}
+function moverBaixo(i: number) {
+  const arr = [...cantosOrdenados.value]
+  ;[arr[i], arr[i + 1]] = [arr[i + 1], arr[i]]
+  cantosOrdenados.value = arr
+}
+
+function atualizarSelecao() { /* mantém seleção ativa */ }
+
+function aplicarNegrito() {
+  document.execCommand('bold', false)
+}
+
+function restaurarCifra(canto: any) {
+  // Busca o contenteditable do canto e restaura
+  const editors = document.querySelectorAll('.cifra-editor')
+  const idx = cantosOrdenados.value.findIndex((c) => c.id === canto.id)
+  if (editors[idx]) {
+    editors[idx].innerHTML = renderizarCifra(canto.cifra)
+  }
+}
+
+function imprimir() { window.print() }
+
+useHead({ title: 'Imprimir cantos' })
+</script>
+
+<style scoped>
+.imprimir-page { max-width: 800px; margin: 0 auto; padding: 1.5rem 1rem; }
+
+.imprimir-header { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.25rem; }
+.imprimir-header h1 { font-family: var(--font-display); font-size: 1.5rem; margin: 0; flex: 1; }
+.back-btn { font-size: 0.875rem; color: var(--text-muted); padding: 0.4rem 0.75rem; border: 1px solid var(--border-color); border-radius: var(--radius-sm); background: none; cursor: pointer; }
+.back-btn:hover { background: var(--bg-hover); }
+
+.opcoes-card, .ordenar-card { background: var(--bg-primary); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 1.25rem; margin-bottom: 1rem; }
+.opcoes-card h3, .ordenar-card h3 { font-family: var(--font-display); font-size: 0.95rem; margin: 0 0 0.875rem; color: var(--text-secondary); }
+.opcoes-grid { display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; }
+.opcao-label { display: flex; align-items: center; gap: 0.4rem; font-size: 0.875rem; cursor: pointer; }
+
+.ordenar-lista { display: flex; flex-direction: column; gap: 0.4rem; }
+.ordenar-item { display: flex; align-items: center; gap: 0.75rem; padding: 0.6rem 0.875rem; background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: var(--radius-sm); }
+.ordenar-num { font-size: 0.75rem; font-weight: 700; color: var(--text-muted); min-width: 1.25rem; }
+.ordenar-nome { flex: 1; font-size: 0.875rem; font-weight: 500; }
+.ordenar-btns { display: flex; gap: 0.25rem; }
+.ordenar-btns button { background: var(--bg-hover); border: 1px solid var(--border-color); border-radius: 4px; width: 1.75rem; height: 1.75rem; cursor: pointer; font-size: 0.75rem; display: flex; align-items: center; justify-content: center; }
+.ordenar-btns button:disabled { opacity: 0.3; cursor: not-allowed; }
+.ordenar-btns button:not(:disabled):hover { background: var(--border-color); }
+
+/* Conteúdo de impressão */
+.canto-impressao { margin-bottom: 2.5rem; padding-bottom: 2rem; border-bottom: 2px solid var(--border-color); }
+.canto-impressao:last-child { border-bottom: none; }
+
+.canto-imp-header { margin-bottom: 1rem; }
+.canto-imp-titulo { font-family: var(--font-display); font-size: 1.4rem; margin: 0 0 0.4rem; }
+.canto-imp-meta { display: flex; gap: 1rem; flex-wrap: wrap; font-size: 0.8rem; color: var(--text-secondary); margin-bottom: 0.3rem; }
+.canto-imp-links { display: flex; gap: 0.75rem; flex-wrap: wrap; font-size: 0.78rem; margin-top: 0.3rem; }
+.canto-imp-link { color: var(--color-primary); text-decoration: none; }
+
+.cifra-editor {
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  line-height: 1.6;
+  white-space: pre;
+  overflow-x: auto;
+  background: var(--bg-secondary);
+  padding: 1rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  outline: none;
+  min-height: 4rem;
+}
+.cifra-editor:focus { border-color: var(--color-primary); }
+
+.cifra-toolbar { display: flex; align-items: center; gap: 0.5rem; margin-top: 0.5rem; }
+.toolbar-btn { background: var(--bg-primary); border: 1px solid var(--border-color); border-radius: 4px; width: 1.875rem; height: 1.875rem; cursor: pointer; font-size: 0.875rem; display: flex; align-items: center; justify-content: center; }
+.toolbar-btn:hover { background: var(--bg-hover); }
+.toolbar-hint { font-size: 0.72rem; color: var(--text-muted); }
+
+.sem-cifra-imp { color: var(--text-muted); font-style: italic; font-size: 0.875rem; padding: 0.5rem 0; }
+
+/* PRINT */
+@media print {
+  .no-print { display: none !important; }
+  body { background: white; }
+  .imprimir-page { max-width: 100%; padding: 0; }
+  .cifra-editor { border: none; background: white; padding: 0; white-space: pre-wrap; }
+  .canto-impressao { page-break-inside: avoid; border-bottom: 1px solid #ccc; }
+}
+</style>
