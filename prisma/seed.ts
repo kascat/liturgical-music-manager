@@ -3,6 +3,15 @@ import { PrismaClient } from '@prisma/client'
 const prisma = new PrismaClient()
 
 async function main() {
+  console.log('🌱 Verificando seed...')
+
+  // Verificação de segurança — nunca duplicar dados
+  const totalDias = await prisma.diasLiturgicos.count()
+  if (totalDias > 0) {
+    console.log(`✅ Seed já executado (${totalDias} dias encontrados). Pulando.`)
+    return
+  }
+
   console.log('🌱 Iniciando seed do calendário litúrgico...')
 
   // ─────────────────────────────────────────────
