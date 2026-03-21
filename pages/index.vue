@@ -16,7 +16,7 @@
           :key="dia.numero"
           class="dia-btn"
           :class="[
-            `tempo-${dadosDia(dia.dataStr)?.tempo || 'tempo_comum'}`,
+            dadosDia(dia.dataStr)?.tempo ? `tempo-${dadosDia(dia.dataStr)?.tempo}` : '',
             { 'hoje': dia.dataStr === dataHoje },
             { 'selecionado': diaSelecionado === dia.dataStr },
           ]"

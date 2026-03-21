@@ -3,93 +3,96 @@
     <header class="dia-header">
       <NuxtLink to="/" class="back-btn">‹ Calendário</NuxtLink>
       <span class="data-display">{{ dataFormatada }}</span>
+      <div class="selecao-bar">
+        <button v-if="!modoSelecao" class="btn btn-secondary btn-sm" @click="modoSelecao = true">
+          🖨️ Selecionar para impressão
+        </button>
+        <template v-else>
+          <button class="btn btn-secondary btn-sm" @click="cancelarSelecao">Cancelar</button>
+          <button class="btn btn-primary btn-sm" :disabled="selecionados.length === 0" @click="irParaImpressao">
+            Imprimir ({{ selecionados.length }})
+          </button>
+        </template>
+      </div>
     </header>
 
     <div v-if="pending" class="loading-state">Carregando cantos...</div>
 
     <div v-else-if="dados" class="dia-content">
-      <!-- Botão seleção para impressão -->
-      <div class="selecao-bar">
-        <button v-if="!modoSelecao" class="btn btn-secondary btn-sm" @click="modoSelecao = true">
-          🖨️ Selecionar cantos para impressão
-        </button>
-        <template v-else>
-          <button class="btn btn-secondary btn-sm" @click="cancelarSelecao">Cancelar</button>
-          <button class="btn btn-primary btn-sm" :disabled="selecionados.length === 0" @click="irParaImpressao">
-            Imprimir selecionados ({{ selecionados.length }})
-          </button>
-        </template>
-      </div>
-
       <section v-for="dia in dados.dias" :key="dia.id" class="dia-section">
-        <!-- Imagem do dia -->
-        <div v-if="dia.imagemUrl" class="dia-imagem-wrap">
-          <img :src="dia.imagemUrl" :alt="dia.nome" class="dia-imagem" />
+        <!-- Imagem + título lado a lado -->
+        <div class="dia-topo">
+          <img v-if="dia.imagemUrl" :src="dia.imagemUrl" :alt="dia.nome" class="dia-imagem" />
+          <div class="dia-titulo-wrap">
+            <div :class="`tempo-badge tempo-${dados.tempo}`">{{ tempoLabel(dados.tempo) }}</div>
+            <h2 class="dia-titulo">{{ dia.nome }}</h2>
+          </div>
         </div>
 
-        <div class="dia-titulo-wrap">
-          <div :class="`tempo-badge tempo-${dados.tempo}`">{{ tempoLabel(dados.tempo) }}</div>
-          <h2 class="dia-titulo">{{ dia.nome }}</h2>
+        <!-- Cantos próprios (dia + semana mesclados por momento) -->
+        <div v-if="todosCantosPropriosPorMomento(dia).length" class="cantos-proprios">
+          <h3 class="cantos-secao-titulo">Cantos próprios</h3>
+          <div v-for="momento in todosCantosPropriosPorMomento(dia)" :key="momento.nome" class="momento-grupo">
+            <h4 class="momento-titulo">{{ momento.nome }}</h4>
+            <div class="cantos-lista">
+              <div
+                v-for="item in momento.cantos"
+                :key="`${item.origem}-${item.canto.id}`"
+                class="canto-item"
+                :class="{ selecionado: selecionados.includes(item.canto.id) }"
+              >
+                <label v-if="modoSelecao" class="canto-checkbox">
+                  <input type="checkbox" :value="item.canto.id" v-model="selecionados" />
+                </label>
+                <NuxtLink :to="`/canto/${item.canto.id}`" class="canto-link">
+                  <div class="canto-info">
+                    <span class="canto-nome">{{ item.canto.nome }}</span>
+                    <div class="canto-meta">
+                      <span v-if="parseArray(item.canto.artistas).length" class="canto-artistas">{{ parseArray(item.canto.artistas).join(', ') }}</span>
+                      <span v-if="item.canto.fonteBiblica" class="canto-biblica">📖 {{ item.canto.fonteBiblica }}</span>
+                      <span v-if="item.origem === 'semana'" class="canto-origem">da semana</span>
+                    </div>
+                  </div>
+                  <span class="canto-seta">›</span>
+                </NuxtLink>
+              </div>
+            </div>
+          </div>
         </div>
 
-        <div v-if="dia.cantos.length === 0" class="sem-cantos">Nenhum canto cadastrado para este dia.</div>
+        <div v-else class="sem-cantos">Nenhum canto cadastrado para este dia.</div>
+      </section>
 
-        <div v-for="momento in momentosComCantos(dia.cantos)" :key="momento.nome" class="momento-grupo">
-          <h3 class="momento-titulo">{{ momento.nome }}</h3>
-          <div class="cantos-lista">
+      <!-- Outros cantos (genéricos do tempo) em accordion por momento -->
+      <section v-if="dados.cantosGenericos.length > 0" class="dia-section outros-cantos">
+        <h2 class="dia-titulo">Outros cantos</h2>
+        <div v-for="momento in outrosPorMomento" :key="momento.nome" class="accordion">
+          <button class="accordion-header" @click="toggleAccordion(momento.nome)">
+            <span>{{ momento.nome }}</span>
+            <span class="accordion-count">{{ momento.cantos.length }}</span>
+            <span class="accordion-icon">{{ accordionAbertos.has(momento.nome) ? '▲' : '▼' }}</span>
+          </button>
+          <div v-if="accordionAbertos.has(momento.nome)" class="accordion-body">
             <div
-              v-for="item in momento.cantos"
-              :key="item.canto.id"
+              v-for="canto in momento.cantos"
+              :key="canto.id"
               class="canto-item"
-              :class="{ selecionado: selecionados.includes(item.canto.id) }"
+              :class="{ selecionado: selecionados.includes(canto.id) }"
             >
               <label v-if="modoSelecao" class="canto-checkbox">
-                <input type="checkbox" :value="item.canto.id" v-model="selecionados" />
+                <input type="checkbox" :value="canto.id" v-model="selecionados" />
               </label>
-              <NuxtLink :to="`/canto/${item.canto.id}`" class="canto-link">
+              <NuxtLink :to="`/canto/${canto.id}`" class="canto-link">
                 <div class="canto-info">
-                  <span class="canto-nome">{{ item.canto.nome }}</span>
+                  <span class="canto-nome">{{ canto.nome }}</span>
                   <div class="canto-meta">
-                    <span v-if="parseArray(item.canto.artistas).length" class="canto-artistas">
-                      {{ parseArray(item.canto.artistas).join(', ') }}
-                    </span>
-                    <span v-if="item.canto.fonteBiblica" class="canto-biblica">📖 {{ item.canto.fonteBiblica }}</span>
+                    <span v-if="parseArray(canto.artistas).length" class="canto-artistas">{{ parseArray(canto.artistas).join(', ') }}</span>
+                    <span v-if="canto.fonteBiblica" class="canto-biblica">📖 {{ canto.fonteBiblica }}</span>
                   </div>
                 </div>
                 <span class="canto-seta">›</span>
               </NuxtLink>
             </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Genéricos do tempo -->
-      <section v-if="dados.cantosGenericos.length > 0" class="dia-section genericos">
-        <div class="dia-titulo-wrap">
-          <div :class="`tempo-badge tempo-${dados.tempo}`">Genéricos do Tempo</div>
-          <h2 class="dia-titulo">Para todo o {{ tempoLabel(dados.tempo) }}</h2>
-        </div>
-        <div class="cantos-lista">
-          <div
-            v-for="canto in dados.cantosGenericos"
-            :key="canto.id"
-            class="canto-item"
-            :class="{ selecionado: selecionados.includes(canto.id) }"
-          >
-            <label v-if="modoSelecao" class="canto-checkbox">
-              <input type="checkbox" :value="canto.id" v-model="selecionados" />
-            </label>
-            <NuxtLink :to="`/canto/${canto.id}`" class="canto-link">
-              <div class="canto-info">
-                <span class="canto-nome">{{ canto.nome }}</span>
-                <div class="canto-meta">
-                  <span v-if="parseArray(canto.artistas).length" class="canto-artistas">
-                    {{ parseArray(canto.artistas).join(', ') }}
-                  </span>
-                </div>
-              </div>
-              <span class="canto-seta">›</span>
-            </NuxtLink>
           </div>
         </div>
       </section>
@@ -102,42 +105,16 @@ const route = useRoute()
 const data = route.params.data as string
 const modoSelecao = ref(false)
 const selecionados = ref<number[]>([])
+const accordionAbertos = ref(new Set<string>())
 
 const { data: dados, pending } = await useFetch<any>(`/api/calendario`, { query: { data } })
 
 const dataFormatada = computed(() => {
   if (!data) return ''
-  const d = new Date(data + 'T00:00:00')
-  return d.toLocaleDateString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })
+  return new Date(data + 'T00:00:00').toLocaleDateString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })
 })
 
 const ORDEM_MOMENTOS = ['Abertura','Aspersão','Perdão','Glória','Salmo','Aclam. ao Evangelho','Sequência','Creio','Oração dos Fiéis','Ofertório','Santo','Doxologia Final (Amém)','Pai-Nosso','Cordeiro','Comunhão','Pós-Comunhão','Final','Adoração','Canto Mariano']
-
-function momentosComCantos(cantosDia: any[]) {
-  const grupos: Record<string, { nome: string; cantos: any[] }> = {}
-  for (const item of cantosDia) {
-    try {
-      const momentos: string[] = JSON.parse(item.canto.momentos) || []
-      if (!momentos.length) {
-        if (!grupos['_outros']) grupos['_outros'] = { nome: 'Outros', cantos: [] }
-        grupos['_outros'].cantos.push(item)
-      }
-      for (const m of momentos) {
-        if (!grupos[m]) grupos[m] = { nome: m, cantos: [] }
-        grupos[m].cantos.push(item)
-      }
-    } catch {
-      if (!grupos['_outros']) grupos['_outros'] = { nome: 'Outros', cantos: [] }
-      grupos['_outros'].cantos.push(item)
-    }
-  }
-  return Object.values(grupos).sort((a, b) => {
-    const ia = ORDEM_MOMENTOS.indexOf(a.nome), ib = ORDEM_MOMENTOS.indexOf(b.nome)
-    if (ia === -1 && ib === -1) return a.nome.localeCompare(b.nome)
-    if (ia === -1) return 1; if (ib === -1) return -1
-    return ia - ib
-  })
-}
 
 function parseArray(json: string): string[] {
   try { return JSON.parse(json) } catch { return [] }
@@ -148,72 +125,121 @@ function tempoLabel(tempo: string) {
   return labels[tempo] || tempo
 }
 
-function cancelarSelecao() { modoSelecao.value = false; selecionados.value = [] }
+// Mescla cantos do dia e da semana agrupados por momento
+function todosCantosPropriosPorMomento(dia: any) {
+  const grupos: Record<string, { nome: string; cantos: { canto: any; origem: string }[] }> = {}
 
-function irParaImpressao() {
-  navigateTo(`/imprimir?cantos=${selecionados.value.join(',')}`)
+  const adicionar = (canto: any, origem: string) => {
+    const momentos: string[] = parseArray(canto.momentos)
+    const lista = momentos.length ? momentos : ['_outros']
+    for (const m of lista) {
+      const nome = m === '_outros' ? 'Outros' : m
+      if (!grupos[nome]) grupos[nome] = { nome, cantos: [] }
+      // Evitar duplicatas
+      if (!grupos[nome].cantos.some(c => c.canto.id === canto.id)) {
+        grupos[nome].cantos.push({ canto, origem })
+      }
+    }
+  }
+
+  for (const item of dia.cantos || []) adicionar(item.canto, 'dia')
+  for (const item of dia.cantosSemana || []) adicionar(item.canto, 'semana')
+
+  return Object.values(grupos).sort((a, b) => {
+    const ia = ORDEM_MOMENTOS.indexOf(a.nome), ib = ORDEM_MOMENTOS.indexOf(b.nome)
+    if (ia === -1 && ib === -1) return a.nome.localeCompare(b.nome)
+    if (ia === -1) return 1; if (ib === -1) return -1
+    return ia - ib
+  })
 }
+
+// Outros cantos agrupados por momento
+const outrosPorMomento = computed(() => {
+  const grupos: Record<string, { nome: string; cantos: any[] }> = {}
+  for (const canto of dados.value?.cantosGenericos || []) {
+    const momentos: string[] = parseArray(canto.momentos)
+    const lista = momentos.length ? momentos : ['_outros']
+    for (const m of lista) {
+      const nome = m === '_outros' ? 'Outros' : m
+      if (!grupos[nome]) grupos[nome] = { nome, cantos: [] }
+      if (!grupos[nome].cantos.some((c: any) => c.id === canto.id)) grupos[nome].cantos.push(canto)
+    }
+  }
+  return Object.values(grupos).sort((a, b) => {
+    const ia = ORDEM_MOMENTOS.indexOf(a.nome), ib = ORDEM_MOMENTOS.indexOf(b.nome)
+    if (ia === -1 && ib === -1) return a.nome.localeCompare(b.nome)
+    if (ia === -1) return 1; if (ib === -1) return -1
+    return ia - ib
+  })
+})
+
+function toggleAccordion(nome: string) {
+  if (accordionAbertos.value.has(nome)) accordionAbertos.value.delete(nome)
+  else accordionAbertos.value.add(nome)
+  accordionAbertos.value = new Set(accordionAbertos.value)
+}
+
+function cancelarSelecao() { modoSelecao.value = false; selecionados.value = [] }
+function irParaImpressao() { navigateTo(`/imprimir?cantos=${selecionados.value.join(',')}`) }
 
 useHead({ title: `${dataFormatada.value} — Cantos Litúrgicos` })
 </script>
 
 <style scoped>
 .dia-page { max-width: 680px; margin: 0 auto; padding: 1.5rem 1rem; }
-.dia-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.5rem; }
-.back-btn { font-size: 0.875rem; color: var(--text-muted); padding: 0.4rem 0.75rem; border: 1px solid var(--border-color); border-radius: var(--radius-sm); }
+
+.dia-header { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1.5rem; flex-wrap: wrap; }
+.back-btn { font-size: 0.875rem; color: var(--text-muted); padding: 0.4rem 0.75rem; border: 1px solid var(--border-color); border-radius: var(--radius-sm); white-space: nowrap; }
 .back-btn:hover { background: var(--bg-hover); }
-.data-display { font-size: 0.8rem; color: var(--text-muted); text-transform: capitalize; }
+.data-display { font-size: 0.8rem; color: var(--text-muted); text-transform: capitalize; flex: 1; }
+.selecao-bar { display: flex; gap: 0.5rem; margin-left: auto; }
 
-.selecao-bar { display: flex; gap: 0.5rem; margin-bottom: 1.25rem; }
+.dia-section { background: var(--bg-primary); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.25rem; margin-bottom: 1.25rem; }
 
-.dia-section { background: var(--bg-primary); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.5rem; margin-bottom: 1.25rem; }
+/* Imagem + título lado a lado */
+.dia-topo { display: flex; gap: 1rem; align-items: flex-start; margin-bottom: 1.25rem; }
+.dia-imagem { width: 150px; height: 150px; object-fit: cover; border-radius: var(--radius-md); flex-shrink: 0; }
+.dia-titulo-wrap { flex: 1; display: flex; flex-direction: column; gap: 0.4rem; align-self: stretch; background: var(--bg-secondary); border-radius: var(--radius-md); padding: 0.75rem; }
 
-.dia-imagem-wrap { margin-bottom: 1rem; }
-.dia-imagem { width: 200px; height: 200px; object-fit: cover; border-radius: var(--radius-md); display: block; }
-
-.dia-titulo-wrap { display: flex; flex-direction: column; gap: 0.4rem; margin-bottom: 1.25rem; }
-.dia-titulo { font-family: var(--font-display); font-size: 1.4rem; margin: 0; }
-
-.momento-grupo { margin-bottom: 1.25rem; }
-.momento-grupo:last-child { margin-bottom: 0; }
-.momento-titulo { font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-muted); margin: 0 0 0.6rem; padding-bottom: 0.4rem; border-bottom: 1px solid var(--border-color); }
-
-.cantos-lista { display: flex; flex-direction: column; gap: 0.4rem; }
-
-.canto-item {
-  display: flex;
-  align-items: center;
-  border: 1px solid var(--border-color);
-  border-radius: var(--radius-sm);
-  overflow: hidden;
-  background: var(--bg-secondary);
-  transition: all 0.12s;
+@media (max-width: 480px) {
+  .dia-topo { flex-direction: column; align-items: center; }
+  .dia-imagem { width: 150px; height: 150px; }
+  .dia-titulo-wrap { width: 100%; }
 }
+.dia-titulo { font-family: var(--font-display); font-size: 1.3rem; margin: 0; }
+
+/* Cantos próprios */
+.cantos-secao-titulo { font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--color-primary); margin: 0 0 0.875rem; }
+.momento-grupo { margin-bottom: 1rem; }
+.momento-grupo:last-child { margin-bottom: 0; }
+.momento-titulo { font-size: 0.7rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-muted); margin: 0 0 0.4rem; padding-bottom: 0.3rem; border-bottom: 1px solid var(--border-color); }
+
+/* Itens de canto — flat */
+.cantos-lista { display: flex; flex-direction: column; gap: 0.25rem; }
+.canto-item { display: flex; align-items: center; border: 1px solid var(--border-color); border-radius: var(--radius-sm); overflow: hidden; background: var(--bg-secondary); transition: all 0.12s; }
 .canto-item.selecionado { border-color: var(--color-primary); background: var(--color-primary-soft); }
 .canto-item:hover { box-shadow: var(--shadow-sm); }
-
-.canto-checkbox { padding: 0.75rem 0.5rem 0.75rem 0.875rem; display: flex; align-items: center; cursor: pointer; }
-
-.canto-link {
-  flex: 1;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 0.75rem 0.875rem;
-  text-decoration: none;
-  color: var(--text-primary);
-  gap: 0.5rem;
-}
+.canto-checkbox { padding: 0.5rem 0.4rem 0.5rem 0.75rem; display: flex; align-items: center; cursor: pointer; }
+.canto-link { flex: 1; display: flex; align-items: center; justify-content: space-between; padding: 0.5rem 0.75rem; text-decoration: none; color: var(--text-primary); gap: 0.5rem; }
 .canto-link:hover { text-decoration: none; }
+.canto-info { display: flex; flex-direction: column; gap: 0.1rem; }
+.canto-nome { font-size: 0.875rem; font-weight: 600; }
+.canto-meta { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.canto-artistas { font-size: 0.7rem; color: var(--text-muted); }
+.canto-biblica { font-size: 0.7rem; color: var(--text-muted); }
+.canto-origem { font-size: 0.65rem; color: var(--color-primary); background: var(--color-primary-soft); padding: 0.1rem 0.35rem; border-radius: 999px; font-weight: 500; }
+.canto-seta { font-size: 1rem; color: var(--text-muted); flex-shrink: 0; }
 
-.canto-info { display: flex; flex-direction: column; gap: 0.15rem; }
-.canto-nome { font-size: 0.9rem; font-weight: 600; }
-.canto-meta { display: flex; gap: 0.75rem; flex-wrap: wrap; }
-.canto-artistas { font-size: 0.75rem; color: var(--text-muted); }
-.canto-biblica { font-size: 0.75rem; color: var(--text-muted); }
-.canto-seta { font-size: 1.1rem; color: var(--text-muted); flex-shrink: 0; }
+/* Outros cantos - accordion */
+.outros-cantos { background: var(--bg-secondary); }
+.outros-cantos .dia-titulo { font-size: 1rem; color: var(--text-secondary); margin-bottom: 0.875rem; }
+.accordion { border: 1px solid var(--border-color); border-radius: var(--radius-sm); margin-bottom: 0.4rem; overflow: hidden; background: var(--bg-primary); }
+.accordion-header { width: 100%; display: flex; align-items: center; gap: 0.5rem; padding: 0.6rem 0.875rem; background: none; border: none; cursor: pointer; font-size: 0.8rem; font-weight: 600; color: var(--text-secondary); text-align: left; }
+.accordion-header:hover { background: var(--bg-hover); }
+.accordion-count { font-size: 0.7rem; background: var(--bg-hover); padding: 0.1rem 0.4rem; border-radius: 999px; color: var(--text-muted); }
+.accordion-icon { margin-left: auto; font-size: 0.6rem; color: var(--text-muted); }
+.accordion-body { padding: 0.4rem 0.5rem 0.5rem; display: flex; flex-direction: column; gap: 0.25rem; border-top: 1px solid var(--border-color); }
 
 .sem-cantos { color: var(--text-muted); font-size: 0.875rem; font-style: italic; }
-.genericos .dia-titulo { color: var(--text-secondary); }
 .loading-state { text-align: center; padding: 3rem; color: var(--text-muted); }
 </style>

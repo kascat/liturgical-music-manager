@@ -25,6 +25,37 @@
       </div>
     </div>
 
+    <!-- Buscar e adicionar cantos (não imprime) -->
+    <div class="opcoes-card no-print">
+      <h3>Adicionar cantos:</h3>
+      <div class="busca-canto">
+        <input
+          v-model="buscaCanto"
+          type="text"
+          class="form-input"
+          placeholder="Buscar por nome..."
+          @input="onBuscaCanto"
+        />
+        <div v-if="resultadosBusca.length" class="busca-resultados">
+          <button
+            v-for="c in resultadosBusca"
+            :key="c.id"
+            type="button"
+            class="busca-item"
+            :disabled="cantosOrdenados.some(x => x.id === c.id)"
+            @click="adicionarCanto(c)"
+          >
+            <div>
+              <div class="busca-nome">{{ c.nome }}</div>
+              <div v-if="artistasStr(c)" class="busca-artistas">{{ artistasStr(c) }}</div>
+            </div>
+            <span v-if="cantosOrdenados.some(x => x.id === c.id)" class="ja-adicionado">já adicionado</span>
+            <span v-else class="busca-add">+</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
     <!-- Lista de cantos para ordenar (não imprime) -->
     <div class="ordenar-card no-print">
       <h3>Ordenar cantos:</h3>
@@ -98,6 +129,9 @@ const route = useRoute()
 const ids = (route.query.cantos as string || '').split(',').map(Number).filter(Boolean)
 
 const opcoes = reactive({ momento: true, artista: true, fonteBiblica: true, links: false })
+const buscaCanto = ref('')
+const resultadosBusca = ref<any[]>([])
+let buscaTimeout: ReturnType<typeof setTimeout>
 const cantosOrdenados = ref<any[]>([])
 const cifrasEditadas = ref<Record<number, string>>({})
 
@@ -116,6 +150,28 @@ function tipoIcon(tipo: string) {
 
 function renderizarCifra(cifra: string) {
   return renderCifra(cifra)
+}
+
+function artistasStr(canto: any): string {
+  try { return JSON.parse(canto.artistas).join(', ') } catch { return '' }
+}
+
+function onBuscaCanto() {
+  clearTimeout(buscaTimeout)
+  if (!buscaCanto.value.trim()) { resultadosBusca.value = []; return }
+  buscaTimeout = setTimeout(async () => {
+    const res = await $fetch<any>('/api/cantos', { query: { busca: buscaCanto.value, porPagina: 10 } })
+    resultadosBusca.value = res.cantos || []
+  }, 300)
+}
+
+async function adicionarCanto(canto: any) {
+  if (cantosOrdenados.value.some(c => c.id === canto.id)) return
+  // Buscar canto completo se necessário
+  const completo = await $fetch<any>(`/api/cantos/${canto.id}`)
+  cantosOrdenados.value.push(completo)
+  buscaCanto.value = ''
+  resultadosBusca.value = []
 }
 
 function moverCima(i: number) {
@@ -222,6 +278,17 @@ useHead({ title: 'Imprimir cantos' })
 .toolbar-hint { font-size: 0.72rem; color: var(--text-muted); }
 
 .sem-cifra-imp { color: var(--text-muted); font-style: italic; font-size: 0.875rem; padding: 0.5rem 0; }
+
+.busca-canto { position: relative; }
+.busca-resultados { position: absolute; top: 100%; left: 0; right: 0; background: var(--bg-primary); border: 1px solid var(--border-color); border-radius: var(--radius-sm); box-shadow: var(--shadow-md); z-index: 100; max-height: 240px; overflow-y: auto; }
+.busca-item { display: flex; align-items: center; justify-content: space-between; width: 100%; text-align: left; padding: 0.6rem 0.875rem; background: none; border: none; border-bottom: 1px solid var(--border-color); cursor: pointer; }
+.busca-item:last-child { border-bottom: none; }
+.busca-item:not(:disabled):hover { background: var(--bg-hover); }
+.busca-item:disabled { opacity: 0.5; cursor: not-allowed; }
+.busca-nome { font-size: 0.875rem; font-weight: 500; }
+.busca-artistas { font-size: 0.75rem; color: var(--text-muted); }
+.busca-add { font-size: 1.1rem; color: var(--color-primary); font-weight: 600; }
+.ja-adicionado { font-size: 0.7rem; color: var(--text-muted); }
 
 /* PRINT */
 @media print {

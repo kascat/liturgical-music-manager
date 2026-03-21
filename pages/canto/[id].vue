@@ -2,6 +2,7 @@
   <div class="canto-page">
     <header class="canto-header">
       <button class="back-btn" @click="$router.back()">‹ Voltar</button>
+      <NuxtLink v-if="canto" :to="`/imprimir?cantos=${canto.id}`" class="btn btn-secondary btn-sm">🖨️ Imprimir</NuxtLink>
     </header>
 
     <div v-if="pending" class="loading-state">Carregando...</div>
@@ -87,7 +88,7 @@ const videoEmbed = computed(() => {
 
 const outrosLinks = computed(() => {
   if (!canto.value?.links) return []
-  return canto.value.links.filter((l: any) => !(l.tipo === 'Video' && l.exibirVisualizacao))
+  return canto.value.links
 })
 
 function tempoLabel(t: string) {
@@ -105,7 +106,7 @@ useHead({ title: canto.value ? `${canto.value.nome} — Cantos Litúrgicos` : 'C
 
 <style scoped>
 .canto-page { max-width: 680px; margin: 0 auto; padding: 1.5rem 1rem; }
-.canto-header { margin-bottom: 1.25rem; }
+.canto-header { margin-bottom: 1.25rem; display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; }
 .back-btn { font-size: 0.875rem; color: var(--text-muted); padding: 0.4rem 0.75rem; border: 1px solid var(--border-color); border-radius: var(--radius-sm); background: none; cursor: pointer; }
 .back-btn:hover { background: var(--bg-hover); }
 

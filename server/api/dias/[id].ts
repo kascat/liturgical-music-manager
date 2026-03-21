@@ -17,6 +17,10 @@ export default defineEventHandler(async (event) => {
   if (method === 'PUT') {
     await requireAuth(event)
     const body = await readBody(event)
+
+    // Buscar ordemDestaque atual para não sobrescrever
+    const diaAtual = await prisma.diasLiturgicos.findUnique({ where: { id }, select: { ordemDestaque: true } })
+
     return prisma.diasLiturgicos.update({
       where: { id },
       data: {
@@ -25,7 +29,7 @@ export default defineEventHandler(async (event) => {
         diaSemana: body.diaSemana ?? null,
         tempo: body.tempo || null,
         dataFixa: body.dataFixa || null,
-        ordemDestaque: body.ordemDestaque ?? 0,
+        ordemDestaque: diaAtual?.ordemDestaque ?? 0, // preserva valor atual
         imagemUrl: body.imagemUrl || null,
       },
       include: { semana: true },

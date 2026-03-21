@@ -10,11 +10,28 @@ export default defineEventHandler(async (event) => {
     if (query.rascunho !== undefined) where.rascunho = query.rascunho === 'true'
     if (query.busca) where.nome = { contains: query.busca as string }
 
-    return prisma.canto.findMany({
-      where,
-      include: { links: true, dias: { include: { dia: { include: { semana: true } } } }, semanas: { include: { semana: true } } },
-      orderBy: { nome: 'asc' },
-    })
+    const pagina = Number(query.pagina) || 1
+    const porPagina = Number(query.porPagina) || 20
+    const skip = (pagina - 1) * porPagina
+
+    const [cantos, total] = await Promise.all([
+      prisma.canto.findMany({
+        where,
+        include: { links: true, dias: { include: { dia: { include: { semana: true } } } }, semanas: { include: { semana: true } } },
+        orderBy: { id: 'desc' },
+        skip,
+        take: porPagina,
+      }),
+      prisma.canto.count({ where }),
+    ])
+
+    return {
+      cantos,
+      total,
+      pagina,
+      porPagina,
+      totalPaginas: Math.ceil(total / porPagina),
+    }
   }
 
   if (method === 'POST') {
@@ -50,6 +67,9 @@ export default defineEventHandler(async (event) => {
       })
     }
 
-    return prisma.canto.findUnique({ where: { id: canto.id }, include: { links: true, dias: { include: { dia: true } }, semanas: { include: { semana: true } } } })
+    return prisma.canto.findUnique({
+      where: { id: canto.id },
+      include: { links: true, dias: { include: { dia: true } }, semanas: { include: { semana: true } } },
+    })
   }
 })
