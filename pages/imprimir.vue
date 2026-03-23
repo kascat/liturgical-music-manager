@@ -5,6 +5,7 @@
       <NuxtLink to="/" class="topbar-logo">🎵 Cantos Litúrgicos</NuxtLink>
       <div class="topbar-actions">
         <button class="back-btn" @click="$router.back()">‹ Voltar</button>
+        <button class="btn btn-secondary" @click="compartilharLista">🔗 Compartilhar lista</button>
         <button class="btn btn-primary" @click="imprimir">🖨️ Imprimir</button>
       </div>
     </header>
@@ -12,17 +13,6 @@
     <!-- Título (não imprime) -->
     <div class="imprimir-titulo no-print">
       <h1>Preparar impressão</h1>
-    </div>
-
-    <!-- Opções de impressão (não imprime) -->
-    <div class="opcoes-card no-print">
-      <h3>Incluir nos cantos:</h3>
-      <div class="opcoes-grid">
-        <label class="opcao-label"><input v-model="opcoes.momento" type="checkbox" /> Momento da missa</label>
-        <label class="opcao-label"><input v-model="opcoes.artista" type="checkbox" /> Artista</label>
-        <label class="opcao-label"><input v-model="opcoes.fonteBiblica" type="checkbox" /> Fonte bíblica</label>
-        <label class="opcao-label"><input v-model="opcoes.links" type="checkbox" /> Links</label>
-      </div>
     </div>
 
     <!-- Buscar e adicionar cantos (não imprime) -->
@@ -66,11 +56,22 @@
           <div class="ordenar-btns">
             <button :disabled="i === 0" @click="moverCima(i)">▲</button>
             <button :disabled="i === cantosOrdenados.length - 1" @click="moverBaixo(i)">▼</button>
+            <button class="remover-btn" @click="removerCanto(i)" title="Remover este canto">✕</button>
           </div>
         </div>
       </div>
     </div>
 
+    <!-- Opções de impressão (não imprime) -->
+    <div class="opcoes-card no-print">
+      <h3>Incluir na impressão:</h3>
+      <div class="opcoes-grid">
+        <label class="opcao-label"><input v-model="opcoes.momento" type="checkbox" /> Momento da missa</label>
+        <label class="opcao-label"><input v-model="opcoes.artista" type="checkbox" /> Artista</label>
+        <label class="opcao-label"><input v-model="opcoes.fonteBiblica" type="checkbox" /> Fonte bíblica</label>
+        <label class="opcao-label"><input v-model="opcoes.links" type="checkbox" /> Links</label>
+      </div>
+    </div>
 
     <!-- Conteúdo para impressão -->
     <div class="conteudo-impressao">
@@ -79,28 +80,30 @@
         <div class="canto-imp-header">
           <div class="canto-imp-top">
             <h2 class="canto-imp-titulo">{{ canto.nome }}</h2>
-            <div class="transpose-controls no-print">
-              <button class="tp-btn" @click="decId(canto.id)" title="Descer 1 semitom">−</button>
-              <span class="tp-value" :class="{ neutro: getTranspose(canto.id) === 0 }">{{ getTranspose(canto.id) > 0 ? `+${getTranspose(canto.id)}` : getTranspose(canto.id) }}</span>
-              <button class="tp-btn" @click="incId(canto.id)" title="Subir 1 semitom">+</button>
-              <button class="tp-reset" v-if="getTranspose(canto.id) !== 0" @click="resetId(canto.id)" title="Voltar ao tom original">↺</button>
-              <div class="acc-toggle" role="group" aria-label="Preferência de acidente">
-                <button
-                  class="acc-btn"
-                  :class="{ active: !getPreferFlats(canto.id) && getTranspose(canto.id) !== 0 }"
-                  :disabled="getTranspose(canto.id) === 0"
-                  aria-disabled="getTranspose(canto.id) === 0"
-                  @click="setPreferFlats(canto.id, false)"
-                  title="Exibir sustenidos (#)"
-                >#</button>
-                <button
-                  class="acc-btn"
-                  :class="{ active: getPreferFlats(canto.id) && getTranspose(canto.id) !== 0 }"
-                  :disabled="getTranspose(canto.id) === 0"
-                  aria-disabled="getTranspose(canto.id) === 0"
-                  @click="setPreferFlats(canto.id, true)"
-                  title="Exibir bemóis (b)"
-                >b</button>
+            <div class="canto-imp-actions no-print">
+              <NuxtLink :to="`/canto/${canto.id}`" target="_blank" rel="noopener" class="open-canto-btn">Abrir canto ↗</NuxtLink>
+              <div class="transpose-controls">
+                <button class="tp-btn" @click="decId(canto.id)" title="Descer 1 semitom">−</button>
+                <span class="tp-value" :class="{ neutro: getTranspose(canto.id) === 0 }">{{ getTranspose(canto.id) > 0 ? `+${getTranspose(canto.id)}` : getTranspose(canto.id) }}</span>
+                <button class="tp-btn" @click="incId(canto.id)" title="Subir 1 semitom">+</button>
+                <div class="acc-toggle" role="group" aria-label="Preferência de acidente">
+                  <button
+                    class="acc-btn"
+                    :class="{ active: !getPreferFlats(canto.id) && getTranspose(canto.id) !== 0 }"
+                    :disabled="getTranspose(canto.id) === 0"
+                    aria-disabled="getTranspose(canto.id) === 0"
+                    @click="setPreferFlats(canto.id, false)"
+                    title="Exibir sustenidos (#)"
+                  >#</button>
+                  <button
+                    class="acc-btn"
+                    :class="{ active: getPreferFlats(canto.id) && getTranspose(canto.id) !== 0 }"
+                    :disabled="getTranspose(canto.id) === 0"
+                    aria-disabled="getTranspose(canto.id) === 0"
+                    @click="setPreferFlats(canto.id, true)"
+                    title="Exibir bemóis (b)"
+                  >b</button>
+                </div>
               </div>
             </div>
           </div>
@@ -122,6 +125,17 @@
           </div>
         </div>
 
+        <!-- Toolbar negrito (não imprime) -->
+        <div class="cifra-toolbar no-print">
+          <button class="toolbar-btn" title="Negrito na seleção" @click="aplicarNegrito">
+            <strong>N</strong>
+          </button>
+          <button class="toolbar-btn" title="Restaurar cifra original" @click="resetId(canto.id)">
+            ↺ Restaurar cifra e tom
+          </button>
+          <span class="toolbar-hint">Selecione texto e clique N para negrito · Delete/Backspace para apagar</span>
+        </div>
+
         <!-- Editor de cifra -->
         <div
           v-if="canto.cifra"
@@ -131,17 +145,6 @@
           v-html="cifrasEditadas[canto.id] || renderizarCifraDo(canto)"
         />
         <div v-else class="sem-cifra-imp">Cifra não cadastrada.</div>
-
-        <!-- Toolbar negrito (não imprime) -->
-        <div class="cifra-toolbar no-print">
-          <button class="toolbar-btn" title="Negrito na seleção" @click="aplicarNegrito">
-            <strong>N</strong>
-          </button>
-          <button class="toolbar-btn" title="Restaurar cifra original" @click="restaurarCifra(canto)">
-            ↺
-          </button>
-          <span class="toolbar-hint">Selecione texto e clique N para negrito · Delete/Backspace para apagar</span>
-        </div>
       </div>
     </div>
   </div>
@@ -152,7 +155,10 @@ import { renderCifra, renderCifraTransposta } from '~/composables/useCifra'
 
 definePageMeta({ layout: false })
 
+useHead({ title: 'Imprimir cantos' })
+
 const route = useRoute()
+const router = useRouter()
 const ids = (route.query.cantos as string || '').split(',').map(Number).filter(Boolean)
 
 const opcoes = reactive({ momento: true, artista: true, fonteBiblica: true, links: false })
@@ -189,6 +195,8 @@ function setPreferFlats(id: number, val: boolean) {
 onMounted(async () => {
   const resultados = await Promise.all(ids.map((id) => $fetch<any>(`/api/cantos/${id}`)))
   cantosOrdenados.value = resultados.filter(Boolean)
+  // Sincroniza a query string com a ordem inicial carregada (normaliza ids válidos)
+  syncQueryString()
 })
 
 function artistas(canto: any): string[] { try { return JSON.parse(canto.artistas) } catch { return [] } }
@@ -225,17 +233,35 @@ async function adicionarCanto(canto: any) {
   cantosOrdenados.value.push(completo)
   buscaCanto.value = ''
   resultadosBusca.value = []
+  syncQueryString()
 }
 
 function moverCima(i: number) {
   const arr = [...cantosOrdenados.value]
   ;[arr[i - 1], arr[i]] = [arr[i], arr[i - 1]]
   cantosOrdenados.value = arr
+  syncQueryString()
 }
 function moverBaixo(i: number) {
   const arr = [...cantosOrdenados.value]
   ;[arr[i], arr[i + 1]] = [arr[i + 1], arr[i]]
   cantosOrdenados.value = arr
+  syncQueryString()
+}
+
+// Remover um canto da lista (por índice)
+function removerCanto(i: number) {
+  const removed = cantosOrdenados.value[i]
+  if (!removed) return
+  const arr = [...cantosOrdenados.value]
+  arr.splice(i, 1)
+  cantosOrdenados.value = arr
+  // Limpa estados associados opcionais
+  const id = removed.id
+  const nextT = { ...transposeById.value }; delete nextT[id]; transposeById.value = nextT
+  const nextP = { ...preferFlatsById.value }; delete nextP[id]; preferFlatsById.value = nextP
+  const nextC = { ...cifrasEditadas.value }; delete nextC[id]; cifrasEditadas.value = nextC
+  syncQueryString()
 }
 
 function atualizarSelecao() { /* mantém seleção ativa */ }
@@ -244,18 +270,43 @@ function aplicarNegrito() {
   document.execCommand('bold', false)
 }
 
-function restaurarCifra(canto: any) {
-  // Busca o contenteditable do canto e restaura
-  const editors = document.querySelectorAll('.cifra-editor')
-  const idx = cantosOrdenados.value.findIndex((c) => c.id === canto.id)
-  if (editors[idx]) {
-    editors[idx].innerHTML = renderizarCifraDo(canto)
+function imprimir() { window.print() }
+
+// Compartilhar/copiar URL atual
+async function compartilharLista() {
+  const url = window.location.href
+  // Tenta Web Share API em dispositivos que suportam
+  // Evita falha em contextos inseguros (require https em mobile)
+  try {
+    // @ts-ignore
+    if (navigator.share) {
+      // @ts-ignore
+      await navigator.share({ title: 'Lista de cantos para impressão', url })
+      return
+    }
+  } catch (e) {
+    // Se o usuário cancelar o share, não fazer nada
+  }
+
+  // Fallback: copiar para a área de transferência
+  try {
+    await navigator.clipboard.writeText(url)
+    alert('Link copiado!')
+    return
+  } catch (_) {
+    // Fallback final: prompt manual
+    window.prompt('Copie o link abaixo:', url)
   }
 }
 
-function imprimir() { window.print() }
-
-useHead({ title: 'Imprimir cantos' })
+// Atualiza a query string "cantos" para refletir a ordem atual
+function syncQueryString() {
+  const ids = cantosOrdenados.value.map((c) => c.id).filter(Boolean)
+  const newQuery: Record<string, any> = { ...route.query }
+  if (ids.length) newQuery.cantos = ids.join(',')
+  else delete newQuery.cantos
+  router.replace({ query: newQuery })
+}
 </script>
 
 <style scoped>
@@ -282,8 +333,6 @@ useHead({ title: 'Imprimir cantos' })
 .tp-btn:hover { background: var(--bg-hover); }
 .tp-value { min-width: 2ch; text-align: center; font-weight: 600; font-size: 0.9rem; color: var(--text-secondary); }
 .tp-value.neutro { color: var(--text-muted); font-weight: 500; }
-.tp-reset { border: none; background: none; color: var(--text-muted); cursor: pointer; font-size: 0.95rem; }
-.tp-reset:hover { color: var(--text-secondary); }
 .acc-toggle { display: inline-flex; gap: 0.25rem; margin-left: 0.25rem; }
 .acc-btn { width: 1.75rem; height: 1.75rem; border-radius: 6px; border: 1px solid var(--border-color); background: var(--bg-primary); cursor: pointer; line-height: 1; font-size: 0.9rem; color: var(--text-secondary); }
 .acc-btn:hover { background: var(--bg-hover); }
@@ -315,6 +364,7 @@ useHead({ title: 'Imprimir cantos' })
 .ordenar-btns button { background: var(--bg-hover); border: 1px solid var(--border-color); border-radius: 4px; width: 1.75rem; height: 1.75rem; cursor: pointer; font-size: 0.75rem; display: flex; align-items: center; justify-content: center; }
 .ordenar-btns button:disabled { opacity: 0.3; cursor: not-allowed; }
 .ordenar-btns button:not(:disabled):hover { background: var(--border-color); }
+.ordenar-btns .remover-btn { color: #b91c1c; }
 
 /* Conteúdo de impressão */
 .canto-impressao { margin-bottom: 2.5rem; padding-bottom: 2rem; border-bottom: 2px solid var(--border-color); }
@@ -323,6 +373,9 @@ useHead({ title: 'Imprimir cantos' })
 .canto-imp-header { margin-bottom: 0.5rem; }
 .canto-imp-top { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; }
 .canto-imp-titulo { font-family: var(--font-display); font-size: 1.4rem; margin: 0 0 0.1rem; }
+.canto-imp-actions { display: flex; align-items: center; gap: 0.5rem; }
+.open-canto-btn { border: 1px solid var(--border-color); background: var(--bg-primary); color: var(--text-secondary); text-decoration: none; padding: 0.20rem 0.6rem; border-radius: 6px; font-size: 0.82rem; }
+.open-canto-btn:hover { background: var(--bg-hover); text-decoration: none; }
 .canto-imp-meta { display: flex; gap: 1rem; flex-wrap: wrap; font-size: 0.8rem; color: var(--text-secondary); margin-bottom: 0.2rem; }
 .canto-imp-links { display: flex; gap: 0.75rem; flex-wrap: wrap; font-size: 0.78rem; margin-top: 0.1rem; }
 .canto-imp-link { color: var(--color-primary); text-decoration: none; }
@@ -342,8 +395,8 @@ useHead({ title: 'Imprimir cantos' })
 }
 .cifra-editor:focus { border-color: var(--color-primary); }
 
-.cifra-toolbar { display: flex; align-items: center; gap: 0.5rem; margin-top: 0.5rem; }
-.toolbar-btn { background: var(--bg-primary); border: 1px solid var(--border-color); border-radius: 4px; width: 1.875rem; height: 1.875rem; cursor: pointer; font-size: 0.875rem; display: flex; align-items: center; justify-content: center; }
+.cifra-toolbar { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem; }
+.toolbar-btn { background: var(--bg-primary); color: var(--text-secondary); border: 1px solid var(--border-color); border-radius: 4px; padding: 0.20rem 0.6rem; cursor: pointer; font-size: 0.875rem; display: flex; align-items: center; justify-content: center; }
 .toolbar-btn:hover { background: var(--bg-hover); }
 .toolbar-hint { font-size: 0.72rem; color: var(--text-muted); }
 
@@ -367,5 +420,12 @@ useHead({ title: 'Imprimir cantos' })
   .imprimir-page { max-width: 100%; padding: 0; }
   .cifra-editor { border: none; background: white; padding: 0; white-space: pre-wrap; }
   .canto-impressao { margin-bottom: 0.5rem; padding-bottom: 0; page-break-inside: avoid; border-bottom: 1px solid #ccc; }
+}
+
+/* Responsivo: no mobile, título em uma linha e ações abaixo */
+@media (max-width: 560px) {
+  .canto-imp-top { flex-direction: column; align-items: stretch; gap: 0.4rem; }
+  .canto-imp-titulo { margin-bottom: 0; }
+  .canto-imp-actions { justify-content: space-between; }
 }
 </style>
