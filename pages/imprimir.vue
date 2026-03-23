@@ -116,8 +116,8 @@
             </span>
           </div>
           <div v-if="opcoes.links && canto.links?.length" class="canto-imp-links">
-            <a v-for="link in canto.links" :key="link.id" :href="link.url" class="canto-imp-link">
-              {{ tipoIcon(link.tipo) }} {{ link.descricao || link.tipo }}
+            <a v-for="link in canto.links" :key="link.id" :href="link.url" target="_blank" class="canto-imp-link">
+              {{ tipoIcon(link.tipo) }} {{ link.descricao || link.tipo }}: {{ link.url }}
             </a>
           </div>
         </div>
