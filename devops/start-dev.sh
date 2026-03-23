@@ -5,14 +5,21 @@ echo "🛠  Iniciando ambiente de desenvolvimento..."
 
 mkdir -p ./data
 
+echo "🐳 Subindo containers..."
 docker compose -f docker-compose.dev.yml up -d
 
 echo "⏳ Aguardando container iniciar..."
-sleep 3
+sleep 5
 
 echo "🔑 Ajustando permissões do banco..."
-sudo chown -R $USER:$USER ./data
-chmod -R 755 ./data
+sudo chown -R $USER:$USER ./data || true
+chmod -R 755 ./data || true
+
+echo "⚙️  Atualizando banco (Prisma)..."
+docker compose -f docker-compose.dev.yml exec app npx prisma migrate dev --name auto || true
+
+echo "⚙️  Gerando Prisma Client..."
+docker compose -f docker-compose.dev.yml exec app npx prisma generate
 
 echo ""
 echo "✅ Ambiente de desenvolvimento pronto!"

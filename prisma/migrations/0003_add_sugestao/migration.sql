@@ -1,0 +1,1 @@
+ALTER TABLE "Canto" ADD COLUMN "sugestao" BOOLEAN NOT NULL DEFAULT false;

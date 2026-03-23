@@ -12,6 +12,10 @@
           <input v-model="soRascunhos" type="checkbox" @change="pagina = 1; carregar()" />
           <span>Somente pendentes</span>
         </label>
+        <label class="checkbox-label">
+          <input v-model="soSugestoes" type="checkbox" @change="pagina = 1; carregar()" />
+          <span>Somente sugestões</span>
+        </label>
         <span class="total-label">{{ total }} cantos</span>
       </div>
     </div>
@@ -26,36 +30,37 @@
     <div v-else class="cantos-tabela card">
       <table>
         <thead>
-        <tr>
-          <th>Nome</th>
-          <th>Momentos</th>
-          <th>Status</th>
-          <th>Ações</th>
-        </tr>
+          <tr>
+            <th>Nome</th>
+            <th>Momentos</th>
+            <th>Status</th>
+            <th>Ações</th>
+          </tr>
         </thead>
         <tbody>
-        <tr v-for="canto in cantos" :key="canto.id" :class="{ rascunho: canto.rascunho }">
-          <td class="td-nome">
-            <NuxtLink :to="`/admin/cantos/${canto.id}`">{{ canto.nome }}</NuxtLink>
-            <div v-if="parseArray(canto.artistas).length" class="td-artistas">
-              {{ parseArray(canto.artistas).join(', ') }}
-            </div>
-          </td>
-          <td class="td-meta">
-            <span v-for="m in parseArray(canto.momentos)" :key="m" class="tag tag-momento">{{ m }}</span>
-            <span v-if="!parseArray(canto.momentos).length">—</span>
-          </td>
-          <td>
-            <span v-if="canto.rascunho" class="badge-pendente">Pendente</span>
-            <span v-else class="badge-ok">OK</span>
-          </td>
-          <td>
-            <div class="td-acoes">
-              <NuxtLink :to="`/admin/cantos/${canto.id}`" class="btn-icon" title="Editar">✏️</NuxtLink>
-              <button class="btn-icon btn-icon-danger" title="Excluir" @click="confirmarExcluir(canto)">🗑️</button>
-            </div>
-          </td>
-        </tr>
+          <tr v-for="canto in cantos" :key="canto.id" :class="{ rascunho: canto.rascunho }">
+            <td class="td-nome">
+              <NuxtLink :to="`/admin/cantos/${canto.id}`">{{ canto.nome }}</NuxtLink>
+              <div v-if="parseArray(canto.artistas).length" class="td-artistas">
+                {{ parseArray(canto.artistas).join(', ') }}
+              </div>
+            </td>
+            <td class="td-meta">
+              <span v-for="m in parseArray(canto.momentos)" :key="m" class="tag tag-momento">{{ m }}</span>
+              <span v-if="!parseArray(canto.momentos).length">—</span>
+            </td>
+            <td>
+              <span v-if="canto.sugestao" class="badge-sugestao">Sugestão</span>
+              <span v-else-if="canto.rascunho" class="badge-pendente">Pendente</span>
+              <span v-else class="badge-ok">OK</span>
+            </td>
+            <td>
+              <div class="td-acoes">
+                <NuxtLink :to="`/admin/cantos/${canto.id}`" class="btn-icon" title="Editar">✏️</NuxtLink>
+                <button class="btn-icon btn-icon-danger" title="Excluir" @click="confirmarExcluir(canto)">🗑️</button>
+              </div>
+            </td>
+          </tr>
         </tbody>
       </table>
 
@@ -87,6 +92,7 @@ definePageMeta({ layout: 'admin' })
 const route = useRoute()
 const busca = ref('')
 const soRascunhos = ref(route.query.rascunho === 'true')
+const soSugestoes = ref(false)
 const loading = ref(true)
 const pagina = ref(1)
 const porPagina = 20
@@ -103,6 +109,7 @@ async function carregar() {
     query: {
       busca: busca.value || undefined,
       rascunho: soRascunhos.value ? 'true' : undefined,
+      sugestao: soSugestoes.value ? 'true' : undefined,
       pagina: pagina.value,
       porPagina,
     },
@@ -165,6 +172,7 @@ tr:hover td { background: var(--bg-hover); }
 .tag-momento { background: var(--color-primary-soft); color: var(--color-primary); margin-right: 0.2rem; }
 .badge-pendente { padding: 0.2rem 0.5rem; background: #fff4e0; color: #b45309; border-radius: 4px; font-size: 0.7rem; font-weight: 600; }
 .badge-ok { padding: 0.2rem 0.5rem; background: #f0faf4; color: #166534; border-radius: 4px; font-size: 0.7rem; font-weight: 600; }
+.badge-sugestao { padding: 0.2rem 0.5rem; background: #eff6ff; color: #1d4ed8; border-radius: 4px; font-size: 0.7rem; font-weight: 600; }
 
 /* Paginação */
 .paginacao { display: flex; align-items: center; justify-content: center; gap: 1rem; padding: 1rem; border-top: 1px solid var(--border-color); }

@@ -74,8 +74,8 @@ onMounted(async () => {
     $fetch<{ id: number }[]>('/api/destaques'),
   ])
   stats.value = {
-    totalCantos: cantos.length,
-    rascunhos: cantos.filter((c) => c.rascunho).length,
+    totalCantos: cantos?.cantos?.length,
+    rascunhos: cantos?.cantos?.filter((c) => c.rascunho).length,
     totalDias: dias.length,
     destaques: destaques.length,
   }

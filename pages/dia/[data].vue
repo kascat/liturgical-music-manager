@@ -88,6 +88,7 @@
                   <div class="canto-meta">
                     <span v-if="parseArray(canto.artistas).length" class="canto-artistas">{{ parseArray(canto.artistas).join(', ') }}</span>
                     <span v-if="canto.fonteBiblica" class="canto-biblica">📖 {{ canto.fonteBiblica }}</span>
+                    <span v-if="canto.sugestao" class="badge-sugestao">Sugestão (Sem cifra)</span>
                   </div>
                 </div>
                 <span class="canto-seta">›</span>
@@ -229,6 +230,7 @@ useHead({ title: `${dataFormatada.value} — Cantos Litúrgicos` })
 .canto-biblica { font-size: 0.7rem; color: var(--text-muted); }
 .canto-origem { font-size: 0.65rem; color: var(--color-primary); background: var(--color-primary-soft); padding: 0.1rem 0.35rem; border-radius: 999px; font-weight: 500; }
 .canto-seta { font-size: 1rem; color: var(--text-muted); flex-shrink: 0; }
+.badge-sugestao { padding: 0.1rem 0.35rem; background: #eff6ff; color: #1d4ed8; border-radius: 999px; font-size: 0.65rem; font-weight: 500; }
 
 /* Outros cantos - accordion */
 .outros-cantos { background: var(--bg-secondary); }

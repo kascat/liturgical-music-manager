@@ -8,6 +8,7 @@ export default defineEventHandler(async (event) => {
   if (method === 'GET') {
     const where: Record<string, unknown> = {}
     if (query.rascunho !== undefined) where.rascunho = query.rascunho === 'true'
+    if (query.sugestao !== undefined) where.sugestao = query.sugestao === 'true'
     if (query.busca) where.nome = { contains: query.busca as string }
 
     const pagina = Number(query.pagina) || 1
@@ -25,13 +26,7 @@ export default defineEventHandler(async (event) => {
       prisma.canto.count({ where }),
     ])
 
-    return {
-      cantos,
-      total,
-      pagina,
-      porPagina,
-      totalPaginas: Math.ceil(total / porPagina),
-    }
+    return { cantos, total, pagina, porPagina, totalPaginas: Math.ceil(total / porPagina) }
   }
 
   if (method === 'POST') {
@@ -45,6 +40,7 @@ export default defineEventHandler(async (event) => {
         cifra: body.cifra || null,
         fonteBiblica: body.fonteBiblica || null,
         rascunho: body.rascunho ?? false,
+        sugestao: body.sugestao ?? false,
         anos: JSON.stringify(body.anos || []),
         tempos: JSON.stringify(body.tempos || []),
         momentos: JSON.stringify(body.momentos || []),
@@ -61,7 +57,7 @@ export default defineEventHandler(async (event) => {
     }
     if (body.links?.length) {
       await prisma.link.createMany({
-        data: body.links.map((l: { url: string; tipo: string; descricao?: string; exibirVisualizacao?: boolean }) => ({
+        data: body.links.map((l: any) => ({
           cantoId: canto.id, url: l.url, tipo: l.tipo, descricao: l.descricao || null, exibirVisualizacao: l.exibirVisualizacao ?? false,
         })),
       })

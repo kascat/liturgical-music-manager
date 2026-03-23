@@ -8,6 +8,10 @@
           <input v-model="form.rascunho" type="checkbox" />
           <span>Pendente</span>
         </label>
+        <label class="rascunho-toggle">
+          <input v-model="form.sugestao" type="checkbox" />
+          <span>Sugestão</span>
+        </label>
         <button class="btn btn-primary" :disabled="salvando" @click="salvar">
           {{ salvando ? 'Salvando...' : 'Salvar' }}
         </button>
@@ -61,7 +65,7 @@
       </section>
 
       <!-- CIFRA -->
-      <section class="form-section card">
+      <section v-if="!form.sugestao" class="form-section card">
         <h2 class="section-title">Cifra</h2>
         <p class="section-hint">Cole o texto em formato monoespaçado. Linhas com apenas acordes serão destacadas automaticamente na visualização.</p>
         <div class="form-group">
@@ -237,6 +241,7 @@ const form = ref({
   cifra: '',
   fonteBiblica: '',
   rascunho: false,
+  sugestao: false,
   observacoes: '',
   anos: [] as string[],
   tempos: [] as string[],
@@ -291,6 +296,7 @@ if (!isNovo) {
 
   form.value = {
     nome: canto.nome,
+    sugestao: canto.sugestao ?? false,
     artistas: artistasArr.length ? artistasArr : [''],
     cifra: canto.cifra || '',
     fonteBiblica: canto.fonteBiblica || '',

@@ -48,6 +48,7 @@ model Canto {
   cifra          String?
   fonteBiblica   String?
   rascunho       Boolean  @default(false)
+  sugestao       Boolean  @default(false)
   anos           String   @default("[]")
   tempos         String   @default("[]")
   momentos       String   @default("[]")

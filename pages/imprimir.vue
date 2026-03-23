@@ -160,7 +160,7 @@ function onBuscaCanto() {
   clearTimeout(buscaTimeout)
   if (!buscaCanto.value.trim()) { resultadosBusca.value = []; return }
   buscaTimeout = setTimeout(async () => {
-    const res = await $fetch<any>('/api/cantos', { query: { busca: buscaCanto.value, porPagina: 10 } })
+    const res = await $fetch<any>('/api/cantos', { query: { busca: buscaCanto.value, porPagina: 10, sugestao: 'false' } })
     resultadosBusca.value = res.cantos || []
   }, 300)
 }

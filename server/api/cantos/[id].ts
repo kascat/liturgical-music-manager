@@ -26,6 +26,7 @@ export default defineEventHandler(async (event) => {
         cifra: body.cifra || null,
         fonteBiblica: body.fonteBiblica || null,
         rascunho: body.rascunho ?? false,
+        sugestao: body.sugestao ?? false,
         anos: JSON.stringify(body.anos || []),
         tempos: JSON.stringify(body.tempos || []),
         momentos: JSON.stringify(body.momentos || []),
