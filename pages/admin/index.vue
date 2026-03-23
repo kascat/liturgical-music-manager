@@ -68,17 +68,10 @@ definePageMeta({ layout: 'admin' })
 const stats = ref({ totalCantos: 0, rascunhos: 0, totalDias: 0, destaques: 0 })
 
 onMounted(async () => {
-  const [cantos, dias, destaques] = await Promise.all([
-    $fetch<{ id: number; rascunho: boolean }[]>('/api/cantos'),
-    $fetch<{ id: number }[]>('/api/dias'),
-    $fetch<{ id: number }[]>('/api/destaques'),
-  ])
-  stats.value = {
-    totalCantos: cantos?.cantos?.length,
-    rascunhos: cantos?.cantos?.filter((c) => c.rascunho).length,
-    totalDias: dias.length,
-    destaques: destaques.length,
-  }
+  const s = await $fetch<{ totalCantos: number; rascunhos: number; totalDias: number; destaques: number }>(
+    '/api/admin/stats'
+  )
+  stats.value = s || { totalCantos: 0, rascunhos: 0, totalDias: 0, destaques: 0 }
 })
 
 useHead({ title: 'Dashboard — Admin' })

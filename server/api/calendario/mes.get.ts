@@ -28,7 +28,10 @@ export default defineEventHandler(async (event) => {
     const q = obterQueryDiaLiturgico(dataStr)
 
     let diasLiturgicosInfo: { id: number; nome: string; ordemDestaque: number }[] = []
-    let isDestaque = false
+    // Domingo? Usaremos o objeto de data local para evitar ambiguidades de fuso
+    const dataObj = new Date(ano, mes - 1, dia)
+    const isDomingo = dataObj.getDay() === 0
+    let isDestaque = isDomingo
 
     if (existeAno > 0) {
       const entradas = await prisma.calendario.findMany({
@@ -36,7 +39,10 @@ export default defineEventHandler(async (event) => {
         include: { diaLiturgico: { select: { id: true, nome: true, ordemDestaque: true } } },
       })
       diasLiturgicosInfo = entradas.map((e) => e.diaLiturgico)
-      isDestaque = diasLiturgicosInfo.some((d) => d.ordemDestaque > 0)
+      // Marcar como destaque se já for domingo OU se houver ordemDestaque > 0
+      if (!isDestaque) {
+        isDestaque = diasLiturgicosInfo.some((d) => d.ordemDestaque > 0)
+      }
     }
 
     resultado[dataStr] = {
