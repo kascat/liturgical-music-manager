@@ -33,6 +33,33 @@
 
       <!-- Cifra -->
       <div v-if="canto.cifra" class="cifra-section">
+        <div class="transpose-bar">
+          <span class="transpose-label">Transpor</span>
+          <div class="transpose-controls">
+            <button class="tp-btn" @click="dec" title="Descer 1 semitom">−</button>
+            <span class="tp-value" :class="{ neutro: transpose === 0 }">{{ transpose > 0 ? `+${transpose}` : transpose }}</span>
+            <button class="tp-btn" @click="inc" title="Subir 1 semitom">+</button>
+            <button class="tp-reset" v-if="transpose !== 0" @click="resetT" title="Voltar ao tom original">↺</button>
+            <div class="acc-toggle" role="group" aria-label="Preferência de acidente">
+              <button
+                class="acc-btn"
+                :class="{ active: !preferFlats && transpose !== 0 }"
+                :disabled="transpose === 0"
+                aria-disabled="transpose === 0"
+                @click="preferFlats = false"
+                title="Exibir sustenidos (#)"
+              >#</button>
+              <button
+                class="acc-btn"
+                :class="{ active: preferFlats && transpose !== 0 }"
+                :disabled="transpose === 0"
+                aria-disabled="transpose === 0"
+                @click="preferFlats = true"
+                title="Exibir bemóis (b)"
+              >b</button>
+            </div>
+          </div>
+        </div>
         <pre class="cifra" v-html="cifraRenderizada" />
       </div>
       <div v-else class="sem-cifra">Cifra não cadastrada.</div>
@@ -63,7 +90,7 @@
 </template>
 
 <script setup lang="ts">
-import { renderCifra } from '~/composables/useCifra'
+import { renderCifraTransposta } from '~/composables/useCifra'
 
 const route = useRoute()
 const id = route.params.id as string
@@ -75,7 +102,19 @@ const momentos = computed(() => { try { return JSON.parse(canto.value?.momentos 
 const anos = computed(() => { try { return JSON.parse(canto.value?.anos || '[]') } catch { return [] } })
 const tempos = computed(() => { try { return JSON.parse(canto.value?.tempos || '[]') } catch { return [] } })
 
-const cifraRenderizada = computed(() => canto.value?.cifra ? renderCifra(canto.value.cifra) : '')
+// Transposição em semitons (-6 .. +6)
+const transpose = ref(0)
+// Preferência de acidentes: false = sustenidos (#), true = bemóis (b)
+const preferFlats = ref(false)
+function inc() { if (transpose.value < 6) transpose.value += 1 }
+function dec() { if (transpose.value > -6) transpose.value -= 1 }
+function resetT() { transpose.value = 0 }
+
+const cifraRenderizada = computed(() => {
+  if (!canto.value?.cifra) return ''
+  const prefer = transpose.value !== 0 ? preferFlats.value : undefined
+  return renderCifraTransposta(canto.value.cifra, transpose.value, prefer as any)
+})
 
 const videoEmbed = computed(() => {
   if (!canto.value?.links) return null
@@ -123,6 +162,20 @@ useHead({ title: canto.value ? `${canto.value.nome} — Cantos Litúrgicos` : 'C
 .video-iframe { width: 100%; height: 100%; display: block; }
 
 .cifra-section { margin-bottom: 1rem; }
+.transpose-bar { display: flex; align-items: center; justify-content: flex-end; gap: 0.5rem; margin-bottom: 0.35rem; }
+.transpose-label { font-size: 0.78rem; color: var(--text-muted); }
+.transpose-controls { display: inline-flex; align-items: center; gap: 0.35rem; }
+.tp-btn { width: 1.75rem; height: 1.75rem; border-radius: 6px; border: 1px solid var(--border-color); background: var(--bg-primary); cursor: pointer; line-height: 1; font-size: 1rem; color: var(--text-secondary); }
+.tp-btn:hover { background: var(--bg-hover); }
+.tp-value { min-width: 2ch; text-align: center; font-weight: 600; font-size: 0.9rem; color: var(--text-secondary); }
+.tp-value.neutro { color: var(--text-muted); font-weight: 500; }
+.tp-reset { border: none; background: none; color: var(--text-muted); cursor: pointer; font-size: 0.95rem; }
+.tp-reset:hover { color: var(--text-secondary); }
+.acc-toggle { display: inline-flex; gap: 0.25rem; margin-left: 0.25rem; }
+.acc-btn { width: 1.75rem; height: 1.75rem; border-radius: 6px; border: 1px solid var(--border-color); background: var(--bg-primary); cursor: pointer; line-height: 1; font-size: 0.9rem; color: var(--text-secondary); }
+.acc-btn:hover { background: var(--bg-hover); }
+.acc-btn.active { border-color: var(--color-primary); color: var(--color-primary); background: var(--color-primary-soft); font-weight: 700; }
+.acc-btn:disabled { opacity: 0.5; cursor: not-allowed; }
 .sem-cifra { text-align: center; padding: 2rem; color: var(--text-muted); font-style: italic; }
 
 .links-section { background: var(--bg-primary); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.25rem; }
