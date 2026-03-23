@@ -71,12 +71,39 @@
       </div>
     </div>
 
+
     <!-- Conteúdo para impressão -->
     <div class="conteudo-impressao">
       <div v-for="canto in cantosOrdenados" :key="canto.id" class="canto-impressao">
         <!-- Cabeçalho do canto -->
         <div class="canto-imp-header">
-          <h2 class="canto-imp-titulo">{{ canto.nome }}</h2>
+          <div class="canto-imp-top">
+            <h2 class="canto-imp-titulo">{{ canto.nome }}</h2>
+            <div class="transpose-controls no-print">
+              <button class="tp-btn" @click="decId(canto.id)" title="Descer 1 semitom">−</button>
+              <span class="tp-value" :class="{ neutro: getTranspose(canto.id) === 0 }">{{ getTranspose(canto.id) > 0 ? `+${getTranspose(canto.id)}` : getTranspose(canto.id) }}</span>
+              <button class="tp-btn" @click="incId(canto.id)" title="Subir 1 semitom">+</button>
+              <button class="tp-reset" v-if="getTranspose(canto.id) !== 0" @click="resetId(canto.id)" title="Voltar ao tom original">↺</button>
+              <div class="acc-toggle" role="group" aria-label="Preferência de acidente">
+                <button
+                  class="acc-btn"
+                  :class="{ active: !getPreferFlats(canto.id) && getTranspose(canto.id) !== 0 }"
+                  :disabled="getTranspose(canto.id) === 0"
+                  aria-disabled="getTranspose(canto.id) === 0"
+                  @click="setPreferFlats(canto.id, false)"
+                  title="Exibir sustenidos (#)"
+                >#</button>
+                <button
+                  class="acc-btn"
+                  :class="{ active: getPreferFlats(canto.id) && getTranspose(canto.id) !== 0 }"
+                  :disabled="getTranspose(canto.id) === 0"
+                  aria-disabled="getTranspose(canto.id) === 0"
+                  @click="setPreferFlats(canto.id, true)"
+                  title="Exibir bemóis (b)"
+                >b</button>
+              </div>
+            </div>
+          </div>
           <div class="canto-imp-meta">
             <span v-if="opcoes.momento && momentos(canto).length">
               {{ momentos(canto).join(' · ') }}
@@ -101,7 +128,7 @@
           class="cifra-editor"
           contenteditable="true"
           @mouseup="atualizarSelecao"
-          v-html="cifrasEditadas[canto.id] || renderizarCifra(canto.cifra)"
+          v-html="cifrasEditadas[canto.id] || renderizarCifraDo(canto)"
         />
         <div v-else class="sem-cifra-imp">Cifra não cadastrada.</div>
 
@@ -121,7 +148,7 @@
 </template>
 
 <script setup lang="ts">
-import { renderCifra } from '~/composables/useCifra'
+import { renderCifra, renderCifraTransposta } from '~/composables/useCifra'
 
 definePageMeta({ layout: false })
 
@@ -134,6 +161,29 @@ const resultadosBusca = ref<any[]>([])
 let buscaTimeout: ReturnType<typeof setTimeout>
 const cantosOrdenados = ref<any[]>([])
 const cifrasEditadas = ref<Record<number, string>>({})
+
+// Transposição individual por canto (id)
+const transposeById = ref<Record<number, number>>({}) // -6..+6 por id
+const preferFlatsById = ref<Record<number, boolean>>({}) // false = # (padrão); true = b
+
+function getTranspose(id: number): number { return transposeById.value[id] ?? 0 }
+function setTranspose(id: number, v: number) {
+  const clamped = Math.max(-6, Math.min(6, v))
+  transposeById.value = { ...transposeById.value, [id]: clamped }
+}
+function incId(id: number) { setTranspose(id, getTranspose(id) + 1) }
+function decId(id: number) { setTranspose(id, getTranspose(id) - 1) }
+function resetId(id: number) {
+  const next = { ...transposeById.value }
+  delete next[id]
+  transposeById.value = next
+}
+
+function getPreferFlats(id: number): boolean { return preferFlatsById.value[id] ?? false }
+function setPreferFlats(id: number, val: boolean) {
+  if (getTranspose(id) === 0) return
+  preferFlatsById.value = { ...preferFlatsById.value, [id]: val }
+}
 
 // Carregar cantos
 onMounted(async () => {
@@ -148,8 +198,11 @@ function tipoIcon(tipo: string) {
   return icons[tipo] || '🔗'
 }
 
-function renderizarCifra(cifra: string) {
-  return renderCifra(cifra)
+function renderizarCifraDo(canto: any) {
+  const t = getTranspose(canto.id)
+  const prefer = t !== 0 ? getPreferFlats(canto.id) : undefined
+  // Quando t = 0 e sem preferência explícita, mantém a renderização original.
+  return renderCifraTransposta(canto.cifra, t, prefer as any)
 }
 
 function artistasStr(canto: any): string {
@@ -196,7 +249,7 @@ function restaurarCifra(canto: any) {
   const editors = document.querySelectorAll('.cifra-editor')
   const idx = cantosOrdenados.value.findIndex((c) => c.id === canto.id)
   if (editors[idx]) {
-    editors[idx].innerHTML = renderizarCifra(canto.cifra)
+    editors[idx].innerHTML = renderizarCifraDo(canto)
   }
 }
 
@@ -220,6 +273,22 @@ useHead({ title: 'Imprimir cantos' })
   padding: 0.875rem 1.5rem;
   margin: 0 -1rem 1.5rem;
 }
+
+/* Barra de transposição (não imprime) */
+.transpose-bar { display: flex; align-items: center; justify-content: flex-end; gap: 0.5rem; margin: 0 0 0.5rem; }
+.transpose-label { font-size: 0.78rem; color: var(--text-muted); }
+.transpose-controls { display: inline-flex; align-items: center; gap: 0.35rem; }
+.tp-btn { width: 1.75rem; height: 1.75rem; border-radius: 6px; border: 1px solid var(--border-color); background: var(--bg-primary); cursor: pointer; line-height: 1; font-size: 1rem; color: var(--text-secondary); }
+.tp-btn:hover { background: var(--bg-hover); }
+.tp-value { min-width: 2ch; text-align: center; font-weight: 600; font-size: 0.9rem; color: var(--text-secondary); }
+.tp-value.neutro { color: var(--text-muted); font-weight: 500; }
+.tp-reset { border: none; background: none; color: var(--text-muted); cursor: pointer; font-size: 0.95rem; }
+.tp-reset:hover { color: var(--text-secondary); }
+.acc-toggle { display: inline-flex; gap: 0.25rem; margin-left: 0.25rem; }
+.acc-btn { width: 1.75rem; height: 1.75rem; border-radius: 6px; border: 1px solid var(--border-color); background: var(--bg-primary); cursor: pointer; line-height: 1; font-size: 0.9rem; color: var(--text-secondary); }
+.acc-btn:hover { background: var(--bg-hover); }
+.acc-btn.active { border-color: var(--color-primary); color: var(--color-primary); background: var(--color-primary-soft); font-weight: 700; }
+.acc-btn:disabled { opacity: 0.5; cursor: not-allowed; }
 .topbar-logo {
   font-family: var(--font-display);
   font-size: 1.05rem;
@@ -252,6 +321,7 @@ useHead({ title: 'Imprimir cantos' })
 .canto-impressao:last-child { border-bottom: none; }
 
 .canto-imp-header { margin-bottom: 1rem; }
+.canto-imp-top { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; }
 .canto-imp-titulo { font-family: var(--font-display); font-size: 1.4rem; margin: 0 0 0.4rem; }
 .canto-imp-meta { display: flex; gap: 1rem; flex-wrap: wrap; font-size: 0.8rem; color: var(--text-secondary); margin-bottom: 0.3rem; }
 .canto-imp-links { display: flex; gap: 0.75rem; flex-wrap: wrap; font-size: 0.78rem; margin-top: 0.3rem; }
