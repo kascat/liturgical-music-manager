@@ -82,7 +82,12 @@ export function renderCifra(cifra: string): string {
     .join('\n')
 }
 
-export function renderCifraTransposta(cifra: string, semitones: number, preferFlats?: boolean): string {
+export function renderCifraTransposta(
+  cifra: string,
+  semitones: number,
+  preferFlats?: boolean,
+  alignSpaces: boolean = true,
+): string {
   if (!cifra) return ''
   // Se semitones = 0 e não há preferência explícita de acidentes, apenas renderiza normal.
   // Caso haja preferência (preferFlats definido), ainda assim reprocessa os acordes para
@@ -93,12 +98,97 @@ export function renderCifraTransposta(cifra: string, semitones: number, preferFl
   return lines
     .map((line) => {
       if (!isChordLine(line)) return escapeHtml(line)
-      // Preservar espaços originais: quebrar em tokens e separadores
+      // Preservar separadores originais (espaços/tabs). parts alterna [token|separador|token|...]
       const parts = line.match(/\S+|\s+/g) || [line]
-      const transposed = parts
-        .map((p) => (p.trim() && isChordToken(p.trim()) ? transposeChordToken(p.trim(), semitones, preferFlats) : p))
+
+      // Pré-calcular versões transpostas dos tokens de acorde e aplicar compensação de espaços
+      // sem alterar o conteúdo não-acorde. Modificamos somente as strings de separadores (\s+).
+      const tokenIsChord: boolean[] = parts.map((p) => !!(p.trim() && isChordToken(p.trim())))
+      const transposedToken: (string | null)[] = parts.map((p, i) =>
+        tokenIsChord[i] ? transposeChordToken(p.trim(), semitones, preferFlats) : null
+      )
+
+      if (alignSpaces) {
+        for (let i = 0; i < parts.length; i++) {
+          if (!tokenIsChord[i]) continue
+          const original = parts[i].trim()
+          const transposed = transposedToken[i] as string
+          const delta = transposed.length - original.length
+          if (delta === 0) continue
+
+          // Preferencialmente ajustar o separador à direita (i+1). Se não existir ou insuficiente, usar esquerda (i-1).
+          const rightSepIdx = i + 1
+          const leftSepIdx = i - 1
+
+          const isSeparator = (idx: number) =>
+            idx >= 0 && idx < parts.length && /^\s+$/.test(parts[idx])
+
+          const spacesCount = (str: string) => {
+            // contamos apenas espaços; preservamos tabs (\t) e não removemos
+            const onlySpaces = str.replace(/[^ ]/g, '')
+            return onlySpaces.length
+          }
+
+          // Inserir espaços somente com espaços simples (sem tabs)
+          const addSpaces = (idx: number, n: number) => {
+            if (!isSeparator(idx) || n <= 0) return 0
+            const s = parts[idx]
+            const noTabs = s.replace(/\t/g, '')
+            parts[idx] = noTabs + ' '.repeat(n)
+            return n
+          }
+
+          const removeSpaces = (idx: number, n: number) => {
+            if (!isSeparator(idx) || n <= 0) return 0
+            const s = parts[idx]
+            // Remover apenas espaços simples; ignorar tabs e normalizar para espaços
+            const onlySpaces = s.replace(/\t/g, '')
+            const currentSpaces = spacesCount(onlySpaces)
+            const keep = Math.max(1, currentSpaces - n)
+            const removed = currentSpaces - keep
+            parts[idx] = ' '.repeat(keep)
+            return Math.max(0, removed)
+          }
+
+          if (delta > 0) {
+            // Acorde ficou maior (ganhou #/b): precisamos REMOVER espaços adjacentes para compensar
+            let toRemove = delta
+            if (isSeparator(rightSepIdx)) {
+              const removed = removeSpaces(rightSepIdx, toRemove)
+              toRemove -= removed
+            }
+            if (toRemove > 0 && isSeparator(leftSepIdx)) {
+              const removed = removeSpaces(leftSepIdx, toRemove)
+              toRemove -= removed
+            }
+            // Se ainda restar, deixamos como está para manter ao menos 1 espaço entre tokens
+          } else {
+            // delta < 0: acorde encurtou (perdeu #/b): precisamos ADICIONAR espaços para manter alinhamento
+            const toAdd = -delta
+            if (isSeparator(rightSepIdx)) {
+              addSpaces(rightSepIdx, toAdd)
+            } else if (rightSepIdx < parts.length) {
+              // Inserir novo separador após o token
+              parts.splice(rightSepIdx, 0, ' '.repeat(toAdd))
+              // manter arrays auxiliares alinhados
+              tokenIsChord.splice(rightSepIdx, 0, false)
+              transposedToken.splice(rightSepIdx, 0, null)
+            } else {
+              // No fim da linha: anexar espaços no final
+              parts.push(' '.repeat(toAdd))
+              tokenIsChord.push(false)
+              transposedToken.push(null)
+            }
+          }
+        }
+      }
+
+      // Montar saída substituindo apenas tokens de acorde pelos transpostos
+      const rebuilt = parts
+        .map((p, i) => (tokenIsChord[i] ? (transposedToken[i] as string) : p))
         .join('')
-      return `<strong class="cifra-acordes">${escapeHtml(transposed)}</strong>`
+
+      return `<strong class=\"cifra-acordes\">${escapeHtml(rebuilt)}</strong>`
     })
     .join('\n')
 }
