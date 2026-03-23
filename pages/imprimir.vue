@@ -320,17 +320,17 @@ useHead({ title: 'Imprimir cantos' })
 .canto-impressao { margin-bottom: 2.5rem; padding-bottom: 2rem; border-bottom: 2px solid var(--border-color); }
 .canto-impressao:last-child { border-bottom: none; }
 
-.canto-imp-header { margin-bottom: 1rem; }
+.canto-imp-header { margin-bottom: 0.5rem; }
 .canto-imp-top { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; }
-.canto-imp-titulo { font-family: var(--font-display); font-size: 1.4rem; margin: 0 0 0.4rem; }
-.canto-imp-meta { display: flex; gap: 1rem; flex-wrap: wrap; font-size: 0.8rem; color: var(--text-secondary); margin-bottom: 0.3rem; }
-.canto-imp-links { display: flex; gap: 0.75rem; flex-wrap: wrap; font-size: 0.78rem; margin-top: 0.3rem; }
+.canto-imp-titulo { font-family: var(--font-display); font-size: 1.4rem; margin: 0 0 0.1rem; }
+.canto-imp-meta { display: flex; gap: 1rem; flex-wrap: wrap; font-size: 0.8rem; color: var(--text-secondary); margin-bottom: 0.2rem; }
+.canto-imp-links { display: flex; gap: 0.75rem; flex-wrap: wrap; font-size: 0.78rem; margin-top: 0.1rem; }
 .canto-imp-link { color: var(--color-primary); text-decoration: none; }
 
 .cifra-editor {
   font-family: var(--font-mono);
   font-size: 0.875rem;
-  line-height: 1.6;
+  line-height: 1.2;
   white-space: pre;
   overflow-x: auto;
   background: var(--bg-secondary);
@@ -366,6 +366,6 @@ useHead({ title: 'Imprimir cantos' })
   body { background: white; }
   .imprimir-page { max-width: 100%; padding: 0; }
   .cifra-editor { border: none; background: white; padding: 0; white-space: pre-wrap; }
-  .canto-impressao { page-break-inside: avoid; border-bottom: 1px solid #ccc; }
+  .canto-impressao { margin-bottom: 0.5rem; padding-bottom: 0; page-break-inside: avoid; border-bottom: 1px solid #ccc; }
 }
 </style>
