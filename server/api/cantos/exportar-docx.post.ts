@@ -16,6 +16,16 @@ export default defineEventHandler(async (event) => {
     return html.replace(/<(?!\/?(?:b|strong|br|div)\b)[^>]*>/gi, '')
   }
 
+  // Converte <span style="font-weight: ...">...</span> em <strong>...</strong>
+  // Suporta valores: bold, 700, 800, 900 (variações comuns)
+  const normalizeBoldSpans = (html: string): string => {
+    // Normaliza aspas simples/dobras e case-insensitive; não usa lookbehind para compatibilidade
+    return html.replace(
+      /<span\b([^>]*?)style=("|')([^"']*?)font-weight\s*:\s*(bold|[7-9]00)(;[^"']*)?(\2)([^>]*)>([\s\S]*?)<\/span>/gi,
+      (_m, _a1, _q, _before, _weight, _rest, _q2, _a2, inner) => `<strong>${inner}</strong>`
+    )
+  }
+
   // Converte uma linha HTML simples (com <b>/<strong> opcionais) para runs com/sem bold
   const parseRunsFromLine = (lineHtml: string): { text: string; bold: boolean }[] => {
     const runs: { text: string; bold: boolean }[] = []
@@ -128,7 +138,8 @@ export default defineEventHandler(async (event) => {
     if (cifraConteudo) {
       const html = String(cifraConteudo)
       const temTags = /<[^>]+>/.test(html)
-      const sane = temTags ? sanitizeAllowed(html) : html
+      const pre = temTags ? normalizeBoldSpans(html) : html
+      const sane = temTags ? sanitizeAllowed(pre) : pre
 
       // Normalizar quebras de linha a partir de HTML simples
       const normalizado = temTags
