@@ -15,6 +15,8 @@
       <ol>
         <li>Instale a extensão <strong>"Get cookies.txt LOCALLY"</strong> no Chrome ou Firefox</li>
         <li>Acesse <a href="https://www.youtube.com" target="_blank">youtube.com</a> e faça login</li>
+        <li>Acesse um vídeo qualquer (não Shorts) e inicie a reprodução</li>
+        <li>Aguarde alguns segundos</li>
         <li>Clique na extensão e exporte como <code>cookies.txt</code></li>
         <li>Faça o upload abaixo</li>
       </ol>

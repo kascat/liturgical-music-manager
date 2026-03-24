@@ -29,10 +29,6 @@ function normalizeYouTubeUrl(url: string) {
   return url
 }
 
-function sanitizeFilename(name: string) {
-  return name.replace(/[<>:"/\\|?*\x00-\x1F]/g, '').slice(0, 200)
-}
-
 function getCookiePath(): string | null {
   const cookiePath = path.resolve(process.cwd(), 'data/youtube-cookies.txt')
   return fs.existsSync(cookiePath) ? cookiePath : null
@@ -91,21 +87,7 @@ export default defineEventHandler(async (event) => {
 
   try {
     // -------- pegar título --------
-    const titleArgs = ['--get-title', url]
-    if (cookiePath) titleArgs.unshift('--cookies', cookiePath)
-
-    const getTitle = spawn('yt-dlp', titleArgs)
-
-    let title = ''
-    for await (const chunk of getTitle.stdout) {
-      title += chunk.toString()
-    }
-
-    title = sanitizeFilename(title.trim())
-    if (!title) title = `audio-${Date.now()}`
-
-    const fileBase = path.join(tempDir, title)
-    const outputTemplate = `${fileBase}.%(ext)s`
+    const outputTemplate = path.join(tempDir, '%(title)s.%(ext)s')
 
     // -------- args base --------
     const baseArgs: string[] = [
