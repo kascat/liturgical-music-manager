@@ -93,7 +93,7 @@
                 v-if="['Audio', 'Video'].includes(link.tipo) && link.url"
                 type="button"
                 @click.stop.prevent="download(link)"
-                :disabled="downloading[link.id] ?? false"
+                :disabled="(downloading[link.id] ?? false) || Object.values(downloading)?.some((d)=>d)"
                 class="btn btn-download btn-sm"
                 title="Baixar áudio"
               >
@@ -221,7 +221,7 @@ async function download(link: object) {
     console.error(err.message || 'Falha no download')
     mostrarToast('Erro ao baixar')
   } finally {
-    downloading.value[link.id] = false
+    downloading.value[link.id] = undefined
   }
 }
 
@@ -245,6 +245,7 @@ useHead({ title: canto.value ? `${canto.value.nome} — Cantos Litúrgicos` : 'C
 
 .btn-download { color: white; background: #dc2020;}
 .btn-download:hover { background: #ff2f2f; }
+.btn-download:disabled { opacity: 0.5; cursor: not-allowed; }
 
 .video-wrap { margin-bottom: 1rem; border-radius: var(--radius-lg); overflow: hidden; aspect-ratio: 16/9; background: #000; }
 .video-iframe { width: 100%; height: 100%; display: block; }

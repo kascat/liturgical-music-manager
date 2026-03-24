@@ -80,19 +80,22 @@ export default defineEventHandler(async (event) => {
 
   const tempDir = fs.mkdtempSync(path.join(os.tmpdir(), 'yt-'))
 
-  let cookiePath: string | null = null
-  if (useYouTube && process.env.NODE_ENV === 'production') {
-    cookiePath = getCookiePath()
-  }
+  const isProd = process.env.NODE_ENV === 'production'
+  const cookiePath = useYouTube && isProd ? getCookiePath() : null
 
   try {
-    // -------- pegar título --------
-    const outputTemplate = path.join(tempDir, '%(title)s.%(ext)s')
+    // 👉 PROD usa fallback no título
+    const outputTemplate = path.join(
+      tempDir,
+      isProd ? '%(title,unknown)s.%(ext)s' : '%(title)s.%(ext)s'
+    )
 
-    // -------- args base --------
+    // 👉 args mais estáveis (android primeiro)
+    const playerClient = cookiePath ? 'web' : 'android'
+
     const baseArgs: string[] = [
       '--js-runtimes', 'node',
-      '--extractor-args', 'youtube:player_client=android,web_safari',
+      '--extractor-args', `youtube:player_client=${playerClient}`,
       '-f', 'bestaudio/best',
       '-x',
       '--audio-format', 'mp3',
