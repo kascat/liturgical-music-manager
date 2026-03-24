@@ -4,9 +4,23 @@
     <header class="imprimir-topbar no-print">
       <NuxtLink to="/" class="topbar-logo">🎵 Cantos Litúrgicos</NuxtLink>
       <div class="topbar-actions">
-        <button class="back-btn" @click="$router.back()">‹ Voltar</button>
-        <button class="btn btn-secondary" @click="compartilharLista">🔗 Compartilhar lista</button>
-        <button class="btn btn-primary" @click="imprimir">🖨️ Imprimir</button>
+        <button class="back-btn" @click="$router.back()" aria-label="Voltar">
+          <span class="btn-icon" aria-hidden="true">‹</span>
+          <span class="btn-text">Voltar</span>
+        </button>
+        <button class="btn btn-share" @click="compartilharLista" aria-label="Compartilhar lista">
+          <span class="btn-icon" aria-hidden="true">🔗</span>
+          <span class="btn-text">Compartilhar lista</span>
+        </button>
+        <button class="btn btn-primary" @click="imprimir" aria-label="Imprimir">
+          <span class="btn-icon" aria-hidden="true">🖨️</span>
+          <span class="btn-text">Imprimir</span>
+        </button>
+        <button class="btn btn-export" @click="exportarDocx" :disabled="exportando" aria-label="Baixar DOCX">
+          <span class="btn-icon" aria-hidden="true">📄</span>
+          <span class="btn-text">{{ exportando ? 'Gerando...' : 'Baixar .docx' }}</span>
+          <span class="btn-mobile-docx" aria-hidden="true">.docx</span>
+        </button>
       </div>
     </header>
 
@@ -167,6 +181,7 @@ const resultadosBusca = ref<any[]>([])
 let buscaTimeout: ReturnType<typeof setTimeout>
 const cantosOrdenados = ref<any[]>([])
 const cifrasEditadas = ref<Record<number, string>>({})
+const exportando = ref(false)
 
 // Transposição individual por canto (id)
 const transposeById = ref<Record<number, number>>({}) // -6..+6 por id
@@ -272,6 +287,45 @@ function aplicarNegrito() {
 
 function imprimir() { window.print() }
 
+async function exportarDocx() {
+  exportando.value = true
+  try {
+    // Coletar cifras renderizadas/formatadas como HTML do contenteditable
+    // (preserva negrito de linhas de acordes e edições manuais)
+    const cifrasTexto: Record<number, string> = {}
+    const editors = document.querySelectorAll('.cifra-editor')
+    cantosOrdenados.value.forEach((canto, i) => {
+      if (editors[i]) {
+        cifrasTexto[canto.id] = (editors[i] as HTMLElement).innerHTML
+      }
+    })
+
+    const response = await fetch('/api/cantos/exportar-docx', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        cantos: cantosOrdenados.value,
+        opcoes,
+        cifrasEditadas: cifrasTexto,
+      }),
+    })
+
+    if (!response.ok) throw new Error('Erro ao gerar docx')
+
+    const blob = await response.blob()
+    const url = URL.createObjectURL(blob)
+    const a = document.createElement('a')
+    a.href = url
+    a.download = 'cantos.docx'
+    a.click()
+    URL.revokeObjectURL(url)
+  } catch (e) {
+    alert('Erro ao gerar o arquivo .docx')
+  } finally {
+    exportando.value = false
+  }
+}
+
 // Compartilhar/copiar URL atual
 async function compartilharLista() {
   const url = window.location.href
@@ -345,11 +399,21 @@ function syncQueryString() {
   color: var(--color-primary);
   text-decoration: none;
 }
-.topbar-actions { display: flex; align-items: center; gap: 0.75rem; }
+.topbar-actions { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; }
+.topbar-actions .btn, .topbar-actions .back-btn { display: inline-flex; align-items: center; gap: 0.4rem; }
+.btn-icon { line-height: 1; font-size: 1rem; }
+.btn-text { display: inline; }
+.btn-mobile-docx { display: none; font-weight: 700; margin-left: 0.1rem; }
 .imprimir-titulo h1 { font-family: var(--font-display); font-size: 1.5rem; margin: 0 0 1.25rem; }
 
 .back-btn { font-size: 0.875rem; color: var(--text-muted); padding: 0.4rem 0.75rem; border: 1px solid var(--border-color); border-radius: var(--radius-sm); background: none; cursor: pointer; }
 .back-btn:hover { background: var(--bg-hover); }
+
+.btn-export { color: white; background: #2965df;}
+.btn-export:hover { background: #5a8fff; }
+
+.btn-share { color: #555555; background: #2bed33;}
+.btn-share:hover { background: #66f657; }
 
 .opcoes-card, .ordenar-card { background: var(--bg-primary); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 1.25rem; margin-bottom: 1rem; }
 .opcoes-card h3, .ordenar-card h3 { font-family: var(--font-display); font-size: 0.95rem; margin: 0 0 0.875rem; color: var(--text-secondary); }
@@ -427,5 +491,16 @@ function syncQueryString() {
   .canto-imp-top { flex-direction: column; align-items: stretch; gap: 0.4rem; }
   .canto-imp-titulo { margin-bottom: 0; }
   .canto-imp-actions { justify-content: space-between; }
+}
+
+/* Responsivo do header/topbar */
+@media (max-width: 640px) {
+  .imprimir-topbar { flex-direction: column; align-items: stretch; gap: 0.5rem; padding: 0.75rem 1rem; }
+  .topbar-actions { overflow-x: auto; -webkit-overflow-scrolling: touch; padding-bottom: 0.25rem; gap: 0.5rem; }
+  .topbar-actions .btn, .topbar-actions .back-btn { white-space: nowrap; height: 2.25rem; padding: 0 0.6rem; }
+  /* Mostrar apenas ícones nos botões no mobile, exceto o .docx */
+  .topbar-actions .btn-text { display: none; }
+  .topbar-actions .btn-export .btn-text { display: none; }
+  .topbar-actions .btn-export .btn-mobile-docx { display: inline; }
 }
 </style>
