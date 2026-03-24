@@ -1,6 +1,8 @@
 #!/bin/bash
 set -e
 
+NO_CACHE=${1:-false}
+
 echo "🚀 Iniciando deploy..."
 
 BRANCH=$(git rev-parse --abbrev-ref HEAD)
@@ -16,8 +18,17 @@ fi
 echo "📥 Atualizando código..."
 git pull origin main
 
-echo "🔨 Fazendo build..."
-docker compose up -d --build
+echo "🔨 Build da imagem..."
+
+if [ "$NO_CACHE" = "true" ]; then
+  echo "⚠️ Build sem cache"
+  docker compose build --no-cache
+else
+  docker compose build
+fi
+
+echo "🐳 Subindo container..."
+docker compose up -d
 
 echo "⏳ Aguardando container ficar pronto..."
 
@@ -30,13 +41,13 @@ for i in {1..10}; do
   sleep 2
 done
 
-echo "⚙️  Aplicando migrations (seguro)..."
+echo "⚙️ Aplicando migrations..."
 docker compose exec app npx prisma migrate deploy
 
-echo "⚙️  Gerando Prisma Client..."
+echo "⚙️ Gerando Prisma Client..."
 docker compose exec app npx prisma generate
 
-echo "🔍 Verificando status do container..."
+echo "🔍 Verificando status..."
 
 if docker compose ps | grep -q "liturgical-music-app.*Up"; then
   COMMIT=$(git log --oneline -1)

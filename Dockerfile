@@ -1,6 +1,16 @@
-FROM node:20-alpine AS base
+FROM node:20-slim AS base
 
-RUN apk add --no-cache libc6-compat openssl
+# instalar dependências do sistema
+RUN apt update && apt install -y \
+    ffmpeg \
+    curl \
+    ca-certificates \
+  && rm -rf /var/lib/apt/lists/*
+
+# instalar yt-dlp binário
+RUN curl -L https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_linux \
+  -o /usr/local/bin/yt-dlp \
+  && chmod a+rx /usr/local/bin/yt-dlp
 
 WORKDIR /app
 
@@ -11,14 +21,25 @@ RUN npm install
 
 COPY . .
 
-RUN ./node_modules/.bin/prisma generate
-
+RUN npx prisma generate
 RUN npm run build
 
-# Production stage
-FROM node:20-alpine AS production
 
-RUN apk add --no-cache libc6-compat openssl
+# =========================
+# PRODUCTION
+# =========================
+
+FROM node:20-slim AS production
+
+RUN apt update && apt install -y \
+    ffmpeg \
+    curl \
+    ca-certificates \
+  && rm -rf /var/lib/apt/lists/*
+
+RUN curl -L https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp_linux \
+  -o /usr/local/bin/yt-dlp \
+  && chmod a+rx /usr/local/bin/yt-dlp
 
 WORKDIR /app
 

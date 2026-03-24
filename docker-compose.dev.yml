@@ -1,6 +1,8 @@
 services:
   app:
-    image: node:20-alpine
+    build:
+      context: .
+      dockerfile: Dockerfile
     container_name: liturgical-music-dev
     restart: unless-stopped
     working_dir: /app

@@ -1,22 +1,31 @@
 #!/bin/bash
 set -e
 
+NO_CACHE=${1:-false}
+
 echo "🔨 Rebuilding ambiente de desenvolvimento..."
 
-# Parar container se estiver rodando
+# Parar container
 if docker ps | grep -q "liturgical-music-dev"; then
   echo "🛑 Parando container atual..."
   docker compose -f docker-compose.dev.yml down
 fi
 
-# Remover imagem antiga para forçar rebuild completo
+# Remover imagem antiga (opcional, pode manter)
 echo "🗑  Removendo imagem antiga..."
 docker rmi $(docker images | grep liturgical-music | awk '{print $3}') 2>/dev/null || true
 
 mkdir -p ./data
 
 echo "🐳 Subindo container com rebuild..."
-docker compose -f docker-compose.dev.yml up -d --build
+
+if [ "$NO_CACHE" = "true" ]; then
+  echo "⚠️  Build sem cache"
+  docker compose -f docker-compose.dev.yml build --no-cache
+  docker compose -f docker-compose.dev.yml up -d
+else
+  docker compose -f docker-compose.dev.yml up -d --build
+fi
 
 echo "⏳ Aguardando container iniciar..."
 sleep 8

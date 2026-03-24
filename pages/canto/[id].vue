@@ -68,24 +68,53 @@
       <div v-if="outrosLinks.length" class="links-section">
         <h3 class="links-titulo">Links</h3>
         <div class="links-lista">
-          <a
+          <div
             v-for="link in outrosLinks"
             :key="link.id"
-            :href="link.url"
-            target="_blank"
-            rel="noopener"
             class="link-item"
           >
-            <span class="link-icon">{{ tipoIcon(link.tipo) }}</span>
-            <div class="link-info">
-              <span class="link-tipo">{{ link.tipo }}</span>
-              <span v-if="link.descricao" class="link-desc">{{ link.descricao }}</span>
+            <!-- Área principal (abre link) -->
+            <a
+              class="link-primaria"
+              :href="link.url"
+              target="_blank"
+              rel="noopener"
+            >
+              <span class="link-icon">{{ tipoIcon(link.tipo) }}</span>
+              <div class="link-info">
+                <span class="link-tipo">{{ link.tipo }}</span>
+                <span v-if="link.descricao" class="link-desc">{{ link.descricao }}</span>
+              </div>
+            </a>
+
+            <!-- Ações à direita -->
+            <div class="link-actions">
+              <button
+                v-if="['Audio', 'Video'].includes(link.tipo) && link.url"
+                type="button"
+                @click.stop.prevent="download(link)"
+                :disabled="downloading[link.id] ?? false"
+                class="btn btn-download btn-sm"
+                title="Baixar áudio"
+              >
+                <span v-if="downloading[link.id] ?? false">⏳ Baixando...</span>
+                <span v-else>⬇️ Baixar audio</span>
+              </button>
+              <a
+                class="btn btn-secondary btn-icon-only btn-sm"
+                :href="link.url"
+                target="_blank"
+                rel="noopener"
+                title="Abrir link"
+              >↗</a>
             </div>
-            <span class="link-externo">↗</span>
-          </a>
+          </div>
         </div>
       </div>
     </div>
+
+    <!-- Toast -->
+    <div v-if="toast" class="toast">{{ toast }}</div>
   </div>
 </template>
 
@@ -94,6 +123,10 @@ import { renderCifraTransposta } from '~/composables/useCifra'
 
 const route = useRoute()
 const id = route.params.id as string
+
+const toast = ref('')
+
+const downloading = ref({})
 
 const { data: canto, pending } = await useFetch<any>(`/api/cantos/${id}`)
 
@@ -140,6 +173,57 @@ function tipoIcon(tipo: string) {
   return icons[tipo] || '🔗'
 }
 
+function mostrarToast(msg: string) {
+  toast.value = msg
+  setTimeout(() => { toast.value = '' }, 2500)
+}
+
+async function download(link: object) {
+  downloading.value[link.id] = true
+
+  try {
+    const res = await fetch('/api/cantos/download-audio', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify({ url: link.url })
+    })
+
+    if (!res.ok) {
+      throw new Error('Erro ao baixar')
+    }
+
+    const blob = await res.blob()
+
+    // pegar nome do header
+    const disposition = res.headers.get('Content-Disposition')
+    let filename = 'audio.mp3'
+
+    if (disposition) {
+      const match = disposition.match(/filename="(.+)"/)
+      if (match) filename = match[1]
+    }
+
+    // criar download automático
+    const linkEl = document.createElement('a')
+    linkEl.href = URL.createObjectURL(blob)
+    linkEl.download = filename
+
+    document.body.appendChild(linkEl)
+    linkEl.click()
+    linkEl.remove()
+
+    URL.revokeObjectURL(linkEl.href)
+
+  } catch (err: any) {
+    console.error(err.message || 'Falha no download')
+    mostrarToast('Erro ao baixar')
+  } finally {
+    downloading.value[link.id] = false
+  }
+}
+
 useHead({ title: canto.value ? `${canto.value.nome} — Cantos Litúrgicos` : 'Canto' })
 </script>
 
@@ -157,6 +241,9 @@ useHead({ title: canto.value ? `${canto.value.nome} — Cantos Litúrgicos` : 'C
 .tag-momento { background: var(--color-primary-soft); color: var(--color-primary); }
 .tag-ano { background: #e8f0fe; color: #1a56db; }
 .fonte-biblica { font-size: 0.85rem; color: var(--text-muted); }
+
+.btn-download { color: white; background: #dc2020;}
+.btn-download:hover { background: #ff2f2f; }
 
 .video-wrap { margin-bottom: 1rem; border-radius: var(--radius-lg); overflow: hidden; aspect-ratio: 16/9; background: #000; }
 .video-iframe { width: 100%; height: 100%; display: block; }
@@ -181,12 +268,15 @@ useHead({ title: canto.value ? `${canto.value.nome} — Cantos Litúrgicos` : 'C
 .links-section { background: var(--bg-primary); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.25rem; }
 .links-titulo { font-family: var(--font-display); font-size: 1rem; margin: 0 0 0.875rem; color: var(--text-secondary); }
 .links-lista { display: flex; flex-direction: column; gap: 0.4rem; }
-.link-item { display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; border: 1px solid var(--border-color); border-radius: var(--radius-sm); text-decoration: none; color: var(--text-primary); transition: background 0.12s; }
-.link-item:hover { background: var(--bg-hover); text-decoration: none; }
+.link-item { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; padding: 0.75rem; border: 1px solid var(--border-color); border-radius: var(--radius-sm); color: var(--text-primary); background: var(--bg-primary); }
+.link-item:hover { background: var(--bg-hover); }
+.link-primaria { display: flex; align-items: center; gap: 0.75rem; flex: 1; min-width: 0; text-decoration: none; color: inherit; }
 .link-icon { font-size: 1.1rem; flex-shrink: 0; }
 .link-info { flex: 1; display: flex; flex-direction: column; gap: 0.1rem; }
 .link-tipo { font-size: 0.8rem; font-weight: 600; }
 .link-desc { font-size: 0.75rem; color: var(--text-muted); }
-.link-externo { color: var(--text-muted); font-size: 0.875rem; }
+.link-actions { display: flex; align-items: center; gap: 0.4rem; margin-left: 0.5rem; }
+.btn-icon-only { width: 1.9rem; height: 1.9rem; padding: 0; display: inline-flex; align-items: center; justify-content: center; border-radius: 6px; }
+.btn-sm { height: 1.9rem; padding: 0 0.5rem; font-size: 0.8rem; }
 .loading-state { text-align: center; padding: 3rem; color: var(--text-muted); }
 </style>
