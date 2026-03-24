@@ -4,15 +4,9 @@
       <NuxtLink to="/" class="back-btn">‹ Calendário</NuxtLink>
       <span class="data-display">{{ dataFormatada }}</span>
       <div class="selecao-bar">
-        <button v-if="!modoSelecao" class="btn btn-secondary btn-sm" @click="modoSelecao = true">
-          🖨️ Selecionar para impressão
+        <button class="btn btn-secondary btn-sm" :disabled="selecionados.length === 0" @click="irParaImpressao">
+          🖨️ Imprimir{{ selecionados.length ? ` (${selecionados.length})` : '' }}
         </button>
-        <template v-else>
-          <button class="btn btn-secondary btn-sm" @click="cancelarSelecao">Cancelar</button>
-          <button class="btn btn-primary btn-sm" :disabled="selecionados.length === 0" @click="irParaImpressao">
-            Imprimir ({{ selecionados.length }})
-          </button>
-        </template>
       </div>
     </header>
 
@@ -41,7 +35,7 @@
                 class="canto-item"
                 :class="{ selecionado: selecionados.includes(item.canto.id) }"
               >
-                <label v-if="modoSelecao" class="canto-checkbox">
+                <label class="canto-checkbox">
                   <input type="checkbox" :value="item.canto.id" v-model="selecionados" />
                 </label>
                 <NuxtLink :to="`/canto/${item.canto.id}`" class="canto-link">
@@ -79,7 +73,7 @@
               class="canto-item"
               :class="{ selecionado: selecionados.includes(canto.id) }"
             >
-              <label v-if="modoSelecao" class="canto-checkbox">
+              <label class="canto-checkbox">
                 <input type="checkbox" :value="canto.id" v-model="selecionados" />
               </label>
               <NuxtLink :to="`/canto/${canto.id}`" class="canto-link">
@@ -104,7 +98,6 @@
 <script setup lang="ts">
 const route = useRoute()
 const data = route.params.data as string
-const modoSelecao = ref(false)
 const selecionados = ref<number[]>([])
 const accordionAbertos = ref(new Set<string>())
 

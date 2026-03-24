@@ -191,7 +191,8 @@ async function download(link: object) {
     })
 
     if (!res.ok) {
-      throw new Error('Erro ao baixar')
+      const err = await res.json().catch(() => null)
+      throw new Error(err?.statusMessage || 'Erro no download')
     }
 
     const blob = await res.blob()

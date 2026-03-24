@@ -101,10 +101,15 @@ export default defineEventHandler(async (event) => {
     return sendStream(event, stream)
 
   } catch (err: any) {
+    console.error('ERRO DOWNLOAD:', err)
+
     try {
       fs.rmSync(tempDir, { recursive: true, force: true })
     } catch {}
 
-    return { error: err.message }
+    throw createError({
+      statusCode: 500,
+      statusMessage: err.message || 'Erro no download'
+    })
   }
 })
