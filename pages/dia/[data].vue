@@ -1,11 +1,22 @@
 <template>
   <div class="dia-page">
-    <header class="dia-header">
-      <NuxtLink to="/" class="back-btn">‹ Calendário</NuxtLink>
-      <span class="data-display">{{ dataFormatada }}</span>
-      <div class="selecao-bar">
-        <button class="btn btn-secondary btn-sm" :disabled="selecionados.length === 0" @click="irParaImpressao">
-          🖨️ Imprimir{{ selecionados.length ? ` (${selecionados.length})` : '' }}
+    <header>
+      <div class="dia-header">
+
+      </div>
+      <div class="dia-header">
+        <div>
+          <NuxtLink to="/" class="back-btn">‹</NuxtLink>
+          <a :href="linkPocketTerco" target="_blank" rel="noopener" style="margin-left: 0.5rem" class="btn btn-secondary btn-sm">
+            📿 Ver liturgia do dia (Pocket Terço)
+          </a>
+        </div>
+        <div class="data-display">{{ dataFormatada }}</div>
+      </div>
+      <div class="dia-header">
+        <span class="select-tip">Para criar sua lista, selecione os cantos desejados</span>
+        <button class="btn btn-secondary btn-sm btn-imprimir" :disabled="selecionados.length === 0" @click="irParaImpressao">
+          📃 Gerar lista{{ selecionados.length ? ` (${selecionados.length})` : '' }}
         </button>
       </div>
     </header>
@@ -108,6 +119,12 @@ const dataFormatada = computed(() => {
   return new Date(data + 'T00:00:00').toLocaleDateString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })
 })
 
+const linkPocketTerco = computed(() => {
+  if (!data) return 'https://pocketterco.com.br'
+  const [ano, mes, dia] = data.split('-')
+  return `https://pocketterco.com.br/liturgia/${dia}/${mes}/${ano}`
+})
+
 const ORDEM_MOMENTOS = ['Abertura','Aspersão','Perdão','Glória','Salmo','Aclam. ao Evangelho','Sequência','Creio','Oração dos Fiéis','Ofertório','Santo','Doxologia Final (Amém)','Pai-Nosso','Cordeiro','Comunhão','Pós-Comunhão','Final','Adoração','Canto Mariano']
 
 function parseArray(json: string): string[] {
@@ -182,11 +199,13 @@ useHead({ title: `${dataFormatada.value} — Cantos Litúrgicos` })
 <style scoped>
 .dia-page { max-width: 680px; margin: 0 auto; padding: 1.5rem 1rem; }
 
-.dia-header { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1.5rem; flex-wrap: wrap; }
+.dia-header { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; margin-bottom: 1rem; flex-wrap: wrap; }
 .back-btn { font-size: 0.875rem; color: var(--text-muted); padding: 0.4rem 0.75rem; border: 1px solid var(--border-color); border-radius: var(--radius-sm); white-space: nowrap; }
 .back-btn:hover { background: var(--bg-hover); }
-.data-display { font-size: 0.8rem; color: var(--text-muted); text-transform: capitalize; flex: 1; }
-.selecao-bar { display: flex; gap: 0.5rem; margin-left: auto; }
+.data-display { font-size: 0.8rem; color: var(--text-muted); text-transform: capitalize; }
+.select-tip { font-size: 0.9rem; color: var(--text-muted); }
+
+.btn-imprimir:disabled { opacity: 0.6; cursor: not-allowed; }
 
 .dia-section { background: var(--bg-primary); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.25rem; margin-bottom: 1.25rem; }
 

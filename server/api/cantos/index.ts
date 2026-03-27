@@ -45,6 +45,7 @@ export default defineEventHandler(async (event) => {
         tempos: JSON.stringify(body.tempos || []),
         momentos: JSON.stringify(body.momentos || []),
         genericoTempos: JSON.stringify(body.genericoTempos || []),
+        ritmo: body.ritmo || null,
         observacoes: body.observacoes || null,
       },
     })

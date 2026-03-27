@@ -11,11 +11,11 @@
 // - Baixo invertido com barra: /[Nota][acidente?] (ex.: A/C#, D/F#, G/B, A/Db)
 // - Permite também sufixos como (no3), (add4) entre parênteses ao final (casos ocasionais)
 const CHORD_REGEX =
-  /^[A-G](#|b)?(?:m|M|maj|min|dim|aug|sus2|sus4|add9|7|9|11|13|m7|M7|maj7|6|5|4|2)?(?:\/([A-G](#|b)?))?(?:\((?:no\d|add\d)\))?$/
+  /^[A-G](#|b)?(?:m|M|maj|min|dim|aug|sus2|sus4|add9|7|9|11|13|m7|M7|maj7|6|5|4|2|°|ø|°7|ø7)?(?:\/([A-G](#|b)?))?(?:\((?:no\d|add\d)\))?$/
 
 // Versão com grupos de captura para parse detalhado
 const CHORD_PARSE =
-  /^([A-G])(#{1}|b)?((?:m|M|maj|min|dim|aug|sus2|sus4|add9|7|9|11|13|m7|M7|maj7|6|5|4|2)?)?(?:\/([A-G])(#{1}|b)?)?(\((?:no\d|add\d)\))?$/
+  /^([A-G])(#{1}|b)?((?:m|M|maj|min|dim|aug|sus2|sus4|add9|7|9|11|13|m7|M7|maj7|6|5|4|2|°|ø|°7|ø7)?)?(?:\/([A-G])(#{1}|b)?)?(\((?:no\d|add\d)\))?$/
 
 // Escalas de nomes para 12 semitons
 const SHARP_NOTES = ['C','C#','D','D#','E','F','F#','G','G#','A','A#','B'] as const

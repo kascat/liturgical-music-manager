@@ -83,6 +83,15 @@ a:hover { text-decoration: underline; }
   border: 1px solid var(--border-color);
 }
 
+.observacoes {
+  font-size: 0.875rem;
+  line-height: 1.6;
+  background: var(--bg-secondary);
+  padding: 1.25rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+}
+
 .cifra .cifra-acordes {
   color: var(--color-primary);
   font-weight: 700;

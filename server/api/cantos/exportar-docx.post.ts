@@ -85,14 +85,14 @@ export default defineEventHandler(async (event) => {
 
     // Separador entre cantos
     if (ci > 0) {
-      children.push(new Paragraph({ children: [new TextRun({ text: '─'.repeat(60), font: 'Courier New', size: 18 })], spacing: { before: 80, after: 80 } }))
+      children.push(new Paragraph({ children: [new TextRun({ text: '─'.repeat(60), font: 'Courier New', size: 18 })], spacing: { before: 0, after: 0 } }))
     }
 
     // Título do canto
     children.push(
       new Paragraph({
-        children: [new TextRun({ text: String(canto.nome || ''), bold: true, size: 28, font: 'Courier New' })],
-        spacing: { before: ci === 0 ? 0 : 40, after: 40 },
+        children: [new TextRun({ text: String(canto.nome || ''), bold: true, size: 24, font: 'Courier New' })],
+        spacing: { before: ci === 0 ? 0 : 10, after: 0 },
       })
     )
 
@@ -101,6 +101,9 @@ export default defineEventHandler(async (event) => {
     if (opcoes.momento) {
       const m = parseArr(canto.momentos)
       if (m.length) meta.push(m.join(' · '))
+    }
+    if (opcoes.ritmo && canto.ritmo) {
+      meta.push(`🎼 ${canto.ritmo}`)
     }
     if (opcoes.artista) {
       const a = parseArr(canto.artistas)
@@ -113,8 +116,8 @@ export default defineEventHandler(async (event) => {
     if (meta.length) {
       children.push(
         new Paragraph({
-          children: [new TextRun({ text: meta.join('  |  '), size: 18, color: '555555', font: 'Courier New', italics: true })],
-          spacing: { before: 0, after: 40 },
+          children: [new TextRun({ text: meta.join(' | '), size: 14, color: '555555', font: 'Courier New', bold: true, italics: true })],
+          spacing: { before: 0, after: 0 },
         })
       )
     }
@@ -125,8 +128,8 @@ export default defineEventHandler(async (event) => {
         const label = link?.descricao ? `${link.tipo}: ${link.descricao}` : `${link?.tipo || 'Link'}`
         children.push(
           new Paragraph({
-            children: [new TextRun({ text: `${label} → ${link?.url || ''}`, size: 18, color: '1a56db', font: 'Courier New' })],
-            spacing: { before: 0, after: 40 },
+            children: [new TextRun({ text: `${label} → ${link?.url || ''}`, size: 14, color: '1a56db', font: 'Courier New' })],
+            spacing: { before: 0, after: 0 },
           })
         )
       }
@@ -153,21 +156,18 @@ export default defineEventHandler(async (event) => {
 
       const linhas = normalizado.split('\n')
 
-      // Espaço superior antes do bloco de cifra
-      children.push(new Paragraph({ children: [], spacing: { before: 80, after: 0 } }))
-
       for (const line of linhas) {
         const runs = parseRunsFromLine(line)
-        const docxRuns = runs.map((r) => new TextRun({ text: r.text || ' ', bold: !!r.bold, font: 'Courier New', size: 20 }))
+        const docxRuns = runs.map((r) => new TextRun({ text: r.text || ' ', bold: !!r.bold, font: 'Courier New', size: 21 }))
         // Se linha completamente vazia após limpeza, manter 1 espaço
-        if (!docxRuns.length) docxRuns.push(new TextRun({ text: ' ', font: 'Courier New', size: 20 }))
+        if (!docxRuns.length) docxRuns.push(new TextRun({ text: ' ', font: 'Courier New', size: 21 }))
         children.push(new Paragraph({ children: docxRuns, spacing: { before: 0, after: 0 } }))
       }
     } else {
       children.push(
         new Paragraph({
-          children: [new TextRun({ text: '(Cifra não cadastrada)', italics: true, color: '999999', font: 'Courier New', size: 18 })],
-          spacing: { before: 40, after: 0 },
+          children: [new TextRun({ text: '(Cifra não cadastrada)', italics: true, color: '999999', font: 'Courier New', size: 20 })],
+          spacing: { before: 0, after: 0 },
         })
       )
     }

@@ -14,6 +14,7 @@
         <div class="canto-tags">
           <span v-for="a in artistas" :key="a" class="tag tag-artista">{{ a }}</span>
           <span v-for="m in momentos" :key="m" class="tag tag-momento">{{ m }}</span>
+          <span v-if="canto.ritmo" class="tag tag-ritmo">🎼 {{ canto.ritmo }}</span>
           <span v-for="ano in anos" :key="ano" class="tag tag-ano">Ano {{ ano }}</span>
           <span v-for="t in tempos" :key="t" :class="`tempo-badge tempo-${t}`">{{ tempoLabel(t) }}</span>
         </div>
@@ -66,7 +67,7 @@
 
       <!-- Links -->
       <div v-if="outrosLinks.length" class="links-section">
-        <h3 class="links-titulo">Links</h3>
+        <h3 class="card-titulo">Links</h3>
         <div class="links-lista">
           <div
             v-for="link in outrosLinks"
@@ -109,6 +110,14 @@
               >↗</a>
             </div>
           </div>
+        </div>
+      </div>
+
+      <!-- Outras informações -->
+      <div v-if="canto.observacoes" class="observacoes">
+        <h3 class="card-titulo">Outras informações</h3>
+        <div style="white-space: pre-wrap;">
+          {{ canto.observacoes }}
         </div>
       </div>
     </div>
@@ -240,6 +249,7 @@ useHead({ title: canto.value ? `${canto.value.nome} — Cantos Litúrgicos` : 'C
 .tag { padding: 0.2rem 0.6rem; border-radius: 999px; font-size: 0.72rem; font-weight: 600; }
 .tag-artista { background: var(--bg-hover); color: var(--text-secondary); }
 .tag-momento { background: var(--color-primary-soft); color: var(--color-primary); }
+.tag-ritmo { background: #83bef8; color: var(--text-primary); }
 .tag-ano { background: #e8f0fe; color: #1a56db; }
 .fonte-biblica { font-size: 0.85rem; color: var(--text-muted); }
 
@@ -267,8 +277,9 @@ useHead({ title: canto.value ? `${canto.value.nome} — Cantos Litúrgicos` : 'C
 .acc-btn:disabled { opacity: 0.5; cursor: not-allowed; }
 .sem-cifra { text-align: center; padding: 2rem; color: var(--text-muted); font-style: italic; }
 
-.links-section { background: var(--bg-primary); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.25rem; }
-.links-titulo { font-family: var(--font-display); font-size: 1rem; margin: 0 0 0.875rem; color: var(--text-secondary); }
+.card-titulo { font-family: var(--font-display); font-size: 1rem; margin: 0 0 0.875rem; color: var(--text-secondary); }
+
+.links-section { background: var(--bg-primary); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.25rem; margin-bottom: 1rem; }
 .links-lista { display: flex; flex-direction: column; gap: 0.4rem; }
 .link-item { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; padding: 0.75rem; border: 1px solid var(--border-color); border-radius: var(--radius-sm); color: var(--text-primary); background: var(--bg-primary); }
 .link-item:hover { background: var(--bg-hover); }

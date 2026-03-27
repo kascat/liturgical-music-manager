@@ -59,7 +59,12 @@
         </div>
 
         <div class="form-group">
-          <label class="form-label">Observações</label>
+          <label class="form-label">Ritmo / Compasso</label>
+          <input v-model="form.ritmo" type="text" class="form-input" placeholder="Ex: 4/4, Valsa, Marcha..." />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Outras informações</label>
           <textarea v-model="form.observacoes" class="form-input" rows="2" placeholder="Notas gerais..." style="resize: vertical; font-family: var(--font-body); font-size: 0.875rem;" />
         </div>
       </section>
@@ -233,7 +238,7 @@ const tempos = [
   { valor: 'tempo_comum', label: 'Tempo Comum' },
 ]
 
-const momentos = ['Abertura','Aspersão','Perdão','Glória','Salmo','Aclam. ao Evangelho','Sequência','Creio','Oração dos Fiéis','Ofertório','Santo','Doxologia Final (Amém)','Pai-Nosso','Cordeiro','Comunhão','Pós-Comunhão','Final','Adoração','Canto Mariano']
+const momentos = ['Refrão orante','Abertura','Aspersão','Perdão','Glória','Salmo','Aclam. ao Evangelho','Sequência','Creio','Oração dos Fiéis','Ofertório','Santo','Doxologia Final (Amém)','Pai-Nosso','Cordeiro','Comunhão','Pós-Comunhão','Final','Adoração','Canto Mariano']
 
 const form = ref({
   nome: '',
@@ -242,6 +247,7 @@ const form = ref({
   fonteBiblica: '',
   rascunho: false,
   sugestao: false,
+  ritmo: '',
   observacoes: '',
   anos: [] as string[],
   tempos: [] as string[],
@@ -301,6 +307,7 @@ if (!isNovo) {
     cifra: canto.cifra || '',
     fonteBiblica: canto.fonteBiblica || '',
     rascunho: canto.rascunho,
+    ritmo: canto.ritmo || '',
     observacoes: canto.observacoes || '',
     anos: JSON.parse(canto.anos) || [],
     tempos: JSON.parse(canto.tempos) || [],
