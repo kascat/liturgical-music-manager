@@ -12,6 +12,9 @@
           <input v-model="form.sugestao" type="checkbox" />
           <span>Sugestão</span>
         </label>
+        <NuxtLink v-if="!isNovo" :to="`/canto/${id}`" class="btn btn-secondary btn-sm">
+          👁️ Ver canto
+        </NuxtLink>
         <button class="btn btn-primary" :disabled="salvando" @click="salvar">
           {{ salvando ? 'Salvando...' : 'Salvar' }}
         </button>

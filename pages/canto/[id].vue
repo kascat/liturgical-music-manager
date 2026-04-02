@@ -2,7 +2,12 @@
   <div class="canto-page">
     <header class="canto-header">
       <button class="back-btn" @click="$router.back()">‹ Voltar</button>
-      <NuxtLink v-if="canto" :to="`/imprimir?cantos=${canto.id}`" class="btn btn-secondary btn-sm">🖨️ Imprimir</NuxtLink>
+      <div class="top-btns">
+        <NuxtLink v-if="estaLogado" :to="`/admin/cantos/${id}`" class="btn btn-secondary btn-sm">
+          ✏️ Editar
+        </NuxtLink>
+        <NuxtLink v-if="canto" :to="`/imprimir?cantos=${canto.id}`" class="btn btn-secondary btn-sm">🖨️ Imprimir</NuxtLink>
+      </div>
     </header>
 
     <div v-if="pending" class="loading-state">Carregando...</div>
@@ -21,15 +26,9 @@
         <div v-if="canto.fonteBiblica" class="fonte-biblica">📖 {{ canto.fonteBiblica }}</div>
       </div>
 
-      <!-- Player YouTube -->
-      <div v-if="videoEmbed" class="video-wrap">
-        <iframe
-          :src="videoEmbed"
-          frameborder="0"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-          allowfullscreen
-          class="video-iframe"
-        />
+      <!-- Player -->
+      <div v-if="linkEmbed" class="video-wrap">
+        <MediaEmbed :key="linkEmbed" :url="linkEmbed" />
       </div>
 
       <!-- Cifra -->
@@ -91,7 +90,7 @@
             <!-- Ações à direita -->
             <div class="link-actions">
               <button
-                v-if="['Audio', 'Video'].includes(link.tipo) && link.url"
+                v-if="['Audio', 'Video'].includes(link.tipo) && link.url && !isYouTube(link.url)"
                 type="button"
                 @click.stop.prevent="download(link)"
                 :disabled="(downloading[link.id] ?? false) || Object.values(downloading)?.some((d)=>d)"
@@ -129,9 +128,12 @@
 
 <script setup lang="ts">
 import { renderCifraTransposta } from '~/composables/useCifra'
+import MediaEmbed from "~/components/MediaEmbed.vue";
 
 const route = useRoute()
 const id = route.params.id as string
+
+const { isLoggedIn: estaLogado } = useAuth()
 
 const toast = ref('')
 
@@ -158,13 +160,9 @@ const cifraRenderizada = computed(() => {
   return renderCifraTransposta(canto.value.cifra, transpose.value, prefer as any)
 })
 
-const videoEmbed = computed(() => {
-  if (!canto.value?.links) return null
-  const videoLink = canto.value.links.find((l: any) => l.tipo === 'Video' && l.exibirVisualizacao)
-  if (!videoLink) return null
-  const match = videoLink.url.match(/(?:youtube\.com\/watch\?v=|youtu\.be\/)([a-zA-Z0-9_-]{11})/)
-  if (!match) return null
-  return `https://www.youtube.com/embed/${match[1]}`
+const linkEmbed = computed(() => {
+  const link = canto.value?.links?.find((l: any) => l.exibirVisualizacao)
+  return link?.url || null
 })
 
 const outrosLinks = computed(() => {
@@ -185,6 +183,10 @@ function tipoIcon(tipo: string) {
 function mostrarToast(msg: string) {
   toast.value = msg
   setTimeout(() => { toast.value = '' }, 2500)
+}
+
+function isYouTube(url: string) {
+  return url.includes('youtube.com') || url.includes('youtu.be')
 }
 
 async function download(link: object) {
@@ -253,12 +255,13 @@ useHead({ title: canto.value ? `${canto.value.nome} — Cantos Litúrgicos` : 'C
 .tag-ano { background: #e8f0fe; color: #1a56db; }
 .fonte-biblica { font-size: 0.85rem; color: var(--text-muted); }
 
-.btn-download { color: white; background: #dc2020;}
-.btn-download:hover { background: #ff2f2f; }
+.top-btns { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+
+.btn-download { color: white; background: #204cdc;}
+.btn-download:hover { background: #305ef1; }
 .btn-download:disabled { opacity: 0.5; cursor: not-allowed; }
 
-.video-wrap { margin-bottom: 1rem; border-radius: var(--radius-lg); overflow: hidden; aspect-ratio: 16/9; background: #000; }
-.video-iframe { width: 100%; height: 100%; display: block; }
+.video-wrap { margin-bottom: 1rem; }
 
 .cifra-section { margin-bottom: 1rem; }
 .transpose-bar { display: flex; align-items: center; justify-content: flex-end; gap: 0.5rem; margin-bottom: 0.35rem; }

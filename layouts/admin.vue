@@ -40,9 +40,9 @@
           <span class="nav-icon">💾</span>
           <span>Backup</span>
         </NuxtLink>
-        <NuxtLink to="/admin/cookies" class="nav-item" active-class="active">
-          <span class="nav-icon">🍪</span>
-          <span>Cookies YouTube</span>
+        <NuxtLink to="/admin/drive" class="nav-item" active-class="active" @click="sidebarAberta = false">
+          <span class="nav-icon">📁</span>
+          <span>Drive</span>
         </NuxtLink>
       </nav>
     </aside>

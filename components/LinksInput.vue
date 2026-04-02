@@ -6,11 +6,11 @@
         <span class="link-tipo-badge">{{ link.tipo }}</span>
         <span class="link-url">{{ link.url }}</span>
         <span v-if="link.descricao" class="link-desc">— {{ link.descricao }}</span>
-        <label v-if="link.tipo === 'Video'" class="exibir-label" title="Exibir player na tela do canto">
+        <label v-if="['Video', 'Audio'].includes(link.tipo)" class="exibir-label" title="Exibir player na tela do canto">
           <input
             type="checkbox"
             :checked="link.exibirVisualizacao"
-            :disabled="!link.exibirVisualizacao && temVideoMarcado(i)"
+            :disabled="!link.exibirVisualizacao && temExibicaoMarcada(i)"
             @change="toggleExibir(i)"
           />
           <span>Exibir</span>
@@ -61,8 +61,8 @@ function tipoIcon(tipo: string) {
   return icons[tipo] || '🔗'
 }
 
-function temVideoMarcado(excluirIndex: number): boolean {
-  return props.modelValue.some((l, i) => i !== excluirIndex && l.tipo === 'Video' && l.exibirVisualizacao)
+function temExibicaoMarcada(excluirIndex: number): boolean {
+  return props.modelValue.some((l, i) => i !== excluirIndex && ['Video', 'Audio'].includes(l.tipo) && l.exibirVisualizacao)
 }
 
 function toggleExibir(i: number) {

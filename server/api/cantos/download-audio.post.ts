@@ -29,11 +29,6 @@ function normalizeYouTubeUrl(url: string) {
   return url
 }
 
-function getCookiePath(): string | null {
-  const cookiePath = path.resolve(process.cwd(), 'data/youtube-cookies.txt')
-  return fs.existsSync(cookiePath) ? cookiePath : null
-}
-
 function runYtDlp(args: string[]) {
   return new Promise<void>((resolve, reject) => {
     const proc = spawn('yt-dlp', args)
@@ -81,7 +76,6 @@ export default defineEventHandler(async (event) => {
   const tempDir = fs.mkdtempSync(path.join(os.tmpdir(), 'yt-'))
 
   const isProd = process.env.NODE_ENV === 'production'
-  const cookiePath = useYouTube && isProd ? getCookiePath() : null
 
   try {
     // 👉 PROD usa fallback no título
@@ -90,12 +84,8 @@ export default defineEventHandler(async (event) => {
       isProd ? '%(title,unknown)s.%(ext)s' : '%(title)s.%(ext)s'
     )
 
-    // 👉 args mais estáveis (android primeiro)
-    const playerClient = cookiePath ? 'web' : 'android'
-
     const baseArgs: string[] = [
       '--js-runtimes', 'node',
-      '--extractor-args', `youtube:player_client=${playerClient}`,
       '-f', 'bestaudio/best',
       '-x',
       '--audio-format', 'mp3',
@@ -106,24 +96,8 @@ export default defineEventHandler(async (event) => {
       url
     ]
 
-    // -------- execução com fallback --------
-    try {
-      console.log('[download] tentativa SEM cookie')
-      await runYtDlp(baseArgs)
-    } catch (err1: any) {
-      console.warn('[download] falhou sem cookie:', err1.message)
-
-      if (cookiePath) {
-        console.log('[download] tentando COM cookie:', cookiePath)
-
-        await runYtDlp([
-          '--cookies', cookiePath,
-          ...baseArgs
-        ])
-      } else {
-        throw err1
-      }
-    }
+    // -------- download --------
+    await runYtDlp(baseArgs)
 
     // -------- localizar arquivo --------
     const files = fs.readdirSync(tempDir)

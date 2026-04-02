@@ -10,6 +10,14 @@
   </div>
 </template>
 
+<script setup lang="ts">
+const { fetchUser } = useAuth()
+
+onMounted(async () => {
+  await fetchUser()
+})
+</script>
+
 <style scoped>
 .public-layout { min-height: 100vh; background: var(--bg-secondary); }
 
