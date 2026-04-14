@@ -69,7 +69,7 @@
       </section>
 
       <!-- Outros cantos (genéricos do tempo) em accordion por momento -->
-      <section v-if="dados.cantosGenericos.length > 0" class="dia-section outros-cantos">
+      <section v-if="outrosPorMomento.length > 0" class="dia-section outros-cantos">
         <h2 class="dia-titulo">Outros cantos</h2>
         <div v-for="momento in outrosPorMomento" :key="momento.nome" class="accordion">
           <button class="accordion-header" @click="toggleAccordion(momento.nome)">
@@ -79,21 +79,22 @@
           </button>
           <div v-if="accordionAbertos.has(momento.nome)" class="accordion-body">
             <div
-              v-for="canto in momento.cantos"
-              :key="canto.id"
+              v-for="item in momento.cantos"
+              :key="`${item.origem}-${item.canto.id}`"
               class="canto-item"
-              :class="{ selecionado: selecionados.includes(canto.id) }"
+              :class="{ selecionado: selecionados.includes(item.canto.id) }"
             >
               <label class="canto-checkbox">
-                <input type="checkbox" :value="canto.id" v-model="selecionados" />
+                <input type="checkbox" :value="item.canto.id" v-model="selecionados" />
               </label>
-              <NuxtLink :to="`/canto/${canto.id}`" class="canto-link">
+              <NuxtLink :to="`/canto/${item.canto.id}`" class="canto-link">
                 <div class="canto-info">
-                  <span class="canto-nome">{{ canto.nome }}</span>
+                  <span class="canto-nome">{{ item.canto.nome }}</span>
                   <div class="canto-meta">
-                    <span v-if="parseArray(canto.artistas).length" class="canto-artistas">{{ parseArray(canto.artistas).join(', ') }}</span>
-                    <span v-if="canto.fonteBiblica" class="canto-biblica">📖 {{ canto.fonteBiblica }}</span>
-                    <span v-if="canto.sugestao" class="badge-sugestao">Sugestão (Sem cifra)</span>
+                    <span v-if="parseArray(item.canto.artistas).length" class="canto-artistas">{{ parseArray(item.canto.artistas).join(', ') }}</span>
+                    <span v-if="item.canto.fonteBiblica" class="canto-biblica">📖 {{ item.canto.fonteBiblica }}</span>
+                    <span v-if="item.origem === 'semana'" class="canto-origem">da semana</span>
+                    <span v-if="item.canto.sugestao" class="badge-sugestao">Sugestão (Sem cifra)</span>
                   </div>
                 </div>
                 <span class="canto-seta">›</span>
@@ -125,7 +126,7 @@ const linkPocketTerco = computed(() => {
   return `https://pocketterco.com.br/liturgia/${dia}/${mes}/${ano}`
 })
 
-const ORDEM_MOMENTOS = ['Abertura','Aspersão','Perdão','Glória','Salmo','Aclam. ao Evangelho','Sequência','Creio','Oração dos Fiéis','Ofertório','Santo','Doxologia Final (Amém)','Pai-Nosso','Cordeiro','Comunhão','Pós-Comunhão','Final','Adoração','Canto Mariano']
+const ORDEM_MOMENTOS = ['Refrão orante','Abertura','Aspersão','Perdão','Glória','Salmo','Aclam. ao Evangelho','Sequência','Creio','Oração dos Fiéis','Ofertório','Santo','Doxologia Final (Amém)','Pai-Nosso','Cordeiro','Comunhão','Pós-Comunhão','Final','Adoração','Canto Mariano','Batismo','Crisma','Velas']
 
 function parseArray(json: string): string[] {
   try { return JSON.parse(json) } catch { return [] }
@@ -154,7 +155,6 @@ function todosCantosPropriosPorMomento(dia: any) {
   }
 
   for (const item of dia.cantos || []) adicionar(item.canto, 'dia')
-  for (const item of dia.cantosSemana || []) adicionar(item.canto, 'semana')
 
   return Object.values(grupos).sort((a, b) => {
     const ia = ORDEM_MOMENTOS.indexOf(a.nome), ib = ORDEM_MOMENTOS.indexOf(b.nome)
@@ -164,18 +164,30 @@ function todosCantosPropriosPorMomento(dia: any) {
   })
 }
 
-// Outros cantos agrupados por momento
+// Outros cantos — merge semana (primeiro) + genéricos por momento
 const outrosPorMomento = computed(() => {
-  const grupos: Record<string, { nome: string; cantos: any[] }> = {}
-  for (const canto of dados.value?.cantosGenericos || []) {
+  const grupos: Record<string, { nome: string; cantos: { canto: any; origem: string }[] }> = {}
+
+  const adicionar = (canto: any, origem: string) => {
     const momentos: string[] = parseArray(canto.momentos)
     const lista = momentos.length ? momentos : ['_outros']
     for (const m of lista) {
       const nome = m === '_outros' ? 'Outros' : m
       if (!grupos[nome]) grupos[nome] = { nome, cantos: [] }
-      if (!grupos[nome].cantos.some((c: any) => c.id === canto.id)) grupos[nome].cantos.push(canto)
+      if (!grupos[nome].cantos.some(c => c.canto.id === canto.id)) {
+        grupos[nome].cantos.push({ canto, origem })
+      }
     }
   }
+
+  // Cantos da semana de cada dia (primeiro)
+  for (const dia of dados.value?.dias || []) {
+    for (const item of dia.cantosSemana || []) adicionar(item.canto, 'semana')
+  }
+
+  // Cantos genéricos do tempo (depois)
+  for (const canto of dados.value?.cantosGenericos || []) adicionar(canto, 'generico')
+
   return Object.values(grupos).sort((a, b) => {
     const ia = ORDEM_MOMENTOS.indexOf(a.nome), ib = ORDEM_MOMENTOS.indexOf(b.nome)
     if (ia === -1 && ib === -1) return a.nome.localeCompare(b.nome)
@@ -190,7 +202,6 @@ function toggleAccordion(nome: string) {
   accordionAbertos.value = new Set(accordionAbertos.value)
 }
 
-function cancelarSelecao() { modoSelecao.value = false; selecionados.value = [] }
 function irParaImpressao() { navigateTo(`/imprimir?cantos=${selecionados.value.join(',')}`) }
 
 useHead({ title: `${dataFormatada.value} — Cantos Litúrgicos` })

@@ -197,8 +197,8 @@ async function main() {
   for (let semana = 1; semana <= 8; semana++) {
     const semanaId = semanasMap.get(`pascal-${semana}`)!
     for (let dia = 0; dia <= 6; dia++) {
-      // Pular Pentecostes (semana 8, domingo)
-      if (semana === 8 && dia === 0) continue
+      // Pular Pentecostes e Ascensão do Senhor (semana 7 e 8, domingo)
+      if ((semana === 7 || semana === 8) && dia === 0) continue
       const nomeDia = diasSemanaMap[dia]
       await prisma.diasLiturgicos.create({
         data: {
@@ -212,7 +212,7 @@ async function main() {
 
   // Solenidades pascais
   await prisma.diasLiturgicos.create({
-    data: { nome: 'Ascensão do Senhor', tempo: 'pascal', diaSemana: 4 },
+    data: { nome: 'Ascensão do Senhor', tempo: 'pascal', diaSemana: 0 },
   })
   await prisma.diasLiturgicos.create({
     data: { nome: 'Pentecostes', tempo: 'pascal', diaSemana: 0 },

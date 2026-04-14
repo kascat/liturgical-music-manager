@@ -119,8 +119,8 @@ export function calcularDatasLiturgicas(ano: number): DatasLiturgicas {
   // Quarta de Cinzas: Páscoa - 46
   const quartaCinzas = addDias(pascoa, -46)
 
-  // Ascensão: Páscoa + 39 (Quinta-feira)
-  const ascensao = addDias(pascoa, 39)
+  // Ascensão: Páscoa + 39, Quinta-feira porém celebrado no domíngo = Páscoa + 42
+  const ascensao = addDias(pascoa, 42)
 
   // Pentecostes: Páscoa + 49
   const pentecostes = addDias(pascoa, 49)
@@ -297,7 +297,7 @@ function calcularSemanaEEspecial(
   // ── PASCAL ──
   if (tempo === 'pascal') {
     if (dataStr === formatDate(datas.pascoa)) return { especial: 'Domingo de Páscoa — Ressurreição do Senhor' }
-    if (dataStr === formatDate(datas.ascensao)) return { especial: 'Ascensão do Senhor', semanaNumero: 6 }
+    if (dataStr === formatDate(datas.ascensao)) return { especial: 'Ascensão do Senhor', semanaNumero: 7 }
     if (dataStr === formatDate(datas.pentecostes)) return { especial: 'Pentecostes', semanaNumero: 8 }
 
     const diffDias = Math.floor((d.getTime() - datas.pascoa.getTime()) / 86400000)
