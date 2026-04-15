@@ -77,7 +77,7 @@
         <h2 class="section-title">Cifra</h2>
         <p class="section-hint">Cole o texto em formato monoespaçado. Linhas com apenas acordes serão destacadas automaticamente na visualização.</p>
         <div class="form-group">
-          <textarea v-model="form.cifra" class="form-textarea" placeholder="C       G7      C&#10;Texto da cifra aqui..." />
+          <textarea v-model="form.cifra" class="form-textarea" style="font-size: 0.875rem;" placeholder="C       G7      C&#10;Texto da cifra aqui..." />
         </div>
       </section>
 
