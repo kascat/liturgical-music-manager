@@ -1,5 +1,5 @@
 <template>
-  <div class="imprimir-page">
+  <div class="imprimir-page" :class="{ 'com-sidebar': modoEdicao }">
     <!-- Topbar (não imprime) -->
     <header class="imprimir-topbar no-print">
       <NuxtLink to="/" class="topbar-logo">🎵 Cantos Litúrgicos</NuxtLink>
@@ -32,65 +32,71 @@
       </button>
     </div>
 
+    <!-- Wrapper do layout — sidebar + conteudo -->
+    <div class="imprimir-layout">
+
     <!-- Seções de edição — só aparecem no modo edição -->
     <template v-if="modoEdicao">
-      <!-- Buscar e adicionar cantos (não imprime) -->
-      <div class="opcoes-card no-print">
-        <h3>Adicionar cantos:</h3>
-        <div class="busca-canto">
-          <input
-            v-model="buscaCanto"
-            type="text"
-            class="form-input"
-            placeholder="Buscar por nome..."
-            @input="onBuscaCanto"
-          />
-          <div v-if="resultadosBusca.length" class="busca-resultados">
-            <button
-              v-for="c in resultadosBusca"
-              :key="c.id"
-              type="button"
-              class="busca-item"
-              :disabled="cantosOrdenados.some(x => x.id === c.id)"
-              @click="adicionarCanto(c)"
-            >
-              <div>
-                <div class="busca-nome">{{ c.nome }}</div>
-                <div v-if="artistasStr(c)" class="busca-artistas">{{ artistasStr(c) }}</div>
-              </div>
-              <span v-if="cantosOrdenados.some(x => x.id === c.id)" class="ja-adicionado">já adicionado</span>
-              <span v-else class="busca-add">+</span>
-            </button>
+      <!-- Painel lateral de edição e opções (não imprime) -->
+      <div class="editor-sidebar no-print">
+        <!-- Opções de impressão -->
+        <div class="opcoes-card">
+          <h3>Incluir na impressão:</h3>
+          <div class="opcoes-grid">
+            <label class="opcao-label"><input v-model="opcoes.cifra" type="checkbox" /> Cifras</label>
+            <label class="opcao-label"><input v-model="opcoes.ritmo" type="checkbox" /> Ritmo/compasso</label>
+            <label class="opcao-label"><input v-model="opcoes.momento" type="checkbox" /> Momento da missa</label>
+            <label class="opcao-label"><input v-model="opcoes.artista" type="checkbox" /> Artista</label>
+            <label class="opcao-label"><input v-model="opcoes.fonteBiblica" type="checkbox" /> Fonte bíblica</label>
+            <label class="opcao-label"><input v-model="opcoes.links" type="checkbox" /> Links</label>
           </div>
         </div>
-      </div>
 
-      <!-- Lista de cantos para ordenar (não imprime) -->
-      <div class="ordenar-card no-print">
-        <h3>Ordenar cantos:</h3>
-        <div class="ordenar-lista">
-          <div v-for="(canto, i) in cantosOrdenados" :key="canto.id" class="ordenar-item">
-            <span class="ordenar-num">{{ i + 1 }}</span>
-            <span class="ordenar-nome">{{ canto.nome }}</span>
-            <div class="ordenar-btns">
-              <button :disabled="i === 0" @click="moverCima(i)">▲</button>
-              <button :disabled="i === cantosOrdenados.length - 1" @click="moverBaixo(i)">▼</button>
-              <button class="remover-btn" @click="removerCanto(i)" title="Remover este canto">✕</button>
+        <!-- Buscar e adicionar cantos -->
+        <div class="opcoes-card">
+          <h3>Adicionar cantos:</h3>
+          <div class="busca-canto">
+            <input
+              v-model="buscaCanto"
+              type="text"
+              class="form-input"
+              placeholder="Buscar por nome..."
+              @input="onBuscaCanto"
+            />
+            <div v-if="resultadosBusca.length" class="busca-resultados">
+              <button
+                v-for="c in resultadosBusca"
+                :key="c.id"
+                type="button"
+                class="busca-item"
+                :disabled="cantosOrdenados.some(x => x.id === c.id)"
+                @click="adicionarCanto(c)"
+              >
+                <div>
+                  <div class="busca-nome">{{ c.nome }}</div>
+                  <div v-if="artistasStr(c)" class="busca-artistas">{{ artistasStr(c) }}</div>
+                </div>
+                <span v-if="cantosOrdenados.some(x => x.id === c.id)" class="ja-adicionado">já adicionado</span>
+                <span v-else class="busca-add">+</span>
+              </button>
             </div>
           </div>
         </div>
-      </div>
 
-      <!-- Opções de impressão (não imprime) -->
-      <div class="opcoes-card no-print">
-        <h3>Incluir na impressão:</h3>
-        <div class="opcoes-grid">
-          <label class="opcao-label"><input v-model="opcoes.cifra" type="checkbox" /> Cifras</label>
-          <label class="opcao-label"><input v-model="opcoes.ritmo" type="checkbox" /> Ritmo/compasso</label>
-          <label class="opcao-label"><input v-model="opcoes.momento" type="checkbox" /> Momento da missa</label>
-          <label class="opcao-label"><input v-model="opcoes.artista" type="checkbox" /> Artista</label>
-          <label class="opcao-label"><input v-model="opcoes.fonteBiblica" type="checkbox" /> Fonte bíblica</label>
-          <label class="opcao-label"><input v-model="opcoes.links" type="checkbox" /> Links</label>
+        <!-- Lista de cantos para ordenar -->
+        <div class="ordenar-card">
+          <h3>Ordenar cantos:</h3>
+          <div class="ordenar-lista">
+            <div v-for="(canto, i) in cantosOrdenados" :key="canto.id" class="ordenar-item">
+              <span class="ordenar-num">{{ i + 1 }}</span>
+              <span class="ordenar-nome">{{ canto.nome }}</span>
+              <div class="ordenar-btns">
+                <button :disabled="i === 0" @click="moverCima(i)">▲</button>
+                <button :disabled="i === cantosOrdenados.length - 1" @click="moverBaixo(i)">▼</button>
+                <button class="remover-btn" @click="removerCanto(i)" title="Remover este canto">✕</button>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </template>
@@ -130,7 +136,7 @@
           <span class="toolbar-hint">Selecione texto e clique N para negrito · Delete/Backspace para apagar</span>
         </div>
 
-        <div v-if="modoEdicao" class="transpose-controls">
+        <div v-if="modoEdicao && opcoes.cifra" class="transpose-controls">
           <button class="toolbar-btn" title="Restaurar cifra original" @click="resetId(canto.id)">
             ↺ Restaurar cifra e tom
           </button>
@@ -156,29 +162,25 @@
           </div>
         </div>
 
-        <!-- Cifra — só exibe se opcoes.cifra -->
-        <template v-if="opcoes.cifra">
-          <div
-            v-if="canto.cifra"
-            class="cifra-editor"
-            :contenteditable="modoEdicao ? 'true' : 'false'"
-            @mouseup="atualizarSelecao"
-            v-html="cifrasEditadas[canto.id] || renderizarCifraDo(canto)"
-          />
-          <div v-else class="sem-cifra-imp">Cifra não cadastrada.</div>
-        </template>
-
-        <!-- Sem cifra: mostrar só letra (remove linhas de acordes) -->
-        <template v-else-if="canto.cifra">
-          <div class="cifra-editor letra-apenas" v-html="apenasLetra(canto.cifra)" />
-        </template>
+        <!-- Editor de cifra/letra: sempre renderiza; oculta acordes via CSS quando opcoes.cifra=false -->
+        <div
+          v-if="canto.cifra"
+          class="cifra-editor"
+          :class="{ 'hide-chords': !opcoes.cifra }"
+          :contenteditable="modoEdicao ? 'true' : 'false'"
+          @mouseup="atualizarSelecao"
+          @input="onEditorInput(canto.id, $event)"
+          :data-canto-id="canto.id"
+        />
+        <div v-else class="sem-cifra-imp">Cifra não cadastrada.</div>
       </div>
     </div>
+    </div><!-- /imprimir-layout -->
   </div>
 </template>
 
 <script setup lang="ts">
-import { renderCifra, renderCifraTransposta } from '~/composables/useCifra'
+import { renderCifraTransposta } from '~/composables/useCifra'
 
 definePageMeta({ layout: false })
 useHead({ title: 'Lista de cantos' })
@@ -204,30 +206,41 @@ function getTranspose(id: number): number { return transposeById.value[id] ?? 0 
 function setTranspose(id: number, v: number) {
   const clamped = Math.max(-6, Math.min(6, v))
   transposeById.value = { ...transposeById.value, [id]: clamped }
+  // Aplicar transposição diretamente sobre o conteúdo exibido (se houver)
+  nextTick(() => applyTransposeToEditor(id))
 }
 function incId(id: number) { setTranspose(id, getTranspose(id) + 1) }
 function decId(id: number) { setTranspose(id, getTranspose(id) - 1) }
 function resetId(id: number) {
-  const next = { ...transposeById.value }
-  delete next[id]
-  transposeById.value = next
-  // Limpa cifra editada para re-renderizar
-  const nextC = { ...cifrasEditadas.value }
-  delete nextC[id]
-  cifrasEditadas.value = nextC
+  const nextT = { ...transposeById.value }; delete nextT[id]; transposeById.value = nextT
+  const nextP = { ...preferFlatsById.value }; delete nextP[id]; preferFlatsById.value = nextP
+  const nextC = { ...cifrasEditadas.value }; delete nextC[id]; cifrasEditadas.value = nextC
+  const nextB = { ...htmlBaseById.value }; delete nextB[id]; htmlBaseById.value = nextB
+  initEditor(id)
 }
 
 function getPreferFlats(id: number): boolean { return preferFlatsById.value[id] ?? false }
 function setPreferFlats(id: number, val: boolean) {
   if (getTranspose(id) === 0) return
   preferFlatsById.value = { ...preferFlatsById.value, [id]: val }
+  // Reaplicar apenas grafia (#/b) sem mudar o tom
+  nextTick(() => applyTransposeToEditor(id))
 }
 
 onMounted(async () => {
   const resultados = await Promise.all(ids.map((id) => $fetch<any>(`/api/cantos/${id}`)))
   cantosOrdenados.value = resultados.filter(Boolean)
-  // Sincroniza a query string com a ordem inicial carregada (normaliza ids válidos)
   syncQueryString()
+  await nextTick()
+  cantosOrdenados.value.forEach((c: any) => initEditor(c.id))
+})
+
+// Quando canto é adicionado, inicializa seu editor
+watch(() => cantosOrdenados.value.length, async () => {
+  await nextTick()
+  cantosOrdenados.value.forEach((c: any) => {
+    if (!cifrasEditadas.value[c.id]) initEditor(c.id)
+  })
 })
 
 function artistas(canto: any): string[] { try { return JSON.parse(canto.artistas) } catch { return [] } }
@@ -237,26 +250,8 @@ function tipoIcon(tipo: string) {
   return icons[tipo] || '🔗'
 }
 
-function renderizarCifraDo(canto: any) {
-  const t = getTranspose(canto.id)
-  const prefer = t !== 0 ? getPreferFlats(canto.id) : undefined
-  // Quando t = 0 e sem preferência explícita, mantém a renderização original.
-  return renderCifraTransposta(canto.cifra, t, prefer as any)
-}
-
 function artistasStr(canto: any): string {
   try { return JSON.parse(canto.artistas).join(', ') } catch { return '' }
-}
-
-// Remove linhas que são apenas acordes (mantém só a letra)
-const CHORD_LINE_REGEX = /^[\s]*([A-G](#|b)?(m|M|maj|min|dim|aug|sus2|sus4|add9|7|9|11|13|m7|M7|maj7|6|5|4|2)?(\/(#|b)?[A-G])?(\s+|$))+$/
-
-function apenasLetra(cifra: string): string {
-  if (!cifra) return ''
-  const linhas = cifra.split('\n')
-  const filtradas = linhas.filter(linha => !CHORD_LINE_REGEX.test(linha))
-  // Escapar HTML e retornar
-  return filtradas.map(l => l.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')).join('\n')
 }
 
 function onBuscaCanto() {
@@ -309,6 +304,57 @@ function removerCanto(i: number) {
 
 function atualizarSelecao() { /* mantém seleção ativa */ }
 
+function onEditorInput(id: number, ev: Event) {
+  const el = ev.target as HTMLElement
+  cifrasEditadas.value = { ...cifrasEditadas.value, [id]: el.innerHTML }
+}
+
+// HTML base (acordes no tom 0) — referência imutável para transposição correta
+const htmlBaseById = ref<Record<number, string>>({})
+
+// Inicializa o editor de um canto no DOM
+function initEditor(id: number) {
+  const canto = cantosOrdenados.value.find((c: any) => c.id === id)
+  if (!canto?.cifra) return
+  nextTick(() => {
+    const el = document.querySelector(`.cifra-editor[data-canto-id="${id}"]`) as HTMLElement | null
+    if (!el) return
+    const html = renderCifraTransposta(canto.cifra, 0, undefined)
+    // Guardar html base para usar como referência em transposições
+    htmlBaseById.value = { ...htmlBaseById.value, [id]: html }
+    el.innerHTML = html
+    cifrasEditadas.value = { ...cifrasEditadas.value, [id]: html }
+  })
+}
+
+// Aplica transposição usando SEMPRE os acordes do htmlBase como referência,
+// substituindo apenas o textContent dos .cifra-acordes no editor atual.
+// Assim as edições de letra/estrutura do usuário são preservadas.
+function applyTransposeToEditor(id: number) {
+  const el = document.querySelector(`.cifra-editor[data-canto-id="${id}"]`) as HTMLElement | null
+  if (!el) return
+  const semitones = getTranspose(id)
+  const prefer = semitones !== 0 ? getPreferFlats(id) : undefined
+  const canto = cantosOrdenados.value.find((c: any) => c.id === id)
+  if (!canto?.cifra) return
+
+  // Usar html base como fonte dos acordes originais
+  const baseHtml = htmlBaseById.value[id] || renderCifraTransposta(canto.cifra, 0, undefined)
+  const baseEl = document.createElement('div')
+  baseEl.innerHTML = baseHtml
+  const baseAcordes = Array.from(baseEl.querySelectorAll('.cifra-acordes'))
+
+  // Substituir textContent de cada acorde/linha no editor usando o valor BASE para depois reaplicar a transposição
+  const editorAcordes = Array.from(el.querySelectorAll('.cifra-acordes'))
+  editorAcordes.forEach((node, idx) => {
+    node.textContent = baseAcordes[idx]?.textContent || node.textContent || ''
+  })
+
+  el.innerHTML = renderCifraTransposta(el.textContent, semitones, prefer as any)
+
+  cifrasEditadas.value = { ...cifrasEditadas.value, [id]: el.innerHTML }
+}
+
 function aplicarNegrito() {
   document.execCommand('bold', false)
 }
@@ -318,13 +364,20 @@ function imprimir() { window.print() }
 async function exportarDocx() {
   exportando.value = true
   try {
-    // Coletar cifras renderizadas/formatadas como HTML do contenteditable
-    // (preserva negrito de linhas de acordes e edições manuais)
+    // Coletar HTML atual do editor (preserva edições)
     const cifrasTexto: Record<number, string> = {}
-    const editors = document.querySelectorAll('.cifra-editor')
-    cantosOrdenados.value.forEach((canto, i) => {
-      if (editors[i]) {
-        cifrasTexto[canto.id] = (editors[i] as HTMLElement).innerHTML
+    cantosOrdenados.value.forEach((canto) => {
+      const el = document.querySelector(`.cifra-editor[data-canto-id="${canto.id}"]`) as HTMLElement | null
+      if (el) {
+        let html = el.innerHTML
+        if (!opcoes.cifra) {
+          // Para exportar sem cifras, remove as linhas de acordes
+          const wrapper = document.createElement('div')
+          wrapper.innerHTML = html
+          wrapper.querySelectorAll('.cifra-acordes').forEach((n) => n.remove())
+          html = wrapper.innerHTML
+        }
+        cifrasTexto[canto.id] = html
       }
     })
 
@@ -398,8 +451,9 @@ function syncQueryString() {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0.875rem 1.5rem;
-  margin: 0 -1rem 1.5rem;
+  padding: 0.875rem 1rem;
+  /* full-bleed: ocupa 100% da largura da viewport */
+  margin: 0 calc(50% - 50vw) 1.5rem;
 }
 
 .transpose-controls { display: flex; align-items: center; gap: 0.35rem; margin-bottom: 0.5rem;}
@@ -441,13 +495,13 @@ function syncQueryString() {
 .opcao-label { display: flex; align-items: center; gap: 0.4rem; font-size: 0.875rem; cursor: pointer; }
 
 .ordenar-lista { display: flex; flex-direction: column; gap: 0.4rem; }
-.ordenar-item { display: flex; align-items: center; gap: 0.75rem; padding: 0.6rem 0.875rem; background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: var(--radius-sm); }
+.ordenar-item { display: flex; align-items: center; gap: 0.5rem; padding: 0.35rem 0.6rem; background: var(--bg-secondary); border: 1px dashed var(--border-color); border-radius: var(--radius-sm); }
 .ordenar-num { font-size: 0.75rem; font-weight: 700; color: var(--text-muted); min-width: 1.25rem; }
-.ordenar-nome { flex: 1; font-size: 0.875rem; font-weight: 500; }
+.ordenar-nome { flex: 1; font-size: 0.85rem; font-weight: 500; }
 .ordenar-btns { display: flex; gap: 0.25rem; }
-.ordenar-btns button { background: var(--bg-hover); border: 1px solid var(--border-color); border-radius: 4px; width: 1.75rem; height: 1.75rem; cursor: pointer; font-size: 0.75rem; display: flex; align-items: center; justify-content: center; }
+.ordenar-btns button { background: var(--bg-primary); border: 1px solid var(--border-color); border-radius: 4px; width: 1.5rem; height: 1.5rem; cursor: pointer; font-size: 0.7rem; display: flex; align-items: center; justify-content: center; }
 .ordenar-btns button:disabled { opacity: 0.3; cursor: not-allowed; }
-.ordenar-btns button:not(:disabled):hover { background: var(--border-color); }
+.ordenar-btns button:not(:disabled):hover { background: var(--bg-hover); }
 .ordenar-btns .remover-btn { color: #b91c1c; }
 
 .canto-impressao { margin-bottom: 2.5rem; padding-bottom: 2rem; border-bottom: 2px solid var(--border-color); }
@@ -475,8 +529,8 @@ function syncQueryString() {
   outline: none;
   min-height: 4rem;
 }
+.cifra-editor.hide-chords :deep(.cifra-acordes) { display: none !important; }
 .cifra-editor[contenteditable="true"]:focus { border-color: var(--color-primary); }
-.letra-apenas { color: var(--text-secondary); }
 
 .cifra-toolbar { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem; }
 .toolbar-btn { background: var(--bg-primary); color: var(--text-secondary); border: 1px solid var(--border-color); border-radius: 4px; padding: 0.20rem 0.6rem; cursor: pointer; font-size: 0.875rem; display: flex; align-items: center; justify-content: center; }
@@ -502,6 +556,7 @@ function syncQueryString() {
   body { background: white; }
   .imprimir-page { max-width: 100%; padding: 0; }
   .cifra-editor { border: none; background: white; padding: 0; white-space: pre-wrap; }
+  .cifra-editor.hide-chords :deep(.cifra-acordes) { display: none !important; }
   .canto-impressao { margin-bottom: 0.5rem; padding-bottom: 0; page-break-inside: avoid; border-bottom: 1px solid #ccc; }
 }
 
@@ -521,5 +576,40 @@ function syncQueryString() {
   .topbar-actions .btn-text { display: none; }
   .topbar-actions .btn-export .btn-text { display: none; }
   .topbar-actions .btn-export .btn-mobile-docx { display: inline; }
+}
+
+/* Layout com sidebar no desktop */
+.imprimir-page.com-sidebar {
+  max-width: 1200px;
+}
+
+/* Wrapper — grid só aqui, topbar e titulo ficam fora */
+.imprimir-layout {
+  display: block;
+}
+.imprimir-page.com-sidebar .imprimir-layout {
+  display: grid;
+  grid-template-columns: 320px minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+.imprimir-page.com-sidebar .editor-sidebar {
+  grid-column: 1;
+  align-self: start;
+  position: sticky;
+  top: 80px;
+  max-height: calc(100vh - 100px);
+  overflow-y: auto;
+}
+.imprimir-page.com-sidebar .conteudo-impressao {
+  grid-column: 2;
+}
+
+.conteudo-impressao { max-width: 800px; width: 100%; }
+
+@media (max-width: 960px) {
+  .imprimir-page.com-sidebar .imprimir-layout { display: block; }
+  .imprimir-page.com-sidebar .editor-sidebar { position: static; max-height: none; top: auto; overflow: visible; }
+  .conteudo-impressao { max-width: 100%; }
 }
 </style>

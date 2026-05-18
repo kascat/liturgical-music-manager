@@ -1,82 +1,91 @@
-import { Document, Packer, Paragraph, TextRun } from 'docx'
+import {
+  Document, Packer, Paragraph, TextRun, AlignmentType,
+} from 'docx'
 
-// POST /api/cantos/exportar-docx
-// Body esperado: { cantos: any[], opcoes: { momento?: boolean, artista?: boolean, fonteBiblica?: boolean, links?: boolean }, cifrasEditadas: Record<number, string> }
+interface LinkData { url: string; tipo: string; descricao?: string }
+interface CantoData {
+  id: number
+  nome: string
+  artistas: string
+  cifra?: string | null
+  fonteBiblica?: string | null
+  ritmo?: string | null
+  momentos: string
+  links?: LinkData[]
+}
+
+interface OpcoesPrint {
+  cifra: boolean
+  ritmo: boolean
+  momento: boolean
+  artista: boolean
+  fonteBiblica: boolean
+  links: boolean
+}
+
+const parseArr = (json: string): string[] => { try { return JSON.parse(json) } catch { return [] } }
+
+// Converte HTML do contenteditable em array de TextRun preservando negrito multi-linha
+function htmlParaTextRuns(html: string): TextRun[] {
+  if (!html) return []
+
+  const runs: TextRun[] = []
+
+  // Normaliza <br> para \n
+  let normalized = html
+    .replace(/<br\s*\/?>/gi, '\n')
+    .replace(/&amp;/g, '&')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&nbsp;/g, ' ')
+
+  // Tokenizar: encontrar abertura/fechamento de bold e texto entre tags
+  const tokens: { type: 'bold_open' | 'bold_close' | 'text'; value: string }[] = []
+
+  // Reset regex
+  const combined = /<(\/?)(?:strong|b)(?:\s[^>]*)?>/gi
+  let m: RegExpExecArray | null
+  let lastIndex = 0
+
+  while ((m = combined.exec(normalized)) !== null) {
+    const before = normalized.slice(lastIndex, m.index)
+    if (before) tokens.push({ type: 'text', value: before })
+    if (m[1] === '/') tokens.push({ type: 'bold_close', value: '' })
+    else tokens.push({ type: 'bold_open', value: '' })
+    lastIndex = m.index + m[0].length
+  }
+  const remaining = normalized.slice(lastIndex)
+  if (remaining) tokens.push({ type: 'text', value: remaining })
+
+  let isBold = false
+  for (const token of tokens) {
+    if (token.type === 'bold_open') { isBold = true; continue }
+    if (token.type === 'bold_close') { isBold = false; continue }
+    // Strip remaining HTML tags from text segment
+    const clean = token.value.replace(/<[^>]+>/g, '')
+    if (!clean) continue
+
+    // Split por \n para criar runs separados por quebra de linha
+    const parts = clean.split('\n')
+    parts.forEach((part, idx) => {
+      if (idx > 0) {
+        // Quebra de linha — adiciona run com break
+        runs.push(new TextRun({ text: '', break: 1, font: 'Courier New', size: 18 }))
+      }
+      if (part) {
+        runs.push(new TextRun({ text: part, bold: isBold, font: 'Courier New', size: 18 }))
+      }
+    })
+  }
+
+  return runs.length ? runs : [new TextRun({ text: '', font: 'Courier New', size: 18 })]
+}
+
 export default defineEventHandler(async (event) => {
-  const body = await readBody(event as any)
-  const cantos: any[] = body?.cantos || []
-  const opcoes: any = body?.opcoes || {}
-  const cifrasEditadas: Record<number, string> = body?.cifrasEditadas || {}
-
-  const parseArr = (json: string): string[] => { try { return JSON.parse(json) } catch { return [] } }
-
-  // Sanitização mínima permitida no HTML das cifras: b, strong, br, div
-  const sanitizeAllowed = (html: string): string => {
-    // remove quaisquer tags que não sejam b/strong/br/div
-    return html.replace(/<(?!\/?(?:b|strong|br|div)\b)[^>]*>/gi, '')
-  }
-
-  // Converte <span style="font-weight: ...">...</span> em <strong>...</strong>
-  // Suporta valores: bold, 700, 800, 900 (variações comuns)
-  const normalizeBoldSpans = (html: string): string => {
-    // Normaliza aspas simples/dobras e case-insensitive; não usa lookbehind para compatibilidade
-    return html.replace(
-      /<span\b([^>]*?)style=("|')([^"']*?)font-weight\s*:\s*(bold|[7-9]00)(;[^"']*)?(\2)([^>]*)>([\s\S]*?)<\/span>/gi,
-      (_m, _a1, _q, _before, _weight, _rest, _q2, _a2, inner) => `<strong>${inner}</strong>`
-    )
-  }
-
-  // Converte uma linha HTML simples (com <b>/<strong> opcionais) para runs com/sem bold
-  const parseRunsFromLine = (lineHtml: string): { text: string; bold: boolean }[] => {
-    const runs: { text: string; bold: boolean }[] = []
-    if (!lineHtml) return [{ text: ' ', bold: false }]
-
-    // Converter entidades básicas e remover \r
-    let s = lineHtml
-      .replace(/&nbsp;/gi, ' ')
-      .replace(/\r/g, '')
-    // Quebrar por tags <strong>/<b> preservando conteúdo
-    // Estratégia: trocar </strong>|</b> por marcador, e <strong>|<b> por marcador
-    // Em seguida, varrer alternando estado de bold
-    const OPEN_RE = /<(strong|b)[^>]*>/i
-    const CLOSE_RE = /<\/(strong|b)>/i
-
-    let idx = 0
-    let bold = false
-    while (idx < s.length) {
-      const openM = s.slice(idx).match(OPEN_RE)
-      const closeM = s.slice(idx).match(CLOSE_RE)
-
-      // Próxima tag relevante (open ou close)
-      let nextPos = -1
-      let nextLen = 0
-      let isOpen = false
-      if (openM && (!closeM || openM.index! <= closeM.index!)) {
-        nextPos = idx + (openM.index as number)
-        nextLen = openM[0].length
-        isOpen = true
-      } else if (closeM) {
-        nextPos = idx + (closeM.index as number)
-        nextLen = closeM[0].length
-        isOpen = false
-      }
-
-      if (nextPos === -1) {
-        const tail = s.slice(idx).replace(/<[^>]+>/g, '')
-        if (tail) runs.push({ text: tail, bold })
-        break
-      }
-
-      const plain = s.slice(idx, nextPos).replace(/<[^>]+>/g, '')
-      if (plain) runs.push({ text: plain, bold })
-      // Alternar estado
-      bold = isOpen ? true : false
-      idx = nextPos + nextLen
-    }
-
-    if (runs.length === 0) runs.push({ text: ' ', bold: false })
-    return runs
-  }
+  const body = await readBody(event)
+  const cantos: CantoData[] = body.cantos || []
+  const opcoes: OpcoesPrint = body.opcoes || { cifra: true, ritmo: true, momento: true, artista: true, fonteBiblica: true, links: false }
+  const cifrasEditadas: Record<number, string | undefined> = body.cifrasEditadas || {}
 
   const children: Paragraph[] = []
 
@@ -85,106 +94,82 @@ export default defineEventHandler(async (event) => {
 
     // Separador entre cantos
     if (ci > 0) {
-      children.push(new Paragraph({ children: [new TextRun({ text: '─'.repeat(60), font: 'Courier New', size: 18 })], spacing: { before: 0, after: 0 } }))
+      children.push(new Paragraph({
+        children: [new TextRun({ text: '─'.repeat(60), font: 'Courier New', size: 18 })],
+        spacing: { before: 0, after: 0 },
+      }))
     }
 
-    // Título do canto
-    children.push(
-      new Paragraph({
-        children: [new TextRun({ text: String(canto.nome || ''), bold: true, size: 24, font: 'Courier New' })],
-        spacing: { before: ci === 0 ? 0 : 10, after: 0 },
-      })
-    )
+    // Título
+    children.push(new Paragraph({
+      children: [new TextRun({ text: canto.nome, bold: true, size: 24, font: 'Courier New' })],
+      spacing: { before: ci === 0 ? 0 : 10, after: 0 },
+    }))
 
-    // Metadados opcionais
+    // Metadados
     const meta: string[] = []
-    if (opcoes.momento) {
-      const m = parseArr(canto.momentos)
-      if (m.length) meta.push(m.join(' · '))
-    }
-    if (opcoes.ritmo && canto.ritmo) {
-      meta.push(`🎼 ${canto.ritmo}`)
-    }
-    if (opcoes.artista) {
-      const a = parseArr(canto.artistas)
-      if (a.length) meta.push(a.join(', '))
-    }
-    if (opcoes.fonteBiblica && canto.fonteBiblica) {
-      meta.push(`📖 ${canto.fonteBiblica}`)
-    }
+    if (opcoes.ritmo && canto.ritmo) meta.push(`🎼 ${canto.ritmo}`)
+    if (opcoes.momento) { const m = parseArr(canto.momentos); if (m.length) meta.push(m.join(' · ')) }
+    if (opcoes.artista) { const a = parseArr(canto.artistas); if (a.length) meta.push(a.join(', ')) }
+    if (opcoes.fonteBiblica && canto.fonteBiblica) meta.push(`📖 ${canto.fonteBiblica}`)
 
     if (meta.length) {
-      children.push(
-        new Paragraph({
-          children: [new TextRun({ text: meta.join(' | '), size: 14, color: '555555', font: 'Courier New', bold: true, italics: true })],
-          spacing: { before: 0, after: 0 },
-        })
-      )
+      children.push(new Paragraph({
+        children: [new TextRun({ text: meta.join('  |  '), size: 14, color: '555555', font: 'Courier New', italics: true })],
+        spacing: { before: 0, after: 0 },
+      }))
     }
 
-    // Links opcionais: formato "Tipo[/descrição]: URL"
-    if (opcoes.links && Array.isArray(canto.links) && canto.links.length) {
+    // Links
+    if (opcoes.links && canto.links?.length) {
       for (const link of canto.links) {
-        const label = link?.descricao ? `${link.tipo}: ${link.descricao}` : `${link?.tipo || 'Link'}`
-        children.push(
-          new Paragraph({
-            children: [new TextRun({ text: `${label} → ${link?.url || ''}`, size: 14, color: '1a56db', font: 'Courier New' })],
-            spacing: { before: 0, after: 0 },
-          })
-        )
+        const label = link.descricao ? `${link.tipo}: ${link.descricao}` : link.tipo
+        children.push(new Paragraph({
+          children: [new TextRun({ text: `${label} → ${link.url}`, size: 14, color: '1a56db', font: 'Courier New' })],
+          spacing: { before: 0, after: 0 },
+        }))
       }
     }
 
-    // Cifra (HTML vindo do front ou texto puro)
-    const cifraConteudo: string = cifrasEditadas[canto.id] ?? (canto.cifra || '')
-
-    if (cifraConteudo) {
-      const html = String(cifraConteudo)
-      const temTags = /<[^>]+>/.test(html)
-      const pre = temTags ? normalizeBoldSpans(html) : html
-      const sane = temTags ? sanitizeAllowed(pre) : pre
-
-      // Normalizar quebras de linha a partir de HTML simples
-      const normalizado = temTags
-        ? sane
-            .replace(/\r/g, '')
-            .replace(/<div><br\s*\/?><\/div>/gi, '\n')
-            .replace(/<div>/gi, '')
-            .replace(/<\/div>/gi, '\n')
-            .replace(/<br\s*\/?\s*>/gi, '\n')
-        : sane
-
-      const linhas = normalizado.split('\n')
-
-      for (const line of linhas) {
-        const runs = parseRunsFromLine(line)
-        const docxRuns = runs.map((r) => new TextRun({ text: r.text || ' ', bold: !!r.bold, font: 'Courier New', size: 21 }))
-        // Se linha completamente vazia após limpeza, manter 1 espaço
-        if (!docxRuns.length) docxRuns.push(new TextRun({ text: ' ', font: 'Courier New', size: 21 }))
-        children.push(new Paragraph({ children: docxRuns, spacing: { before: 0, after: 0 } }))
+    // Cifra — processa HTML preservando negrito multi-linha
+    const cifraHtml = cifrasEditadas[canto.id] || ''
+    if (cifraHtml) {
+      children.push(new Paragraph({ children: [], spacing: { before: 0, after: 0 } }))
+      const runs = htmlParaTextRuns(cifraHtml)
+      // Agrupar runs em parágrafos (quebrar em \n já foi feito via break:1)
+      // Um único parágrafo com todos os runs e breaks embutidos
+      children.push(new Paragraph({
+        children: runs,
+        spacing: { before: 0, after: 0 },
+      }))
+    } else if (canto.cifra) {
+      // Fallback: texto puro
+      children.push(new Paragraph({ children: [], spacing: { before: 0, after: 0 } }))
+      const linhas = canto.cifra.split('\n')
+      for (const linha of linhas) {
+        children.push(new Paragraph({
+          children: [new TextRun({ text: linha || ' ', font: 'Courier New', size: 18 })],
+          spacing: { before: 0, after: 0 },
+        }))
       }
     } else {
-      children.push(
-        new Paragraph({
-          children: [new TextRun({ text: '(Cifra não cadastrada)', italics: true, color: '999999', font: 'Courier New', size: 20 })],
-          spacing: { before: 0, after: 0 },
-        })
-      )
+      children.push(new Paragraph({
+        children: [new TextRun({ text: '(Cifra não cadastrada)', italics: true, color: '999999', font: 'Courier New', size: 18 })],
+        spacing: { before: 0, after: 0 },
+      }))
     }
   }
 
   const doc = new Document({
-    sections: [
-      {
-        properties: {
-          page: {
-            size: { width: 11906, height: 16838 },
-            margin: { top: 567, right: 567, bottom: 567, left: 567 }, // 1 cm
-          },
+    sections: [{
+      properties: {
+        page: {
+          size: { width: 11906, height: 16838 },
+          margin: { top: 567, right: 567, bottom: 567, left: 567 }, // 1 cm
         },
-        children,
       },
-    ],
+      children,
+    }],
   })
 
   const buffer = await Packer.toBuffer(doc)
@@ -192,5 +177,6 @@ export default defineEventHandler(async (event) => {
   setHeader(event, 'Content-Type', 'application/vnd.openxmlformats-officedocument.wordprocessingml.document')
   setHeader(event, 'Content-Disposition', 'attachment; filename="cantos.docx"')
   setHeader(event, 'Content-Length', String(buffer.length))
+
   return buffer
 })
