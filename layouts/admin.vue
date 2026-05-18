@@ -106,7 +106,6 @@ onMounted(async () => {
 .admin-layout {
   display: flex;
   min-height: 100vh;
-  background: var(--bg-secondary);
 }
 
 /* Sidebar */

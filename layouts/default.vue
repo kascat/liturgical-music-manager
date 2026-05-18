@@ -19,7 +19,7 @@ onMounted(async () => {
 </script>
 
 <style scoped>
-.public-layout { min-height: 100vh; background: var(--bg-secondary); }
+.public-layout { min-height: 100vh; }
 
 .public-topbar {
   background: var(--bg-primary);
