@@ -397,6 +397,7 @@ async function exportarDocx() {
     a.click()
     URL.revokeObjectURL(url)
   } catch {
+    // TODO: trocar por toast
     alert('Erro ao gerar o arquivo .docx')
   } finally {
     exportando.value = false

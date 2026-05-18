@@ -142,7 +142,7 @@ useHead({ title: 'Cantos Litúrgicos' })
 </script>
 
 <style scoped>
-.home-layout { min-height: 100vh; background: var(--bg-secondary); padding-bottom: 3rem; }
+.home-layout { min-height: 100vh; padding-bottom: 3rem; }
 
 .calendario-section { max-width: 480px; margin: 1.75rem auto 0; padding: 0 1rem; }
 .calendario-nav { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.25rem; }

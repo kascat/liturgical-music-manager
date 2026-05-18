@@ -31,9 +31,28 @@
         <MediaEmbed :key="linkEmbed" :url="linkEmbed" />
       </div>
 
-      <!-- Cifra -->
+      <!-- Cifra/Letra -->
       <div v-if="canto.cifra" class="cifra-section">
-        <div class="transpose-bar">
+        <!-- Abas -->
+        <div class="tabs" role="tablist" aria-label="Exibição">
+          <button
+            class="tab-btn"
+            role="tab"
+            :aria-selected="abaAtiva === 'letra'"
+            :class="{ active: abaAtiva === 'letra' }"
+            @click="abaAtiva = 'letra'"
+          >Letra</button>
+          <button
+            class="tab-btn"
+            role="tab"
+            :aria-selected="abaAtiva === 'cifra'"
+            :class="{ active: abaAtiva === 'cifra' }"
+            @click="abaAtiva = 'cifra'"
+          >Cifra</button>
+        </div>
+
+        <!-- Barra de transposição só na aba Cifra -->
+        <div v-if="abaAtiva === 'cifra'" class="transpose-bar">
           <span class="transpose-label">Transpor</span>
           <div class="transpose-controls">
             <button class="tp-btn" @click="dec" title="Descer 1 semitom">−</button>
@@ -60,7 +79,10 @@
             </div>
           </div>
         </div>
-        <pre class="cifra" v-html="cifraRenderizada" />
+
+        <!-- Conteúdo -->
+        <pre v-if="abaAtiva === 'cifra'" class="cifra" v-html="cifraRenderizada" />
+        <pre v-else class="cifra letra-only" v-html="renderLetra(canto.cifra)" />
       </div>
       <div v-else class="sem-cifra">Cifra não cadastrada.</div>
 
@@ -121,21 +143,21 @@
       </div>
     </div>
 
-    <!-- Toast -->
-    <div v-if="toast" class="toast">{{ toast }}</div>
+    <Toast v-if="toast.msg" :message="toast.msg" :type="toast.tipo as any" />
   </div>
 </template>
 
 <script setup lang="ts">
-import { renderCifraTransposta } from '~/composables/useCifra'
+import { renderCifraTransposta, renderLetra } from '~/composables/useCifra'
 import MediaEmbed from "~/components/MediaEmbed.vue";
+import Toast from '~/components/Toast.vue'
 
 const route = useRoute()
 const id = route.params.id as string
 
 const { isLoggedIn: estaLogado } = useAuth()
 
-const toast = ref('')
+const toast = ref({ msg: '', tipo: '' })
 
 const downloading = ref({})
 
@@ -150,6 +172,8 @@ const tempos = computed(() => { try { return JSON.parse(canto.value?.tempos || '
 const transpose = ref(0)
 // Preferência de acidentes: false = sustenidos (#), true = bemóis (b)
 const preferFlats = ref(false)
+// Abas da exibição (letra/cifra)
+const abaAtiva = ref<'letra' | 'cifra'>('letra')
 function inc() { if (transpose.value < 6) transpose.value += 1 }
 function dec() { if (transpose.value > -6) transpose.value -= 1 }
 function resetT() { transpose.value = 0 }
@@ -180,9 +204,9 @@ function tipoIcon(tipo: string) {
   return icons[tipo] || '🔗'
 }
 
-function mostrarToast(msg: string) {
-  toast.value = msg
-  setTimeout(() => { toast.value = '' }, 2500)
+function mostrarToast(msg: string, tipo: 'ok' | 'erro' | 'info' = 'ok') {
+  toast.value = { msg, tipo }
+  setTimeout(() => { toast.value = { msg: '', tipo: '' } }, 3000)
 }
 
 function isYouTube(url: string) {
@@ -230,7 +254,7 @@ async function download(link: object) {
 
   } catch (err: any) {
     console.error(err.message || 'Falha no download')
-    mostrarToast('Erro ao baixar')
+    mostrarToast('Erro ao baixar', 'erro')
   } finally {
     downloading.value[link.id] = undefined
   }
@@ -264,6 +288,10 @@ useHead({ title: canto.value ? `${canto.value.nome} — Cantos Litúrgicos` : 'C
 .video-wrap { margin-bottom: 1rem; }
 
 .cifra-section { margin-bottom: 1rem; }
+.tabs { display: inline-flex; gap: 0.35rem; margin-bottom: 0.5rem; border-bottom: 1px solid var(--border-color); }
+.tab-btn { background: none; border: none; padding: 0.5rem 0.75rem; cursor: pointer; color: var(--text-secondary); position: relative; }
+.tab-btn.active { color: var(--text-primary); font-weight: 600; }
+.tab-btn.active::after { content: ''; position: absolute; left: 0.5rem; right: 0.5rem; bottom: -1px; height: 2px; background: var(--color-primary); border-radius: 2px; }
 .transpose-bar { display: flex; align-items: center; justify-content: flex-end; gap: 0.5rem; margin-bottom: 0.35rem; }
 .transpose-label { font-size: 0.78rem; color: var(--text-muted); }
 .transpose-controls { display: inline-flex; align-items: center; gap: 0.35rem; }
@@ -279,6 +307,7 @@ useHead({ title: canto.value ? `${canto.value.nome} — Cantos Litúrgicos` : 'C
 .acc-btn.active { border-color: var(--color-primary); color: var(--color-primary); background: var(--color-primary-soft); font-weight: 700; }
 .acc-btn:disabled { opacity: 0.5; cursor: not-allowed; }
 .sem-cifra { text-align: center; padding: 2rem; color: var(--text-muted); font-style: italic; }
+.letra-only { color: var(--text-secondary); }
 
 .card-titulo { font-family: var(--font-display); font-size: 1rem; margin: 0 0 0.875rem; color: var(--text-secondary); }
 

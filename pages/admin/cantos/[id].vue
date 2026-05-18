@@ -214,11 +214,12 @@
     </div>
 
     <!-- Toast -->
-    <div v-if="toast" class="toast">{{ toast }}</div>
+    <Toast v-if="toast.msg" :message="toast.msg" :type="toast.tipo as any" />
   </div>
 </template>
 
 <script setup lang="ts">
+import Toast from '~/components/Toast.vue'
 definePageMeta({ layout: 'admin' })
 
 const route = useRoute()
@@ -227,7 +228,7 @@ const isNovo = id === 'novo'
 
 const salvando = ref(false)
 const erro = ref('')
-const toast = ref('')
+const toast = ref({ msg: '', tipo: '' })
 const buscaSemana = ref('')
 const buscaDia = ref('')
 const sugestoesArtistas = ref<string[]>([])
@@ -327,9 +328,9 @@ if (!isNovo) {
   }
 }
 
-function mostrarToast(msg: string) {
-  toast.value = msg
-  setTimeout(() => { toast.value = '' }, 2500)
+function mostrarToast(msg: string, tipo: 'ok' | 'erro' | 'info' = 'ok') {
+  toast.value = { msg, tipo }
+  setTimeout(() => { toast.value = { msg: '', tipo: '' } }, 3000)
 }
 
 async function salvar() {
@@ -343,13 +344,14 @@ async function salvar() {
     }
     if (isNovo) {
       const novo = await $fetch<{ id: number }>('/api/cantos', { method: 'POST', body: payload })
-      mostrarToast('✓ Canto criado com sucesso!')
+      mostrarToast('✓ Canto criado com sucesso!', 'ok')
       await navigateTo(`/admin/cantos/${novo.id}`)
     } else {
       await $fetch(`/api/cantos/${id}`, { method: 'PUT', body: payload })
-      mostrarToast('✓ Salvo com sucesso!')
+      mostrarToast('✓ Salvo com sucesso!', 'ok')
     }
   } catch (e: any) {
+    mostrarToast('✗ Erro ao salvar', 'erro')
     erro.value = e?.data?.statusMessage || 'Erro ao salvar.'
   } finally {
     salvando.value = false

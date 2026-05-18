@@ -73,20 +73,20 @@
     </div>
 
     <!-- Modal confirmar exclusão -->
-    <div v-if="cantoParaExcluir" class="modal-overlay" @click.self="cantoParaExcluir = null">
-      <div class="modal-box">
-        <h3>Excluir canto?</h3>
-        <p>Tem certeza que deseja excluir <strong>{{ cantoParaExcluir.nome }}</strong>? Esta ação não pode ser desfeita.</p>
-        <div class="modal-actions">
-          <button class="btn btn-secondary" @click="cantoParaExcluir = null">Cancelar</button>
-          <button class="btn btn-danger" @click="excluir">Excluir</button>
-        </div>
-      </div>
-    </div>
+    <ConfirmDialog
+      v-if="cantoParaExcluir"
+      :title="'Excluir canto?'"
+      :message="`Tem certeza que deseja excluir <strong>${cantoParaExcluir.nome}</strong>? Esta ação não pode ser desfeita.`"
+      :confirm-text="'Excluir'"
+      :cancel-text="'Cancelar'"
+      @cancel="cantoParaExcluir = null"
+      @confirm="excluir"
+    />
   </div>
 </template>
 
 <script setup lang="ts">
+import ConfirmDialog from '~/components/ConfirmDialog.vue'
 definePageMeta({ layout: 'admin' })
 
 const route = useRoute()
@@ -182,9 +182,4 @@ tr:hover td { background: var(--bg-hover); }
 .pag-info { font-size: 0.875rem; color: var(--text-secondary); }
 
 .loading-state, .empty-state { text-align: center; padding: 3rem; color: var(--text-muted); }
-.modal-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.4); z-index: 500; display: flex; align-items: center; justify-content: center; }
-.modal-box { background: var(--bg-primary); border-radius: var(--radius-lg); padding: 2rem; max-width: 400px; width: 90%; box-shadow: var(--shadow-lg); }
-.modal-box h3 { margin: 0 0 0.75rem; font-family: var(--font-display); }
-.modal-box p { font-size: 0.875rem; color: var(--text-secondary); margin: 0 0 1.5rem; }
-.modal-actions { display: flex; gap: 0.75rem; justify-content: flex-end; }
 </style>

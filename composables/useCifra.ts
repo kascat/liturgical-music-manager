@@ -4,18 +4,38 @@
  * - Opcionalmente transpõe os acordes em ±n semitons, preservando sufixos e baixo (slash)
  */
 
-// Regex de acordes abrangente:
-// - Tônica: A–G com sustenido/bemol opcionais (A, Bb, C#, etc.)
-// - Qualidades/sufixos usuais: m, maj, min, dim, aug, sus2/sus4, add9, 6, 7, 9, 11, 13, m7, M7, maj7, 5, 4, 2
-// - Permite combinações como: C#m7, F#maj7, Bbadd9, Dsus4, G5
-// - Baixo invertido com barra: /[Nota][acidente?] (ex.: A/C#, D/F#, G/B, A/Db)
-// - Permite também sufixos como (no3), (add4) entre parênteses ao final (casos ocasionais)
+/**
+ * Regex de parse de acordes:
+ *
+ * 1: nota raiz          -> C
+ * 2: acidente raiz      -> # | b
+ * 3: sufixo completo    -> m7, maj7, sus4, add9, °, etc
+ * 4: baixo invertido    -> E
+ * 5: acidente do baixo  -> # | b
+ *
+ * Exemplos:
+ *  C#m7
+ *  Bbadd9
+ *  G7(b9)
+ *  C#°/E
+ *  Fsus4
+ */
+// Regex simples/flexível para DETECTAR se algo provavelmente é um acorde
+// Boa para:
+// - destacar cifras
+// - remover cifras
+// - identificar linhas musicais
+// - uso geral no sistema
 const CHORD_REGEX =
-  /^[A-G](#|b)?(?:m|M|maj|min|dim|aug|sus2|sus4|add9|7|9|11|13|m7|M7|maj7|6|5|4|2|°|ø|°7|ø7)?(?:\/([A-G](#|b)?))?(?:\((?:no\d|add\d)\))?$/
+  /^\(?[A-G](?:#|b)?(?:maj|min|m|dim|aug|sus|add|°|ø)?(?:\d+)?(?:sus\d+)?(?:add\d+)?(?:[#b]\d+)?(?:\([#b]?\d+\))*(?:\/[A-G](?:#|b)?)?\)?$/
 
-// Versão com grupos de captura para parse detalhado
+// Regex detalhada para PARSEAR o acorde em partes
+// Boa para:
+// - transpose
+// - renderização avançada
+// - análise de acordes
 const CHORD_PARSE =
-  /^([A-G])(#{1}|b)?((?:m|M|maj|min|dim|aug|sus2|sus4|add9|7|9|11|13|m7|M7|maj7|6|5|4|2|°|ø|°7|ø7)?)?(?:\/([A-G])(#{1}|b)?)?(\((?:no\d|add\d)\))?$/
+  /^(\()?([A-G])(#|b)?((?:maj|min|m|dim|aug|sus|add|°|ø)?(?:\d+)?(?:sus\d+)?(?:add\d+)?(?:[#b]\d+)?(?:\([#b]?\d+\))*)(?:\/([A-G])(#|b)?)?(\))?$/
 
 // Escalas de nomes para 12 semitons
 const SHARP_NOTES = ['C','C#','D','D#','E','F','F#','G','G#','A','A#','B'] as const
@@ -50,10 +70,14 @@ export function transposeNote(letter: string, accidental: '#' | 'b' | undefined,
 export function transposeChordToken(token: string, semitones: number, preferFlats?: boolean): string {
   const m = token.trim().match(CHORD_PARSE)
   if (!m) return token
-  const [, root, rootAcc, qual = '', bass, bassAcc, paren = ''] = m
+  const [, openParen, root, rootAcc, suffix = '', bass, bassAcc, closeParen,] = m
   const rootOut = transposeNote(root, rootAcc as any, semitones, preferFlats)
   const bassOut = bass ? transposeNote(bass, bassAcc as any, semitones, preferFlats) : ''
-  return bassOut ? `${rootOut}${qual}/${bassOut}${paren}` : `${rootOut}${qual}${paren}`
+  const result = bassOut
+    ? `${rootOut}${suffix}/${bassOut}`
+    : `${rootOut}${suffix}`
+
+  return `${openParen || ''}${result}${closeParen || ''}`
 }
 
 function isChordToken(token: string): boolean {
@@ -66,6 +90,13 @@ function isChordLine(line: string): boolean {
   if (tokens.length === 0) return false
   // Pelo menos 1 token e todos são acordes
   return tokens.every(isChordToken) && tokens.length >= 1
+}
+
+export function renderLetra(cifra: string): string {
+  if (!cifra) return ''
+
+  const lines = cifra.split('\n')
+  return lines.map(escapeHtml).filter(line => !isChordLine(line)).join('\n')
 }
 
 export function renderCifra(cifra: string): string {
@@ -94,6 +125,7 @@ export function renderCifraTransposta(
   // aplicar a grafia desejada (# ou b) mantendo o mesmo tom.
   const onlyRender = semitones === 0 && typeof preferFlats === 'undefined'
   if (onlyRender) return renderCifra(cifra)
+
   const lines = cifra.split('\n')
   return lines
     .map((line) => {
@@ -198,8 +230,4 @@ function escapeHtml(text: string): string {
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
-}
-
-export const useCifra = () => {
-  return { renderCifra, renderCifraTransposta, transposeChordToken, transposeNote }
 }

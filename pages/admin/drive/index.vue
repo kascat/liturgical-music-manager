@@ -54,16 +54,17 @@
       </div>
     </div>
 
-    <div v-if="toast" class="toast">{{ toast }}</div>
+    <Toast v-if="toast.msg" :message="toast.msg" :type="toast.tipo as any" />
   </div>
 </template>
 
 <script setup lang="ts">
+import Toast from '~/components/Toast.vue'
 definePageMeta({ layout: 'admin' })
 
 const salvando = ref(false)
 const erro = ref('')
-const toast = ref('')
+const toast = ref({msg: '', tipo: ''})
 const mostrarSenha = ref(false)
 
 const form = ref({ driveUrl: '', email: '', senha: '', observacoes: '' })
@@ -88,7 +89,7 @@ async function salvar() {
   erro.value = ''
   try {
     await $fetch('/api/admin/drive-config', { method: 'POST', body: form.value })
-    mostrarToast('✓ Salvo com sucesso!')
+    mostrarToast('✓ Salvo com sucesso!', 'ok')
   } catch (e: any) {
     erro.value = e?.data?.statusMessage || 'Erro ao salvar.'
   } finally {
@@ -96,9 +97,9 @@ async function salvar() {
   }
 }
 
-function mostrarToast(msg: string) {
-  toast.value = msg
-  setTimeout(() => { toast.value = '' }, 2500)
+function mostrarToast(msg: string, tipo: 'ok' | 'erro' | 'info' = 'ok') {
+  toast.value = { msg, tipo }
+  setTimeout(() => { toast.value = { msg: '', tipo: '' } }, 3000)
 }
 
 useHead({ title: 'Drive — Admin' })
@@ -116,5 +117,4 @@ useHead({ title: 'Drive — Admin' })
 .toggle-senha { position: absolute; right: 0.5rem; top: 50%; transform: translateY(-50%); background: none; border: none; cursor: pointer; font-size: 1rem; padding: 0.25rem; }
 .form-actions { display: flex; gap: 0.75rem; justify-content: flex-end; margin-top: 0.5rem; }
 .erro-banner { background: #fdf0f0; color: var(--color-danger); padding: 0.6rem 0.875rem; border-radius: var(--radius-sm); font-size: 0.8rem; margin-bottom: 0.5rem; }
-.toast { position: fixed; bottom: 1.5rem; right: 1.5rem; background: #1a1814; color: white; padding: 0.75rem 1.25rem; border-radius: var(--radius-md); font-size: 0.875rem; font-weight: 500; z-index: 1000; box-shadow: var(--shadow-lg); }
 </style>

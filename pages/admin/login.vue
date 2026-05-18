@@ -38,6 +38,8 @@
           {{ loading ? 'Entrando...' : 'Entrar' }}
         </button>
       </form>
+
+      <NuxtLink to="/" class="btn btn-secondary back-home" aria-label="Voltar para a home">← Voltar</NuxtLink>
     </div>
   </div>
 </template>
@@ -69,8 +71,17 @@ useHead({ title: 'Login — Admin' })
   display: flex;
   align-items: center;
   justify-content: center;
-  background: var(--bg-secondary);
   padding: 1rem;
+}
+
+.back-home {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.75rem;
+  width: 100%;
+  justify-content: center;
+  padding: 0.7rem;
 }
 
 .login-card {

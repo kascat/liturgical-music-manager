@@ -35,5 +35,5 @@ export default defineEventHandler(async (event) => {
   // Substituir o banco
   fs.writeFileSync(absolutePath, file.data)
 
-  return { ok: true, message: 'Banco restaurado com sucesso. Reinicie o servidor para aplicar.' }
+  return { ok: true, message: 'Banco restaurado com sucesso.' }
 })

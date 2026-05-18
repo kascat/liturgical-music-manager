@@ -49,27 +49,24 @@
     </div>
 
     <!-- Modal confirmação -->
-    <div v-if="confirmarImport" class="modal-overlay" @click.self="confirmarImport = false">
-      <div class="modal-box">
-        <h3>⚠️ Confirmar importação?</h3>
-        <p>
-          O banco atual será substituído pelo arquivo
-          <strong>{{ arquivoSelecionado?.name }}</strong>.
-          Todos os dados existentes serão perdidos.
-        </p>
-        <div class="modal-actions">
-          <button class="btn btn-secondary" @click="confirmarImport = false">Cancelar</button>
-          <button class="btn btn-danger" @click="importar">Sim, substituir</button>
-        </div>
-      </div>
-    </div>
+    <ConfirmDialog
+      v-if="confirmarImport"
+      :title="'⚠️ Confirmar importação?'"
+      :message="`O banco atual será substituído pelo arquivo <strong>${arquivoSelecionado?.name || ''}</strong>. Todos os dados existentes serão perdidos.`"
+      :confirm-text="'Sim, substituir'"
+      :cancel-text="'Cancelar'"
+      @cancel="confirmarImport = false"
+      @confirm="importar"
+    />
 
     <!-- Toast -->
-    <div v-if="toast.msg" class="toast" :class="toast.tipo">{{ toast.msg }}</div>
+    <Toast v-if="toast.msg" :message="toast.msg" :type="toast.tipo as any" />
   </div>
 </template>
 
 <script setup lang="ts">
+import ConfirmDialog from '~/components/ConfirmDialog.vue'
+import Toast from '~/components/Toast.vue'
 definePageMeta({ layout: 'admin' })
 
 const baixando = ref(false)
@@ -79,7 +76,7 @@ const arquivoSelecionado = ref<File | null>(null)
 const inputFile = ref<HTMLInputElement | null>(null)
 const toast = ref({ msg: '', tipo: '' })
 
-function mostrarToast(msg: string, tipo: 'ok' | 'erro' = 'ok') {
+function mostrarToast(msg: string, tipo: 'ok' | 'erro' | 'info' = 'ok') {
   toast.value = { msg, tipo }
   setTimeout(() => { toast.value = { msg: '', tipo: '' } }, 3000)
 }
@@ -157,13 +154,4 @@ useHead({ title: 'Backup — Admin' })
 .aviso { color: #b45309 !important; background: #fff4e0; padding: 0.5rem 0.75rem; border-radius: var(--radius-sm); font-size: 0.8rem !important; }
 
 .import-actions { display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center; }
-
-.modal-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.4); z-index: 500; display: flex; align-items: center; justify-content: center; padding: 1rem; }
-.modal-box { background: var(--bg-primary); border-radius: var(--radius-lg); padding: 2rem; max-width: 420px; width: 100%; box-shadow: var(--shadow-lg); }
-.modal-box h3 { margin: 0 0 0.875rem; font-family: var(--font-display); }
-.modal-box p { font-size: 0.875rem; color: var(--text-secondary); margin: 0 0 1.5rem; }
-.modal-actions { display: flex; gap: 0.75rem; justify-content: flex-end; }
-
-.toast { position: fixed; bottom: 1.5rem; right: 1.5rem; background: #1a1814; color: white; padding: 0.75rem 1.25rem; border-radius: var(--radius-md); font-size: 0.875rem; font-weight: 500; z-index: 1000; box-shadow: var(--shadow-lg); }
-.toast.erro { background: var(--color-danger); }
 </style>
