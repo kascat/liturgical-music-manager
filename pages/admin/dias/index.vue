@@ -2,7 +2,10 @@
   <div class="dias-page">
     <div class="page-header">
       <h1>Dias Litúrgicos</h1>
-      <button class="btn btn-primary" @click="abrirForm()">+ Novo dia</button>
+      <div class="page-actions">
+        <button class="btn btn-danger" @click="confirmarReset = true">Resetar calendário</button>
+        <button class="btn btn-primary" @click="abrirForm()">+ Novo dia</button>
+      </div>
     </div>
 
     <div class="filtros card">
@@ -110,23 +113,35 @@
     </div>
 
     <!-- Confirmar exclusão -->
-    <div v-if="diaParaExcluir" class="modal-overlay" @click.self="diaParaExcluir = null">
-      <div class="modal-box">
-        <h3>Excluir dia?</h3>
-        <p>Tem certeza que deseja excluir <strong>{{ diaParaExcluir.nome }}</strong>?</p>
-        <div class="modal-actions">
-          <button class="btn btn-secondary" @click="diaParaExcluir = null">Cancelar</button>
-          <button class="btn btn-danger" @click="excluir">Excluir</button>
-        </div>
-      </div>
-    </div>
+    <ConfirmDialog
+      v-if="diaParaExcluir"
+      :title="'Excluir dia?'"
+      :message="`Tem certeza que deseja excluir <strong>${diaParaExcluir.nome}</strong>?`"
+      :confirm-text="'Excluir'"
+      :cancel-text="'Cancelar'"
+      @cancel="diaParaExcluir = null"
+      @confirm="excluir"
+    />
+
+    <!-- Confirmar reset calendário -->
+    <ConfirmDialog
+      v-if="confirmarReset"
+      :title="'Resetar calendário?'"
+      :message="'Isto irá apagar <strong>todos</strong> os registros da tabela <code>Calendario</code>. Esta ação não pode ser desfeita.'"
+      :confirm-text="resetando ? 'Resetando...' : 'Sim, resetar'"
+      :cancel-text="'Cancelar'"
+      @cancel="confirmarReset = false"
+      @confirm="resetCalendario"
+    />
 
     <!-- Toast -->
-    <div v-if="toast" class="toast">{{ toast }}</div>
+    <Toast v-if="toast.msg" :message="toast.msg" :type="toast.tipo as any" />
   </div>
 </template>
 
 <script setup lang="ts">
+import ConfirmDialog from '~/components/ConfirmDialog.vue'
+import Toast from '~/components/Toast.vue'
 definePageMeta({ layout: 'admin' })
 
 const loading = ref(true)
@@ -137,8 +152,10 @@ const editando = ref<{ id: number } | null>(null)
 const salvando = ref(false)
 const erroForm = ref('')
 const diaParaExcluir = ref<{ id: number; nome: string } | null>(null)
-const toast = ref('')
+const toast = ref({ msg: '', tipo: '' })
 const previewErro = ref(false)
+const confirmarReset = ref(false)
+const resetando = ref(false)
 
 const diasSemana = [
   { valor: 0, label: 'Domingo' }, { valor: 1, label: 'Segunda-feira' }, { valor: 2, label: 'Terça-feira' },
@@ -185,9 +202,9 @@ function abrirForm(dia?: any) {
 function fecharForm() { formAberto.value = false }
 function onSemanaChange() { if (form.value.semanaId) form.value.tempo = null }
 
-function mostrarToast(msg: string) {
-  toast.value = msg
-  setTimeout(() => { toast.value = '' }, 2500)
+function mostrarToast(msg: string, tipo: 'ok' | 'erro' | 'info' = 'ok') {
+  toast.value = { msg, tipo }
+  setTimeout(() => { toast.value = { msg: '', tipo: '' } }, 3000)
 }
 
 async function salvar() {
@@ -203,6 +220,7 @@ async function salvar() {
     await carregar()
     mostrarToast('✓ Salvo com sucesso!')
   } catch (e: any) {
+    mostrarToast('✗ Erro ao salvar', 'erro')
     erroForm.value = e?.data?.statusMessage || 'Erro ao salvar.'
   } finally { salvando.value = false }
 }
@@ -211,10 +229,30 @@ function confirmarExcluir(dia: any) { diaParaExcluir.value = dia }
 
 async function excluir() {
   if (!diaParaExcluir.value) return
-  await $fetch(`/api/dias/${diaParaExcluir.value.id}`, { method: 'DELETE' })
-  diaParaExcluir.value = null
-  await carregar()
-  mostrarToast('✓ Excluído com sucesso!')
+
+  try {
+    await $fetch(`/api/dias/${diaParaExcluir.value.id}`, { method: 'DELETE' })
+    diaParaExcluir.value = null
+    mostrarToast('✓ Excluído com sucesso!')
+  } catch (e: any) {
+    mostrarToast(e?.data?.statusMessage || '✗ Erro ao excluir', 'erro')
+  } finally {
+    await carregar()
+  }
+}
+
+async function resetCalendario() {
+  if (resetando.value) return
+  resetando.value = true
+  try {
+    await $fetch('/api/admin/calendario/reset', { method: 'POST' })
+    mostrarToast('✓ Calendário resetado com sucesso!')
+  } catch (e: any) {
+    mostrarToast(e?.data?.statusMessage || '✗ Erro ao resetar calendário', 'erro')
+  } finally {
+    resetando.value = false
+    confirmarReset.value = false
+  }
 }
 
 onMounted(carregar)
@@ -222,6 +260,7 @@ useHead({ title: 'Dias Litúrgicos — Admin' })
 </script>
 
 <style scoped>
+.page-actions { display: flex; gap: 0.5rem; align-items: center; }
 .dias-page { max-width: 1000px; }
 .page-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.5rem; }
 .page-header h1 { font-family: var(--font-display); font-size: 1.75rem; margin: 0; }
