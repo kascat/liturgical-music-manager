@@ -1,37 +1,30 @@
 <template>
   <div class="imprimir-page" :class="{ 'com-sidebar': modoEdicao }">
-    <!-- Topbar (não imprime) -->
-    <header class="imprimir-topbar no-print">
-      <NuxtLink to="/" class="topbar-logo">
-        <img src="/icon.webp" alt="Canto Sacro" class="topbar-logo-img">
-        Canto Sacro
-      </NuxtLink>
-      <div class="topbar-actions">
-        <button class="back-btn" @click="$router.back()" aria-label="Voltar">
-          <span class="btn-icon" aria-hidden="true">‹</span>
-          <span class="btn-text">Voltar</span>
-        </button>
-        <button class="btn btn-share" @click="compartilharLista" aria-label="Compartilhar lista">
-          <span class="btn-icon" aria-hidden="true">🔗</span>
-          <span class="btn-text">Compartilhar lista</span>
-        </button>
-        <button class="btn btn-primary" @click="imprimir" aria-label="Imprimir">
-          <span class="btn-icon" aria-hidden="true">🖨️</span>
-          <span class="btn-text">Imprimir</span>
-        </button>
-        <button class="btn btn-export" @click="exportarDocx" :disabled="exportando" aria-label="Baixar DOCX">
-          <span class="btn-icon" aria-hidden="true">📄</span>
-          <span class="btn-text">{{ exportando ? 'Gerando...' : 'Baixar .docx' }}</span>
-          <span class="btn-mobile-docx" aria-hidden="true">.docx</span>
-        </button>
-      </div>
-    </header>
 
-    <!-- Título + botão modo edição (não imprime) -->
-    <div class="imprimir-titulo no-print">
-      <h1>Lista de cantos</h1>
+    <div class="header-title separador no-print">
+      <button class="back-btn" @click="$router.back()" aria-label="Voltar">
+        <span class="btn-icon" aria-hidden="true">‹</span>
+        <span class="btn-text">Voltar</span>
+      </button>
+      <h1>{{ nomeLista }}</h1>
+    </div>
+
+    <div class="topbar-actions separador no-print" style="margin-bottom: 1rem">
       <button class="btn btn-secondary" @click="modoEdicao = !modoEdicao">
-        {{ modoEdicao ? 'Fechar modo edição' : 'Editar para impressão' }}
+        {{ modoEdicao ? '✅ Fechar modo edição' : '📝 Editar para impressão' }}
+      </button>
+      <button class="btn btn-share" @click="compartilharLista" aria-label="Compartilhar lista">
+        <span class="btn-icon" aria-hidden="true">🔗</span>
+        <span class="btn-text">Compartilhar lista</span>
+      </button>
+      <button class="btn btn-primary" @click="imprimir" aria-label="Imprimir">
+        <span class="btn-icon" aria-hidden="true">🖨️</span>
+        <span class="btn-text">Imprimir</span>
+      </button>
+      <button class="btn btn-export" @click="exportarDocx" :disabled="exportando" aria-label="Baixar DOCX">
+        <span class="btn-icon" aria-hidden="true">📄</span>
+        <span class="btn-text">{{ exportando ? 'Gerando...' : 'Baixar Word (.docx)' }}</span>
+        <span class="btn-mobile-docx" aria-hidden="true">.docx</span>
       </button>
     </div>
 
@@ -185,11 +178,15 @@
 <script setup lang="ts">
 import { renderCifraTransposta } from '~/composables/useCifra'
 
-definePageMeta({ layout: false })
-useHead({ title: 'Lista de cantos' })
+// definePageMeta({ layout: false })
 
 const route = useRoute()
 const router = useRouter()
+
+const nomeLista = computed(() => route.query.nome as string || 'Lista de cantos')
+
+useHead({ title: nomeLista })
+
 const ids = (route.query.cantos as string || '').split(',').map(Number).filter(Boolean)
 
 const modoEdicao = ref(false)
@@ -446,20 +443,6 @@ function syncQueryString() {
 <style scoped>
 .imprimir-page { max-width: 800px; margin: 0 auto; padding: 0 1rem 1.5rem; }
 
-.imprimir-topbar {
-  background: var(--bg-primary);
-  border-bottom: 1px solid var(--border-color);
-  position: sticky;
-  top: 0;
-  z-index: 50;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 0.875rem 1rem;
-  /* full-bleed: ocupa 100% da largura da viewport */
-  margin: 0 calc(50% - 50vw) 1.5rem;
-}
-
 .transpose-controls { display: flex; align-items: center; gap: 0.35rem; margin-bottom: 0.5rem;}
 .tp-btn { width: 1.75rem; height: 1.75rem; border-radius: 6px; border: 1px solid var(--border-color); background: var(--bg-primary); cursor: pointer; line-height: 1; font-size: 1rem; color: var(--text-secondary); }
 .tp-btn:hover { background: var(--bg-hover); }
@@ -471,19 +454,14 @@ function syncQueryString() {
 .acc-btn.active { border-color: var(--color-primary); color: var(--color-primary); background: var(--color-primary-soft); font-weight: 700; }
 .acc-btn:disabled { opacity: 0.5; cursor: not-allowed; }
 
-.topbar-actions { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; }
-.topbar-actions .btn, .topbar-actions .back-btn { display: inline-flex; align-items: center; gap: 0.4rem; }
+.header-title, .topbar-actions { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; padding: 1rem 0; }
+.header-title h1 { font-family: var(--font-display); font-size: 1.5rem; margin: 0; }
+.topbar-actions .btn, .topbar-actions .back-btn, .header-title .btn, .header-title .back-btn {
+  display: inline-flex; align-items: center; gap: 0.4rem;
+}
 .btn-icon { line-height: 1; font-size: 1rem; }
 .btn-text { display: inline; }
 .btn-mobile-docx { display: none; font-weight: 700; margin-left: 0.1rem; }
-
-.imprimir-titulo {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 1.25rem;
-}
-.imprimir-titulo h1 { font-family: var(--font-display); font-size: 1.5rem; margin: 0; }
 
 .back-btn { font-size: 0.875rem; color: var(--text-muted); padding: 0.4rem 0.75rem; border: 1px solid var(--border-color); border-radius: var(--radius-sm); background: none; cursor: pointer; }
 .back-btn:hover { background: var(--bg-hover); }
@@ -572,7 +550,6 @@ function syncQueryString() {
 
 /* Responsivo do header/topbar */
 @media (max-width: 640px) {
-  .imprimir-topbar { flex-direction: column; align-items: stretch; gap: 0.5rem; padding: 0.75rem 1rem; }
   .topbar-actions { overflow-x: auto; -webkit-overflow-scrolling: touch; padding-bottom: 0.25rem; gap: 0.5rem; }
   .topbar-actions .btn, .topbar-actions .back-btn { white-space: nowrap; height: 2.25rem; padding: 0 0.6rem; }
   /* Mostrar apenas ícones nos botões no mobile, exceto o .docx */

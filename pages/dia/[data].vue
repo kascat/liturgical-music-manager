@@ -2,19 +2,8 @@
   <div class="dia-page">
     <header>
       <div class="dia-header">
-        <div>
-          <NuxtLink to="/" class="back-btn">‹</NuxtLink>
-          <a :href="linkPocketTerco" target="_blank" rel="noopener" style="margin-left: 0.5rem" class="btn btn-secondary btn-sm">
-            📿 Ver liturgia do dia (Pocket Terço)
-          </a>
-        </div>
-        <div class="data-display">{{ dataFormatada }}</div>
-      </div>
-      <div class="dia-header">
-        <span class="select-tip">Para criar sua lista, selecione os cantos desejados</span>
-        <button class="btn btn-secondary btn-sm btn-imprimir" :disabled="selecionados.length === 0" @click="irParaImpressao">
-          📃 Gerar lista{{ selecionados.length ? ` (${selecionados.length})` : '' }}
-        </button>
+        <NuxtLink to="/" class="back-btn">‹ Voltar</NuxtLink>
+        <div class="data-display">📅 {{ dataFormatada }}</div>
       </div>
     </header>
 
@@ -32,19 +21,32 @@
             <div v-if="subtitulosLiturgicos.length" class="cab-subtitulos">
               <span v-for="sub in subtitulosLiturgicos" :key="sub" class="cab-subtitulo">{{ sub }}</span>
             </div>
+            <a :href="linkPocketTerco" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">
+              📿 Ver liturgia do dia (Pocket Terço) 📕
+            </a>
           </div>
         </div>
       </div>
 
-      <!-- ── CANTOS PRÓPRIOS ── -->
-      <div v-if="cantosPropriospPorMomento.length" class="secao-cantos">
-        <div class="secao-label">Cantos próprios</div>
-        <div v-for="momento in cantosPropriospPorMomento" :key="momento.nome" class="momento-grupo">
+      <!-- ── CANTOS ── -->
+      <div v-if="todosPorMomento.length" class="secao-cantos">
+        <div class="cantos-header separador">
+          <div class="secao-label">Cantos</div>
+          <div style="text-align: end">
+            <button class="btn btn-secondary btn-sm btn-lista" :disabled="selecionados.length === 0" @click="irParaImpressao">
+              📃 Gerar lista{{ selecionados.length ? ` (${selecionados.length})` : '' }}
+            </button>
+            <div class="select-label">Para criar sua lista, selecione os cantos desejados e clique em "Gerar lista"</div>
+          </div>
+        </div>
+
+
+        <div v-for="momento in todosPorMomento" :key="momento.nome" class="momento-grupo">
           <h4 class="momento-titulo">{{ momento.nome }}</h4>
           <div class="cantos-lista">
             <div
               v-for="item in momento.cantos"
-              :key="`prop-${item.canto.id}`"
+              :key="`${item.prioridade}-${item.canto.id}`"
               class="canto-item"
               :class="{ selecionado: selecionados.includes(item.canto.id) }"
             >
@@ -58,43 +60,6 @@
                     <span v-if="parseArray(item.canto.artistas).length" class="canto-artistas">{{ parseArray(item.canto.artistas).join(', ') }}</span>
                     <span v-if="item.canto.fonteBiblica" class="canto-biblica">📖 {{ item.canto.fonteBiblica }}</span>
                     <span v-for="tag in item.tags" :key="tag" class="canto-origem">{{ tag }}</span>
-                  </div>
-                </div>
-                <span class="canto-seta">›</span>
-              </NuxtLink>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div v-else class="sem-cantos">Nenhum canto próprio cadastrado para este dia.</div>
-
-      <!-- ── OUTROS CANTOS ── -->
-      <div v-if="outrosPorMomento.length" class="secao-cantos secao-outros">
-        <div class="secao-label">Outros cantos</div>
-        <div v-for="momento in outrosPorMomento" :key="momento.nome" class="accordion">
-          <button class="accordion-header" @click="toggleAccordion(momento.nome)">
-            <span>{{ momento.nome }}</span>
-            <span class="accordion-count">{{ momento.cantos.length }}</span>
-            <span class="accordion-icon">{{ accordionAbertos.has(momento.nome) ? '▲' : '▼' }}</span>
-          </button>
-          <div v-if="accordionAbertos.has(momento.nome)" class="accordion-body">
-            <div
-              v-for="item in momento.cantos"
-              :key="`outro-${item.canto.id}-${item.origem}`"
-              class="canto-item"
-              :class="{ selecionado: selecionados.includes(item.canto.id) }"
-            >
-              <label class="canto-checkbox">
-                <input type="checkbox" :value="item.canto.id" v-model="selecionados" />
-              </label>
-              <NuxtLink :to="`/canto/${item.canto.id}`" class="canto-link">
-                <div class="canto-info">
-                  <span class="canto-nome">{{ item.canto.nome }}</span>
-                  <div class="canto-meta">
-                    <span v-if="parseArray(item.canto.artistas).length" class="canto-artistas">{{ parseArray(item.canto.artistas).join(', ') }}</span>
-                    <span v-if="item.canto.fonteBiblica" class="canto-biblica">📖 {{ item.canto.fonteBiblica }}</span>
-                    <span v-if="item.origem === 'semana'" class="canto-origem">da semana</span>
                     <span v-if="item.canto.sugestao" class="badge-sugestao">Sugestão</span>
                   </div>
                 </div>
@@ -103,7 +68,18 @@
             </div>
           </div>
         </div>
+
+        <div class="separador"></div>
+
+        <div class="cantos-footer" style="margin-top: 1rem;">
+          <div class="select-label">Cantos selecionados: {{ selecionados.length || '0' }}</div>
+          <button class="btn btn-secondary btn-sm btn-lista" :disabled="selecionados.length === 0" @click="irParaImpressao">
+            📃 Gerar lista{{ selecionados.length ? ` (${selecionados.length})` : '' }}
+          </button>
+        </div>
       </div>
+
+      <div v-else class="sem-cantos">Nenhum canto cadastrado para este dia.</div>
 
     </div>
   </div>
@@ -113,7 +89,6 @@
 const route = useRoute()
 const data = route.params.data as string
 const selecionados = ref<number[]>([])
-const accordionAbertos = ref(new Set<string>())
 
 const { data: dados, pending } = await useFetch<any>(`/api/calendario`, { query: { data } })
 
@@ -166,65 +141,58 @@ const imagemPrincipal = computed(() => {
   return dias.find((d: any) => d.imagemUrl)?.imagemUrl || null
 })
 
-// ── Cantos próprios unificados com tags de origem ──
-const cantosPropriospPorMomento = computed(() => {
-  const grupos: Record<string, { nome: string; cantos: { canto: any; tags: string[] }[] }> = {}
+// ── Todos os cantos merged por momento, com prioridade: dia > semana > genérico ──
+// Cada item: { canto, prioridade: 0|1|2, tags: string[] }
+const todosPorMomento = computed(() => {
+  // prioridade: 0 = do dia, 1 = da semana, 2 = genérico
+  const grupos: Record<string, { nome: string; cantos: { canto: any; prioridade: number; tags: string[] }[] }> = {}
   const dias = dados.value?.dias || []
   const multiDia = dias.length > 1
 
-  for (const dia of dias) {
-    for (const item of dia.cantos || []) {
-      const canto = item.canto
-      const momentos: string[] = parseArray(canto.momentos)
-      const lista = momentos.length ? momentos : ['_outros']
-      for (const m of lista) {
-        const nome = m === '_outros' ? 'Outros' : m
-        if (!grupos[nome]) grupos[nome] = { nome, cantos: [] }
-        const existente = grupos[nome].cantos.find(c => c.canto.id === canto.id)
-        if (existente) {
-          if (multiDia && !existente.tags.includes(dia.nome)) existente.tags.push(dia.nome)
-        } else {
-          grupos[nome].cantos.push({ canto, tags: multiDia ? [dia.nome] : [] })
-        }
-      }
-    }
-  }
-
-  return Object.values(grupos).sort((a, b) => {
-    const ia = ORDEM_MOMENTOS.indexOf(a.nome), ib = ORDEM_MOMENTOS.indexOf(b.nome)
-    if (ia === -1 && ib === -1) return a.nome.localeCompare(b.nome)
-    if (ia === -1) return 1; if (ib === -1) return -1
-    return ia - ib
-  })
-})
-
-// ── Outros cantos ──
-const outrosPorMomento = computed(() => {
-  const grupos: Record<string, { nome: string; cantos: { canto: any; origem: string }[] }> = {}
-  const adicionar = (canto: any, origem: string) => {
+  const adicionar = (canto: any, prioridade: number, tag?: string) => {
     const momentos: string[] = parseArray(canto.momentos)
     const lista = momentos.length ? momentos : ['_outros']
     for (const m of lista) {
       const nome = m === '_outros' ? 'Outros' : m
       if (!grupos[nome]) grupos[nome] = { nome, cantos: [] }
-      if (!grupos[nome].cantos.some(c => c.canto.id === canto.id)) grupos[nome].cantos.push({ canto, origem })
+      const existente = grupos[nome].cantos.find(c => c.canto.id === canto.id)
+      if (existente) {
+        // Manter maior prioridade (menor número)
+        if (prioridade < existente.prioridade) existente.prioridade = prioridade
+        if (tag && !existente.tags.includes(tag)) existente.tags.push(tag)
+      } else {
+        grupos[nome].cantos.push({ canto, prioridade, tags: tag ? [tag] : [] })
+      }
     }
   }
-  for (const dia of dados.value?.dias || []) for (const item of dia.cantosSemana || []) adicionar(item.canto, 'semana')
-  for (const canto of dados.value?.cantosGenericos || []) adicionar(canto, 'generico')
-  return Object.values(grupos).sort((a, b) => {
+
+  // 1. Cantos do(s) dia(s)
+  for (const dia of dias) {
+    const tag = multiDia ? dia.nome : undefined
+    for (const item of dia.cantos || []) adicionar(item.canto, 0, tag)
+  }
+
+  // 2. Cantos da semana
+  for (const dia of dias) {
+    for (const item of dia.cantosSemana || []) adicionar(item.canto, 1, 'da semana')
+  }
+
+  // 3. Genéricos do tempo
+  for (const canto of dados.value?.cantosGenericos || []) adicionar(canto, 2)
+
+  // Ordenar internamente por prioridade dentro de cada momento
+  const result = Object.values(grupos).map(g => ({
+    ...g,
+    cantos: [...g.cantos].sort((a, b) => a.prioridade - b.prioridade),
+  }))
+
+  return result.sort((a, b) => {
     const ia = ORDEM_MOMENTOS.indexOf(a.nome), ib = ORDEM_MOMENTOS.indexOf(b.nome)
     if (ia === -1 && ib === -1) return a.nome.localeCompare(b.nome)
     if (ia === -1) return 1; if (ib === -1) return -1
     return ia - ib
   })
 })
-
-function toggleAccordion(nome: string) {
-  if (accordionAbertos.value.has(nome)) accordionAbertos.value.delete(nome)
-  else accordionAbertos.value.add(nome)
-  accordionAbertos.value = new Set(accordionAbertos.value)
-}
 
 function irParaImpressao() { navigateTo(`/imprimir?cantos=${selecionados.value.join(',')}`) }
 
@@ -238,8 +206,9 @@ useHead({ title: `${dataFormatada.value} — Cantos Litúrgicos` })
 .back-btn { font-size: 0.875rem; color: var(--text-muted); padding: 0.4rem 0.75rem; border: 1px solid var(--border-color); border-radius: var(--radius-sm); white-space: nowrap; }
 .back-btn:hover { background: var(--bg-hover); }
 .data-display { font-size: 0.8rem; color: var(--text-muted); text-transform: capitalize; }
-.select-tip { font-size: 0.9rem; color: var(--text-muted); }
-.btn-imprimir:disabled { opacity: 0.6; cursor: not-allowed; }
+.cantos-header, .cantos-footer { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 1rem; }
+.select-label { font-size: 0.78rem; color: var(--text-muted); text-align: end; }
+.btn-lista:disabled { opacity: 0.6; cursor: not-allowed; }
 
 /* Cabeçalho único */
 .cabecalho-liturgico { background: var(--bg-primary); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.25rem; margin-bottom: 1.25rem; }
@@ -257,9 +226,7 @@ useHead({ title: `${dataFormatada.value} — Cantos Litúrgicos` })
 
 /* Seções */
 .secao-cantos { background: var(--bg-primary); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1rem 1.25rem 1.25rem; margin-bottom: 1rem; }
-.secao-outros { background: var(--bg-secondary); }
-.secao-label { font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--color-primary); margin-bottom: 0.875rem; }
-.secao-outros .secao-label { color: var(--text-muted); }
+.secao-label { font-size: 0.82rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--color-primary); }
 
 /* Momentos */
 .momento-grupo { margin-bottom: 0.875rem; }
@@ -269,7 +236,7 @@ useHead({ title: `${dataFormatada.value} — Cantos Litúrgicos` })
 /* Itens */
 .cantos-lista { display: flex; flex-direction: column; gap: 0.2rem; }
 .canto-item { display: flex; align-items: center; border: 1px solid var(--border-color); border-radius: var(--radius-sm); overflow: hidden; background: var(--bg-secondary); transition: all 0.12s; }
-.secao-outros .canto-item { background: var(--bg-primary); }
+
 .canto-item.selecionado { border-color: var(--color-primary); background: var(--color-primary-soft); }
 .canto-item:hover { box-shadow: var(--shadow-sm); }
 .canto-checkbox { padding: 0.45rem 0.4rem 0.45rem 0.75rem; display: flex; align-items: center; cursor: pointer; }
@@ -283,13 +250,7 @@ useHead({ title: `${dataFormatada.value} — Cantos Litúrgicos` })
 .canto-seta { font-size: 1rem; color: var(--text-muted); flex-shrink: 0; }
 .badge-sugestao { padding: 0.1rem 0.35rem; background: #eff6ff; color: #1d4ed8; border-radius: 999px; font-size: 0.62rem; font-weight: 500; }
 
-/* Accordion */
-.accordion { border: 1px solid var(--border-color); border-radius: var(--radius-sm); margin-bottom: 0.35rem; overflow: hidden; background: var(--bg-primary); }
-.accordion-header { width: 100%; display: flex; align-items: center; gap: 0.5rem; padding: 0.55rem 0.875rem; background: none; border: none; cursor: pointer; font-size: 0.78rem; font-weight: 600; color: var(--text-secondary); text-align: left; }
-.accordion-header:hover { background: var(--bg-hover); }
-.accordion-count { font-size: 0.68rem; background: var(--bg-hover); padding: 0.1rem 0.4rem; border-radius: 999px; color: var(--text-muted); }
-.accordion-icon { margin-left: auto; font-size: 0.6rem; color: var(--text-muted); }
-.accordion-body { padding: 0.35rem 0.5rem 0.45rem; display: flex; flex-direction: column; gap: 0.2rem; border-top: 1px solid var(--border-color); }
+
 
 .sem-cantos { color: var(--text-muted); font-size: 0.875rem; font-style: italic; padding: 0.5rem 0; }
 .loading-state { text-align: center; padding: 3rem; color: var(--text-muted); }

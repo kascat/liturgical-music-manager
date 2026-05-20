@@ -213,3 +213,9 @@ a:hover { text-decoration: underline; }
   height: 36px;
   object-fit: contain;
 }
+
+/*---*/
+
+.separador {
+  border-bottom: 1px solid var(--border-color);
+}
