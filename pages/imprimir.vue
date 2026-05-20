@@ -2,7 +2,10 @@
   <div class="imprimir-page" :class="{ 'com-sidebar': modoEdicao }">
     <!-- Topbar (não imprime) -->
     <header class="imprimir-topbar no-print">
-      <NuxtLink to="/" class="topbar-logo">🎵 Cantos Litúrgicos</NuxtLink>
+      <NuxtLink to="/" class="topbar-logo">
+        <img src="/icon.webp" alt="Canto Sacro" class="topbar-logo-img">
+        Canto Sacro
+      </NuxtLink>
       <div class="topbar-actions">
         <button class="back-btn" @click="$router.back()" aria-label="Voltar">
           <span class="btn-icon" aria-hidden="true">‹</span>
@@ -468,7 +471,6 @@ function syncQueryString() {
 .acc-btn.active { border-color: var(--color-primary); color: var(--color-primary); background: var(--color-primary-soft); font-weight: 700; }
 .acc-btn:disabled { opacity: 0.5; cursor: not-allowed; }
 
-.topbar-logo { font-family: var(--font-display); font-size: 1.05rem; font-weight: 700; color: var(--color-primary); text-decoration: none; }
 .topbar-actions { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; }
 .topbar-actions .btn, .topbar-actions .back-btn { display: inline-flex; align-items: center; gap: 0.4rem; }
 .btn-icon { line-height: 1; font-size: 1rem; }

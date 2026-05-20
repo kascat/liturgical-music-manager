@@ -74,7 +74,7 @@ onMounted(async () => {
   stats.value = s || { totalCantos: 0, rascunhos: 0, totalDias: 0, destaques: 0 }
 })
 
-useHead({ title: 'Dashboard — Admin' })
+useHead({ title: 'Dashboard' })
 </script>
 
 <style scoped>

@@ -2,8 +2,8 @@
   <div class="login-page">
     <div class="login-card">
       <div class="login-logo">
-        <span class="logo-icon">🎵</span>
-        <h1>Cantos Litúrgicos</h1>
+        <img src="/icon.webp" alt="Canto Sacro" class="logo-icon">
+        <h1>Canto Sacro</h1>
         <p>Área Administrativa</p>
       </div>
 
@@ -62,7 +62,7 @@ async function handleLogin() {
   }
 }
 
-useHead({ title: 'Login — Admin' })
+useHead({ title: 'Login' })
 </script>
 
 <style scoped>
@@ -95,10 +95,18 @@ useHead({ title: 'Login — Admin' })
 }
 
 .login-logo {
-  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   margin-bottom: 2rem;
+  text-align: center;
 }
-.logo-icon { font-size: 2.5rem; display: block; margin-bottom: 0.5rem; }
+.logo-icon {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+  display: block;
+}
 .login-logo h1 {
   font-family: var(--font-display);
   font-size: 1.5rem;

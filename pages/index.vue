@@ -138,7 +138,6 @@ const tempos = [
 ]
 
 onMounted(carregarMes)
-useHead({ title: 'Cantos Litúrgicos' })
 </script>
 
 <style scoped>

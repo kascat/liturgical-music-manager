@@ -128,7 +128,7 @@ async function importar() {
   }
 }
 
-useHead({ title: 'Backup — Admin' })
+useHead({ title: 'Backup' })
 </script>
 
 <style scoped>

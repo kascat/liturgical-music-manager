@@ -204,7 +204,7 @@ function toggleAccordion(nome: string) {
 
 function irParaImpressao() { navigateTo(`/imprimir?cantos=${selecionados.value.join(',')}`) }
 
-useHead({ title: `${dataFormatada.value} — Cantos Litúrgicos` })
+useHead({ title: dataFormatada.value })
 </script>
 
 <style scoped>

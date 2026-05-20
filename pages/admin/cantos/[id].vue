@@ -358,7 +358,7 @@ async function salvar() {
   }
 }
 
-useHead({ title: `${isNovo ? 'Novo canto' : 'Editar canto'} — Admin` })
+useHead({ title: isNovo ? 'Novo canto' : 'Editar canto' })
 </script>
 
 <style scoped>

@@ -156,7 +156,7 @@ function onDrop(targetIndex: number) {
 function onDragEnd() { draggingIndex.value = null; dragoverIndex.value = null }
 
 onMounted(carregar)
-useHead({ title: 'Destaques — Admin' })
+useHead({ title: 'Destaques' })
 </script>
 
 <style scoped>

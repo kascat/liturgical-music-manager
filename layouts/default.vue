@@ -2,7 +2,10 @@
   <div class="public-layout">
     <header class="public-topbar">
       <div class="topbar-content">
-        <NuxtLink to="/" class="topbar-logo">🎵 Cantos Litúrgicos</NuxtLink>
+        <NuxtLink to="/" class="topbar-logo">
+          <img src="/icon.webp" alt="Canto Sacro" class="topbar-logo-img">
+          Canto Sacro
+        </NuxtLink>
         <NuxtLink to="/admin" class="admin-link">Admin</NuxtLink>
       </div>
     </header>
@@ -15,6 +18,26 @@ const { fetchUser } = useAuth()
 
 onMounted(async () => {
   await fetchUser()
+})
+
+useHead({
+  titleTemplate: (titleChunk) => {
+    return titleChunk
+      ? `${titleChunk} • Canto Sacro`
+      : 'Canto Sacro'
+  },
+  meta: [
+    {
+      name: 'description',
+      content: 'Sistema de organização de cantos litúrgicos católicos',
+    },
+  ],
+  link: [
+    {
+      rel: 'icon',
+      href: '/icon.webp',
+    },
+  ],
 })
 </script>
 
@@ -36,14 +59,6 @@ onMounted(async () => {
   align-items: center;
   justify-content: space-between;
 }
-.topbar-logo {
-  font-family: var(--font-display);
-  font-size: 1.15rem;
-  font-weight: 700;
-  color: var(--color-primary);
-  text-decoration: none;
-}
-.topbar-logo:hover { text-decoration: none; opacity: 0.85; }
 .admin-link {
   font-size: 0.8rem;
   color: var(--text-muted);

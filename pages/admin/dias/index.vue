@@ -256,7 +256,7 @@ async function resetCalendario() {
 }
 
 onMounted(carregar)
-useHead({ title: 'Dias Litúrgicos — Admin' })
+useHead({ title: 'Dias Litúrgicos' })
 </script>
 
 <style scoped>

@@ -20,7 +20,7 @@ export default defineNuxtConfig({
     jwtSecret: process.env.JWT_SECRET || 'change-me-in-production',
     databaseUrl: process.env.DATABASE_URL || 'file:./data/liturgy.db',
     public: {
-      appName: 'Cantos Litúrgicos',
+      appName: 'Canto Sacro',
     },
   },
 

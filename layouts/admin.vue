@@ -14,7 +14,7 @@
     <aside class="admin-sidebar" :class="{ open: sidebarAberta }">
       <div class="sidebar-logo">
         <NuxtLink to="/" class="logo-link" @click="sidebarAberta = false">
-          <span class="logo-icon">🎵</span>
+          <img src="/icon.webp" alt="Canto Sacro" class="logo-icon">
           <span class="logo-text">Cantos<br><small>Litúrgicos</small></span>
         </NuxtLink>
       </div>
@@ -53,8 +53,10 @@
       <header class="admin-topbar">
         <div class="topbar-left">
           <button class="hamburger" @click="sidebarAberta = !sidebarAberta">☰</button>
-          <NuxtLink to="/" class="topbar-logo">🎵 Cantos Litúrgicos</NuxtLink>
-        </div>
+          <NuxtLink to="/" class="topbar-logo">
+            <img src="/icon.webp" alt="Canto Sacro" class="topbar-logo-img">
+            Canto Sacro
+          </NuxtLink>        </div>
         <div class="topbar-right">
           <span class="topbar-user">{{ user?.name }}</span>
           <button class="btn btn-secondary btn-sm" @click="logout">Sair</button>
@@ -80,6 +82,26 @@ onMounted(async () => {
   } else {
     verificando.value = false
   }
+})
+
+useHead({
+  titleTemplate: (titleChunk) => {
+    return titleChunk
+      ? `${titleChunk} • CS Admin`
+      : 'CS Admin'
+  },
+  meta: [
+    {
+      name: 'description',
+      content: 'Sistema de organização de cantos litúrgicos católicos',
+    },
+  ],
+  link: [
+    {
+      rel: 'icon',
+      href: '/icon.webp',
+    },
+  ],
 })
 </script>
 
@@ -134,7 +156,11 @@ onMounted(async () => {
   gap: 0.75rem;
   text-decoration: none;
 }
-.logo-icon { font-size: 1.5rem; }
+.logo-icon {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
 .logo-text {
   font-family: var(--font-display);
   font-size: 0.95rem;
@@ -210,15 +236,6 @@ onMounted(async () => {
   color: var(--text-secondary);
   padding: 0.25rem;
 }
-
-.topbar-logo {
-  font-family: var(--font-display);
-  font-size: 1.05rem;
-  font-weight: 700;
-  color: var(--color-primary);
-  text-decoration: none;
-}
-.topbar-logo:hover { text-decoration: none; opacity: 0.85; }
 
 .topbar-user {
   font-size: 0.8rem;

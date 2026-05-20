@@ -260,7 +260,7 @@ async function download(link: object) {
   }
 }
 
-useHead({ title: canto.value ? `${canto.value.nome} — Cantos Litúrgicos` : 'Canto' })
+useHead({ title: canto.value ? canto.value.nome : 'Detalhes do Canto' })
 </script>
 
 <style scoped>

@@ -195,3 +195,23 @@ a:hover { text-decoration: underline; }
 }
 
 /* Toast: estilos migrados para components/Toast.vue */
+
+.topbar-logo {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.topbar-logo:hover {
+  text-decoration: none;
+  opacity: 0.85;
+}
+.topbar-logo-img {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+}

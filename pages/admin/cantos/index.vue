@@ -141,7 +141,7 @@ async function excluir() {
 }
 
 onMounted(carregar)
-useHead({ title: 'Cantos — Admin' })
+useHead({ title: 'Cantos' })
 </script>
 
 <style scoped>

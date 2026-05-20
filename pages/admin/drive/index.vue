@@ -102,7 +102,7 @@ function mostrarToast(msg: string, tipo: 'ok' | 'erro' | 'info' = 'ok') {
   setTimeout(() => { toast.value = { msg: '', tipo: '' } }, 3000)
 }
 
-useHead({ title: 'Drive — Admin' })
+useHead({ title: 'Drive' })
 </script>
 
 <style scoped>
