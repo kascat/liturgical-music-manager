@@ -2,7 +2,7 @@
   <div class="listas-page">
     <div class="page-header">
       <h1>Listas de cantos</h1>
-      <p class="page-desc">Listas públicas de cantos para impressão e uso litúrgico.</p>
+      <p class="page-desc">Listas de cantos para celebrações ou momentos específicos.</p>
     </div>
 
     <div v-if="pending" class="loading-state">Carregando listas...</div>
