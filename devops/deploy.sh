@@ -44,6 +44,9 @@ done
 echo "⚙️ Aplicando migrations..."
 docker compose exec app npx prisma migrate deploy
 
+echo "⏳ Aguardando Prisma estabilizar..."
+sleep 4
+
 echo "⚙️ Gerando Prisma Client..."
 docker compose exec app npx prisma generate
 

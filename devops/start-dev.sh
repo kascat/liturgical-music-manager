@@ -18,6 +18,9 @@ chmod -R 755 ./data || true
 echo "⚙️  Atualizando banco (Prisma)..."
 docker compose -f docker-compose.dev.yml exec app npx prisma migrate dev --name auto || true
 
+echo "⏳ Aguardando Prisma estabilizar..."
+sleep 2
+
 echo "⚙️  Gerando Prisma Client..."
 docker compose -f docker-compose.dev.yml exec app npx prisma generate
 

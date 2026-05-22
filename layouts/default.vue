@@ -2,10 +2,11 @@
   <div class="public-layout">
     <header class="public-topbar">
       <div class="topbar-content">
-        <NuxtLink to="/" class="topbar-logo">
+        <NuxtLink to="/" class="topbar-item topbar-logo">
           <img src="/icon.webp" alt="Canto Sacro" class="topbar-logo-img">
           Canto Sacro
         </NuxtLink>
+        <NuxtLink to="/listas" class="topbar-item">Listas de cantos</NuxtLink>
         <NuxtLink to="/admin" class="admin-link">Admin</NuxtLink>
       </div>
     </header>
@@ -58,7 +59,9 @@ useHead({
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 1.5rem;
 }
+
 .admin-link {
   font-size: 0.8rem;
   color: var(--text-muted);

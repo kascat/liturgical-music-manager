@@ -194,19 +194,26 @@ a:hover { text-decoration: underline; }
   line-height: 1.6;
 }
 
-.topbar-logo {
+.topbar-item {
   font-family: var(--font-display);
   font-size: 1.15rem;
   font-weight: 700;
-  color: var(--color-primary);
+  color: var(--text-secondary);
   text-decoration: none;
+}
+.topbar-item:hover {
+  text-decoration: none;
+  opacity: 0.85;
+}
+.topbar-item.router-link-active {
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.topbar-logo {
   display: flex;
   align-items: center;
   gap: 10px;
-}
-.topbar-logo:hover {
-  text-decoration: none;
-  opacity: 0.85;
 }
 .topbar-logo-img {
   width: 36px;

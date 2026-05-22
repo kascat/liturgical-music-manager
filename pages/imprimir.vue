@@ -1,7 +1,7 @@
 <template>
   <div class="imprimir-page" :class="{ 'com-sidebar': modoEdicao }">
 
-    <div class="header-title separador no-print">
+    <div class="topbar-actions separador no-print">
       <button class="back-btn" @click="$router.back()" aria-label="Voltar">
         <span class="btn-icon" aria-hidden="true">‹</span>
         <span class="btn-text">Voltar</span>
@@ -9,9 +9,18 @@
       <h1>{{ nomeLista }}</h1>
     </div>
 
+    <div v-if="isLoggedIn" class="topbar-actions separador no-print">
+      <SalvarLista :cantos-query="cantosQuery" />
+    </div>
+
     <div class="topbar-actions separador no-print" style="margin-bottom: 1rem">
       <button class="btn btn-secondary" @click="modoEdicao = !modoEdicao">
-        {{ modoEdicao ? '✅ Fechar modo edição' : '📝 Editar para impressão' }}
+        <span class="btn-icon" aria-hidden="true">
+            {{ modoEdicao ? '✅' : '📝' }}
+        </span>
+        <span class="btn-text">
+          {{ modoEdicao ? 'Fechar modo edição' : 'Editar para impressão' }}
+        </span>
       </button>
       <button class="btn btn-share" @click="compartilharLista" aria-label="Compartilhar lista">
         <span class="btn-icon" aria-hidden="true">🔗</span>
@@ -24,7 +33,6 @@
       <button class="btn btn-export" @click="exportarDocx" :disabled="exportando" aria-label="Baixar DOCX">
         <span class="btn-icon" aria-hidden="true">📄</span>
         <span class="btn-text">{{ exportando ? 'Gerando...' : 'Baixar Word (.docx)' }}</span>
-        <span class="btn-mobile-docx" aria-hidden="true">.docx</span>
       </button>
     </div>
 
@@ -177,11 +185,11 @@
 
 <script setup lang="ts">
 import { renderCifraTransposta } from '~/composables/useCifra'
-
-// definePageMeta({ layout: false })
+import SalvarLista from '~/components/SalvarLista.vue'
 
 const route = useRoute()
 const router = useRouter()
+const { isLoggedIn } = useAuth()
 
 const nomeLista = computed(() => route.query.nome as string || 'Lista de cantos')
 
@@ -197,6 +205,10 @@ let buscaTimeout: ReturnType<typeof setTimeout>
 const cantosOrdenados = ref<any[]>([])
 const cifrasEditadas = ref<Record<number, string>>({})
 const exportando = ref(false)
+
+const cantosQuery = computed(() =>
+  cantosOrdenados.value.map((c: any) => c.id).filter(Boolean).join(',')
+)
 
 // Transposição individual por canto (id)
 const transposeById = ref<Record<number, number>>({}) // -6..+6 por id
@@ -454,14 +466,15 @@ function syncQueryString() {
 .acc-btn.active { border-color: var(--color-primary); color: var(--color-primary); background: var(--color-primary-soft); font-weight: 700; }
 .acc-btn:disabled { opacity: 0.5; cursor: not-allowed; }
 
-.header-title, .topbar-actions { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; padding: 1rem 0; }
-.header-title h1 { font-family: var(--font-display); font-size: 1.5rem; margin: 0; }
-.topbar-actions .btn, .topbar-actions .back-btn, .header-title .btn, .header-title .back-btn {
+.topbar-actions {
+  display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; padding: 1rem 0;
+}
+.topbar-actions h1 { font-family: var(--font-display); font-size: 1.5rem; margin: 0; }
+.topbar-actions .btn, .topbar-actions .back-btn {
   display: inline-flex; align-items: center; gap: 0.4rem;
 }
 .btn-icon { line-height: 1; font-size: 1rem; }
 .btn-text { display: inline; }
-.btn-mobile-docx { display: none; font-weight: 700; margin-left: 0.1rem; }
 
 .back-btn { font-size: 0.875rem; color: var(--text-muted); padding: 0.4rem 0.75rem; border: 1px solid var(--border-color); border-radius: var(--radius-sm); background: none; cursor: pointer; }
 .back-btn:hover { background: var(--bg-hover); }
@@ -555,7 +568,6 @@ function syncQueryString() {
   /* Mostrar apenas ícones nos botões no mobile, exceto o .docx */
   .topbar-actions .btn-text { display: none; }
   .topbar-actions .btn-export .btn-text { display: none; }
-  .topbar-actions .btn-export .btn-mobile-docx { display: inline; }
 }
 
 /* Layout com sidebar no desktop */

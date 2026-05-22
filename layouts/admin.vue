@@ -13,7 +13,7 @@
     <!-- Sidebar -->
     <aside class="admin-sidebar" :class="{ open: sidebarAberta }">
       <div class="sidebar-logo">
-        <NuxtLink to="/" class="logo-link" @click="sidebarAberta = false">
+        <NuxtLink to="/admin" class="logo-link" @click="sidebarAberta = false">
           <img src="/icon.webp" alt="Canto Sacro" class="logo-icon">
           <span class="logo-text">Cantos<br><small>Litúrgicos</small></span>
         </NuxtLink>
@@ -27,6 +27,10 @@
         <NuxtLink to="/admin/cantos" class="nav-item" active-class="active" @click="sidebarAberta = false">
           <span class="nav-icon">🎵</span>
           <span>Cantos</span>
+        </NuxtLink>
+        <NuxtLink to="/admin/listas" class="nav-item" active-class="active" @click="sidebarAberta = false">
+          <span class="nav-icon">📋</span>
+          <span>Listas</span>
         </NuxtLink>
         <NuxtLink to="/admin/dias" class="nav-item" active-class="active" @click="sidebarAberta = false">
           <span class="nav-icon">📅</span>
@@ -53,10 +57,11 @@
       <header class="admin-topbar">
         <div class="topbar-left">
           <button class="hamburger" @click="sidebarAberta = !sidebarAberta">☰</button>
-          <NuxtLink to="/" class="topbar-logo">
+          <NuxtLink to="/" class="topbar-item topbar-logo">
             <img src="/icon.webp" alt="Canto Sacro" class="topbar-logo-img">
             Canto Sacro
-          </NuxtLink>        </div>
+          </NuxtLink>
+        </div>
         <div class="topbar-right">
           <span class="topbar-user">{{ user?.name }}</span>
           <button class="btn btn-secondary btn-sm" @click="logout">Sair</button>
