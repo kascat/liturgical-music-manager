@@ -1,6 +1,6 @@
 /**
  * Utilitário de cálculo do Calendário Litúrgico
- * Calcula automaticamente qual dia litúrgico corresponde a cada data civil
+ * Calculates automatically which liturgical day corresponds to each civil date
  */
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -41,7 +41,7 @@ export function calcularPascoa(ano: number): Date {
   const m = Math.floor((a + 11 * h + 22 * l) / 451)
   const mes = Math.floor((h + l - 7 * m + 114) / 31)
   const dia = ((h + l - 7 * m + 114) % 31) + 1
-  return new Date(ano, mes - 1, dia)
+  return criarData(ano, mes - 1, dia)
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -49,37 +49,36 @@ export function calcularPascoa(ano: number): Date {
 // ─────────────────────────────────────────────────────────────────────────────
 
 function addDias(data: Date, dias: number): Date {
-  const d = new Date(data)
-  d.setDate(d.getDate() + dias)
+  const d = cloneData(data)
+  d.setUTCDate(d.getUTCDate() + dias)
   return d
 }
 
 function formatDate(d: Date): string {
-  return d.toISOString().split('T')[0]
+  const y = d.getUTCFullYear()
+  const m = String(d.getUTCMonth() + 1).padStart(2, '0')
+  const day = String(d.getUTCDate()).padStart(2, '0')
+
+  return `${y}-${m}-${day}`
 }
 
 function dateFromStr(s: string): Date {
   const [y, m, d] = s.split('-').map(Number)
-  return new Date(y, m - 1, d)
+  return criarData(y, m - 1, d)
 }
 
 export interface DatasLiturgicas {
   ano: number
-  // Advento
   inicioAdvento: Date
-  // Natal
-  natal: Date        // 25/12
+  natal: Date
   sagradaFamilia: Date
-  maeDeDeuss: Date   // 01/01
-  epifania: Date     // 06/01
+  maeDeDeus: Date
+  epifania: Date
   batismoSenhor: Date
-  // Quaresma
   quartaCinzas: Date
-  // Páscoa
   pascoa: Date
   ascensao: Date
   pentecostes: Date
-  // Pós-Pentecostes
   santissimaTrindade: Date
   corpusChristi: Date
   sagradoCoracao: Date
@@ -87,34 +86,43 @@ export interface DatasLiturgicas {
   cristoRei: Date
 }
 
+function criarData(
+  ano: number,
+  mes: number,
+  dia: number
+): Date {
+  return new Date(Date.UTC(ano, mes, dia, 12, 0, 0, 0))
+}
+
+function cloneData(date: Date): Date {
+  return criarData(
+    date.getUTCFullYear(),
+    date.getUTCMonth(),
+    date.getUTCDate(),
+  )
+}
+
 export function calcularDatasLiturgicas(ano: number): DatasLiturgicas {
   const pascoa = calcularPascoa(ano)
 
-  // Advento: Domingo mais próximo de 30/11 (dentro do mesmo ano)
-  const nov30 = new Date(ano, 10, 30)
-  const dow30 = nov30.getDay()
+  const nov30 = criarData(ano, 10, 30)
+  const dow30 = nov30.getUTCDay()
   const diffAdvento = dow30 <= 3 ? -dow30 : 7 - dow30
   const inicioAdvento = addDias(nov30, diffAdvento)
 
-  // Natal
-  const natal = new Date(ano, 11, 25)
+  const natal = criarData(ano, 11, 25)
 
-  // Sagrada Família: domingo entre 25/12 e 01/01 (ou 30/12 se não houver domingo)
-  let sagradaFamilia = new Date(natal)
+  let sagradaFamilia = cloneData(natal)
   let dias = 1
-  while (sagradaFamilia.getDay() !== 0 && dias <= 7) {
+  while (sagradaFamilia.getUTCDay() !== 0 && dias <= 7) {
     sagradaFamilia = addDias(natal, dias++)
   }
-  if (sagradaFamilia.getDay() !== 0) {
-    sagradaFamilia = new Date(ano, 11, 30)
+  if (sagradaFamilia.getUTCDay() !== 0) {
+    sagradaFamilia = criarData(ano, 11, 30)
   }
 
-  // Batismo do Senhor: domingo após 06/01
-  const epifania = new Date(ano, 0, 6)
-  let batismoSenhor = addDias(epifania, 1)
-  while (batismoSenhor.getDay() !== 0) {
-    batismoSenhor = addDias(batismoSenhor, 1)
-  }
+  const epifania = calcularEpifania(ano)
+  const batismoSenhor = calcularBatismoSenhor(ano)
 
   // Quarta de Cinzas: Páscoa - 46
   const quartaCinzas = addDias(pascoa, -46)
@@ -146,8 +154,8 @@ export function calcularDatasLiturgicas(ano: number): DatasLiturgicas {
     inicioAdvento,
     natal,
     sagradaFamilia,
-    maeDeDeuss: new Date(ano + 1, 0, 1), // 01/01 do próximo ano
-    epifania: new Date(ano + 1, 0, 6),
+    maeDeDeus: criarData(ano + 1, 0, 1),
+    epifania,
     batismoSenhor,
     quartaCinzas,
     pascoa,
@@ -163,7 +171,6 @@ export function calcularDatasLiturgicas(ano: number): DatasLiturgicas {
 
 // ─────────────────────────────────────────────────────────────────────────────
 // GERAR CALENDÁRIO COMPLETO PARA UM ANO
-// Retorna um Map: 'YYYY-MM-DD' → array de IDs de dias litúrgicos
 // ─────────────────────────────────────────────────────────────────────────────
 
 export interface EntradaCalendario {
@@ -173,20 +180,19 @@ export interface EntradaCalendario {
   diaSemana: number
   isEspecial: boolean
   especialNome?: string
-  dataFixaMM_DD?: string // para dias fixos como solenidades
+  dataFixaMM_DD?: string
 }
 
 export function gerarCalendarioAno(ano: number): EntradaCalendario[] {
   const datas = calcularDatasLiturgicas(ano)
   const resultado: EntradaCalendario[] = []
 
-  // Iterar por todos os dias do ano
-  const inicio = new Date(ano, 0, 1)
-  const fim = new Date(ano, 11, 31)
+  const inicio = criarData(ano, 0, 1)
+  const fim = criarData(ano, 11, 31)
 
-  for (let d = new Date(inicio); d <= fim; d = addDias(d, 1)) {
+  for (let d = cloneData(inicio); d <= fim; d = addDias(d, 1)) {
     const dataStr = formatDate(d)
-    const diaSemana = d.getDay()
+    const diaSemana = d.getUTCDay()
     const tempo = determinarTempo(d, datas)
     const { semanaNumero, especial } = calcularSemanaEEspecial(d, datas, tempo)
 
@@ -197,7 +203,7 @@ export function gerarCalendarioAno(ano: number): EntradaCalendario[] {
       diaSemana,
       isEspecial: !!especial,
       especialNome: especial,
-      dataFixaMM_DD: `${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`,
+      dataFixaMM_DD: `${String(d.getUTCMonth() + 1).padStart(2, '0')}-${String(d.getUTCDate()).padStart(2, '0')}`,
     })
   }
 
@@ -209,33 +215,22 @@ export function gerarCalendarioAno(ano: number): EntradaCalendario[] {
 // ─────────────────────────────────────────────────────────────────────────────
 
 function determinarTempo(d: Date, datas: DatasLiturgicas): TempoLiturgico {
-  // Advento do ano anterior (novembro/dezembro do ano anterior)
-  // — não precisa calcular aqui pois iteramos só no ano corrente
-
-  // Natal: 25/12 até Batismo do Senhor (não incluso)
-  // Mas o Batismo é em janeiro do ano seguinte, então:
-  // Natal = 25/12 em diante (até fim do ano)
+  const natalAnoAnterior = criarData(d.getUTCFullYear() - 1, 11, 25)
+  const batismoAtual = calcularBatismoSenhor(d.getUTCFullYear())
   if (
     d >= datas.natal ||
-    (d.getMonth() === 0 && d.getDate() === 1) // 01/01 = Mãe de Deus, ainda natal
+    (d >= natalAnoAnterior && d <= batismoAtual)
   ) {
-    // Para o ano atual, natal = 25/12 até fim do ano
-    if (d >= datas.natal) return 'natal'
+    return 'natal'
   }
 
-  // Quaresma: Quarta de Cinzas até Sábado Santo (dia antes da Páscoa)
   const sabadoSanto = addDias(datas.pascoa, -1)
   if (d >= datas.quartaCinzas && d <= sabadoSanto) return 'quaresma'
-
-  // Pascal: Domingo de Páscoa até Pentecostes
   if (d >= datas.pascoa && d <= datas.pentecostes) return 'pascal'
 
-  // Advento: início do Advento até 24/12
-  const vespecreNatal = new Date(datas.natal)
-  vespecreNatal.setDate(datas.natal.getDate() - 1)
+  const vespecreNatal = addDias(datas.natal, -1)
   if (d >= datas.inicioAdvento && d <= vespecreNatal) return 'advento'
 
-  // Resto = Tempo Comum
   return 'tempo_comum'
 }
 
@@ -250,38 +245,31 @@ function calcularSemanaEEspecial(
 ): { semanaNumero?: number; especial?: string } {
   const dataStr = formatDate(d)
 
-  // ── ADVENTO ──
   if (tempo === 'advento') {
     const diffDias = Math.floor((d.getTime() - datas.inicioAdvento.getTime()) / 86400000)
     const semanaNumero = Math.floor(diffDias / 7) + 1
     return { semanaNumero: Math.min(semanaNumero, 4) }
   }
 
-  // ── NATAL ──
   if (tempo === 'natal') {
     if (dataStr === formatDate(datas.natal)) return { especial: 'Natal do Senhor' }
     if (dataStr === formatDate(datas.sagradaFamilia)) return { especial: 'Sagrada Família' }
-    return { semanaNumero: d.getDate() <= 31 && d.getMonth() === 11 ? 1 : 2 }
+    return { semanaNumero: d.getUTCDate() <= 31 && d.getUTCMonth() === 11 ? 1 : 2 }
   }
 
-  // ── QUARESMA ──
   if (tempo === 'quaresma') {
     const quartaCinzas = datas.quartaCinzas
     const diffDias = Math.floor((d.getTime() - quartaCinzas.getTime()) / 86400000)
 
-    // Dias antes da 1ª semana (Quarta, Quinta, Sexta, Sábado)
     if (diffDias < 0) return {}
     if (diffDias === 0) return { especial: 'Quarta-feira de Cinzas' }
     if (diffDias === 1) return { especial: 'Quinta-feira após as Cinzas' }
     if (diffDias === 2) return { especial: 'Sexta-feira após as Cinzas' }
     if (diffDias === 3) return { especial: 'Sábado após as Cinzas' }
 
-    // 1ª domingo é diffDias=4 (domingo após cinzas)
-    // Semana 1 começa no domingo após cinzas
     const diasApos = diffDias - 4
     const semanaNumero = Math.floor(diasApos / 7) + 1
 
-    // Semana Santa (semana 6)
     if (semanaNumero >= 6) {
       const diasDaSemana = ['Domingo de Ramos', 'Segunda-feira Santa', 'Terça-feira Santa',
         'Quarta-feira Santa', 'Quinta-feira Santa — Missa da Ceia do Senhor',
@@ -294,7 +282,6 @@ function calcularSemanaEEspecial(
     return { semanaNumero: Math.min(semanaNumero, 6) }
   }
 
-  // ── PASCAL ──
   if (tempo === 'pascal') {
     if (dataStr === formatDate(datas.pascoa)) return { especial: 'Domingo de Páscoa — Ressurreição do Senhor' }
     if (dataStr === formatDate(datas.ascensao)) return { especial: 'Ascensão do Senhor', semanaNumero: 7 }
@@ -305,18 +292,13 @@ function calcularSemanaEEspecial(
     return { semanaNumero: Math.min(semanaNumero, 8) }
   }
 
-  // ── TEMPO COMUM ──
   if (tempo === 'tempo_comum') {
-    // Solenidades móveis
     if (dataStr === formatDate(datas.santissimaTrindade)) return { especial: 'Santíssima Trindade' }
     if (dataStr === formatDate(datas.corpusChristi)) return { especial: 'Corpus Christi — Santíssimo Corpo e Sangue de Cristo' }
     if (dataStr === formatDate(datas.sagradoCoracao)) return { especial: 'Sagrado Coração de Jesus' }
     if (dataStr === formatDate(datas.imaculadoCoracaoMaria)) return { especial: 'Imaculado Coração de Maria' }
     if (dataStr === formatDate(datas.cristoRei)) return { especial: 'Cristo Rei do Universo' }
 
-    // Calcular semana do Tempo Comum
-    // Tempo Comum 1ª parte: após Batismo do Senhor até Cinzas
-    // Tempo Comum 2ª parte: após Pentecostes até Advento
     const semanaNumero = calcularSemanaTempoComum(d, datas)
     return { semanaNumero }
   }
@@ -325,58 +307,60 @@ function calcularSemanaEEspecial(
 }
 
 function calcularSemanaTempoComum(d: Date, datas: DatasLiturgicas): number {
-  // Primeira parte do Tempo Comum começa na Segunda após o Batismo do Senhor
-  // Batismo do Senhor = domingo, então TC começa segunda-feira seguinte
-
-  // Para o Batismo do Senhor do ano ANTERIOR ao ano litúrgico atual
-  // (pois o ano litúrgico começa no Advento do ano anterior)
-  // Simplificação: calculamos pelo ano civil
-
-  const batismoAnoAtual = calcularBatismoSenhor(d.getFullYear())
-  const inicioTC1 = addDias(batismoAnoAtual, 1) // Segunda após Batismo
+  const batismoAnoAtual = calcularBatismoSenhor(d.getUTCFullYear())
+  const inicioTC1 = addDias(batismoAnoAtual, 1)
 
   if (d >= inicioTC1 && d < datas.quartaCinzas) {
-    // 1ª parte do TC
     const diffDias = Math.floor((d.getTime() - inicioTC1.getTime()) / 86400000)
-    // Semana 1 começa na segunda após Batismo, mas o domingo anterior (Batismo) é semana 1
-    // Na prática: semana 2 começa no domingo seguinte
-    const semana = Math.floor(diffDias / 7) + 2 // começa na semana 2 (semana 1 = Batismo)
+    const semana = Math.floor(diffDias / 7) + 2
     return Math.min(semana, 8)
   }
 
   if (d > datas.pentecostes) {
-    // 2ª parte do TC — continua de onde parou
-    // A semana que continua após Pentecostes é calculada a partir da semana
-    // que teria sido se não houvesse o tempo Pascal
-    // Método: contar semanas a partir de uma data fixa de referência
+    const tercaAntesCinzas = addDias(datas.quartaCinzas, -1)
+    const diasAntesCinzas = Math.floor(
+      (tercaAntesCinzas.getTime() - inicioTC1.getTime()) / 86400000
+    )
 
-    // O Tempo Comum "base" começa na segunda após o Batismo do Senhor
-    // e a semana do Pentecostes corresponde à semana que seria se tivesse continuado
-    const baseDate = addDias(batismoAnoAtual, 1)
-    const diffTotal = Math.floor((d.getTime() - baseDate.getTime()) / 86400000)
-    const semanaBase = Math.floor(diffTotal / 7) + 2
+    const ultimaSemanaAntesQuaresma = Math.floor(diasAntesCinzas / 7) + 2
+    const reinicioTC = addDias(datas.pentecostes, 1)
+    const diffDias = Math.floor((d.getTime() - reinicioTC.getTime()) / 86400000)
+    const semanasDepoisPentecostes = Math.floor(diffDias / 7) + 1
 
-    // Subtrair as semanas do Tempo Pascal (aprox. 7 semanas perdidas)
-    // Pentecostes = Páscoa + 49 dias ≈ 7 semanas
-    // A semana do Pentecostes é a semana onde "retomamos"
-    // Na prática, a semana após Pentecostes = semana após Pentecostes no calendário contínuo
-    return Math.min(Math.max(semanaBase, 1), 34)
+    return Math.min(
+      ultimaSemanaAntesQuaresma + semanasDepoisPentecostes,
+      34
+    )
   }
 
   return 1
 }
 
-function calcularBatismoSenhor(ano: number): Date {
-  const epifania = new Date(ano, 0, 6)
+export function calcularEpifania(ano: number): Date {
+  for (let dia = 2; dia <= 8; dia++) {
+    const d = criarData(ano, 0, dia)
+    if (d.getUTCDay() === 0) return d
+  }
+  return criarData(ano, 0, 6)
+}
+
+export function calcularBatismoSenhor(ano: number): Date {
+  const epifania = calcularEpifania(ano)
+
+  if (epifania.getUTCDate() >= 7) {
+    return addDias(epifania, 1)
+  }
+
   let batismo = addDias(epifania, 1)
-  while (batismo.getDay() !== 0) {
+  while (batismo.getUTCDay() !== 0) {
     batismo = addDias(batismo, 1)
   }
+
   return batismo
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
-// FUNÇÃO PRINCIPAL: dado uma data, retornar query para o banco
+// FUNÇÃO PRINCIPAL DE LEITURA
 // ─────────────────────────────────────────────────────────────────────────────
 
 export interface QueryDiaLiturgico {
@@ -389,16 +373,17 @@ export interface QueryDiaLiturgico {
 
 export function obterQueryDiaLiturgico(dataStr: string): QueryDiaLiturgico {
   const d = dateFromStr(dataStr)
-  const datas = calcularDatasLiturgicas(d.getFullYear())
+  const datas = calcularDatasLiturgicas(d.getUTCFullYear())
   const tempo = determinarTempo(d, datas)
   const { semanaNumero, especial } = calcularSemanaEEspecial(d, datas, tempo)
-  const mm = String(d.getMonth() + 1).padStart(2, '0')
-  const dd = String(d.getDate()).padStart(2, '0')
+
+  const mm = String(d.getUTCMonth() + 1).padStart(2, '0')
+  const dd = String(d.getUTCDate()).padStart(2, '0')
 
   return {
     tempo,
     semanaNumero,
-    diaSemana: d.getDay(),
+    diaSemana: d.getUTCDay(),
     especialNome: especial,
     dataFixaMM_DD: `${mm}-${dd}`,
   }
