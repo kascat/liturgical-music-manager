@@ -111,7 +111,7 @@
   <ConfirmDialog
     v-if="confirmarReset"
     :title="'Resetar calendário?'"
-    :message="'Isto irá apagar <strong>todos</strong> os registros da tabela <code>Calendario</code>. Esta ação não pode ser desfeita.'"
+    :message="'Isto irá apagar os registros do ano <strong>' + ano + '</strong> na tabela <code>Calendario</code>. Esta ação não pode ser desfeita.'"
     :confirm-text="resetando ? 'Resetando...' : 'Sim, resetar'"
     :cancel-text="'Cancelar'"
     @cancel="confirmarReset = false"
@@ -244,8 +244,9 @@ async function resetCalendario() {
   if (resetando.value) return
   resetando.value = true
   try {
-    await $fetch('/api/admin/calendario/reset', { method: 'POST' })
-    mostrarToast('✓ Calendário resetado com sucesso!')
+    await $fetch('/api/admin/calendario/reset', { method: 'POST', body: { ano: ano.value } })
+    mostrarToast('✓ Calendário do ano ' + ano.value + ' resetado com sucesso!')
+    await carregar()
   } catch (e: any) {
     mostrarToast(e?.data?.statusMessage || '✗ Erro ao resetar calendário', 'erro')
   } finally {
