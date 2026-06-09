@@ -1,6 +1,20 @@
 export default defineNuxtConfig({
   devtools: { enabled: false },
 
+  app: {
+    head: {
+      htmlAttrs: {
+        lang: 'pt-BR'
+      },
+      meta: [
+        {
+          'http-equiv': 'Content-Language',
+          content: 'pt-BR'
+        }
+      ]
+    }
+  },
+
   css: ['~/assets/css/main.css'],
 
   modules: [

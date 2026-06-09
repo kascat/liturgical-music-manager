@@ -40,7 +40,7 @@ async function main() {
   // Pascal (8 semanas)
   const semanasPascal: { nome: string; numero: number; tempo: string }[] = []
   for (let i = 1; i <= 8; i++) {
-    semanasPascal.push({ nome: `${i}ª Semana do Tempo Pascal`, numero: i, tempo: 'pascal' })
+    semanasPascal.push({ nome: `${i}ª Semana da Páscoa`, numero: i, tempo: 'pascal' })
   }
 
   // Tempo Comum (34 semanas)

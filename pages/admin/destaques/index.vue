@@ -120,7 +120,7 @@ function abrirAdicionar() {
 
 async function buscarDias() {
   if (!buscaAdicionar.value.trim()) { resultadosBusca.value = []; return }
-  resultadosBusca.value = await $fetch('/api/dias', { query: { busca: buscaAdicionar.value } })
+  resultadosBusca.value = await $fetch('/api/admin/dias/select', { query: { busca: buscaAdicionar.value, limit: 50 } })
 }
 
 async function adicionar(dia: { id: number; nome: string }) {

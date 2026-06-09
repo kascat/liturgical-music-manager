@@ -1,0 +1,417 @@
+===============================================================================
+                       DIRETÓRIO E REGRAS DO ANO LITÚRGICO 
+                       (RITO ROMANO NO BRASIL) - VERSÃO DEFINITIVA
+===============================================================================
+
+Este documento apresenta a estrutura analítica, regras matemáticas de cálculo,
+ciclos de transição e o conjunto completo de datas (Solenidades, Festas, 
+Memórias Obrigatórias e Memórias Facultativas) observadas pela Igreja Católica 
+no Brasil, em estrita conformidade com as diretrizes da CNBB (Conferência 
+Nacional dos Bispos do Brasil) e as recentes atualizações do Calendário 
+Romano Geral promulgadas pela Santa Sé.
+
+-------------------------------------------------------------------------------
+1. ESTRUTURA DETALHADA DOS TEMPOS LITÚRGICOS E SUAS REGRAS DE TRANSIÇÃO
+-------------------------------------------------------------------------------
+
+O Ano Litúrgico opera em ciclos independentes do ano civil, estruturado ao 
+redor do Mistério Pascal.
+
+A) TEMPO DO ADVENTO (Início do Ano Litúrgico)
+   - Objetivo: Preparação escatológica e festiva para a Natividade.
+   - Duração: Exatamente 4 semanas (contendo sempre 4 domingos).
+   - Regra de Início: Inicia-se nas Primeiras Vésperas do Domingo mais próximo 
+     ao dia 30 de novembro (podendo variar entre 27 de novembro e 3 de dezembro).
+   - Fim: Termina na tarde do dia 24 de dezembro, antes da celebração da missa 
+     vigiar de Natal.
+
+B) TEMPO DO NATAL
+   - Objetivo: Celebração da Encarnação e Manifestação do Verbo.
+   - Início: Na noite do dia 24 de dezembro (Missa da Noite).
+   - Fim: Termina no Domingo da Festa do Batismo do Senhor.
+
+C) TEMPO DA QUARESMA
+   - Objetivo: Período penitencial e batismal de quarenta dias.
+   - Início: Quarta-feira de Cinzas (Fórmula: Domingo de Páscoa - 46 dias).
+   - Fim: Quinta-feira Santa, na parte da manhã, imediatamente antes da Missa 
+     Vespertina da Ceia do Senhor (Lava-pés).
+
+D) TRÍDUO PASCAL
+   - Objetivo: O ápice do ano litúrgico; celebração do mistério redentor.
+   - Duração: Inicia-se na Missa da Ceia do Senhor (Quinta-feira à noite), 
+     cruza a Sexta-feira Santa (Paixão), o Sábado Santo (Vigília Pascal) e 
+     encerra-se nas Segundas Vésperas do Domingo de Páscoa.
+
+E) TEMPO PASCAL
+   - Objetivo: Celebração cinquentenária da Ressurreição.
+   - Duração: 50 dias contínuos.
+   - Início: Domingo de Páscoa.
+   - Fim: Domingo de Pentecostes (Fórmula: Domingo de Páscoa + 49 dias / 50º dia).
+
+F) TEMPO COMUM (33 ou 34 semanas)
+   Período focado na pregação, milagres e cotidiano público de Jesus Cristo. 
+   Devido às oscilações das datas móveis, é fragmentado matematicamente em duas 
+   etapas:
+   
+   - PRIMEIRA PARTE (Período Pré-Quaresmal):
+     * Início: Na segunda-feira subsequente ao Domingo do Batismo do Senhor 
+       (início da 1ª Semana do Tempo Comum).
+     * Pausa: Suspende-se definitivamente ao final da Terça-feira de Carnaval 
+       (anterior à Quarta-feira de Cinzas).
+     * Duração: Flutua entre 5 a 9 semanas, dependendo do cálculo da Páscoa.
+     
+   - SEGUNDA PARTE (Período Pós-Pentecostes e Continuidade):
+     * Reinício: Na segunda-feira imediatamente após o Domingo de Pentecostes.
+     * Regra Algorítmica de Retorno: O calendário NÃO reinicia da semana onde 
+       havia pausado. Ele realiza um cálculo regressivo tomando como base a 
+       Solenidade de Cristo Rei (que é invariavelmente a 34ª e última semana). 
+       Determina-se a semana correta de reinício para que o ano finalize com 
+       exatamente 33 ou 34 semanas antes do próximo Advento.
+
+-------------------------------------------------------------------------------
+2. EQUAÇÕES DAS DATAS MÓVEIS (O Computus da Páscoa e Dependentes)
+-------------------------------------------------------------------------------
+
+A data da Páscoa rege de forma absoluta a cronologia móvel do calendário.
+- Regra Base (Computus): É celebrada no primeiro Domingo após a primeira Lua 
+  Cheia que ocorre a partir do equinócio de primavera do hemisfério norte 
+  (convencionado em 21 de março). Janela de ocorrência: 22 de março a 25 de abril.
+
+A partir da Páscoa, derivam-se as seguintes celebrações móveis:
+- Terça-feira de Carnaval: Páscoa - 47 dias.
+- Quarta-feira de Cinzas: Páscoa - 46 dias.
+- 3º Domingo do Tempo Comum: Domingo da Palavra de Deus (Nova Instituição).
+- Domingo de Ramos: Páscoa - 7 dias.
+- Quinta-feira Santa / Sexta-feira da Paixão / Sábado Santo: Dias precedentes à Páscoa.
+- Segunda-feira pós-Pentecostes: Bem-aventurada Virgem Maria, Mãe da Igreja (Nova Instituição).
+- Quinta-feira pós-Pentecostes: Nosso Senhor Jesus Cristo, Sumo e Eterno Sacerdote (Festa no Brasil).
+- Pentecostes: Páscoa + 49 dias (50º dia pascal).
+- Santíssima Trindade: Primeiro Domingo após Pentecostes (Pentecostes + 7 dias).
+- Corpus Christi: Quinta-feira pós-Santíssima Trindade (Pentecostes + 11 dias).
+- Sagrado Coração de Jesus: Sexta-feira da semana seguinte a Corpus Christi (Corpus Christi + 8 dias).
+- Imaculado Coração de Maria: Sábado imediatamente após o Sagrado Coração (Corpus Christi + 9 dias).
+- Cristo Rei do Universo: Último Domingo do Tempo Comum (Fórmula: 1º Domingo do Advento - 7 dias).
+
+-------------------------------------------------------------------------------
+3. REGRAS DE TRANSLADAÇÃO E ADAPTAÇÃO PASTORAL DA CNBB
+-------------------------------------------------------------------------------
+
+A Santa Sé faculta e a CNBB adota o remanejamento de grandes Solenidades para
+os domingos visando favorecer a participação plena do povo de Deus:
+
+- EPIFANIA DO SENHOR: Data fixa universal: 06 de janeiro.
+  *REGRA NO BRASIL:* Transferida para o Domingo situado entre os dias 2 e 8 de janeiro.
+- BATISMO DO SENHOR: 
+  *REGRA:* Caso a Epifania seja celebrada até o dia 6 de janeiro, o Batismo ocorre 
+  no Domingo seguinte. Caso a Epifania ocorra nos dias 7 ou 8 de janeiro, o 
+  Batismo é obrigatoriamente transladado para a Segunda-feira subsequente (dia 8 ou 9).
+- ASCENSÃO DO SENHOR: Data universal: Quinta-feira (40 dias após a Páscoa).
+  *REGRA NO BRASIL:* Transferida para o Domingo seguinte (7º Domingo da Páscoa / Páscoa + 42 dias).
+- CORPUS CHRISTI: Permanece imutável na Quinta-feira devido ao feriado civil nacional.
+- SÃO PEDRO E SÃO PAULO (29 de junho): Transferida para o Domingo subsequente.
+- ASSUNÇÃO DE NOSSA SENHORA (15 de agosto): Transferida para o Domingo subsequente.
+- TODOS OS SANTOS (01 de novembro): Transferida para o Domingo subsequente.
+
+-------------------------------------------------------------------------------
+4. GRAUS DE CELEBRAÇÃO E SUA HIERARQUIA
+-------------------------------------------------------------------------------
+
+1. Solenidades: Grau máximo. Possui Glória, Credo, três leituras próprias e 
+   precedência absoluta sobre domingos do Tempo Comum.
+2. Festas: Grau intermediário. Possui Glória, duas leituras e orações próprias.
+3. Memórias Obrigatórias: Lembrança canônica obrigatória do Santo nas orações do dia.
+4. Memórias Facultativas: Escolha discricionária do celebrante conforme a pastoral.
+
+-------------------------------------------------------------------------------
+5. CALENDÁRIO ATUALIZADO DE SOLENIDADES, FESTAS E MEMÓRIAS (JANEIRO A DEZEMBRO)
+-------------------------------------------------------------------------------
+
+JANEIRO
+- 01/01: SANTA MARIA, MÃE DE DEUS (Solenidade - Data Fixa)
+- Móvel: EPIFANIA DO SENHOR (Solenidade - Domingo entre 2 e 8 de janeiro)
+- Móvel: BATISMO DO SENHOR (Festa - Domingo ou Segunda-feira pós-Epifania)
+- Móvel: DOMINGO DA PALAVRA DE DEUS (Celebração Universal - 3º Domingo do Tempo Comum)
+- 02/01: São Basílio Magno e São Gregório Nazianzeno, bispos e doutores (Memória)
+- 07/01: São Raimundo de Penaforte, presbítero (Memória Facultativa)
+- 17/01: Santo Antão, abade (Memória)
+- 20/01: São Sebastião, mártir (Memória no Brasil / Festa em várias dioceses)
+- 21/01: Santa Inês, virgem e mártir (Memória)
+- 22/01: São Vicente, diácono e mártir (Memória Facultativa)
+- 24/01: São Francisco de Sales, bispo e doutor (Memória)
+- 25/01: Conversão de São Paulo, apóstolo (Festa)
+- 26/01: Santos Timóteo e Tito, bispos (Memória)
+- 27/01: Santa Ângela Merici, virgem (Memória Facultativa)
+- 28/01: São Tomás de Aquino, presbítero e doutor (Memória)
+- 31/01: São João Bosco, presbítero (Memória)
+
+FEVEREIRO
+- 02/02: Apresentação do Senhor (Festa)
+- 03/02: São Brás, bispo e mártir / São Óscar, bispo (Memórias Facultativas)
+- 05/02: Santa Águeda, virgem e mártir (Memória)
+- 06/02: Santos Paulo Miki e companheiros, mártires (Memória)
+- 08/02: São Jerônimo Emiliani / Santa Josefina Bakhita, virgem (Memórias Facultativas)
+- 10/02: Santa Escolástica, virgem (Memória)
+- 11/02: Nossa Senhora de Lourdes (Memória Facultativa)
+- 14/02: Santos Cirilo, monge, e Metódio, bispo (Memória)
+- 17/02: Santos Sete Fundadores dos Servitas (Memória Facultativa)
+- 21/02: São Pedro Damião, bispo e doutor (Memória Facultativa)
+- 22/02: Cátedra de São Pedro, apóstolo (Festa)
+- 23/02: São Policarpo, bispo e mártir (Memória)
+- 27/02: São Gregório de Narek, abade e doutor da Igreja (Memória Facultativa)
+
+MARÇO
+- 04/03: São Casimiro (Memória Facultativa)
+- 07/03: Santas Perpétua e Felicidade, mártires (Memória)
+- 08/03: São João de Deus, religioso (Memória Facultativa)
+- 09/03: Santa Francisca Romana, religiosa (Memória Facultativa)
+- 17/03: São Patrício, bispo (Memória Facultativa)
+- 18/03: São Cirilo de Jerusalém, bispo e doutor (Memória Facultativa)
+- 19/03: SÃO JOSÉ, ESPOSO DA BEM-AVENTURADA VIRGEM MARIA (Solenidade - Data Fixa)
+- 23/03: São Toríbio de Mogrovejo, bispo (Memória Facultativa)
+- 25/03: ANUNCIAÇÃO DO SENHOR (Solenidade - Data Fixa)
+
+ABRIL
+- 02/04: São Francisco de Paula, eremita (Memória Facultativa)
+- 04/04: São Isidoro, bispo e doutor (Memória Facultativa)
+- 05/04: São Vicente Ferrer, presbítero (Memória Facultativa)
+- 07/04: São João Batista de La Salle, presbítero (Memória)
+- 11/04: São Estanislau, bispo e mártir (Memória)
+- 13/04: São Martinho I, Papa e mártir (Memória Facultativa)
+- 21/04: Santo Anselmo, bispo e doutor (Memória Facultativa)
+- 23/04: São Jorge, mártir / São Adalberto, bispo e mártir (Memórias Facultativas)
+- 24/04: São Fidélis de Sigmaringa, presbítero e mártir (Memória Facultativa)
+- 25/04: São Marcos, evangelista (Festa)
+- 28/04: São Pedro Chanel, presbítero e mártir / São Luís Maria Grignion de Montfort (Memórias Fac.)
+- 29/04: Santa Catarina de Sena, virgem e doutora (Memória)
+- 30/04: São Pio V, Papa (Memória Facultativa)
+
+MAIO
+- 01/05: São José Operário (Memória)
+- 02/05: Santo Atanásio, bispo e doutor (Memória)
+- 03/05: Santos Filipe e Tiago, apóstolos (Festa)
+- 10/05: São João de Ávila, presbítero e doutor da Igreja (Memória Facultativa)
+- 12/05: Santos Nereu, Aquileu e Pancrácio, mártires (Memórias Facultativas)
+- 13/05: Nossa Senhora de Fátima (Memória Facultativa)
+- 14/05: São Matias, apóstolo (Festa)
+- 18/05: São João I, Papa e mártir (Memória Facultativa)
+- 20/05: São Bernardino de Sena, presbítero (Memória Facultativa)
+- 21/05: Santos Cristóvão Magalhães e companheiros, mártires (Memória Facultativa)
+- 22/05: Santa Rita de Cássia, religiosa (Memória Facultativa)
+- 25/05: São Beda Venerável / São Gregório VII / Santa Maria Madalena de Pazzi (Memórias Fac.)
+- 26/05: São Filipe Néri, presbítero (Memória)
+- 27/05: Santo Agostinho de Cantuária, bispo (Memória Facultativa)
+- 29/05: São Paulo VI, Papa (Memória Facultativa)
+- 31/05: Visitação de Nossa Senhora (Festa)
+- Móvel (Segunda-feira pós-Pentecostes): BEM-AVENTURADA VIRGEM MARIA, MÃE DA IGREJA (Memória Obrigatória)
+- Móvel (Quinta-feira pós-Pentecostes): NOSSO SENHOR JESUS CRISTO, SUMO E ETERNO SACERDOTE (Festa no Brasil)
+
+JUNHO
+- 01/06: São Justino, mártir (Memória)
+- 02/06: Santos Marcelino e Pedro, mártires (Memória Facultativa)
+- 03/06: Santos Carlos Lwanga e companheiros, mártires (Memória)
+- 05/06: São Bonifácio, bispo e mártir (Memória)
+- 06/06: São Norberto, bispo (Memória Facultativa)
+- 09/06: SÃO JOSÉ DE ANCHIETA, presbítero - Apóstolo do Brasil (Memória no mundo / Festa no Brasil)
+- 11/06: São Barnabé, apóstolo (Memória)
+- 13/06: Santo Antônio de Pádua (de Lisboa), presbítero e doutor (Memória)
+- 19/06: São Romualdo, abade (Memória Facultativa)
+- 21/06: São Luís Gonzaga, religioso (Memória)
+- 22/06: São Paulino de Nola / Santos João Fisher e Thomas More, mártires (Memórias Fac.)
+- 24/06: NATIVIDADE DE SÃO JOÃO BATISTA (Solenidade - Data Fixa)
+- 27/06: São Cirilo de Alexandria, bispo e doutor (Memória Facultativa)
+- 28/06: São Ireneu, bispo e mártir (Memória)
+- 29/06: SÃO PEDRO E SÃO PAULO, APÓSTOLOS (Solenidade - Transferida pela CNBB para o Domingo seguinte)
+- 30/06: Santos Protomártires da Igreja de Roma (Memória Facultativa)
+
+JULHO
+- 03/07: São Tomé, apóstolo (Festa)
+- 04/07: Santa Isabel de Portugal (Memória Facultativa)
+- 05/07: Santo Antônio Maria Zaccaria, presbítero (Memória Facultativa)
+- 06/07: Santa Maria Goretti, virgem e mártir (Memória Facultativa)
+- 09/07: SANTA PAULINA DO CORAÇÃO AGONIZANTE DE JESUS, virgem - Primeira Santa do Brasil (Memória)
+- 11/07: São Bento, abade (Memória)
+- 13/07: Santo Henrique (Memória Facultativa)
+- 14/07: São Camilo de Lellis, presbítero (Memória Facultativa)
+- 15/07: São Boaventura, bispo e doutor (Memória)
+- 16/07: Nossa Senhora do Carmo (Memória Facultativa)
+- 21/07: São Lourenço de Brindisi, presbítero e doutor (Memória Facultativa)
+- 22/07: SANTA MARIA MADALENA (Elevada a grau de FESTA por decreto papal)
+- 23/07: Santa Brígida, religiosa (Memória Facultativa)
+- 24/07: São Sarbélio Makhluf, presbítero (Memória Facultativa)
+- 25/07: São Tiago, apóstolo (Festa)
+- 26/07: Santos Joaquim e Ana, pais de Nossa Senhora (Memória)
+- 29/07: SANTOS MARTA, MARIA E LÁZARO, de Betânia (Memória Obrigatória - unificada por determinação papal)
+- 30/07: São Pedro Crisólogo, bispo e doutor (Memória Facultativa)
+- 31/07: São Inácio de Loyola, presbítero (Memória)
+
+AGOSTO
+- 01/08: Santo Afonso Maria de Ligório, bispo e doutor (Memória)
+- 02/08: São Eusébio de Vercelli / São Pedro Julião Eymard (Memórias Facultativas)
+- 04/08: São João Maria Vianney (Cura d'Ars), presbítero - Padroeiro dos Párocos (Memória)
+- 05/08: Dedicação da Basílica de Santa Maria Maior (Memória Facultativa)
+- 06/08: Transfiguração do Senhor (Festa)
+- 07/08: São Sisto II, Papa, e companheiros, mártires / São Caetano, presbítero (Memórias Fac.)
+- 08/08: São Domingos de Gusmão, presbítero (Memória)
+- 10/08: São Lourenço, diácono e mártir (Festa)
+- 11/08: Santa Clara, virgem (Memória)
+- 12/08: Santa Joana Francisca de Chantal, religiosa (Memória Facultativa)
+- 13/08: Santos Ponciano, Papa, e Hipólito, presbítero, mártires (Memória Facultativa)
+- 14/08: São Maximiliano Maria Kolbe, presbítero e mártir (Memória)
+- 15/08: ASSUNÇÃO DE NOSSA SENHORA (Solenidade - Transferida pela CNBB para o Domingo seguinte)
+- 16/08: São Estêvão da Hungria (Memória Facultativa)
+- 19/08: São João Eudes, presbítero (Memória Facultativa)
+- 20/08: São Bernardo, abade e doutor (Memória)
+- 21/08: São Pio X, Papa (Memória)
+- 22/08: Nossa Senhora Rainha (Memória)
+- 23/08: Santa Rosa de Lima, virgem - Padroeira da América Latina (Memória)
+- 24/08: São Bartolomeu, apóstolo (Festa)
+- 25/08: São Luís de França / São José de Calasanz, presbítero (Memórias Facultativas)
+- 27/08: Santa Mônica (Memória)
+- 28/08: Santo Agostinho, bispo e doutor (Memória)
+- 29/08: Martírio de São João Batista (Memória)
+
+SETEMBRO
+- 03/09: São Gregório Magno, Papa e doutor (Memória)
+- 08/09: Natividade de Nossa Senhora (Festa)
+- 09/09: São Pedro Claver, presbítero (Memória Facultativa)
+- 12/09: Santíssimo Nome de Maria (Memória Facultativa)
+- 13/09: São João Crisóstomo, bispo e doutor (Memória)
+- 14/09: Exaltação da Santa Cruz (Festa)
+- 15/09: Nossa Senhora das Dores (Memória)
+- 16/09: Santos Cornélio, Papa, e Cipriano, bispo, mártires (Memória)
+- 17/09: São Roberto Belarmino, bispo e doutor / Santa Hildegarda de Bingen, virgem e doutora (Memórias Fac.)
+- 19/09: São Januário, bispo e mártir (Memória Facultativa)
+- 20/09: Santos André Kim Taegon, Paulo Chong Hasang e companheiros, mártires (Memória)
+- 21/09: São Mateus, apóstolo e evangelista (Festa)
+- 23/09: São Pio de Pietrelcina (Padre Pio), presbítero (Memória)
+- 26/09: Santos Cosme e Damião, mártires (Memória Facultativa)
+- 27/09: São Vicente de Paulo, presbítero (Memória)
+- 28/09: São Venceslau, mártir / Santos Lourenço Ruiz e companheiros, mártires (Memórias Fac.)
+- 29/09: Santos Miguel, Gabriel e Rafael, Arcanjos (Festa)
+- 30/09: São Jerônimo, presbítero e doutor (Memória)
+
+OUTUBRO
+- 01/10: Santa Teresinha do Menino Jesus, virgem e doutora (Memória)
+- 02/10: Santos Anjos da Guarda (Memória)
+- 03/10: Santos André de Soveral e Ambrósio Francisco Ferro, Presbíteros, Mateus Moreira e Companheiros, Mártires (Memória)
+- 04/10: São Francisco de Assis (Memória)
+- 05/10: Santa Faustina Kowalska, virgem (Memória Facultativa)
+- 06/10: São Bruno, presbítero (Memória Facultativa)
+- 07/10: Nossa Senhora do Rosário (Memória)
+- 09/10: São Dionísio, bispo, e companheiros, mártires / São João Leonardo (Memórias Fac.)
+- 11/10: São João XXIII, Papa (Memória Facultativa)
+- 12/10: NOSSA SENHORA DA CONCEIÇÃO APARECIDA - PADROEIRA PRINCIPAL DO BRASIL (Solenidade)
+- 14/10: São Calisto I, Papa e mártir (Memória Facultativa)
+- 15/10: Santa Teresa de Jesus (d'Ávila), virgem e doutora (Memória)
+- 16/10: Santa Hedviges, religiosa / Santa Margarida Maria Alacoque, virgem (Memórias Fac.)
+- 17/10: Santo Inácio de Antioquia, bispo e mártir (Memória)
+- 18/10: São Lucas, evangelista (Festa)
+- 19/10: Santos João de Brébeuf, Isaac Jogues, presbíteros, e companheiros, mártires / São Paulo da Cruz (Memórias Fac.)
+- 22/10: São João Paulo II, Papa (Memória Facultativa)
+- 23/10: São João de Capistrano, presbítero (Memória Facultativa)
+- 24/10: São Antônio Maria Claret, bispo (Memória Facultativa)
+- 28/10: Santos Simão e Judas, apóstolos (Festa)
+
+NOVEMBRO
+- 01/11: TODOS OS SANTOS (Solenidade - Transferida pela CNBB para o Domingo seguinte)
+- 02/11: Comemoração de todos os fiéis defuntos (Finados - Classificação e missa próprias, sobrepõe-se ao Domingo se coincidir)
+- 03/11: São Martinho de Porres, religioso (Memória Facultativa)
+- 04/11: São Carlos Borromeu, bispo (Memória)
+- 09/11: Dedicação da Basílica de Latrão (Festa)
+- 10/11: São Leão Magno, Papa e doutor (Memória)
+- 11/11: São Martinho de Tours, bispo (Memória)
+- 12/11: São Josafá, bispo e mártir (Memória)
+- 15/11: São Alberto Magno, bispo e doutor (Memória Facultativa)
+- 16/11: Santa Margarida da Escócia / Santa Gertrudes, virgem (Memórias Facultativas)
+- 17/11: Santa Isabel da Hungria, religiosa (Memória)
+- 18/11: Dedicação das Basílicas de São Pedro e São Paulo (Memória Facultativa)
+- 21/11: Apresentação de Nossa Senhora (Memória)
+- 22/11: Santa Cecília, virgem e mártir (Memória)
+- 23/11: São Clemente I, Papa e mártir / São Columbano, abade (Memórias Facultativas)
+- 24/11: Santos André Dũng-Lạc, presbítero, e companheiros, mártires (Memória)
+- 25/11: Santa Catarina de Alexandria, virgem e mártir (Memória Facultativa)
+- 30/11: Santo André, apóstolo (Festa)
+
+DEZEMBRO
+- 03/12: São Francisco Xavier, presbítero (Memória)
+- 04/12: São João Damasceno, presbítero e doutor (Memória Facultativa)
+- 06/12: São Nicolau, bispo (Memória Facultativa)
+- 07/12: Santo Ambrósio, bispo e doutor (Memória)
+- 08/12: IMACULADA CONCEIÇÃO DA BEM-AVENTURADA VIRGEM MARIA (Solenidade - Data Fixa de preceito)
+- 10/12: Nossa Senhora de Loreto (Memória Facultativa)
+- 11/12: São Dâmaso I, Papa (Memória Facultativa)
+- 12/12: NOSSA SENHORA DE GUADALUPE - Padroeira da América Latina (Festa)
+- 13/12: Santa Luzia, virgem e mártir (Memória)
+- 14/12: São João da Cruz, presbítero e doutor (Memória)
+- 21/12: São Pedro Canísio, presbítero e doutor (Memória Facultativa)
+- 23/12: São João da Kenty, presbítero (Memória Facultativa)
+- 25/12: NATAL DO SENHOR (Solenidade com Oitava própria - Data Fixa de preceito)
+- 26/12: Santo Estêvão, primeiro mártir (Festa)
+- 27/12: São João, apóstolo e evangelista (Festa)
+- 28/12: Santos Inocentes, mártires (Festa)
+- 29/12: São Tomás Becket, bispo e mártir (Memória Facultativa)
+- 31/12: São Silvestre I, Papa (Memória Facultativa)
+
+- Móvel (Domingo situado dentro da Oitava do Natal): SAGRADA FAMÍLIA (Festa)
+  *Nota Excepcional:* Se o dia do Natal (25/12) cair em um Domingo, a Festa da 
+  Sagrada Família é celebrada fixamente no dia 30 de dezembro.
+
+-------------------------------------------------------------------------------
+6. REGRAS ABSOLUTAS DE PRECEDÊNCIA (Tabela de Concorrência Crítica)
+-------------------------------------------------------------------------------
+
+Quando uma celebração móvel e uma fixa coincidem no mesmo dia civil, a primazia 
+é estabelecida pela seguinte ordem crescente de relevância:
+
+100 - Tríduo Pascal
+
+90 - Natal, Epifania, Ascensão, Pentecostes
+
+85 - Domingos do Advento
+85 - Domingos da Quaresma
+85 - Domingos da Páscoa
+
+80 - Quarta-feira de Cinzas
+80 - Dias da Semana Santa
+80 - Dias da Oitava da Páscoa
+
+70 - Solenidades
+
+60 - Domingos do Tempo Comum
+60 - Domingos do Tempo do Natal
+
+50 - Festas do Senhor
+
+45 - Festas
+
+40 - Memórias obrigatórias
+
+30 - Memórias facultativas
+
+20 - Férias privilegiadas
+     (17 a 24 de dezembro, oitava de Natal, etc.)
+
+10 - Férias comuns
+
+------------------------------------------------------------------------------
+7. Regras de transferência
+------------------------------------------------------------------------------
+
+Se uma Solenidade coincidir com:
+- Domingo do Advento
+- Domingo da Quaresma
+- Domingo da Páscoa
+
+→ Transferir para o primeiro dia livre seguinte (Segunda-feira).
+
+Exceções:
+- São José
+- Anunciação do Senhor
+- Coincidências com Semana Santa
+- Coincidências com Oitava da Páscoa
+
+Domingos do Advento, da Quaresma e da Páscoa têm precedência sobre qualquer solenidade de santo.
+A solenidade coincidente deve ser transferida para a data determinada pelas Normas Universais do Ano Litúrgico,
+normalmente o primeiro dia livre subsequente.
+
+===============================================================================

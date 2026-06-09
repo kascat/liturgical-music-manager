@@ -3,7 +3,6 @@
     <div class="page-header">
       <h1>Dias Litúrgicos</h1>
       <div class="page-actions">
-        <button class="btn btn-danger" @click="confirmarReset = true">Resetar calendário</button>
         <button class="btn btn-primary" @click="abrirForm()">+ Novo dia</button>
       </div>
     </div>
@@ -123,17 +122,6 @@
       @confirm="excluir"
     />
 
-    <!-- Confirmar reset calendário -->
-    <ConfirmDialog
-      v-if="confirmarReset"
-      :title="'Resetar calendário?'"
-      :message="'Isto irá apagar <strong>todos</strong> os registros da tabela <code>Calendario</code>. Esta ação não pode ser desfeita.'"
-      :confirm-text="resetando ? 'Resetando...' : 'Sim, resetar'"
-      :cancel-text="'Cancelar'"
-      @cancel="confirmarReset = false"
-      @confirm="resetCalendario"
-    />
-
     <!-- Toast -->
     <Toast v-if="toast.msg" :message="toast.msg" :type="toast.tipo as any" />
   </div>
@@ -154,8 +142,6 @@ const erroForm = ref('')
 const diaParaExcluir = ref<{ id: number; nome: string } | null>(null)
 const toast = ref({ msg: '', tipo: '' })
 const previewErro = ref(false)
-const confirmarReset = ref(false)
-const resetando = ref(false)
 
 const diasSemana = [
   { valor: 0, label: 'Domingo' }, { valor: 1, label: 'Segunda-feira' }, { valor: 2, label: 'Terça-feira' },
@@ -238,20 +224,6 @@ async function excluir() {
     mostrarToast(e?.data?.statusMessage || '✗ Erro ao excluir', 'erro')
   } finally {
     await carregar()
-  }
-}
-
-async function resetCalendario() {
-  if (resetando.value) return
-  resetando.value = true
-  try {
-    await $fetch('/api/admin/calendario/reset', { method: 'POST' })
-    mostrarToast('✓ Calendário resetado com sucesso!')
-  } catch (e: any) {
-    mostrarToast(e?.data?.statusMessage || '✗ Erro ao resetar calendário', 'erro')
-  } finally {
-    resetando.value = false
-    confirmarReset.value = false
   }
 }
 

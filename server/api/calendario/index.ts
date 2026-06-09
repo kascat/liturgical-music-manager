@@ -5,6 +5,8 @@ export default defineEventHandler(async (event) => {
   const query = getQuery(event)
   const data = query.data as string
 
+  console.log('********* ACESSANDO UM DIA DO CALENDARIO')
+
   if (!data || !/^\d{4}-\d{2}-\d{2}$/.test(data)) {
     throw createError({ statusCode: 400, statusMessage: 'data inválida. Use YYYY-MM-DD' })
   }
@@ -82,7 +84,6 @@ export default defineEventHandler(async (event) => {
 })
 
 async function gerarCalendarioAno(ano: number) {
-  console.log(`Gerando calendário litúrgico para o ano ${ano}...`)
   const { obterQueryDiaLiturgico } = await import('~/server/utils/liturgical-calendar')
 
   for (let mes = 0; mes < 12; mes++) {
