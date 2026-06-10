@@ -27,7 +27,7 @@
 // - identificar linhas musicais
 // - uso geral no sistema
 const CHORD_REGEX =
-  /^\(?[A-G](?:#|b)?(?:maj|min|m|dim|aug|sus|add|°|ø)?(?:\d+)?(?:sus\d+)?(?:add\d+)?(?:[#b]\d+)?(?:\([#b]?\d+\))*(?:\/[A-G](?:#|b)?)?\)?$/
+  /^\(?\s*[A-G](?:#|b)?(?:maj|min|m|M|dim|aug|sus|add|°|º|ø)?(?:\d+)?(?:M)?(?:[-+])?(?:sus\d+)?(?:add\d+)?(?:[#b]\d+)?(?:\([^)]+\))?(?:\/[A-G](?:#|b)?)?\s*\)?$/
 
 // Regex detalhada para PARSEAR o acorde em partes
 // Boa para:
@@ -35,7 +35,7 @@ const CHORD_REGEX =
 // - renderização avançada
 // - análise de acordes
 const CHORD_PARSE =
-  /^(\()?([A-G])(#|b)?((?:maj|min|m|dim|aug|sus|add|°|ø)?(?:\d+)?(?:sus\d+)?(?:add\d+)?(?:[#b]\d+)?(?:\([#b]?\d+\))*)(?:\/([A-G])(#|b)?)?(\))?$/
+  /^(\()?([A-G])(#|b)?((?:maj|min|m|M|dim|aug|sus|add|°|º|ø)?(?:\d+)?(?:M)?(?:[-+])?(?:sus\d+)?(?:add\d+)?(?:[#b]\d+)?(?:\([^)]+\))*)(?:\/([A-G])(#|b)?)?(\))?$/
 
 // Escalas de nomes para 12 semitons
 const SHARP_NOTES = ['C','C#','D','D#','E','F','F#','G','G#','A','A#','B'] as const
