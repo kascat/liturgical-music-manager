@@ -6,17 +6,75 @@
     </div>
 
     <div class="filtros card">
-      <input v-model="busca" type="search" class="form-input" placeholder="Buscar por nome..." @input="onBusca" />
+      <input
+        v-model="busca"
+        type="search"
+        class="form-input"
+        placeholder="Buscar por nome, artistas ou fonte bíblica..."
+        @input="onBusca"
+      />
+
+      <!-- Linha de selects -->
+      <div class="filtros-grid">
+        <!-- Dia litúrgico (remoto) -->
+        <div class="filtro campo-dia">
+          <label class="filtro-label">Dia litúrgico</label>
+          <input
+            v-model="buscaDia"
+            type="search"
+            class="form-input"
+            placeholder="Digite para buscar..."
+            @input="buscarDias"
+          />
+          <div v-if="resultadosDias.length > 0" class="select-remote-list">
+            <button
+              v-for="d in resultadosDias"
+              :key="d.id"
+              class="select-remote-item"
+              :class="{ active: d.id === filtroDiaId }"
+              @click="selecionarDia(d)"
+            >{{ d.nome }}</button>
+          </div>
+          <div v-if="filtroDiaId && diaSelecionadoNome" class="select-remote-selected">
+            Selecionado: <strong>{{ diaSelecionadoNome }}</strong>
+            <button class="link-clear" @click="limparDia">limpar</button>
+          </div>
+        </div>
+
+        <!-- Tempo litúrgico -->
+        <div class="filtro">
+          <label class="filtro-label">Tempo litúrgico</label>
+          <select v-model="filtroTempo" class="form-select" @change="pagina = 1; carregar()">
+            <option value="">Todos</option>
+            <option v-for="t in tempos" :key="t.valor" :value="t.valor">{{ t.label }}</option>
+          </select>
+        </div>
+
+        <!-- Momento da missa -->
+        <div class="filtro">
+          <label class="filtro-label">Momento</label>
+          <select v-model="filtroMomento" class="form-select" @change="pagina = 1; carregar()">
+            <option value="">Todos</option>
+            <option v-for="m in momentos" :key="m" :value="m">{{ m }}</option>
+          </select>
+        </div>
+      </div>
+
       <div class="filtros-row">
-        <label class="checkbox-label">
-          <input v-model="soRascunhos" type="checkbox" @change="pagina = 1; carregar()" />
-          <span>Somente pendentes</span>
-        </label>
-        <label class="checkbox-label">
-          <input v-model="soSugestoes" type="checkbox" @change="pagina = 1; carregar()" />
-          <span>Somente sugestões</span>
-        </label>
-        <span class="total-label">{{ total }} cantos</span>
+        <div class="filtros-toggles">
+          <label class="checkbox-label">
+            <input v-model="soRascunhos" type="checkbox" @change="pagina = 1; carregar()" />
+            <span>Somente pendentes</span>
+          </label>
+          <label class="checkbox-label">
+            <input v-model="soSugestoes" type="checkbox" @change="pagina = 1; carregar()" />
+            <span>Somente sugestões</span>
+          </label>
+        </div>
+        <div class="filtros-acoes">
+          <button class="btn btn-secondary btn-sm" @click="limparFiltros">Limpar filtros</button>
+          <span class="total-label">{{ total }} cantos</span>
+        </div>
       </div>
     </div>
 
@@ -41,8 +99,10 @@
           <tr v-for="canto in cantos" :key="canto.id" :class="{ rascunho: canto.rascunho }">
             <td class="td-nome">
               <NuxtLink :to="`/admin/cantos/${canto.id}`">{{ canto.nome }}</NuxtLink>
-              <div v-if="parseArray(canto.artistas).length" class="td-artistas">
+              <div v-if="parseArray(canto.artistas).length" class="td-info">
                 {{ parseArray(canto.artistas).join(', ') }}
+                <span v-if="parseArray(canto.artistas).length && canto.fonteBiblica?.length"> | </span>
+                {{ canto.fonteBiblica }}
               </div>
             </td>
             <td class="td-meta">
@@ -56,6 +116,7 @@
             </td>
             <td>
               <div class="td-acoes">
+                <NuxtLink :to="`/cantos/${canto.id}`" class="btn-icon" title="Visualizar">👁️</NuxtLink>
                 <NuxtLink :to="`/admin/cantos/${canto.id}`" class="btn-icon" title="Editar">✏️</NuxtLink>
                 <button class="btn-icon btn-icon-danger" title="Excluir" @click="confirmarExcluir(canto)">🗑️</button>
               </div>
@@ -101,6 +162,27 @@ const totalPaginas = ref(1)
 const cantos = ref<any[]>([])
 const cantoParaExcluir = ref<{ id: number; nome: string } | null>(null)
 
+// Filtros adicionais
+const filtroDiaId = ref<number | null>(null)
+const filtroTempo = ref<string>('')
+const filtroMomento = ref<string>('')
+const buscaDia = ref('')
+const resultadosDias = ref<{ id: number; nome: string }[]>([])
+const diaSelecionadoNome = computed(() => {
+  if (!filtroDiaId.value) return ''
+  return resultadosDias.value.find((d) => d.id === filtroDiaId.value)?.nome || ''
+})
+
+const tempos = [
+  { valor: 'advento', label: 'Advento' },
+  { valor: 'natal', label: 'Natal' },
+  { valor: 'quaresma', label: 'Quaresma' },
+  { valor: 'semana_santa', label: 'Semana Santa' },
+  { valor: 'pascal', label: 'Páscoa' },
+  { valor: 'tempo_comum', label: 'Tempo Comum' },
+]
+const momentos = ['Refrão orante','Abertura','Aspersão','Perdão','Glória','Salmo','Aclam. ao Evangelho','Sequência','Creio','Oração dos Fiéis','Ofertório','Santo','Doxologia Final (Amém)','Pai-Nosso','Cordeiro','Comunhão','Pós-Comunhão','Final','Adoração','Canto Mariano','Batismo','Crisma','Velas']
+
 let buscaTimeout: ReturnType<typeof setTimeout>
 
 async function carregar() {
@@ -110,6 +192,9 @@ async function carregar() {
       busca: busca.value || undefined,
       rascunho: soRascunhos.value ? 'true' : undefined,
       sugestao: soSugestoes.value ? 'true' : undefined,
+      diaId: filtroDiaId.value || undefined,
+      tempo: filtroTempo.value || undefined,
+      momento: filtroMomento.value || undefined,
       pagina: pagina.value,
       porPagina,
     },
@@ -140,6 +225,35 @@ async function excluir() {
   await carregar()
 }
 
+// Buscar dias remotos (para filtro)
+async function buscarDias() {
+  if (!buscaDia.value.trim()) { resultadosDias.value = []; return }
+  resultadosDias.value = await $fetch('/api/admin/dias/select', { query: { busca: buscaDia.value, limit: 50 } })
+}
+function selecionarDia(d: { id: number; nome: string }) {
+  filtroDiaId.value = d.id
+  pagina.value = 1
+  carregar()
+}
+function limparDia() {
+  filtroDiaId.value = null
+  pagina.value = 1
+  carregar()
+}
+
+function limparFiltros() {
+  busca.value = ''
+  soRascunhos.value = false
+  soSugestoes.value = false
+  filtroDiaId.value = null
+  filtroTempo.value = ''
+  filtroMomento.value = ''
+  buscaDia.value = ''
+  resultadosDias.value = []
+  pagina.value = 1
+  carregar()
+}
+
 onMounted(carregar)
 useHead({ title: 'Cantos' })
 </script>
@@ -149,9 +263,21 @@ useHead({ title: 'Cantos' })
 .page-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.5rem; }
 .page-header h1 { font-family: var(--font-display); font-size: 1.75rem; margin: 0; }
 .filtros { margin-bottom: 1.25rem; display: flex; flex-direction: column; gap: 0.75rem; }
-.filtros-row { display: flex; align-items: center; justify-content: space-between; }
+.filtros-grid { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 0.5rem; }
+.filtro-label { display: block; font-size: 0.75rem; color: var(--text-muted); margin-bottom: 0.2rem; }
+.filtros-row { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; }
+.filtros-toggles { display: flex; align-items: center; gap: 0.75rem; }
+.filtros-acoes { display: flex; align-items: center; gap: 0.75rem; }
 .checkbox-label { display: flex; align-items: center; gap: 0.5rem; font-size: 0.875rem; color: var(--text-secondary); cursor: pointer; }
 .total-label { font-size: 0.8rem; color: var(--text-muted); }
+
+/* Select remoto (dia) */
+.select-remote-list { border: 1px solid var(--border-color); border-radius: var(--radius-sm); max-height: 200px; overflow-y: auto; margin-top: 0.25rem; }
+.select-remote-item { display: block; width: 100%; text-align: left; padding: 0.4rem 0.6rem; background: none; border: none; border-bottom: 1px solid var(--border-color); cursor: pointer; font-size: 0.85rem; }
+.select-remote-item:last-child { border-bottom: none; }
+.select-remote-item:hover, .select-remote-item.active { background: var(--bg-hover); }
+.select-remote-selected { margin-top: 0.25rem; font-size: 0.8rem; color: var(--text-secondary); display: flex; align-items: center; gap: 0.5rem; }
+.link-clear { background: none; border: none; color: var(--color-primary); cursor: pointer; font-size: 0.8rem; padding: 0; }
 
 .cantos-tabela { padding: 0; overflow-x: auto; }
 table { width: 100%; border-collapse: collapse; min-width: 500px; }
@@ -162,7 +288,7 @@ tr.rascunho { background: #fffbf0; }
 tr:hover td { background: var(--bg-hover); }
 .td-nome a { font-weight: 500; color: var(--text-primary); }
 .td-nome a:hover { color: var(--color-primary); }
-.td-artistas { font-size: 0.72rem; color: var(--text-muted); margin-top: 0.15rem; }
+.td-info { font-size: 0.72rem; color: var(--text-muted); margin-top: 0.15rem; }
 .td-meta { color: var(--text-secondary); font-size: 0.8rem; }
 .td-acoes { display: flex; gap: 0.25rem; align-items: center; white-space: nowrap; }
 .btn-icon { background: none; border: 1px solid var(--border-color); border-radius: var(--radius-sm); width: 1.875rem; height: 1.875rem; display: flex; align-items: center; justify-content: center; cursor: pointer; font-size: 0.875rem; transition: all 0.15s; text-decoration: none; }
