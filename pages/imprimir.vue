@@ -382,13 +382,29 @@ async function exportarDocx() {
       const el = document.querySelector(`.cifra-editor[data-canto-id="${canto.id}"]`) as HTMLElement | null
       if (el) {
         let html = el.innerHTML
+
         if (!opcoes.cifra) {
-          // Para exportar sem cifras, remove as linhas de acordes
           const wrapper = document.createElement('div')
           wrapper.innerHTML = html
-          wrapper.querySelectorAll('.cifra-acordes').forEach((n) => n.remove())
+
+          wrapper.querySelectorAll('.cifra-acordes').forEach((n) => {
+            // remove a quebra de linha logo depois da cifra
+            let next = n.nextSibling
+
+            if (
+              next &&
+              next.nodeType === Node.TEXT_NODE &&
+              /^\s*\n/.test(next.textContent || '')
+            ) {
+              next.textContent = next.textContent!.replace(/^\s*\n/, '')
+            }
+
+            n.remove()
+          })
+
           html = wrapper.innerHTML
         }
+
         cifrasTexto[canto.id] = html
       }
     })
@@ -396,7 +412,12 @@ async function exportarDocx() {
     const response = await fetch('/api/cantos/exportar-docx', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ cantos: cantosOrdenados.value, opcoes, cifrasEditadas: cifrasTexto }),
+      body: JSON.stringify({
+        cantos: cantosOrdenados.value,
+        opcoes,
+        cifrasEditadas: cifrasTexto,
+        nome: (route.query.nome as string) || undefined,
+      }),
     })
 
     if (!response.ok) throw new Error('Erro ao gerar docx')
@@ -405,7 +426,17 @@ async function exportarDocx() {
     const url = URL.createObjectURL(blob)
     const a = document.createElement('a')
     a.href = url
-    a.download = 'cantos.docx'
+    // Define o nome do arquivo a partir de route.query.nome (quando existir)
+    const rawNome = (route.query.nome as string) || ''
+    // Sanitiza para evitar caracteres inválidos em nomes de arquivo (Windows/macOS)
+    let base = rawNome.trim() || 'cantos'
+    base = base
+      .replace(/[\\/:*?"<>|]+/g, '') // remove caracteres proibidos
+      .replace(/\s+/g, ' ')            // normaliza espaços
+      .trim()
+      .slice(0, 80)                     // limita tamanho razoável
+    if (!base) base = 'cantos'
+    a.download = `${base}.docx`
     a.click()
     URL.revokeObjectURL(url)
   } catch {

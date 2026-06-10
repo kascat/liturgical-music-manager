@@ -70,15 +70,15 @@ function htmlParaTextRuns(html: string): TextRun[] {
     parts.forEach((part, idx) => {
       if (idx > 0) {
         // Quebra de linha — adiciona run com break
-        runs.push(new TextRun({ text: '', break: 1, font: 'Courier New', size: 18 }))
+        runs.push(new TextRun({ text: '', break: 1, font: 'Courier New', size: 21 }))
       }
       if (part) {
-        runs.push(new TextRun({ text: part, bold: isBold, font: 'Courier New', size: 18 }))
+        runs.push(new TextRun({ text: part, bold: isBold, font: 'Courier New', size: 21 }))
       }
     })
   }
 
-  return runs.length ? runs : [new TextRun({ text: '', font: 'Courier New', size: 18 })]
+  return runs.length ? runs : [new TextRun({ text: '', font: 'Courier New', size: 21 })]
 }
 
 export default defineEventHandler(async (event) => {
@@ -86,6 +86,7 @@ export default defineEventHandler(async (event) => {
   const cantos: CantoData[] = body.cantos || []
   const opcoes: OpcoesPrint = body.opcoes || { cifra: true, ritmo: true, momento: true, artista: true, fonteBiblica: true, links: false }
   const cifrasEditadas: Record<number, string | undefined> = body.cifrasEditadas || {}
+  const nomeListaRaw: string = (body.nome as string) || ''
 
   const children: Paragraph[] = []
 
@@ -95,7 +96,7 @@ export default defineEventHandler(async (event) => {
     // Separador entre cantos
     if (ci > 0) {
       children.push(new Paragraph({
-        children: [new TextRun({ text: '─'.repeat(60), font: 'Courier New', size: 18 })],
+        children: [new TextRun({ text: '─'.repeat(60), font: 'Courier New', size: 21 })],
         spacing: { before: 0, after: 0 },
       }))
     }
@@ -148,13 +149,13 @@ export default defineEventHandler(async (event) => {
       const linhas = canto.cifra.split('\n')
       for (const linha of linhas) {
         children.push(new Paragraph({
-          children: [new TextRun({ text: linha || ' ', font: 'Courier New', size: 18 })],
+          children: [new TextRun({ text: linha || ' ', font: 'Courier New', size: 21 })],
           spacing: { before: 0, after: 0 },
         }))
       }
     } else {
       children.push(new Paragraph({
-        children: [new TextRun({ text: '(Cifra não cadastrada)', italics: true, color: '999999', font: 'Courier New', size: 18 })],
+        children: [new TextRun({ text: '(Cifra não cadastrada)', italics: true, color: '999999', font: 'Courier New', size: 21 })],
         spacing: { before: 0, after: 0 },
       }))
     }
@@ -175,7 +176,15 @@ export default defineEventHandler(async (event) => {
   const buffer = await Packer.toBuffer(doc)
 
   setHeader(event, 'Content-Type', 'application/vnd.openxmlformats-officedocument.wordprocessingml.document')
-  setHeader(event, 'Content-Disposition', 'attachment; filename="cantos.docx"')
+  // Define o nome do arquivo a partir do body.nome (quando enviado)
+  let base = (nomeListaRaw || '').trim() || 'cantos'
+  base = base
+    .replace(/[\\/:*?"<>|]+/g, '') // remove caracteres proibidos
+    .replace(/\s+/g, ' ')            // normaliza espaços
+    .trim()
+    .slice(0, 80)                     // limita tamanho
+  if (!base) base = 'cantos'
+  setHeader(event, 'Content-Disposition', `attachment; filename="${base}.docx"`)
   setHeader(event, 'Content-Length', String(buffer.length))
 
   return buffer
