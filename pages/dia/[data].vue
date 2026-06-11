@@ -86,6 +86,7 @@
 </template>
 
 <script setup lang="ts">
+import { MOMENTOS as ORDEM_MOMENTOS, tempoLabel } from '~/constants/liturgia'
 const route = useRoute()
 const data = route.params.data as string
 const selecionados = ref<number[]>([])
@@ -103,7 +104,7 @@ const linkPocketTerco = computed(() => {
   return `https://pocketterco.com.br/liturgia/${dia}/${mes}/${ano}`
 })
 
-const ORDEM_MOMENTOS = ['Refrão orante','Abertura','Aspersão','Perdão','Glória','Salmo','Aclam. ao Evangelho','Sequência','Creio','Oração dos Fiéis','Ofertório','Santo','Doxologia Final (Amém)','Pai-Nosso','Cordeiro','Comunhão','Pós-Comunhão','Final','Adoração','Canto Mariano','Batismo','Crisma','Velas']
+// ORDEM_MOMENTOS e tempoLabel importados de constants/liturgia
 
 function parseArray(json: string): string[] {
   try { return JSON.parse(json) } catch { return [] }

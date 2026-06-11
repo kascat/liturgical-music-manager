@@ -69,6 +69,7 @@
 </template>
 
 <script setup lang="ts">
+import { TEMPOS as tempos } from '~/constants/liturgia'
 // Fix timezone UTC-3
 function hojeLocal(): string {
   const now = new Date()
@@ -128,14 +129,7 @@ function formatarData(data: string) {
   return d.toLocaleDateString('pt-BR', { weekday: 'short', day: 'numeric', month: 'short' })
 }
 
-const tempos = [
-  { valor: 'advento', label: 'Advento' },
-  { valor: 'natal', label: 'Natal' },
-  { valor: 'quaresma', label: 'Quaresma' },
-  { valor: 'semana_santa', label: 'Semana Santa' },
-  { valor: 'pascal', label: 'Páscoa' },
-  { valor: 'tempo_comum', label: 'Tempo Comum' },
-]
+// tempos importados de constants/liturgia
 
 onMounted(carregarMes)
 </script>

@@ -220,6 +220,7 @@
 
 <script setup lang="ts">
 import Toast from '~/components/Toast.vue'
+import { TEMPOS as tempos, MOMENTOS as momentos } from '~/constants/liturgia'
 definePageMeta({ layout: 'admin' })
 
 const route = useRoute()
@@ -232,17 +233,6 @@ const toast = ref({ msg: '', tipo: '' })
 const buscaSemana = ref('')
 const buscaDia = ref('')
 const sugestoesArtistas = ref<string[]>([])
-
-const tempos = [
-  { valor: 'advento', label: 'Advento' },
-  { valor: 'natal', label: 'Natal' },
-  { valor: 'quaresma', label: 'Quaresma' },
-  { valor: 'semana_santa', label: 'Semana Santa' },
-  { valor: 'pascal', label: 'Páscoa' },
-  { valor: 'tempo_comum', label: 'Tempo Comum' },
-]
-
-const momentos = ['Refrão orante','Abertura','Aspersão','Perdão','Glória','Salmo','Aclam. ao Evangelho','Sequência','Creio','Oração dos Fiéis','Ofertório','Santo','Doxologia Final (Amém)','Pai-Nosso','Cordeiro','Comunhão','Pós-Comunhão','Final','Adoração','Canto Mariano','Batismo','Crisma','Velas']
 
 const form = ref({
   nome: '',
@@ -343,11 +333,11 @@ async function salvar() {
       artistas: form.value.artistas.filter((a) => a.trim()),
     }
     if (isNovo) {
-      const novo = await $fetch<{ id: number }>('/api/cantos', { method: 'POST', body: payload })
+      const novo = await $fetch<{ id: number }>('/api/admin/cantos', { method: 'POST', body: payload })
       mostrarToast('✓ Canto criado com sucesso!', 'ok')
       await navigateTo(`/admin/cantos/${novo.id}`)
     } else {
-      await $fetch(`/api/cantos/${id}`, { method: 'PUT', body: payload })
+      await $fetch(`/api/admin/cantos/${id}`, { method: 'PUT', body: payload })
       mostrarToast('✓ Salvo com sucesso!', 'ok')
     }
   } catch (e: any) {

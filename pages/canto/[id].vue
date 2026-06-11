@@ -148,6 +148,7 @@
 </template>
 
 <script setup lang="ts">
+import { tempoLabel } from '~/constants/liturgia'
 import { renderCifraTransposta, renderLetra } from '~/composables/useCifra'
 import MediaEmbed from "~/components/MediaEmbed.vue";
 import Toast from '~/components/Toast.vue'
@@ -194,10 +195,7 @@ const outrosLinks = computed(() => {
   return canto.value.links
 })
 
-function tempoLabel(t: string) {
-  const labels: Record<string, string> = { advento: 'Advento', natal: 'Natal', quaresma: 'Quaresma', semana_santa: 'Semana Santa', pascal: 'Páscoa', tempo_comum: 'Tempo Comum' }
-  return labels[t] || t
-}
+// tempoLabel importado de constants/liturgia
 
 function tipoIcon(tipo: string) {
   const icons: Record<string, string> = { Cifra: '🎸', Partitura: '📄', Audio: '🔊', Video: '▶️' }

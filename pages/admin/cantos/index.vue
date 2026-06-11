@@ -148,6 +148,7 @@
 
 <script setup lang="ts">
 import ConfirmDialog from '~/components/ConfirmDialog.vue'
+import { TEMPOS as tempos, MOMENTOS as momentos } from '~/constants/liturgia'
 definePageMeta({ layout: 'admin' })
 
 const route = useRoute()
@@ -173,15 +174,7 @@ const diaSelecionadoNome = computed(() => {
   return resultadosDias.value.find((d) => d.id === filtroDiaId.value)?.nome || ''
 })
 
-const tempos = [
-  { valor: 'advento', label: 'Advento' },
-  { valor: 'natal', label: 'Natal' },
-  { valor: 'quaresma', label: 'Quaresma' },
-  { valor: 'semana_santa', label: 'Semana Santa' },
-  { valor: 'pascal', label: 'Páscoa' },
-  { valor: 'tempo_comum', label: 'Tempo Comum' },
-]
-const momentos = ['Refrão orante','Abertura','Aspersão','Perdão','Glória','Salmo','Aclam. ao Evangelho','Sequência','Creio','Oração dos Fiéis','Ofertório','Santo','Doxologia Final (Amém)','Pai-Nosso','Cordeiro','Comunhão','Pós-Comunhão','Final','Adoração','Canto Mariano','Batismo','Crisma','Velas']
+// tempos e momentos importados de constants/liturgia
 
 let buscaTimeout: ReturnType<typeof setTimeout>
 
@@ -220,7 +213,7 @@ function confirmarExcluir(canto: { id: number; nome: string }) { cantoParaExclui
 
 async function excluir() {
   if (!cantoParaExcluir.value) return
-  await $fetch(`/api/cantos/${cantoParaExcluir.value.id}`, { method: 'DELETE' })
+  await $fetch(`/api/admin/cantos/${cantoParaExcluir.value.id}`, { method: 'DELETE' })
   cantoParaExcluir.value = null
   await carregar()
 }

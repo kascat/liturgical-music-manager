@@ -130,6 +130,7 @@
 <script setup lang="ts">
 import ConfirmDialog from '~/components/ConfirmDialog.vue'
 import Toast from '~/components/Toast.vue'
+import { TEMPOS as tempos, tempoLabel } from '~/constants/liturgia'
 definePageMeta({ layout: 'admin' })
 
 const loading = ref(true)
@@ -148,11 +149,6 @@ const diasSemana = [
   { valor: 3, label: 'Quarta-feira' }, { valor: 4, label: 'Quinta-feira' }, { valor: 5, label: 'Sexta-feira' },
   { valor: 6, label: 'Sábado' },
 ]
-const tempos = [
-  { valor: 'advento', label: 'Advento' }, { valor: 'natal', label: 'Natal' },
-  { valor: 'quaresma', label: 'Quaresma' }, { valor: 'semana_santa', label: 'Semana Santa' },
-  { valor: 'pascal', label: 'Páscoa' }, { valor: 'tempo_comum', label: 'Tempo Comum' },
-]
 
 const form = ref({ nome: '', semanaId: null as number | null, diaSemana: null as number | null, tempo: null as string | null, dataFixa: '', imagemUrl: '' })
 const dias = ref<any[]>([])
@@ -165,7 +161,7 @@ const diasFiltrados = computed(() => {
   return lista
 })
 
-function tempoLabel(t: string) { return tempos.find((x) => x.valor === t)?.label || t }
+// tempoLabel importado de constants/liturgia
 
 async function carregar() {
   loading.value = true
@@ -198,9 +194,9 @@ async function salvar() {
   salvando.value = true; erroForm.value = ''
   try {
     if (editando.value) {
-      await $fetch(`/api/dias/${editando.value.id}`, { method: 'PUT', body: form.value })
+      await $fetch(`/api/admin/dias/${editando.value.id}`, { method: 'PUT', body: form.value })
     } else {
-      await $fetch('/api/dias', { method: 'POST', body: form.value })
+      await $fetch('/api/admin/dias', { method: 'POST', body: form.value })
     }
     fecharForm()
     await carregar()
@@ -217,7 +213,7 @@ async function excluir() {
   if (!diaParaExcluir.value) return
 
   try {
-    await $fetch(`/api/dias/${diaParaExcluir.value.id}`, { method: 'DELETE' })
+    await $fetch(`/api/admin/dias/${diaParaExcluir.value.id}`, { method: 'DELETE' })
     diaParaExcluir.value = null
     mostrarToast('✓ Excluído com sucesso!')
   } catch (e: any) {

@@ -86,6 +86,7 @@
 </template>
 
 <script setup lang="ts">
+import { tempoLabel } from '~/constants/liturgia'
 definePageMeta({ layout: 'admin' })
 
 const loading = ref(true)
@@ -100,11 +101,7 @@ const destaques = ref<{ id: number; nome: string; semana?: { nome: string; tempo
 const draggingIndex = ref<number | null>(null)
 const dragoverIndex = ref<number | null>(null)
 
-const tempos: Record<string, string> = {
-  advento: 'Advento', natal: 'Natal', quaresma: 'Quaresma',
-  pascal: 'Páscoa', tempo_comum: 'Tempo Comum',
-}
-function tempoLabel(t: string) { return tempos[t] || t }
+// tempoLabel importado de constants/liturgia
 
 async function carregar() {
   loading.value = true
@@ -124,20 +121,20 @@ async function buscarDias() {
 }
 
 async function adicionar(dia: { id: number; nome: string }) {
-  await $fetch('/api/destaques', { method: 'POST', body: { id: dia.id } })
+  await $fetch('/api/admin/destaques', { method: 'POST', body: { id: dia.id } })
   modalAberto.value = false
   await carregar()
 }
 
 async function remover(dia: { id: number; nome: string }) {
-  await $fetch('/api/destaques', { method: 'DELETE', body: { id: dia.id } })
+  await $fetch('/api/admin/destaques', { method: 'DELETE', body: { id: dia.id } })
   await carregar()
 }
 
 async function salvarOrdem() {
   salvando.value = true
   const ordem = destaques.value.map((d, i) => ({ id: d.id, ordemDestaque: i + 1 }))
-  await $fetch('/api/destaques', { method: 'PUT', body: { ordem } })
+  await $fetch('/api/admin/destaques', { method: 'PUT', body: { ordem } })
   salvando.value = false
   salvoOk.value = true
   setTimeout(() => { salvoOk.value = false }, 2000)
