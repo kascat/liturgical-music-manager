@@ -112,8 +112,13 @@ function parseArray(json: string): string[] {
 // ── Prioridade litúrgica ──
 function diaPrioritario(dias: any[]): any | null {
   if (!dias?.length) return null
-  const comDestaque = dias.find(d => d.ordemDestaque > 0)
-  if (comDestaque) return comDestaque
+  // 1) Se existir um ou mais com prioridade (>0), escolher o de MAIOR valor
+  const maxPrioridade = Math.max(...dias.map(d => Number(d.ordemDestaque) || 0))
+  if (maxPrioridade > 0) {
+    const candidatos = dias.filter(d => (Number(d.ordemDestaque) || 0) === maxPrioridade)
+    // Em caso de empate, retorna o primeiro na ordem recebida
+    if (candidatos.length) return candidatos[0]
+  }
   const feria = dias.find(d => d.diaSemana !== null && d.diaSemana !== undefined)
   if (feria) return feria
   return dias[0]
@@ -125,7 +130,10 @@ const subtitulosLiturgicos = computed(() => {
   const dias = dados.value?.dias || []
   if (dias.length <= 1) return []
   const principal = diaPrioritario(dias)
-  return dias.filter((d: any) => d.id !== principal?.id).map((d: any) => d.nome)
+  return dias
+    .filter((d: any) => d.id !== principal?.id)
+    .sort((a: any, b: any) => (Number(b.ordemDestaque) || 0) - (Number(a.ordemDestaque) || 0))
+    .map((d: any) => d.nome)
 })
 
 const imagemPrincipal = computed(() => {

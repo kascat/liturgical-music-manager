@@ -20,7 +20,7 @@
       <table>
         <thead>
         <tr>
-          <th>Nome</th><th>Tempo</th><th>Data fixa</th><th>Destaque</th><th>Ações</th>
+          <th>Nome</th><th>Tempo</th><th>Data fixa</th><th>Prioridade</th><th>Ações</th>
         </tr>
         </thead>
         <tbody>
@@ -35,7 +35,10 @@
               </span>
           </td>
           <td class="td-meta">{{ dia.dataFixa || '—' }}</td>
-          <td><span v-if="dia.ordemDestaque > 0" class="badge-destaque">⭐ {{ dia.ordemDestaque }}</span></td>
+          <td>
+            <span v-if="dia.ordemDestaque > 0" class="badge-destaque">{{ prioridadeLabel(dia.ordemDestaque) }}</span>
+            <span v-else>—</span>
+          </td>
           <td>
             <div class="td-acoes">
               <button class="btn-icon" title="Editar" @click="abrirForm(dia)">✏️</button>
@@ -90,6 +93,15 @@
           </div>
         </div>
 
+        <!-- Prioridade litúrgica -->
+        <div class="form-group">
+          <label class="form-label">Prioridade litúrgica</label>
+          <select v-model="form.ordemDestaque" class="form-select">
+            <option :value="0">—</option>
+            <option v-for="p in prioridadesLiturgicas" :key="p.valor" :value="p.valor">{{ p.label }}</option>
+          </select>
+        </div>
+
         <!-- Imagem -->
         <div class="form-group">
           <label class="form-label">URL da imagem</label>
@@ -130,7 +142,7 @@
 <script setup lang="ts">
 import ConfirmDialog from '~/components/ConfirmDialog.vue'
 import Toast from '~/components/Toast.vue'
-import { TEMPOS as tempos, tempoLabel } from '~/constants/liturgia'
+import { TEMPOS as tempos, tempoLabel, PRIORIDADES_LITURGICAS as prioridadesLiturgicas, prioridadeLabel } from '~/constants/liturgia'
 definePageMeta({ layout: 'admin' })
 
 const loading = ref(true)
@@ -150,7 +162,7 @@ const diasSemana = [
   { valor: 6, label: 'Sábado' },
 ]
 
-const form = ref({ nome: '', semanaId: null as number | null, diaSemana: null as number | null, tempo: null as string | null, dataFixa: '', imagemUrl: '' })
+const form = ref({ nome: '', semanaId: null as number | null, diaSemana: null as number | null, tempo: null as string | null, dataFixa: '', imagemUrl: '', ordemDestaque: 0 as number })
 const dias = ref<any[]>([])
 const { data: todasSemanas } = await useFetch<{ id: number; nome: string; tempo: string }[]>('/api/admin/semanas')
 
@@ -173,10 +185,10 @@ function abrirForm(dia?: any) {
   erroForm.value = ''; previewErro.value = false
   if (dia) {
     editando.value = { id: dia.id }
-    form.value = { nome: dia.nome, semanaId: dia.semanaId || null, diaSemana: dia.diaSemana ?? null, tempo: dia.tempo || null, dataFixa: dia.dataFixa || '', imagemUrl: dia.imagemUrl || '' }
+    form.value = { nome: dia.nome, semanaId: dia.semanaId || null, diaSemana: dia.diaSemana ?? null, tempo: dia.tempo || null, dataFixa: dia.dataFixa || '', imagemUrl: dia.imagemUrl || '', ordemDestaque: dia.ordemDestaque || 0 }
   } else {
     editando.value = null
-    form.value = { nome: '', semanaId: null, diaSemana: null, tempo: null, dataFixa: '', imagemUrl: '' }
+    form.value = { nome: '', semanaId: null, diaSemana: null, tempo: null, dataFixa: '', imagemUrl: '', ordemDestaque: 0 }
   }
   formAberto.value = true
 }

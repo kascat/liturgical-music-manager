@@ -40,10 +40,6 @@
           <span class="nav-icon">🗓️</span>
           <span>Calendário Anual</span>
         </NuxtLink>
-        <NuxtLink to="/admin/destaques" class="nav-item" active-class="active" @click="sidebarAberta = false">
-          <span class="nav-icon">⭐</span>
-          <span>Destaques</span>
-        </NuxtLink>
         <NuxtLink to="/admin/backup" class="nav-item" active-class="active" @click="sidebarAberta = false">
           <span class="nav-icon">💾</span>
           <span>Backup</span>

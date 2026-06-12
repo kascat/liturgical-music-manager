@@ -11,6 +11,7 @@ export default defineEventHandler(async (event) => {
 
   const ano = Number(data.split('-')[0])
   const existeAno = await prisma.calendario.count({ where: { ano } })
+  // TODO: verificar essa função que está sendo chamado aqui e outro lugar gerarCalendarioAno, aparentemente não é daqui que gera o ano
   if (existeAno === 0) await gerarCalendarioAno(ano)
 
   const q = obterQueryDiaLiturgico(data)

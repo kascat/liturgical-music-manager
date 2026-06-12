@@ -363,35 +363,18 @@ DEZEMBRO
 Quando uma celebração móvel e uma fixa coincidem no mesmo dia civil, a primazia 
 é estabelecida pela seguinte ordem crescente de relevância:
 
-100 - Tríduo Pascal
-
-90 - Natal, Epifania, Ascensão, Pentecostes
-
-85 - Domingos do Advento
-85 - Domingos da Quaresma
-85 - Domingos da Páscoa
-
-80 - Quarta-feira de Cinzas
-80 - Dias da Semana Santa
-80 - Dias da Oitava da Páscoa
-
-70 - Solenidades
-
-60 - Domingos do Tempo Comum
-60 - Domingos do Tempo do Natal
-
-50 - Festas do Senhor
-
-45 - Festas
-
-40 - Memórias obrigatórias
-
-30 - Memórias facultativas
-
-20 - Férias privilegiadas
-     (17 a 24 de dezembro, oitava de Natal, etc.)
-
-10 - Férias comuns
+100: Tríduo Pascal
+90: Natal, Epifania, Ascensão, Pentecostes
+85: Domingos do Advento, Quaresma, Páscoa
+80: Quarta-feira de Cinzas, Semana Santa, Oitava da Páscoa
+70: Solenidades
+60: Domingos do Tempo Comum e do Natal
+50: Festas do Senhor
+45: Festas
+40: Memórias obrigatórias
+30: Memórias facultativas
+20: Férias privilegiadas (17 a 24 de dezembro, oitava de Natal, etc.)
+10: Férias comuns
 
 ------------------------------------------------------------------------------
 7. Regras de transferência

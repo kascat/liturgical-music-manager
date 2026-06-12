@@ -22,7 +22,8 @@ export default defineEventHandler(async () => {
       // Incluir dias em destaque (ordemDestaque > 0) E também todos os domingos (diaSemana = 0)
       diaLiturgico: {
         OR: [
-          { ordemDestaque: { gt: 0 } },
+          // 45 = Festas (conferir arquivo constants/liturgia.ts)
+          { ordemDestaque: { gte: 45 } },
           { diaSemana: 0 },
         ],
       },

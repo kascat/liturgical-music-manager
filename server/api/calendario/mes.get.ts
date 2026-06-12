@@ -18,7 +18,6 @@ export default defineEventHandler(async (event) => {
   const resultado: Record<string, {
     tempo: string
     isDestaque: boolean
-    diasLiturgicos: { id: number; nome: string; ordemDestaque: number }[]
   }> = {}
 
   const diasNoMes = new Date(ano, mes, 0).getDate()
@@ -27,7 +26,6 @@ export default defineEventHandler(async (event) => {
     const dataStr = `${ano}-${String(mes).padStart(2, '0')}-${String(dia).padStart(2, '0')}`
     const q = obterQueryDiaLiturgico(dataStr)
 
-    let diasLiturgicosInfo: { id: number; nome: string; ordemDestaque: number }[] = []
     // Domingo? Usaremos o objeto de data local para evitar ambiguidades de fuso
     const dataObj = new Date(ano, mes - 1, dia)
     const isDomingo = dataObj.getDay() === 0
@@ -38,17 +36,16 @@ export default defineEventHandler(async (event) => {
         where: { data: dataStr },
         include: { diaLiturgico: { select: { id: true, nome: true, ordemDestaque: true } } },
       })
-      diasLiturgicosInfo = entradas.map((e) => e.diaLiturgico)
       // Marcar como destaque se já for domingo OU se houver ordemDestaque > 0
       if (!isDestaque) {
-        isDestaque = diasLiturgicosInfo.some((d) => d.ordemDestaque > 0)
+        // 45 = Festas (conferir arquivo constants/liturgia.ts)
+        isDestaque = entradas.some((d) => d.diaLiturgico?.ordemDestaque >= 45)
       }
     }
 
     resultado[dataStr] = {
       tempo: q.tempo,
       isDestaque,
-      diasLiturgicos: diasLiturgicosInfo,
     }
   }
 
