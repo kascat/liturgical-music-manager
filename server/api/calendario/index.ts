@@ -5,8 +5,6 @@ export default defineEventHandler(async (event) => {
   const query = getQuery(event)
   const data = query.data as string
 
-  console.log('********* ACESSANDO UM DIA DO CALENDARIO')
-
   if (!data || !/^\d{4}-\d{2}-\d{2}$/.test(data)) {
     throw createError({ statusCode: 400, statusMessage: 'data inválida. Use YYYY-MM-DD' })
   }
@@ -17,15 +15,35 @@ export default defineEventHandler(async (event) => {
 
   const q = obterQueryDiaLiturgico(data)
 
-  // Buscar dias da data com cantos do dia
+  // Buscar dias da data com cantos do dia (somente campos necessários para a tela)
   const entradas = await prisma.calendario.findMany({
     where: { data },
-    include: {
+    select: {
       diaLiturgico: {
-        include: {
-          semana: true,
+        select: {
+          id: true,
+          nome: true,
+          imagemUrl: true,
+          ordemDestaque: true,
+          diaSemana: true,
+          dataFixa: true,
+          semanaId: true,
           cantos: {
-            include: { canto: { include: { links: true } } },
+            select: {
+              // id: true,
+              // momento: true,
+              // prioridade: true,
+              canto: {
+                select: {
+                  id: true,
+                  nome: true,
+                  artistas: true,
+                  fonteBiblica: true,
+                  momentos: true,
+                  sugestao: true,
+                },
+              },
+            },
           },
         },
       },
@@ -41,8 +59,25 @@ export default defineEventHandler(async (event) => {
       if (dia.semanaId) {
         const semanaCantos = await prisma.cantoSemana.findMany({
           where: { semanaId: dia.semanaId },
-          include: { canto: { include: { links: true } } },
+          select: {
+            // id: true,
+            // momento: true,
+            // prioridade: true,
+            canto: {
+              select: {
+                id: true,
+                nome: true,
+                artistas: true,
+                fonteBiblica: true,
+                momentos: true,
+                sugestao: true,
+              },
+            },
+            // TODO: selecionar SemanasLiturgicas. nome para mostrar no fornt no lugar de 'da semana'
+            // TODO: juntar rotas para tela do dia.. buscar tudo numa rota talvez
+          },
         })
+        // ver essa chave 'daDia'
         cantosSemanais = semanaCantos.map((cs) => ({ ...cs, daDia: false, daSemana: true }))
       }
 
@@ -56,16 +91,18 @@ export default defineEventHandler(async (event) => {
     })
   )
 
-  // Cantos genéricos do tempo
-  const todosCantosNaoRascunho = await prisma.canto.findMany({
-    where: { rascunho: false },
-    include: { links: true },
-  })
-
-  const cantosGenericos = todosCantosNaoRascunho.filter((c) => {
-    try {
-      return (JSON.parse(c.genericoTempos) as string[]).includes(q.tempo)
-    } catch { return false }
+  // Cantos genéricos do tempo (consulta direta e seleção mínima)
+  const tokenTempo = `"${q.tempo}"`
+  const cantosGenericos = await prisma.canto.findMany({
+    where: { rascunho: false, genericoTempos: { contains: tokenTempo } },
+    select: {
+      id: true,
+      nome: true,
+      artistas: true,
+      fonteBiblica: true,
+      momentos: true,
+      sugestao: true,
+    },
   })
 
   // Ordenar: solenidades primeiro

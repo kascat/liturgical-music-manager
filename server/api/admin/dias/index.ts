@@ -3,6 +3,20 @@ import { requireAuth } from '~/server/utils/auth'
 
 export default defineEventHandler(async (event) => {
   const method = event.method
+  const query = getQuery(event)
+
+  if (method === 'GET') {
+    const where: Record<string, unknown> = {}
+    if (query.tempo) where.tempo = query.tempo
+    if (query.semanaId) where.semanaId = Number(query.semanaId)
+    if (query.busca) where.nome = { contains: query.busca as string }
+
+    return prisma.diasLiturgicos.findMany({
+      where,
+      // select: { id: true, nome: true },
+      orderBy: { nome: 'asc' },
+    })
+  }
 
   if (method === 'POST') {
     await requireAuth(event)

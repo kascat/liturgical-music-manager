@@ -7,7 +7,25 @@ export default defineEventHandler(async (event) => {
   if (method === 'GET') {
     const canto = await prisma.canto.findUnique({
       where: { id },
-      include: { links: true, dias: { include: { dia: { include: { semana: true } } } }, semanas: { include: { semana: true } } },
+      // Apenas campos utilizados no formulário de edição/criação
+      select: {
+        id: true,
+        nome: true,
+        artistas: true,
+        cifra: true,
+        fonteBiblica: true,
+        rascunho: true,
+        sugestao: true,
+        ritmo: true,
+        observacoes: true,
+        anos: true,
+        tempos: true,
+        momentos: true,
+        genericoTempos: true,
+        links: { select: { url: true, tipo: true, descricao: true, exibirVisualizacao: true } },
+        dias: { select: { diaId: true } },
+        semanas: { select: { semanaId: true } },
+      },
     })
     if (!canto) throw createError({ statusCode: 404, statusMessage: 'Canto não encontrado' })
     return canto

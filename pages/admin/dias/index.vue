@@ -152,7 +152,7 @@ const diasSemana = [
 
 const form = ref({ nome: '', semanaId: null as number | null, diaSemana: null as number | null, tempo: null as string | null, dataFixa: '', imagemUrl: '' })
 const dias = ref<any[]>([])
-const { data: todasSemanas } = await useFetch<{ id: number; nome: string; tempo: string }[]>('/api/semanas')
+const { data: todasSemanas } = await useFetch<{ id: number; nome: string; tempo: string }[]>('/api/admin/semanas')
 
 const diasFiltrados = computed(() => {
   let lista = dias.value
@@ -165,7 +165,7 @@ const diasFiltrados = computed(() => {
 
 async function carregar() {
   loading.value = true
-  dias.value = await $fetch('/api/dias')
+  dias.value = await $fetch('/api/admin/dias')
   loading.value = false
 }
 

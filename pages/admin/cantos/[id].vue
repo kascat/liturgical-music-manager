@@ -252,8 +252,8 @@ const form = ref({
   semanasIds: [] as number[],
 })
 
-const { data: todasSemanas } = await useFetch<{ id: number; nome: string; tempo: string }[]>('/api/semanas')
-const { data: todosDias } = await useFetch<{ id: number; nome: string }[]>('/api/dias')
+const { data: todasSemanas } = await useFetch<{ id: number; nome: string; tempo: string }[]>('/api/admin/semanas')
+const { data: todosDias } = await useFetch<{ id: number; nome: string }[]>('/api/admin/dias/select')
 
 // Selecionados sempre visíveis
 const semanasSelcionadas = computed(() =>
