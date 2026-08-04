@@ -28,6 +28,7 @@ export default defineEventHandler(async (event) => {
         diaSemana: body.diaSemana ?? null,
         tempo: body.tempo || null,
         dataFixa: body.dataFixa || null,
+        identificador: body.identificador || null,
         ordemDestaque: body.ordemDestaque ?? 0,
         imagemUrl: body.imagemUrl || null,
       },

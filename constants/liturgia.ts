@@ -46,6 +46,30 @@ export const MOMENTOS: string[] = [
   'Velas',
 ]
 
+// Identificadores de datas móveis (usados pelo gerador v2)
+export const IDENTIFICADORES_MOVEIS: string[] = [
+  'PASCOA',
+  'DOMINGO_RAMOS',
+  'QUARTA_CINZAS',
+  'ASCENSAO',
+  'PENTECOSTES',
+  'SANTISSIMA_TRINDADE',
+  'CORPUS_CHRISTI',
+  'SAGRADO_CORACAO',
+  'IMACULADO_CORACAO_MARIA',
+  'CRISTO_REI',
+  'EPIFANIA',
+  'BATISMO_DO_SENHOR',
+  'SAGRADA_FAMILIA',
+  'MAE_DE_DEUS',
+  'MAE_DA_IGREJA',
+  'JESUS_SUMO_SACERDOTE',
+  'DOMINGO_PALAVRA_DE_DEUS',
+  'SAO_PEDRO_E_SAO_PAULO',
+  'ASSUNCAO',
+  'TODOS_OS_SANTOS',
+]
+
 // Prioridade litúrgica (ordemDestaque)
 export const PRIORIDADES_LITURGICAS: { valor: number; label: string }[] = [
   { valor: 100, label: 'Tríduo Pascal' },
@@ -56,8 +80,8 @@ export const PRIORIDADES_LITURGICAS: { valor: number; label: string }[] = [
   { valor: 60, label: 'Domingos do Tempo Comum e do Natal' },
   { valor: 50, label: 'Festas do Senhor' },
   { valor: 45, label: 'Festas' },
-  { valor: 40, label: 'Memórias obrigatórias' },
-  { valor: 30, label: 'Memórias facultativas' },
+  { valor: 40, label: 'Memória' },
+  { valor: 30, label: 'Memória facultativa' },
   { valor: 20, label: 'Férias privilegiadas (17 a 24 de dezembro, oitava de Natal, etc.)' },
   { valor: 10, label: 'Férias comuns' },
 ]

@@ -102,6 +102,15 @@
           </select>
         </div>
 
+        <!-- Identificador (datas móveis) -->
+        <div class="form-group">
+          <label class="form-label">Identificador (datas móveis)</label>
+          <select v-model="form.identificador" class="form-select">
+            <option value="">—</option>
+            <option v-for="opt in identificadoresMoveis" :key="opt" :value="opt">{{ opt }}</option>
+          </select>
+        </div>
+
         <!-- Imagem -->
         <div class="form-group">
           <label class="form-label">URL da imagem</label>
@@ -142,7 +151,7 @@
 <script setup lang="ts">
 import ConfirmDialog from '~/components/ConfirmDialog.vue'
 import Toast from '~/components/Toast.vue'
-import { TEMPOS as tempos, tempoLabel, PRIORIDADES_LITURGICAS as prioridadesLiturgicas, prioridadeLabel } from '~/constants/liturgia'
+import { TEMPOS as tempos, tempoLabel, PRIORIDADES_LITURGICAS as prioridadesLiturgicas, prioridadeLabel, IDENTIFICADORES_MOVEIS as identificadoresMoveis } from '~/constants/liturgia'
 definePageMeta({ layout: 'admin' })
 
 const loading = ref(true)
@@ -162,7 +171,7 @@ const diasSemana = [
   { valor: 6, label: 'Sábado' },
 ]
 
-const form = ref({ nome: '', semanaId: null as number | null, diaSemana: null as number | null, tempo: null as string | null, dataFixa: '', imagemUrl: '', ordemDestaque: 0 as number })
+const form = ref({ nome: '', semanaId: null as number | null, diaSemana: null as number | null, tempo: null as string | null, dataFixa: '', imagemUrl: '', ordemDestaque: 0 as number, identificador: '' as string | null })
 const dias = ref<any[]>([])
 const { data: todasSemanas } = await useFetch<{ id: number; nome: string; tempo: string }[]>('/api/admin/semanas')
 
@@ -185,10 +194,10 @@ function abrirForm(dia?: any) {
   erroForm.value = ''; previewErro.value = false
   if (dia) {
     editando.value = { id: dia.id }
-    form.value = { nome: dia.nome, semanaId: dia.semanaId || null, diaSemana: dia.diaSemana ?? null, tempo: dia.tempo || null, dataFixa: dia.dataFixa || '', imagemUrl: dia.imagemUrl || '', ordemDestaque: dia.ordemDestaque || 0 }
+    form.value = { nome: dia.nome, semanaId: dia.semanaId || null, diaSemana: dia.diaSemana ?? null, tempo: dia.tempo || null, dataFixa: dia.dataFixa || '', imagemUrl: dia.imagemUrl || '', ordemDestaque: dia.ordemDestaque || 0, identificador: dia.identificador || '' }
   } else {
     editando.value = null
-    form.value = { nome: '', semanaId: null, diaSemana: null, tempo: null, dataFixa: '', imagemUrl: '', ordemDestaque: 0 }
+    form.value = { nome: '', semanaId: null, diaSemana: null, tempo: null, dataFixa: '', imagemUrl: '', ordemDestaque: 0, identificador: '' }
   }
   formAberto.value = true
 }
