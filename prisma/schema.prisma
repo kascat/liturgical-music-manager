@@ -37,11 +37,14 @@ model DiasLiturgicos {
   diaSemana      Int?
   tempo          String?
   dataFixa       String?
+  identificador  String?
   ordemDestaque  Int                @default(0)
   imagemUrl      String?
 
   cantos         CantoDia[]
   calendario     Calendario[]
+
+  @@index([identificador])
 }
 
 model Canto {

@@ -33,7 +33,7 @@
         <div class="stat-icon">⭐</div>
         <div class="stat-info">
           <div class="stat-value">{{ stats.destaques }}</div>
-          <div class="stat-label">Em destaque</div>
+          <div class="stat-label">Festas e solenidades configuradas</div>
         </div>
       </div>
     </div>
@@ -52,10 +52,6 @@
         <NuxtLink to="/admin/dias" class="action-card">
           <span class="action-icon">📅</span>
           <span>Dias litúrgicos</span>
-        </NuxtLink>
-        <NuxtLink to="/admin/destaques" class="action-card">
-          <span class="action-icon">⭐</span>
-          <span>Destaques</span>
         </NuxtLink>
       </div>
     </div>

@@ -86,12 +86,13 @@
 </template>
 
 <script setup lang="ts">
-import { MOMENTOS as ORDEM_MOMENTOS, tempoLabel } from '~/constants/liturgia'
+import { tempoLabel } from '~/constants/liturgia'
 const route = useRoute()
 const data = route.params.data as string
 const selecionados = ref<number[]>([])
 
-const { data: dados, pending } = await useFetch<any>(`/api/calendario`, { query: { data } })
+// Rota unificada otimizada para a tela do dia
+const { data: dados, pending } = await useFetch<any>(`/api/dia/cantos`, { query: { data } })
 
 const dataFormatada = computed(() => {
   if (!data) return ''
@@ -104,22 +105,20 @@ const linkPocketTerco = computed(() => {
   return `https://pocketterco.com.br/liturgia/${dia}/${mes}/${ano}`
 })
 
-// ORDEM_MOMENTOS e tempoLabel importados de constants/liturgia
-
 function parseArray(json: string): string[] {
   try { return JSON.parse(json) } catch { return [] }
-}
-
-function tempoLabel(tempo: string) {
-  const labels: Record<string, string> = { advento: 'Advento', natal: 'Natal', quaresma: 'Quaresma', semana_santa: 'Semana Santa', pascal: 'Páscoa', tempo_comum: 'Tempo Comum' }
-  return labels[tempo] || tempo
 }
 
 // ── Prioridade litúrgica ──
 function diaPrioritario(dias: any[]): any | null {
   if (!dias?.length) return null
-  const comDestaque = dias.find(d => d.ordemDestaque > 0)
-  if (comDestaque) return comDestaque
+  // 1) Se existir um ou mais com prioridade (>0), escolher o de MAIOR valor
+  const maxPrioridade = Math.max(...dias.map(d => Number(d.ordemDestaque) || 0))
+  if (maxPrioridade > 0) {
+    const candidatos = dias.filter(d => (Number(d.ordemDestaque) || 0) === maxPrioridade)
+    // Em caso de empate, retorna o primeiro na ordem recebida
+    if (candidatos.length) return candidatos[0]
+  }
   const feria = dias.find(d => d.diaSemana !== null && d.diaSemana !== undefined)
   if (feria) return feria
   return dias[0]
@@ -131,7 +130,10 @@ const subtitulosLiturgicos = computed(() => {
   const dias = dados.value?.dias || []
   if (dias.length <= 1) return []
   const principal = diaPrioritario(dias)
-  return dias.filter((d: any) => d.id !== principal?.id).map((d: any) => d.nome)
+  return dias
+    .filter((d: any) => d.id !== principal?.id)
+    .sort((a: any, b: any) => (Number(b.ordemDestaque) || 0) - (Number(a.ordemDestaque) || 0))
+    .map((d: any) => d.nome)
 })
 
 const imagemPrincipal = computed(() => {
@@ -142,57 +144,9 @@ const imagemPrincipal = computed(() => {
   return dias.find((d: any) => d.imagemUrl)?.imagemUrl || null
 })
 
-// ── Todos os cantos merged por momento, com prioridade: dia > semana > genérico ──
-// Cada item: { canto, prioridade: 0|1|2, tags: string[] }
 const todosPorMomento = computed(() => {
-  // prioridade: 0 = do dia, 1 = da semana, 2 = genérico
-  const grupos: Record<string, { nome: string; cantos: { canto: any; prioridade: number; tags: string[] }[] }> = {}
-  const dias = dados.value?.dias || []
-  const multiDia = dias.length > 1
-
-  const adicionar = (canto: any, prioridade: number, tag?: string) => {
-    const momentos: string[] = parseArray(canto.momentos)
-    const lista = momentos.length ? momentos : ['_outros']
-    for (const m of lista) {
-      const nome = m === '_outros' ? 'Outros' : m
-      if (!grupos[nome]) grupos[nome] = { nome, cantos: [] }
-      const existente = grupos[nome].cantos.find(c => c.canto.id === canto.id)
-      if (existente) {
-        // Manter maior prioridade (menor número)
-        if (prioridade < existente.prioridade) existente.prioridade = prioridade
-        if (tag && !existente.tags.includes(tag)) existente.tags.push(tag)
-      } else {
-        grupos[nome].cantos.push({ canto, prioridade, tags: tag ? [tag] : [] })
-      }
-    }
-  }
-
-  // 1. Cantos do(s) dia(s)
-  for (const dia of dias) {
-    const tag = multiDia ? dia.nome : undefined
-    for (const item of dia.cantos || []) adicionar(item.canto, 0, tag)
-  }
-
-  // 2. Cantos da semana
-  for (const dia of dias) {
-    for (const item of dia.cantosSemana || []) adicionar(item.canto, 1, 'da semana')
-  }
-
-  // 3. Genéricos do tempo
-  for (const canto of dados.value?.cantosGenericos || []) adicionar(canto, 2)
-
-  // Ordenar internamente por prioridade dentro de cada momento
-  const result = Object.values(grupos).map(g => ({
-    ...g,
-    cantos: [...g.cantos].sort((a, b) => a.prioridade - b.prioridade),
-  }))
-
-  return result.sort((a, b) => {
-    const ia = ORDEM_MOMENTOS.indexOf(a.nome), ib = ORDEM_MOMENTOS.indexOf(b.nome)
-    if (ia === -1 && ib === -1) return a.nome.localeCompare(b.nome)
-    if (ia === -1) return 1; if (ib === -1) return -1
-    return ia - ib
-  })
+  const gruposApi = dados.value?.grupos
+  if (Array.isArray(gruposApi) && gruposApi.length) return gruposApi
 })
 
 function irParaImpressao() { navigateTo(`/imprimir?cantos=${selecionados.value.join(',')}`) }

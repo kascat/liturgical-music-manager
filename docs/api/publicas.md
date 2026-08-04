@@ -1,0 +1,128 @@
+# API — Rotas Públicas
+
+Rotas de leitura (e login). Não exigem `requireAuth`, exceto onde indicado.
+
+## Auth
+
+### `POST /api/auth/login`
+Body: `{ email, password }`.
+- Valida presença; 401 se credenciais inválidas.
+- Define cookie `auth_token` (httpOnly, 7 dias).
+- Resposta: `{ ok: true, user: { id, name, email } }`.
+
+### `POST /api/auth/logout`
+Limpa o cookie `auth_token`. Resposta: `{ ok: true }`.
+
+### `GET /api/auth/me`
+Retorna `null` se não autenticado, ou `{ id, name, email }` do usuário.
+
+## Cantos
+
+### `GET /api/cantos`
+Listagem pública com filtros e paginação.
+Query params:
+- `busca` — nome, artistas (JSON), fonteBiblica (contains).
+- `rascunho` (`true|false`), `sugestao` (`true|false`).
+- `diaId` — filtro por dia litúrgico (relação `CantoDia`).
+- `tempo` — `tempos` OU `genericoTempos` (JSON contains token).
+- `momento` — `momentos` (JSON contains token).
+- `pagina` (default 1), `porPagina` (default 20).
+
+Resposta: `{ cantos[], total, pagina, porPagina, totalPaginas }`.
+`cantos` usa `select` mínimo (id, nome, artistas, fonteBiblica, momentos, rascunho, sugestao).
+
+### `GET /api/cantos/:id`
+Detalhe do canto com `links`, `dias` (diaId) e `semanas` (semanaId).
+404 se não existir.
+
+### `GET /api/cantos/artistas?q=`
+Extrai artistas únicos de todos os cantos (JSON parse tolerante), filtra por `q`,
+ordena e limita a 20. Usado em autocomplete.
+
+### `POST /api/cantos/download-audio`
+Body: `{ url }`. Usa `yt-dlp` (binário do container) para baixar MP3 (bestaudio,
+128K, máx 50MB, timeout 2min). Normaliza shorts do YouTube. Stream do arquivo com
+`Content-Type: audio/mpeg`. 500 com `statusMessage` em erro.
+
+### `POST /api/cantos/exportar-docx`
+Body:
+```ts
+{
+  cantos: Array<{ id, nome, artistas, cifra, fonteBiblica, ritmo, momentos, links? }>,
+  opcoes: { cifra, ritmo, momento, artista, fonteBiblica, links },
+  cifrasEditadas?: Record<number, string>, // HTML do editor contenteditable
+  nome?: string
+}
+```
+Gera `.docx` (lib `docx`): título, metadados opcionais, cifra (preservando negrito
+multi-linha do HTML) ou fallback em texto puro. `Content-Disposition` com nome
+sanitizado.
+
+## Tela do dia
+
+### `GET /api/dia/cantos?data=YYYY-MM-DD`
+Rota otimizada da tela do dia.
+- Garante o ano gerado (lazy).
+- `obterQueryDiaLiturgico*` para `tempo`.
+- Busca os dias litúrgicos da data + cantos do dia e das semanas + cantos genéricos do tempo.
+- Agrupa por momento com prioridade: **0 = dia**, **1 = semana**, **2 = genérico do tempo**.
+- Ordena grupos pela ordem de `MOMENTOS` (constantes).
+
+Resposta:
+```ts
+{ data, tempo, dias: [{ id, nome, imagemUrl, ordemDestaque, diaSemana, dataFixa, semanaId, semanaNome, cantos, cantosSemana }], grupos: [{ nome, cantos: [{ canto, prioridade, tags[] }] }] }
+```
+
+## Calendário
+
+### `GET /api/calendario?data=YYYY-MM-DD`
+Detalhe litúrgico de uma data.
+- Garante o ano gerado (lazy).
+- `obterQueryDiaLiturgico*` → `tempo`.
+- Retorna dias (com cantos do dia + da semana) e cantos genéricos do tempo.
+
+Resposta: `{ data, tempo, dias: [...], cantosGenericos: [...] }`.
+
+### `GET /api/calendario/mes?ano=2026&mes=3`
+Cores do calendário mensal (home).
+Query: `ano` (obrigatório), `mes` 1–12 (obrigatório).
+Resposta: `{ "YYYY-MM-DD": { tempo, isDestaque } }` para cada dia do mês.
+`isDestaque` = domingo **ou** (se ano já gerado) algum dia com `ordemDestaque >= 45`.
+
+## Destaques
+
+### `GET /api/destaques/proximos`
+Próximos 30 dias (offset UTC-3) com `ordemDestaque >= 45` ou `diaSemana === 0`.
+Deduplica por diaLiturgicoId. Retorna `[{ id, nome, data, imagemUrl, ordemDestaque, tempo }]`.
+
+## Listas
+
+### `GET /api/listas?publica=true`
+Lista listas (com `user.name`), ordenadas por `updatedAt desc`.
+Com `publica=true` retorna apenas públicas.
+
+### `GET /api/listas/:id`
+Detalhe de uma lista (com `user.name`). 404 se não existir.
+
+### `POST /api/listas` (exige login)
+Body: `{ nome, cantos (string ids), publica }`.
+Valida nome e cantos. Cria lista com `userId` do token.
+
+### `PUT /api/listas/:id` (exige login)
+Body: `{ nome?, cantos?, publica? }`. Atualiza; `userId` não é alterado.
+
+### `DELETE /api/listas/:id` (exige login)
+Remove a lista. Resposta: `{ ok: true }`.
+
+## Health
+
+### `GET /api/health`
+`{ status: 'ok', timestamp }`. Usado no healthcheck do Docker.
+
+---
+
+## Nota sobre o gerador lazy
+As rotas `GET /api/calendario` e `GET /api/dia/cantos` chamam o gerador do ano
+(`gerarCalendarioAno` do motor único) quando `prisma.calendario.count({ where: { ano } }) === 0`.
+`GET /api/calendario/mes` não gera — usa apenas `obterQueryDiaLiturgico` (e lê a
+`Calendario` se o ano já existir, para marcar destaques). Ver `docs/calendario-liturgico.md`.

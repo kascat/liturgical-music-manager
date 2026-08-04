@@ -1,0 +1,92 @@
+# Operações — Docker, Deploy, Ambiente
+
+## Variáveis de ambiente (`.env`)
+
+```env
+DATABASE_URL="file:./data/liturgy.db"        # SQLite local (dev)
+# No container de produção: file:/app/data/liturgy.db
+JWT_SECRET="troque-por-uma-chave-segura-em-producao"
+```
+
+- `JWT_SECRET` fraco só é aceito em dev (`start-prod.sh` bloqueia o valor padrão).
+- `runtimeConfig` no `nuxt.config.ts`: `jwtSecret`, `databaseUrl`, `public.appName`.
+
+## Docker
+
+### Dockerfile (2 estágios, `node:20-slim`)
+- **base**: apt `ffmpeg curl ca-certificates`, binário `yt-dlp` (release GitHub),
+  `npm install`, `prisma generate`, `nuxt build`.
+- **production**: repete runtime de `ffmpeg`/`curl`/`yt-dlp`, copia `.output`,
+  `node_modules`, `prisma`, `package.json`, `scripts`; `/app/data`; `EXPOSE 3000`;
+  `CMD ["./docker-entrypoint.sh"]`.
+
+### docker-compose.yml (produção)
+- Serviço `app` (`liturgical-music-app`), porta `3000:3000`, `restart: unless-stopped`.
+- Env: `DATABASE_URL=file:/app/data/liturgy.db`, `NODE_ENV=production`, `NITRO_PORT/HOST`.
+- Volume: `./data:/app/data` (persistência do SQLite).
+- Healthcheck: `wget --spider http://localhost:3000/api/health`.
+  > ⚠️ O Dockerfile instala `curl`, não `wget` — healthcheck pode falhar no container.
+
+### docker-compose.dev.yml (desenvolvimento)
+- Container `liturgical-music-dev`, `NODE_ENV=development`, bind-mount `.:/app` (hot reload).
+- Command: `apk add ...` (⚠️ imagem Debian — não se aplica), `npm install`,
+  `prisma migrate deploy`, verificação de seed (exit code), `npm run dev`.
+
+### docker-entrypoint.sh (produção)
+1. `prisma migrate deploy`
+2. Seed se o banco estiver vazio (check por contagem de semanas → exit code → `tsx prisma/seed.ts`)
+3. `exec node .output/server/index.mjs`
+
+## Scripts devops (`devops/`)
+
+| Script | Função |
+|---|---|
+| `start-dev.sh` | Sobe dev (`docker compose -f docker-compose.dev.yml up -d`), ajusta permissões, `prisma migrate dev --name auto`, `prisma generate` |
+| `start-prod.sh` | Valida `.env` e `JWT_SECRET`, sobe `docker compose up -d --build`, ajusta permissões |
+| `deploy.sh` | Deploy prod: confirmação de branch (bloqueia se não `main`), `git pull origin main`, build, `prisma migrate deploy` + `generate` |
+| `rebuild-dev.sh` | Remove container/imagem dev e reconstrói do zero |
+| `stop.sh` | Derruba dev e/ou prod |
+| `logs.sh` | Segue logs do ambiente detectado |
+| `create-user.sh` | Roda `create-user.ts` interativamente no container dev ou prod |
+| `clear-docker.sh` | `docker system prune -a` (limpeza agressiva) |
+
+## Scripts de aplicação (`scripts/`)
+
+### `create-user.ts`
+CLI interativa (`npm run create-user` / `bash devops/create-user.sh`):
+nome, email e senha (mín. 8). Rejeita email duplicado. Hash bcrypt 12 rounds.
+
+## Comandos úteis
+
+```bash
+npm run dev              # dev sem Docker
+npm run build            # compila (TS server + client) — usado para validar alterações
+npm run preview          # roda o build
+npm run db:migrate       # prisma migrate deploy
+npm run db:seed          # tsx prisma/seed.ts
+npm run db:studio        # prisma studio
+npm run create-user      # cria usuário admin
+```
+
+> Não há linter/typecheck configurado; validação manual via `npm run build` ou dev server.
+
+## Backup / restore
+
+- Admin (`/admin/backup`): download do `.db` completo; upload substitui o banco
+  (backup `.bak` automático antes). Rotas: `GET /api/admin/backup`, `POST /api/admin/restore`.
+- Manual: `cp data/liturgy.db data/backup-$(date +%Y%m%d).db`.
+- `data/` é volume Docker e está no `.gitignore`.
+
+## Deploy (resumo)
+
+1. No servidor: `git clone`, `cp .env.example .env`, defina `JWT_SECRET` forte.
+2. `bash devops/start-prod.sh` (ou `docker-compose up -d --build`).
+3. Criar admin: `docker exec -it liturgical-music-app ./node_modules/.bin/tsx scripts/create-user.ts`.
+4. Atualizações: `bash devops/deploy.sh` (pull + rebuild + migrate).
+5. Proxy: Nginx/Caddy na frente para portas 80/443.
+
+## Pitfalls conhecidos (Docker)
+
+- Healthcheck usa `wget` (não instalado; `curl` está).
+- `docker-compose.dev.yml` usa `apk` (Alpine) em imagem Debian (`node:20-slim`).
+- `devops/start-dev.sh` roda `prisma migrate dev --name auto` (pode criar migration automática).

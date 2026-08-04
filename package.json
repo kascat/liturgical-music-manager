@@ -10,7 +10,9 @@
     "postinstall": "nuxt prepare",
     "db:migrate": "prisma migrate deploy",
     "db:seed": "tsx prisma/seed.ts",
+    "db:sync": "tsx scripts/sync-dias-liturgicos.ts",
     "db:studio": "prisma studio",
+    "test:liturgical": "tsx --tsconfig .nuxt/tsconfig.json scripts/test-liturgical-calendar.ts",
     "create-user": "tsx scripts/create-user.ts"
   },
   "dependencies": {

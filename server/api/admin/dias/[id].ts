@@ -5,11 +5,19 @@ export default defineEventHandler(async (event) => {
   const id = Number(getRouterParam(event, 'id'))
   const method = event.method
 
+  if (method === 'GET') {
+    const dia = await prisma.diasLiturgicos.findUnique({
+      where: { id },
+      include: { semana: true, cantos: { include: { canto: { include: { links: true } } } } },
+    })
+    if (!dia) throw createError({ statusCode: 404, statusMessage: 'Dia não encontrado' })
+    return dia
+  }
+
   if (method === 'PUT') {
     await requireAuth(event)
     const body = await readBody(event)
 
-    // Buscar ordemDestaque atual para não sobrescrever
     const diaAtual = await prisma.diasLiturgicos.findUnique({ where: { id }, select: { ordemDestaque: true } })
 
     return prisma.diasLiturgicos.update({
@@ -20,7 +28,8 @@ export default defineEventHandler(async (event) => {
         diaSemana: body.diaSemana ?? null,
         tempo: body.tempo || null,
         dataFixa: body.dataFixa || null,
-        ordemDestaque: diaAtual?.ordemDestaque ?? 0, // preserva valor atual
+        identificador: body.identificador || null,
+        ordemDestaque: body.ordemDestaque ?? 0,
         imagemUrl: body.imagemUrl || null,
       },
       include: { semana: true },

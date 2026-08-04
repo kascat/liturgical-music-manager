@@ -45,3 +45,53 @@ export const MOMENTOS: string[] = [
   'Crisma',
   'Velas',
 ]
+
+// Identificadores de datas móveis (usados pelo gerador v2)
+export const IDENTIFICADORES_MOVEIS: string[] = [
+  'PASCOA',
+  'DOMINGO_RAMOS',
+  'QUARTA_CINZAS',
+  'ASCENSAO',
+  'PENTECOSTES',
+  'SANTISSIMA_TRINDADE',
+  'CORPUS_CHRISTI',
+  'SAGRADO_CORACAO',
+  'IMACULADO_CORACAO_MARIA',
+  'CRISTO_REI',
+  'EPIFANIA',
+  'BATISMO_DO_SENHOR',
+  'SAGRADA_FAMILIA',
+  'MAE_DE_DEUS',
+  'MAE_DA_IGREJA',
+  'JESUS_SUMO_SACERDOTE',
+  'DOMINGO_PALAVRA_DE_DEUS',
+  'SAO_PEDRO_E_SAO_PAULO',
+  'ASSUNCAO',
+  'TODOS_OS_SANTOS',
+]
+
+// Prioridade litúrgica (ordemDestaque)
+export const PRIORIDADES_LITURGICAS: { valor: number; label: string }[] = [
+  { valor: 100, label: 'Tríduo Pascal' },
+  { valor: 90, label: 'Natal, Epifania, Ascensão, Pentecostes' },
+  { valor: 85, label: 'Domingos do Advento, Quaresma, Páscoa' },
+  { valor: 80, label: 'Quarta-feira de Cinzas, Semana Santa, Oitava da Páscoa' },
+  { valor: 70, label: 'Solenidades' },
+  { valor: 60, label: 'Domingos do Tempo Comum e do Natal' },
+  { valor: 50, label: 'Festas do Senhor' },
+  { valor: 45, label: 'Festas' },
+  { valor: 40, label: 'Memória' },
+  { valor: 30, label: 'Memória facultativa' },
+  { valor: 20, label: 'Férias privilegiadas (17 a 24 de dezembro, oitava de Natal, etc.)' },
+  { valor: 10, label: 'Férias comuns' },
+]
+
+export const PRIORIDADE_LABELS: Record<number, string> = PRIORIDADES_LITURGICAS.reduce((acc, p) => {
+  acc[p.valor] = p.label
+  return acc
+}, {} as Record<number, string>)
+
+export function prioridadeLabel(v?: number | null): string {
+  if (v == null || v === 0) return ''
+  return PRIORIDADE_LABELS[v] || String(v)
+}

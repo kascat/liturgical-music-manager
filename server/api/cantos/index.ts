@@ -54,7 +54,16 @@ export default defineEventHandler(async (event) => {
     const [cantos, total] = await Promise.all([
       prisma.canto.findMany({
         where,
-        include: { links: true, dias: { include: { dia: { include: { semana: true } } } }, semanas: { include: { semana: true } } },
+        // Para listagem, retornar apenas campos exibidos na tabela
+        select: {
+          id: true,
+          nome: true,
+          artistas: true,
+          fonteBiblica: true,
+          momentos: true,
+          rascunho: true,
+          sugestao: true,
+        },
         orderBy: { id: 'desc' },
         skip,
         take: porPagina,

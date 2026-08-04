@@ -1,17 +1,28 @@
 import { PrismaClient } from '@prisma/client'
+import { upsertDiasFixos, upsertDiasMoveis } from './upsert-dias-referencia'
 
 const prisma = new PrismaClient()
 
 async function main() {
   console.log('🌱 Verificando seed...')
 
-  // Verificação de segurança — nunca duplicar dados
   const totalDias = await prisma.diasLiturgicos.count()
-  if (totalDias > 0) {
-    console.log(`✅ Seed já executado (${totalDias} dias encontrados). Pulando.`)
-    return
+  if (totalDias === 0) {
+    await criarDadosIniciais()
+  } else {
+    console.log(`✅ Seed já executado (${totalDias} dias encontrados). Atualizando identificadores...`)
   }
 
+  await atualizarIdentificadores()
+  await migrarTempoNatal()
+
+  console.log('✅ Seed concluído com sucesso!')
+  console.log('\n📊 Resumo:')
+  console.log(`  Semanas: ${await prisma.semanasLiturgicas.count()}`)
+  console.log(`  Dias litúrgicos: ${await prisma.diasLiturgicos.count()}`)
+}
+
+async function criarDadosIniciais() {
   console.log('🌱 Iniciando seed do calendário litúrgico...')
 
   // ─────────────────────────────────────────────
@@ -25,11 +36,7 @@ async function main() {
     semanasAdvento.push({ nome: `${i}ª Semana do Advento`, numero: i, tempo: 'advento' })
   }
 
-  // Natal (2 semanas)
-  const semanasNatal = [
-    { nome: '1ª Semana do Natal', numero: 1, tempo: 'natal' },
-    { nome: '2ª Semana do Natal', numero: 2, tempo: 'natal' },
-  ]
+  // Natal: faixas antes/depois da Epifania são criadas na seção NATAL abaixo.
 
   // Quaresma (6 semanas)
   const semanasQuaresma: { nome: string; numero: number; tempo: string }[] = []
@@ -51,7 +58,6 @@ async function main() {
 
   const todasSemanas = [
     ...semanasAdvento,
-    ...semanasNatal,
     ...semanasQuaresma,
     ...semanasPascal,
     ...semanasTempoComum,
@@ -102,33 +108,39 @@ async function main() {
   }
 
   // ─────────────────────────────────────────────
-  // NATAL — dias especiais
+  // NATAL — oitava + faixas antes/depois da Epifania
   // ─────────────────────────────────────────────
-  const diasFixosNatal = [
-    { nome: 'Natal do Senhor', dataFixa: '12-25', tempo: 'natal' },
-    { nome: 'Sagrada Família', dataFixa: null, tempo: 'natal' }, // domingo após Natal
-    { nome: 'Maria, Mãe de Deus', dataFixa: '01-01', tempo: 'natal' },
-    { nome: 'Epifania do Senhor', dataFixa: '01-06', tempo: 'natal' },
-    { nome: 'Batismo do Senhor', dataFixa: null, tempo: 'natal' },
-  ]
+  // Os dias fixos/móveis do Natal (Natal, Sagrada Família, Mãe de Deus, Epifania,
+  // Batismo) e todas as solenidades/festas/memórias são criados pelo upsert da
+  // referência canônica em `atualizarIdentificadores` (prisma/upsert-dias-referencia.ts).
 
-  for (const dia of diasFixosNatal) {
-    await prisma.diasLiturgicos.create({ data: dia })
+  // Oitava do Natal (26–31/12): dias fixos por dataFixa (25/12 = 1º Dia)
+  for (let dia = 26; dia <= 31; dia++) {
+    await prisma.diasLiturgicos.create({
+      data: {
+        nome: `${dia - 24}º Dia na Oitava do Natal`,
+        dataFixa: `12-${String(dia).padStart(2, '0')}`,
+        tempo: 'natal',
+        ordemDestaque: 20,
+      },
+    })
   }
 
-  // Semanas do Natal (dias comuns)
-  for (let semana = 1; semana <= 2; semana++) {
-    const semanaId = semanasMap.get(`natal-${semana}`)!
+  // Faixas do Tempo do Natal (dias 2ª a sábado; domingos são solenidades)
+  const faixasNatal: { numero: number; nome: string }[] = [
+    { numero: 1, nome: 'Tempo do Natal antes da Epifania' },
+    { numero: 2, nome: 'Tempo do Natal depois da Epifania' },
+  ]
+  for (const faixa of faixasNatal) {
+    const semanaId = (
+      await prisma.semanasLiturgicas.create({
+        data: { nome: faixa.nome, numero: faixa.numero, tempo: 'natal' },
+      })
+    ).id
+    semanasMap.set(`natal-${faixa.numero}`, semanaId)
     for (let dia = 1; dia <= 6; dia++) {
-      // Sem domingo (já são solenidades)
-      const nomeDia = diasSemanaMap[dia]
-      const ordinal = semana === 1 ? '1ª' : '2ª'
       await prisma.diasLiturgicos.create({
-        data: {
-          nome: `${nomeDia} da ${ordinal} Semana do Natal`,
-          semanaId,
-          diaSemana: dia,
-        },
+        data: { nome: `${diasSemanaMap[dia]} do ${faixa.nome}`, semanaId, diaSemana: dia },
       })
     }
   }
@@ -197,8 +209,9 @@ async function main() {
   for (let semana = 1; semana <= 8; semana++) {
     const semanaId = semanasMap.get(`pascal-${semana}`)!
     for (let dia = 0; dia <= 6; dia++) {
-      // Pular Pentecostes e Ascensão do Senhor (semana 7 e 8, domingo)
-      if ((semana === 7 || semana === 8) && dia === 0) continue
+      // Pular domingos resolvidos por solenidade própria (avulsa/identificador):
+      // Páscoa (semana 1), Ascensão do Senhor (semana 7) e Pentecostes (semana 8).
+      if (dia === 0 && (semana === 1 || semana === 7 || semana === 8)) continue
       const nomeDia = diasSemanaMap[dia]
       await prisma.diasLiturgicos.create({
         data: {
@@ -241,103 +254,109 @@ async function main() {
       })
     }
   }
+}
 
-  // ─────────────────────────────────────────────
-  // SOLENIDADES E FESTAS FIXAS
-  // ─────────────────────────────────────────────
-  console.log('Criando solenidades e festas fixas...')
+/**
+ * Atualiza identificadores, nomes e prioridades das datas móveis/fixas usando a
+ * referência canônica (`prisma/upsert-dias-referencia.ts`). Idempotente; roda em
+ * bancos novos e já existentes. NÃO deleta registros (preserva vínculos de cantos).
+ */
+async function atualizarIdentificadores() {
+  console.log('🔖 Sincronizando dias com a referência canônica...')
 
-  const solenidadesFixas = [
-    // Janeiro
-    { nome: 'São Sebastião, mártir', dataFixa: '01-20', tempo: 'tempo_comum' },
-    { nome: 'São Francisco de Sales, bispo e doutor', dataFixa: '01-24', tempo: 'tempo_comum' },
-    { nome: 'Conversão de São Paulo, apóstolo', dataFixa: '01-25', tempo: 'tempo_comum' },
-    // Fevereiro
-    { nome: 'Apresentação do Senhor', dataFixa: '02-02', tempo: 'tempo_comum' },
-    { nome: 'Santa Brígida', dataFixa: '02-01', tempo: 'tempo_comum' },
-    // Março
-    { nome: 'São José, esposo da Virgem Maria', dataFixa: '03-19', tempo: 'quaresma' },
-    { nome: 'Anunciação do Senhor', dataFixa: '03-25', tempo: 'quaresma' },
-    // Abril
-    { nome: 'São Marcos, evangelista', dataFixa: '04-25', tempo: 'pascal' },
-    // Maio
-    { nome: 'São Filipe e São Tiago, apóstolos', dataFixa: '05-03', tempo: 'pascal' },
-    { nome: 'Nossa Senhora de Fátima', dataFixa: '05-13', tempo: 'pascal' },
-    { nome: 'São Bernardino de Siena', dataFixa: '05-20', tempo: 'pascal' },
-    { nome: 'Nossa Senhora Auxiliadora', dataFixa: '05-24', tempo: 'pascal' },
-    { nome: 'Visitação de Nossa Senhora', dataFixa: '05-31', tempo: 'pascal' },
-    // Junho
-    { nome: 'Sagrado Coração de Jesus', dataFixa: null, tempo: 'tempo_comum' }, // móvel
-    { nome: 'Imaculado Coração de Maria', dataFixa: null, tempo: 'tempo_comum' }, // móvel
-    { nome: 'Natividade de São João Batista', dataFixa: '06-24', tempo: 'tempo_comum' },
-    { nome: 'Santos Pedro e Paulo, apóstolos', dataFixa: '06-29', tempo: 'tempo_comum' },
-    // Julho
-    { nome: 'Santo Tomás, apóstolo', dataFixa: '07-03', tempo: 'tempo_comum' },
-    { nome: 'Santa Maria Goretti', dataFixa: '07-06', tempo: 'tempo_comum' },
-    { nome: 'São Bento, abade', dataFixa: '07-11', tempo: 'tempo_comum' },
-    { nome: 'Nossa Senhora do Carmo', dataFixa: '07-16', tempo: 'tempo_comum' },
-    { nome: 'Santa Margarida Maria Alacoque', dataFixa: '07-22', tempo: 'tempo_comum' },
-    { nome: 'São Tiago, apóstolo', dataFixa: '07-25', tempo: 'tempo_comum' },
-    { nome: 'Santos Joaquim e Ana', dataFixa: '07-26', tempo: 'tempo_comum' },
-    // Agosto
-    { nome: 'Santo Afonso Maria de Ligório', dataFixa: '08-01', tempo: 'tempo_comum' },
-    { nome: 'Transfiguração do Senhor', dataFixa: '08-06', tempo: 'tempo_comum' },
-    { nome: 'Santo Domingos de Gusmão', dataFixa: '08-08', tempo: 'tempo_comum' },
-    { nome: 'São Lourenço, diácono e mártir', dataFixa: '08-10', tempo: 'tempo_comum' },
-    { nome: 'Santa Clara de Assis', dataFixa: '08-11', tempo: 'tempo_comum' },
-    { nome: 'Assunção de Nossa Senhora', dataFixa: '08-15', tempo: 'tempo_comum' },
-    { nome: 'São Pio X, papa', dataFixa: '08-21', tempo: 'tempo_comum' },
-    { nome: 'São Bartolomeu, apóstolo', dataFixa: '08-24', tempo: 'tempo_comum' },
-    { nome: 'Santa Mônica', dataFixa: '08-27', tempo: 'tempo_comum' },
-    { nome: 'Santo Agostinho, bispo e doutor', dataFixa: '08-28', tempo: 'tempo_comum' },
-    // Setembro
-    { nome: 'Natividade de Nossa Senhora', dataFixa: '09-08', tempo: 'tempo_comum' },
-    { nome: 'Exaltação da Santa Cruz', dataFixa: '09-14', tempo: 'tempo_comum' },
-    { nome: 'Nossa Senhora das Dores', dataFixa: '09-15', tempo: 'tempo_comum' },
-    { nome: 'São Mateus, apóstolo e evangelista', dataFixa: '09-21', tempo: 'tempo_comum' },
-    { nome: 'São Miguel, São Gabriel e São Rafael', dataFixa: '09-29', tempo: 'tempo_comum' },
-    { nome: 'São Jerônimo, presbítero e doutor', dataFixa: '09-30', tempo: 'tempo_comum' },
-    // Outubro
-    { nome: 'Santa Teresinha do Menino Jesus', dataFixa: '10-01', tempo: 'tempo_comum' },
-    { nome: 'São Francisco de Assis', dataFixa: '10-04', tempo: 'tempo_comum' },
-    { nome: 'Nossa Senhora do Rosário', dataFixa: '10-07', tempo: 'tempo_comum' },
-    { nome: 'São Lucas, evangelista', dataFixa: '10-18', tempo: 'tempo_comum' },
-    { nome: 'São João Paulo II, papa', dataFixa: '10-22', tempo: 'tempo_comum' },
-    { nome: 'Santos Simão e Judas, apóstolos', dataFixa: '10-28', tempo: 'tempo_comum' },
-    { nome: 'Todos os Santos', dataFixa: '11-01', tempo: 'tempo_comum' },
-    // Novembro
-    { nome: 'Fiéis Defuntos (Finados)', dataFixa: '11-02', tempo: 'tempo_comum' },
-    { nome: 'São Carlos Borromeo', dataFixa: '11-04', tempo: 'tempo_comum' },
-    { nome: 'São Pio de Pietrelcina (Padre Pio)', dataFixa: '11-16', tempo: 'tempo_comum' },
-    { nome: 'Dedicação da Basílica de Latrão', dataFixa: '11-09', tempo: 'tempo_comum' },
-    { nome: 'São Martinho de Tours', dataFixa: '11-11', tempo: 'tempo_comum' },
-    { nome: 'São João Crisóstomo, bispo e doutor', dataFixa: '11-13', tempo: 'tempo_comum' },
-    { nome: 'São Alberto Magno', dataFixa: '11-15', tempo: 'tempo_comum' },
-    { nome: 'Santa Isabel da Hungria', dataFixa: '11-17', tempo: 'tempo_comum' },
-    { nome: 'Apresentação de Nossa Senhora', dataFixa: '11-21', tempo: 'advento' },
-    { nome: 'São André, apóstolo', dataFixa: '11-30', tempo: 'advento' },
-    // Dezembro
-    { nome: 'São Francisco Xavier', dataFixa: '12-03', tempo: 'advento' },
-    { nome: 'Imaculada Conceição de Nossa Senhora', dataFixa: '12-08', tempo: 'advento' },
-    { nome: 'Nossa Senhora de Guadalupe', dataFixa: '12-12', tempo: 'advento' },
-    { nome: 'Santa Luzia', dataFixa: '12-13', tempo: 'advento' },
-    { nome: 'São João da Cruz, presbítero e doutor', dataFixa: '12-14', tempo: 'advento' },
-    // Solenidades móveis do Tempo Comum
-    { nome: 'Santíssima Trindade', dataFixa: null, tempo: 'tempo_comum' },
-    { nome: 'Corpus Christi — Santíssimo Corpo e Sangue de Cristo', dataFixa: null, tempo: 'tempo_comum' },
-    { nome: 'Cristo Rei do Universo', dataFixa: null, tempo: 'tempo_comum' },
-    // Aparecida
-    { nome: 'Nossa Senhora Aparecida — Padroeira do Brasil', dataFixa: '10-12', tempo: 'tempo_comum' },
-  ]
+  const fixos = await upsertDiasFixos(prisma)
+  const moveis = await upsertDiasMoveis(prisma)
+  console.log(`  Fixos  — criados: ${fixos.criados}, atualizados: ${fixos.atualizados}`)
+  console.log(`  Móveis — criados: ${moveis.criados}, atualizados: ${moveis.atualizados}`)
 
-  for (const s of solenidadesFixas) {
-    await prisma.diasLiturgicos.create({ data: s })
+  // Remove o "Domingo da 1ª Semana da Páscoa" (duplicado da Páscoa — o Domingo de
+  // Páscoa é resolvido pela solenidade avulsa com identificador PASCOA). Bancos
+  // novos já não o criam; aqui só limpa bancos existentes.
+  const domingoPascoa = await prisma.diasLiturgicos.findFirst({
+    where: { nome: 'Domingo da 1ª Semana da Páscoa' },
+  })
+  if (domingoPascoa) {
+    await prisma.calendario.deleteMany({ where: { diaLiturgicoId: domingoPascoa.id } })
+    await prisma.cantoDia.deleteMany({ where: { diaId: domingoPascoa.id } })
+    await prisma.diasLiturgicos.delete({ where: { id: domingoPascoa.id } })
+    console.log('  🗑️ Removido: Domingo da 1ª Semana da Páscoa (duplicado da Páscoa)')
+  }
+}
+
+const DIAS_SEMANA_NOME: Record<number, string> = {
+  1: 'Segunda-feira',
+  2: 'Terça-feira',
+  3: 'Quarta-feira',
+  4: 'Quinta-feira',
+  5: 'Sexta-feira',
+  6: 'Sábado',
+}
+
+/**
+ * Migração da estrutura do Tempo do Natal (idempotente):
+ * - Remove as antigas semanas "1ª/2ª Semana do Natal" e seus dias (com limpeza
+ *   das referências em `Calendario`).
+ * - Garante os dias fixos da Oitava do Natal (12-26..12-31).
+ * - Garante as semanas/faixas "antes" e "depois" da Epifania (dias 2ª a sábado).
+ */
+async function migrarTempoNatal() {
+  console.log('🎄 Migrando estrutura do Tempo do Natal...')
+
+  // 1) Remove as semanas antigas "1ª/2ª Semana do Natal" e seus dias
+  const antigas = await prisma.semanasLiturgicas.findMany({
+    where: { tempo: 'natal', OR: [{ nome: '1ª Semana do Natal' }, { nome: '2ª Semana do Natal' }] },
+    include: { dias: true },
+  })
+  for (const semana of antigas) {
+    const diaIds = semana.dias.map((d) => d.id)
+    if (diaIds.length) {
+      await prisma.calendario.deleteMany({ where: { diaLiturgicoId: { in: diaIds } } })
+      await prisma.cantoDia.deleteMany({ where: { diaId: { in: diaIds } } })
+      await prisma.diasLiturgicos.deleteMany({ where: { id: { in: diaIds } } })
+    }
+    await prisma.semanasLiturgicas.delete({ where: { id: semana.id } })
+    console.log(`  🗑️ Removida semana antiga: ${semana.nome}`)
   }
 
-  console.log('✅ Seed concluído com sucesso!')
-  console.log('\n📊 Resumo:')
-  console.log(`  Semanas: ${await prisma.semanasLiturgicas.count()}`)
-  console.log(`  Dias litúrgicos: ${await prisma.diasLiturgicos.count()}`)
+  // 2) Oitava do Natal (25/12 = 1º Dia → 26/12 = 2º ... 31/12 = 7º)
+  for (let dia = 26; dia <= 31; dia++) {
+    const nome = `${dia - 24}º Dia na Oitava do Natal`
+    const existe = await prisma.diasLiturgicos.findFirst({ where: { nome } })
+    if (existe) {
+      await prisma.diasLiturgicos.update({
+        where: { id: existe.id },
+        data: { dataFixa: `12-${String(dia).padStart(2, '0')}`, tempo: 'natal', ordemDestaque: 20 },
+      })
+    } else {
+      await prisma.diasLiturgicos.create({
+        data: { nome, dataFixa: `12-${String(dia).padStart(2, '0')}`, tempo: 'natal', ordemDestaque: 20 },
+      })
+      console.log(`  ➕ Oitava: ${nome}`)
+    }
+  }
+
+  // 3) Faixas antes/depois da Epifania
+  const faixas: { numero: number; nome: string }[] = [
+    { numero: 1, nome: 'Tempo do Natal antes da Epifania' },
+    { numero: 2, nome: 'Tempo do Natal depois da Epifania' },
+  ]
+  for (const faixa of faixas) {
+    let semana = await prisma.semanasLiturgicas.findFirst({ where: { nome: faixa.nome } })
+    if (!semana) {
+      semana = await prisma.semanasLiturgicas.create({ data: { nome: faixa.nome, numero: faixa.numero, tempo: 'natal' } })
+      console.log(`  ➕ Semana: ${faixa.nome}`)
+    }
+    for (let dia = 1; dia <= 6; dia++) {
+      const nome = `${DIAS_SEMANA_NOME[dia]} do ${faixa.nome}`
+      const existe = await prisma.diasLiturgicos.findFirst({ where: { semanaId: semana.id, diaSemana: dia } })
+      if (existe) {
+        if (existe.nome !== nome) await prisma.diasLiturgicos.update({ where: { id: existe.id }, data: { nome } })
+      } else {
+        await prisma.diasLiturgicos.create({ data: { nome, semanaId: semana.id, diaSemana: dia } })
+        console.log(`  ➕ ${nome}`)
+      }
+    }
+  }
 }
 
 main()
