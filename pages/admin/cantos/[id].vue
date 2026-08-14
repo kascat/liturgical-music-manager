@@ -175,7 +175,7 @@
           <label class="form-label">Dias litúrgicos específicos</label>
           <p class="field-hint">Aparece apenas no(s) dia(s) selecionado(s).</p>
           <div class="multi-select-search">
-            <input v-model="buscaDia" type="text" class="form-input" placeholder="Buscar dia..." />
+            <input v-model="buscaDia" type="text" class="form-input" placeholder="Buscar dia..." @input="buscarDias" />
             <div class="multi-select-list">
               <!-- Selecionados sempre no topo -->
               <template v-if="diasSelecionados.length">
@@ -184,7 +184,7 @@
                   :key="`sel-${d.id}`"
                   class="multi-select-item checked"
                 >
-                  <input v-model="form.diasIds" type="checkbox" :value="d.id" />
+                  <input v-model="form.diasIds" type="checkbox" :value="d.id" @change="onAlternarDia(d, ($event.target as HTMLInputElement).checked)" />
                   <span>{{ d.nome }}</span>
                 </label>
                 <div class="multi-select-divider" />
@@ -195,10 +195,12 @@
                 class="multi-select-item"
                 :class="{ checked: form.diasIds.includes(d.id) }"
               >
-                <input v-model="form.diasIds" type="checkbox" :value="d.id" />
+                <input v-model="form.diasIds" type="checkbox" :value="d.id" @change="onAlternarDia(d, ($event.target as HTMLInputElement).checked)" />
                 <span>{{ d.nome }}</span>
               </label>
-              <div v-if="diasFiltrados.length === 0 && !diasSelecionados.length" class="empty-select">Nenhum dia encontrado.</div>
+              <div v-if="diasFiltrados.length === 0 && !diasSelecionados.length" class="empty-select">
+                Nenhum dia encontrado.
+              </div>
             </div>
           </div>
         </div>
@@ -253,14 +255,18 @@ const form = ref({
 })
 
 const { data: todasSemanas } = await useFetch<{ id: number; nome: string; tempo: string }[]>('/api/admin/semanas')
-const { data: todosDias } = await useFetch<{ id: number; nome: string }[]>('/api/admin/dias/select')
+
+// Dias litúrgicos: busca no backend ao digitar + selecionados sempre visíveis
+const diasBusca = ref<{ id: number; nome: string }[]>([])
+const diasSelecionadosObj = ref<{ id: number; nome: string }[]>([])
+let timerBuscaDia: ReturnType<typeof setTimeout> | null = null
 
 // Selecionados sempre visíveis
 const semanasSelcionadas = computed(() =>
   (todasSemanas.value || []).filter((s) => form.value.semanasIds.includes(s.id))
 )
 const diasSelecionados = computed(() =>
-  (todosDias.value || []).filter((d) => form.value.diasIds.includes(d.id))
+  diasSelecionadosObj.value.filter((d) => form.value.diasIds.includes(d.id))
 )
 
 const semanasFiltradas = computed(() => {
@@ -270,23 +276,62 @@ const semanasFiltradas = computed(() => {
     .filter((s) => !form.value.semanasIds.includes(s.id) && s.nome.toLowerCase().includes(q))
 })
 
-const diasFiltrados = computed(() => {
-  if (!todosDias.value) return []
-  const q = buscaDia.value.toLowerCase()
-  return todosDias.value
-    .filter((d) => !form.value.diasIds.includes(d.id) && d.nome.toLowerCase().includes(q))
-    .slice(0, 50)
-})
+const diasFiltrados = computed(() =>
+  diasBusca.value.filter((d) => !form.value.diasIds.includes(d.id))
+)
+
+function onAlternarDia(d: { id: number; nome: string }, checked: boolean) {
+  if (checked && !diasSelecionadosObj.value.some((x) => x.id === d.id)) {
+    diasSelecionadosObj.value.push(d)
+  }
+  if (!checked) {
+    diasSelecionadosObj.value = diasSelecionadosObj.value.filter((x) => x.id !== d.id)
+  }
+}
+
+function buscarDias() {
+  if (timerBuscaDia) clearTimeout(timerBuscaDia)
+  timerBuscaDia = setTimeout(async () => {
+    const q = buscaDia.value.trim()
+    try {
+      diasBusca.value = await $fetch<{ id: number; nome: string }[]>('/api/admin/dias/select', {
+        query: { busca: q, limit: 50 },
+      })
+    } catch {
+      diasBusca.value = []
+    }
+  }, 250)
+}
+
+async function carregarDiasSelecionados() {
+  if (!form.value.diasIds.length) {
+    diasSelecionadosObj.value = []
+    return
+  }
+  try {
+    diasSelecionadosObj.value = await $fetch<{ id: number; nome: string }[]>('/api/admin/dias/select', {
+      query: { ids: form.value.diasIds.join(','), limit: 200 },
+    })
+  } catch {
+    diasSelecionadosObj.value = []
+  }
+}
 
 // Artistas
 function adicionarArtista() { form.value.artistas.push('') }
 function removerArtista(i: number) { form.value.artistas.splice(i, 1) }
 
-// Carregar sugestões de artistas
+// Carregar sugestões de artistas + dias do select
 onMounted(async () => {
   try {
     sugestoesArtistas.value = await $fetch<string[]>('/api/cantos/artistas')
   } catch {}
+  buscarDias()
+  await carregarDiasSelecionados()
+})
+
+onBeforeUnmount(() => {
+  if (timerBuscaDia) clearTimeout(timerBuscaDia)
 })
 
 // Carregar canto existente
