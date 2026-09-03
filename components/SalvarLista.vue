@@ -18,7 +18,7 @@
         :disabled="!nome.trim() || salvando"
         @click="salvar"
       >
-        {{ salvando ? 'Salvando...' : '💾 Salvar lista' }}
+        <Icon name="mdi:content-save-outline" /> {{ salvando ? 'Salvando...' : 'Salvar lista' }}
       </button>
       <template v-else>
         <button
@@ -26,14 +26,14 @@
           :disabled="!nome.trim() || salvando"
           @click="atualizar"
         >
-          {{ salvando ? 'Salvando...' : '💾 Atualizar lista' }}
+          <Icon name="mdi:content-save-outline" /> {{ salvando ? 'Salvando...' : 'Atualizar lista' }}
         </button>
         <button class="btn btn-secondary btn-sm" :disabled="salvando" @click="salvarCopia">
-          📋 Salvar cópia
+          <Icon name="mdi:content-copy" /> Salvar cópia
         </button>
       </template>
     </div>
-    <div v-if="toast" class="salvar-toast">{{ toast }}</div>
+    <div v-if="toast.msg" class="salvar-toast">{{ toast.msg }}</div>
   </div>
 </template>
 
@@ -46,7 +46,7 @@ const nome = ref((route.query.nome as string) || '')
 const publica = ref(route.query.publica === 'true')
 const listaId = ref(route.query.listaId ? Number(route.query.listaId) : null)
 const salvando = ref(false)
-const toast = ref('')
+const { toast, mostrarToast } = useAppToast()
 
 function syncQuery() {
   const q: Record<string, any> = { ...route.query }
@@ -58,11 +58,6 @@ function syncQuery() {
 
 function onNomeInput() { syncQuery() }
 function onPublicaChange() { syncQuery() }
-
-function mostrarToast(msg: string) {
-  toast.value = msg
-  setTimeout(() => { toast.value = '' }, 2500)
-}
 
 async function salvar() {
   if (!nome.value.trim()) return

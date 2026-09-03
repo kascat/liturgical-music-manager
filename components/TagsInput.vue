@@ -3,7 +3,7 @@
     <div class="tags-list">
       <span v-for="(tag, i) in modelValue" :key="tag" class="tag-item">
         {{ tag }}
-        <button type="button" class="tag-remove" @click="remover(i)">✕</button>
+        <button type="button" class="tag-remove" @click="remover(i)"><Icon name="mdi:close" /></button>
       </span>
     </div>
     <div class="input-row">

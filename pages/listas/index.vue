@@ -44,8 +44,6 @@ function formatarData(iso: string) {
 
 <style scoped>
 .listas-page { max-width: 680px; margin: 0 auto; padding: 1.5rem 1rem; }
-.page-header { margin-bottom: 1.75rem; }
-.page-header h1 { font-family: var(--font-display); font-size: 1.75rem; margin: 0 0 0.4rem; }
 .page-desc { font-size: 0.875rem; color: var(--text-muted); margin: 0; }
 
 .listas-grid { display: flex; flex-direction: column; gap: 0.6rem; }
@@ -69,6 +67,4 @@ function formatarData(iso: string) {
 .lista-meta { display: flex; flex-direction: column; align-items: flex-end; gap: 0.15rem; flex-shrink: 0; }
 .lista-autor { font-size: 0.75rem; color: var(--text-muted); }
 .lista-data { font-size: 0.72rem; color: var(--text-muted); }
-
-.loading-state, .empty-state { text-align: center; padding: 3rem; color: var(--text-muted); font-size: 0.875rem; }
 </style>

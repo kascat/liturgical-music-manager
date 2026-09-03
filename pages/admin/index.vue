@@ -3,34 +3,34 @@
     <div class="page-header">
       <h1>Dashboard</h1>
       <NuxtLink to="/" target="_blank" class="btn btn-secondary btn-sm">
-        Ver site ↗
+        Ver site <Icon name="mdi:open-in-new" />
       </NuxtLink>
     </div>
 
     <div class="stats-grid">
       <div class="stat-card">
-        <div class="stat-icon">🎵</div>
+        <div class="stat-icon"><Icon name="mdi:music-note" /></div>
         <div class="stat-info">
           <div class="stat-value">{{ stats.totalCantos }}</div>
           <div class="stat-label">Cantos</div>
         </div>
       </div>
       <div class="stat-card">
-        <div class="stat-icon">📝</div>
+        <div class="stat-icon"><Icon name="mdi:file-edit-outline" /></div>
         <div class="stat-info">
           <div class="stat-value">{{ stats.rascunhos }}</div>
           <div class="stat-label">Pendentes</div>
         </div>
       </div>
       <div class="stat-card">
-        <div class="stat-icon">📅</div>
+        <div class="stat-icon"><Icon name="mdi:calendar-blank-outline" /></div>
         <div class="stat-info">
           <div class="stat-value">{{ stats.totalDias }}</div>
           <div class="stat-label">Dias litúrgicos</div>
         </div>
       </div>
       <div class="stat-card">
-        <div class="stat-icon">⭐</div>
+        <div class="stat-icon"><Icon name="mdi:star-outline" /></div>
         <div class="stat-info">
           <div class="stat-value">{{ stats.destaques }}</div>
           <div class="stat-label">Festas e solenidades configuradas</div>
@@ -42,15 +42,15 @@
       <h2>Ações rápidas</h2>
       <div class="actions-grid">
         <NuxtLink to="/admin/cantos/novo" class="action-card">
-          <span class="action-icon">➕</span>
+          <Icon name="mdi:plus" class="action-icon" />
           <span>Novo canto</span>
         </NuxtLink>
         <NuxtLink to="/admin/cantos?rascunho=true" class="action-card">
-          <span class="action-icon">📝</span>
+          <Icon name="mdi:file-edit-outline" class="action-icon" />
           <span>Ver pendentes</span>
         </NuxtLink>
         <NuxtLink to="/admin/dias" class="action-card">
-          <span class="action-icon">📅</span>
+          <Icon name="mdi:calendar-text-outline" class="action-icon" />
           <span>Dias litúrgicos</span>
         </NuxtLink>
       </div>
@@ -75,18 +75,6 @@ useHead({ title: 'Dashboard' })
 
 <style scoped>
 .dashboard { max-width: 900px; }
-
-.page-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 2rem;
-}
-.page-header h1 {
-  font-family: var(--font-display);
-  font-size: 1.75rem;
-  margin: 0;
-}
 
 .stats-grid {
   display: grid;

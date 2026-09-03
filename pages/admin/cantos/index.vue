@@ -2,7 +2,7 @@
   <div class="cantos-list-page">
     <div class="page-header">
       <h1>Cantos</h1>
-      <NuxtLink to="/admin/cantos/novo" class="btn btn-primary">+ Novo canto</NuxtLink>
+      <NuxtLink to="/admin/cantos/novo" class="btn btn-primary"><Icon name="mdi:plus" /> Novo canto</NuxtLink>
     </div>
 
     <div class="filtros card">
@@ -19,26 +19,14 @@
         <!-- Dia litúrgico (remoto) -->
         <div class="filtro campo-dia">
           <label class="filtro-label">Dia litúrgico</label>
-          <input
-            v-model="buscaDia"
-            type="search"
-            class="form-input"
+          <RemoteSelect
+            v-model="filtroDiaId"
+            fetch-url="/api/admin/dias/select"
             placeholder="Digite para buscar..."
-            @input="buscarDias"
+            :selecionado-nome="diaSelecionadoNome"
+            @selecionar="selecionarDia"
+            @limpar="limparDia"
           />
-          <div v-if="resultadosDias.length > 0" class="select-remote-list">
-            <button
-              v-for="d in resultadosDias"
-              :key="d.id"
-              class="select-remote-item"
-              :class="{ active: d.id === filtroDiaId }"
-              @click="selecionarDia(d)"
-            >{{ d.nome }}</button>
-          </div>
-          <div v-if="filtroDiaId && diaSelecionadoNome" class="select-remote-selected">
-            Selecionado: <strong>{{ diaSelecionadoNome }}</strong>
-            <button class="link-clear" @click="limparDia">limpar</button>
-          </div>
         </div>
 
         <!-- Tempo litúrgico -->
@@ -64,11 +52,11 @@
         <div class="filtros-toggles">
           <label class="checkbox-label">
             <input v-model="soRascunhos" type="checkbox" @change="pagina = 1; carregar()" />
-            <span>Somente pendentes</span>
+            <span>Pendentes</span>
           </label>
           <label class="checkbox-label">
             <input v-model="soSugestoes" type="checkbox" @change="pagina = 1; carregar()" />
-            <span>Somente sugestões</span>
+            <span>Sugestões</span>
           </label>
         </div>
         <div class="filtros-acoes">
@@ -85,7 +73,7 @@
       <NuxtLink to="/admin/cantos/novo" class="btn btn-primary">Criar primeiro canto</NuxtLink>
     </div>
 
-    <div v-else class="cantos-tabela card">
+    <div v-else class="cantos-tabela card data-table">
       <table>
         <thead>
           <tr>
@@ -99,15 +87,15 @@
           <tr v-for="canto in cantos" :key="canto.id" :class="{ rascunho: canto.rascunho }">
             <td class="td-nome">
               <NuxtLink :to="`/admin/cantos/${canto.id}`">{{ canto.nome }}</NuxtLink>
-              <div v-if="parseArray(canto.artistas).length" class="td-info">
-                {{ parseArray(canto.artistas).join(', ') }}
-                <span v-if="parseArray(canto.artistas).length && canto.fonteBiblica?.length"> | </span>
+              <div v-if="parseJsonArray(canto.artistas).length" class="td-info">
+                {{ parseJsonArray(canto.artistas).join(', ') }}
+                <span v-if="parseJsonArray(canto.artistas).length && canto.fonteBiblica?.length"> | </span>
                 {{ canto.fonteBiblica }}
               </div>
             </td>
             <td class="td-meta">
-              <span v-for="m in parseArray(canto.momentos)" :key="m" class="tag tag-momento">{{ m }}</span>
-              <span v-if="!parseArray(canto.momentos).length">—</span>
+              <span v-for="m in parseJsonArray(canto.momentos)" :key="m" class="tag tag-momento">{{ m }}</span>
+              <span v-if="!parseJsonArray(canto.momentos).length">—</span>
             </td>
             <td>
               <span v-if="canto.sugestao" class="badge-sugestao">Sugestão</span>
@@ -116,9 +104,9 @@
             </td>
             <td>
               <div class="td-acoes">
-                <NuxtLink :to="`/cantos/${canto.id}`" class="btn-icon" title="Visualizar">👁️</NuxtLink>
-                <NuxtLink :to="`/admin/cantos/${canto.id}`" class="btn-icon" title="Editar">✏️</NuxtLink>
-                <button class="btn-icon btn-icon-danger" title="Excluir" @click="confirmarExcluir(canto)">🗑️</button>
+                <NuxtLink :to="`/canto/${canto.id}`" class="btn-icon" title="Visualizar"><Icon name="mdi:eye-outline" /></NuxtLink>
+                <NuxtLink :to="`/admin/cantos/${canto.id}`" class="btn-icon" title="Editar"><Icon name="mdi:pencil-outline" /></NuxtLink>
+                <button class="btn-icon btn-icon-danger" title="Excluir" @click="confirmarExcluir(canto)"><Icon name="mdi:delete-outline" /></button>
               </div>
             </td>
           </tr>
@@ -126,11 +114,7 @@
       </table>
 
       <!-- Paginação -->
-      <div v-if="totalPaginas > 1" class="paginacao">
-        <button class="pag-btn" :disabled="pagina === 1" @click="irPara(pagina - 1)">‹</button>
-        <span class="pag-info">{{ pagina }} / {{ totalPaginas }}</span>
-        <button class="pag-btn" :disabled="pagina === totalPaginas" @click="irPara(pagina + 1)">›</button>
-      </div>
+      <Pagination :pagina="pagina" :total-paginas="totalPaginas" @update:pagina="irPara" />
     </div>
 
     <!-- Modal confirmar exclusão -->
@@ -149,6 +133,7 @@
 <script setup lang="ts">
 import ConfirmDialog from '~/components/ConfirmDialog.vue'
 import { TEMPOS as tempos, MOMENTOS as momentos } from '~/constants/liturgia'
+import { parseJsonArray } from '~/utils/json'
 definePageMeta({ layout: 'admin' })
 
 const route = useRoute()
@@ -167,12 +152,8 @@ const cantoParaExcluir = ref<{ id: number; nome: string } | null>(null)
 const filtroDiaId = ref<number | null>(null)
 const filtroTempo = ref<string>('')
 const filtroMomento = ref<string>('')
-const buscaDia = ref('')
-const resultadosDias = ref<{ id: number; nome: string }[]>([])
-const diaSelecionadoNome = computed(() => {
-  if (!filtroDiaId.value) return ''
-  return resultadosDias.value.find((d) => d.id === filtroDiaId.value)?.nome || ''
-})
+const diaSelNome = ref('')
+const diaSelecionadoNome = computed(() => diaSelNome.value)
 
 // tempos e momentos importados de constants/liturgia
 
@@ -205,10 +186,6 @@ function onBusca() {
 
 function irPara(p: number) { pagina.value = p; carregar() }
 
-function parseArray(json: string): string[] {
-  try { return JSON.parse(json) } catch { return [] }
-}
-
 function confirmarExcluir(canto: { id: number; nome: string }) { cantoParaExcluir.value = canto }
 
 async function excluir() {
@@ -219,16 +196,14 @@ async function excluir() {
 }
 
 // Buscar dias remotos (para filtro)
-async function buscarDias() {
-  if (!buscaDia.value.trim()) { resultadosDias.value = []; return }
-  resultadosDias.value = await $fetch('/api/admin/dias/select', { query: { busca: buscaDia.value, limit: 50 } })
-}
 function selecionarDia(d: { id: number; nome: string }) {
+  diaSelNome.value = d.nome
   filtroDiaId.value = d.id
   pagina.value = 1
   carregar()
 }
 function limparDia() {
+  diaSelNome.value = ''
   filtroDiaId.value = null
   pagina.value = 1
   carregar()
@@ -241,8 +216,7 @@ function limparFiltros() {
   filtroDiaId.value = null
   filtroTempo.value = ''
   filtroMomento.value = ''
-  buscaDia.value = ''
-  resultadosDias.value = []
+  diaSelNome.value = ''
   pagina.value = 1
   carregar()
 }
@@ -253,52 +227,15 @@ useHead({ title: 'Cantos' })
 
 <style scoped>
 .cantos-list-page { max-width: 1000px; }
-.page-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.5rem; }
-.page-header h1 { font-family: var(--font-display); font-size: 1.75rem; margin: 0; }
 .filtros { margin-bottom: 1.25rem; display: flex; flex-direction: column; gap: 0.75rem; }
 .filtros-grid { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 0.5rem; }
 .filtro-label { display: block; font-size: 0.75rem; color: var(--text-muted); margin-bottom: 0.2rem; }
 .filtros-row { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; }
 .filtros-toggles { display: flex; align-items: center; gap: 0.75rem; }
 .filtros-acoes { display: flex; align-items: center; gap: 0.75rem; }
-.checkbox-label { display: flex; align-items: center; gap: 0.5rem; font-size: 0.875rem; color: var(--text-secondary); cursor: pointer; }
 .total-label { font-size: 0.8rem; color: var(--text-muted); }
 
-/* Select remoto (dia) */
-.select-remote-list { border: 1px solid var(--border-color); border-radius: var(--radius-sm); max-height: 200px; overflow-y: auto; margin-top: 0.25rem; }
-.select-remote-item { display: block; width: 100%; text-align: left; padding: 0.4rem 0.6rem; background: none; border: none; border-bottom: 1px solid var(--border-color); cursor: pointer; font-size: 0.85rem; }
-.select-remote-item:last-child { border-bottom: none; }
-.select-remote-item:hover, .select-remote-item.active { background: var(--bg-hover); }
-.select-remote-selected { margin-top: 0.25rem; font-size: 0.8rem; color: var(--text-secondary); display: flex; align-items: center; gap: 0.5rem; }
-.link-clear { background: none; border: none; color: var(--color-primary); cursor: pointer; font-size: 0.8rem; padding: 0; }
-
-.cantos-tabela { padding: 0; overflow-x: auto; }
-table { width: 100%; border-collapse: collapse; min-width: 500px; }
-th { text-align: left; padding: 0.5rem 0.75rem; font-size: 0.68rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted); border-bottom: 1px solid var(--border-color); background: var(--bg-secondary); white-space: nowrap; }
-td { padding: 0.5rem 0.75rem; border-bottom: 1px solid var(--border-color); font-size: 0.85rem; vertical-align: middle; }
-tr:last-child td { border-bottom: none; }
+.cantos-tabela { min-width: 500px; }
 tr.rascunho { background: #fffbf0; }
-tr:hover td { background: var(--bg-hover); }
-.td-nome a { font-weight: 500; color: var(--text-primary); }
-.td-nome a:hover { color: var(--color-primary); }
-.td-info { font-size: 0.72rem; color: var(--text-muted); margin-top: 0.15rem; }
-.td-meta { color: var(--text-secondary); font-size: 0.8rem; }
-.td-acoes { display: flex; gap: 0.25rem; align-items: center; white-space: nowrap; }
-.btn-icon { background: none; border: 1px solid var(--border-color); border-radius: var(--radius-sm); width: 1.875rem; height: 1.875rem; display: flex; align-items: center; justify-content: center; cursor: pointer; font-size: 0.875rem; transition: all 0.15s; text-decoration: none; }
-.btn-icon:hover { background: var(--bg-hover); }
-.btn-icon-danger:hover { background: #fdf0f0; border-color: var(--color-danger); }
-.tag { padding: 0.1rem 0.4rem; border-radius: 4px; font-size: 0.65rem; font-weight: 600; }
-.tag-momento { background: var(--color-primary-soft); color: var(--color-primary); margin-right: 0.2rem; }
-.badge-pendente { padding: 0.2rem 0.5rem; background: #fff4e0; color: #b45309; border-radius: 4px; font-size: 0.7rem; font-weight: 600; }
-.badge-ok { padding: 0.2rem 0.5rem; background: #f0faf4; color: #166534; border-radius: 4px; font-size: 0.7rem; font-weight: 600; }
-.badge-sugestao { padding: 0.2rem 0.5rem; background: #eff6ff; color: #1d4ed8; border-radius: 4px; font-size: 0.7rem; font-weight: 600; }
-
-/* Paginação */
-.paginacao { display: flex; align-items: center; justify-content: center; gap: 1rem; padding: 1rem; border-top: 1px solid var(--border-color); }
-.pag-btn { background: none; border: 1px solid var(--border-color); border-radius: var(--radius-sm); width: 2rem; height: 2rem; cursor: pointer; font-size: 1rem; display: flex; align-items: center; justify-content: center; }
-.pag-btn:disabled { opacity: 0.3; cursor: not-allowed; }
-.pag-btn:not(:disabled):hover { background: var(--bg-hover); }
-.pag-info { font-size: 0.875rem; color: var(--text-secondary); }
-
-.loading-state, .empty-state { text-align: center; padding: 3rem; color: var(--text-muted); }
+.td-meta .tag { margin-right: 0.2rem; }
 </style>

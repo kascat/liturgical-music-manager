@@ -1,12 +1,12 @@
 <template>
   <div class="canto-page">
     <header class="canto-header">
-      <button class="back-btn" @click="$router.back()">‹ Voltar</button>
+      <button class="back-btn" @click="$router.back()"><Icon name="mdi:chevron-left" /> Voltar</button>
       <div class="top-btns">
         <NuxtLink v-if="estaLogado" :to="`/admin/cantos/${id}`" class="btn btn-secondary btn-sm">
-          ✏️ Editar
+          <Icon name="mdi:pencil-outline" /> Editar
         </NuxtLink>
-        <NuxtLink v-if="canto" :to="`/imprimir?cantos=${canto.id}`" class="btn btn-secondary btn-sm">🖨️ Imprimir</NuxtLink>
+        <NuxtLink v-if="canto" :to="`/imprimir?cantos=${canto.id}`" class="btn btn-secondary btn-sm"><Icon name="mdi:printer-outline" /> Imprimir</NuxtLink>
       </div>
     </header>
 
@@ -19,11 +19,11 @@
         <div class="canto-tags">
           <span v-for="a in artistas" :key="a" class="tag tag-artista">{{ a }}</span>
           <span v-for="m in momentos" :key="m" class="tag tag-momento">{{ m }}</span>
-          <span v-if="canto.ritmo" class="tag tag-ritmo">🎼 {{ canto.ritmo }}</span>
+          <span v-if="canto.ritmo" class="tag tag-ritmo"><Icon name="mdi:music-clef-treble" /> {{ canto.ritmo }}</span>
           <span v-for="ano in anos" :key="ano" class="tag tag-ano">Ano {{ ano }}</span>
           <span v-for="t in tempos" :key="t" :class="`tempo-badge tempo-${t}`">{{ tempoLabel(t) }}</span>
         </div>
-        <div v-if="canto.fonteBiblica" class="fonte-biblica">📖 {{ canto.fonteBiblica }}</div>
+        <div v-if="canto.fonteBiblica" class="fonte-biblica"><Icon name="mdi:book-open-variant" /> {{ canto.fonteBiblica }}</div>
       </div>
 
       <!-- Player -->
@@ -54,30 +54,7 @@
         <!-- Barra de transposição só na aba Cifra -->
         <div v-if="abaAtiva === 'cifra'" class="transpose-bar">
           <span class="transpose-label">Transpor</span>
-          <div class="transpose-controls">
-            <button class="tp-btn" @click="dec" title="Descer 1 semitom">−</button>
-            <span class="tp-value" :class="{ neutro: transpose === 0 }">{{ transpose > 0 ? `+${transpose}` : transpose }}</span>
-            <button class="tp-btn" @click="inc" title="Subir 1 semitom">+</button>
-            <button class="tp-reset" v-if="transpose !== 0" @click="resetT" title="Voltar ao tom original">↺</button>
-            <div class="acc-toggle" role="group" aria-label="Preferência de acidente">
-              <button
-                class="acc-btn"
-                :class="{ active: !preferFlats && transpose !== 0 }"
-                :disabled="transpose === 0"
-                aria-disabled="transpose === 0"
-                @click="preferFlats = false"
-                title="Exibir sustenidos (#)"
-              >#</button>
-              <button
-                class="acc-btn"
-                :class="{ active: preferFlats && transpose !== 0 }"
-                :disabled="transpose === 0"
-                aria-disabled="transpose === 0"
-                @click="preferFlats = true"
-                title="Exibir bemóis (b)"
-              >b</button>
-            </div>
-          </div>
+          <TransposeControls v-model="transpose" v-model:prefer-flats="preferFlats" />
         </div>
 
         <!-- Conteúdo -->
@@ -102,7 +79,7 @@
               target="_blank"
               rel="noopener"
             >
-              <span class="link-icon">{{ tipoIcon(link.tipo) }}</span>
+              <span class="link-icon"><Icon :name="linkTipoIcon(link.tipo)" /></span>
               <div class="link-info">
                 <span class="link-tipo">{{ link.tipo }}</span>
                 <span v-if="link.descricao" class="link-desc">{{ link.descricao }}</span>
@@ -119,8 +96,8 @@
                 class="btn btn-download btn-sm"
                 title="Baixar áudio"
               >
-                <span v-if="downloading[link.id] ?? false">⏳ Baixando...</span>
-                <span v-else>⬇️ Baixar audio</span>
+                <span v-if="downloading[link.id] ?? false"><Icon name="mdi:progress-clock" /> Baixando...</span>
+                <span v-else><Icon name="mdi:download" /> Baixar audio</span>
               </button>
               <a
                 class="btn btn-secondary btn-icon-only btn-sm"
@@ -128,7 +105,7 @@
                 target="_blank"
                 rel="noopener"
                 title="Abrir link"
-              >↗</a>
+              ><Icon name="mdi:open-in-new" /></a>
             </div>
           </div>
         </div>
@@ -149,7 +126,9 @@
 
 <script setup lang="ts">
 import { tempoLabel } from '~/constants/liturgia'
+import { linkTipoIcon } from '~/constants/links'
 import { renderCifraTransposta, renderLetra } from '~/composables/useCifra'
+import { parseJsonArray } from '~/utils/json'
 import MediaEmbed from "~/components/MediaEmbed.vue";
 import Toast from '~/components/Toast.vue'
 
@@ -158,16 +137,16 @@ const id = route.params.id as string
 
 const { isLoggedIn: estaLogado } = useAuth()
 
-const toast = ref({ msg: '', tipo: '' })
+const { toast, mostrarToast } = useAppToast()
 
 const downloading = ref({})
 
 const { data: canto, pending } = await useFetch<any>(`/api/cantos/${id}`)
 
-const artistas = computed(() => { try { return JSON.parse(canto.value?.artistas || '[]') } catch { return [] } })
-const momentos = computed(() => { try { return JSON.parse(canto.value?.momentos || '[]') } catch { return [] } })
-const anos = computed(() => { try { return JSON.parse(canto.value?.anos || '[]') } catch { return [] } })
-const tempos = computed(() => { try { return JSON.parse(canto.value?.tempos || '[]') } catch { return [] } })
+const artistas = computed(() => parseJsonArray<string>(canto.value?.artistas))
+const momentos = computed(() => parseJsonArray<string>(canto.value?.momentos))
+const anos = computed(() => parseJsonArray<string>(canto.value?.anos))
+const tempos = computed(() => parseJsonArray<string>(canto.value?.tempos))
 
 // Transposição em semitons (-6 .. +6)
 const transpose = ref(0)
@@ -175,9 +154,6 @@ const transpose = ref(0)
 const preferFlats = ref(false)
 // Abas da exibição (letra/cifra)
 const abaAtiva = ref<'letra' | 'cifra'>('letra')
-function inc() { if (transpose.value < 6) transpose.value += 1 }
-function dec() { if (transpose.value > -6) transpose.value -= 1 }
-function resetT() { transpose.value = 0 }
 
 const cifraRenderizada = computed(() => {
   if (!canto.value?.cifra) return ''
@@ -194,18 +170,6 @@ const outrosLinks = computed(() => {
   if (!canto.value?.links) return []
   return canto.value.links
 })
-
-// tempoLabel importado de constants/liturgia
-
-function tipoIcon(tipo: string) {
-  const icons: Record<string, string> = { Cifra: '🎸', Partitura: '📄', Audio: '🔊', Video: '▶️' }
-  return icons[tipo] || '🔗'
-}
-
-function mostrarToast(msg: string, tipo: 'ok' | 'erro' | 'info' = 'ok') {
-  toast.value = { msg, tipo }
-  setTimeout(() => { toast.value = { msg: '', tipo: '' } }, 3000)
-}
 
 function isYouTube(url: string) {
   return url.includes('youtube.com') || url.includes('youtu.be')
@@ -270,11 +234,8 @@ useHead({ title: canto.value ? canto.value.nome : 'Detalhes do Canto' })
 .canto-meta-header { background: var(--bg-primary); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.5rem; margin-bottom: 1rem; }
 .canto-titulo { font-family: var(--font-display); font-size: 1.75rem; margin: 0 0 0.875rem; }
 .canto-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.75rem; }
-.tag { padding: 0.2rem 0.6rem; border-radius: 999px; font-size: 0.72rem; font-weight: 600; }
-.tag-artista { background: var(--bg-hover); color: var(--text-secondary); }
-.tag-momento { background: var(--color-primary-soft); color: var(--color-primary); }
+.canto-tags .tag { padding: 0.2rem 0.6rem; font-size: 0.72rem; }
 .tag-ritmo { background: #83bef8; color: var(--text-primary); }
-.tag-ano { background: #e8f0fe; color: #1a56db; }
 .fonte-biblica { font-size: 0.85rem; color: var(--text-muted); }
 
 .top-btns { display: flex; flex-wrap: wrap; gap: 0.4rem; }
@@ -290,20 +251,7 @@ useHead({ title: canto.value ? canto.value.nome : 'Detalhes do Canto' })
 .tab-btn { background: none; border: none; padding: 0.5rem 0.75rem; cursor: pointer; color: var(--text-secondary); position: relative; }
 .tab-btn.active { color: var(--text-primary); font-weight: 600; }
 .tab-btn.active::after { content: ''; position: absolute; left: 0.5rem; right: 0.5rem; bottom: -1px; height: 2px; background: var(--color-primary); border-radius: 2px; }
-.transpose-bar { display: flex; align-items: center; justify-content: flex-end; gap: 0.5rem; margin-bottom: 0.35rem; }
 .transpose-label { font-size: 0.78rem; color: var(--text-muted); }
-.transpose-controls { display: inline-flex; align-items: center; gap: 0.35rem; }
-.tp-btn { width: 1.75rem; height: 1.75rem; border-radius: 6px; border: 1px solid var(--border-color); background: var(--bg-primary); cursor: pointer; line-height: 1; font-size: 1rem; color: var(--text-secondary); }
-.tp-btn:hover { background: var(--bg-hover); }
-.tp-value { min-width: 2ch; text-align: center; font-weight: 600; font-size: 0.9rem; color: var(--text-secondary); }
-.tp-value.neutro { color: var(--text-muted); font-weight: 500; }
-.tp-reset { border: none; background: none; color: var(--text-muted); cursor: pointer; font-size: 0.95rem; }
-.tp-reset:hover { color: var(--text-secondary); }
-.acc-toggle { display: inline-flex; gap: 0.25rem; margin-left: 0.25rem; }
-.acc-btn { width: 1.75rem; height: 1.75rem; border-radius: 6px; border: 1px solid var(--border-color); background: var(--bg-primary); cursor: pointer; line-height: 1; font-size: 0.9rem; color: var(--text-secondary); }
-.acc-btn:hover { background: var(--bg-hover); }
-.acc-btn.active { border-color: var(--color-primary); color: var(--color-primary); background: var(--color-primary-soft); font-weight: 700; }
-.acc-btn:disabled { opacity: 0.5; cursor: not-allowed; }
 .sem-cifra { text-align: center; padding: 2rem; color: var(--text-muted); font-style: italic; }
 .letra-only { color: var(--text-secondary); }
 

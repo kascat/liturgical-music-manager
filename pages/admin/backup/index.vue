@@ -6,7 +6,7 @@
 
     <!-- Exportar -->
     <div class="card backup-card">
-      <div class="backup-icon">⬇️</div>
+      <div class="backup-icon"><Icon name="mdi:download" /></div>
       <div class="backup-info">
         <h2>Exportar banco</h2>
         <p>Baixa o arquivo <code>.db</code> completo com todos os dados do sistema.</p>
@@ -18,14 +18,14 @@
 
     <!-- Importar -->
     <div class="card backup-card">
-      <div class="backup-icon">⬆️</div>
+      <div class="backup-icon"><Icon name="mdi:upload" /></div>
       <div class="backup-info">
         <h2>Importar banco</h2>
         <p>
           Substitui <strong>todo o banco atual</strong> pelo arquivo enviado.
           Um backup automático do banco atual é salvo antes da substituição.
         </p>
-        <p class="aviso">⚠️ Esta operação não pode ser desfeita facilmente. Certifique-se de ter um backup antes.</p>
+        <p class="aviso"><Icon name="mdi:alert" /> Esta operação não pode ser desfeita facilmente. Certifique-se de ter um backup antes.</p>
       </div>
       <div class="import-actions">
         <input
@@ -51,7 +51,7 @@
     <!-- Modal confirmação -->
     <ConfirmDialog
       v-if="confirmarImport"
-      :title="'⚠️ Confirmar importação?'"
+      :title="'Confirmar importação?'"
       :message="`O banco atual será substituído pelo arquivo <strong>${arquivoSelecionado?.name || ''}</strong>. Todos os dados existentes serão perdidos.`"
       :confirm-text="'Sim, substituir'"
       :cancel-text="'Cancelar'"
@@ -74,12 +74,7 @@ const importando = ref(false)
 const confirmarImport = ref(false)
 const arquivoSelecionado = ref<File | null>(null)
 const inputFile = ref<HTMLInputElement | null>(null)
-const toast = ref({ msg: '', tipo: '' })
-
-function mostrarToast(msg: string, tipo: 'ok' | 'erro' | 'info' = 'ok') {
-  toast.value = { msg, tipo }
-  setTimeout(() => { toast.value = { msg: '', tipo: '' } }, 3000)
-}
+const { toast, mostrarToast } = useAppToast()
 
 async function baixar() {
   baixando.value = true
@@ -133,8 +128,6 @@ useHead({ title: 'Backup' })
 
 <style scoped>
 .backup-page { max-width: 700px; }
-.page-header { margin-bottom: 1.75rem; }
-.page-header h1 { font-family: var(--font-display); font-size: 1.75rem; margin: 0; }
 
 .backup-card {
   display: flex;
@@ -151,7 +144,7 @@ useHead({ title: 'Backup' })
 .backup-info p { font-size: 0.875rem; color: var(--text-secondary); margin: 0 0 0.4rem; }
 .backup-info code { background: var(--bg-hover); padding: 0.1rem 0.35rem; border-radius: 4px; font-size: 0.82rem; }
 
-.aviso { color: #b45309 !important; background: #fff4e0; padding: 0.5rem 0.75rem; border-radius: var(--radius-sm); font-size: 0.8rem !important; }
+.aviso { color: var(--color-warning-dark) !important; background: var(--color-warning-soft); padding: 0.5rem 0.75rem; border-radius: var(--radius-sm); font-size: 0.8rem !important; }
 
 .import-actions { display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center; }
 </style>

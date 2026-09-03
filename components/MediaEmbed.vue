@@ -63,7 +63,7 @@
     <!-- Não suportado -->
     <div v-else class="embed-unsupported">
       <a :href="url" target="_blank" rel="noopener" class="embed-link">
-        ▶️ Abrir link externo ↗
+        <Icon name="mdi:open-in-new" /> Abrir link externo
       </a>
     </div>
   </div>

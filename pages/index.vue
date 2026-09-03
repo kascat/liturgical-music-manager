@@ -3,9 +3,9 @@
     <!-- Calendário -->
     <section class="calendario-section">
       <div class="calendario-nav">
-        <button class="nav-btn" @click="mesAnterior">‹</button>
+        <button class="nav-btn" aria-label="Mês anterior" @click="mesAnterior"><Icon name="mdi:chevron-left" /></button>
         <h2 class="mes-titulo">{{ tituloMes }}</h2>
-        <button class="nav-btn" @click="proximoMes">›</button>
+        <button class="nav-btn" aria-label="Próximo mês" @click="proximoMes"><Icon name="mdi:chevron-right" /></button>
       </div>
 
       <div class="calendario-grid">
@@ -39,7 +39,7 @@
 
     <!-- Destaques próximos 30 dias -->
     <section class="destaques-section">
-      <h2 class="destaques-titulo">📌 Próximos dias</h2>
+      <h2 class="destaques-titulo"><Icon name="mdi:pin" /> Próximos dias</h2>
       <div v-if="loadingDestaques" class="loading-state">Carregando...</div>
       <div v-else-if="!destaques?.length" class="destaques-empty">Nenhum destaque nos próximos 30 dias.</div>
       <div v-else class="destaques-lista">
@@ -70,13 +70,7 @@
 
 <script setup lang="ts">
 import { TEMPOS as tempos } from '~/constants/liturgia'
-// Fix timezone UTC-3
-function hojeLocal(): string {
-  const now = new Date()
-  const offset = -3 * 60
-  const local = new Date(now.getTime() + (offset - now.getTimezoneOffset()) * 60000)
-  return local.toISOString().split('T')[0]
-}
+import { hojeLocal } from '~/utils/date'
 
 const dataHoje = hojeLocal()
 const hoje = new Date(dataHoje + 'T00:00:00')
@@ -182,7 +176,7 @@ onMounted(carregarMes)
 
 /* Destaques */
 .destaques-section { max-width: 680px; margin: 2rem auto 0; padding: 0 1rem; }
-.destaques-titulo { font-family: var(--font-display); font-size: 1.1rem; margin: 0 0 1rem; color: var(--text-secondary); }
+.destaques-titulo { font-family: var(--font-display); font-size: 1.1rem; margin: 0 0 1rem; color: var(--text-secondary); display: flex; align-items: center; gap: 0.4rem; }
 .loading-state, .destaques-empty { color: var(--text-muted); font-size: 0.875rem; padding: 0.5rem 0; }
 
 .destaques-lista { display: flex; flex-direction: column; gap: 0.6rem; }

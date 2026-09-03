@@ -1,7 +1,7 @@
 <template>
   <div class="canto-form-page">
     <div class="page-header">
-      <NuxtLink to="/admin/cantos" class="back-btn">‹ Cantos</NuxtLink>
+      <NuxtLink to="/admin/cantos" class="back-btn"><Icon name="mdi:chevron-left" /> Cantos</NuxtLink>
       <h1>{{ isNovo ? 'Novo canto' : 'Editar canto' }}</h1>
       <div class="header-actions">
         <label class="rascunho-toggle">
@@ -13,7 +13,7 @@
           <span>Sugestão</span>
         </label>
         <NuxtLink v-if="!isNovo" :to="`/canto/${id}`" class="btn btn-secondary btn-sm">
-          👁️ Ver canto
+          <Icon name="mdi:eye-outline" /> Ver canto
         </NuxtLink>
         <button class="btn btn-primary" :disabled="salvando" @click="salvar">
           {{ salvando ? 'Salvando...' : 'Salvar' }}
@@ -45,14 +45,14 @@
                 placeholder="Nome do artista..."
                 list="artistas-sugestoes"
               />
-              <button v-if="i > 0" type="button" class="artista-remove" @click="removerArtista(i)">✕</button>
+              <button v-if="i > 0" type="button" class="artista-remove" @click="removerArtista(i)"><Icon name="mdi:close" /></button>
             </div>
             <datalist id="artistas-sugestoes">
               <option v-for="s in sugestoesArtistas" :key="s" :value="s" />
             </datalist>
           </div>
           <button type="button" class="btn btn-secondary btn-sm" style="margin-top: 0.5rem" @click="adicionarArtista">
-            + Artista
+            <Icon name="mdi:plus" /> Artista
           </button>
         </div>
 
@@ -209,7 +209,7 @@
 
     <!-- Botões rodapé -->
     <div class="form-footer">
-      <NuxtLink to="/admin/cantos" class="btn btn-secondary">‹ Cantos</NuxtLink>
+      <NuxtLink to="/admin/cantos" class="btn btn-secondary"><Icon name="mdi:chevron-left" /> Cantos</NuxtLink>
       <button class="btn btn-primary" :disabled="salvando" @click="salvar">
         {{ salvando ? 'Salvando...' : 'Salvar' }}
       </button>
@@ -223,6 +223,7 @@
 <script setup lang="ts">
 import Toast from '~/components/Toast.vue'
 import { TEMPOS as tempos, MOMENTOS as momentos } from '~/constants/liturgia'
+import { parseJsonArray } from '~/utils/json'
 definePageMeta({ layout: 'admin' })
 
 const route = useRoute()
@@ -231,7 +232,7 @@ const isNovo = id === 'novo'
 
 const salvando = ref(false)
 const erro = ref('')
-const toast = ref({ msg: '', tipo: '' })
+const { toast, mostrarToast } = useAppToast()
 const buscaSemana = ref('')
 const buscaDia = ref('')
 const sugestoesArtistas = ref<string[]>([])
@@ -337,7 +338,7 @@ onBeforeUnmount(() => {
 // Carregar canto existente
 if (!isNovo) {
   const canto = await $fetch<any>(`/api/cantos/${id}`)
-  const artistasArr = (() => { try { return JSON.parse(canto.artistas) } catch { return [] } })()
+  const artistasArr = parseJsonArray<string>(canto.artistas)
 
   form.value = {
     nome: canto.nome,
@@ -348,10 +349,10 @@ if (!isNovo) {
     rascunho: canto.rascunho,
     ritmo: canto.ritmo || '',
     observacoes: canto.observacoes || '',
-    anos: JSON.parse(canto.anos) || [],
-    tempos: JSON.parse(canto.tempos) || [],
-    momentos: JSON.parse(canto.momentos) || [],
-    genericoTempos: JSON.parse(canto.genericoTempos) || [],
+    anos: parseJsonArray<string>(canto.anos),
+    tempos: parseJsonArray<string>(canto.tempos),
+    momentos: parseJsonArray<string>(canto.momentos),
+    genericoTempos: parseJsonArray<string>(canto.genericoTempos),
     links: canto.links.map((l: any) => ({
       url: l.url,
       tipo: l.tipo,
@@ -361,11 +362,6 @@ if (!isNovo) {
     diasIds: canto.dias.map((d: any) => d.diaId),
     semanasIds: canto.semanas.map((s: any) => s.semanaId),
   }
-}
-
-function mostrarToast(msg: string, tipo: 'ok' | 'erro' | 'info' = 'ok') {
-  toast.value = { msg, tipo }
-  setTimeout(() => { toast.value = { msg: '', tipo: '' } }, 3000)
 }
 
 async function salvar() {
@@ -399,9 +395,7 @@ useHead({ title: isNovo ? 'Novo canto' : 'Editar canto' })
 <style scoped>
 .canto-form-page { max-width: 800px; }
 .page-header { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.75rem; flex-wrap: wrap; }
-.page-header h1 { font-family: var(--font-display); font-size: 1.5rem; margin: 0; flex: 1; }
-.back-btn { font-size: 0.875rem; color: var(--text-muted); padding: 0.35rem 0.75rem; border: 1px solid var(--border-color); border-radius: var(--radius-sm); white-space: nowrap; }
-.back-btn:hover { background: var(--bg-hover); }
+.page-header h1 { font-size: 1.5rem; flex: 1; }
 .header-actions { display: flex; align-items: center; gap: 0.75rem; }
 .rascunho-toggle { display: flex; align-items: center; gap: 0.4rem; font-size: 0.8rem; color: var(--text-secondary); cursor: pointer; }
 .canto-form { display: flex; flex-direction: column; gap: 1.25rem; }
@@ -415,12 +409,10 @@ useHead({ title: isNovo ? 'Novo canto' : 'Editar canto' })
 .artista-row { display: flex; gap: 0.4rem; align-items: center; }
 .artista-row .form-input { flex: 1; }
 .artista-remove { background: none; border: 1px solid var(--border-color); border-radius: var(--radius-sm); width: 1.875rem; height: 1.875rem; display: flex; align-items: center; justify-content: center; cursor: pointer; color: var(--text-muted); font-size: 0.75rem; flex-shrink: 0; }
-.artista-remove:hover { background: #fdf0f0; color: var(--color-danger); border-color: var(--color-danger); }
+.artista-remove:hover { background: var(--color-danger-soft); color: var(--color-danger); border-color: var(--color-danger); }
 
-.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
 .checkboxes-row { display: flex; gap: 1rem; flex-wrap: wrap; }
 .checkboxes-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 0.4rem; }
-.checkbox-label { display: flex; align-items: center; gap: 0.5rem; font-size: 0.875rem; color: var(--text-secondary); cursor: pointer; padding: 0.25rem 0; }
 
 .multi-select-search { display: flex; flex-direction: column; gap: 0.5rem; }
 .multi-select-list { border: 1px solid var(--border-color); border-radius: var(--radius-sm); max-height: 200px; overflow-y: auto; background: var(--bg-primary); }
@@ -432,5 +424,4 @@ useHead({ title: isNovo ? 'Novo canto' : 'Editar canto' })
 .empty-select { padding: 0.75rem; font-size: 0.8rem; color: var(--text-muted); text-align: center; }
 
 .form-footer { display: flex; align-items: center; justify-content: space-between; margin-top: 0.5rem; padding-top: 1.25rem; border-top: 1px solid var(--border-color); }
-.erro-banner { background: #fdf0f0; color: var(--color-danger); padding: 0.75rem 1rem; border-radius: var(--radius-sm); font-size: 0.875rem; margin-bottom: 1rem; }
 </style>

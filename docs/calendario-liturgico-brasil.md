@@ -333,9 +333,9 @@ existentes, **sem deletar** registros, preservando vínculos de cantos).
 ### Outubro
 - 01/10: Santa Teresinha do Menino Jesus, virgem e doutora (Memória)
 - 02/10: Santos Anjos da Guarda (Memória)
-- 03/10: Santos André de Soveral, Ambrósio Francisco Ferro, presbíteros, Mateus Moreira e companheiros — Protocanonizados e Mártires do RN (Festa no Brasil)
+- 03/10: Santos André de Soveral, Ambrósio Francisco Ferro, presbíteros, Mateus Moreira e companheiros — Protocanonizados e Mártires do RN (Memória)
 - 04/10: São Francisco de Assis (Memória)
-- 05/10: Santa Faustina Kowalska, virgem (Memória facultativa — atualização)
+- 05/10: Santa Faustina Kowalska, virgem (Memória facultativa)
 - 06/10: São Bruno, presbítero (Memória facultativa)
 - 07/10: Nossa Senhora do Rosário (Memória)
 - 09/10: São Dionísio, bispo, e companheiros, mártires / São João Leonardo (Memórias facultativas)
