@@ -2,8 +2,8 @@
   <div class="dia-page">
     <header>
       <div class="dia-header">
-        <NuxtLink to="/" class="back-btn">‹ Voltar</NuxtLink>
-        <div class="data-display">📅 {{ dataFormatada }}</div>
+        <NuxtLink to="/" class="back-btn"><Icon name="mdi:chevron-left" /> Voltar</NuxtLink>
+        <div class="data-display"><Icon name="mdi:calendar-blank-outline" /> {{ dataFormatada }}</div>
       </div>
     </header>
 
@@ -22,7 +22,7 @@
               <span v-for="sub in subtitulosLiturgicos" :key="sub" class="cab-subtitulo">{{ sub }}</span>
             </div>
             <a :href="linkPocketTerco" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">
-              📿 Ver liturgia do dia (Pocket Terço) 📕
+              <Icon name="mdi:book-open-variant" /> Ver liturgia do dia (Pocket Terço) <Icon name="mdi:book-open-page-variant-outline" />
             </a>
           </div>
         </div>
@@ -30,11 +30,11 @@
 
       <!-- ── CANTOS ── -->
       <div v-if="todosPorMomento.length" class="secao-cantos">
-        <div class="cantos-header separador">
+          <div class="cantos-header separador">
           <div class="secao-label">Cantos</div>
           <div style="text-align: end">
             <button class="btn btn-secondary btn-sm btn-lista" :disabled="selecionados.length === 0" @click="irParaImpressao">
-              📃 Gerar lista{{ selecionados.length ? ` (${selecionados.length})` : '' }}
+              <Icon name="mdi:clipboard-text-outline" /> Gerar lista{{ selecionados.length ? ` (${selecionados.length})` : '' }}
             </button>
             <div class="select-label">Para criar sua lista, selecione os cantos desejados e clique em "Gerar lista"</div>
           </div>
@@ -58,12 +58,12 @@
                   <span class="canto-nome">{{ item.canto.nome }}</span>
                   <div class="canto-meta">
                     <span v-if="parseArray(item.canto.artistas).length" class="canto-artistas">{{ parseArray(item.canto.artistas).join(', ') }}</span>
-                    <span v-if="item.canto.fonteBiblica" class="canto-biblica">📖 {{ item.canto.fonteBiblica }}</span>
+                    <span v-if="item.canto.fonteBiblica" class="canto-biblica"><Icon name="mdi:book-open-variant" /> {{ item.canto.fonteBiblica }}</span>
                     <span v-for="tag in item.tags" :key="tag" class="canto-origem">{{ tag }}</span>
                     <span v-if="item.canto.sugestao" class="badge-sugestao">Sugestão</span>
                   </div>
                 </div>
-                <span class="canto-seta">›</span>
+                <span class="canto-seta"><Icon name="mdi:chevron-right" /></span>
               </NuxtLink>
             </div>
           </div>
@@ -74,7 +74,7 @@
         <div class="cantos-footer" style="margin-top: 1rem;">
           <div class="select-label">Cantos selecionados: {{ selecionados.length || '0' }}</div>
           <button class="btn btn-secondary btn-sm btn-lista" :disabled="selecionados.length === 0" @click="irParaImpressao">
-            📃 Gerar lista{{ selecionados.length ? ` (${selecionados.length})` : '' }}
+            <Icon name="mdi:clipboard-text-outline" /> Gerar lista{{ selecionados.length ? ` (${selecionados.length})` : '' }}
           </button>
         </div>
       </div>
@@ -87,6 +87,7 @@
 
 <script setup lang="ts">
 import { tempoLabel } from '~/constants/liturgia'
+import { parseJsonArray } from '~/utils/json'
 const route = useRoute()
 const data = route.params.data as string
 const selecionados = ref<number[]>([])
@@ -106,7 +107,7 @@ const linkPocketTerco = computed(() => {
 })
 
 function parseArray(json: string): string[] {
-  try { return JSON.parse(json) } catch { return [] }
+  return parseJsonArray<string>(json)
 }
 
 // ── Prioridade litúrgica ──

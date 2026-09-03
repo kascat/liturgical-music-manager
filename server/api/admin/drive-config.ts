@@ -24,8 +24,6 @@ export default defineEventHandler(async (event) => {
     fs.writeFileSync(configPath(), JSON.stringify({
       driveUrl: body.driveUrl || '',
       email: body.email || '',
-      senha: body.senha || '',
-      observacoes: body.observacoes || '',
     }, null, 2))
     return { ok: true }
   }

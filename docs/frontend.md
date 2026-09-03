@@ -18,6 +18,10 @@ Esta documentação cobre as **páginas**, **componentes**, **composables** e o
 - `--text-primary` `#1a1814`, `--text-secondary` `#5a5550`, `--text-muted` `#9a9590`
 - `--color-primary` `#7c4d2f` (marrom) + `-soft` `#f5ede6` + `-dark` `#5a3520`
 - `--color-danger` `#c0392b`, `--color-success` `#27ae60`, `--color-warning` `#f39c12`, `--color-info` `#2980b9`
+- Variantes semânticas `*-soft`/`*-dark` (usadas nos badges/estados):
+  `--color-danger-soft` `#fdf0f0`, `--color-success-soft` `#f0faf4`/`-dark` `#166534`,
+  `--color-warning-soft` `#fff4e0`/`-dark` `#b45309`, `--color-info-soft` `#eff6ff`/`-dark` `#1d4ed8`,
+  `--color-tag-ano` `#1a56db`/`-soft` `#e8f0fe`
 
 **Cores litúrgicas por tempo (oficiais)**
 | Slug | Cor | Soft |
@@ -35,11 +39,27 @@ Esta documentação cobre as **páginas**, **componentes**, **composables** e o
 
 ### Classes utilitárias
 - `.btn` + `.btn-primary`, `.btn-secondary`, `.btn-danger`, `.btn-sm`
-- `.card`, `.form-group`, `.form-label`, `.form-input`, `.form-select`, `.form-textarea`
+- `.card`, `.form-group`, `.form-label`, `.form-input`, `.form-select`, `.form-textarea`, `.form-row`
 - `.tempo-badge`, `.tempo-<slug>` (badges coloridos por tempo), `.separador`
 - `.cifra` (bloco monoespaçado), `.cifra-acordes` (acordes em negrito marrom)
 - `.topbar-*` (topbar pública)
 - `body` usa `background.webp` (repeat) + overlay branco semitransparente.
+
+Classes **globais** centralizadas (não duplicar em CSS scoped de página):
+- Cabeçalhos/estados: `.page-header` (+ `h1`), `.loading-state`, `.empty-state`, `.empty-table`
+- Botões: `.back-btn`, `.btn-icon` / `.btn-icon-danger`, `.btn-icon-danger:hover`
+- Tabelas de dados (admin): wrapper `.data-table` (estilos de `table/th/td`, `.td-nome`,
+  `.td-info`, `.td-meta`, `.td-acoes`)
+- Modal genérico: `.modal-overlay`, `.modal-box` (+ `.large`), `.modal-actions`
+- Tags/chips: `.tag`, `.tag-ano`, `.tag-momento`, `.tag-artista`
+- Status: `.badge-ok`, `.badge-sugestao`, `.badge-pendente`, `.badge-publica`, `.badge-privada`, `.badge-destaque`
+- Forms: `.checkbox-label`, `.erro-banner` / `.erro-msg`
+- Transposição de cifra: `.transpose-controls`, `.transpose-bar`, `.tp-btn`, `.tp-value`, `.tp-reset`, `.acc-toggle`, `.acc-btn`
+
+### Ícones
+- Lib **`@nuxt/icon`** (Iconify), coleção **`mdi`** (Material Design Icons). Módulo declarado
+  em `nuxt.config.ts` (`icon.clientBundle.scan`). O componente global é `<Icon name="mdi:...">`.
+- Nomes de ícones por tipo de link centralizados em `constants/links.ts` (`linkTipoIcon`).
 
 ---
 
@@ -63,6 +83,19 @@ State global único de autenticação (`useState('auth_user')`).
 - Regex `CHORD_REGEX` (detecção) e `CHORD_PARSE` (parse em partes).
   Suportam: `C`, `C#`, `Bb`, `m`, `maj7`, `sus4`, `add9`, `dim`, `aug`, `°`, `ø`,
   inversões `C/E`, tensões `7(b9)`, parênteses.
+
+### `useAppToast.ts`
+Toast global compartilhado (uma mensagem por vez na aplicação).
+- `toast` (reactive `{ msg, tipo }`) e `mostrarToast(msg, tipo = 'ok')` com auto-limpeza em 3s.
+- Renderize com `<Toast v-if="toast.msg" :message="toast.msg" :type="toast.tipo" />`.
+- **Atenção**: nome é `useAppToast` (e não `useToast`) porque o `@nuxt/ui` já exporta um
+  `useToast` próprio — o composable do projeto não pode conflitar.
+
+### Arquivos de apoio (`utils/`, `constants/`)
+- `utils/json.ts` — `parseJsonArray<T>()` (parse tolerante de JSON-string/arrays).
+- `utils/date.ts` — `hojeLocal()` (data atual em UTC-3) e `formatarDataBR()`.
+- `constants/links.ts` — `LINK_TIPOS`, `linkTipoIcon(tipo)` (nome `mdi:` por tipo de link).
+- `constants/liturgia.ts` — `TEMPOS`, `MOMENTOS`, `PRIORIDADES_LITURGICAS`, `IDENTIFICADORES_MOVEIS`.
 
 ---
 
@@ -140,7 +173,9 @@ Todas usam `definePageMeta({ layout: 'admin' })` (exceto `login.vue`: `layout: f
 ### `/admin/dias` — Dias litúrgicos (CRUD em modal)
 - `GET/POST/PUT/DELETE /api/admin/dias`.
 - Filtros: busca + tempo. Modal com nome, semana (ou avulso), dia da semana, tempo,
-  data fixa (MM-DD), prioridade, **identificador (datas móveis)**, imagem com preview.
+  data fixa (**DD/MM com máscara**; gravada como `MM-DD`), prioridade,
+  **identificador (datas móveis)**, imagem com preview.
+- A listagem converte a coluna "Data fixa" de `MM-DD` para `DD/MM` na exibição.
 - Exclusão via `ConfirmDialog`.
 
 ### `/admin/calendario` — Calendário anual
@@ -148,7 +183,7 @@ Todas usam `definePageMeta({ layout: 'admin' })` (exceto `login.vue`: `layout: f
 - Tabela data → dia litúrgico por ano; modal com select remoto de dia (`/api/admin/dias/select`).
 
 ### `/admin/listas` — Listas (leitura/exclusão)
-- `GET /api/listas`, `DELETE /api/listas/{id}`. Toast próprio simples.
+- `GET /api/listas`, `DELETE /api/listas/{id}`. Feedback via `useAppToast`.
 
 ### `/admin/backup`
 - `GET /api/admin/backup` (download `.db` via fetch + blob).
@@ -156,7 +191,10 @@ Todas usam `definePageMeta({ layout: 'admin' })` (exceto `login.vue`: `layout: f
 - Confirmação com `ConfirmDialog`.
 
 ### `/admin/drive`
-- `GET/POST /api/admin/drive-config` (driveUrl, email, senha com toggle, observações).
+- `GET/POST /api/admin/drive-config` — salva apenas **link do Drive** (`driveUrl`) e
+  **e-mail do dono** (`email`). Nenhuma credencial/senha é armazenada.
+- Card informativo: o Drive reúne áudios/partituras; acesso é solicitado pelo próprio
+  Google Drive ao dono da conta. Botão "Abrir Drive" no card informativo.
 
 ---
 
@@ -164,11 +202,15 @@ Todas usam `definePageMeta({ layout: 'admin' })` (exceto `login.vue`: `layout: f
 
 | Componente | Uso | Descrição |
 |---|---|---|
-| `ConfirmDialog.vue` | admin (exclusões/reset/restore) | Modal de confirmação. Props: `title`, `message` (v-html), `confirmText`, `cancelText`. Emite `confirm`/`cancel`. Clique no overlay = cancel. |
-| `Toast.vue` | várias páginas | Toast fixo inferior direito. Props: `message`, `type` (`ok|erro|info`). Sem timer — o pai controla exibição. |
+| `ConfirmDialog.vue` | admin (exclusões/reset/restore) | Modal de confirmação construído sobre `BaseModal`. Props: `title`, `message` (v-html), `confirmText`, `cancelText`. Emite `confirm`/`cancel`. Clique no overlay = cancel. |
+| `BaseModal.vue` | `ConfirmDialog`, modais de form (`dias`, `calendario`) | Overlay + caixa + título + slot `actions`. Props: `title`, `large`. Emite `close`. Estilos globais `.modal-*`. |
+| `RemoteSelect.vue` | `/admin/cantos` (filtro dia), `/admin/calendario` (form) | Select com busca assíncrona (`fetchUrl` → `{ id, nome }`). Props: `modelValue`, `fetchUrl`, `selecionadoNome`. Emite `update:modelValue`, `selecionar`, `limpar`. |
+| `Pagination.vue` | `/admin/cantos` (lista) | Botões ‹/› + "X / Y". Props: `pagina`, `totalPaginas`. Emite `update:pagina`. |
+| `TransposeControls.vue` | `/canto/[id]`, `/imprimir` | Controles de transposição (−/valor/+/reset `#`/`b`). Props: `modelValue`, `preferFlats`, `min`/`max`, `showReset`, `showAccidentalToggle`. Emite `update:modelValue`/`update:preferFlats`. O reset fica à esquerda do "−" e reserva espaço (não pula o layout). |
+| `Toast.vue` | várias páginas | Toast fixo inferior direito. Props: `message`, `type` (`ok|erro|info`). Exibição orquestrada por `useAppToast`. |
 | `LinksInput.vue` | form de canto | Gerencia links do canto (v-model `LinkForm[]`). Máximo **1** link Video/Audio com `exibirVisualizacao`. |
 | `MediaEmbed.vue` | `/canto/[id]` | Embed responsivo por plataforma (ver tabela abaixo). Prop: `url`. |
-| `SalvarLista.vue` | `/imprimir` | Salvar/atualizar/copiar lista (logado). Sincroniza query string. |
+| `SalvarLista.vue` | `/imprimir` | Salvar/atualizar/copiar lista (logado). Sincroniza query string. Feedback via `useAppToast`. |
 | `TagsInput.vue` | — (sem uso atual) | Input de tags com autocomplete (estático ou `fetchUrl`). |
 | `CantoCard.vue` | — (sem uso atual) | Card de canto com expandir e links. |
 
@@ -187,11 +229,12 @@ Todas usam `definePageMeta({ layout: 'admin' })` (exceto `login.vue`: `layout: f
 
 ## Padrões de navegação e feedback
 - Navegação interna via `NuxtLink`/`navigateTo` (evita abrir abas).
-- Destruição de dados: `ConfirmDialog`. Feedback: `Toast`.
+- Destruição de dados: `ConfirmDialog`. Feedback: `useAppToast` + `<Toast>` (global).
+- Ícones: componente global `<Icon>` (`@nuxt/icon`, coleção `mdi`).
 - `useAuth()` é o único ponto de autenticação no cliente.
 
 ## Notas / inconsistências conhecidas
 - `pages/admin/cantos/[id].vue` define a rota "novo" como `/admin/cantos/novo` e o
   link do dashboard aponta para `/admin/cantos/novo` (o parâmetro `[id]` captura a string `novo`).
 - `CantoCard` e `TagsInput` estão sem uso atual (componentes legados).
-- O admin de listas e a página de impressão usam toasts próprios (não o componente `Toast`).
+- O link público de um canto é `/canto/{id}` (singular); a API é `/api/cantos/{id}`.

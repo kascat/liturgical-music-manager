@@ -2,7 +2,7 @@
   <div class="links-input">
     <div v-if="modelValue.length" class="links-lista">
       <div v-for="(link, i) in modelValue" :key="i" class="link-row">
-        <span class="link-tipo-icon">{{ tipoIcon(link.tipo) }}</span>
+        <span class="link-tipo-icon"><Icon :name="linkTipoIcon(link.tipo)" /></span>
         <span class="link-tipo-badge">{{ link.tipo }}</span>
         <span class="link-url">{{ link.url }}</span>
         <span v-if="link.descricao" class="link-desc">— {{ link.descricao }}</span>
@@ -15,13 +15,13 @@
           />
           <span>Exibir</span>
         </label>
-        <button type="button" class="link-remove" @click="remover(i)">✕</button>
+        <button type="button" class="link-remove" @click="remover(i)"><Icon name="mdi:close" /></button>
       </div>
     </div>
 
     <div class="add-link-form">
       <button v-if="!formAberto" type="button" class="btn btn-secondary btn-sm" @click="formAberto = true">
-        + Adicionar link
+        <Icon name="mdi:plus" /> Adicionar link
       </button>
       <div v-else class="link-campos">
         <select v-model="novoLink.tipo" class="form-select">
@@ -49,17 +49,14 @@ export interface LinkForm {
   exibirVisualizacao: boolean
 }
 
+import { linkTipoIcon, LINK_TIPOS } from '~/constants/links'
+
 const props = defineProps<{ modelValue: LinkForm[] }>()
 const emit = defineEmits<{ 'update:modelValue': [v: LinkForm[]] }>()
 
-const tipos = ['Cifra', 'Partitura', 'Audio', 'Video']
+const tipos = [...LINK_TIPOS]
 const formAberto = ref(false)
 const novoLink = ref<LinkForm>({ url: '', tipo: '', descricao: '', exibirVisualizacao: false })
-
-function tipoIcon(tipo: string) {
-  const icons: Record<string, string> = { Cifra: '🎸', Partitura: '📄', Audio: '🔊', Video: '▶️' }
-  return icons[tipo] || '🔗'
-}
 
 function temExibicaoMarcada(excluirIndex: number): boolean {
   return props.modelValue.some((l, i) => i !== excluirIndex && ['Video', 'Audio'].includes(l.tipo) && l.exibirVisualizacao)

@@ -114,5 +114,6 @@ Antes de substituir, copia `liturgy.db.bak`. Resposta: `{ ok: true, message }`.
 Retorna JSON de `data/drive-config.json` (ou `null` se não existir/malformado).
 
 ### `POST /api/admin/drive-config` (auth)
-Body: `{ driveUrl?, email?, senha?, observacoes? }`. Grava `data/drive-config.json`
-(cria `data/` se necessário). Resposta: `{ ok: true }`.
+Body: `{ driveUrl?, email? }`. Grava `data/drive-config.json` (cria `data/` se
+necessário). Apenas link do Drive e e-mail do dono são persistidos — **nenhuma
+credencial/senha é armazenada**. Resposta: `{ ok: true }`.

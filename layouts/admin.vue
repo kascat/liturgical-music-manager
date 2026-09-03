@@ -1,7 +1,7 @@
 <template>
   <div v-if="verificando" class="auth-loading">
     <div class="auth-loading-inner">
-      <span class="auth-loading-icon">🎵</span>
+      <span class="auth-loading-icon"><Icon name="mdi:music-note" /></span>
       <span class="auth-loading-text">Carregando...</span>
     </div>
   </div>
@@ -21,31 +21,31 @@
 
       <nav class="sidebar-nav">
         <NuxtLink to="/admin" class="nav-item" exact-active-class="active" @click="sidebarAberta = false">
-          <span class="nav-icon">📊</span>
+          <Icon name="mdi:view-dashboard-outline" class="nav-icon" />
           <span>Dashboard</span>
         </NuxtLink>
         <NuxtLink to="/admin/cantos" class="nav-item" active-class="active" @click="sidebarAberta = false">
-          <span class="nav-icon">🎵</span>
+          <Icon name="mdi:music-note" class="nav-icon" />
           <span>Cantos</span>
         </NuxtLink>
         <NuxtLink to="/admin/listas" class="nav-item" active-class="active" @click="sidebarAberta = false">
-          <span class="nav-icon">📋</span>
+          <Icon name="mdi:format-list-bulleted" class="nav-icon" />
           <span>Listas</span>
         </NuxtLink>
         <NuxtLink to="/admin/dias" class="nav-item" active-class="active" @click="sidebarAberta = false">
-          <span class="nav-icon">📜</span>
+          <Icon name="mdi:calendar-text-outline" class="nav-icon" />
           <span>Dias Litúrgicos</span>
         </NuxtLink>
         <NuxtLink to="/admin/calendario" class="nav-item" active-class="active" @click="sidebarAberta = false">
-          <span class="nav-icon">🗓️</span>
+          <Icon name="mdi:calendar-month" class="nav-icon" />
           <span>Calendário Anual</span>
         </NuxtLink>
         <NuxtLink to="/admin/backup" class="nav-item" active-class="active" @click="sidebarAberta = false">
-          <span class="nav-icon">💾</span>
+          <Icon name="mdi:database-outline" class="nav-icon" />
           <span>Backup</span>
         </NuxtLink>
         <NuxtLink to="/admin/drive" class="nav-item" active-class="active" @click="sidebarAberta = false">
-          <span class="nav-icon">📁</span>
+          <Icon name="mdi:folder-outline" class="nav-icon" />
           <span>Drive</span>
         </NuxtLink>
       </nav>
@@ -56,7 +56,7 @@
       <!-- Top bar -->
       <header class="admin-topbar">
         <div class="topbar-left">
-          <button class="hamburger" @click="sidebarAberta = !sidebarAberta">☰</button>
+          <button class="hamburger" @click="sidebarAberta = !sidebarAberta"><Icon name="mdi:menu" /></button>
           <NuxtLink to="/" class="topbar-item topbar-logo">
             <img src="/icon.webp" alt="Canto Sacro" class="topbar-logo-img">
             Canto Sacro

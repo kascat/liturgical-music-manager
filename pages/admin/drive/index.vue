@@ -5,12 +5,22 @@
     </div>
 
     <div class="card info-card">
-      <h2>Credenciais do Drive</h2>
-      <p>Configure o link e as credenciais de acesso ao Google Drive do projeto para compartilhar partituras, áudios e outros arquivos.</p>
+      <h2><Icon name="mdi:folder-open-outline" /> Materiais no Google Drive</h2>
+      <p>
+        O Drive abaixo reúne os <strong>áudios e partituras</strong> dos cantos do acervo.
+        Para ter acesso, clique em <strong>Abrir Drive</strong> e solicite a permissão pelo próprio
+        Google Drive — o dono da conta libera o acesso a quem fizer o pedido.
+      </p>
+      <div class="info-card-actions">
+        <a v-if="form.driveUrl" :href="form.driveUrl" target="_blank" rel="noopener" class="btn btn-primary">
+          <Icon name="mdi:open-in-new" /> Abrir Drive
+        </a>
+      </div>
     </div>
 
     <div class="card">
       <h2>Configurações</h2>
+      <p class="config-hint">Informe o link da pasta principal e o e-mail do dono da conta. Nenhuma senha ou credencial é armazenada.</p>
 
       <div class="form-group">
         <label class="form-label">Link do Drive</label>
@@ -18,36 +28,13 @@
       </div>
 
       <div class="form-group">
-        <label class="form-label">Email / Usuário</label>
-        <input v-model="form.email" type="text" class="form-input" placeholder="email@gmail.com" />
-      </div>
-
-      <div class="form-group">
-        <label class="form-label">Senha / Token de acesso</label>
-        <div class="senha-wrap">
-          <input
-            v-model="form.senha"
-            :type="mostrarSenha ? 'text' : 'password'"
-            class="form-input"
-            placeholder="••••••••"
-          />
-          <button type="button" class="toggle-senha" @click="mostrarSenha = !mostrarSenha">
-            {{ mostrarSenha ? '🙈' : '👁️' }}
-          </button>
-        </div>
-      </div>
-
-      <div class="form-group">
-        <label class="form-label">Observações</label>
-        <textarea v-model="form.observacoes" class="form-input" rows="3" placeholder="Instruções de acesso, pastas, etc..." style="resize:vertical;font-family:var(--font-body);font-size:0.875rem;" />
+        <label class="form-label">E-mail do dono da conta</label>
+        <input v-model="form.email" type="email" class="form-input" placeholder="email@gmail.com" />
       </div>
 
       <div v-if="erro" class="erro-banner">{{ erro }}</div>
 
       <div class="form-actions">
-        <a v-if="form.driveUrl" :href="form.driveUrl" target="_blank" rel="noopener" class="btn btn-secondary">
-          🔗 Abrir Drive
-        </a>
         <button class="btn btn-primary" :disabled="salvando" @click="salvar">
           {{ salvando ? 'Salvando...' : 'Salvar' }}
         </button>
@@ -64,10 +51,9 @@ definePageMeta({ layout: 'admin' })
 
 const salvando = ref(false)
 const erro = ref('')
-const toast = ref({msg: '', tipo: ''})
-const mostrarSenha = ref(false)
+const { toast, mostrarToast } = useAppToast()
 
-const form = ref({ driveUrl: '', email: '', senha: '', observacoes: '' })
+const form = ref({ driveUrl: '', email: '' })
 
 // Carregar configurações salvas
 onMounted(async () => {
@@ -77,8 +63,6 @@ onMounted(async () => {
       form.value = {
         driveUrl: data.driveUrl || '',
         email: data.email || '',
-        senha: data.senha || '',
-        observacoes: data.observacoes || '',
       }
     }
   } catch {}
@@ -97,24 +81,16 @@ async function salvar() {
   }
 }
 
-function mostrarToast(msg: string, tipo: 'ok' | 'erro' | 'info' = 'ok') {
-  toast.value = { msg, tipo }
-  setTimeout(() => { toast.value = { msg: '', tipo: '' } }, 3000)
-}
-
 useHead({ title: 'Drive' })
 </script>
 
 <style scoped>
 .drive-page { max-width: 700px; }
-.page-header { margin-bottom: 1.75rem; }
-.page-header h1 { font-family: var(--font-display); font-size: 1.75rem; margin: 0; }
 .info-card { margin-bottom: 1.25rem; }
 .info-card h2, .card h2 { font-family: var(--font-display); font-size: 1rem; margin: 0 0 0.75rem; color: var(--text-secondary); }
-.info-card p { font-size: 0.875rem; color: var(--text-secondary); margin: 0; }
-.senha-wrap { position: relative; display: flex; }
-.senha-wrap .form-input { flex: 1; padding-right: 2.5rem; }
-.toggle-senha { position: absolute; right: 0.5rem; top: 50%; transform: translateY(-50%); background: none; border: none; cursor: pointer; font-size: 1rem; padding: 0.25rem; }
+.info-card h2 { display: flex; align-items: center; gap: 0.4rem; }
+.info-card p { font-size: 0.875rem; color: var(--text-secondary); margin: 0 0 1rem; }
+.info-card-actions { display: flex; }
+.config-hint { font-size: 0.8rem; color: var(--text-muted); margin: -0.25rem 0 1.25rem; }
 .form-actions { display: flex; gap: 0.75rem; justify-content: flex-end; margin-top: 0.5rem; }
-.erro-banner { background: #fdf0f0; color: var(--color-danger); padding: 0.6rem 0.875rem; border-radius: var(--radius-sm); font-size: 0.8rem; margin-bottom: 0.5rem; }
 </style>

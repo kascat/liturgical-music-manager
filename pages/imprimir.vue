@@ -3,7 +3,7 @@
 
     <div class="topbar-actions separador no-print">
       <button class="back-btn" @click="$router.back()" aria-label="Voltar">
-        <span class="btn-icon" aria-hidden="true">‹</span>
+        <Icon name="mdi:chevron-left" />
         <span class="btn-text">Voltar</span>
       </button>
       <h1>{{ nomeLista }}</h1>
@@ -15,23 +15,21 @@
 
     <div class="topbar-actions separador no-print" style="margin-bottom: 1rem">
       <button class="btn btn-secondary" @click="modoEdicao = !modoEdicao">
-        <span class="btn-icon" aria-hidden="true">
-            {{ modoEdicao ? '✅' : '📝' }}
-        </span>
+        <Icon :name="modoEdicao ? 'mdi:check' : 'mdi:pencil-outline'" class="topbar-icon" />
         <span class="btn-text">
           {{ modoEdicao ? 'Fechar modo edição' : 'Editar para impressão' }}
         </span>
       </button>
       <button class="btn btn-share" @click="compartilharLista" aria-label="Compartilhar lista">
-        <span class="btn-icon" aria-hidden="true">🔗</span>
+        <Icon name="mdi:share-variant-outline" class="topbar-icon" />
         <span class="btn-text">Compartilhar lista</span>
       </button>
       <button class="btn btn-primary" @click="imprimir" aria-label="Imprimir">
-        <span class="btn-icon" aria-hidden="true">🖨️</span>
+        <Icon name="mdi:printer-outline" class="topbar-icon" />
         <span class="btn-text">Imprimir</span>
       </button>
       <button class="btn btn-export" @click="exportarDocx" :disabled="exportando" aria-label="Baixar DOCX">
-        <span class="btn-icon" aria-hidden="true">📄</span>
+        <Icon name="mdi:file-document-outline" class="topbar-icon" />
         <span class="btn-text">{{ exportando ? 'Gerando...' : 'Baixar Word (.docx)' }}</span>
       </button>
     </div>
@@ -95,9 +93,9 @@
               <span class="ordenar-num">{{ i + 1 }}</span>
               <span class="ordenar-nome">{{ canto.nome }}</span>
               <div class="ordenar-btns">
-                <button :disabled="i === 0" @click="moverCima(i)">▲</button>
-                <button :disabled="i === cantosOrdenados.length - 1" @click="moverBaixo(i)">▼</button>
-                <button class="remover-btn" @click="removerCanto(i)" title="Remover este canto">✕</button>
+                <button :disabled="i === 0" @click="moverCima(i)"><Icon name="mdi:chevron-up" /></button>
+                <button :disabled="i === cantosOrdenados.length - 1" @click="moverBaixo(i)"><Icon name="mdi:chevron-down" /></button>
+                <button class="remover-btn" @click="removerCanto(i)" title="Remover este canto"><Icon name="mdi:close" /></button>
               </div>
             </div>
           </div>
@@ -114,20 +112,20 @@
           <div class="canto-imp-top">
             <h2 class="canto-imp-titulo">{{ canto.nome }}</h2>
             <div class="canto-imp-actions no-print">
-              <NuxtLink :to="`/canto/${canto.id}`" target="_blank" rel="noopener" class="open-canto-btn">Abrir canto ↗</NuxtLink>
+              <NuxtLink :to="`/canto/${canto.id}`" target="_blank" rel="noopener" class="open-canto-btn">Abrir canto <Icon name="mdi:open-in-new" /></NuxtLink>
             </div>
           </div>
 
           <!-- Tags -->
           <div class="canto-imp-meta">
             <span v-if="opcoes.momento && momentos(canto).length">{{ momentos(canto).join(' · ') }}</span>
-            <span v-if="opcoes.ritmo && canto.ritmo">🎼 {{ canto.ritmo }}</span>
+            <span v-if="opcoes.ritmo && canto.ritmo"><Icon name="mdi:music-clef-treble" /> {{ canto.ritmo }}</span>
             <span v-if="opcoes.artista && artistas(canto).length">{{ artistas(canto).join(', ') }}</span>
-            <span v-if="opcoes.fonteBiblica && canto.fonteBiblica">📖 {{ canto.fonteBiblica }}</span>
+            <span v-if="opcoes.fonteBiblica && canto.fonteBiblica"><Icon name="mdi:book-open-variant" /> {{ canto.fonteBiblica }}</span>
           </div>
           <div v-if="opcoes.links && canto.links?.length" class="canto-imp-links">
             <a v-for="link in canto.links" :key="link.id" :href="link.url" target="_blank" class="canto-imp-link">
-              {{ tipoIcon(link.tipo) }} {{ link.descricao || link.tipo }}: {{ link.url }}
+              <Icon :name="linkTipoIcon(link.tipo)" /> {{ link.descricao || link.tipo }}: {{ link.url }}
             </a>
           </div>
         </div>
@@ -142,28 +140,16 @@
 
         <div v-if="modoEdicao && opcoes.cifra" class="transpose-controls">
           <button class="toolbar-btn" title="Restaurar cifra original" @click="resetId(canto.id)">
-            ↺ Restaurar cifra e tom
+            <Icon name="mdi:refresh" /> Restaurar cifra e tom
           </button>
 
-          <button class="tp-btn" @click="decId(canto.id)" title="Descer 1 semitom">−</button>
-          <span class="tp-value" :class="{ neutro: getTranspose(canto.id) === 0 }">{{ getTranspose(canto.id) > 0 ? `+${getTranspose(canto.id)}` : getTranspose(canto.id) }}</span>
-          <button class="tp-btn" @click="incId(canto.id)" title="Subir 1 semitom">+</button>
-          <div class="acc-toggle" role="group" aria-label="Preferência de acidente">
-            <button
-              class="acc-btn"
-              :class="{ active: !getPreferFlats(canto.id) && getTranspose(canto.id) !== 0 }"
-              :disabled="getTranspose(canto.id) === 0"
-              @click="setPreferFlats(canto.id, false)"
-              title="Exibir sustenidos (#)"
-            >#</button>
-            <button
-              class="acc-btn"
-              :class="{ active: getPreferFlats(canto.id) && getTranspose(canto.id) !== 0 }"
-              :disabled="getTranspose(canto.id) === 0"
-              @click="setPreferFlats(canto.id, true)"
-              title="Exibir bemóis (b)"
-            >b</button>
-          </div>
+          <TransposeControls
+            :model-value="getTranspose(canto.id)"
+            :prefer-flats="getPreferFlats(canto.id)"
+            :show-reset="false"
+            @update:model-value="setTranspose(canto.id, $event)"
+            @update:prefer-flats="setPreferFlats(canto.id, $event)"
+          />
         </div>
 
         <!-- Editor de cifra/letra: sempre renderiza; oculta acordes via CSS quando opcoes.cifra=false -->
@@ -180,16 +166,21 @@
       </div>
     </div>
     </div><!-- /imprimir-layout -->
+    <Toast v-if="toast.msg" :message="toast.msg" :type="toast.tipo as any" />
   </div>
 </template>
 
 <script setup lang="ts">
 import { renderCifraTransposta } from '~/composables/useCifra'
 import SalvarLista from '~/components/SalvarLista.vue'
+import Toast from '~/components/Toast.vue'
+import { linkTipoIcon } from '~/constants/links'
+import { parseJsonArray } from '~/utils/json'
 
 const route = useRoute()
 const router = useRouter()
 const { isLoggedIn } = useAuth()
+const { toast, mostrarToast } = useAppToast()
 
 const nomeLista = computed(() => route.query.nome as string || 'Lista de cantos')
 
@@ -221,8 +212,6 @@ function setTranspose(id: number, v: number) {
   // Aplicar transposição diretamente sobre o conteúdo exibido (se houver)
   nextTick(() => applyTransposeToEditor(id))
 }
-function incId(id: number) { setTranspose(id, getTranspose(id) + 1) }
-function decId(id: number) { setTranspose(id, getTranspose(id) - 1) }
 function resetId(id: number) {
   const nextT = { ...transposeById.value }; delete nextT[id]; transposeById.value = nextT
   const nextP = { ...preferFlatsById.value }; delete nextP[id]; preferFlatsById.value = nextP
@@ -255,15 +244,11 @@ watch(() => cantosOrdenados.value.length, async () => {
   })
 })
 
-function artistas(canto: any): string[] { try { return JSON.parse(canto.artistas) } catch { return [] } }
-function momentos(canto: any): string[] { try { return JSON.parse(canto.momentos) } catch { return [] } }
-function tipoIcon(tipo: string) {
-  const icons: Record<string, string> = { Cifra: '🎸', Partitura: '📄', Audio: '🔊', Video: '▶️' }
-  return icons[tipo] || '🔗'
-}
+function artistas(canto: any): string[] { return parseJsonArray<string>(canto.artistas) }
+function momentos(canto: any): string[] { return parseJsonArray<string>(canto.momentos) }
 
 function artistasStr(canto: any): string {
-  try { return JSON.parse(canto.artistas).join(', ') } catch { return '' }
+  return parseJsonArray<string>(canto.artistas).join(', ')
 }
 
 function onBuscaCanto() {
@@ -440,8 +425,7 @@ async function exportarDocx() {
     a.click()
     URL.revokeObjectURL(url)
   } catch {
-    // TODO: trocar por toast
-    alert('Erro ao gerar o arquivo .docx')
+    mostrarToast('Erro ao gerar o arquivo .docx', 'erro')
   } finally {
     exportando.value = false
   }
@@ -466,7 +450,7 @@ async function compartilharLista() {
   // Fallback: copiar para a área de transferência
   try {
     await navigator.clipboard.writeText(url)
-    alert('Link copiado!')
+    mostrarToast('Link copiado!')
     return
   } catch (_) {
     // Fallback final: prompt manual
@@ -486,16 +470,7 @@ function syncQueryString() {
 <style scoped>
 .imprimir-page { max-width: 800px; margin: 0 auto; padding: 0 1rem 1.5rem; }
 
-.transpose-controls { display: flex; align-items: center; gap: 0.35rem; margin-bottom: 0.5rem;}
-.tp-btn { width: 1.75rem; height: 1.75rem; border-radius: 6px; border: 1px solid var(--border-color); background: var(--bg-primary); cursor: pointer; line-height: 1; font-size: 1rem; color: var(--text-secondary); }
-.tp-btn:hover { background: var(--bg-hover); }
-.tp-value { min-width: 2ch; text-align: center; font-weight: 600; font-size: 0.9rem; color: var(--text-secondary); }
-.tp-value.neutro { color: var(--text-muted); font-weight: 500; }
-.acc-toggle { display: inline-flex; gap: 0.25rem; margin-left: 0.25rem; }
-.acc-btn { width: 1.75rem; height: 1.75rem; border-radius: 6px; border: 1px solid var(--border-color); background: var(--bg-primary); cursor: pointer; line-height: 1; font-size: 0.9rem; color: var(--text-secondary); }
-.acc-btn:hover { background: var(--bg-hover); }
-.acc-btn.active { border-color: var(--color-primary); color: var(--color-primary); background: var(--color-primary-soft); font-weight: 700; }
-.acc-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.transpose-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem; margin-bottom: 0.5rem; }
 
 .topbar-actions {
   display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; padding: 1rem 0;
@@ -504,11 +479,9 @@ function syncQueryString() {
 .topbar-actions .btn, .topbar-actions .back-btn {
   display: inline-flex; align-items: center; gap: 0.4rem;
 }
-.btn-icon { line-height: 1; font-size: 1rem; }
+.topbar-icon { color: inherit; font-size: 1.05rem; line-height: 1; flex-shrink: 0; }
 .btn-text { display: inline; }
 
-.back-btn { font-size: 0.875rem; color: var(--text-muted); padding: 0.4rem 0.75rem; border: 1px solid var(--border-color); border-radius: var(--radius-sm); background: none; cursor: pointer; }
-.back-btn:hover { background: var(--bg-hover); }
 .btn-export { color: white; background: #2965df; }
 .btn-export:hover { background: #5a8fff; }
 .btn-share { color: #555555; background: #2bed33; }

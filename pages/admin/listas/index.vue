@@ -10,7 +10,7 @@
       Nenhuma lista cadastrada ainda.
     </div>
 
-    <div v-else class="listas-tabela card">
+    <div v-else class="listas-tabela card data-table">
       <table>
         <thead>
           <tr>
@@ -32,8 +32,8 @@
             <td class="td-meta">{{ formatarData(lista.updatedAt) }}</td>
             <td>
               <div class="td-acoes">
-                <NuxtLink :to="urlLista(lista)" target="_blank" class="btn-icon" title="Acessar lista">🔗</NuxtLink>
-                <button class="btn-icon btn-icon-danger" title="Excluir" @click="confirmarExcluir(lista)">🗑️</button>
+                <NuxtLink :to="urlLista(lista)" target="_blank" class="btn-icon" title="Acessar lista"><Icon name="mdi:link-variant" /></NuxtLink>
+                <button class="btn-icon btn-icon-danger" title="Excluir" @click="confirmarExcluir(lista)"><Icon name="mdi:delete-outline" /></button>
               </div>
             </td>
           </tr>
@@ -42,22 +42,23 @@
     </div>
 
     <!-- Confirmar exclusão -->
-    <div v-if="listaParaExcluir" class="modal-overlay" @click.self="listaParaExcluir = null">
-      <div class="modal-box">
-        <h3>Excluir lista?</h3>
-        <p>Tem certeza que deseja excluir <strong>{{ listaParaExcluir.nome }}</strong>?</p>
-        <div class="modal-actions">
-          <button class="btn btn-secondary" @click="listaParaExcluir = null">Cancelar</button>
-          <button class="btn btn-danger" @click="excluir">Excluir</button>
-        </div>
-      </div>
-    </div>
+    <ConfirmDialog
+      v-if="listaParaExcluir"
+      :title="'Excluir lista?'"
+      :message="`Tem certeza que deseja excluir <strong>${listaParaExcluir.nome}</strong>?`"
+      :confirm-text="'Excluir'"
+      :cancel-text="'Cancelar'"
+      @cancel="listaParaExcluir = null"
+      @confirm="excluir"
+    />
 
-    <div v-if="toast" class="toast">{{ toast }}</div>
+    <Toast v-if="toast.msg" :message="toast.msg" :type="toast.tipo as any" />
   </div>
 </template>
 
 <script setup lang="ts">
+import ConfirmDialog from '~/components/ConfirmDialog.vue'
+import Toast from '~/components/Toast.vue'
 definePageMeta({ layout: 'admin' })
 onMounted(carregar)
 useHead({ title: 'Listas' })
@@ -65,7 +66,7 @@ useHead({ title: 'Listas' })
 const loading = ref(true)
 const listas = ref<any[]>([])
 const listaParaExcluir = ref<any>(null)
-const toast = ref('')
+const { toast, mostrarToast } = useAppToast()
 
 async function carregar() {
   loading.value = true
@@ -87,35 +88,12 @@ async function excluir() {
   if (!listaParaExcluir.value) return
   await $fetch(`/api/listas/${listaParaExcluir.value.id}`, { method: 'DELETE' })
   listaParaExcluir.value = null
-  toast.value = '✓ Lista excluída.'
-  setTimeout(() => { toast.value = '' }, 2000)
+  mostrarToast('✓ Lista excluída.')
   await carregar()
 }
 </script>
 
 <style scoped>
 .listas-admin-page { max-width: 900px; }
-.page-header { margin-bottom: 1.5rem; }
-.page-header h1 { font-family: var(--font-display); font-size: 1.75rem; margin: 0; }
-.listas-tabela { padding: 0; overflow-x: auto; }
-table { width: 100%; border-collapse: collapse; }
-th { text-align: left; padding: 0.5rem 0.75rem; font-size: 0.68rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted); border-bottom: 1px solid var(--border-color); background: var(--bg-secondary); white-space: nowrap; }
-td { padding: 0.6rem 0.75rem; border-bottom: 1px solid var(--border-color); font-size: 0.875rem; vertical-align: middle; }
-tr:last-child td { border-bottom: none; }
-tr:hover td { background: var(--bg-hover); }
-.td-nome { font-weight: 500; }
-.td-meta { color: var(--text-secondary); font-size: 0.8rem; }
-.td-acoes { display: flex; gap: 0.25rem; }
-.btn-icon { background: none; border: 1px solid var(--border-color); border-radius: var(--radius-sm); width: 1.875rem; height: 1.875rem; display: flex; align-items: center; justify-content: center; cursor: pointer; font-size: 0.875rem; transition: all 0.15s; text-decoration: none; }
-.btn-icon:hover { background: var(--bg-hover); }
-.btn-icon-danger:hover { background: #fdf0f0; border-color: var(--color-danger); }
-.badge-publica { padding: 0.2rem 0.5rem; background: #f0faf4; color: #166534; border-radius: 4px; font-size: 0.7rem; font-weight: 600; }
-.badge-privada { padding: 0.2rem 0.5rem; background: var(--bg-hover); color: var(--text-muted); border-radius: 4px; font-size: 0.7rem; font-weight: 600; }
-.loading-state, .empty-state { text-align: center; padding: 3rem; color: var(--text-muted); }
-.modal-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.4); z-index: 500; display: flex; align-items: center; justify-content: center; }
-.modal-box { background: var(--bg-primary); border-radius: var(--radius-lg); padding: 2rem; max-width: 400px; width: 90%; box-shadow: var(--shadow-lg); }
-.modal-box h3 { margin: 0 0 0.75rem; font-family: var(--font-display); }
-.modal-box p { font-size: 0.875rem; color: var(--text-secondary); margin: 0 0 1.5rem; }
-.modal-actions { display: flex; gap: 0.75rem; justify-content: flex-end; }
-.toast { position: fixed; bottom: 1.5rem; right: 1.5rem; background: #1a1814; color: white; padding: 0.75rem 1.25rem; border-radius: var(--radius-md); font-size: 0.875rem; z-index: 1000; }
+.listas-tabela { min-width: 620px; }
 </style>

@@ -39,7 +39,8 @@ Cada tempo tem suas semanas (cadastradas no seed):
 
 ### Prioridade litúrgica (`ordemDestaque`)
 Valores em `constants/liturgia.ts` (`PRIORIDADES_LITURGICAS`). Usado para:
-- Destaques da home (`/api/destaques/proximos`: `ordemDestaque >= 45` ou domingo).
+- Destaques da home (`/api/destaques/proximos`: `ordemDestaque >= 40` — Memória em
+  diante; domingos comuns sem festa/solenidade própria não entram).
 - Marcação de festas no calendário mensal (`mes.get`: `>= 45`).
 - Ordenação da tela do dia (maior prioridade primeiro).
 - Regras de transferência/coincidência (maior vence).

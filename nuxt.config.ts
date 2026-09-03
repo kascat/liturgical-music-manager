@@ -20,7 +20,15 @@ export default defineNuxtConfig({
   modules: [
     '@nuxt/ui',
     '@nuxtjs/tailwindcss',
+    '@nuxt/icon',
   ],
+
+  icon: {
+    clientBundle: {
+      scan: true,
+      includeCustomCollections: true,
+    },
+  },
 
   ui: {
     global: true,

@@ -92,8 +92,10 @@ Resposta: `{ "YYYY-MM-DD": { tempo, isDestaque } }` para cada dia do mês.
 ## Destaques
 
 ### `GET /api/destaques/proximos`
-Próximos 30 dias (offset UTC-3) com `ordemDestaque >= 45` ou `diaSemana === 0`.
-Deduplica por diaLiturgicoId. Retorna `[{ id, nome, data, imagemUrl, ordemDestaque, tempo }]`.
+Próximos 30 dias (offset UTC-3) com `ordemDestaque >= 40` (Memória, Festas,
+Solenidades etc. — ver `constants/liturgia.ts`). Domingos "comuns" (sem festa/
+solenidade própria) não são listados. Deduplica por diaLiturgicoId.
+Retorna `[{ id, nome, data, imagemUrl, ordemDestaque, tempo }]`.
 
 ## Listas
 

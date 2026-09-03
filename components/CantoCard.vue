@@ -20,9 +20,9 @@
           :title="link.descricao || link.tipo"
           @click.stop
         >
-          {{ linkIcon(link.tipo) }}
+          <Icon :name="linkTipoIcon(link.tipo)" />
         </a>
-        <span class="expand-icon">{{ isExpanded ? '▲' : '▼' }}</span>
+        <span class="expand-icon"><Icon :name="isExpanded ? 'mdi:chevron-up' : 'mdi:chevron-down'" /></span>
       </div>
     </div>
 
@@ -37,7 +37,7 @@
 
     <!-- Fonte bíblica -->
     <div v-if="isExpanded && canto.fonteBiblica" class="fonte-biblica">
-      <span class="fonte-label">📖</span>
+      <Icon name="mdi:book-open-variant" />
       <span>{{ canto.fonteBiblica }}</span>
     </div>
   </div>
@@ -45,6 +45,8 @@
 
 <script setup lang="ts">
 import { renderCifra } from '~/composables/useCifra'
+import { linkTipoIcon } from '~/constants/links'
+import { parseJsonArray } from '~/utils/json'
 
 interface Link {
   id: number
@@ -66,24 +68,13 @@ interface Canto {
 const props = defineProps<{ canto: Canto }>()
 const isExpanded = ref(false)
 
-const artistas = computed(() => {
-  try { return JSON.parse(props.canto.artistas) as string[] } catch { return [] }
-})
+const artistas = computed(() => parseJsonArray<string>(props.canto.artistas))
 
-const anos = computed(() => {
-  try { return JSON.parse(props.canto.anos) as string[] } catch { return [] }
-})
+const anos = computed(() => parseJsonArray<string>(props.canto.anos))
 
 const cifraRenderizada = computed(() =>
   props.canto.cifra ? renderCifra(props.canto.cifra) : ''
 )
-
-function linkIcon(tipo: string) {
-  const icons: Record<string, string> = {
-    Cifra: '🎸', Partitura: '📄', Audio: '🔊', Video: '▶️',
-  }
-  return icons[tipo] || '🔗'
-}
 </script>
 
 <style scoped>

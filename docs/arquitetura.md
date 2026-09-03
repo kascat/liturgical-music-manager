@@ -80,10 +80,13 @@ Consequências:
 Ver a seção "Estrutura do Projeto" no [`AGENTS.md`](../AGENTS.md). Pontos-chave:
 
 - `pages/` → rotas de UI (file-based routing). `admin/` usa `layout: 'admin'`.
-- `components/` → componentes reutilizáveis (`ConfirmDialog`, `Toast`, `MediaEmbed`,
-  `LinksInput`, `SalvarLista`, `TagsInput`, `CantoCard`).
-- `composables/` → `useAuth`, `useCifra`.
-- `constants/` → `liturgia.ts` (slugs de tempo, momentos, prioridades, identificadores móveis).
+- `components/` → componentes reutilizáveis (`ConfirmDialog`, `BaseModal`, `Toast`,
+  `MediaEmbed`, `LinksInput`, `RemoteSelect`, `Pagination`, `TransposeControls`,
+  `SalvarLista`, `TagsInput`, `CantoCard`).
+- `composables/` → `useAuth`, `useAppToast` (toast global), `useCifra`.
+- `utils/` → `json.ts` (parse tolerante), `date.ts` (UTC-3).
+- `constants/` → `liturgia.ts` (slugs de tempo, momentos, prioridades, identificadores móveis),
+  `links.ts` (tipos + ícones de link).
 - `layouts/` → `default.vue` (pública) e `admin.vue` (exige login).
 - `server/api/` → rotas Nitro. `admin/` protegido (escrita; algumas leituras não — ver `docs/api/README.md`).
 - `server/utils/` → `prisma.ts`, `auth.ts`, motores litúrgicos.
@@ -102,8 +105,10 @@ Ver a seção "Estrutura do Projeto" no [`AGENTS.md`](../AGENTS.md). Pontos-chav
 - `<script setup lang="ts">`.
 - Leitura no setup: `useFetch`/`useAsyncData` (top-level await).
 - Ações e dados sob demanda: `$fetch` (POST/PUT/DELETE; `onMounted`/watchers).
-- CSS scoped; design tokens via variáveis globais.
-- Componentes de feedback reutilizáveis: `ConfirmDialog` e `Toast`.
+- CSS scoped; design tokens via variáveis globais. Classes de UI comuns são globais no
+  `main.css` (`.page-header`, `.data-table`, `.modal-*`, `.btn-icon`, badges etc.).
+- Ícones: componente global `<Icon>` (`@nuxt/icon`, coleção `mdi`).
+- Componentes de feedback reutilizáveis: `ConfirmDialog` e `Toast` (orquestrado por `useAppToast`).
 
 ### Prisma
 - Singleton em `server/utils/prisma.ts`.

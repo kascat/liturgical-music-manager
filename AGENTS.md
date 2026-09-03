@@ -32,7 +32,8 @@ dos tempos litúrgicos). Todo o conteúdo e código são em português do Brasil
 | ORM | **Prisma 5** | Provider **SQLite** |
 | Banco | **SQLite** | Arquivo `data/liturgy.db` (volume Docker) |
 | Auth | **JWT (jose)** em cookie httpOnly + **bcryptjs** (12 rounds) | Cookie `auth_token`, 7 dias |
-| Estilo | CSS custom properties em `assets/css/main.css` | Sem pré-processador; CSS scoped nos componentes |
+| Estilo | CSS custom properties em `assets/css/main.css` | Sem pré-processador; CSS scoped nos componentes + classes globais de UI centralizadas no main.css |
+| Ícones | **@nuxt/icon** (Iconify) + coleção **mdi** | Componente global `<Icon name="mdi:...">`; declarado no nuxt.config (vem junto do @nuxt/ui) |
 | Docx | **docx** (lib) | Exportação Word na tela de impressão |
 | Drag & drop | **vuedraggable** | (legado — não usado nas páginas atuais) |
 | Docker | 1 container (`node:20-slim`) | Dev com hot-reload, prod com volume |
@@ -127,18 +128,27 @@ bash devops/stop.sh
 │       ├── backup/index.vue   # Backup/restore do .db
 │       └── drive/index.vue    # Config do Google Drive
 ├── components/                # Componentes Vue reutilizáveis
-│   ├── ConfirmDialog.vue      # Modal de confirmação (overlay)
-│   ├── Toast.vue              # Notificação flutuante
+│   ├── ConfirmDialog.vue      # Modal de confirmação (construído sobre BaseModal)
+│   ├── BaseModal.vue          # Modal genérico (overlay + box + título + slot actions)
+│   ├── Toast.vue              # Notificação flutuante (orquestrada por useAppToast)
 │   ├── LinksInput.vue         # Gerenciador de links do canto (v-model)
+│   ├── RemoteSelect.vue       # Select com busca assíncrona (dias litúrgicos)
+│   ├── Pagination.vue         # Paginação ‹/› (lista de cantos)
+│   ├── TransposeControls.vue  # Controles de transposição de cifra (−/+/reset #/b)
 │   ├── TagsInput.vue          # Input de tags com autocomplete (não usado atualmente)
 │   ├── MediaEmbed.vue         # Player embed (YouTube/Drive/SoundCloud/Spotify/IG/FB)
 │   ├── SalvarLista.vue        # Salvar/atualizar lista (imprimir)
 │   └── CantoCard.vue          # Card de canto (não usado atualmente)
 ├── composables/
 │   ├── useAuth.ts             # Auth state global + login/logout/fetchUser
+│   ├── useAppToast.ts         # Toast global (mostrarToast) — NÃO usar o nome useToast (conflito com @nuxt/ui)
 │   └── useCifra.ts            # renderCifra, renderLetra, transposição de acordes
+├── utils/
+│   ├── json.ts                # parseJsonArray/parseJson (JSON-string tolerante)
+│   └── date.ts                # hojeLocal (UTC-3), formatarDataBR
 ├── constants/
-│   └── liturgia.ts            # TEMPOS, MOMENTOS, PRIORIDADES_LITURGICAS, IDENTIFICADORES_MOVEIS
+│   ├── liturgia.ts            # TEMPOS, MOMENTOS, PRIORIDADES_LITURGICAS, IDENTIFICADORES_MOVEIS
+│   └── links.ts               # LINK_TIPOS + linkTipoIcon (nome de ícone mdi por tipo)
 ├── layouts/
 │   ├── default.vue            # Topbar pública
 │   └── admin.vue              # Sidebar + topbar admin (exige login)
@@ -178,8 +188,11 @@ bash devops/stop.sh
 - Fetch de dados: `useFetch`/`useAsyncData` no setup para leitura; `$fetch` para ações
   (POST/PUT/DELETE) e para dados carregados sob demanda (`onMounted`/watchers).
 - CSS **scoped** por componente; use as variáveis do design system em vez de cores hardcoded.
-- Componentes de feedback: `ConfirmDialog` (ações destrutivas) e `Toast` (`{ msg, tipo }`
-  com auto-limpeza). Em `imprimir`/`listas` há toasts próprios simples.
+- Classes de UI comuns ficam **globais** no `main.css` (`.page-header`, `.back-btn`,
+  `.btn-icon`, `.data-table`, `.modal-*`, badges, `.transpose-*` etc.) — não duplicar
+  em CSS scoped de página.
+- Componentes de feedback: `ConfirmDialog` (ações destrutivas) e `useAppToast` + `<Toast>`
+  (global). Ícones via `<Icon name="mdi:...">` (`@nuxt/icon`).
 - Navegação interna sempre via `NuxtLink`/`navigateTo` (PWA-friendly, sem abrir abas).
 
 ### 6.2 Design System (`assets/css/main.css`)
@@ -189,9 +202,13 @@ Variáveis principais em `:root`:
   (cinza), `--color-quaresma` (roxo), `--color-semana-santa` (vermelho),
   `--color-tempo-comum` (verde), cada uma com `-soft`.
 - Primária: `--color-primary` `#7c4d2f` (marrom) + `-soft`/`-dark`.
+- Status semânticos: `--color-danger/success/warning/info` com variantes `-soft`/`-dark`
+  (usadas em badges e estados).
 - Classes utilitárias: `.btn` (+ `.btn-primary/.btn-secondary/.btn-danger/.btn-sm`),
-  `.card`, `.form-input/.form-select/.form-textarea/.form-label/.form-group`,
+  `.card`, `.form-input/.form-select/.form-textarea/.form-label/.form-group/.form-row`,
   `.tempo-badge`, `.tempo-<slug>` (cores), `.cifra`, `.cifra-acordes`, `.separador`.
+- Classes globais de UI (estados/botões/tabelas/modais/tags/badges/transposição):
+  ver lista completa em `docs/frontend.md`.
 - Fundo do `body`: `background.webp` repetido com overlay branco semitransparente.
 
 ### 6.3 Cifras (`composables/useCifra.ts`)
@@ -231,6 +248,13 @@ Variáveis principais em `:root`:
   (`prisma/seed.ts`) é idempotente e **atualiza identificadores** em bancos existentes.
 - Alterações **não commitadas** na branch. Para aplicar em banco existente:
   `prisma migrate deploy` → `npm run db:seed` → reset dos anos em `/admin/calendario`.
+- **Frontend refatorado** (fases concluídas, aguardando teste do usuário): classes de UI
+  globais no `main.css`, composables/util/constants compartilhados (`useAppToast`,
+  `parseJsonArray`, `hojeLocal`, `linkTipoIcon`), novos componentes (`BaseModal`,
+  `RemoteSelect`, `Pagination`, `TransposeControls`), ícones `@nuxt/icon` (mdi) no lugar
+  de emojis/caracteres, toasts unificados via `useAppToast`. Ajustes de comportamento:
+  data fixa (DD/MM) na tela de dias, tela do Drive sem credenciais (só link+email),
+  destaques da home só `ordemDestaque >= 40`. Detalhes em `docs/frontend.md`.
 - Ver `docs/plans/calendario-v2.md` (histórico) e `docs/calendario-liturgico.md` (atual).
 
 ---
@@ -263,7 +287,10 @@ Variáveis principais em `:root`:
   (`/admin/calendario` → reset) para que a tabela `Calendario` seja repopulada.
 
 ### Frontend
-- Reaproveite `ConfirmDialog`/`Toast` em vez de reinventar modais/toasts.
+- Reaproveite `ConfirmDialog`/`BaseModal`/`useAppToast`+`<Toast>` em vez de reinventar
+  modais/toasts.
+- Ícones sempre via `<Icon name="mdi:...">` (`@nuxt/icon`); não use caracteres/emojis
+  como ícones. Nomes por tipo de link vêm de `constants/links.ts`.
 - `useAuth()` é o único ponto de autenticação no cliente (state global `auth_user`).
 - Não use `alert()`/`console.log` de debug em código que vai para commit.
 

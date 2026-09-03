@@ -19,13 +19,10 @@ export default defineEventHandler(async () => {
   const entradas = await prisma.calendario.findMany({
     where: {
       data: { gte: dataInicio, lte: dataFim },
-      // Incluir dias em destaque (ordemDestaque > 0) E também todos os domingos (diaSemana = 0)
+      // Apenas prioridade alta (Memória=40 em diante — conferir constants/liturgia.ts).
+      // Domingos "comuns" (sem solenidade/festa própria) não são listados.
       diaLiturgico: {
-        OR: [
-          // 45 = Festas (conferir arquivo constants/liturgia.ts)
-          { ordemDestaque: { gte: 45 } },
-          { diaSemana: 0 },
-        ],
+        ordemDestaque: { gte: 40 },
       },
     },
     include: { diaLiturgico: { include: { semana: true } } },
