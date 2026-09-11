@@ -37,12 +37,51 @@ necessidade. Item marcado como "✅" indica concluído.
 ## Cantos e cifras
 
 - [ ] **Busca full-text** de cantos (nome, letra, artistas) — hoje a busca é `contains`
-      simples no Prisma.
+      simples no Prisma. Obs.: a busca por nome/artistas/fonte já é **acento-insensível**
+      (normalização em memória na rota `GET /api/cantos`).
 - [ ] Importação de cantos via `.docx`.
 - [ ] Editor rich text para cifras (mantendo monospace do Word) — hoje é `contenteditable`
       com negrito apenas.
 - [ ] Exportação para **PDF**.
 - [ ] Transposição de cifra na tela do canto já existe; avaliar persistir tom favorito.
+- [ ] **Modo de visualização "Partitura"** (embed do link do tipo Partitura) nas telas
+      `/lista` e `/canto/[id]`, com marcação por link (`exibirPartitura`).
+      Ver `docs/plans/partitura-embed-e-cifra-canto.md`.
+- [ ] **Corrigir largura da cifra na tela do canto**: texto largo não deve ser cortado
+      dentro do bloco (seguir o padrão de largura da impressão/lista; sem quebra de linha).
+      Ver `docs/plans/partitura-embed-e-cifra-canto.md`.
+
+## Tela de lista (`/lista`)
+
+- [x] **Rodada 1 — visual/UX**: cabeçalho com título editável e ações ghost, ações da
+      lista integradas ao título (só no modo edição), sidebar de edição colapsável com
+      drag & drop na ordenação, busca de cantos flutuante (Teleport), botão "Abrir canto"
+      só-ícone e barra negrito/transposição na mesma linha.
+- [x] **Rodada 2 — estrutural**: `utils/file.ts` (`sanitizeFilename`, `baixarBlob`) reusado
+      em lista/backup/canto; helpers `obterCanto`/`obterEditor`/`limparEstadoCanto` (dedupe);
+      tipos em `types/lista.ts`; componentes `ListaHeader`, `ListaSidebar` e `ListaCantoCard`
+      (editor acessado por refs, sem `document.querySelector`).
+- [x] **Rota renomeada** `/imprimir` → `/lista` (com redirect 301) e botão "Editar cantos da lista".
+- [x] **Scroll independente** do menu lateral de edição (sticky abaixo da topbar do layout
+      via `--app-topbar-h`).
+
+## Site público e Acervo
+
+> Detalhes, requisitos e rascunhos de mensagens em
+> [`site-publico-e-acervo.md`](site-publico-e-acervo.md).
+
+- [ ] **Acervo de partituras/documentos**: página pública com busca por nome e lista
+      paginada/scroll infinito (leve); upload pelo admin; avisos de envio e de direitos
+      autorais. Decidir armazenamento (BLOB no SQLite × pasta + backup) — regra de ouro 9.
+- [ ] **Menu superior público**: mais fino/fonte menor, logo à esquerda, itens
+      **expansivos** e botão **"Entrar"** (ícone de usuário) à direita; responsivo.
+- [ ] **Tela inicial**: mais conteúdo (explicação, como gerar listas), CTA para o
+      calendário, "Próximos dias" com colunas dinâmicas (2×1) e imagem ~2× maior,
+      coluna lateral direita (estilo blog).
+- [ ] **Calendário em tela dedicada** (home fica com resumo/CTA).
+- [ ] **Busca pública de cantos** (similar à do admin, sem ações administrativas).
+- [ ] **Página Contato + Sobre** editável pelo admin + tabela de infos gerais do site
+      (`SiteInfo`), migrando os dados da tela do Drive para o BD.
 
 ## Mídia
 

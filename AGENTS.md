@@ -116,7 +116,8 @@ bash devops/stop.sh
 │   ├── index.vue              # Home — calendário visual + próximos destaques
 │   ├── dia/[data].vue         # Cantos e dia litúrgico de uma data
 │   ├── canto/[id].vue         # Detalhe do canto (cifra, player, links)
-│   ├── imprimir.vue           # Tela de impressão/edição/exportação
+│   ├── lista.vue              # Tela de lista (visualização/edição/exportação)
+│   ├── imprimir.vue           # Redirect legado → /lista
 │   ├── listas/index.vue       # Listas públicas de cantos
 │   └── admin/                 # Painel admin (layout admin.vue)
 │       ├── login.vue          # layout: false (página isolada)
@@ -135,9 +136,12 @@ bash devops/stop.sh
 │   ├── RemoteSelect.vue       # Select com busca assíncrona (dias litúrgicos)
 │   ├── Pagination.vue         # Paginação ‹/› (lista de cantos)
 │   ├── TransposeControls.vue  # Controles de transposição de cifra (−/+/reset #/b)
+│   ├── ListaHeader.vue        # Cabeçalho da tela /lista (título editável + ações)
+│   ├── ListaSidebar.vue       # Painel de edição da /lista (opções, busca, ordenação)
+│   ├── ListaCantoCard.vue     # Card de um canto na /lista (cifra + editor)
 │   ├── TagsInput.vue          # Input de tags com autocomplete (não usado atualmente)
 │   ├── MediaEmbed.vue         # Player embed (YouTube/Drive/SoundCloud/Spotify/IG/FB)
-│   ├── SalvarLista.vue        # Salvar/atualizar lista (imprimir)
+│   ├── SalvarLista.vue        # Ações da lista (salvar/atualizar/cópia) — integrado ao cabeçalho
 │   └── CantoCard.vue          # Card de canto (não usado atualmente)
 ├── composables/
 │   ├── useAuth.ts             # Auth state global + login/logout/fetchUser
@@ -145,7 +149,10 @@ bash devops/stop.sh
 │   └── useCifra.ts            # renderCifra, renderLetra, transposição de acordes
 ├── utils/
 │   ├── json.ts                # parseJsonArray/parseJson (JSON-string tolerante)
-│   └── date.ts                # hojeLocal (UTC-3), formatarDataBR
+│   ├── date.ts                # hojeLocal (UTC-3), formatarDataBR
+│   └── file.ts                # sanitizeFilename, baixarBlob (download no cliente)
+├── types/
+│   └── lista.ts               # CantoImpressao, LinkImpressao, OpcoesImpressao
 ├── constants/
 │   ├── liturgia.ts            # TEMPOS, MOMENTOS, PRIORIDADES_LITURGICAS, IDENTIFICADORES_MOVEIS
 │   └── links.ts               # LINK_TIPOS + linkTipoIcon (nome de ícone mdi por tipo)
@@ -165,6 +172,7 @@ bash devops/stop.sh
 │   └── utils/
 │       ├── auth.ts            # JWT/bcrypt/requireAuth
 │       ├── prisma.ts          # Singleton do PrismaClient
+│       ├── text.ts            # normalizarTexto (busca acento-insensível)
 │       └── liturgical-calendar.ts    # MOTOR ÚNICO (cálculo + identificadores + gerador)
 ├── prisma/
 │   ├── schema.prisma
@@ -188,9 +196,12 @@ bash devops/stop.sh
 - Fetch de dados: `useFetch`/`useAsyncData` no setup para leitura; `$fetch` para ações
   (POST/PUT/DELETE) e para dados carregados sob demanda (`onMounted`/watchers).
 - CSS **scoped** por componente; use as variáveis do design system em vez de cores hardcoded.
-- Classes de UI comuns ficam **globais** no `main.css` (`.page-header`, `.back-btn`,
-  `.btn-icon`, `.data-table`, `.modal-*`, badges, `.transpose-*` etc.) — não duplicar
+- Classes de UI comuns ficam **globais** no `main.css` (`.page-header`, `.btn-icon`,
+  `.btn-ghost-*`, `.data-table`, `.modal-*`, badges, `.transpose-*` etc.) — não duplicar
   em CSS scoped de página.
+- Botões de cabeçalho: ícone colorido + tooltip via
+  `.btn.btn-ghost.btn-ghost-<cor>.icon-btn`; sem ícone, mantém o rótulo com o mesmo
+  visual ghost (`.btn.btn-ghost.btn-ghost-<cor>`).
 - Componentes de feedback: `ConfirmDialog` (ações destrutivas) e `useAppToast` + `<Toast>`
   (global). Ícones via `<Icon name="mdi:...">` (`@nuxt/icon`).
 - Navegação interna sempre via `NuxtLink`/`navigateTo` (PWA-friendly, sem abrir abas).
@@ -255,6 +266,15 @@ Variáveis principais em `:root`:
   de emojis/caracteres, toasts unificados via `useAppToast`. Ajustes de comportamento:
   data fixa (DD/MM) na tela de dias, tela do Drive sem credenciais (só link+email),
   destaques da home só `ordemDestaque >= 40`. Detalhes em `docs/frontend.md`.
+- **Tela `/lista` (antes `/imprimir`) redesenhada (Rodadas 1 e 2 concluídas)**: cabeçalho
+  com título editável e ações ghost (`ListaHeader`), sidebar de edição colapsável
+  (`ListaSidebar`, com drag & drop, busca flutuante e opções), card de canto (`ListaCantoCard`,
+  editor por refs), ações da lista integradas (`SalvarLista`). `utils/file.ts`, helpers
+  (`obterCanto`/`obterEditor`/`limparEstadoCanto`) e tipos em `types/lista.ts`. A rota
+  `/imprimir` virou redirect 301 → `/lista`. Ver `docs/plans/roadmap.md`.
+- Busca de cantos (`GET /api/cantos`) agora é **acento-insensível** (`server/utils/text.ts`).
+- Ideias futuras anotadas em `docs/plans/partitura-embed-e-cifra-canto.md` (modo partitura
+  + largura da cifra na tela do canto).
 - Ver `docs/plans/calendario-v2.md` (histórico) e `docs/calendario-liturgico.md` (atual).
 
 ---
@@ -329,3 +349,9 @@ Ajuste o AGENTS.md se alguma mudança que está prevista de ser feita for conclu
   sob a 6ª semana da Quaresma.
 - **Healthcheck** do docker-compose usa `wget`, mas o Dockerfile instala `curl`; e o
   `docker-compose.dev.yml` usa `apk` numa imagem Debian (não se aplica). Correções futuras.
+- **Build local exige Node ≥ 20.12**: em Node 20.11 o `@nuxt/cli` falha
+  (`node:util` sem `styleText`). Prefira buildar via Docker (`node:20-slim`) ou atualize o Node.
+- **`.nuxt`/`.output` não devem misturar modos**: alternar `npm run build` (produção) e
+  `npm run dev` sem limpar pode deixar artefatos stale (erro
+  `#internal/nuxt/paths is not defined`). Se ocorrer: `rm -rf .nuxt .output` e gere de novo.
+  Nunca rode `node .nuxt/dist/server/server.mjs` diretamente (produção usa `.output/server/index.mjs`).

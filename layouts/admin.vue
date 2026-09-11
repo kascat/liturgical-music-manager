@@ -64,7 +64,7 @@
         </div>
         <div class="topbar-right">
           <span class="topbar-user">{{ user?.name }}</span>
-          <button class="btn btn-secondary btn-sm" @click="logout">Sair</button>
+          <button class="btn btn-ghost btn-sm" @click="logout">Sair</button>
         </div>
       </header>
 

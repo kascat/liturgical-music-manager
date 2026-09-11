@@ -1,4 +1,5 @@
 import { prisma } from '~/server/utils/prisma'
+import { normalizarTexto } from '~/server/utils/text'
 
 export default defineEventHandler(async (event) => {
   const query = getQuery(event)
@@ -11,17 +12,10 @@ export default defineEventHandler(async (event) => {
     if (query.rascunho !== undefined) andWhere.push({ rascunho: query.rascunho === 'true' })
     if (query.sugestao !== undefined) andWhere.push({ sugestao: query.sugestao === 'true' })
 
-    // Busca em nome, artistas (JSON string) e fonteBiblica
-    if (query.busca) {
-      const termo = String(query.busca)
-      andWhere.push({
-        OR: [
-          { nome: { contains: termo } },
-          { artistas: { contains: termo } },
-          { fonteBiblica: { contains: termo } },
-        ],
-      })
-    }
+    // Busca em nome, artistas (JSON string) e fonteBiblica.
+    // Acentos são ignorados (ex.: "amem" encontra "Amém") — filtro em memória,
+    // já que o SQLite/Prisma não fazem unaccent.
+    const buscaNorm = query.busca ? normalizarTexto(query.busca) : ''
 
     // Filtro por dia litúrgico através da relação CantoDia
     if (query.diaId) {
@@ -51,19 +45,32 @@ export default defineEventHandler(async (event) => {
     const porPagina = Number(query.porPagina) || 20
     const skip = (pagina - 1) * porPagina
 
+    const select = {
+      id: true,
+      nome: true,
+      artistas: true,
+      fonteBiblica: true,
+      momentos: true,
+      rascunho: true,
+      sugestao: true,
+    }
+
+    if (buscaNorm) {
+      // Busca acento-insensível: traz o conjunto que atende aos demais filtros
+      // e filtra/pagina em memória.
+      const todos = await prisma.canto.findMany({ where, select, orderBy: { id: 'desc' } })
+      const filtrados = todos.filter((c) =>
+        [c.nome, c.artistas, c.fonteBiblica].some((v) => normalizarTexto(v).includes(buscaNorm))
+      )
+      const cantos = filtrados.slice(skip, skip + porPagina)
+      return { cantos, total: filtrados.length, pagina, porPagina, totalPaginas: Math.ceil(filtrados.length / porPagina) }
+    }
+
     const [cantos, total] = await Promise.all([
       prisma.canto.findMany({
         where,
         // Para listagem, retornar apenas campos exibidos na tabela
-        select: {
-          id: true,
-          nome: true,
-          artistas: true,
-          fonteBiblica: true,
-          momentos: true,
-          rascunho: true,
-          sugestao: true,
-        },
+        select,
         orderBy: { id: 'desc' },
         skip,
         take: porPagina,

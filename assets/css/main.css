@@ -57,6 +57,9 @@
   --radius-sm: 6px;
   --radius-md: 10px;
   --radius-lg: 16px;
+
+  /* Altura da topbar do layout (para posicionar elementos sticky abaixo dela) */
+  --app-topbar-h: 65px;
 }
 
 /* ── Variantes de badge/status (semânticas) ── */
@@ -174,6 +177,40 @@ a:hover { text-decoration: underline; }
 .btn-danger:hover { background: #f9d6d4; }
 .btn-sm { padding: 0.3rem 0.7rem; font-size: 0.8rem; }
 
+/* Botões "ghost": transparentes, cor no ícone/texto, tint leve no hover */
+.btn-ghost {
+  background: transparent;
+  color: var(--text-secondary);
+  border: none;
+}
+.btn-ghost:hover { background: var(--bg-hover); color: var(--text-primary); }
+.btn-ghost-primary { color: var(--color-primary); }
+.btn-ghost-primary:hover { background: var(--color-primary-soft); color: var(--color-primary-dark); }
+.btn-ghost-info { color: var(--color-info-dark); }
+.btn-ghost-info:hover { background: var(--color-info-soft); }
+.btn-ghost-success { color: var(--color-success-dark); }
+.btn-ghost-success:hover { background: var(--color-success-soft); }
+.btn-ghost-warning { color: var(--color-warning-dark); }
+.btn-ghost-warning:hover { background: var(--color-warning-soft); color: var(--color-warning-dark); }
+.btn-ghost-danger { color: var(--color-danger); }
+.btn-ghost-danger:hover { background: var(--color-danger-soft); }
+.icon-btn {
+  width: 2.5rem;
+  height: 2.5rem;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  flex-shrink: 0;
+  font-size: 1.25rem;
+}
+.icon-btn-sm {
+  width: 2rem;
+  height: 2rem;
+  font-size: 1rem;
+}
+
 .card {
   background: var(--bg-primary);
   border: 1px solid var(--border-color);
@@ -280,18 +317,6 @@ a:hover { text-decoration: underline; }
 }
 
 /* ── Botões de estado ── */
-.back-btn {
-  font-size: 0.875rem;
-  color: var(--text-muted);
-  padding: 0.4rem 0.75rem;
-  border: 1px solid var(--border-color);
-  border-radius: var(--radius-sm);
-  background: none;
-  cursor: pointer;
-  white-space: nowrap;
-}
-.back-btn:hover { background: var(--bg-hover); }
-
 .btn-icon {
   background: none;
   border: 1px solid var(--border-color);
@@ -416,6 +441,9 @@ a.btn-icon:hover { color: var(--color-primary); }
   line-height: 1;
   font-size: 0.9rem;
   color: var(--text-secondary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 }
 .tp-btn:hover, .acc-btn:hover { background: var(--bg-hover); }
 .tp-btn { font-size: 1rem; }
@@ -426,3 +454,8 @@ a.btn-icon:hover { color: var(--color-primary); }
 .acc-toggle { display: inline-flex; gap: 0.25rem; margin-left: 0.25rem; }
 .acc-btn.active { border-color: var(--color-primary); color: var(--color-primary); background: var(--color-primary-soft); font-weight: 700; }
 .acc-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* Impressão: ocultar elementos marcados (funciona também dentro de componentes) */
+@media print {
+  .no-print { display: none !important; }
+}

@@ -82,14 +82,15 @@ Ver a seção "Estrutura do Projeto" no [`AGENTS.md`](../AGENTS.md). Pontos-chav
 - `pages/` → rotas de UI (file-based routing). `admin/` usa `layout: 'admin'`.
 - `components/` → componentes reutilizáveis (`ConfirmDialog`, `BaseModal`, `Toast`,
   `MediaEmbed`, `LinksInput`, `RemoteSelect`, `Pagination`, `TransposeControls`,
-  `SalvarLista`, `TagsInput`, `CantoCard`).
+  `ListaHeader`, `ListaSidebar`, `ListaCantoCard`, `SalvarLista`, `TagsInput`, `CantoCard`).
 - `composables/` → `useAuth`, `useAppToast` (toast global), `useCifra`.
-- `utils/` → `json.ts` (parse tolerante), `date.ts` (UTC-3).
+- `utils/` → `json.ts` (parse tolerante), `date.ts` (UTC-3), `file.ts` (sanitizar nome/download).
+- `types/` → `lista.ts` (`CantoImpressao`, `LinkImpressao`, `OpcoesImpressao`).
 - `constants/` → `liturgia.ts` (slugs de tempo, momentos, prioridades, identificadores móveis),
   `links.ts` (tipos + ícones de link).
 - `layouts/` → `default.vue` (pública) e `admin.vue` (exige login).
 - `server/api/` → rotas Nitro. `admin/` protegido (escrita; algumas leituras não — ver `docs/api/README.md`).
-- `server/utils/` → `prisma.ts`, `auth.ts`, motores litúrgicos.
+- `server/utils/` → `prisma.ts`, `auth.ts`, `text.ts` (normalização de busca), motores litúrgicos.
 - `prisma/` → schema, seed, migrations.
 - `assets/css/main.css` → design system.
 

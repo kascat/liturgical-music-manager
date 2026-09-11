@@ -1,12 +1,12 @@
 <template>
   <div class="canto-page">
     <header class="canto-header">
-      <button class="back-btn" @click="$router.back()"><Icon name="mdi:chevron-left" /> Voltar</button>
+      <button class="btn btn-ghost icon-btn" aria-label="Voltar" title="Voltar" @click="$router.back()"><Icon name="mdi:chevron-left" /></button>
       <div class="top-btns">
-        <NuxtLink v-if="estaLogado" :to="`/admin/cantos/${id}`" class="btn btn-secondary btn-sm">
-          <Icon name="mdi:pencil-outline" /> Editar
+        <NuxtLink v-if="estaLogado" :to="`/admin/cantos/${id}`" class="btn btn-ghost btn-ghost-warning icon-btn" aria-label="Editar" title="Editar">
+          <Icon name="mdi:pencil-outline" />
         </NuxtLink>
-        <NuxtLink v-if="canto" :to="`/imprimir?cantos=${canto.id}`" class="btn btn-secondary btn-sm"><Icon name="mdi:printer-outline" /> Imprimir</NuxtLink>
+        <NuxtLink v-if="canto" :to="`/lista?cantos=${canto.id}`" class="btn btn-ghost btn-ghost-primary icon-btn" aria-label="Imprimir" title="Imprimir"><Icon name="mdi:printer-outline" /></NuxtLink>
       </div>
     </header>
 
@@ -203,16 +203,7 @@ async function download(link: object) {
       if (match) filename = match[1]
     }
 
-    // criar download automático
-    const linkEl = document.createElement('a')
-    linkEl.href = URL.createObjectURL(blob)
-    linkEl.download = filename
-
-    document.body.appendChild(linkEl)
-    linkEl.click()
-    linkEl.remove()
-
-    URL.revokeObjectURL(linkEl.href)
+    baixarBlob(blob, filename)
 
   } catch (err: any) {
     console.error(err.message || 'Falha no download')
@@ -228,9 +219,6 @@ useHead({ title: canto.value ? canto.value.nome : 'Detalhes do Canto' })
 <style scoped>
 .canto-page { max-width: 680px; margin: 0 auto; padding: 1.5rem 1rem; }
 .canto-header { margin-bottom: 1.25rem; display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; }
-.back-btn { font-size: 0.875rem; color: var(--text-muted); padding: 0.4rem 0.75rem; border: 1px solid var(--border-color); border-radius: var(--radius-sm); background: none; cursor: pointer; }
-.back-btn:hover { background: var(--bg-hover); }
-
 .canto-meta-header { background: var(--bg-primary); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.5rem; margin-bottom: 1rem; }
 .canto-titulo { font-family: var(--font-display); font-size: 1.75rem; margin: 0 0 0.875rem; }
 .canto-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.75rem; }

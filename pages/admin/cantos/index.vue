@@ -2,7 +2,7 @@
   <div class="cantos-list-page">
     <div class="page-header">
       <h1>Cantos</h1>
-      <NuxtLink to="/admin/cantos/novo" class="btn btn-primary"><Icon name="mdi:plus" /> Novo canto</NuxtLink>
+      <NuxtLink to="/admin/cantos/novo" class="btn btn-ghost btn-ghost-success icon-btn" aria-label="Novo canto" title="Novo canto"><Icon name="mdi:plus" /></NuxtLink>
     </div>
 
     <div class="filtros card">

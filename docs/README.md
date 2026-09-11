@@ -25,6 +25,8 @@ o comportamento do sistema.
 | [`plans/calendario-v2.md`](plans/calendario-v2.md) | Histórico: reescrita do gerador do calendário (v2) — **concluída** |
 | [`plans/semanas-tempo-comum.md`](plans/semanas-tempo-comum.md) | Semanas do Tempo Comum (domingo inicia a semana) — **concluído** |
 | [`plans/tempo-natal-dias.md`](plans/tempo-natal-dias.md) | Dias do Tempo do Natal (Oitava + antes/depois da Epifania) — **concluído** |
+| [`plans/partitura-embed-e-cifra-canto.md`](plans/partitura-embed-e-cifra-canto.md) | Planejado: modo partitura (embed) + largura da cifra na tela do canto |
+| [`plans/site-publico-e-acervo.md`](plans/site-publico-e-acervo.md) | Planejado: acervo de partituras, navegação/home públicas, contato+sobre |
 | [`plans/roadmap.md`](plans/roadmap.md) | Funcionalidades futuras e ideias |
 
 ---

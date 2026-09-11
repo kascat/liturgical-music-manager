@@ -34,7 +34,7 @@ useHead({ title: 'Listas de cantos' })
 const { data: listas, pending } = await useFetch<any[]>('/api/listas', { query: { publica: 'true' } })
 
 function urlLista(lista: any) {
-  return `/imprimir?cantos=${lista.cantos}&nome=${encodeURIComponent(lista.nome)}&publica=${lista.publica}&listaId=${lista.id}`
+  return `/lista?cantos=${lista.cantos}&nome=${encodeURIComponent(lista.nome)}&publica=${lista.publica}&listaId=${lista.id}`
 }
 
 function formatarData(iso: string) {
