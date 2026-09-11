@@ -47,7 +47,9 @@ Esta documentação cobre as **páginas**, **componentes**, **composables** e o
 
 Classes **globais** centralizadas (não duplicar em CSS scoped de página):
 - Cabeçalhos/estados: `.page-header` (+ `h1`), `.loading-state`, `.empty-state`, `.empty-table`
-- Botões: `.back-btn`, `.btn-icon` / `.btn-icon-danger`, `.btn-icon-danger:hover`
+- Botões: `.btn-icon` / `.btn-icon-danger` (ações de tabela); botões de cabeçalho usam
+  `.btn.btn-ghost.btn-ghost-<cor>.icon-btn` (ícone colorido + tooltip) ou
+  `.btn.btn-ghost.btn-ghost-<cor>` quando não há ícone (mantém o rótulo).
 - Tabelas de dados (admin): wrapper `.data-table` (estilos de `table/th/td`, `.td-nome`,
   `.td-info`, `.td-meta`, `.td-acoes`)
 - Modal genérico: `.modal-overlay`, `.modal-box` (+ `.large`), `.modal-actions`
@@ -94,6 +96,7 @@ Toast global compartilhado (uma mensagem por vez na aplicação).
 ### Arquivos de apoio (`utils/`, `constants/`)
 - `utils/json.ts` — `parseJsonArray<T>()` (parse tolerante de JSON-string/arrays).
 - `utils/date.ts` — `hojeLocal()` (data atual em UTC-3) e `formatarDataBR()`.
+- `utils/file.ts` — `sanitizeFilename()` e `baixarBlob()` (download no cliente).
 - `constants/links.ts` — `LINK_TIPOS`, `linkTipoIcon(tipo)` (nome `mdi:` por tipo de link).
 - `constants/liturgia.ts` — `TEMPOS`, `MOMENTOS`, `PRIORIDADES_LITURGICAS`, `IDENTIFICADORES_MOVEIS`.
 
@@ -114,7 +117,7 @@ Toast global compartilhado (uma mensagem por vez na aplicação).
   senão féria, senão primeiro), subtítulos (demais dias), imagem.
 - Lista de cantos agrupados por **momento da missa**, com prioridade: dia → semana → genérico.
 - Tags de origem (nome do dia / "da semana") e badge "Sugestão".
-- Checkbox de seleção para impressão → `/imprimir?cantos=id,id,...`.
+- Checkbox de seleção para impressão → `/lista?cantos=id,id,...`.
 - Link para Pocket Terço (`https://pocketterco.com.br/liturgia/dd/mm/aaaa`).
 
 ### `/canto/[id]` — Detalhe do canto (`pages/canto/[id].vue`)
@@ -125,24 +128,27 @@ Toast global compartilhado (uma mensagem por vez na aplicação).
   não-YouTube de tipo Audio/Video.
 - "Editar" (só logado) e "Imprimir".
 
-### `/imprimir` — Impressão/edição/exportação (`pages/imprimir.vue`)
+### `/lista` — Lista (visualização/edição/exportação) (`pages/lista.vue`)
 - Query: `?cantos=1,2,3&nome=...&publica=true&listaId=...`
+- Rota antiga `/imprimir` redireciona (301) para `/lista` preservando a query.
+- Cabeçalho (`ListaHeader`): título editável no modo edição; ações ghost (editar/compartilhar/
+  imprimir/Word); ações da lista (`SalvarLista`) integradas ao título e visíveis só no modo edição.
 - Modo normal: lista de cantos pronta para impressão (`window.print()`).
-- Modo edição:
-  - Buscar/adicionar cantos (`GET /api/cantos`, sem sugestões).
-  - Ordenar (▲▼), remover.
+- Modo edição (sidebar `ListaSidebar`):
+  - Buscar/adicionar cantos (`GET /api/cantos`, sem sugestões) — resultados flutuantes.
+  - Ordenar por **drag & drop** e botões ▲▼; remover.
   - Opções de impressão: cifras, ritmo, momento, artista, fonte bíblica, links.
   - Transposição **individual por canto** (referência: `htmlBaseById` para reaplicar
     transposição sem perder edições).
-  - Editor `contenteditable` com negrito (toolbar) — preserva edições no `.docx`.
+  - Editor `contenteditable` (`ListaCantoCard`) com negrito — preserva edições no `.docx`.
   - Ocultar acordes via CSS `.hide-chords` (sem alterar o texto).
-- Exportar `.docx` (`POST /api/cantos/exportar-docx`).
+- Exportar `.docx` (`POST /api/cantos/exportar-docx`); nome do arquivo sanitizado (`utils/file.ts`).
 - Compartilhar (Web Share API ou clipboard).
 - `SalvarLista` (só logado): salvar/atualizar/copiar lista (`/api/listas`).
 
 ### `/listas` — Listas públicas (`pages/listas/index.vue`)
 - `GET /api/listas?publica=true`.
-- Card por lista → `/imprimir?cantos=...&nome=...&publica=true&listaId=...`.
+- Card por lista → `/lista?cantos=...&nome=...&publica=true&listaId=...`.
 
 ---
 
@@ -204,13 +210,16 @@ Todas usam `definePageMeta({ layout: 'admin' })` (exceto `login.vue`: `layout: f
 |---|---|---|
 | `ConfirmDialog.vue` | admin (exclusões/reset/restore) | Modal de confirmação construído sobre `BaseModal`. Props: `title`, `message` (v-html), `confirmText`, `cancelText`. Emite `confirm`/`cancel`. Clique no overlay = cancel. |
 | `BaseModal.vue` | `ConfirmDialog`, modais de form (`dias`, `calendario`) | Overlay + caixa + título + slot `actions`. Props: `title`, `large`. Emite `close`. Estilos globais `.modal-*`. |
+| `ListaHeader.vue` | `/lista` | Cabeçalho da lista: título editável (modo edição), contagem e ações ghost. Props: `nome`, `modoEdicao`, `exportando`, `isLoggedIn`, `cantosQuery`, `totalCantos`. Emite `voltar`, `update:nome`, `toggle-edicao`, `compartilhar`, `imprimir`, `exportar`. |
+| `ListaSidebar.vue` | `/lista` (modo edição) | Painel de edição colapsável: opções de impressão, busca/adicionar cantos (resultados flutuantes via Teleport) e ordenação (drag & drop + steppers). Props: `opcoes`, `cantos`. Emite `update:cantos`, `alterado`, `remover`. |
+| `ListaCantoCard.vue` | `/lista` | Card de um canto: cabeçalho/meta/links, barra negrito+transposição e editor `contenteditable`. Expõe `getEditorEl()` (refs por componente). Props: `canto`, `opcoes`, `modoEdicao`, `transpose`, `preferFlats`. Emite `update:transpose`, `update:preferFlats`, `reset`, `negrito`, `selecao`, `editor-input`. |
 | `RemoteSelect.vue` | `/admin/cantos` (filtro dia), `/admin/calendario` (form) | Select com busca assíncrona (`fetchUrl` → `{ id, nome }`). Props: `modelValue`, `fetchUrl`, `selecionadoNome`. Emite `update:modelValue`, `selecionar`, `limpar`. |
 | `Pagination.vue` | `/admin/cantos` (lista) | Botões ‹/› + "X / Y". Props: `pagina`, `totalPaginas`. Emite `update:pagina`. |
-| `TransposeControls.vue` | `/canto/[id]`, `/imprimir` | Controles de transposição (−/valor/+/reset `#`/`b`). Props: `modelValue`, `preferFlats`, `min`/`max`, `showReset`, `showAccidentalToggle`. Emite `update:modelValue`/`update:preferFlats`. O reset fica à esquerda do "−" e reserva espaço (não pula o layout). |
+| `TransposeControls.vue` | `/canto/[id]`, `/lista` | Controles de transposição (−/valor/+/reset `#`/`b`). Props: `modelValue`, `preferFlats`, `min`/`max`, `showReset`, `showAccidentalToggle`. Emite `update:modelValue`/`update:preferFlats`. O reset fica à esquerda do "−" e reserva espaço (não pula o layout). |
 | `Toast.vue` | várias páginas | Toast fixo inferior direito. Props: `message`, `type` (`ok|erro|info`). Exibição orquestrada por `useAppToast`. |
 | `LinksInput.vue` | form de canto | Gerencia links do canto (v-model `LinkForm[]`). Máximo **1** link Video/Audio com `exibirVisualizacao`. |
 | `MediaEmbed.vue` | `/canto/[id]` | Embed responsivo por plataforma (ver tabela abaixo). Prop: `url`. |
-| `SalvarLista.vue` | `/imprimir` | Salvar/atualizar/copiar lista (logado). Sincroniza query string. Feedback via `useAppToast`. |
+| `SalvarLista.vue` | `/lista` (cabeçalho) | Ações da lista: pública, salvar/atualizar/cópia e "Acessar listas de cantos". Props: `nome`, `cantosQuery`. Emite `update:nome`. Feedback via `useAppToast`. |
 | `TagsInput.vue` | — (sem uso atual) | Input de tags com autocomplete (estático ou `fetchUrl`). |
 | `CantoCard.vue` | — (sem uso atual) | Card de canto com expandir e links. |
 

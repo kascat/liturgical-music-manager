@@ -2,8 +2,8 @@
   <div class="dashboard">
     <div class="page-header">
       <h1>Dashboard</h1>
-      <NuxtLink to="/" target="_blank" class="btn btn-secondary btn-sm">
-        Ver site <Icon name="mdi:open-in-new" />
+      <NuxtLink to="/" target="_blank" class="btn btn-ghost btn-ghost-info icon-btn" aria-label="Ver site" title="Ver site">
+        <Icon name="mdi:open-in-new" />
       </NuxtLink>
     </div>
 

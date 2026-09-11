@@ -21,7 +21,8 @@ Retorna `null` se não autenticado, ou `{ id, name, email }` do usuário.
 ### `GET /api/cantos`
 Listagem pública com filtros e paginação.
 Query params:
-- `busca` — nome, artistas (JSON), fonteBiblica (contains).
+- `busca` — nome, artistas (JSON), fonteBiblica. **Acento-insensível** (normaliza em
+  memória, ex.: `amem` encontra `Amém`).
 - `rascunho` (`true|false`), `sugestao` (`true|false`).
 - `diaId` — filtro por dia litúrgico (relação `CantoDia`).
 - `tempo` — `tempos` OU `genericoTempos` (JSON contains token).

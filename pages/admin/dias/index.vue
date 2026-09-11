@@ -3,7 +3,7 @@
     <div class="page-header">
       <h1>Dias Litúrgicos</h1>
       <div class="page-actions">
-        <button class="btn btn-primary" @click="abrirForm()"><Icon name="mdi:plus" /> Novo dia</button>
+        <button class="btn btn-ghost btn-ghost-success icon-btn" aria-label="Novo dia" title="Novo dia" @click="abrirForm()"><Icon name="mdi:plus" /></button>
       </div>
     </div>
 

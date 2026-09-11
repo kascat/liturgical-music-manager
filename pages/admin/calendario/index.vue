@@ -4,12 +4,12 @@
       <h1>Calendário Anual</h1>
       <div class="page-actions">
         <div class="ano-nav">
-          <button class="btn btn-secondary btn-sm" aria-label="Ano anterior" @click="mudarAno(-1)"><Icon name="mdi:chevron-left" /></button>
+          <button class="btn btn-ghost icon-btn" aria-label="Ano anterior" title="Ano anterior" @click="mudarAno(-1)"><Icon name="mdi:chevron-left" /></button>
           <input v-model.number="ano" type="number" class="form-input ano-input" />
-          <button class="btn btn-secondary btn-sm" aria-label="Próximo ano" @click="mudarAno(1)"><Icon name="mdi:chevron-right" /></button>
+          <button class="btn btn-ghost icon-btn" aria-label="Próximo ano" title="Próximo ano" @click="mudarAno(1)"><Icon name="mdi:chevron-right" /></button>
         </div>
-        <button class="btn btn-primary" @click="abrirForm()"><Icon name="mdi:plus" /> Novo</button>
-        <button class="btn btn-danger" @click="confirmarReset = true">Resetar calendário</button>
+        <button class="btn btn-ghost btn-ghost-success icon-btn" aria-label="Novo" title="Novo" @click="abrirForm()"><Icon name="mdi:plus" /></button>
+        <button class="btn btn-ghost btn-ghost-danger" title="Resetar calendário" @click="confirmarReset = true">Resetar calendário</button>
       </div>
     </div>
 

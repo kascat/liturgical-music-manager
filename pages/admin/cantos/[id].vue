@@ -1,7 +1,7 @@
 <template>
   <div class="canto-form-page">
     <div class="page-header">
-      <NuxtLink to="/admin/cantos" class="back-btn"><Icon name="mdi:chevron-left" /> Cantos</NuxtLink>
+      <NuxtLink to="/admin/cantos" class="btn btn-ghost icon-btn" aria-label="Cantos" title="Cantos"><Icon name="mdi:chevron-left" /></NuxtLink>
       <h1>{{ isNovo ? 'Novo canto' : 'Editar canto' }}</h1>
       <div class="header-actions">
         <label class="rascunho-toggle">
@@ -12,10 +12,10 @@
           <input v-model="form.sugestao" type="checkbox" />
           <span>Sugestão</span>
         </label>
-        <NuxtLink v-if="!isNovo" :to="`/canto/${id}`" class="btn btn-secondary btn-sm">
-          <Icon name="mdi:eye-outline" /> Ver canto
+        <NuxtLink v-if="!isNovo" :to="`/canto/${id}`" class="btn btn-ghost btn-ghost-info icon-btn" aria-label="Ver canto" title="Ver canto">
+          <Icon name="mdi:eye-outline" />
         </NuxtLink>
-        <button class="btn btn-primary" :disabled="salvando" @click="salvar">
+        <button class="btn btn-ghost btn-ghost-success" :disabled="salvando" @click="salvar">
           {{ salvando ? 'Salvando...' : 'Salvar' }}
         </button>
       </div>

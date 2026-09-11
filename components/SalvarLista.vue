@@ -1,71 +1,67 @@
 <template>
-  <div class="salvar-lista">
-    <div class="salvar-campos">
-      <input
-        v-model="nome"
-        type="text"
-        class="form-input salvar-input"
-        placeholder="Nome da lista..."
-        @input="onNomeInput"
-      />
-      <label class="checkbox-label">
-        <input v-model="publica" type="checkbox" @change="onPublicaChange" />
-        <span>Pública</span>
-      </label>
+  <div class="lista-acoes">
+    <label class="lista-publica" title="Tornar a lista pública no site">
+      <input v-model="publica" type="checkbox" @change="onPublicaChange" />
+      <span>Tornar a lista pública no site</span>
+    </label>
+
+    <button
+      v-if="!listaId"
+      class="btn btn-ghost btn-ghost-primary btn-sm"
+      :disabled="!nome.trim() || salvando"
+      title="Salvar lista"
+      @click="salvar"
+    >
+      <Icon name="mdi:content-save-outline" /> {{ salvando ? 'Salvando...' : 'Salvar lista' }}
+    </button>
+    <template v-else>
       <button
-        v-if="!listaId"
-        class="btn btn-primary btn-sm"
+        class="btn btn-ghost btn-ghost-primary btn-sm"
         :disabled="!nome.trim() || salvando"
-        @click="salvar"
+        title="Atualizar lista"
+        @click="atualizar"
       >
-        <Icon name="mdi:content-save-outline" /> {{ salvando ? 'Salvando...' : 'Salvar lista' }}
+        <Icon name="mdi:content-save-outline" /> {{ salvando ? 'Salvando...' : 'Atualizar lista' }}
       </button>
-      <template v-else>
-        <button
-          class="btn btn-primary btn-sm"
-          :disabled="!nome.trim() || salvando"
-          @click="atualizar"
-        >
-          <Icon name="mdi:content-save-outline" /> {{ salvando ? 'Salvando...' : 'Atualizar lista' }}
-        </button>
-        <button class="btn btn-secondary btn-sm" :disabled="salvando" @click="salvarCopia">
-          <Icon name="mdi:content-copy" /> Salvar cópia
-        </button>
-      </template>
-    </div>
-    <div v-if="toast.msg" class="salvar-toast">{{ toast.msg }}</div>
+      <button
+        class="btn btn-ghost btn-ghost-info btn-sm"
+        :disabled="salvando"
+        title="Gerar uma cópia da lista"
+        @click="salvarCopia"
+      >
+        <Icon name="mdi:content-copy" /> Gerar uma cópia da lista
+      </button>
+    </template>
+
+    <NuxtLink to="/admin/listas" class="btn btn-ghost btn-sm" title="Acessar listas de cantos">
+      <Icon name="mdi:format-list-bulleted" /> Acessar listas de cantos
+    </NuxtLink>
   </div>
 </template>
 
 <script setup lang="ts">
-const props = defineProps<{ cantosQuery: string }>()
+const props = defineProps<{ nome: string; cantosQuery: string }>()
+const emit = defineEmits<{ 'update:nome': [v: string] }>()
+
 const route = useRoute()
 const router = useRouter()
+const { mostrarToast } = useAppToast()
 
-const nome = ref((route.query.nome as string) || '')
 const publica = ref(route.query.publica === 'true')
 const listaId = ref(route.query.listaId ? Number(route.query.listaId) : null)
 const salvando = ref(false)
-const { toast, mostrarToast } = useAppToast()
 
-function syncQuery() {
-  const q: Record<string, any> = { ...route.query }
-  if (nome.value.trim()) q.nome = nome.value.trim()
-  else delete q.nome
-  q.publica = String(publica.value)
-  router.replace({ query: q })
+function onPublicaChange() {
+  router.replace({ query: { ...route.query, publica: String(publica.value) } })
 }
 
-function onNomeInput() { syncQuery() }
-function onPublicaChange() { syncQuery() }
-
 async function salvar() {
-  if (!nome.value.trim()) return
+  if (!props.nome.trim()) return
   salvando.value = true
   try {
     const lista = await $fetch<any>('/api/listas', {
       method: 'POST',
-      body: { nome: nome.value.trim(), cantos: props.cantosQuery, publica: publica.value },
+      body: { nome: props.nome.trim(), cantos: props.cantosQuery, publica: publica.value },
     })
     listaId.value = lista.id
     router.replace({ query: { ...route.query, listaId: lista.id } })
@@ -75,12 +71,12 @@ async function salvar() {
 }
 
 async function atualizar() {
-  if (!nome.value.trim() || !listaId.value) return
+  if (!props.nome.trim() || !listaId.value) return
   salvando.value = true
   try {
     await $fetch(`/api/listas/${listaId.value}`, {
       method: 'PUT',
-      body: { nome: nome.value.trim(), cantos: props.cantosQuery, publica: publica.value },
+      body: { nome: props.nome.trim(), cantos: props.cantosQuery, publica: publica.value },
     })
     mostrarToast('✓ Lista atualizada!')
   } catch { mostrarToast('✗ Erro ao atualizar.') }
@@ -88,15 +84,16 @@ async function atualizar() {
 }
 
 async function salvarCopia() {
-  if (!nome.value.trim()) return
+  if (!props.nome.trim()) return
   salvando.value = true
   try {
+    const nomeCopia = `${props.nome.trim()} (cópia)`
     const lista = await $fetch<any>('/api/listas', {
       method: 'POST',
-      body: { nome: `${nome.value.trim()} (cópia)`, cantos: props.cantosQuery, publica: publica.value },
+      body: { nome: nomeCopia, cantos: props.cantosQuery, publica: publica.value },
     })
     listaId.value = lista.id
-    nome.value = lista.nome
+    emit('update:nome', lista.nome)
     router.replace({ query: { ...route.query, listaId: lista.id, nome: lista.nome } })
     mostrarToast('✓ Cópia salva!')
   } catch { mostrarToast('✗ Erro ao salvar cópia.') }
@@ -107,9 +104,26 @@ watch(() => route.query.listaId, (val) => { listaId.value = val ? Number(val) : 
 </script>
 
 <style scoped>
-.salvar-lista { width: 100%; background: var(--bg-primary); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 0.875rem 1rem; }
-.salvar-campos { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; }
-.salvar-input { flex: 1; min-width: 160px; height: 2rem; padding: 0.3rem 0.6rem; font-size: 0.875rem; }
-.checkbox-label { display: flex; align-items: center; gap: 0.35rem; font-size: 0.875rem; color: var(--text-secondary); cursor: pointer; white-space: nowrap; }
-.salvar-toast { font-size: 0.78rem; color: var(--color-primary); margin-top: 0.4rem; }
+.lista-acoes {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.5rem;
+}
+.lista-publica {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  cursor: pointer;
+  white-space: nowrap;
+}
+.lista-acoes .btn { white-space: nowrap; }
+
+@media (max-width: 640px) {
+  .lista-acoes { display: flex; width: 100%; }
+  .lista-acoes .btn { flex: 1 1 auto; justify-content: center; }
+  .lista-publica { width: 100%; }
+}
 </style>

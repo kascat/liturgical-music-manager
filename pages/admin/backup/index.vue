@@ -82,13 +82,8 @@ async function baixar() {
     const response = await fetch('/api/admin/backup', { credentials: 'include' })
     if (!response.ok) throw new Error('Erro ao baixar')
     const blob = await response.blob()
-    const url = URL.createObjectURL(blob)
-    const a = document.createElement('a')
     const date = new Date().toISOString().split('T')[0]
-    a.href = url
-    a.download = `liturgy-backup-${date}.db`
-    a.click()
-    URL.revokeObjectURL(url)
+    baixarBlob(blob, `liturgy-backup-${date}.db`)
     mostrarToast('✓ Backup baixado com sucesso!')
   } catch {
     mostrarToast('✗ Erro ao baixar o backup', 'erro')

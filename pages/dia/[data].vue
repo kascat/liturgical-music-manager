@@ -2,7 +2,7 @@
   <div class="dia-page">
     <header>
       <div class="dia-header">
-        <NuxtLink to="/" class="back-btn"><Icon name="mdi:chevron-left" /> Voltar</NuxtLink>
+        <NuxtLink to="/" class="btn btn-ghost icon-btn" aria-label="Voltar" title="Voltar"><Icon name="mdi:chevron-left" /></NuxtLink>
         <div class="data-display"><Icon name="mdi:calendar-blank-outline" /> {{ dataFormatada }}</div>
       </div>
     </header>
@@ -150,7 +150,7 @@ const todosPorMomento = computed(() => {
   if (Array.isArray(gruposApi) && gruposApi.length) return gruposApi
 })
 
-function irParaImpressao() { navigateTo(`/imprimir?cantos=${selecionados.value.join(',')}`) }
+function irParaImpressao() { navigateTo(`/lista?cantos=${selecionados.value.join(',')}`) }
 
 useHead({ title: `${dataFormatada.value} — Cantos Litúrgicos` })
 </script>
@@ -159,8 +159,6 @@ useHead({ title: `${dataFormatada.value} — Cantos Litúrgicos` })
 .dia-page { max-width: 680px; margin: 0 auto; padding: 1.5rem 1rem; }
 
 .dia-header { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; margin-bottom: 1rem; flex-wrap: wrap; }
-.back-btn { font-size: 0.875rem; color: var(--text-muted); padding: 0.4rem 0.75rem; border: 1px solid var(--border-color); border-radius: var(--radius-sm); white-space: nowrap; }
-.back-btn:hover { background: var(--bg-hover); }
 .data-display { font-size: 0.8rem; color: var(--text-muted); text-transform: capitalize; }
 .cantos-header, .cantos-footer { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 1rem; }
 .select-label { font-size: 0.78rem; color: var(--text-muted); text-align: end; }
