@@ -32,10 +32,13 @@ commits do repositório (`tipo: descrição`, ex.: `feat: ...`, `fix: ...`).
 - Se sim: agrupar arquivos intencionais, mensagem no padrão do repo, sem segredos.
 
 ### 4. Gerar a descrição da PR
-- Seguir `.github/pull_request_template.md`.
-- Basear-se **somente** nas mudanças reais (diff/commits) — não inventar.
-- Preencher: Descrição, Tipo de mudança, Áreas afetadas, Como testar, Checklist e Issues.
+- Seguir `.github/pull_request_template.md` e preencher **todas** as seções.
+- Basear-se **somente** nas mudanças reais da branch (diff/commits) — não inventar.
+- Cobrir **tudo** o que foi feito na branch, não apenas o último commit.
 - Escrever em **pt-BR**, de forma concisa e organizada.
+- **Salvar** o resultado em `docs/pr/<nome-da-branch-sem-barra>.md`
+  (ex.: branch `refactor/frontend-visual-e-calendario` →
+  `docs/pr/refactor-frontend-visual-e-calendario.md`). Criar a pasta `docs/pr/` se não existir.
 - **Apresentar a descrição ao usuário** (não criar a PR automaticamente).
 
 ### 5. Criar a PR (somente se pedido)
