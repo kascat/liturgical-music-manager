@@ -85,10 +85,13 @@ Detalhe litúrgico de uma data.
 Resposta: `{ data, tempo, dias: [...], cantosGenericos: [...] }`.
 
 ### `GET /api/calendario/mes?ano=2026&mes=3`
-Cores do calendário mensal (home).
+Dados do calendário mensal (home, `/calendario`, coluna lateral do dia).
 Query: `ano` (obrigatório), `mes` 1–12 (obrigatório).
-Resposta: `{ "YYYY-MM-DD": { tempo, isDestaque } }` para cada dia do mês.
-`isDestaque` = domingo **ou** (se ano já gerado) algum dia com `ordemDestaque >= 45`.
+Resposta: `{ "YYYY-MM-DD": { tempo, nome, ordemDestaque, isDestaque } }` para cada dia do mês.
+- `tempo`: tempo litúrgico (motor); `nome`: nome do dia de maior prioridade (ou `null`);
+  `ordemDestaque`: prioridade da entrada escolhida;
+- `isDestaque` = domingo **ou** `ordemDestaque >= 45` (Festas).
+- Faz **uma única consulta** por mês (sem N+1).
 
 ## Destaques
 

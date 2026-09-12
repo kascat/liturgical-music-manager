@@ -99,42 +99,75 @@ Toast global compartilhado (uma mensagem por vez na aplicação).
 - `utils/file.ts` — `sanitizeFilename()` e `baixarBlob()` (download no cliente).
 - `constants/links.ts` — `LINK_TIPOS`, `linkTipoIcon(tipo)` (nome `mdi:` por tipo de link).
 - `constants/liturgia.ts` — `TEMPOS`, `MOMENTOS`, `PRIORIDADES_LITURGICAS`, `IDENTIFICADORES_MOVEIS`.
+- `utils/liturgia.ts` — `anoLiturgico(data)` (ciclo A/B/C, começando no Advento) e
+  `anoParImpar(data)` (paridade do **ano civil** da data), usados nos badges da tela do dia.
 
 ---
 
 ## Páginas Públicas
 
+Menu superior (`layouts/default.vue`): fino, logo à esquerda, link direto **Calendário**,
+menu expansivo **Cantos** (Buscar cantos / Listas de cantos) e botão **Entrar**
+(ícone de usuário); responsivo (menu colapsável no mobile).
+
 ### `/` — Home (`pages/index.vue`)
-- Calendário mensal com cores por tempo (`/api/calendario/mes?ano=&mes=`).
-- Dias em destaque (`isDestaque`) com número dourado; hoje com contorno.
-- "Próximos 30 dias" (`/api/destaques/proximos`) com imagem ou SVG padrão.
-- Navegação entre meses. Clica no dia → `/dia/YYYY-MM-DD`.
-- "Hoje" usa offset fixo **UTC-3**.
+- Apresentação (hero) com texto explicativo e CTAs: **Ver calendário litúrgico**,
+  **Liturgia e cantos de hoje** (`/dia/<hoje>`) e **Procurar cantos específicos** (`/cantos`).
+- "Próximos 30 dias" (`/api/destaques/proximos`) em **grid de 2 colunas** (1 no mobile),
+  com imagem ~2× maior; **cruz padrão** (`ImagemCruz`) quando não há imagem;
+  card → `/dia/YYYY-MM-DD`.
+- Coluna lateral (`home-side`) com "Como gerar uma lista" e links ("Explore").
+- O calendário foi movido para `/calendario`.
+
+### `/calendario` — Calendário litúrgico (`pages/calendario.vue`)
+- Usa o componente `CalendarioMensal` (`size="full"`), cores por tempo e `isDestaque`;
+  tooltip nativo com o **nome do dia**.
+- **Coluna à direita** lista todos os dias do mês (nome + destaque), recebidos pelo evento
+  `carregado` do componente. Coluna **dinâmica** (ocupa a largura restante) e **sem scroll
+  independente**; no breakpoint o calendário fica centralizado.
+- Clique no dia → `/dia/YYYY-MM-DD`.
+- Subtítulo: "Toque em um dia para ver as sugestões de cantos."
+
+### `/cantos` — Busca pública de cantos (`pages/cantos/index.vue`)
+- Reusa `GET /api/cantos` (busca acento-insensível) com filtros de tempo e momento.
+- Sem ações administrativas; paginação (`Pagination`); card → `/canto/[id]`.
 
 ### `/dia/[data]` — Tela do dia (`pages/dia/[data].vue`)
 - `GET /api/dia/cantos?data=YYYY-MM-DD` (rota otimizada que já agrupa por momento).
+- `definePageMeta({ key: (route) => route.fullPath })`: **remonta** a página ao trocar de dia
+  (necessário porque o calendário compacto navega entre dias na mesma rota).
+- Layout em **duas colunas**: conteúdo à esquerda e **coluna lateral** à direita.
 - Cabeçalho litúrgico: tempo (badge), título principal (maior `ordemDestaque`,
-  senão féria, senão primeiro), subtítulos (demais dias), imagem.
+  senão féria, senão primeiro), subtítulos (demais dias), imagem (ou **cruz padrão**
+  `ImagemCruz` quando não há imagem).
 - Lista de cantos agrupados por **momento da missa**, com prioridade: dia → semana → genérico.
 - Tags de origem (nome do dia / "da semana") e badge "Sugestão".
-- Checkbox de seleção para impressão → `/lista?cantos=id,id,...`.
-- Link para Pocket Terço (`https://pocketterco.com.br/liturgia/dd/mm/aaaa`).
+- Checkbox de seleção → `/lista?cantos=id,id,...`.
+- Coluna lateral (nesta ordem): **Liturgia do dia** (título fixo) com badges de tempo,
+  **Ano A/B/C** (`utils/liturgia.ts`) e **Ano Par/Ímpar**, + link do Pocket Terço
+  (`https://pocketterco.com.br/liturgia/dd/mm/aaaa`); **Cantos selecionados** (remover,
+  reordenar e **Limpar lista**), com a seleção **persistida em `localStorage`**
+  (`canto-sacro:cantos-selecionados`) para não se perder ao navegar entre dias/cantos —
+  é limpa ao clicar em "Gerar lista"; **calendário compacto**
+  (`CalendarioMensal size="compact"`).
 
 ### `/canto/[id]` — Detalhe do canto (`pages/canto/[id].vue`)
 - `GET /api/cantos/{id}`.
+- Layout em **duas colunas**: conteúdo principal (letra/cifra) à esquerda; coluna lateral
+  com **vídeo** (`MediaEmbed`) e **links** (`CantoLinks`).
 - Abas **Letra/Cifra**; barra de transposição (−6..+6, escolha `#`/`b`) na aba cifra.
-- Player via `MediaEmbed` para o link com `exibirVisualizacao`.
-- Links com download de áudio (`POST /api/cantos/download-audio`) para links
-  não-YouTube de tipo Audio/Video.
+- Links em lista **slim**, **agrupados por tipo** (Partitura, Áudio, …), com URL em
+  elipsis e ícone de acesso; download de áudio para links não-YouTube de tipo Audio/Video.
 - "Editar" (só logado) e "Imprimir".
 
 ### `/lista` — Lista (visualização/edição/exportação) (`pages/lista.vue`)
 - Query: `?cantos=1,2,3&nome=...&publica=true&listaId=...`
 - Rota antiga `/imprimir` redireciona (301) para `/lista` preservando a query.
-- Cabeçalho (`ListaHeader`): título editável no modo edição; ações ghost (editar/compartilhar/
+- Cabeçalho (`ListaHeader`) **full width** em ambos os modos; título editável no modo
+  edição (quebra em várias linhas quando longo, sem ellipsis); ações ghost (editar/compartilhar/
   imprimir/Word); ações da lista (`SalvarLista`) integradas ao título e visíveis só no modo edição.
 - Modo normal: lista de cantos pronta para impressão (`window.print()`).
-- Modo edição (sidebar `ListaSidebar`):
+- Modo edição (sidebar `ListaSidebar` à **direita**, com scroll próprio):
   - Buscar/adicionar cantos (`GET /api/cantos`, sem sugestões) — resultados flutuantes.
   - Ordenar por **drag & drop** e botões ▲▼; remover.
   - Opções de impressão: cifras, ritmo, momento, artista, fonte bíblica, links.
@@ -142,6 +175,8 @@ Toast global compartilhado (uma mensagem por vez na aplicação).
     transposição sem perder edições).
   - Editor `contenteditable` (`ListaCantoCard`) com negrito — preserva edições no `.docx`.
   - Ocultar acordes via CSS `.hide-chords` (sem alterar o texto).
+  - Aviso no topo da coluna de edição: alterações na letra/cifra **não são persistidas**
+    ao salvar/compartilhar a lista.
 - Exportar `.docx` (`POST /api/cantos/exportar-docx`); nome do arquivo sanitizado (`utils/file.ts`).
 - Compartilhar (Web Share API ou clipboard).
 - `SalvarLista` (só logado): salvar/atualizar/copiar lista (`/api/listas`).
@@ -214,11 +249,14 @@ Todas usam `definePageMeta({ layout: 'admin' })` (exceto `login.vue`: `layout: f
 | `ListaSidebar.vue` | `/lista` (modo edição) | Painel de edição colapsável: opções de impressão, busca/adicionar cantos (resultados flutuantes via Teleport) e ordenação (drag & drop + steppers). Props: `opcoes`, `cantos`. Emite `update:cantos`, `alterado`, `remover`. |
 | `ListaCantoCard.vue` | `/lista` | Card de um canto: cabeçalho/meta/links, barra negrito+transposição e editor `contenteditable`. Expõe `getEditorEl()` (refs por componente). Props: `canto`, `opcoes`, `modoEdicao`, `transpose`, `preferFlats`. Emite `update:transpose`, `update:preferFlats`, `reset`, `negrito`, `selecao`, `editor-input`. |
 | `RemoteSelect.vue` | `/admin/cantos` (filtro dia), `/admin/calendario` (form) | Select com busca assíncrona (`fetchUrl` → `{ id, nome }`). Props: `modelValue`, `fetchUrl`, `selecionadoNome`. Emite `update:modelValue`, `selecionar`, `limpar`. |
-| `Pagination.vue` | `/admin/cantos` (lista) | Botões ‹/› + "X / Y". Props: `pagina`, `totalPaginas`. Emite `update:pagina`. |
+| `Pagination.vue` | `/admin/cantos`, `/cantos` | Botões ‹/› + "X / Y". Props: `pagina`, `totalPaginas`. Emite `update:pagina`. |
 | `TransposeControls.vue` | `/canto/[id]`, `/lista` | Controles de transposição (−/valor/+/reset `#`/`b`). Props: `modelValue`, `preferFlats`, `min`/`max`, `showReset`, `showAccidentalToggle`. Emite `update:modelValue`/`update:preferFlats`. O reset fica à esquerda do "−" e reserva espaço (não pula o layout). |
 | `Toast.vue` | várias páginas | Toast fixo inferior direito. Props: `message`, `type` (`ok|erro|info`). Exibição orquestrada por `useAppToast`. |
 | `LinksInput.vue` | form de canto | Gerencia links do canto (v-model `LinkForm[]`). Máximo **1** link Video/Audio com `exibirVisualizacao`. |
 | `MediaEmbed.vue` | `/canto/[id]` | Embed responsivo por plataforma (ver tabela abaixo). Prop: `url`. |
+| `CalendarioMensal.vue` | `/calendario`, `/dia/[data]` | Calendário mensal reutilizável (cores por tempo, destaque, tooltip com o nome do dia). Props: `size` (`full`\|`compact`), `dataInicial`, `showLegend`. Emite `selecionar` (data clicada) e `carregado` (`{ ano, mes, dados }`). |
+| `CantoLinks.vue` | `/canto/[id]` | Lista de links **slim** agrupada por tipo, com URL em elipsis e ícone de acesso. Props: `links`, `downloading`. Emite `download`. |
+| `ImagemCruz.vue` | `/`, `/dia/[data]` | Cruz padrão (SVG) exibida quando não há imagem do dia. Prop: `size`. |
 | `SalvarLista.vue` | `/lista` (cabeçalho) | Ações da lista: pública, salvar/atualizar/cópia e "Acessar listas de cantos". Props: `nome`, `cantosQuery`. Emite `update:nome`. Feedback via `useAppToast`. |
 | `TagsInput.vue` | — (sem uso atual) | Input de tags com autocomplete (estático ou `fetchUrl`). |
 | `CantoCard.vue` | — (sem uso atual) | Card de canto com expandir e links. |

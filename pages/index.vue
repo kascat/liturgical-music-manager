@@ -1,185 +1,114 @@
 <template>
   <div class="home-layout">
-    <!-- Calendário -->
-    <section class="calendario-section">
-      <div class="calendario-nav">
-        <button class="nav-btn" aria-label="Mês anterior" @click="mesAnterior"><Icon name="mdi:chevron-left" /></button>
-        <h2 class="mes-titulo">{{ tituloMes }}</h2>
-        <button class="nav-btn" aria-label="Próximo mês" @click="proximoMes"><Icon name="mdi:chevron-right" /></button>
-      </div>
-
-      <div class="calendario-grid">
-        <div v-for="d in ['Dom','Seg','Ter','Qua','Qui','Sex','Sáb']" :key="d" class="dia-semana-header">{{ d }}</div>
-        <div v-for="n in offsetDias" :key="`off-${n}`" class="dia-vazio" />
-        <button
-          v-for="dia in diasDoMes"
-          :key="dia.numero"
-          class="dia-btn"
-          :class="[
-            dadosDia(dia.dataStr)?.tempo ? `tempo-${dadosDia(dia.dataStr)?.tempo}` : '',
-            { 'hoje': dia.dataStr === dataHoje },
-            { 'selecionado': diaSelecionado === dia.dataStr },
-          ]"
-          @click="selecionarDia(dia.dataStr)"
-        >
-          <span
-            class="dia-numero"
-            :class="{ 'dia-destaque-num': dadosDia(dia.dataStr)?.isDestaque }"
-          >{{ dia.numero }}</span>
-        </button>
-      </div>
-
-      <div v-if="loadingMes" class="calendario-loading">Carregando...</div>
-    </section>
-
-    <!-- Legenda -->
-    <div class="legenda">
-      <span v-for="t in tempos" :key="t.valor" class="legenda-item" :class="`tempo-${t.valor}`">{{ t.label }}</span>
-    </div>
-
-    <!-- Destaques próximos 30 dias -->
-    <section class="destaques-section">
-      <h2 class="destaques-titulo"><Icon name="mdi:pin" /> Próximos dias</h2>
-      <div v-if="loadingDestaques" class="loading-state">Carregando...</div>
-      <div v-else-if="!destaques?.length" class="destaques-empty">Nenhum destaque nos próximos 30 dias.</div>
-      <div v-else class="destaques-lista">
-        <NuxtLink
-          v-for="d in destaques"
-          :key="d.id"
-          :to="`/dia/${d.data}`"
-          class="destaque-card"
-        >
-          <div class="destaque-img-wrap">
-            <img v-if="d.imagemUrl" :src="d.imagemUrl" :alt="d.nome" class="destaque-img" />
-            <div v-else class="destaque-img-default">
-              <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" width="32" height="32">
-                <rect x="18" y="4" width="4" height="32" rx="2" fill="currentColor"/>
-                <rect x="8" y="10" width="24" height="4" rx="2" fill="currentColor"/>
-              </svg>
-            </div>
-          </div>
-          <div class="destaque-info">
-            <span class="destaque-nome">{{ d.nome }}</span>
-            <span class="destaque-data">{{ formatarData(d.data) }}</span>
-          </div>
+    <!-- Apresentação -->
+    <section class="hero">
+      <h1 class="hero-titulo">Canto Sacro</h1>
+      <p class="hero-texto">
+        Você encontra aqui cantos litúrgicos e o calendário do Ano Litúrgico para ajudar na
+        preparação das celebrações. Consulte a liturgia e os cantos de cada dia, procure
+        cantos específicos, ouça áudios e vídeos e veja partituras quando disponíveis.
+        Monte a sua própria lista para imprimir ou baixar em Word.
+      </p>
+      <div class="hero-acoes">
+        <NuxtLink to="/calendario" class="btn btn-secondary">
+          <Icon name="mdi:calendar-month-outline" /> Ver calendário litúrgico
+        </NuxtLink>
+        <NuxtLink :to="`/dia/${dataHoje}`" class="btn btn-secondary">
+          <Icon name="mdi:calendar-today" /> Liturgia e cantos de hoje
+        </NuxtLink>
+        <NuxtLink to="/cantos" class="btn btn-primary">
+          <Icon name="mdi:magnify" /> Procurar cantos específicos
         </NuxtLink>
       </div>
     </section>
+
+    <div class="home-grid">
+      <!-- Próximos dias -->
+      <section class="destaques-section">
+        <h2 class="destaques-titulo"><Icon name="mdi:pin" /> Próximos dias</h2>
+        <div v-if="loadingDestaques" class="loading-state">Carregando...</div>
+        <div v-else-if="!destaques?.length" class="destaques-empty">Nenhum destaque nos próximos 30 dias.</div>
+        <div v-else class="destaques-lista">
+          <NuxtLink
+            v-for="d in destaques"
+            :key="d.id"
+            :to="`/dia/${d.data}`"
+            class="destaque-card"
+          >
+            <div class="destaque-img-wrap">
+              <img v-if="d.imagemUrl" :src="d.imagemUrl" :alt="d.nome" class="destaque-img" />
+              <div v-else class="destaque-img-default">
+                <ImagemCruz :size="48" />
+              </div>
+            </div>
+            <div class="destaque-info">
+              <span class="destaque-nome">{{ d.nome }}</span>
+              <span class="destaque-data">{{ formatarData(d.data) }}</span>
+            </div>
+          </NuxtLink>
+        </div>
+      </section>
+
+      <!-- Coluna lateral -->
+      <aside class="home-side">
+        <div class="side-card">
+          <h3 class="side-titulo"><Icon name="mdi:playlist-check" /> Como gerar uma lista</h3>
+          <ol class="passos">
+            <li>Abra o dia litúrgico desejado no calendário.</li>
+            <li>Marque os cantos que você quer usar.</li>
+            <li>Clique em <strong>Gerar lista</strong> e ajuste a ordem.</li>
+            <li>Imprima ou baixe em <strong>Word (.docx)</strong>.</li>
+          </ol>
+        </div>
+        <div class="side-card">
+          <h3 class="side-titulo"><Icon name="mdi:compass-outline" /> Explore</h3>
+          <div class="side-links">
+            <NuxtLink to="/calendario" class="side-link">
+              <Icon name="mdi:calendar-month-outline" /> Calendário litúrgico
+            </NuxtLink>
+            <NuxtLink to="/cantos" class="side-link">
+              <Icon name="mdi:music-note" /> Buscar cantos
+            </NuxtLink>
+            <NuxtLink to="/listas" class="side-link">
+              <Icon name="mdi:format-list-bulleted" /> Listas públicas
+            </NuxtLink>
+          </div>
+        </div>
+      </aside>
+    </div>
   </div>
 </template>
 
 <script setup lang="ts">
-import { TEMPOS as tempos } from '~/constants/liturgia'
 import { hojeLocal } from '~/utils/date'
 
 const dataHoje = hojeLocal()
-const hoje = new Date(dataHoje + 'T00:00:00')
-
-const anoAtual = ref(hoje.getFullYear())
-const mesAtual = ref(hoje.getMonth() + 1)
-const diaSelecionado = ref<string | null>(null)
-const loadingMes = ref(false)
-const dadosMes = ref<Record<string, { tempo: string; isDestaque: boolean }>>({})
 
 const { data: destaques, pending: loadingDestaques } = await useFetch('/api/destaques/proximos')
-
-const tituloMes = computed(() => {
-  const d = new Date(anoAtual.value, mesAtual.value - 1, 1)
-  return d.toLocaleDateString('pt-BR', { month: 'long', year: 'numeric' })
-})
-
-const diasDoMes = computed(() => {
-  const total = new Date(anoAtual.value, mesAtual.value, 0).getDate()
-  return Array.from({ length: total }, (_, i) => {
-    const n = i + 1
-    const dataStr = `${anoAtual.value}-${String(mesAtual.value).padStart(2, '0')}-${String(n).padStart(2, '0')}`
-    return { numero: n, dataStr }
-  })
-})
-
-const offsetDias = computed(() => new Date(anoAtual.value, mesAtual.value - 1, 1).getDay())
-
-function dadosDia(dataStr: string) { return dadosMes.value[dataStr] }
-
-async function carregarMes() {
-  loadingMes.value = true
-  try {
-    dadosMes.value = await $fetch('/api/calendario/mes', { query: { ano: anoAtual.value, mes: mesAtual.value } })
-  } finally { loadingMes.value = false }
-}
-
-function mesAnterior() {
-  if (mesAtual.value === 1) { mesAtual.value = 12; anoAtual.value-- } else { mesAtual.value-- }
-  carregarMes()
-}
-function proximoMes() {
-  if (mesAtual.value === 12) { mesAtual.value = 1; anoAtual.value++ } else { mesAtual.value++ }
-  carregarMes()
-}
-function selecionarDia(dataStr: string) { diaSelecionado.value = dataStr; navigateTo(`/dia/${dataStr}`) }
 
 function formatarData(data: string) {
   const d = new Date(data + 'T00:00:00')
   return d.toLocaleDateString('pt-BR', { weekday: 'short', day: 'numeric', month: 'short' })
 }
-
-// tempos importados de constants/liturgia
-
-onMounted(carregarMes)
 </script>
 
 <style scoped>
-.home-layout { min-height: 100vh; padding-bottom: 3rem; }
+.home-layout { max-width: 1100px; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
 
-.calendario-section { max-width: 480px; margin: 1.75rem auto 0; padding: 0 1rem; }
-.calendario-nav { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.25rem; }
-.mes-titulo { font-family: var(--font-display); font-size: 1.2rem; margin: 0; text-transform: capitalize; }
-.nav-btn { background: none; border: 1px solid var(--border-color); width: 2.25rem; height: 2.25rem; border-radius: 50%; cursor: pointer; font-size: 1.2rem; display: flex; align-items: center; justify-content: center; color: var(--text-secondary); }
-.nav-btn:hover { background: var(--bg-hover); }
+/* Apresentação */
+.hero { background: var(--bg-primary); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.75rem; margin-bottom: 1.75rem; }
+.hero-titulo { font-family: var(--font-display); font-size: 1.8rem; margin: 0 0 0.5rem; color: var(--color-primary); }
+.hero-texto { font-size: 0.95rem; line-height: 1.6; color: var(--text-secondary); margin: 0 0 1.25rem; max-width: 60ch; }
+.hero-acoes { display: flex; flex-wrap: wrap; gap: 0.6rem; }
 
-.calendario-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 3px; }
-.dia-semana-header { text-align: center; font-size: 0.68rem; font-weight: 600; color: var(--text-muted); text-transform: uppercase; padding: 0.4rem 0; letter-spacing: 0.04em; }
-.dia-vazio { }
-
-.dia-btn {
-  aspect-ratio: 1;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 7px;
-  border: none;
-  cursor: pointer;
-  font-size: 0.875rem;
-  font-family: var(--font-body);
-  font-weight: 500;
-  transition: all 0.12s;
-  background: transparent;
-}
-.dia-btn:hover { filter: brightness(0.92); }
-
-.dia-btn.tempo-advento { background: var(--color-advento-soft); color: var(--color-advento); }
-.dia-btn.tempo-natal { background: var(--color-natal-soft); color: #555; border: 1px solid #ddd; }
-.dia-btn.tempo-quaresma { background: var(--color-quaresma-soft); color: var(--color-quaresma); }
-.dia-btn.tempo-semana_santa { background: var(--color-semana-santa-soft); color: var(--color-semana-santa); }
-.dia-btn.tempo-pascal { background: var(--color-pascal-soft); color: #555; border: 1px solid #ddd; }
-.dia-btn.tempo-tempo_comum { background: var(--color-tempo-comum-soft); color: var(--color-tempo-comum); }
-
-.dia-btn.hoje { outline: 2px solid var(--color-primary); outline-offset: 1px; font-weight: 700; }
-.dia-btn.selecionado { outline: 2px solid var(--text-primary); outline-offset: 1px; }
-
-.dia-numero { line-height: 1; }
-.dia-destaque-num { color: var(--color-destaque-num) !important; font-weight: 700; }
-
-.legenda { display: flex; flex-wrap: wrap; gap: 0.4rem; max-width: 480px; margin: 0.75rem auto 0; padding: 0 1rem; }
-.legenda-item { padding: 0.2rem 0.55rem; border-radius: 999px; font-size: 0.65rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; }
-.calendario-loading { text-align: center; color: var(--text-muted); font-size: 0.875rem; padding: 0.75rem; }
+/* Layout principal */
+.home-grid { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 1.5rem; align-items: start; }
 
 /* Destaques */
-.destaques-section { max-width: 680px; margin: 2rem auto 0; padding: 0 1rem; }
 .destaques-titulo { font-family: var(--font-display); font-size: 1.1rem; margin: 0 0 1rem; color: var(--text-secondary); display: flex; align-items: center; gap: 0.4rem; }
 .loading-state, .destaques-empty { color: var(--text-muted); font-size: 0.875rem; padding: 0.5rem 0; }
 
-.destaques-lista { display: flex; flex-direction: column; gap: 0.6rem; }
+.destaques-lista { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
 
 .destaque-card {
   display: flex;
@@ -195,11 +124,27 @@ onMounted(carregarMes)
 }
 .destaque-card:hover { box-shadow: var(--shadow-md); transform: translateY(-1px); text-decoration: none; }
 
-.destaque-img-wrap { width: 56px; height: 56px; border-radius: 8px; overflow: hidden; flex-shrink: 0; background: var(--bg-hover); }
+.destaque-img-wrap { width: 112px; height: 112px; border-radius: 8px; overflow: hidden; flex-shrink: 0; background: var(--bg-hover); }
 .destaque-img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.destaque-img-default { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; color: var(--text-muted); }
+.destaque-img-default { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; color: var(--text-muted); font-size: 2rem; }
 
-.destaque-info { display: flex; flex-direction: column; gap: 0.2rem; }
+.destaque-info { display: flex; flex-direction: column; gap: 0.2rem; min-width: 0; }
 .destaque-nome { font-size: 0.9rem; font-weight: 600; color: var(--text-primary); }
 .destaque-data { font-size: 0.78rem; color: var(--text-muted); text-transform: capitalize; }
+
+/* Coluna lateral */
+.home-side { display: flex; flex-direction: column; gap: 1rem; }
+.side-card { background: var(--bg-primary); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1rem; }
+.side-titulo { display: flex; align-items: center; gap: 0.4rem; font-family: var(--font-display); font-size: 0.95rem; margin: 0 0 0.6rem; color: var(--text-secondary); }
+.passos { margin: 0; padding-left: 1.1rem; display: flex; flex-direction: column; gap: 0.35rem; font-size: 0.82rem; color: var(--text-secondary); line-height: 1.4; }
+.side-links { display: flex; flex-direction: column; gap: 0.2rem; }
+.side-link { display: flex; align-items: center; gap: 0.45rem; padding: 0.45rem 0.5rem; border-radius: var(--radius-sm); font-size: 0.82rem; color: var(--text-secondary); text-decoration: none; }
+.side-link:hover { background: var(--bg-hover); color: var(--text-primary); text-decoration: none; }
+
+@media (max-width: 900px) {
+  .home-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 700px) {
+  .destaques-lista { grid-template-columns: 1fr; }
+}
 </style>

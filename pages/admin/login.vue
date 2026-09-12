@@ -39,7 +39,7 @@
         </button>
       </form>
 
-      <NuxtLink to="/" class="btn btn-secondary back-home" aria-label="Voltar para a home"><Icon name="mdi:arrow-left" /> Voltar</NuxtLink>
+      <NuxtLink to="/" class="btn btn-ghost back-home" aria-label="Voltar para a home"><Icon name="mdi:arrow-left" /> Voltar</NuxtLink>
     </div>
   </div>
 </template>

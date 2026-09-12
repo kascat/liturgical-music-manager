@@ -24,10 +24,13 @@ do arquivo da partitura (a partir dos links cadastrados no canto).
     e mostrar fallback (botão "Abrir partitura").
   - Se não for possível embutir, manter o link externo.
 - Onde aplicar:
-  - **`/lista`**: um botão/toggle "Ver partitura" por canto (ou global), alternando
-    entre cifra e embed; respeitar `opcoes` de impressão (não imprimir o embed — imprimir
-    continua cifra/letra).
+  - **`/lista`**: um botão/toggle "Modo partitura" (por canto ou global). No modo partitura,
+    cada canto **com** partitura marcada exibe o embed; os que **não** têm continuam exibindo
+    a **letra/cifra** (modo misto). Hoje o foco é imprimir letra/cifra — este modo é o
+    complemento para quando houver partitura.
   - **`/canto/[id]`**: nova aba/modo "Partitura" ao lado de Letra/Cifra.
+  - Impressão/`.docx`: por padrão continua cifra/letra; avaliar se o embed entra na impressão
+    (hoje o `exportar-docx` **não** inclui partitura).
 
 ### Modelo de dados
 - Novo campo no `Link` (Boolean, default `false`): `exibirPartitura` — análogo ao

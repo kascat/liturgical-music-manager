@@ -27,6 +27,12 @@ o comportamento do sistema.
 | [`plans/tempo-natal-dias.md`](plans/tempo-natal-dias.md) | Dias do Tempo do Natal (Oitava + antes/depois da Epifania) — **concluído** |
 | [`plans/partitura-embed-e-cifra-canto.md`](plans/partitura-embed-e-cifra-canto.md) | Planejado: modo partitura (embed) + largura da cifra na tela do canto |
 | [`plans/site-publico-e-acervo.md`](plans/site-publico-e-acervo.md) | Planejado: acervo de partituras, navegação/home públicas, contato+sobre |
+| [`plans/calendario-cores-e-performance.md`](plans/calendario-cores-e-performance.md) | Planejado: cores por prioridade/tooltip no calendário + auditoria de APIs |
+| [`plans/lista-layout-transpose-e-aviso.md`](plans/lista-layout-transpose-e-aviso.md) | Planejado: layout da `/lista`, transpose na URL e aviso de edição |
+| [`plans/canto-visualizacao-layout-e-links.md`](plans/canto-visualizacao-layout-e-links.md) | Planejado: layout da tela do canto + links slim agrupados |
+| [`plans/dia-coluna-lateral-calendario-liturgia.md`](plans/dia-coluna-lateral-calendario-liturgia.md) | Planejado: coluna lateral na tela do dia, calendário reutilizável e liturgia |
+| [`plans/ano-liturgico-e-cantos-por-momento.md`](plans/ano-liturgico-e-cantos-por-momento.md) | Planejado: ciclo A/B/C e cantos por momento × ano |
+| [`plans/implementacao-frontend-visual.md`](plans/implementacao-frontend-visual.md) | **Plano de implementação**: mudanças de frontend (visual/estrutural) em fases |
 | [`plans/roadmap.md`](plans/roadmap.md) | Funcionalidades futuras e ideias |
 
 ---

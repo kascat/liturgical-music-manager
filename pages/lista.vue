@@ -1,5 +1,5 @@
 <template>
-  <div class="lista-page" :class="{ 'com-sidebar': modoEdicao }">
+  <div class="lista-page">
     <ListaHeader
       :nome="nomeLista"
       :modo-edicao="modoEdicao"
@@ -15,17 +15,7 @@
       @exportar="exportarDocx"
     />
 
-    <div class="lista-layout">
-      <!-- Seções de edição — só aparecem no modo edição -->
-      <ListaSidebar
-        v-if="modoEdicao"
-        :opcoes="opcoes"
-        :cantos="cantosOrdenados"
-        @update:cantos="cantosOrdenados = $event"
-        @alterado="syncQueryString"
-        @remover="removerCanto"
-      />
-
+    <div class="lista-layout" :class="{ 'com-sidebar': modoEdicao }">
       <!-- Conteúdo (visualização/impressão) -->
       <div class="conteudo-impressao">
         <ListaCantoCard
@@ -45,6 +35,16 @@
           @editor-input="onEditorInput(canto.id, $event)"
         />
       </div>
+
+      <!-- Seções de edição — só aparecem no modo edição -->
+      <ListaSidebar
+        v-if="modoEdicao"
+        :opcoes="opcoes"
+        :cantos="cantosOrdenados"
+        @update:cantos="cantosOrdenados = $event"
+        @alterado="syncQueryString"
+        @remover="removerCanto"
+      />
     </div>
 
     <Toast v-if="toast.msg" :message="toast.msg" :type="toast.tipo as any" />
@@ -299,8 +299,7 @@ async function compartilharLista() {
     mostrarToast('Link copiado!')
     return
   } catch (_) {
-    // Fallback final: prompt manual
-    window.prompt('Copie o link abaixo:', url)
+    mostrarToast('Não foi possível copiar. Link: ' + url)
   }
 }
 
@@ -314,18 +313,18 @@ function syncQueryString() {
 </script>
 
 <style scoped>
-.lista-page { margin: 0 auto; padding: 0 1rem 1.5rem; max-width: 860px; }
+.lista-page { margin: 0 auto; padding: 0 1rem 1.5rem; max-width: 1280px; }
 
-/* ── Layout (sidebar + conteúdo) ── */
+/* ── Layout (conteúdo + sidebar à direita) ── */
 .lista-layout { display: block; margin-top: 0.5rem; }
-.lista-page.com-sidebar { max-width: 1280px; }
-.lista-page.com-sidebar .lista-layout {
+.lista-layout.com-sidebar {
   display: grid;
-  grid-template-columns: 380px minmax(0, 1fr);
+  grid-template-columns: minmax(0, 800px) 380px;
   gap: 1.5rem;
   align-items: start;
+  justify-content: center;
 }
-.lista-page.com-sidebar .editor-sidebar {
+.lista-layout.com-sidebar .editor-sidebar {
   position: sticky;
   top: calc(var(--app-topbar-h, 65px) + 0.5rem);
   max-height: calc(100vh - var(--app-topbar-h, 65px) - 1rem);
@@ -333,7 +332,7 @@ function syncQueryString() {
   align-self: start;
 }
 
-.conteudo-impressao { max-width: 800px; width: 100%; }
+.conteudo-impressao { max-width: 800px; width: 100%; margin: 0 auto; }
 
 /* PRINT */
 @media print {
@@ -341,10 +340,10 @@ function syncQueryString() {
   .lista-page { max-width: 100%; padding: 0; }
 }
 
-/* Empilha a sidebar acima do conteúdo em telas menores */
+/* Empilha a sidebar abaixo do conteúdo em telas menores */
 @media (max-width: 1120px) {
-  .lista-page.com-sidebar .lista-layout { display: block; }
-  .lista-page.com-sidebar .editor-sidebar { position: static; max-height: none; overflow: visible; }
+  .lista-layout.com-sidebar { display: block; }
+  .lista-layout.com-sidebar .editor-sidebar { position: static; max-height: none; overflow: visible; }
   .conteudo-impressao { max-width: 100%; }
 }
 </style>

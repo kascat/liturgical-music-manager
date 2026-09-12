@@ -10,77 +10,111 @@
     <div v-if="pending" class="loading-state">Carregando cantos...</div>
 
     <div v-else-if="dados" class="dia-content">
-
-      <!-- ── CABEÇALHO LITÚRGICO ÚNICO ── -->
-      <div class="cabecalho-liturgico">
-        <div class="cabecalho-topo">
-          <img v-if="imagemPrincipal" :src="imagemPrincipal" :alt="tituloPrincipal" class="cab-imagem" />
-          <div class="cab-textos">
-            <span :class="`tempo-badge tempo-${dados.tempo}`">{{ tempoLabel(dados.tempo) }}</span>
-            <h1 class="cab-titulo">{{ tituloPrincipal }}</h1>
-            <div v-if="subtitulosLiturgicos.length" class="cab-subtitulos">
-              <span v-for="sub in subtitulosLiturgicos" :key="sub" class="cab-subtitulo">{{ sub }}</span>
+      <div class="dia-layout">
+        <!-- ── CONTEÚDO PRINCIPAL ── -->
+        <div class="dia-main">
+          <!-- CABEÇALHO LITÚRGICO ÚNICO -->
+          <div class="cabecalho-liturgico">
+            <div class="cabecalho-topo">
+              <img v-if="imagemPrincipal" :src="imagemPrincipal" :alt="tituloPrincipal" class="cab-imagem" />
+              <div v-else class="cab-imagem cab-imagem-padrao">
+                <ImagemCruz :size="64" />
+              </div>
+              <div class="cab-textos">
+                <span :class="`tempo-badge tempo-${dados.tempo}`">{{ tempoLabel(dados.tempo) }}</span>
+                <h1 class="cab-titulo">{{ tituloPrincipal }}</h1>
+                <div v-if="subtitulosLiturgicos.length" class="cab-subtitulos">
+                  <span v-for="sub in subtitulosLiturgicos" :key="sub" class="cab-subtitulo">{{ sub }}</span>
+                </div>
+              </div>
             </div>
-            <a :href="linkPocketTerco" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">
-              <Icon name="mdi:book-open-variant" /> Ver liturgia do dia (Pocket Terço) <Icon name="mdi:book-open-page-variant-outline" />
+          </div>
+
+          <!-- ── CANTOS ── -->
+          <div v-if="todosPorMomento.length" class="secao-cantos">
+            <div class="cantos-header separador">
+              <div class="secao-label">Cantos</div>
+            </div>
+
+            <div v-for="momento in todosPorMomento" :key="momento.nome" class="momento-grupo">
+              <h4 class="momento-titulo">{{ momento.nome }}</h4>
+              <div class="cantos-lista">
+                <div
+                  v-for="item in momento.cantos"
+                  :key="`${item.prioridade}-${item.canto.id}`"
+                  class="canto-item"
+                  :class="{ selecionado: selecionados.includes(item.canto.id) }"
+                >
+                  <label class="canto-checkbox">
+                    <input type="checkbox" :value="item.canto.id" v-model="selecionados" />
+                  </label>
+                  <NuxtLink :to="`/canto/${item.canto.id}`" class="canto-link">
+                    <div class="canto-info">
+                      <span class="canto-nome">{{ item.canto.nome }}</span>
+                      <div class="canto-meta">
+                        <span v-if="parseArray(item.canto.artistas).length" class="canto-artistas">{{ parseArray(item.canto.artistas).join(', ') }}</span>
+                        <span v-if="item.canto.fonteBiblica" class="canto-biblica"><Icon name="mdi:book-open-variant" /> {{ item.canto.fonteBiblica }}</span>
+                        <span v-for="tag in item.tags" :key="tag" class="canto-origem">{{ tag }}</span>
+                        <span v-if="item.canto.sugestao" class="badge-sugestao">Sugestão</span>
+                      </div>
+                    </div>
+                    <span class="canto-seta"><Icon name="mdi:chevron-right" /></span>
+                  </NuxtLink>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div v-else class="sem-cantos">Nenhum canto cadastrado para este dia.</div>
+        </div>
+
+        <!-- ── COLUNA LATERAL ── -->
+        <aside class="dia-side">
+          <!-- Liturgia do dia (provisório: badges + Pocket Terço) -->
+          <div class="side-card">
+            <h3 class="side-titulo">Liturgia do dia</h3>
+            <div class="liturgia-badges">
+              <span :class="`tempo-badge tempo-${dados.tempo}`">{{ tempoLabel(dados.tempo) }}</span>
+              <span class="badge-ano">Ano {{ anoLiturgico(data) }}</span>
+              <span class="badge-ano">Ano {{ anoParImpar(data) }}</span>
+            </div>
+            <a :href="linkPocketTerco" target="_blank" rel="noopener" class="btn btn-ghost btn-ghost-primary btn-sm btn-lista">
+              <Icon name="mdi:book-open-variant" /> Ver liturgia do dia (Pocket Terço)
             </a>
           </div>
-        </div>
-      </div>
 
-      <!-- ── CANTOS ── -->
-      <div v-if="todosPorMomento.length" class="secao-cantos">
-          <div class="cantos-header separador">
-          <div class="secao-label">Cantos</div>
-          <div style="text-align: end">
-            <button class="btn btn-secondary btn-sm btn-lista" :disabled="selecionados.length === 0" @click="irParaImpressao">
-              <Icon name="mdi:clipboard-text-outline" /> Gerar lista{{ selecionados.length ? ` (${selecionados.length})` : '' }}
-            </button>
-            <div class="select-label">Para criar sua lista, selecione os cantos desejados e clique em "Gerar lista"</div>
-          </div>
-        </div>
-
-
-        <div v-for="momento in todosPorMomento" :key="momento.nome" class="momento-grupo">
-          <h4 class="momento-titulo">{{ momento.nome }}</h4>
-          <div class="cantos-lista">
-            <div
-              v-for="item in momento.cantos"
-              :key="`${item.prioridade}-${item.canto.id}`"
-              class="canto-item"
-              :class="{ selecionado: selecionados.includes(item.canto.id) }"
-            >
-              <label class="canto-checkbox">
-                <input type="checkbox" :value="item.canto.id" v-model="selecionados" />
-              </label>
-              <NuxtLink :to="`/canto/${item.canto.id}`" class="canto-link">
-                <div class="canto-info">
-                  <span class="canto-nome">{{ item.canto.nome }}</span>
-                  <div class="canto-meta">
-                    <span v-if="parseArray(item.canto.artistas).length" class="canto-artistas">{{ parseArray(item.canto.artistas).join(', ') }}</span>
-                    <span v-if="item.canto.fonteBiblica" class="canto-biblica"><Icon name="mdi:book-open-variant" /> {{ item.canto.fonteBiblica }}</span>
-                    <span v-for="tag in item.tags" :key="tag" class="canto-origem">{{ tag }}</span>
-                    <span v-if="item.canto.sugestao" class="badge-sugestao">Sugestão</span>
-                  </div>
+          <!-- Cantos selecionados -->
+          <div class="side-card">
+            <h3 class="side-titulo">Cantos selecionados</h3>
+            <p class="side-instrucao">Selecione os cantos ao lado e clique em "Gerar lista".</p>
+            <div class="selecionados-lista">
+              <div v-for="(canto, i) in cantosSelecionados" :key="canto.id" class="selecionado-item">
+                <span class="selecionado-nome" :title="canto.nome">{{ canto.nome }}</span>
+                <div class="selecionado-btns">
+                  <button type="button" class="side-btn" :disabled="i === 0" title="Mover para cima" @click="moverSelecionado(i, -1)"><Icon name="mdi:chevron-up" /></button>
+                  <button type="button" class="side-btn" :disabled="i === cantosSelecionados.length - 1" title="Mover para baixo" @click="moverSelecionado(i, 1)"><Icon name="mdi:chevron-down" /></button>
+                  <button type="button" class="side-btn remover" title="Remover" @click="removerSelecionado(canto.id)"><Icon name="mdi:close" /></button>
                 </div>
-                <span class="canto-seta"><Icon name="mdi:chevron-right" /></span>
-              </NuxtLink>
+              </div>
+              <div v-if="!cantosSelecionados.length" class="side-vazio">Nenhum canto selecionado.</div>
+            </div>
+            <div class="side-acoes">
+              <button class="btn btn-primary btn-lista" :disabled="selecionados.length === 0" @click="irParaImpressao">
+                <Icon name="mdi:clipboard-text-outline" /> Gerar lista{{ selecionados.length ? ` (${selecionados.length})` : '' }}
+              </button>
+              <button v-if="selecionados.length" type="button" class="btn btn-ghost btn-ghost-danger btn-lista" @click="limparSelecionados">
+                <Icon name="mdi:broom" /> Limpar lista
+              </button>
             </div>
           </div>
-        </div>
 
-        <div class="separador"></div>
-
-        <div class="cantos-footer" style="margin-top: 1rem;">
-          <div class="select-label">Cantos selecionados: {{ selecionados.length || '0' }}</div>
-          <button class="btn btn-secondary btn-sm btn-lista" :disabled="selecionados.length === 0" @click="irParaImpressao">
-            <Icon name="mdi:clipboard-text-outline" /> Gerar lista{{ selecionados.length ? ` (${selecionados.length})` : '' }}
-          </button>
-        </div>
+          <!-- Calendário -->
+          <div class="side-card">
+            <h3 class="side-titulo">Calendário</h3>
+            <CalendarioMensal size="compact" :data-inicial="data" @selecionar="irParaDia" />
+          </div>
+        </aside>
       </div>
-
-      <div v-else class="sem-cantos">Nenhum canto cadastrado para este dia.</div>
-
     </div>
   </div>
 </template>
@@ -88,9 +122,15 @@
 <script setup lang="ts">
 import { tempoLabel } from '~/constants/liturgia'
 import { parseJsonArray } from '~/utils/json'
+import { anoLiturgico, anoParImpar } from '~/utils/liturgia'
+
+definePageMeta({ key: (route) => route.fullPath })
+
 const route = useRoute()
 const data = route.params.data as string
 const selecionados = ref<number[]>([])
+const STORAGE_KEY = 'canto-sacro:cantos-selecionados'
+const nomesSelecionados = ref<Record<number, string>>({})
 
 // Rota unificada otimizada para a tela do dia
 const { data: dados, pending } = await useFetch<any>(`/api/dia/cantos`, { query: { data } })
@@ -150,24 +190,152 @@ const todosPorMomento = computed(() => {
   if (Array.isArray(gruposApi) && gruposApi.length) return gruposApi
 })
 
-function irParaImpressao() { navigateTo(`/lista?cantos=${selecionados.value.join(',')}`) }
+const todosCantos = computed(() => {
+  const mapa = new Map<number, any>()
+  for (const grupo of todosPorMomento.value || []) {
+    for (const item of grupo.cantos) {
+      if (!mapa.has(item.canto.id)) mapa.set(item.canto.id, item.canto)
+    }
+  }
+  return mapa
+})
+
+const cantosSelecionados = computed(() =>
+  selecionados.value.map((id) => ({
+    id,
+    nome: nomesSelecionados.value[id] || todosCantos.value.get(id)?.nome || `Canto #${id}`,
+  }))
+)
+
+function persistirSelecionados() {
+  if (!import.meta.client) return
+  try {
+    const arr = selecionados.value.map((id) => ({
+      id,
+      nome: nomesSelecionados.value[id] || todosCantos.value.get(id)?.nome || '',
+    }))
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(arr))
+  } catch {}
+}
+
+function carregarSelecionados() {
+  if (!import.meta.client) return
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY)
+    if (!raw) return
+    const arr = JSON.parse(raw)
+    if (!Array.isArray(arr)) return
+    const nomes: Record<number, string> = {}
+    const ids: number[] = []
+    for (const item of arr) {
+      const id = Number(item?.id)
+      if (!id) continue
+      ids.push(id)
+      nomes[id] = String(item?.nome || '')
+    }
+    nomesSelecionados.value = nomes
+    selecionados.value = ids
+  } catch {}
+}
+
+function limparSelecionados() {
+  selecionados.value = []
+  nomesSelecionados.value = {}
+  if (import.meta.client) {
+    try { localStorage.removeItem(STORAGE_KEY) } catch {}
+  }
+}
+
+watch(selecionados, (ids) => {
+  const next = { ...nomesSelecionados.value }
+  for (const id of ids) {
+    if (!next[id]) {
+      const canto = todosCantos.value.get(id)
+      if (canto) next[id] = canto.nome
+    }
+  }
+  for (const key of Object.keys(next)) {
+    if (!ids.includes(Number(key))) delete next[key]
+  }
+  nomesSelecionados.value = next
+  persistirSelecionados()
+}, { deep: true })
+
+onMounted(carregarSelecionados)
+
+function moverSelecionado(i: number, dir: number) {
+  const j = i + dir
+  const arr = [...selecionados.value]
+  if (j < 0 || j >= arr.length) return
+  ;[arr[i], arr[j]] = [arr[j], arr[i]]
+  selecionados.value = arr
+}
+
+function removerSelecionado(id: number) {
+  selecionados.value = selecionados.value.filter((x) => x !== id)
+}
+
+function irParaDia(dataStr: string) { navigateTo(`/dia/${dataStr}`) }
+
+function irParaImpressao() {
+  const ids = selecionados.value.join(',')
+  limparSelecionados()
+  navigateTo(`/lista?cantos=${ids}`)
+}
 
 useHead({ title: `${dataFormatada.value} — Cantos Litúrgicos` })
 </script>
 
 <style scoped>
-.dia-page { max-width: 680px; margin: 0 auto; padding: 1.5rem 1rem; }
+.dia-page { max-width: 1100px; margin: 0 auto; padding: 1.5rem 1rem; }
 
 .dia-header { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; margin-bottom: 1rem; flex-wrap: wrap; }
 .data-display { font-size: 0.8rem; color: var(--text-muted); text-transform: capitalize; }
-.cantos-header, .cantos-footer { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 1rem; }
-.select-label { font-size: 0.78rem; color: var(--text-muted); text-align: end; }
+
+/* ── Layout (conteúdo + coluna lateral) ── */
+.dia-layout { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 1.5rem; align-items: start; }
+.dia-main { min-width: 0; }
+.dia-side {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  position: sticky;
+  top: calc(var(--app-topbar-h, 65px) + 0.5rem);
+  max-height: calc(100vh - var(--app-topbar-h, 65px) - 1rem);
+  overflow-y: auto;
+  align-self: start;
+}
+.side-card { background: var(--bg-primary); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1rem; }
+.side-titulo { font-family: var(--font-display); font-size: 1rem; margin: 0 0 0.5rem; color: var(--text-secondary); }
+.side-instrucao { font-size: 0.76rem; color: var(--text-muted); margin: 0 0 0.75rem; line-height: 1.4; }
+.liturgia-badges { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-bottom: 0.75rem; }
+.badge-ano { display: inline-flex; align-items: center; padding: 0.2rem 0.55rem; border-radius: 999px; font-size: 0.68rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; background: var(--bg-hover); color: var(--text-secondary); }
+.selecionados-lista { display: flex; flex-direction: column; gap: 0.35rem; margin-bottom: 0.75rem; }
+.selecionado-item { display: flex; align-items: center; gap: 0.4rem; padding: 0.3rem 0.4rem 0.3rem 0.55rem; background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: var(--radius-sm); }
+.selecionado-nome { flex: 1; min-width: 0; font-size: 0.8rem; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.selecionado-btns { display: flex; align-items: center; gap: 0.05rem; flex-shrink: 0; }
+.side-btn { background: none; border: none; cursor: pointer; color: var(--text-muted); width: 1.5rem; height: 1.5rem; display: inline-flex; align-items: center; justify-content: center; border-radius: 4px; }
+.side-btn:disabled { opacity: 0.3; cursor: not-allowed; }
+.side-btn:not(:disabled):hover { background: var(--bg-hover); color: var(--text-primary); }
+.side-btn.remover:not(:disabled):hover { background: var(--color-danger-soft); color: var(--color-danger); }
+.side-vazio { font-size: 0.76rem; color: var(--text-muted); font-style: italic; padding: 0.25rem 0; }
+.side-acoes { display: flex; flex-direction: column; gap: 0.4rem; }
+.btn-lista { width: 100%; justify-content: center; }
 .btn-lista:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.cantos-header { margin-bottom: 1rem; }
+
+@media (max-width: 900px) {
+  .dia-layout { display: block; }
+  .dia-side { position: static; max-height: none; overflow: visible; margin-top: 1rem; }
+}
 
 /* Cabeçalho único */
 .cabecalho-liturgico { background: var(--bg-primary); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.25rem; margin-bottom: 1.25rem; }
 .cabecalho-topo { display: flex; gap: 1rem; align-items: flex-start; }
 .cab-imagem { width: 140px; height: 140px; object-fit: cover; border-radius: var(--radius-md); flex-shrink: 0; }
+.cab-imagem-padrao { display: flex; align-items: center; justify-content: center; background: var(--bg-secondary); color: var(--text-muted); }
 .cab-textos { flex: 1; display: flex; flex-direction: column; gap: 0.4rem; align-self: stretch; background: var(--bg-secondary); border-radius: var(--radius-md); padding: 0.75rem; min-height: 80px; }
 .cab-titulo { font-family: var(--font-display); font-size: 1.25rem; margin: 0; line-height: 1.3; }
 .cab-subtitulos { display: flex; flex-direction: column; gap: 0.2rem; margin-top: 0.25rem; }

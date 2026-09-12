@@ -19,9 +19,11 @@ for conseguindo na internet, de forma aberta e gratuita para o público.
 ### Requisitos
 - Lista de documentos em **paginação** ou **scroll infinito** (carrega mais ao rolar).
   - **Não pode ficar pesada** ao rolar infinitamente (ver "Performance" abaixo).
-- **Campo de busca no topo**, buscando pelo **nome do arquivo**.
-  - Idealmente **acento-insensível** (reusar `server/utils/text.ts`).
-- Upload/gerenciamento pelo admin (adicionar, editar, remover documentos).
+- **Campo de busca no topo**, filtrando pelo **nome do arquivo** (via Drive API).
+  - Obs.: o filtro `name contains` da Drive API **não** é acento-insensível como a busca do
+    BD (`server/utils/text.ts`); se precisar, normalizar no backend sobre os itens retornados.
+- **Admin**: **upload em massa** de vários arquivos, **lista com filtro** e **exclusão**,
+  tudo na **pasta alvo** do Drive configurado.
 - **❓ Álbuns completos** (arquivos com várias partituras/cifras no mesmo PDF):
   - Opção A: mesma tela do Acervo, com um indicador de "coletânea/álbum".
   - Opção B: tela/seção separada para álbuns completos.
@@ -29,50 +31,50 @@ for conseguindo na internet, de forma aberta e gratuita para o público.
   - Convite para enviar/compartilhar partituras, com **e-mail de contato**.
   - Aviso de **direitos autorais** (notificação para remoção).
 
-### Arquitetura — decisões em aberto ❓
-- **Onde armazenar os arquivos?** A regra de ouro 9 diz que o backup baixa/restaura o
-  `.db` inteiro e que nada deve depender de dados fora do SQLite (exceto
-  `data/drive-config.json`). Opções:
-  - **A) BLOB no SQLite**: mantém o backup simples (tudo no `.db`), mas infla o banco
-    (PDFs grandes). Consultas de listagem **não** devem trazer o BLOB.
-  - **B) Arquivos em `data/acervo/`** + estender o backup para incluir a pasta (ex.: zip).
-    Banco leve, mas quebra a premissa do backup único → precisa documentar/implementar.
-  - **C) Storage externo** (Drive/S3): mais complexo, foge do escopo pessoal.
-- **Performance** (scroll infinito / paginação):
-  - `select` mínimo na listagem (nunca trazer o conteúdo do arquivo).
-  - Paginação por **cursor** (ex.: `id`/`createdAt`) para não degradar.
-  - Thumbnails/preview só sob demanda.
-  - Índice de busca sobre `nome` (normalizado).
-- **Formatos**: PDF (principal), imagens, docx? Definir aceitos e validar mime/tamanho.
+### Arquitetura — **Google Drive como armazenamento** (decidido)
+- Os arquivos ficam **no Google Drive**, em uma **pasta específica do Drive configurado**.
+  **Não** são armazenados no SQLite nem no disco do servidor (sem tabela no BD para os itens).
+- O backend usa a **Google Drive API (v3)** para:
+  - **Upload em massa** de vários arquivos para a pasta alvo;
+  - **Listar** os arquivos da pasta, com **filtro por nome**;
+  - **Excluir** arquivos.
+- **Credenciais no `.env`** (ex.: service account ou OAuth) + **folder id** da pasta alvo
+  configurável. A tela admin `/admin/drive` (hoje link + e-mail) pode ser complementada com
+  essa configuração; o segredo **não** vai para o BD.
+- **Estado atual**: `data/drive-config.json` guarda apenas `driveUrl` e `email` (sem
+  credenciais) e **não** há SDK do Google instalado. Será preciso adicionar `googleapis`
+  (ou usar a API REST via `fetch`) + credenciais no `.env`.
+- Vantagens: não infla o `.db`; o backup continua sendo só o `.db` (os arquivos já vivem no
+  Drive, com backup próprio do Google). Deixa de ser um problema a regra de ouro 9.
+- **Decisões ❓**:
+  - Autenticação: **service account** com a pasta compartilhada (mais simples para servidor)
+    **ou** OAuth do dono da conta.
+  - **Álbuns completos** (arquivos com várias partituras): mesma pasta (nome indicando
+    "álbum") ou subpasta/indicador.
+  - Formatos aceitos (PDF principal, imagens, docx?) e validação de tamanho/mime.
 
-### Modelo de dados proposto (rascunho)
-```
-model AcervoDocumento {
-  id           Int      @id @default(autoincrement())
-  nome         String                  // nome exibido / do arquivo
-  descricao    String?                 // opcional
-  tipo         String?                 // ex.: partitura | cifra | album | outro
-  tags         String?                 // JSON-string (padrão do projeto)
-  arquivo      Bytes?                  // opção A (BLOB) — ver decisão
-  arquivoPath  String?                 // opção B (data/acervo/...)
-  mimeType     String?
-  tamanhoBytes Int?
-  publico      Boolean  @default(true)
-  createdAt    DateTime @default(now())
-  updatedAt    DateTime @updatedAt
-}
-```
-- Seguir convenções: arrays como JSON-string, slugs em inglês, UI em pt-BR.
+### Performance e filtro
+- Listar **direto do Drive** (não no BD). Usar o filtro `q=name contains '...'` da Drive API
+  para não trafegar tudo e filtrar pelo nome.
+- Paginação/scroll infinito conforme `pageToken` da Drive API.
+- Thumbnails/preview só sob demanda (`thumbnailLink`/link de visualização).
+- Como a API do Drive tem quota/rate, avaliar **cache curto** da listagem no backend.
 
 ### Rotas propostas
-- `GET /api/acervo` — listagem paginada + `busca` (select mínimo, sem o conteúdo).
-- `GET /api/acervo/[id]/arquivo` — stream/download do arquivo (com `Content-Type`).
-- `admin/acervo` — CRUD + upload (escrita com `requireAuth`).
+- `GET /api/acervo?busca=&pageToken=` — lista arquivos da pasta do Drive (filtro por nome),
+  passando pelo backend (não expõe credenciais).
+- `GET /api/acervo/[id]` — metadados/visualização de um arquivo.
+- `POST /api/admin/acervo/upload` — upload (individual ou **em massa**) para a pasta alvo.
+- `DELETE /api/admin/acervo/[id]` — exclui arquivo do Drive.
+- `GET /api/admin/acervo?busca=` — listagem no admin.
+- Rotas `admin/**` com `requireAuth`.
 
 ### Frontend
-- `pages/acervo/index.vue` — busca no topo + lista (scroll infinito ou paginação).
+- `pages/acervo/index.vue` — busca no topo + lista (scroll infinito/paginação) carregada do
+  Drive via backend; avisos de direitos autorais/contato.
+- Tela admin `pages/admin/acervo/index.vue` — **upload em massa**, lista com **filtro** e
+  **exclusão**.
 - Componente de scroll infinito reutilizável (IntersectionObserver), com sentinela.
-- Tela admin `pages/admin/acervo/index.vue` (upload, edição, exclusão).
 
 ### Mensagens sugeridas (rascunho — revisar)
 

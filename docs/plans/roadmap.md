@@ -31,8 +31,18 @@ necessidade. Item marcado como "✅" indica concluído.
       dias associados (prioridade por `ordemDestaque` decide o título).
       Documentado em `docs/calendario-liturgico.md`.
 - [ ] Testar anos além de 2024–2030 e ajustar regras se necessário.
-- [ ] Suporte ao **ano litúrgico A/B/C** no mapeamento (já existe o campo `anos` nos cantos;
-      falta aplicar a leitura cíclica de ano litúrgico nas consultas).
+- [~] Suporte ao **ano litúrgico A/B/C**: **badges A/B/C e Par/Ímpar feitos** na tela do
+      dia (`utils/liturgia.ts`). **Pendente** aplicar o ano litúrgico no mapeamento de
+      cantos (`anos`) **e cantos por momento × ano** (o mesmo canto pode ser, p.ex.,
+      comunhão no ano A e final no ano B). Ver
+      [`ano-liturgico-e-cantos-por-momento.md`](ano-liturgico-e-cantos-por-momento.md).
+- [~] **Cores por prioridade + tooltip no calendário**: **tooltip feito** (nome do dia;
+  `mes.get` retorna `nome`/`ordemDestaque`). **Cores por faixa de prioridade e regra de
+  domingo ainda pendentes**. Ver
+  [`calendario-cores-e-performance.md`](calendario-cores-e-performance.md).
+- [ ] **Cor litúrgica no cadastro do dia** (`DiasLiturgicos.cor`), com **fallback** para a
+      cor do tempo quando não definida. Ver
+      [`calendario-cores-e-performance.md`](calendario-cores-e-performance.md).
 
 ## Cantos e cifras
 
@@ -45,11 +55,19 @@ necessidade. Item marcado como "✅" indica concluído.
 - [ ] Exportação para **PDF**.
 - [ ] Transposição de cifra na tela do canto já existe; avaliar persistir tom favorito.
 - [ ] **Modo de visualização "Partitura"** (embed do link do tipo Partitura) nas telas
-      `/lista` e `/canto/[id]`, com marcação por link (`exibirPartitura`).
+      `/lista` e `/canto/[id]`, com marcação por link (`exibirPartitura`). No `/lista`,
+      **modo misto**: mostra a partitura de quem tem e a letra/cifra de quem não tem.
       Ver `docs/plans/partitura-embed-e-cifra-canto.md`.
-- [ ] **Corrigir largura da cifra na tela do canto**: texto largo não deve ser cortado
+- [x] **Corrigir largura da cifra na tela do canto**: texto largo não deve ser cortado
       dentro do bloco (seguir o padrão de largura da impressão/lista; sem quebra de linha).
       Ver `docs/plans/partitura-embed-e-cifra-canto.md`.
+- [x] **Layout da tela do canto**: coluna à direita para o vídeo (menor), conteúdo
+      (letra/cifra/partitura) integral à esquerda; **links mais slim**, agrupados por tipo,
+      com URL em elipsis e ícone de acesso. Ver
+      [`canto-visualizacao-layout-e-links.md`](canto-visualizacao-layout-e-links.md).
+- [ ] **Controle de tamanho da fonte** para ler o canto/cifra, refletindo (se possível) na
+      impressão e no `.docx`. Ver
+      [`canto-visualizacao-layout-e-links.md`](canto-visualizacao-layout-e-links.md).
 
 ## Tela de lista (`/lista`)
 
@@ -64,22 +82,43 @@ necessidade. Item marcado como "✅" indica concluído.
 - [x] **Rota renomeada** `/imprimir` → `/lista` (com redirect 301) e botão "Editar cantos da lista".
 - [x] **Scroll independente** do menu lateral de edição (sticky abaixo da topbar do layout
       via `--app-topbar-h`).
+- [x] **Menu de edição à direita + cabeçalho full width**: o header (título + ações) fica
+      full width em qualquer modo; só as duas colunas abaixo (cantos + edição) se ajustam.
+      Ver [`lista-layout-transpose-e-aviso.md`](lista-layout-transpose-e-aviso.md).
+- [ ] **Transposição por canto na query string** (`?cantos=69-1,112+2`), aplicada ao
+      carregar e atualizada ao mudar o tom. Ver
+      [`lista-layout-transpose-e-aviso.md`](lista-layout-transpose-e-aviso.md).
+- [x] **Aviso sutil** de que edições na letra/cifra não são persistidas ao salvar/
+      compartilhar a lista. Ver [`lista-layout-transpose-e-aviso.md`](lista-layout-transpose-e-aviso.md).
+
+## Tela do dia (`/dia/[data]`)
+
+- [x] **Coluna à direita** com os cantos selecionados (remover/ordenar, scroll individual),
+      movendo a instrução e o botão "Gerar lista" para esse bloco. Ver
+      [`dia-coluna-lateral-calendario-liturgia.md`](dia-coluna-lateral-calendario-liturgia.md).
+- [x] **Calendário reutilizável** (mesmo componente na home e na coluna lateral, com
+      `size`/`mode`). Ver [`dia-coluna-lateral-calendario-liturgia.md`](dia-coluna-lateral-calendario-liturgia.md).
+- [ ] **Liturgia do dia** na coluna lateral (leituras, salmo, aclamação, evangelho,
+      antífonas) — exige salvar essas infos no cadastro do dia litúrgico. Ver
+      [`dia-coluna-lateral-calendario-liturgia.md`](dia-coluna-lateral-calendario-liturgia.md).
 
 ## Site público e Acervo
 
 > Detalhes, requisitos e rascunhos de mensagens em
 > [`site-publico-e-acervo.md`](site-publico-e-acervo.md).
 
-- [ ] **Acervo de partituras/documentos**: página pública com busca por nome e lista
-      paginada/scroll infinito (leve); upload pelo admin; avisos de envio e de direitos
-      autorais. Decidir armazenamento (BLOB no SQLite × pasta + backup) — regra de ouro 9.
-- [ ] **Menu superior público**: mais fino/fonte menor, logo à esquerda, itens
+- [ ] **Acervo de partituras/documentos**: página pública que lista os arquivos **direto do
+      Google Drive** (via backend, sem armazenar no BD/disco) com filtro por nome; admin com
+      **upload em massa**, listagem com filtro e exclusão na pasta alvo do Drive; avisos de
+      envio e de direitos autorais. Credenciais no `.env`. Ver
+      [`site-publico-e-acervo.md`](site-publico-e-acervo.md).
+- [x] **Menu superior público**: mais fino/fonte menor, logo à esquerda, itens
       **expansivos** e botão **"Entrar"** (ícone de usuário) à direita; responsivo.
-- [ ] **Tela inicial**: mais conteúdo (explicação, como gerar listas), CTA para o
+- [x] **Tela inicial**: mais conteúdo (explicação, como gerar listas), CTA para o
       calendário, "Próximos dias" com colunas dinâmicas (2×1) e imagem ~2× maior,
       coluna lateral direita (estilo blog).
-- [ ] **Calendário em tela dedicada** (home fica com resumo/CTA).
-- [ ] **Busca pública de cantos** (similar à do admin, sem ações administrativas).
+- [x] **Calendário em tela dedicada** (home fica com resumo/CTA).
+- [x] **Busca pública de cantos** (similar à do admin, sem ações administrativas).
 - [ ] **Página Contato + Sobre** editável pelo admin + tabela de infos gerais do site
       (`SiteInfo`), migrando os dados da tela do Drive para o BD.
 
@@ -101,6 +140,10 @@ necessidade. Item marcado como "✅" indica concluído.
 
 ## Infraestrutura
 
+- [~] **Auditoria de performance das APIs do calendário e do dia** (`/api/calendario/mes`,
+      `/api/dia/cantos`, `/api/calendario`): **N+1 de `/api/calendario/mes` eliminado**
+      (consulta única). Pendente revisar colunas de `/api/dia/cantos` e o uso de
+      `/api/calendario`. Ver [`calendario-cores-e-performance.md`](calendario-cores-e-performance.md).
 - [ ] **PWA real** (manifest + service worker) — hoje o projeto é mobile-first mas não
       possui módulo PWA instalado.
 - [ ] Correção do healthcheck Docker (`wget` → `curl`).
