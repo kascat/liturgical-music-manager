@@ -272,9 +272,29 @@ Variáveis principais em `:root`:
   editor por refs), ações da lista integradas (`SalvarLista`). `utils/file.ts`, helpers
   (`obterCanto`/`obterEditor`/`limparEstadoCanto`) e tipos em `types/lista.ts`. A rota
   `/imprimir` virou redirect 301 → `/lista`. Ver `docs/plans/roadmap.md`.
+- **Plano de frontend visual/estrutural (Fases 0–7) implementado** (ver
+  `docs/plans/implementacao-frontend-visual.md`): cabeçalhos com botões ghost + tooltip;
+  `/lista` com header full width e sidebar à direita; `/canto/[id]` em 2 colunas
+  (`CantoLinks` slim agrupado por tipo); calendário extraído em `CalendarioMensal`
+  (props `size`/`dataInicial`) usado na home, `/calendario` e `/dia/[data]`; `/dia/[data]`
+  com coluna lateral (minha lista + calendário compacto + bloco provisório Pocket Terço);
+  nova home (hero + "Próximos dias" em colunas + coluna lateral); menu público fino com
+  itens expansivos e "Entrar"; nova busca pública `/cantos`. Ajustes ainda pendentes
+  (transpose na URL, cores por prioridade, tamanho da fonte) seguem nos planos.
+- **Ajustes recentes de calendário/dia**: `GET /api/calendario/mes` retorna
+  `{ tempo, nome, ordemDestaque, isDestaque }` em **consulta única** e alimenta a lista de
+  dias em `/calendario`; `CalendarioMensal` mostra o **nome do dia em tooltip** e emite
+  `carregado`; `/dia/[data]` ganhou badges de **Ano A/B/C** e **Par/Ímpar**
+  (`utils/liturgia.ts`) no bloco "Liturgia do dia" e **cruz padrão** (`ImagemCruz`) quando
+  não há imagem; menu público com **Calendário** direto e menu expansivo **Cantos**.
+- **Seleção de cantos do dia** ("Cantos selecionados") persistida em `localStorage`
+  (`canto-sacro:cantos-selecionados`), com botão **Limpar lista** e limpeza automática ao
+  clicar em "Gerar lista". Home com CTAs de calendário, **liturgia de hoje** e
+  **procurar cantos**.
 - Busca de cantos (`GET /api/cantos`) agora é **acento-insensível** (`server/utils/text.ts`).
 - Ideias futuras anotadas em `docs/plans/partitura-embed-e-cifra-canto.md` (modo partitura
-  + largura da cifra na tela do canto).
+  + largura da cifra na tela do canto; largura já corrigida) e
+  `docs/plans/site-publico-e-acervo.md` (acervo, contato/sobre).
 - Ver `docs/plans/calendario-v2.md` (histórico) e `docs/calendario-liturgico.md` (atual).
 
 ---

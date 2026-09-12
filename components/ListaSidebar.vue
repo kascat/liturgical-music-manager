@@ -1,5 +1,14 @@
 <template>
   <aside class="editor-sidebar no-print">
+    <div class="aviso-edicao">
+      <Icon name="mdi:information-outline" class="aviso-icone" />
+      <span>
+        As edições feitas aqui na letra/cifra valem apenas para esta visualização,
+        impressão e exportação. Elas <strong>não são salvas</strong> no canto nem no
+        compartilhamento da lista.
+      </span>
+    </div>
+
     <!-- Opções de impressão -->
     <details class="edicao-painel" open>
       <summary class="edicao-head">
@@ -194,6 +203,21 @@ onBeforeUnmount(() => {
 </script>
 
 <style scoped>
+/* ── Aviso de edição não persistida ── */
+.aviso-edicao {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  background: var(--color-info-soft);
+  color: var(--color-info-dark);
+  border-radius: var(--radius-md);
+  padding: 0.6rem 0.75rem;
+  font-size: 0.75rem;
+  line-height: 1.4;
+  margin-bottom: 0.75rem;
+}
+.aviso-icone { flex-shrink: 0; margin-top: 0.1rem; }
+
 /* ── Painéis de edição (colapsáveis) ── */
 .edicao-painel { background: var(--bg-primary); border: 1px solid var(--border-color); border-radius: var(--radius-md); margin-bottom: 0.75rem; overflow: hidden; }
 .edicao-painel[open] .edicao-head .chev { transform: rotate(180deg); }
