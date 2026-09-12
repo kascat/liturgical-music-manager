@@ -167,7 +167,14 @@ export default defineEventHandler(async (event) => {
   return {
     data,
     tempo: q.tempo,
-    dias: diasOrdenados,
+    // Apenas os campos usados pela tela (os demais servem só para montar `grupos`)
+    dias: diasOrdenados.map((d: any) => ({
+      id: d.id,
+      nome: d.nome,
+      imagemUrl: d.imagemUrl,
+      ordemDestaque: d.ordemDestaque,
+      diaSemana: d.diaSemana,
+    })),
     grupos: gruposOrdenados,
   }
 })

@@ -28,7 +28,7 @@ Página Vue (useFetch/$fetch)
 | Banco | SQLite em `data/liturgy.db` (fora do git, volume Docker) |
 | Auth | JWT (jose) em cookie httpOnly + bcryptjs (12 rounds) |
 | Documentos | lib `docx` (exportação .docx) |
-| Outros | `vuedraggable` (legado, sem uso atual) |
+| Outros | `vuedraggable` (ordenação dos cantos na `/lista`) |
 
 ## Principais Decisões de Arquitetura
 
@@ -47,10 +47,9 @@ Erros com `createError({ statusCode, statusMessage })` em pt-BR.
 
 ### 3. Calendário lazy
 A tabela `Calendario` (associação `data → diaLiturgico`) **não** é populada no seed.
-Na primeira consulta de um ano (`/api/calendario`, `/api/dia/cantos`,
-`/api/calendario/mes`), se não existir nenhum registro daquele ano, o gerador
-popula o ano inteiro. Para regenerar após mudança no algoritmo, use
-`/api/admin/calendario/reset` (botão reset em `/admin/calendario`).
+Na primeira consulta de um ano (`/api/dia/cantos`, `/api/calendario/mes`), se não existir
+nenhum registro daquele ano, o gerador popula o ano inteiro. Para regenerar após mudança no
+algoritmo, use `/api/admin/calendario/reset` (botão reset em `/admin/calendario`).
 
 ### 4. Persistência de arrays como JSON-string
 Arrays de domínio (artistas, anos, tempos, momentos, genericoTempos) e a lista
@@ -82,9 +81,11 @@ Ver a seção "Estrutura do Projeto" no [`AGENTS.md`](../AGENTS.md). Pontos-chav
 - `pages/` → rotas de UI (file-based routing). `admin/` usa `layout: 'admin'`.
 - `components/` → componentes reutilizáveis (`ConfirmDialog`, `BaseModal`, `Toast`,
   `MediaEmbed`, `LinksInput`, `RemoteSelect`, `Pagination`, `TransposeControls`,
-  `ListaHeader`, `ListaSidebar`, `ListaCantoCard`, `SalvarLista`, `TagsInput`, `CantoCard`).
+  `CalendarioMensal`, `ListaHeader`, `ListaSidebar`, `ListaCantoCard`, `CantoLinks`,
+  `ImagemCruz`, `SalvarLista`).
 - `composables/` → `useAuth`, `useAppToast` (toast global), `useCifra`.
-- `utils/` → `json.ts` (parse tolerante), `date.ts` (UTC-3), `file.ts` (sanitizar nome/download).
+- `utils/` → `json.ts` (parse tolerante), `date.ts` (UTC-3), `file.ts` (sanitizar nome/download),
+  `liturgia.ts` (ano litúrgico A/B/C e par/ímpar).
 - `types/` → `lista.ts` (`CantoImpressao`, `LinkImpressao`, `OpcoesImpressao`).
 - `constants/` → `liturgia.ts` (slugs de tempo, momentos, prioridades, identificadores móveis),
   `links.ts` (tipos + ícones de link).

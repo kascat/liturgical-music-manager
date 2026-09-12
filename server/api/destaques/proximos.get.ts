@@ -25,7 +25,11 @@ export default defineEventHandler(async () => {
         ordemDestaque: { gte: 40 },
       },
     },
-    include: { diaLiturgico: { include: { semana: true } } },
+    include: {
+      diaLiturgico: {
+        select: { id: true, nome: true, imagemUrl: true, ordemDestaque: true },
+      },
+    },
     orderBy: [{ data: 'asc' }, { diaLiturgico: { ordemDestaque: 'asc' } }],
   })
 
@@ -40,8 +44,6 @@ export default defineEventHandler(async () => {
         nome: e.diaLiturgico.nome,
         data: e.data,
         imagemUrl: e.diaLiturgico.imagemUrl,
-        ordemDestaque: e.diaLiturgico.ordemDestaque,
-        tempo: e.diaLiturgico.semana?.tempo || e.diaLiturgico.tempo,
       })
     }
   }

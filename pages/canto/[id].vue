@@ -166,8 +166,7 @@ async function download(link: object) {
 
     baixarBlob(blob, filename)
 
-  } catch (err: any) {
-    console.error(err.message || 'Falha no download')
+  } catch {
     mostrarToast('Erro ao baixar', 'erro')
   } finally {
     downloading.value[link.id] = undefined

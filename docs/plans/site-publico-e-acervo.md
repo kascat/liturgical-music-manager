@@ -1,6 +1,7 @@
 # Plano: Site público (navegação, home, páginas) + Acervo de partituras
 
-**Status:** 📝 anotado / planejado (não implementado).
+**Status:** 📝 parcial — menu público, home, calendário dedicado e busca pública ✅
+concluídos; **Acervo (Google Drive)** e **Contato/Sobre** pendentes.
 **Área:** layout público, novas páginas, schema Prisma, admin.
 **Origem:** anotações do usuário (a detalhar/priorizar depois).
 

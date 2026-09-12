@@ -34,8 +34,8 @@ dos tempos litúrgicos). Todo o conteúdo e código são em português do Brasil
 | Auth | **JWT (jose)** em cookie httpOnly + **bcryptjs** (12 rounds) | Cookie `auth_token`, 7 dias |
 | Estilo | CSS custom properties em `assets/css/main.css` | Sem pré-processador; CSS scoped nos componentes + classes globais de UI centralizadas no main.css |
 | Ícones | **@nuxt/icon** (Iconify) + coleção **mdi** | Componente global `<Icon name="mdi:...">`; declarado no nuxt.config (vem junto do @nuxt/ui) |
-| Docx | **docx** (lib) | Exportação Word na tela de impressão |
-| Drag & drop | **vuedraggable** | (legado — não usado nas páginas atuais) |
+| Docx | **docx** (lib) | Exportação Word na tela `/lista` |
+| Drag & drop | **vuedraggable** | Ordenação dos cantos na `/lista` (`ListaSidebar`) |
 | Docker | 1 container (`node:20-slim`) | Dev com hot-reload, prod com volume |
 
 ---
@@ -49,7 +49,6 @@ repensada.
    `server/utils/liturgical-calendar.ts` (motor único). **Nunca** duplique regra
    litúrgica em rotas/páginas. As rotas apenas consomem os métodos do motor
    (`obterQueryDiaLiturgico`, `gerarCalendarioAno`).
-   Após v2 estar concluído apenas um dos arquivos será mantido.
 2. **Rotas da API são finas**: validação de entrada → chamada ao motor litúrgico →
    acesso ao banco → resposta. Sem regra de negócio litúrgica nelas.
 3. **Datas sempre em UTC** no motor litúrgico (`Date.UTC`, hora 12:00) para evitar
@@ -75,8 +74,9 @@ repensada.
 
 ```bash
 # Desenvolvimento (preferido via Docker)
-docker-compose -f docker-compose.dev.yml up           # hot reload em http://localhost:3000
-npm run dev                                           # alternativo, sem Docker
+bash devops/start-dev.sh                              # hot reload em http://localhost:3000
+docker compose -f docker-compose.dev.yml up           # alternativa direta
+npm run dev                                           # sem Docker
 
 # Build/Preview
 npm run build
@@ -113,9 +113,11 @@ bash devops/stop.sh
 ```
 /
 ├── pages/                     # Rotas de UI (Nuxt file-based routing)
-│   ├── index.vue              # Home — calendário visual + próximos destaques
+│   ├── index.vue              # Home (apresentação + próximos dias + coluna lateral)
+│   ├── calendario.vue         # Calendário litúrgico (mensal)
 │   ├── dia/[data].vue         # Cantos e dia litúrgico de uma data
 │   ├── canto/[id].vue         # Detalhe do canto (cifra, player, links)
+│   ├── cantos/index.vue       # Busca pública de cantos
 │   ├── lista.vue              # Tela de lista (visualização/edição/exportação)
 │   ├── imprimir.vue           # Redirect legado → /lista
 │   ├── listas/index.vue       # Listas públicas de cantos
@@ -129,43 +131,45 @@ bash devops/stop.sh
 │       ├── backup/index.vue   # Backup/restore do .db
 │       └── drive/index.vue    # Config do Google Drive
 ├── components/                # Componentes Vue reutilizáveis
-│   ├── ConfirmDialog.vue      # Modal de confirmação (construído sobre BaseModal)
 │   ├── BaseModal.vue          # Modal genérico (overlay + box + título + slot actions)
+│   ├── ConfirmDialog.vue      # Modal de confirmação (sobre BaseModal)
 │   ├── Toast.vue              # Notificação flutuante (orquestrada por useAppToast)
 │   ├── LinksInput.vue         # Gerenciador de links do canto (v-model)
 │   ├── RemoteSelect.vue       # Select com busca assíncrona (dias litúrgicos)
-│   ├── Pagination.vue         # Paginação ‹/› (lista de cantos)
+│   ├── Pagination.vue         # Paginação ‹/›
 │   ├── TransposeControls.vue  # Controles de transposição de cifra (−/+/reset #/b)
-│   ├── ListaHeader.vue        # Cabeçalho da tela /lista (título editável + ações)
+│   ├── CalendarioMensal.vue   # Calendário mensal reutilizável (full/compact)
+│   ├── ListaHeader.vue        # Cabeçalho da /lista (título + ações)
 │   ├── ListaSidebar.vue       # Painel de edição da /lista (opções, busca, ordenação)
 │   ├── ListaCantoCard.vue     # Card de um canto na /lista (cifra + editor)
-│   ├── TagsInput.vue          # Input de tags com autocomplete (não usado atualmente)
-│   ├── MediaEmbed.vue         # Player embed (YouTube/Drive/SoundCloud/Spotify/IG/FB)
-│   ├── SalvarLista.vue        # Ações da lista (salvar/atualizar/cópia) — integrado ao cabeçalho
-│   └── CantoCard.vue          # Card de canto (não usado atualmente)
+│   ├── CantoLinks.vue         # Lista de links do canto (slim, agrupada por tipo)
+│   ├── MediaEmbed.vue         # Player embed (YouTube/Drive/IG/FB/SoundCloud/Spotify)
+│   ├── ImagemCruz.vue         # Cruz padrão (quando o dia não tem imagem)
+│   └── SalvarLista.vue        # Ações da lista (salvar/atualizar/cópia)
 ├── composables/
 │   ├── useAuth.ts             # Auth state global + login/logout/fetchUser
-│   ├── useAppToast.ts         # Toast global (mostrarToast) — NÃO usar o nome useToast (conflito com @nuxt/ui)
+│   ├── useAppToast.ts         # Toast global (mostrarToast) — NÃO usar o nome useToast
 │   └── useCifra.ts            # renderCifra, renderLetra, transposição de acordes
 ├── utils/
 │   ├── json.ts                # parseJsonArray/parseJson (JSON-string tolerante)
 │   ├── date.ts                # hojeLocal (UTC-3), formatarDataBR
-│   └── file.ts                # sanitizeFilename, baixarBlob (download no cliente)
+│   ├── file.ts                # sanitizeFilename, baixarBlob
+│   └── liturgia.ts            # anoLiturgico (A/B/C), anoParImpar
 ├── types/
 │   └── lista.ts               # CantoImpressao, LinkImpressao, OpcoesImpressao
 ├── constants/
 │   ├── liturgia.ts            # TEMPOS, MOMENTOS, PRIORIDADES_LITURGICAS, IDENTIFICADORES_MOVEIS
-│   └── links.ts               # LINK_TIPOS + linkTipoIcon (nome de ícone mdi por tipo)
+│   └── links.ts               # LINK_TIPOS + linkTipoIcon
 ├── layouts/
 │   ├── default.vue            # Topbar pública
 │   └── admin.vue              # Sidebar + topbar admin (exige login)
 ├── server/
 │   ├── api/                   # Rotas Nitro (file-based)
 │   │   ├── auth/              # login, logout, me
-│   │   ├── cantos/            # listagem pública, [id], artistas, download-audio, exportar-docx
+│   │   ├── cantos/            # listagem, [id], artistas, download-audio, exportar-docx
 │   │   ├── dia/cantos.get.ts  # Rota otimizada da tela do dia (agrupada por momento)
-│   │   ├── calendario/        # index (dia), mes.get (cores do calendário)
-│   │   ├── destaques/         # proximos.get (home)
+│   │   ├── calendario/mes.get.ts  # Dados do mês (cores/tooltip/lista de dias)
+│   │   ├── destaques/proximos.get.ts
 │   │   ├── listas/            # index, [id]
 │   │   ├── admin/             # dias, semanas, cantos, calendario, destaques, backup, restore, stats, drive-config
 │   │   └── health.get.ts
@@ -177,12 +181,17 @@ bash devops/stop.sh
 ├── prisma/
 │   ├── schema.prisma
 │   ├── seed.ts                # Semeia semanas + dias litúrgicos + solenidades fixas
+│   ├── referencia-dias-liturgicos.ts   # Lista canônica (fonte do db:sync)
+│   ├── upsert-dias-referencia.ts       # Lógica de upsert (seed/sync)
 │   └── migrations/
 ├── assets/
 │   ├── css/main.css           # Design system (CSS custom properties + utilitários)
 │   └── images/background.webp
 ├── public/icon.webp           # Logo/favicon
-├── scripts/create-user.ts     # Cria usuário admin
+├── scripts/                   # create-user, sync-dias-liturgicos, test-liturgical-calendar
+├── .github/                   # Template de Pull Request
+├── .opencode/skills/          # Skills do opencode (ex.: finalizar-entrega)
+├── docs/                      # Documentação (fonte de verdade técnica)
 ├── data/                      # SQLite + drive-config.json (volume Docker, gitignored)
 └── devops/                    # Scripts Docker/deploy
 ```
@@ -252,50 +261,12 @@ Variáveis principais em `:root`:
   data móvel — ex.: `PASCOA`, `EPIFANIA`), `ordemDestaque` (prioridade litúrgica), `imagemUrl`.
 - Migração: sempre criar migrations com `prisma migrate` (nunca editar o `.db` na mão).
 
-### 6.6 Estado atual do desenvolvimento
-- Branch atual: `gerar-calendario`.
-- O motor do calendário foi **consolidado em um único arquivo**
-  (`server/utils/liturgical-calendar.ts`); a v2 foi absorvida e removida. O seed
-  (`prisma/seed.ts`) é idempotente e **atualiza identificadores** em bancos existentes.
-- Alterações **não commitadas** na branch. Para aplicar em banco existente:
-  `prisma migrate deploy` → `npm run db:seed` → reset dos anos em `/admin/calendario`.
-- **Frontend refatorado** (fases concluídas, aguardando teste do usuário): classes de UI
-  globais no `main.css`, composables/util/constants compartilhados (`useAppToast`,
-  `parseJsonArray`, `hojeLocal`, `linkTipoIcon`), novos componentes (`BaseModal`,
-  `RemoteSelect`, `Pagination`, `TransposeControls`), ícones `@nuxt/icon` (mdi) no lugar
-  de emojis/caracteres, toasts unificados via `useAppToast`. Ajustes de comportamento:
-  data fixa (DD/MM) na tela de dias, tela do Drive sem credenciais (só link+email),
-  destaques da home só `ordemDestaque >= 40`. Detalhes em `docs/frontend.md`.
-- **Tela `/lista` (antes `/imprimir`) redesenhada (Rodadas 1 e 2 concluídas)**: cabeçalho
-  com título editável e ações ghost (`ListaHeader`), sidebar de edição colapsável
-  (`ListaSidebar`, com drag & drop, busca flutuante e opções), card de canto (`ListaCantoCard`,
-  editor por refs), ações da lista integradas (`SalvarLista`). `utils/file.ts`, helpers
-  (`obterCanto`/`obterEditor`/`limparEstadoCanto`) e tipos em `types/lista.ts`. A rota
-  `/imprimir` virou redirect 301 → `/lista`. Ver `docs/plans/roadmap.md`.
-- **Plano de frontend visual/estrutural (Fases 0–7) implementado** (ver
-  `docs/plans/implementacao-frontend-visual.md`): cabeçalhos com botões ghost + tooltip;
-  `/lista` com header full width e sidebar à direita; `/canto/[id]` em 2 colunas
-  (`CantoLinks` slim agrupado por tipo); calendário extraído em `CalendarioMensal`
-  (props `size`/`dataInicial`) usado na home, `/calendario` e `/dia/[data]`; `/dia/[data]`
-  com coluna lateral (minha lista + calendário compacto + bloco provisório Pocket Terço);
-  nova home (hero + "Próximos dias" em colunas + coluna lateral); menu público fino com
-  itens expansivos e "Entrar"; nova busca pública `/cantos`. Ajustes ainda pendentes
-  (transpose na URL, cores por prioridade, tamanho da fonte) seguem nos planos.
-- **Ajustes recentes de calendário/dia**: `GET /api/calendario/mes` retorna
-  `{ tempo, nome, ordemDestaque, isDestaque }` em **consulta única** e alimenta a lista de
-  dias em `/calendario`; `CalendarioMensal` mostra o **nome do dia em tooltip** e emite
-  `carregado`; `/dia/[data]` ganhou badges de **Ano A/B/C** e **Par/Ímpar**
-  (`utils/liturgia.ts`) no bloco "Liturgia do dia" e **cruz padrão** (`ImagemCruz`) quando
-  não há imagem; menu público com **Calendário** direto e menu expansivo **Cantos**.
-- **Seleção de cantos do dia** ("Cantos selecionados") persistida em `localStorage`
-  (`canto-sacro:cantos-selecionados`), com botão **Limpar lista** e limpeza automática ao
-  clicar em "Gerar lista". Home com CTAs de calendário, **liturgia de hoje** e
-  **procurar cantos**.
-- Busca de cantos (`GET /api/cantos`) agora é **acento-insensível** (`server/utils/text.ts`).
-- Ideias futuras anotadas em `docs/plans/partitura-embed-e-cifra-canto.md` (modo partitura
-  + largura da cifra na tela do canto; largura já corrigida) e
-  `docs/plans/site-publico-e-acervo.md` (acervo, contato/sobre).
-- Ver `docs/plans/calendario-v2.md` (histórico) e `docs/calendario-liturgico.md` (atual).
+### 6.6 Contexto de desenvolvimento
+- O **estado atual e o histórico recente** ficam em [`docs/estado-atual.md`](docs/estado-atual.md)
+  (mutável). Consulte e mantenha esse arquivo ao finalizar tarefas.
+- Regras de negócio, decisões e planos ficam nos docs (`docs/`, `docs/plans/`). Este
+  `AGENTS.md` deve permanecer com **instruções gerais e estáveis** (organização, convenções,
+  techs), evitando informações que mudam a cada tarefa.
 
 ---
 
@@ -305,6 +276,10 @@ Variáveis principais em `:root`:
 - Commits pequenos, mensagens claras e descritivas (pt-BR ou en). Ex.: `feat: ...`, `fix: ...`.
 - Sempre rodar `git status`/`git diff` antes de confirmar; commitar apenas o que é intencional.
 - Não commitar `data/` (banco, backups, drive-config) — já no `.gitignore`.
+- **Pull requests**: usar o template `.github/pull_request_template.md`. Ao "finalizar a
+  entrega", a skill `finalizar-entrega` (`.opencode/skills/`) gera a descrição a partir do
+  template e salva em `docs/pr/<nome-da-branch-sem-barra>.md`; se estiver na `main`, pergunta
+  antes de criar a branch (`feat/`, `fix/`, `refactor/`, `docs/`, `style/`, `chore/`).
 
 ### Qualidade
 - Sempre valide com `npm run build` após mudanças de lógica (compila server + client).
@@ -346,17 +321,21 @@ Variáveis principais em `:root`:
 A documentação técnica fica em `docs/` e é a fonte de verdade para contexto de IA:
 
 - `docs/README.md` — índice.
+- `docs/estado-atual.md` — estado atual e histórico recente (mutável).
 - `docs/arquitetura.md` — visão geral, estrutura, padrões.
 - `docs/calendario-liturgico-brasil.md` — diretório e regras do Ano Litúrgico (CNBB) — **fonte de verdade** das datas/regras.
 - `docs/calendario-liturgico.md` — motor litúrgico (implementação).
 - `docs/banco-de-dados.md` — schema, migrations, seed.
 - `docs/frontend.md` — páginas, componentes, composables, UI.
 - `docs/operacoes.md` — Docker, devops, deploy.
-- `docs/api/` — referência completa da API (pública + admin).
-- `docs/plans/` — planos e trabalho em andamento (calendario-v2, roadmap).
+- `docs/api/` — referência da API (pública + admin).
+- `docs/plans/` — backlog ativo; `docs/plans/concluidos/` — planos já implementados (histórico).
+- `docs/pr/` — descrições de Pull Request por branch.
+- `docs/legacy/` — docs antigos (ChatGPT/Claude); consultar só se necessário.
 
-Mantenha os arquivos de `docs/` atualizados ao alterar o comportamento do sistema.
-Ajuste o AGENTS.md se alguma mudança que está prevista de ser feita for concluída.
+Ao concluir um plano, marque-o como ✅ e mova para `docs/plans/concluidos/`. Mantenha
+`docs/estado-atual.md` atualizado. Este `AGENTS.md` deve permanecer com informações
+**gerais e estáveis**; só ajuste quando uma convenção/regra do projeto mudar.
 
 ---
 
@@ -367,8 +346,9 @@ Ajuste o AGENTS.md se alguma mudança que está prevista de ser feita for conclu
 - **`semana_santa`**: aparece em `constants/liturgia.ts` (UI) e no CSS, mas o motor
   trata Semana Santa como `quaresma` (semana 6). O `seed` cria os dias de Semana Santa
   sob a 6ª semana da Quaresma.
-- **Healthcheck** do docker-compose usa `wget`, mas o Dockerfile instala `curl`; e o
-  `docker-compose.dev.yml` usa `apk` numa imagem Debian (não se aplica). Correções futuras.
+- **MediaEmbed (Instagram/Facebook)**: usam os **SDKs oficiais** carregados no cliente
+  (`connect.facebook.net`, `instagram.com/embed.js`) para adaptar a altura (vídeos verticais);
+  podem ser bloqueados por adblockers/CSP.
 - **Build local exige Node ≥ 20.12**: em Node 20.11 o `@nuxt/cli` falha
   (`node:util` sem `styleText`). Prefira buildar via Docker (`node:20-slim`) ou atualize o Node.
 - **`.nuxt`/`.output` não devem misturar modos**: alternar `npm run build` (produção) e

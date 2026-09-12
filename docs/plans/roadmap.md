@@ -1,7 +1,8 @@
 # Roadmap — Funcionalidades Futuras
 
 Ideias e melhorias planejadas (não implementadas). Ordene por prioridade conforme a
-necessidade. Item marcado como "✅" indica concluído.
+necessidade. Item marcado como "✅" indica concluído. Ao concluir um plano detalhado,
+marque-o como ✅ e mova o arquivo para `docs/plans/concluidos/`.
 
 ## Calendário litúrgico
 
@@ -13,13 +14,13 @@ necessidade. Item marcado como "✅" indica concluído.
       de 5ª a sábado. Ex.: 29/06/2026 → 28/06/2026.
 - [x] **Semanas do Tempo Comum (domingo inicia a semana)**: a semana vai de domingo
       a sábado. Ex.: 20/07/2026 é a 16ª semana (não 17ª). Fórmula em
-      `docs/plans/semanas-tempo-comum.md`; implementado em `calcularSemanaTempoComum`
+      `docs/plans/concluidos/semanas-tempo-comum.md`; implementado em `calcularSemanaTempoComum`
       (inclui o caso Batismo na 2ª-feira, ex.: 2024/2029). Validado 2024–2030.
 - [x] **Dias do Tempo do Natal** (Oitava + antes/depois da Epifania): a estrutura
       "1ª/2ª Semana do Natal" foi substituída por Oitava (dataFixa 12-26..12-31,
       "Xº Dia na Oitava do Natal"), faixa "antes da Epifania" e "depois da
       Epifania". Festas da oitava (26–28/12) são cadastradas via admin como dias
-      fixos e assumem prioridade sobre a oitava. Ver `docs/plans/tempo-natal-dias.md`.
+      fixos e assumem prioridade sobre a oitava. Ver `docs/plans/concluidos/tempo-natal-dias.md`.
 - [x] **Precedência/transferência automática** de solenidades fixas sobre domingos
       de Advento/Quaresma/Páscoa (regra geral → 2ª-feira; regras especiais de São
       José e Anunciação; exceções Natal/Imaculada que assumem o domingo).
@@ -43,6 +44,11 @@ necessidade. Item marcado como "✅" indica concluído.
 - [ ] **Cor litúrgica no cadastro do dia** (`DiasLiturgicos.cor`), com **fallback** para a
       cor do tempo quando não definida. Ver
       [`calendario-cores-e-performance.md`](calendario-cores-e-performance.md).
+- [ ] **Revisar/validar todos os dias litúrgicos** (fontes oficiais): ajustar
+      `prisma/referencia-dias-liturgicos.ts`; comparar com o BD, **cadastrar faltantes** e
+      **corrigir nome/prioridade** (ex.: dias marcados como "memória facultativa" que na
+      verdade são memória obrigatória). Ao final, atualizar a doc e o arquivo para a versão
+      final. (Fazer **antes** de testar o calendário em outros anos.)
 
 ## Cantos e cifras
 
@@ -125,7 +131,9 @@ necessidade. Item marcado como "✅" indica concluído.
 ## Mídia
 
 - [ ] Cache/reuso do download de áudio (hoje o MP3 é gerado temporário e descartado).
-- [ ] Revisar suporte a Instagram/Facebook no `MediaEmbed` (requerem login/App ID).
+- [x] Revisar suporte a Instagram/Facebook no `MediaEmbed`: agora usam o **embed oficial**
+      (Instagram `blockquote` + `embed.js`; Facebook `fb-video` via SDK), que **adapta a
+      altura** e não corta mais vídeos verticais.
 - [ ] Configuração de `cookies.txt` para YouTube (yt-dlp) — página admin foi removida;
       reavaliar necessidade.
 
@@ -141,9 +149,10 @@ necessidade. Item marcado como "✅" indica concluído.
 ## Infraestrutura
 
 - [~] **Auditoria de performance das APIs do calendário e do dia** (`/api/calendario/mes`,
-      `/api/dia/cantos`, `/api/calendario`): **N+1 de `/api/calendario/mes` eliminado**
-      (consulta única). Pendente revisar colunas de `/api/dia/cantos` e o uso de
-      `/api/calendario`. Ver [`calendario-cores-e-performance.md`](calendario-cores-e-performance.md).
+      `/api/dia/cantos`, `/api/destaques/proximos`): **N+1 de `/api/calendario/mes`
+      eliminado**; **`/api/dia/cantos` e `/api/destaques/proximos` enxugados** (campos não
+      usados pelo front removidos). Pendente decidir o destino de `/api/calendario` (index,
+      sem uso no front). Ver [`calendario-cores-e-performance.md`](calendario-cores-e-performance.md).
 - [ ] **PWA real** (manifest + service worker) — hoje o projeto é mobile-first mas não
       possui módulo PWA instalado.
 - [ ] Correção do healthcheck Docker (`wget` → `curl`).
@@ -152,7 +161,7 @@ necessidade. Item marcado como "✅" indica concluído.
 - [ ] **Framework de testes** (ex.: Vitest) + **ESLint/typecheck** (`vue-tsc`) — hoje há
       apenas um teste leve do motor litúrgico (`npm run test:liturgical`, zero deps).
       Ideal: padronizar rodada de testes/lint por commit.
-- [ ] Substituir `alert()`/toasts manuais por componentes `Toast`/`ConfirmDialog` onde faltar.
+- [x] Substituir `alert()`/toasts manuais por componentes `Toast`/`ConfirmDialog` onde faltar.
 
 ## Documentação
 

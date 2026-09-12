@@ -1,6 +1,7 @@
 # Plano: Modo partitura (embed) + largura da cifra na tela do canto
 
-**Status:** 📝 planejado (não implementado).
+**Status:** 📝 parcial — item 2 (**largura da cifra**) ✅ concluído; **modo partitura (embed)**
+pendente.
 **Área:** tela `/lista` (listas) + tela `/canto/[id]`.
 
 ---

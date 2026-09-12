@@ -1,6 +1,7 @@
 # Plano: Layout da tela de visualização do canto (`/canto/[id]`) + links
 
-**Status:** 📝 anotado / planejado (não implementado).
+**Status:** 📝 parcial — itens 1 (coluna lateral + vídeo) e 2 (links slim agrupados) ✅
+concluídos; **modo partitura** e **controle de tamanho da fonte** pendentes.
 **Área:** `pages/canto/[id].vue`, `components/MediaEmbed.vue`, `constants/links.ts`,
 possível novo componente de links.
 
