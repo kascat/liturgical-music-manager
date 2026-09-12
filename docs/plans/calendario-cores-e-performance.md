@@ -1,15 +1,16 @@
 # Plano: Cores por prioridade + tooltip no calendário e auditoria de performance das APIs
 
-**Status:** 📝 anotado / planejado (não implementado).
+**Status:** 📝 parcial — **tooltip** e **auditoria de performance das APIs** ✅ concluídos;
+**cores por prioridade** e **cor litúrgica no cadastro do dia** pendentes.
 **Área:** calendário (hoje `pages/index.vue`; futuramente tela dedicada), telas `/dia/[data]`,
 rotas `server/api/calendario/*` e `server/api/dia/cantos.get.ts`.
 
-> **Atualização:** a rota `GET /api/calendario/mes` já retorna `nome` e `ordemDestaque`
-> (em **consulta única**, sem N+1) e o **tooltip** com o nome do dia foi implementado no
-> `CalendarioMensal`. As **cores por prioridade** e a regra de domingo seguem pendentes.
-> A lista de dias do mês também já é exibida em `/calendario`.
-
-> Backlog de ideias. Nada implementado. Itens com **❓** dependem de decisão.
+> **Atualização:** `GET /api/calendario/mes` retorna `nome`/`ordemDestaque` em **consulta
+> única** (sem N+1) e o **tooltip** com o nome do dia foi implementado no `CalendarioMensal`
+> (a lista de dias também já é exibida em `/calendario`). A **auditoria de APIs** foi
+> concluída: `/api/dia/cantos` e `/api/destaques/proximos` foram enxugados e a rota sem uso
+> `/api/calendario` (index) foi **removida**. As **cores por prioridade** e a **cor
+> litúrgica no cadastro do dia** seguem pendentes.
 
 ---
 
@@ -70,7 +71,9 @@ rotas `server/api/calendario/*` e `server/api/dia/cantos.get.ts`.
 
 ---
 
-## 2. Auditoria de performance das APIs (calendário e dia)
+## 2. Auditoria de performance das APIs (calendário e dia) ✅
+
+> Concluída: payloads enxugados e rota sem uso removida (ver "Atualização" acima).
 
 ### Objetivo
 Verificar se as rotas chamadas pelas telas do **calendário** e do **dia** não carregam

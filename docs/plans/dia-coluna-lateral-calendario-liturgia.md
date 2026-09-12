@@ -1,6 +1,7 @@
 # Plano: Coluna lateral na tela do dia + calendário reutilizável + liturgia do dia
 
-**Status:** 📝 anotado / planejado (não implementado).
+**Status:** 📝 parcial — itens 1 (coluna lateral) e 2 (calendário reutilizável) ✅
+concluídos; **liturgia do dia** (leituras/antífonas) pendente.
 **Área:** `pages/dia/[data].vue`, `pages/index.vue` (calendário), novo componente de
 calendário, model `DiasLiturgicos`/relacionada.
 

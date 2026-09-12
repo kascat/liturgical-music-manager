@@ -71,18 +71,12 @@ Rota otimizada da tela do dia.
 
 Resposta:
 ```ts
-{ data, tempo, dias: [{ id, nome, imagemUrl, ordemDestaque, diaSemana, dataFixa, semanaId, semanaNome, cantos, cantosSemana }], grupos: [{ nome, cantos: [{ canto, prioridade, tags[] }] }] }
+{ data, tempo, dias: [{ id, nome, imagemUrl, ordemDestaque, diaSemana }], grupos: [{ nome, cantos: [{ canto, prioridade, tags[] }] }] }
 ```
+`dias` traz apenas os campos usados pela tela; os demais (cantos do dia/semana, semana, dataFixa)
+são usados só no servidor para montar `grupos`.
 
 ## Calendário
-
-### `GET /api/calendario?data=YYYY-MM-DD`
-Detalhe litúrgico de uma data.
-- Garante o ano gerado (lazy).
-- `obterQueryDiaLiturgico*` → `tempo`.
-- Retorna dias (com cantos do dia + da semana) e cantos genéricos do tempo.
-
-Resposta: `{ data, tempo, dias: [...], cantosGenericos: [...] }`.
 
 ### `GET /api/calendario/mes?ano=2026&mes=3`
 Dados do calendário mensal (home, `/calendario`, coluna lateral do dia).
@@ -99,7 +93,7 @@ Resposta: `{ "YYYY-MM-DD": { tempo, nome, ordemDestaque, isDestaque } }` para ca
 Próximos 30 dias (offset UTC-3) com `ordemDestaque >= 40` (Memória, Festas,
 Solenidades etc. — ver `constants/liturgia.ts`). Domingos "comuns" (sem festa/
 solenidade própria) não são listados. Deduplica por diaLiturgicoId.
-Retorna `[{ id, nome, data, imagemUrl, ordemDestaque, tempo }]`.
+Retorna `[{ id, nome, data, imagemUrl }]`.
 
 ## Listas
 
@@ -128,7 +122,7 @@ Remove a lista. Resposta: `{ ok: true }`.
 ---
 
 ## Nota sobre o gerador lazy
-As rotas `GET /api/calendario` e `GET /api/dia/cantos` chamam o gerador do ano
-(`gerarCalendarioAno` do motor único) quando `prisma.calendario.count({ where: { ano } }) === 0`.
-`GET /api/calendario/mes` não gera — usa apenas `obterQueryDiaLiturgico` (e lê a
-`Calendario` se o ano já existir, para marcar destaques). Ver `docs/calendario-liturgico.md`.
+A rota `GET /api/dia/cantos` chama o gerador do ano (`gerarCalendarioAno` do motor único)
+quando `prisma.calendario.count({ where: { ano } }) === 0`. `GET /api/calendario/mes` não
+gera — usa apenas `obterQueryDiaLiturgico` (e lê a `Calendario` se o ano já existir, para
+marcar destaques). Ver `docs/calendario-liturgico.md`.

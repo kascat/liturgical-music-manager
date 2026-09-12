@@ -1,6 +1,7 @@
 # Plano: Layout da `/lista`, transposição na query string e aviso de edição
 
-**Status:** 📝 anotado / planejado (não implementado).
+**Status:** 📝 parcial — itens 1 (layout: header full width + menu à direita) e 3 (aviso de
+edição) ✅ concluídos; **transpose na query string** pendente.
 **Área:** `pages/lista.vue`, `components/ListaHeader.vue`, `components/ListaSidebar.vue`,
 `components/ListaCantoCard.vue`, `server/api/listas/*` e model `ListaCantos`.
 

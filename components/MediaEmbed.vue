@@ -20,24 +20,24 @@
       />
     </div>
 
-    <!-- Instagram -->
+    <!-- Instagram (embed oficial — adapta retrato/paisagem) -->
     <div v-else-if="source === 'instagram'" class="embed-wrap embed-instagram">
-      <iframe
-        :src="`${cleanUrl}embed/`"
-        frameborder="0"
-        scrolling="no"
-        allowfullscreen
-      />
+      <blockquote
+        class="instagram-media"
+        :data-instgrm-permalink="cleanUrl"
+        data-instgrm-version="14"
+      ></blockquote>
     </div>
 
-    <!-- Facebook -->
-    <div v-else-if="source === 'facebook'" class="embed-wrap embed-video">
-      <iframe
-        :src="`https://www.facebook.com/plugins/video.php?href=${encodeURIComponent(url)}&show_text=false`"
-        frameborder="0"
-        allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
-        allowfullscreen
-      />
+    <!-- Facebook (embed oficial via SDK — adapta retrato/paisagem) -->
+    <div v-else-if="source === 'facebook'" class="embed-wrap embed-facebook">
+      <div
+        class="fb-video"
+        :data-href="url"
+        data-width="auto"
+        data-show-text="false"
+        data-allowfullscreen="true"
+      ></div>
     </div>
 
     <!-- SoundCloud -->
@@ -108,6 +108,48 @@ const spotifyEmbed = computed(() => {
   // Ex: https://open.spotify.com/track/xxx → https://open.spotify.com/embed/track/xxx
   return props.url.replace('open.spotify.com/', 'open.spotify.com/embed/')
 })
+
+function loadScript(id: string, src: string): Promise<void> {
+  return new Promise((resolve) => {
+    if (typeof document === 'undefined') { resolve(); return }
+    if (document.getElementById(id)) { resolve(); return }
+    const s = document.createElement('script')
+    s.id = id
+    s.src = src
+    s.async = true
+    s.defer = true
+    s.crossOrigin = 'anonymous'
+    s.onload = () => resolve()
+    s.onerror = () => resolve()
+    document.body.appendChild(s)
+  })
+}
+
+async function renderFacebook() {
+  if (!document.getElementById('fb-root')) {
+    const root = document.createElement('div')
+    root.id = 'fb-root'
+    document.body.prepend(root)
+  }
+  await loadScript('facebook-jssdk', 'https://connect.facebook.net/pt_BR/sdk.js#xfbml=1&version=v19.0')
+  const FB = (window as any).FB
+  if (FB?.XFBML) FB.XFBML.parse()
+}
+
+async function renderInstagram() {
+  await loadScript('instagram-embed-js', 'https://www.instagram.com/embed.js')
+  const instgrm = (window as any).instgrm
+  if (instgrm?.Embeds) instgrm.Embeds.process()
+}
+
+function renderEmbed() {
+  if (!import.meta.client) return
+  if (source.value === 'facebook') renderFacebook()
+  else if (source.value === 'instagram') renderInstagram()
+}
+
+onMounted(renderEmbed)
+watch(() => props.url, renderEmbed)
 </script>
 
 <style scoped>
@@ -126,10 +168,13 @@ const spotifyEmbed = computed(() => {
   width: 100%; height: 100%;
 }
 
-.embed-instagram {
-  min-height: 540px;
-}
-.embed-instagram iframe { width: 100%; min-height: 540px; }
+/* Instagram e Facebook usam o embed oficial (altura adapta ao vídeo) */
+.embed-instagram,
+.embed-facebook { background: transparent; display: flex; justify-content: center; }
+.embed-instagram .instagram-media { margin: 0 auto !important; }
+.embed-facebook .fb-video { width: 100%; }
+.embed-instagram :deep(iframe),
+.embed-facebook :deep(iframe) { max-width: 100%; }
 
 .embed-audio { background: transparent; }
 .embed-audio iframe { width: 100%; height: 166px; border-radius: var(--radius-md); }

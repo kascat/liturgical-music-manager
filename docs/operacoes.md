@@ -24,12 +24,11 @@ JWT_SECRET="troque-por-uma-chave-segura-em-producao"
 - Serviço `app` (`liturgical-music-app`), porta `3000:3000`, `restart: unless-stopped`.
 - Env: `DATABASE_URL=file:/app/data/liturgy.db`, `NODE_ENV=production`, `NITRO_PORT/HOST`.
 - Volume: `./data:/app/data` (persistência do SQLite).
-- Healthcheck: `wget --spider http://localhost:3000/api/health`.
-  > ⚠️ O Dockerfile instala `curl`, não `wget` — healthcheck pode falhar no container.
+- Healthcheck: `curl -fsS http://localhost:3000/api/health` (o Dockerfile instala `curl`).
 
 ### docker-compose.dev.yml (desenvolvimento)
 - Container `liturgical-music-dev`, `NODE_ENV=development`, bind-mount `.:/app` (hot reload).
-- Command: `apk add ...` (⚠️ imagem Debian — não se aplica), `npm install`,
+- Command: `apt-get install -y openssl` (imagem Debian), `npm install`,
   `prisma migrate deploy`, verificação de seed (exit code), `npm run dev`.
 
 ### docker-entrypoint.sh (produção)
@@ -87,6 +86,4 @@ npm run create-user      # cria usuário admin
 
 ## Pitfalls conhecidos (Docker)
 
-- Healthcheck usa `wget` (não instalado; `curl` está).
-- `docker-compose.dev.yml` usa `apk` (Alpine) em imagem Debian (`node:20-slim`).
 - `devops/start-dev.sh` roda `prisma migrate dev --name auto` (pode criar migration automática).

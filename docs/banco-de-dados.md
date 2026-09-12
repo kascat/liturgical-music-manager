@@ -90,7 +90,7 @@ Relações: `links`, `dias → CantoDia[]`, `semanas → CantoSemana[]`.
 
 - `@@unique([data, diaLiturgicoId])`, índices em `ano` e `data`.
 - **Gerada pelo algoritmo (lazy)**: na primeira consulta de um ano, o gerador popula
-  o ano inteiro (`server/api/calendario/index.ts` e `server/api/dia/cantos.get.ts`).
+  o ano inteiro (`server/api/dia/cantos.get.ts`).
 - Para regenerar: reset do ano em `/admin/calendario`.
 
 ### ListaCantos

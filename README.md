@@ -23,7 +23,7 @@ cp .env.example .env
 ### 2. Suba o container de dev
 
 ```bash
-docker-compose -f docker-compose.dev.yml up
+docker compose -f docker-compose.dev.yml up
 ```
 
 Na primeira execução vai instalar dependências, rodar migrations e seed automaticamente. Aguarde até aparecer:
@@ -52,10 +52,10 @@ docker exec -it liturgical-music-dev ./node_modules/.bin/tsx scripts/create-user
 
 ```bash
 # Ver logs em tempo real
-docker-compose -f docker-compose.dev.yml logs -f
+docker compose -f docker-compose.dev.yml logs -f
 
 # Parar
-docker-compose -f docker-compose.dev.yml down
+docker compose -f docker-compose.dev.yml down
 
 # Rodar seed manualmente
 docker exec -it liturgical-music-dev ./node_modules/.bin/tsx prisma/seed.ts
@@ -93,7 +93,7 @@ JWT_SECRET="sua-chave-segura-aqui-minimo-32-caracteres"
 ### 3. Suba o container
 
 ```bash
-docker-compose up -d --build
+docker compose up -d --build
 ```
 
 Na primeira execução as migrations e o seed rodam automaticamente.
@@ -117,17 +117,17 @@ docker exec -it liturgical-music-app ./node_modules/.bin/tsx scripts/create-user
 
 ```bash
 # Ver logs
-docker-compose logs -f
+docker compose logs -f
 
 # Parar
-docker-compose down
+docker compose down
 
 # Reiniciar
-docker-compose restart
+docker compose restart
 
 # Rebuild após atualização do código
-docker-compose down
-docker-compose up -d --build
+docker compose down
+docker compose up -d --build
 
 # Criar usuário adicional
 docker exec -it liturgical-music-app ./node_modules/.bin/tsx scripts/create-user.ts
@@ -161,7 +161,7 @@ cp ./data/liturgy.db ./data/liturgy-backup-$(date +%Y%m%d).db
 
 # Restore manual
 cp ./data/liturgy-backup-20250101.db ./data/liturgy.db
-docker-compose restart
+docker compose restart
 ```
 
 ### Migração futura para MySQL
@@ -176,52 +176,8 @@ Quando precisar migrar para MySQL, basta:
 
 ## 📁 Estrutura do projeto
 
-```
-/
-├── pages/
-│   ├── index.vue                    # Home — calendário visual
-│   ├── dia/[data].vue               # Cantos do dia
-│   ├── canto/[id].vue               # Visualização individual do canto
-│   ├── imprimir.vue                 # Tela de impressão
-│   └── admin/
-│       ├── login.vue
-│       ├── index.vue                # Dashboard
-│       ├── cantos/index.vue         # Lista de cantos
-│       ├── cantos/[id].vue          # Form de canto
-│       ├── dias/index.vue           # Dias litúrgicos
-│       ├── destaques/index.vue      # Destaques (drag & drop)
-│       └── backup/index.vue         # Backup do banco
-├── components/
-│   ├── CantoCard.vue
-│   ├── TagsInput.vue
-│   └── LinksInput.vue
-├── composables/
-│   ├── useAuth.ts
-│   └── useCifra.ts
-├── server/
-│   ├── api/
-│   │   ├── auth/
-│   │   ├── cantos/
-│   │   ├── dias/
-│   │   ├── semanas/
-│   │   ├── destaques/
-│   │   ├── calendario/
-│   │   └── admin/               # backup e restore
-│   └── utils/
-│       ├── auth.ts
-│       ├── prisma.ts
-│       └── liturgical-calendar.ts
-├── prisma/
-│   ├── schema.prisma
-│   ├── seed.ts
-│   └── migrations/
-├── scripts/
-│   └── create-user.ts
-├── data/                        # banco SQLite (gerado automaticamente)
-├── docker-compose.yml           # produção
-├── docker-compose.dev.yml       # desenvolvimento
-└── Dockerfile
-```
+A estrutura de pastas completa e comentada fica em [`AGENTS.md`](AGENTS.md) (seção 5).
+A documentação técnica (arquitetura, frontend, API, banco, calendário) fica em [`docs/`](docs/README.md).
 
 ---
 
@@ -236,10 +192,4 @@ Quando precisar migrar para MySQL, basta:
 
 ## 🔮 Roadmap
 
-- [ ] Transpose de acordes
-- [ ] Busca full-text de cantos
-- [ ] Editor rich text para cifras (mantendo monospace do Word)
-- [ ] Export para PDF
-- [ ] Import de cantos via .docx
-- [ ] Migração SQLite → MySQL
-- [ ] Preview de YouTube na lista de cantos
+Ver o backlog em [`docs/plans/roadmap.md`](docs/plans/roadmap.md).

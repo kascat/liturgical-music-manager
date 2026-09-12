@@ -258,16 +258,14 @@ Todas usam `definePageMeta({ layout: 'admin' })` (exceto `login.vue`: `layout: f
 | `CantoLinks.vue` | `/canto/[id]` | Lista de links **slim** agrupada por tipo, com URL em elipsis e ícone de acesso. Props: `links`, `downloading`. Emite `download`. |
 | `ImagemCruz.vue` | `/`, `/dia/[data]` | Cruz padrão (SVG) exibida quando não há imagem do dia. Prop: `size`. |
 | `SalvarLista.vue` | `/lista` (cabeçalho) | Ações da lista: pública, salvar/atualizar/cópia e "Acessar listas de cantos". Props: `nome`, `cantosQuery`. Emite `update:nome`. Feedback via `useAppToast`. |
-| `TagsInput.vue` | — (sem uso atual) | Input de tags com autocomplete (estático ou `fetchUrl`). |
-| `CantoCard.vue` | — (sem uso atual) | Card de canto com expandir e links. |
 
 ### MediaEmbed — plataformas suportadas
 | Fonte | Detecção | Embed |
 |---|---|---|
 | YouTube | `youtube.com` / `youtu.be` | `https://www.youtube.com/embed/{videoId}` |
 | Google Drive | `drive.google.com` | `https://drive.google.com/file/d/{id}/preview` |
-| Instagram | `instagram.com` | `{origin+path}/embed/` (sem query) |
-| Facebook | `facebook.com` / `fb.watch` | plugin `video.php?href={url}` |
+| Instagram | `instagram.com` | Embed oficial (`blockquote.instagram-media` + `embed.js`) — altura adapta ao post |
+| Facebook | `facebook.com` / `fb.watch` | Embed oficial (`fb-video` via SDK `connect.facebook.net`) — altura adapta (vídeos verticais inclusive) |
 | SoundCloud | `soundcloud.com` | widget oficial |
 | Spotify | `spotify.com` | `open.spotify.com/embed/...` |
 | Outros | — | Fallback com link externo |
@@ -283,5 +281,4 @@ Todas usam `definePageMeta({ layout: 'admin' })` (exceto `login.vue`: `layout: f
 ## Notas / inconsistências conhecidas
 - `pages/admin/cantos/[id].vue` define a rota "novo" como `/admin/cantos/novo` e o
   link do dashboard aponta para `/admin/cantos/novo` (o parâmetro `[id]` captura a string `novo`).
-- `CantoCard` e `TagsInput` estão sem uso atual (componentes legados).
 - O link público de um canto é `/canto/{id}` (singular); a API é `/api/cantos/{id}`.

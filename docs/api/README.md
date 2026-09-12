@@ -21,7 +21,7 @@ Nitro (file-based routing). Toda resposta é JSON, exceto download de arquivos
 | `/api/auth/*` | público (escrita de login) | login, logout, me |
 | `/api/cantos/*` | público (leitura) | listagem/filtros, detalhe, artistas, download de áudio, exportar docx |
 | `/api/dia/cantos` | público | rota otimizada da tela do dia (agrupada por momento) |
-| `/api/calendario/*` | público | dia (`index`), cores do mês (`mes.get`) |
+| `/api/calendario/mes` | público | dados do mês (cores/tooltip/lista de dias) |
 | `/api/destaques/proximos` | público | destaques dos próximos 30 dias (home) |
 | `/api/listas/*` | leitura pública; escrita autenticada | CRUD de listas de cantos |
 | `/api/admin/*` | **autenticado** (escrita) | dias, semanas, cantos, calendario, destaques, stats, backup, restore, drive-config |
