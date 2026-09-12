@@ -17,9 +17,10 @@
           </NuxtLink>
 
           <div class="nav-grupo">
-            <button class="nav-item" type="button" :aria-expanded="grupoAberto === 'cantos'" @click="toggleGrupo('cantos')">
-              Cantos
-              <Icon :name="grupoAberto === 'cantos' ? 'mdi:chevron-up' : 'mdi:chevron-down'" />
+            <button class="nav-item nav-item-toggle" type="button" :aria-expanded="grupoAberto === 'cantos'" @click="toggleGrupo('cantos')">
+              <Icon name="mdi:music-note-outline" />
+              <span>Cantos</span>
+              <Icon class="nav-chevron" :name="grupoAberto === 'cantos' ? 'mdi:chevron-up' : 'mdi:chevron-down'" />
             </button>
             <div v-if="grupoAberto === 'cantos'" class="nav-submenu">
               <NuxtLink to="/cantos" class="nav-subitem" @click="fecharMenu">
@@ -165,9 +166,11 @@ useHead({
     display: none;
   }
   .topbar-nav.aberto { display: flex; }
-  .nav-grupo { position: static; }
-  .nav-item { justify-content: space-between; }
-  .nav-submenu { position: static; box-shadow: none; border: none; padding: 0 0 0 0.5rem; min-width: 0; }
-  .entrar-btn { justify-content: center; }
+  .nav-grupo { position: static; width: 100%; }
+  .nav-item { width: 100%; justify-content: flex-start; gap: 0.5rem; padding: 0.6rem; }
+  .nav-chevron { margin-left: auto; }
+  .nav-submenu { position: static; width: 100%; box-shadow: none; border: none; padding: 0.1rem 0 0.1rem 0.6rem; min-width: 0; }
+  .nav-subitem { padding: 0.5rem 0.6rem; }
+  .entrar-btn { width: 100%; justify-content: flex-start; }
 }
 </style>

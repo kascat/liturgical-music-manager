@@ -177,8 +177,9 @@ useHead({ title: canto.value ? canto.value.nome : 'Detalhes do Canto' })
 </script>
 
 <style scoped>
-.canto-page { max-width: 1200px; margin: 0 auto; padding: 1.5rem 1rem; }
+.canto-page { max-width: 1200px; margin: 0 auto; padding: 1.5rem 1rem; overflow-x: hidden; }
 .canto-header { margin-bottom: 1.25rem; display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; }
+.canto-content { min-width: 0; }
 .canto-meta-header { background: var(--bg-primary); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.5rem; margin-bottom: 1rem; }
 .canto-titulo { font-family: var(--font-display); font-size: 1.75rem; margin: 0 0 0.875rem; }
 .canto-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.75rem; }
@@ -197,9 +198,10 @@ useHead({ title: canto.value ? canto.value.nome : 'Detalhes do Canto' })
 .canto-main { min-width: 0; }
 .canto-side { min-width: 0; display: flex; flex-direction: column; gap: 1rem; }
 
-.video-wrap { margin-bottom: 0; }
+.video-wrap { width: 100%; max-width: 100%; overflow: hidden; margin-bottom: 0; }
 
-.cifra-section { margin-bottom: 1rem; }
+.cifra-section { margin-bottom: 1rem; min-width: 0; }
+.cifra { max-width: 100%; }
 .tabs { display: inline-flex; gap: 0.35rem; margin-bottom: 0.5rem; border-bottom: 1px solid var(--border-color); }
 .tab-btn { background: none; border: none; padding: 0.5rem 0.75rem; cursor: pointer; color: var(--text-secondary); position: relative; }
 .tab-btn.active { color: var(--text-primary); font-weight: 600; }
@@ -215,7 +217,7 @@ useHead({ title: canto.value ? canto.value.nome : 'Detalhes do Canto' })
 .loading-state { text-align: center; padding: 3rem; color: var(--text-muted); }
 
 @media (max-width: 900px) {
-  .canto-grid { display: flex; flex-direction: column; }
+  .canto-grid { display: flex; flex-direction: column; align-items: stretch; }
   .canto-side { order: -1; }
 }
 </style>

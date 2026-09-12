@@ -1,7 +1,8 @@
 # Plano: Layout da tela de visualização do canto (`/canto/[id]`) + links
 
 **Status:** 📝 parcial — itens 1 (coluna lateral + vídeo) e 2 (links slim agrupados) ✅
-concluídos; **modo partitura** e **controle de tamanho da fonte** pendentes.
+concluídos; **modo partitura**, **controle de tamanho da fonte**, **ordem dos blocos no
+mobile** (item 5) e **fonte proporcional da cifra no desktop** (item 6) pendentes.
 **Área:** `pages/canto/[id].vue`, `components/MediaEmbed.vue`, `constants/links.ts`,
 possível novo componente de links.
 
@@ -85,6 +86,45 @@ possível novo componente de links.
 - **❓** Persistência (preferência do usuário, query string, `localStorage`).
 - **❓** Como propagar para a impressão (CSS `@media print` com variável) e para o
   `exportar-docx` (parâmetro de tamanho no payload — mexe no backend, avaliar).
+
+---
+
+## 5. Ordem dos blocos no mobile
+
+### Comportamento desejado
+- Hoje, no mobile (≤ 900px), o `.canto-side` recebe `order: -1`, então **vídeo + links**
+  aparecem **acima** da letra/cifra.
+- Inverter para a ordem: **cabeçalho → letra/cifra → vídeo → links → outras informações**.
+- Manter a coluna lateral (vídeo + links) à direita no desktop (item 1) — a mudança é só
+  na disposição empilhada do mobile.
+
+### Notas de implementação
+- Em vez de `order: -1` no `.canto-side`, empilhar `.canto-main` antes de `.canto-side`
+  (ordem natural do DOM) e, se necessário, mover "Outras informações" para depois.
+- Reavaliar se "Outras informações" deve continuar como bloco full width no fim.
+
+---
+
+## 6. Fonte proporcional da cifra no desktop (evitar scroll horizontal)
+
+### Comportamento desejado
+- No desktop (layout de 2 colunas, antes do breakpoint de 1 coluna), em vez de
+  **scroll horizontal** no bloco da letra/cifra, **reduzir a fonte proporcionalmente**
+  até a cifra caber na largura disponível.
+- Ao atingir o breakpoint (tela pequena/1 coluna), voltar ao comportamento atual:
+  **scroll horizontal** interno no bloco.
+
+### Decisões ❓
+- Estratégia: calcular a redução em JS (medindo `scrollWidth` vs `clientWidth`) ou
+  usar `clamp()`/tamanho fluido com CSS.
+- Limite mínimo de redução antes de passar a permitir o scroll.
+- Interação com o **controle de tamanho da fonte** (item 4): o usuário ainda pode
+  aumentar/diminuir manualmente.
+
+### Notas de implementação
+- Medir a maior linha da cifra (`scrollWidth`) e o espaço disponível; aplicar escala
+  no `font-size` do `.cifra` (ex.: variável CSS `--cifra-font-size`).
+- Recalcular em `resize` e ao trocar de aba (letra/cifra) e de transposição.
 
 ---
 

@@ -6,6 +6,14 @@ ao finalizar tarefas relevantes. Para o funcionamento em si, ver `docs/frontend.
 
 ## Entregue recentemente
 
+- **Home**: bloco de **Contribuição + Direitos autorais** (envio de partitura/cifra para
+  `canticodezacarias@gmail.com` e política de remoção por direitos autorais); texto do hero
+  justificado; botões do hero **full width no mobile**.
+- **Menu público (mobile)**: itens alinhados à esquerda, submenu com largura total e
+  "Entrar" alinhado à esquerda (antes centralizado).
+- **`/canto/[id]` (mobile)**: corrigido **scroll horizontal** — causa era o `align-items: start`
+  herdado no `flex-direction: column`; a cifra agora cabe na largura e rola internamente.
+  Embeds de Instagram/Facebook limitados a `max-width: 100%` (`MediaEmbed`).
 - **Frontend visual/estrutural (Fases 0–7)**: cabeçalhos com botões ghost + tooltip;
   `/lista` com header full width e menu de edição à direita; `/canto/[id]` em 2 colunas
   (`CantoLinks` slim agrupado por tipo); calendário extraído em `CalendarioMensal`
@@ -41,4 +49,8 @@ Ver `docs/plans/roadmap.md` e os planos ativos em `docs/plans/`. Destaques:
 
 - Revisar/validar todos os dias litúrgicos (fontes oficiais) **antes** de testar o calendário.
 - Transpose por canto na URL; modo partitura (embed); tamanho da fonte; cores por prioridade.
+- `/canto/[id]`: **reordenar blocos no mobile** (cabeçalho → letra/cifra → vídeo → links →
+  outras informações) e **fonte proporcional da cifra no desktop** (reduzir a fonte em vez
+  de scroll horizontal, mantendo scroll só no breakpoint de 1 coluna). Anotados em
+  `docs/plans/canto-visualizacao-layout-e-links.md` (itens 5 e 6).
 - Acervo de partituras (Google Drive); página Contato/Sobre + `SiteInfo`.

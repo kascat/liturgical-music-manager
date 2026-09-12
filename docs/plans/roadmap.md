@@ -74,6 +74,12 @@ marque-o como ✅ e mova o arquivo para `docs/plans/concluidos/`.
 - [ ] **Controle de tamanho da fonte** para ler o canto/cifra, refletindo (se possível) na
       impressão e no `.docx`. Ver
       [`canto-visualizacao-layout-e-links.md`](canto-visualizacao-layout-e-links.md).
+- [ ] **Ordem dos blocos no mobile** (`/canto/[id]`): cabeçalho → letra/cifra → vídeo →
+      links → outras informações (hoje o vídeo/links vêm antes da cifra). Ver
+      [`canto-visualizacao-layout-e-links.md`](canto-visualizacao-layout-e-links.md).
+- [ ] **Fonte proporcional da cifra no desktop** (`/canto/[id]`): em vez de scroll
+      horizontal no bloco, reduzir a fonte até caber; manter scroll só no breakpoint de
+      1 coluna. Ver [`canto-visualizacao-layout-e-links.md`](canto-visualizacao-layout-e-links.md).
 
 ## Tela de lista (`/lista`)
 

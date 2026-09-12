@@ -170,11 +170,11 @@ watch(() => props.url, renderEmbed)
 
 /* Instagram e Facebook usam o embed oficial (altura adapta ao vídeo) */
 .embed-instagram,
-.embed-facebook { background: transparent; display: flex; justify-content: center; }
-.embed-instagram .instagram-media { margin: 0 auto !important; }
+.embed-facebook { background: transparent; display: flex; justify-content: center; width: 100%; max-width: 100%; overflow: hidden; }
+.embed-instagram .instagram-media { margin: 0 auto !important; min-width: 0 !important; max-width: 100% !important; }
 .embed-facebook .fb-video { width: 100%; }
 .embed-instagram :deep(iframe),
-.embed-facebook :deep(iframe) { max-width: 100%; }
+.embed-facebook :deep(iframe) { max-width: 100% !important; min-width: 0 !important; }
 
 .embed-audio { background: transparent; }
 .embed-audio iframe { width: 100%; height: 166px; border-radius: var(--radius-md); }

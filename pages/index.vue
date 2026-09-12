@@ -22,6 +22,33 @@
       </div>
     </section>
 
+    <!-- Contribuição e direitos autorais -->
+    <section class="contrib-section">
+      <div class="contrib-card">
+        <div class="contrib-item">
+          <h2 class="contrib-titulo"><Icon name="mdi:hand-heart-outline" /> Contribua com o acervo</h2>
+          <p class="contrib-texto">
+            Você conhece um canto, uma partitura ou uma cifra que ainda não está aqui? Sua
+            contribuição ajuda a ampliar este acervo e a servir a mais comunidades. Envie a
+            partitura, a cifra, o nome do autor e as demais informações litúrgicas para
+            <a href="mailto:canticodezacarias@gmail.com">canticodezacarias@gmail.com</a>.
+          </p>
+        </div>
+        <div class="contrib-item">
+          <h2 class="contrib-titulo"><Icon name="mdi:copyright" /> Direitos autorais</h2>
+          <p class="contrib-texto">
+            Todo o conteúdo presente neste site foi reunido ao longo do tempo a partir de
+            fontes livres e públicas da internet, com finalidade litúrgica e sem fins
+            lucrativos. Caso identifique algum canto, partitura ou material que fira os
+            direitos autorais, escreva para
+            <a href="mailto:canticodezacarias@gmail.com">canticodezacarias@gmail.com</a>
+            informando os detalhes do conteúdo. Analisaremos a solicitação e o material será
+            removido prontamente.
+          </p>
+        </div>
+      </div>
+    </section>
+
     <div class="home-grid">
       <!-- Próximos dias -->
       <section class="destaques-section">
@@ -98,8 +125,24 @@ function formatarData(data: string) {
 /* Apresentação */
 .hero { background: var(--bg-primary); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 1.75rem; margin-bottom: 1.75rem; }
 .hero-titulo { font-family: var(--font-display); font-size: 1.8rem; margin: 0 0 0.5rem; color: var(--color-primary); }
-.hero-texto { font-size: 0.95rem; line-height: 1.6; color: var(--text-secondary); margin: 0 0 1.25rem; max-width: 60ch; }
+.hero-texto { font-size: 0.95rem; line-height: 1.6; color: var(--text-secondary); margin: 0 0 1.25rem; max-width: 60ch; text-align: justify; }
 .hero-acoes { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+
+/* Contribuição e direitos autorais */
+.contrib-section { margin-bottom: 1.75rem; }
+.contrib-card {
+  background: var(--color-primary-soft);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem 1.75rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem 2rem;
+}
+.contrib-item { min-width: 0; }
+.contrib-titulo { display: flex; align-items: center; gap: 0.4rem; font-family: var(--font-display); font-size: 1rem; margin: 0 0 0.5rem; color: var(--color-primary); }
+.contrib-texto { font-size: 0.875rem; line-height: 1.6; color: var(--text-secondary); margin: 0; text-align: justify; }
+.contrib-texto a { font-weight: 600; word-break: break-word; }
 
 /* Layout principal */
 .home-grid { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 1.5rem; align-items: start; }
@@ -143,8 +186,11 @@ function formatarData(data: string) {
 
 @media (max-width: 900px) {
   .home-grid { grid-template-columns: 1fr; }
+  .contrib-card { grid-template-columns: 1fr; gap: 1.25rem; }
 }
 @media (max-width: 700px) {
   .destaques-lista { grid-template-columns: 1fr; }
+  .hero-acoes { flex-direction: column; }
+  .hero-acoes .btn { width: 100%; justify-content: center; }
 }
 </style>
