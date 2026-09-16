@@ -22,7 +22,7 @@ export default defineEventHandler(async (event) => {
         tempos: true,
         momentos: true,
         genericoTempos: true,
-        links: { select: { url: true, tipo: true, descricao: true, exibirVisualizacao: true } },
+        links: { select: { id: true, url: true, tipo: true, descricao: true, exibirVisualizacao: true, exibirPartitura: true } },
         dias: { select: { diaId: true } },
         semanas: { select: { semanaId: true } },
       },

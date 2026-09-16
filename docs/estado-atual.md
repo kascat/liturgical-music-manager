@@ -6,6 +6,21 @@ ao finalizar tarefas relevantes. Para o funcionamento em si, ver `docs/frontend.
 
 ## Entregue recentemente
 
+- **Modo Partitura + mídia embutida** (plano `docs/plans/concluidos/modo-partitura-e-midia.md`):
+  - `utils/media.ts` normaliza URLs para embed (Drive `/view`/`/edit`/`open?id=` →
+    `/preview`; PDFs diretos; Google Docs) — `MediaEmbed` e `PartituraEmbed` usam.
+  - Novo campo `Link.exibirPartitura` (vários por canto; Video/Audio segue máx. 1
+    `exibirVisualizacao`) + migration `add_exibir_partitura`.
+  - `/canto/[id]`: aba **Partitura** (`PartituraEmbed`, troca entre marcadas, `?partitura=<linkId>`).
+  - `/lista`: abas **Letra/Cifra/Partitura** (`?modo=`), painel "Exibir" em todos os modos,
+    modo Partitura com fallback para **cifra** e **impressão apenas dos cantos sem partitura**
+    (embeds ocultos), PDFs impressos individualmente (Imprimir/Abrir); seleção por canto em
+    `?partituras=cantoId:linkId`.
+  - Botão **Áudios e vídeos** por canto (`CantoMidiaModal`, modal maior e com fechar) com player embutido.
+  - Opção **Links** removida da exibição/impressão/`.docx`; metadados aparecem também
+    acima dos embeds; busca de cantos não corta mais os últimos itens.
+  - `LinksInput` agrupado por tipo; `db:marcar-partituras` marca em massa partituras do
+    Drive (idempotente; 106 marcadas no acervo atual).
 - **Home**: bloco de **Contribuição + Direitos autorais** (envio de partitura/cifra para
   `canticodezacarias@gmail.com` e política de remoção por direitos autorais); texto do hero
   justificado; botões do hero **full width no mobile**.
@@ -48,7 +63,7 @@ ao finalizar tarefas relevantes. Para o funcionamento em si, ver `docs/frontend.
 Ver `docs/plans/roadmap.md` e os planos ativos em `docs/plans/`. Destaques:
 
 - Revisar/validar todos os dias litúrgicos (fontes oficiais) **antes** de testar o calendário.
-- Transpose por canto na URL; modo partitura (embed); tamanho da fonte; cores por prioridade.
+- Transpose por canto na URL; tamanho da fonte; cores por prioridade.
 - `/canto/[id]`: **reordenar blocos no mobile** (cabeçalho → letra/cifra → vídeo → links →
   outras informações) e **fonte proporcional da cifra no desktop** (reduzir a fonte em vez
   de scroll horizontal, mantendo scroll só no breakpoint de 1 coluna). Anotados em

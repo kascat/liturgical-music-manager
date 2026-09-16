@@ -40,8 +40,10 @@ export default defineEventHandler(async (event) => {
     await prisma.link.deleteMany({ where: { cantoId: id } })
     if (body.links?.length) {
       await prisma.link.createMany({
-        data: body.links.map((l: { url: string; tipo: string; descricao?: string; exibirVisualizacao?: boolean }) => ({
-          cantoId: id, url: l.url, tipo: l.tipo, descricao: l.descricao || null, exibirVisualizacao: l.exibirVisualizacao ?? false,
+        data: body.links.map((l: { url: string; tipo: string; descricao?: string; exibirVisualizacao?: boolean; exibirPartitura?: boolean }) => ({
+          cantoId: id, url: l.url, tipo: l.tipo, descricao: l.descricao || null,
+          exibirVisualizacao: l.exibirVisualizacao ?? false,
+          exibirPartitura: l.exibirPartitura ?? false,
         })),
       })
     }

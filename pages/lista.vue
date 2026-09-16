@@ -1,5 +1,5 @@
 <template>
-  <div class="lista-page">
+  <div class="lista-page" :class="`modo-${modoVisualizacao}`">
     <ListaHeader
       :nome="nomeLista"
       :modo-edicao="modoEdicao"
@@ -7,13 +7,17 @@
       :is-logged-in="isLoggedIn"
       :cantos-query="cantosQuery"
       :total-cantos="cantosOrdenados.length"
+      :modo-visualizacao="modoVisualizacao"
       @voltar="$router.back()"
       @update:nome="onNome"
       @toggle-edicao="modoEdicao = !modoEdicao"
       @compartilhar="compartilharLista"
       @imprimir="imprimir"
       @exportar="exportarDocx"
+      @ajuda-partitura="ajudaPartitura"
     />
+
+    <ListaModoTabs v-model="modoVisualizacao" :tem-partitura="temPartitura" />
 
     <div class="lista-layout" :class="{ 'com-sidebar': modoEdicao }">
       <!-- Conteúdo (visualização/impressão) -->
@@ -25,14 +29,18 @@
           :canto="canto"
           :opcoes="opcoes"
           :modo-edicao="modoEdicao"
+          :modo-visualizacao="modoVisualizacao"
+          :partitura-selecionada="getPartitura(canto.id)"
           :transpose="getTranspose(canto.id)"
           :prefer-flats="getPreferFlats(canto.id)"
           @update:transpose="setTranspose(canto.id, $event)"
           @update:prefer-flats="setPreferFlats(canto.id, $event)"
+          @update:partitura="setPartitura(canto.id, $event)"
           @reset="resetId(canto.id)"
           @negrito="aplicarNegrito"
           @selecao="atualizarSelecao"
           @editor-input="onEditorInput(canto.id, $event)"
+          @abrir-midia="abrirMidia(canto)"
         />
       </div>
 
@@ -41,11 +49,14 @@
         v-if="modoEdicao"
         :opcoes="opcoes"
         :cantos="cantosOrdenados"
+        :modo-visualizacao="modoVisualizacao"
         @update:cantos="cantosOrdenados = $event"
         @alterado="syncQueryString"
         @remover="removerCanto"
       />
     </div>
+
+    <CantoMidiaModal v-if="midiaCanto" :canto="midiaCanto" @close="fecharMidia" />
 
     <Toast v-if="toast.msg" :message="toast.msg" :type="toast.tipo as any" />
   </div>
@@ -56,8 +67,10 @@ import { renderCifraTransposta } from '~/composables/useCifra'
 import ListaHeader from '~/components/ListaHeader.vue'
 import ListaSidebar from '~/components/ListaSidebar.vue'
 import ListaCantoCard from '~/components/ListaCantoCard.vue'
+import ListaModoTabs from '~/components/ListaModoTabs.vue'
+import CantoMidiaModal from '~/components/CantoMidiaModal.vue'
 import Toast from '~/components/Toast.vue'
-import type { CantoImpressao, OpcoesImpressao } from '~/types/lista'
+import type { CantoImpressao, LinkImpressao, OpcoesImpressao, ModoVisualizacao } from '~/types/lista'
 
 const route = useRoute()
 const router = useRouter()
@@ -80,10 +93,23 @@ function onNome(v: string) {
 const ids = (route.query.cantos as string || '').split(',').map(Number).filter(Boolean)
 
 const modoEdicao = ref(false)
-const opcoes = reactive<OpcoesImpressao>({ cifra: true, ritmo: true, momento: true, artista: true, fonteBiblica: true, links: false })
+const opcoes = reactive<OpcoesImpressao>({ cifra: true, ritmo: true, momento: true, artista: true, fonteBiblica: true })
 const cantosOrdenados = ref<CantoImpressao[]>([])
 const cifrasEditadas = ref<Record<number, string>>({})
 const exportando = ref(false)
+
+function normalizarModo(v: unknown): ModoVisualizacao {
+  return v === 'letra' || v === 'partitura' ? v : 'cifra'
+}
+const modoVisualizacao = ref<ModoVisualizacao>(normalizarModo(route.query.modo))
+opcoes.cifra = modoVisualizacao.value === 'cifra'
+
+const partituraSelecionadaById = ref<Record<number, number>>({})
+const midiaCanto = ref<CantoImpressao | null>(null)
+
+const temPartitura = computed(() =>
+  cantosOrdenados.value.some((c) => (c.links || []).some((l) => l.tipo === 'Partitura'))
+)
 
 const cantosQuery = computed(() =>
   cantosOrdenados.value.map((c) => c.id).filter(Boolean).join(',')
@@ -135,17 +161,104 @@ function setPreferFlats(id: number, val: boolean) {
   nextTick(() => applyTransposeToEditor(id))
 }
 
+// ── Partituras (modo Partitura) ──
+function partiturasDoCanto(canto: CantoImpressao): LinkImpressao[] {
+  const links = (canto.links || []).filter((l) => l.tipo === 'Partitura')
+  const marcadas = links.filter((l) => l.exibirPartitura)
+  return marcadas.length ? marcadas : links
+}
+
+function getPartitura(cantoId: number): number | null {
+  return partituraSelecionadaById.value[cantoId] ?? null
+}
+
+function setPartitura(cantoId: number, linkId: number) {
+  partituraSelecionadaById.value = { ...partituraSelecionadaById.value, [cantoId]: linkId }
+  syncQueryString()
+}
+
+function parsePartiturasQuery(raw: unknown): Record<number, number> {
+  const mapa: Record<number, number> = {}
+  if (typeof raw !== 'string' || !raw) return mapa
+  for (const par of raw.split(',')) {
+    const [c, l] = par.split(':').map(Number)
+    if (Number.isInteger(c) && Number.isInteger(l)) mapa[c] = l
+  }
+  return mapa
+}
+
+// Define a partitura padrão de cada canto (respeitando a query string)
+function initPartituras() {
+  const daQuery = parsePartiturasQuery(route.query.partituras)
+  const novo: Record<number, number> = {}
+  for (const canto of cantosOrdenados.value) {
+    const lista = partiturasDoCanto(canto)
+    if (!lista.length) continue
+    const q = daQuery[canto.id]
+    novo[canto.id] = lista.some((p) => p.id === q) ? q : lista[0].id
+  }
+  partituraSelecionadaById.value = novo
+}
+
+// Remonta os editores após sair do modo Partitura (o DOM foi desmontado)
+function remontarEditores() {
+  nextTick(() => {
+    cantosOrdenados.value.forEach((c) => {
+      const el = obterEditor(c.id)
+      if (!el) return
+      if (!htmlBaseById.value[c.id]) {
+        const base = renderCifraTransposta(c.cifra || '', 0, undefined)
+        htmlBaseById.value = { ...htmlBaseById.value, [c.id]: base }
+        cifrasEditadas.value = { ...cifrasEditadas.value, [c.id]: base }
+      }
+      el.innerHTML = cifrasEditadas.value[c.id] || htmlBaseById.value[c.id] || ''
+    })
+  })
+}
+
+// Ao trocar de modo: sincroniza opções/URL e remonta editores se necessário
+watch(modoVisualizacao, (modo) => {
+  opcoes.cifra = modo === 'cifra'
+  syncQueryString()
+  if (modo !== 'partitura') remontarEditores()
+})
+
+function abrirMidia(canto: CantoImpressao) { midiaCanto.value = canto }
+function fecharMidia() { midiaCanto.value = null }
+
+function ajudaPartitura() {
+  mostrarToast('No modo Partitura, o botão Imprimir imprime apenas os cantos sem partitura. Para as partituras, use Imprimir/Abrir em cada PDF.')
+}
+
 onMounted(async () => {
   const resultados = await Promise.all(ids.map((id) => $fetch<CantoImpressao>(`/api/cantos/${id}`)))
   cantosOrdenados.value = resultados.filter(Boolean)
+  initPartituras()
+  // Se a URL pediu partitura mas nenhum canto tem, volta para cifra
+  if (modoVisualizacao.value === 'partitura' && !temPartitura.value) {
+    modoVisualizacao.value = 'cifra'
+  }
   syncQueryString()
   await nextTick()
-  cantosOrdenados.value.forEach((c) => initEditor(c.id))
+  if (modoVisualizacao.value !== 'partitura') {
+    cantosOrdenados.value.forEach((c) => initEditor(c.id))
+  }
 })
 
-// Quando canto é adicionado, inicializa seu editor
+// Quando canto é adicionado, inicializa editor e partitura padrão
 watch(() => cantosOrdenados.value.length, async () => {
   await nextTick()
+  const novo = { ...partituraSelecionadaById.value }
+  let alterouPartitura = false
+  for (const c of cantosOrdenados.value) {
+    if (novo[c.id] != null) continue
+    const lista = partiturasDoCanto(c)
+    if (lista.length) { novo[c.id] = lista[0].id; alterouPartitura = true }
+  }
+  if (alterouPartitura) {
+    partituraSelecionadaById.value = novo
+    syncQueryString()
+  }
   cantosOrdenados.value.forEach((c) => {
     if (!cifrasEditadas.value[c.id]) initEditor(c.id)
   })
@@ -308,6 +421,21 @@ function syncQueryString() {
   const newQuery: Record<string, any> = { ...route.query }
   if (idsAtuais.length) newQuery.cantos = idsAtuais.join(',')
   else delete newQuery.cantos
+
+  // Partitura selecionada por canto: "cantoId:linkId,cantoId:linkId"
+  const pares = cantosOrdenados.value
+    .map((c) => {
+      const pid = partituraSelecionadaById.value[c.id]
+      return pid ? `${c.id}:${pid}` : null
+    })
+    .filter(Boolean) as string[]
+  if (pares.length) newQuery.partituras = pares.join(',')
+  else delete newQuery.partituras
+
+  // Modo de visualização (omite o padrão "cifra")
+  if (modoVisualizacao.value === 'cifra') delete newQuery.modo
+  else newQuery.modo = modoVisualizacao.value
+
   router.replace({ query: newQuery })
 }
 </script>
@@ -338,6 +466,8 @@ function syncQueryString() {
 @media print {
   body { background: white; }
   .lista-page { max-width: 100%; padding: 0; }
+  /* No modo Partitura, imprime apenas os cantos sem partitura (embeds ficam ocultos) */
+  .lista-page.modo-partitura :deep(.canto-impressao.tem-partitura) { display: none !important; }
 }
 
 /* Empilha a sidebar abaixo do conteúdo em telas menores */

@@ -2,7 +2,6 @@ import {
   Document, Packer, Paragraph, TextRun, AlignmentType,
 } from 'docx'
 
-interface LinkData { url: string; tipo: string; descricao?: string }
 interface CantoData {
   id: number
   nome: string
@@ -11,7 +10,6 @@ interface CantoData {
   fonteBiblica?: string | null
   ritmo?: string | null
   momentos: string
-  links?: LinkData[]
 }
 
 interface OpcoesPrint {
@@ -20,7 +18,6 @@ interface OpcoesPrint {
   momento: boolean
   artista: boolean
   fonteBiblica: boolean
-  links: boolean
 }
 
 const parseArr = (json: string): string[] => { try { return JSON.parse(json) } catch { return [] } }
@@ -84,7 +81,7 @@ function htmlParaTextRuns(html: string): TextRun[] {
 export default defineEventHandler(async (event) => {
   const body = await readBody(event)
   const cantos: CantoData[] = body.cantos || []
-  const opcoes: OpcoesPrint = body.opcoes || { cifra: true, ritmo: true, momento: true, artista: true, fonteBiblica: true, links: false }
+  const opcoes: OpcoesPrint = body.opcoes || { cifra: true, ritmo: true, momento: true, artista: true, fonteBiblica: true }
   const cifrasEditadas: Record<number, string | undefined> = body.cifrasEditadas || {}
   const nomeListaRaw: string = (body.nome as string) || ''
 
@@ -119,17 +116,6 @@ export default defineEventHandler(async (event) => {
         children: [new TextRun({ text: meta.join('  |  '), size: 14, color: '555555', font: 'Courier New', italics: true })],
         spacing: { before: 0, after: 0 },
       }))
-    }
-
-    // Links
-    if (opcoes.links && canto.links?.length) {
-      for (const link of canto.links) {
-        const label = link.descricao ? `${link.tipo}: ${link.descricao}` : link.tipo
-        children.push(new Paragraph({
-          children: [new TextRun({ text: `${label} → ${link.url}`, size: 14, color: '1a56db', font: 'Courier New' })],
-          spacing: { before: 0, after: 0 },
-        }))
-      }
     }
 
     // Cifra — processa HTML preservando negrito multi-linha

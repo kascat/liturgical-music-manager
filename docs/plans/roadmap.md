@@ -60,10 +60,16 @@ marque-o como ✅ e mova o arquivo para `docs/plans/concluidos/`.
       com negrito apenas.
 - [ ] Exportação para **PDF**.
 - [ ] Transposição de cifra na tela do canto já existe; avaliar persistir tom favorito.
-- [ ] **Modo de visualização "Partitura"** (embed do link do tipo Partitura) nas telas
-      `/lista` e `/canto/[id]`, com marcação por link (`exibirPartitura`). No `/lista`,
-      **modo misto**: mostra a partitura de quem tem e a letra/cifra de quem não tem.
-      Ver `docs/plans/partitura-embed-e-cifra-canto.md`.
+- [x] **Modo de visualização "Partitura"** (embed do link do tipo Partitura) nas telas
+      `/lista` e `/canto/[id]`, com marcação por link (`exibirPartitura`, vários por canto),
+      normalização de URL do Drive (`/preview`), abas Letra/Cifra/Partitura na `/lista`,
+      opções contextuais por modo e impressão PDF a PDF. Plano consolidado:
+      [`concluidos/modo-partitura-e-midia.md`](concluidos/modo-partitura-e-midia.md).
+- [x] **Modal de áudios e vídeos** por canto na `/lista` (player embutido, sem sair da
+      página). Ver [`concluidos/modo-partitura-e-midia.md`](concluidos/modo-partitura-e-midia.md).
+- [x] **Cadastro de links agrupado por tipo** (`LinksInput`) + **script**
+      `db:marcar-partituras` para marcar partituras do Drive em massa.
+      Ver [`concluidos/modo-partitura-e-midia.md`](concluidos/modo-partitura-e-midia.md).
 - [x] **Corrigir largura da cifra na tela do canto**: texto largo não deve ser cortado
       dentro do bloco (seguir o padrão de largura da impressão/lista; sem quebra de linha).
       Ver `docs/plans/partitura-embed-e-cifra-canto.md`.

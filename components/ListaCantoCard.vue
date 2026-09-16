@@ -1,10 +1,18 @@
 <template>
-  <div class="canto-impressao">
+  <div class="canto-impressao" :class="{ 'tem-partitura': partituras.length > 0 }">
     <!-- Cabeçalho do canto -->
     <div class="canto-imp-header">
       <div class="canto-imp-top">
         <h2 class="canto-imp-titulo">{{ canto.nome }}</h2>
         <div class="canto-imp-actions no-print">
+          <button
+            v-if="temMidia"
+            type="button"
+            class="btn btn-ghost btn-ghost-info btn-sm"
+            title="Áudios e vídeos"
+            aria-label="Áudios e vídeos"
+            @click="$emit('abrir-midia')"
+          ><Icon name="mdi:play-box-multiple-outline" /> Áudios e vídeos</button>
           <NuxtLink
             :to="`/canto/${canto.id}`"
             target="_blank"
@@ -12,7 +20,7 @@
             class="btn btn-ghost btn-ghost-primary icon-btn icon-btn-sm"
             title="Abrir canto"
             aria-label="Abrir canto"
-          ><Icon name="mdi:open-in-new" /></NuxtLink>
+          ><Icon name="mdi:eye-outline" /></NuxtLink>
         </div>
       </div>
 
@@ -22,15 +30,10 @@
         <span v-if="opcoes.artista && artistas.length">{{ artistas.join(', ') }}</span>
         <span v-if="opcoes.fonteBiblica && canto.fonteBiblica"><Icon name="mdi:book-open-variant" /> {{ canto.fonteBiblica }}</span>
       </div>
-      <div v-if="opcoes.links && canto.links?.length" class="canto-imp-links">
-        <a v-for="link in canto.links" :key="link.id" :href="link.url" target="_blank" class="canto-imp-link">
-          <Icon :name="linkTipoIcon(link.tipo)" /> {{ link.descricao || link.tipo }}: {{ link.url }}
-        </a>
-      </div>
     </div>
 
     <!-- Barra de edição da cifra (negrito + transposição) -->
-    <div v-if="modoEdicao" class="cifra-edit-bar no-print">
+    <div v-if="modoEdicao && modoVisualizacao !== 'partitura'" class="cifra-edit-bar no-print">
       <div class="edit-left">
         <button class="toolbar-btn" title="Negrito na seleção" @click="$emit('negrito')">
           <strong>N</strong>
@@ -57,25 +60,46 @@
       </div>
     </div>
 
-    <!-- Editor de cifra/letra: sempre renderiza; oculta acordes via CSS quando opcoes.cifra=false -->
-    <div
-      v-if="canto.cifra"
-      ref="editorEl"
-      class="cifra-editor"
-      :class="{ 'hide-chords': !opcoes.cifra }"
-      :contenteditable="modoEdicao ? 'true' : 'false'"
-      @mouseup="$emit('selecao')"
-      @input="$emit('editor-input', $event)"
-      :data-canto-id="canto.id"
-    />
-    <div v-else class="sem-cifra-imp">Cifra não cadastrada.</div>
+    <!-- Modos Letra/Cifra: editor de cifra/letra (acordes ocultos no modo Letra) -->
+    <template v-if="modoVisualizacao !== 'partitura'">
+      <div
+        v-if="canto.cifra"
+        ref="editorEl"
+        class="cifra-editor"
+        :class="{ 'hide-chords': modoVisualizacao === 'letra' }"
+        :contenteditable="modoEdicao ? 'true' : 'false'"
+        @mouseup="$emit('selecao')"
+        @input="$emit('editor-input', $event)"
+        :data-canto-id="canto.id"
+      />
+      <div v-else class="sem-cifra-imp">Cifra não cadastrada.</div>
+    </template>
+
+    <!-- Modo Partitura -->
+    <template v-else>
+      <PartituraEmbed
+        v-if="partituras.length"
+        :partituras="partituras"
+        :model-value="partituraSelecionada"
+        @update:model-value="$emit('update:partitura', $event)"
+      />
+      <template v-else>
+        <div class="partitura-aviso no-print">
+          <Icon name="mdi:information-outline" />
+          <span>Partitura não cadastrada — exibindo a cifra.</span>
+        </div>
+        <pre v-if="canto.cifra" class="cifra cifra-fallback" v-html="cifraRenderizada" />
+        <div v-else class="sem-cifra-imp">Cifra não cadastrada.</div>
+      </template>
+    </template>
   </div>
 </template>
 
 <script setup lang="ts">
-import { linkTipoIcon } from '~/constants/links'
 import { parseJsonArray } from '~/utils/json'
-import type { CantoImpressao, OpcoesImpressao } from '~/types/lista'
+import { renderCifra } from '~/composables/useCifra'
+import PartituraEmbed from '~/components/PartituraEmbed.vue'
+import type { CantoImpressao, LinkImpressao, OpcoesImpressao, ModoVisualizacao } from '~/types/lista'
 
 const props = defineProps<{
   canto: CantoImpressao
@@ -83,20 +107,36 @@ const props = defineProps<{
   modoEdicao: boolean
   transpose: number
   preferFlats: boolean
+  modoVisualizacao: ModoVisualizacao
+  partituraSelecionada?: number | null
 }>()
 
 defineEmits<{
   'update:transpose': [v: number]
   'update:preferFlats': [v: boolean]
+  'update:partitura': [v: number]
   'reset': []
   'negrito': []
   'selecao': []
   'editor-input': [ev: Event]
+  'abrir-midia': []
 }>()
 
 const editorEl = ref<HTMLElement | null>(null)
 const artistas = computed(() => parseJsonArray<string>(props.canto.artistas))
 const momentos = computed(() => parseJsonArray<string>(props.canto.momentos))
+
+// Partituras: prioriza as marcadas com "Exibir"; se nenhuma, usa todas
+const partituras = computed<LinkImpressao[]>(() => {
+  const links = (props.canto.links || []).filter((l) => l.tipo === 'Partitura')
+  const marcadas = links.filter((l) => l.exibirPartitura)
+  return marcadas.length ? marcadas : links
+})
+
+const cifraRenderizada = computed(() => renderCifra(props.canto.cifra || ''))
+const temMidia = computed(() =>
+  (props.canto.links || []).some((l) => ['Audio', 'Video'].includes(l.tipo))
+)
 
 function getEditorEl(): HTMLElement | null {
   return editorEl.value
@@ -114,8 +154,6 @@ defineExpose({ getEditorEl })
 .canto-imp-actions { display: flex; align-items: center; gap: 0.5rem; }
 .canto-imp-meta { display: flex; gap: 1rem; flex-wrap: wrap; font-size: 0.8rem; color: var(--text-secondary); margin-bottom: 0.2rem; align-items: center; }
 .canto-imp-meta > span { display: inline-flex; align-items: center; gap: 0.3rem; }
-.canto-imp-links { display: flex; gap: 0.75rem; flex-wrap: wrap; font-size: 0.78rem; margin-top: 0.1rem; }
-.canto-imp-link { color: var(--color-primary); text-decoration: none; display: inline-flex; align-items: center; gap: 0.3rem; }
 
 .transpose-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
 .cifra-edit-bar { display: flex; align-items: flex-start; justify-content: space-between; gap: 0.75rem; margin-bottom: 0.5rem; flex-wrap: wrap; }
@@ -143,6 +181,16 @@ defineExpose({ getEditorEl })
 .toolbar-hint { font-size: 0.72rem; color: var(--text-muted); }
 
 .sem-cifra-imp { color: var(--text-muted); font-style: italic; font-size: 0.875rem; padding: 0.5rem 0; }
+
+.partitura-aviso {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-bottom: 0.5rem;
+}
+.cifra-fallback { background: var(--bg-secondary); padding: 1rem; border-radius: var(--radius-md); border: 1px solid var(--border-color); }
 
 /* PRINT */
 @media print {

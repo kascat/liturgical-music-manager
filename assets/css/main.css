@@ -251,7 +251,7 @@ a:hover { text-decoration: underline; }
   font-family: var(--font-mono);
   font-size: 0.82rem;
   resize: vertical;
-  min-height: 200px;
+  min-height: 540px;
   line-height: 1.6;
 }
 
@@ -390,6 +390,7 @@ a.btn-icon:hover { color: var(--color-primary); }
   overflow-y: auto;
 }
 .modal-box.large { max-width: 600px; }
+.modal-box.xlarge { max-width: 900px; }
 .modal-box h3 { margin: 0 0 1rem; font-family: var(--font-display); font-size: 1.2rem; }
 .modal-box p { font-size: 0.875rem; color: var(--text-secondary); margin: 0 0 1.5rem; }
 .modal-actions { display: flex; gap: 0.75rem; justify-content: flex-end; margin-top: 1.5rem; }

@@ -34,7 +34,9 @@ export default defineEventHandler(async (event) => {
     if (body.links?.length) {
       await prisma.link.createMany({
         data: body.links.map((l: any) => ({
-          cantoId: canto.id, url: l.url, tipo: l.tipo, descricao: l.descricao || null, exibirVisualizacao: l.exibirVisualizacao ?? false,
+          cantoId: canto.id, url: l.url, tipo: l.tipo, descricao: l.descricao || null,
+          exibirVisualizacao: l.exibirVisualizacao ?? false,
+          exibirPartitura: l.exibirPartitura ?? false,
         })),
       })
     }

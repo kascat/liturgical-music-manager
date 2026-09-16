@@ -70,6 +70,8 @@
 </template>
 
 <script setup lang="ts">
+import { extrairDriveId } from '~/utils/media'
+
 const props = defineProps<{ url: string }>()
 
 // URL sem query string para Instagram
@@ -100,7 +102,7 @@ const videoId = computed(() => {
 
 const driveId = computed(() => {
   if (source.value !== 'drive') return null
-  return props.url.match(/\/d\/([a-zA-Z0-9_-]+)/)?.[1] ?? null
+  return extrairDriveId(props.url)
 })
 
 const spotifyEmbed = computed(() => {
