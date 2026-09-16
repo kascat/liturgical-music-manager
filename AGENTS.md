@@ -86,6 +86,7 @@ npm run preview
 npm run db:migrate        # prisma migrate deploy
 npm run db:seed           # tsx prisma/seed.ts (estrutura + dias litúrgicos canônicos via referência)
 npm run db:sync           # sincroniza dias com a referência canônica (cadastra faltantes + atualiza nome/prioridade, NÃO deleta)
+npm run db:marcar-partituras  # marca partituras do Drive para exibição (exibirPartitura; idempotente)
 npm run db:studio         # prisma studio
 
 # Usuário admin

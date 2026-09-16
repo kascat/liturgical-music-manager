@@ -17,7 +17,7 @@ JWT_SECRET="troque-por-uma-chave-segura-em-producao"
 - **base**: apt `ffmpeg curl ca-certificates`, binário `yt-dlp` (release GitHub),
   `npm install`, `prisma generate`, `nuxt build`.
 - **production**: repete runtime de `ffmpeg`/`curl`/`yt-dlp`, copia `.output`,
-  `node_modules`, `prisma`, `package.json`, `scripts`; `/app/data`; `EXPOSE 3000`;
+  `node_modules`, `prisma`, `package.json`, `scripts`, `utils`; `/app/data`; `EXPOSE 3000`;
   `CMD ["./docker-entrypoint.sh"]`.
 
 ### docker-compose.yml (produção)
@@ -35,6 +35,9 @@ JWT_SECRET="troque-por-uma-chave-segura-em-producao"
 1. `prisma migrate deploy`
 2. Seed se o banco estiver vazio (check por contagem de semanas → exit code → `tsx prisma/seed.ts`)
 3. `exec node .output/server/index.mjs`
+
+> O entrypoint **não** roda `db:sync` nem `db:marcar-partituras`. Esses scripts são
+> **manuais** e devem ser executados no container quando necessário (ver abaixo).
 
 ## Scripts devops (`devops/`)
 
@@ -55,6 +58,16 @@ JWT_SECRET="troque-por-uma-chave-segura-em-producao"
 CLI interativa (`npm run create-user` / `bash devops/create-user.sh`):
 nome, email e senha (mín. 8). Rejeita email duplicado. Hash bcrypt 12 rounds.
 
+### `sync-dias-liturgicos.ts` (`npm run db:sync`)
+Sincroniza os dias litúrgicos com a referência canônica (não-destrutivo). **Manual.**
+
+### `marcar-partituras-drive.ts` (`npm run db:marcar-partituras`)
+Marca (`exibirPartitura = true`) todas as partituras do Google Drive, para aparecerem no
+modo Partitura. **Idempotente** e não-destrutivo. **Manual** — não roda no deploy. No
+container de produção:
+`docker exec -it liturgical-music-app npm run db:marcar-partituras` (requer imagem
+reconstruída, pois a imagem passou a copiar `utils/`).
+
 ## Comandos úteis
 
 ```bash
@@ -63,6 +76,8 @@ npm run build            # compila (TS server + client) — usado para validar a
 npm run preview          # roda o build
 npm run db:migrate       # prisma migrate deploy
 npm run db:seed          # tsx prisma/seed.ts
+npm run db:sync          # sincroniza dias litúrgicos (manual)
+npm run db:marcar-partituras  # marca partituras do Drive para exibição (manual, idempotente)
 npm run db:studio        # prisma studio
 npm run create-user      # cria usuário admin
 ```
@@ -81,7 +96,8 @@ npm run create-user      # cria usuário admin
 1. No servidor: `git clone`, `cp .env.example .env`, defina `JWT_SECRET` forte.
 2. `bash devops/start-prod.sh` (ou `docker-compose up -d --build`).
 3. Criar admin: `docker exec -it liturgical-music-app ./node_modules/.bin/tsx scripts/create-user.ts`.
-4. Atualizações: `bash devops/deploy.sh` (pull + rebuild + migrate).
+4. Atualizações: `bash devops/deploy.sh` (pull + rebuild + migrate). As **migrations**
+   rodam automaticamente; `db:sync` e `db:marcar-partituras` são **manuais**.
 5. Proxy: Nginx/Caddy na frente para portas 80/443.
 
 ## Pitfalls conhecidos (Docker)

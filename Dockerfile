@@ -48,6 +48,7 @@ COPY --from=base /app/node_modules ./node_modules
 COPY --from=base /app/prisma ./prisma
 COPY --from=base /app/package.json ./package.json
 COPY --from=base /app/scripts ./scripts
+COPY --from=base /app/utils ./utils
 
 RUN mkdir -p /app/data
 
