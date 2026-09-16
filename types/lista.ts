@@ -3,6 +3,8 @@ export interface LinkImpressao {
   url: string
   tipo: string
   descricao?: string | null
+  exibirVisualizacao?: boolean
+  exibirPartitura?: boolean
 }
 
 export interface CantoImpressao {
@@ -22,5 +24,6 @@ export interface OpcoesImpressao {
   momento: boolean
   artista: boolean
   fonteBiblica: boolean
-  links: boolean
 }
+
+export type ModoVisualizacao = 'letra' | 'cifra' | 'partitura'

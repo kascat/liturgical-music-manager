@@ -153,30 +153,49 @@ menu expansivo **Cantos** (Buscar cantos / Listas de cantos) e botão **Entrar**
 
 ### `/canto/[id]` — Detalhe do canto (`pages/canto/[id].vue`)
 - `GET /api/cantos/{id}`.
-- Layout em **duas colunas**: conteúdo principal (letra/cifra) à esquerda; coluna lateral
-  com **vídeo** (`MediaEmbed`) e **links** (`CantoLinks`).
-- Abas **Letra/Cifra**; barra de transposição (−6..+6, escolha `#`/`b`) na aba cifra.
+- Layout em **duas colunas**: conteúdo principal (letra/cifra/partitura) à esquerda; coluna
+  lateral com **vídeo** (`MediaEmbed`) e **links** (`CantoLinks`).
+- Abas **Letra / Cifra / Partitura**; barra de transposição (−6..+6, escolha `#`/`b`) na aba
+  cifra. A aba **Partitura** aparece quando há links do tipo Partitura e usa `PartituraEmbed`
+  (prioriza os marcados com `exibirPartitura`; se houver vários, permite trocar). A seleção é
+  refletida na query string (`?partitura=<linkId>`).
 - Links em lista **slim**, **agrupados por tipo** (Partitura, Áudio, …), com URL em
   elipsis e ícone de acesso; download de áudio para links não-YouTube de tipo Audio/Video.
 - "Editar" (só logado) e "Imprimir".
 
 ### `/lista` — Lista (visualização/edição/exportação) (`pages/lista.vue`)
-- Query: `?cantos=1,2,3&nome=...&publica=true&listaId=...`
+- Query: `?cantos=1,2,3&nome=...&publica=true&listaId=...&modo=letra|cifra|partitura&partituras=1:123,2:456`
 - Rota antiga `/imprimir` redireciona (301) para `/lista` preservando a query.
 - Cabeçalho (`ListaHeader`) **full width** em ambos os modos; título editável no modo
   edição (quebra em várias linhas quando longo, sem ellipsis); ações ghost (editar/compartilhar/
   imprimir/Word); ações da lista (`SalvarLista`) integradas ao título e visíveis só no modo edição.
+- Abas de modo (`ListaModoTabs`): **Letra / Cifra / Partitura**, persistidas em `?modo=`
+  (padrão `cifra`). A aba Partitura fica desabilitada se nenhum canto da lista tem partitura.
 - Modo normal: lista de cantos pronta para impressão (`window.print()`).
 - Modo edição (sidebar `ListaSidebar` à **direita**, com scroll próprio):
   - Buscar/adicionar cantos (`GET /api/cantos`, sem sugestões) — resultados flutuantes.
   - Ordenar por **drag & drop** e botões ▲▼; remover.
-  - Opções de impressão: cifras, ritmo, momento, artista, fonte bíblica, links.
+  - Painel **"Exibir"** presente em todos os modos: ritmo, momento, artista e fonte
+    bíblica (a opção **Links** foi removida da exibição/impressão/`.docx`). No modo
+    Partitura as opções também aparecem **acima do embed** (na tela), mas não afetam o PDF;
+    os metadados dos cantos com partitura não vão para a impressão.
   - Transposição **individual por canto** (referência: `htmlBaseById` para reaplicar
     transposição sem perder edições).
   - Editor `contenteditable` (`ListaCantoCard`) com negrito — preserva edições no `.docx`.
-  - Ocultar acordes via CSS `.hide-chords` (sem alterar o texto).
-  - Aviso no topo da coluna de edição: alterações na letra/cifra **não são persistidas**
-    ao salvar/compartilhar a lista.
+  - Ocultar acordes via CSS `.hide-chords` no modo Letra (sem alterar o texto).
+  - Aviso no topo da coluna de edição (apenas nos modos **Letra/Cifra**): alterações na
+    letra/cifra **não são persistidas** ao salvar/compartilhar a lista.
+  - Resultados da busca (flutuantes) abrem **para baixo** e, sem espaço, **para cima**,
+    com `max-height` limitado ao viewport (evita cortar os últimos itens).
+- **Modo Partitura**: cada canto com partitura marcada exibe `PartituraEmbed` (com troca
+  entre as marcadas, refletida em `?partituras=cantoId:linkId`); cantos sem partitura caem
+  para a **cifra** (com aviso discreto). O botão **Imprimir** do topo imprime apenas os
+  cantos **sem partitura** (os cantos com partitura/embeds ficam ocultos via CSS de
+  impressão); o botão **Word** é ocultado nesse modo. Cada PDF tem ações **Imprimir**
+  (tenta `contentWindow.print()`, com fallback para nova aba) e **Abrir em nova aba**.
+- Botão **Áudios e vídeos** por canto (`CantoMidiaModal`, modal maior `xlarge` + botão de
+  fechar): lista à esquerda, player (`MediaEmbed`) à direita; o link com `exibirVisualizacao`
+  vem por padrão.
 - Exportar `.docx` (`POST /api/cantos/exportar-docx`); nome do arquivo sanitizado (`utils/file.ts`).
 - Compartilhar (Web Share API ou clipboard).
 - `SalvarLista` (só logado): salvar/atualizar/copiar lista (`/api/listas`).
@@ -207,7 +226,8 @@ Todas usam `definePageMeta({ layout: 'admin' })` (exceto `login.vue`: `layout: f
 ### `/admin/cantos/[id]` — Form (novo/editar)
 - `POST`/`PUT /api/admin/cantos` + `GET /api/cantos/{id}`.
 - Campos: nome, artistas (inputs dinâmicos + datalist de sugestão), cifra (oculto se
-  sugestão), links (`LinksInput`), tags (anos A/B/C, tempos, momentos), uso litúrgico
+  sugestão; textarea monoespaçada alta, `min-height: 540px`), links (`LinksInput`,
+  agrupados por tipo), tags (anos A/B/C, tempos, momentos), uso litúrgico
   (`genericoTempos`, semanas, dias — multi-select com busca).
 - Toggles "Pendente" e "Sugestão".
 
@@ -244,16 +264,19 @@ Todas usam `definePageMeta({ layout: 'admin' })` (exceto `login.vue`: `layout: f
 | Componente | Uso | Descrição |
 |---|---|---|
 | `ConfirmDialog.vue` | admin (exclusões/reset/restore) | Modal de confirmação construído sobre `BaseModal`. Props: `title`, `message` (v-html), `confirmText`, `cancelText`. Emite `confirm`/`cancel`. Clique no overlay = cancel. |
-| `BaseModal.vue` | `ConfirmDialog`, modais de form (`dias`, `calendario`) | Overlay + caixa + título + slot `actions`. Props: `title`, `large`. Emite `close`. Estilos globais `.modal-*`. |
-| `ListaHeader.vue` | `/lista` | Cabeçalho da lista: título editável (modo edição), contagem e ações ghost. Props: `nome`, `modoEdicao`, `exportando`, `isLoggedIn`, `cantosQuery`, `totalCantos`. Emite `voltar`, `update:nome`, `toggle-edicao`, `compartilhar`, `imprimir`, `exportar`. |
-| `ListaSidebar.vue` | `/lista` (modo edição) | Painel de edição colapsável: opções de impressão, busca/adicionar cantos (resultados flutuantes via Teleport) e ordenação (drag & drop + steppers). Props: `opcoes`, `cantos`. Emite `update:cantos`, `alterado`, `remover`. |
-| `ListaCantoCard.vue` | `/lista` | Card de um canto: cabeçalho/meta/links, barra negrito+transposição e editor `contenteditable`. Expõe `getEditorEl()` (refs por componente). Props: `canto`, `opcoes`, `modoEdicao`, `transpose`, `preferFlats`. Emite `update:transpose`, `update:preferFlats`, `reset`, `negrito`, `selecao`, `editor-input`. |
+| `BaseModal.vue` | `ConfirmDialog`, modais de form (`dias`, `calendario`), `CantoMidiaModal` | Overlay + caixa + título + slot `actions`. Props: `title`, `large`, `xlarge` (900px), `closable` (botão X). Emite `close`. Estilos globais `.modal-*`. |
+| `ListaHeader.vue` | `/lista` | Cabeçalho da lista: título editável (modo edição), contagem e ações ghost. No modo Partitura oculta Imprimir/Word e mostra ajuda de impressão PDF a PDF. Props: `nome`, `modoEdicao`, `exportando`, `isLoggedIn`, `cantosQuery`, `totalCantos`, `modoVisualizacao`. Emite `voltar`, `update:nome`, `toggle-edicao`, `compartilhar`, `imprimir`, `exportar`, `ajuda-partitura`. |
+| `ListaSidebar.vue` | `/lista` (modo edição) | Painel de edição colapsável: opções de exibição contextuais por modo, busca/adicionar cantos (resultados flutuantes via Teleport) e ordenação (drag & drop + steppers). Props: `opcoes`, `cantos`, `modoVisualizacao`. Emite `update:cantos`, `alterado`, `remover`. |
+| `ListaModoTabs.vue` | `/lista` | Abas **Letra/Cifra/Partitura** (`v-model` de `ModoVisualizacao`). Prop `temPartitura` desabilita a aba Partitura quando não há partituras. |
+| `ListaCantoCard.vue` | `/lista` | Card de um canto: cabeçalho/meta/links, barra negrito+transposição e editor `contenteditable` (modos Letra/Cifra) ou `PartituraEmbed` (modo Partitura, com fallback para letra). Expõe `getEditorEl()`. Props: `canto`, `opcoes`, `modoEdicao`, `transpose`, `preferFlats`, `modoVisualizacao`, `partituraSelecionada`. Emite `update:transpose`, `update:preferFlats`, `update:partitura`, `reset`, `negrito`, `selecao`, `editor-input`, `abrir-midia`. |
 | `RemoteSelect.vue` | `/admin/cantos` (filtro dia), `/admin/calendario` (form) | Select com busca assíncrona (`fetchUrl` → `{ id, nome }`). Props: `modelValue`, `fetchUrl`, `selecionadoNome`. Emite `update:modelValue`, `selecionar`, `limpar`. |
 | `Pagination.vue` | `/admin/cantos`, `/cantos` | Botões ‹/› + "X / Y". Props: `pagina`, `totalPaginas`. Emite `update:pagina`. |
 | `TransposeControls.vue` | `/canto/[id]`, `/lista` | Controles de transposição (−/valor/+/reset `#`/`b`). Props: `modelValue`, `preferFlats`, `min`/`max`, `showReset`, `showAccidentalToggle`. Emite `update:modelValue`/`update:preferFlats`. O reset fica à esquerda do "−" e reserva espaço (não pula o layout). |
 | `Toast.vue` | várias páginas | Toast fixo inferior direito. Props: `message`, `type` (`ok|erro|info`). Exibição orquestrada por `useAppToast`. |
-| `LinksInput.vue` | form de canto | Gerencia links do canto (v-model `LinkForm[]`). Máximo **1** link Video/Audio com `exibirVisualizacao`. |
-| `MediaEmbed.vue` | `/canto/[id]` | Embed responsivo por plataforma (ver tabela abaixo). Prop: `url`. |
+| `LinksInput.vue` | form de canto | Gerencia links do canto (v-model `LinkForm[]`), **agrupados por tipo**. "Exibir" em Video/Audio grava `exibirVisualizacao` (máx. **1**); em Partitura grava `exibirPartitura` (sem limite). |
+| `MediaEmbed.vue` | `/canto/[id]`, modal de mídia | Embed responsivo por plataforma (ver tabela abaixo). Prop: `url`. Google Drive normalizado via `utils/media.ts`. |
+| `PartituraEmbed.vue` | `/canto/[id]`, `/lista` | Exibe PDF em `<iframe>` (Drive normalizado para `/preview`), com seleção entre várias partituras (`v-model` do id do link) e ações Imprimir/Abrir em nova aba. Fallback para link externo quando não há embed. |
+| `CantoMidiaModal.vue` | `/lista` | Modal (`BaseModal` `xlarge` + `closable`) com áudios/vídeos do canto: lista à esquerda, `MediaEmbed` à direita, download de áudio. Prop: `canto`. Emite `close`. |
 | `CalendarioMensal.vue` | `/calendario`, `/dia/[data]` | Calendário mensal reutilizável (cores por tempo, destaque, tooltip com o nome do dia). Props: `size` (`full`\|`compact`), `dataInicial`, `showLegend`. Emite `selecionar` (data clicada) e `carregado` (`{ ano, mes, dados }`). |
 | `CantoLinks.vue` | `/canto/[id]` | Lista de links **slim** agrupada por tipo, com URL em elipsis e ícone de acesso. Props: `links`, `downloading`. Emite `download`. |
 | `ImagemCruz.vue` | `/`, `/dia/[data]` | Cruz padrão (SVG) exibida quando não há imagem do dia. Prop: `size`. |
@@ -263,7 +286,7 @@ Todas usam `definePageMeta({ layout: 'admin' })` (exceto `login.vue`: `layout: f
 | Fonte | Detecção | Embed |
 |---|---|---|
 | YouTube | `youtube.com` / `youtu.be` | `https://www.youtube.com/embed/{videoId}` |
-| Google Drive | `drive.google.com` | `https://drive.google.com/file/d/{id}/preview` |
+| Google Drive | `drive.google.com` | `https://drive.google.com/file/d/{id}/preview` (normalizado por `utils/media.ts` a partir de `/view`, `/edit`, `open?id=`, `uc?id=`…) |
 | Instagram | `instagram.com` | Embed oficial (`blockquote.instagram-media` + `embed.js`) — altura adapta ao post |
 | Facebook | `facebook.com` / `fb.watch` | Embed oficial (`fb-video` via SDK `connect.facebook.net`) — altura adapta (vídeos verticais inclusive) |
 | SoundCloud | `soundcloud.com` | widget oficial |

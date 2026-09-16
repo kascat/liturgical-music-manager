@@ -27,12 +27,13 @@
       </div>
 
       <div class="canto-grid">
-        <!-- Conteúdo principal: letra/cifra (partitura no futuro) -->
+        <!-- Conteúdo principal: letra/cifra/partitura -->
         <div class="canto-main">
-          <div v-if="canto.cifra" class="cifra-section">
+          <div v-if="temConteudo" class="cifra-section">
             <!-- Abas -->
             <div class="tabs" role="tablist" aria-label="Exibição">
               <button
+                v-if="temCifra"
                 class="tab-btn"
                 role="tab"
                 :aria-selected="abaAtiva === 'letra'"
@@ -40,12 +41,21 @@
                 @click="abaAtiva = 'letra'"
               >Letra</button>
               <button
+                v-if="temCifra"
                 class="tab-btn"
                 role="tab"
                 :aria-selected="abaAtiva === 'cifra'"
                 :class="{ active: abaAtiva === 'cifra' }"
                 @click="abaAtiva = 'cifra'"
               >Cifra</button>
+              <button
+                v-if="temPartitura"
+                class="tab-btn"
+                role="tab"
+                :aria-selected="abaAtiva === 'partitura'"
+                :class="{ active: abaAtiva === 'partitura' }"
+                @click="abaAtiva = 'partitura'"
+              >Partitura</button>
             </div>
 
             <!-- Barra de transposição só na aba Cifra -->
@@ -55,7 +65,12 @@
             </div>
 
             <!-- Conteúdo -->
-            <pre v-if="abaAtiva === 'cifra'" class="cifra" v-html="cifraRenderizada" />
+            <PartituraEmbed
+              v-if="abaAtiva === 'partitura' && temPartitura"
+              v-model="partituraSelecionadaId"
+              :partituras="partiturasDisponiveis"
+            />
+            <pre v-else-if="abaAtiva === 'cifra'" class="cifra" v-html="cifraRenderizada" />
             <pre v-else class="cifra letra-only" v-html="renderLetra(canto.cifra)" />
           </div>
           <div v-else class="sem-cifra">Cifra não cadastrada.</div>
@@ -95,9 +110,12 @@ import { renderCifraTransposta, renderLetra } from '~/composables/useCifra'
 import { parseJsonArray } from '~/utils/json'
 import MediaEmbed from "~/components/MediaEmbed.vue";
 import CantoLinks from '~/components/CantoLinks.vue'
+import PartituraEmbed from '~/components/PartituraEmbed.vue'
 import Toast from '~/components/Toast.vue'
+import type { LinkImpressao } from '~/types/lista'
 
 const route = useRoute()
+const router = useRouter()
 const id = route.params.id as string
 
 const { isLoggedIn: estaLogado } = useAuth()
@@ -117,8 +135,51 @@ const tempos = computed(() => parseJsonArray<string>(canto.value?.tempos))
 const transpose = ref(0)
 // Preferência de acidentes: false = sustenidos (#), true = bemóis (b)
 const preferFlats = ref(false)
-// Abas da exibição (letra/cifra)
-const abaAtiva = ref<'letra' | 'cifra'>('letra')
+// Abas da exibição (letra/cifra/partitura)
+const abaAtiva = ref<'letra' | 'cifra' | 'partitura'>('letra')
+
+const temCifra = computed(() => !!canto.value?.cifra)
+
+// Partituras disponíveis: prioriza as marcadas com "Exibir"; se nenhuma marcada, usa todas
+const partiturasDisponiveis = computed<LinkImpressao[]>(() => {
+  const links = (canto.value?.links || []).filter((l: any) => l.tipo === 'Partitura')
+  const marcadas = links.filter((l: any) => l.exibirPartitura)
+  return marcadas.length ? marcadas : links
+})
+const temPartitura = computed(() => partiturasDisponiveis.value.length > 0)
+const temConteudo = computed(() => temCifra.value || temPartitura.value)
+
+// Partitura selecionada (id do link), refletida na query string
+const partituraSelecionadaId = ref<number | null>(null)
+
+watch(partiturasDisponiveis, (lista) => {
+  const q = Number(route.query.partitura)
+  const daQuery = lista.find((p) => p.id === q)
+  if (daQuery) {
+    partituraSelecionadaId.value = daQuery.id
+    return
+  }
+  if (!lista.some((p) => p.id === partituraSelecionadaId.value)) {
+    partituraSelecionadaId.value = lista[0]?.id ?? null
+  }
+}, { immediate: true })
+
+watch(partituraSelecionadaId, (novo) => {
+  if (!novo || String(route.query.partitura) === String(novo)) return
+  router.replace({ query: { ...route.query, partitura: String(novo) } })
+})
+
+// Aba inicial: ?partitura= válido abre em Partitura; senão Letra (ou Partitura se não houver cifra)
+onMounted(() => {
+  if (temPartitura.value && route.query.partitura) {
+    const q = Number(route.query.partitura)
+    if (partiturasDisponiveis.value.some((p) => p.id === q)) {
+      abaAtiva.value = 'partitura'
+      return
+    }
+  }
+  if (!temCifra.value && temPartitura.value) abaAtiva.value = 'partitura'
+})
 
 const cifraRenderizada = computed(() => {
   if (!canto.value?.cifra) return ''

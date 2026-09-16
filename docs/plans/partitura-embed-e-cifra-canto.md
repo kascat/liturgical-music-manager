@@ -1,7 +1,8 @@
 # Plano: Modo partitura (embed) + largura da cifra na tela do canto
 
-**Status:** 📝 parcial — item 2 (**largura da cifra**) ✅ concluído; **modo partitura (embed)**
-pendente.
+**Status:** ✅ concluído — item 2 (**largura da cifra**) e o **modo partitura (embed)**
+(consolidado em [`concluidos/modo-partitura-e-midia.md`](concluidos/modo-partitura-e-midia.md):
+abas, URLs do Drive, impressão, mídia embutida e script em massa).
 **Área:** tela `/lista` (listas) + tela `/canto/[id]`.
 
 ---

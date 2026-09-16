@@ -51,13 +51,14 @@
       <button
         class="btn btn-ghost btn-ghost-primary icon-btn"
         type="button"
-        aria-label="Imprimir"
-        title="Imprimir"
+        :aria-label="modoVisualizacao === 'partitura' ? 'Imprimir cantos sem partitura' : 'Imprimir'"
+        :title="modoVisualizacao === 'partitura' ? 'Imprimir cantos sem partitura' : 'Imprimir'"
         @click="$emit('imprimir')"
       >
         <Icon name="mdi:printer-outline" />
       </button>
       <button
+        v-if="modoVisualizacao !== 'partitura'"
         class="btn btn-ghost btn-ghost-info icon-btn"
         type="button"
         aria-label="Baixar Word (.docx)"
@@ -68,12 +69,23 @@
         <Icon v-if="exportando" name="mdi:progress-clock" />
         <Icon v-else name="mdi:file-document-outline" />
       </button>
+      <button
+        v-else
+        class="btn btn-ghost btn-ghost-info icon-btn"
+        type="button"
+        aria-label="Como imprimir as partituras"
+        title="As partituras são impressas PDF a PDF: use o botão Imprimir (ou Abrir) em cada partitura. O botão Imprimir do topo imprime apenas os cantos sem partitura."
+        @click="$emit('ajuda-partitura')"
+      >
+        <Icon name="mdi:help-circle-outline" />
+      </button>
     </div>
   </header>
 </template>
 
 <script setup lang="ts">
 import SalvarLista from '~/components/SalvarLista.vue'
+import type { ModoVisualizacao } from '~/types/lista'
 
 withDefaults(defineProps<{
   nome: string
@@ -82,6 +94,7 @@ withDefaults(defineProps<{
   isLoggedIn: boolean
   cantosQuery: string
   totalCantos: number
+  modoVisualizacao: ModoVisualizacao
 }>(), {
   totalCantos: 0,
 })
@@ -93,6 +106,7 @@ defineEmits<{
   'compartilhar': []
   'imprimir': []
   'exportar': []
+  'ajuda-partitura': []
 }>()
 </script>
 

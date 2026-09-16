@@ -1,6 +1,6 @@
 <template>
   <aside class="editor-sidebar no-print">
-    <div class="aviso-edicao">
+    <div v-if="modoVisualizacao !== 'partitura'" class="aviso-edicao">
       <Icon name="mdi:information-outline" class="aviso-icone" />
       <span>
         As edições feitas aqui na letra/cifra valem apenas para esta visualização,
@@ -9,20 +9,26 @@
       </span>
     </div>
 
-    <!-- Opções de impressão -->
+    <!-- Opções de exibição (contextuais por modo) -->
     <details class="edicao-painel" open>
       <summary class="edicao-head">
-        <span>Incluir na impressão</span>
+        <span>Exibir</span>
         <Icon name="mdi:chevron-down" class="chev" />
       </summary>
       <div class="edicao-body">
+        <div v-if="modoVisualizacao === 'partitura'" class="modo-nota">
+          <Icon name="mdi:information-outline" class="modo-nota-icone" />
+          <span>
+            No modo Partitura, estas opções controlam as informações exibidas acima das
+            partituras e a impressão dos cantos <strong>sem partitura</strong>. Os PDFs
+            não são alterados.
+          </span>
+        </div>
         <div class="opcoes-grid">
-          <label class="opcao-label"><input v-model="opcoes.cifra" type="checkbox" /> Cifras</label>
           <label class="opcao-label"><input v-model="opcoes.ritmo" type="checkbox" /> Ritmo/compasso</label>
           <label class="opcao-label"><input v-model="opcoes.momento" type="checkbox" /> Momento da missa</label>
           <label class="opcao-label"><input v-model="opcoes.artista" type="checkbox" /> Artista</label>
           <label class="opcao-label"><input v-model="opcoes.fonteBiblica" type="checkbox" /> Fonte bíblica</label>
-          <label class="opcao-label"><input v-model="opcoes.links" type="checkbox" /> Links</label>
         </div>
       </div>
     </details>
@@ -107,11 +113,12 @@
 <script setup lang="ts">
 import draggable from 'vuedraggable'
 import { parseJsonArray } from '~/utils/json'
-import type { CantoImpressao, OpcoesImpressao } from '~/types/lista'
+import type { CantoImpressao, OpcoesImpressao, ModoVisualizacao } from '~/types/lista'
 
 const props = defineProps<{
   opcoes: OpcoesImpressao
   cantos: CantoImpressao[]
+  modoVisualizacao: ModoVisualizacao
 }>()
 const emit = defineEmits<{
   'update:cantos': [v: CantoImpressao[]]
@@ -134,7 +141,22 @@ function atualizarPosicaoBusca() {
   const el = buscaInputRef.value
   if (!el) return
   const r = el.getBoundingClientRect()
-  buscaEstilo.value = { top: `${r.bottom + 4}px`, left: `${r.left}px`, width: `${r.width}px` }
+  const espacoAbaixo = window.innerHeight - r.bottom - 8
+  const espacoAcima = r.top - 8
+  // Prefere abrir para baixo; se não couber, abre para cima (evita cortar itens)
+  const abrirAbaixo = espacoAbaixo >= 220 || espacoAbaixo >= espacoAcima
+  const estilo: Record<string, string> = {
+    left: `${r.left}px`,
+    width: `${r.width}px`,
+  }
+  if (abrirAbaixo) {
+    estilo.top = `${r.bottom + 4}px`
+    estilo.maxHeight = `${Math.max(120, Math.min(280, espacoAbaixo))}px`
+  } else {
+    estilo.bottom = `${window.innerHeight - r.top + 4}px`
+    estilo.maxHeight = `${Math.max(120, Math.min(280, espacoAcima))}px`
+  }
+  buscaEstilo.value = estilo
 }
 
 function onFocusBusca() {
@@ -228,6 +250,16 @@ onBeforeUnmount(() => {
 
 .opcoes-grid { display: flex; flex-direction: column; gap: 0.45rem; }
 .opcao-label { display: flex; align-items: center; gap: 0.45rem; font-size: 0.875rem; cursor: pointer; }
+
+.modo-nota {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.45rem;
+  font-size: 0.78rem;
+  line-height: 1.4;
+  color: var(--text-muted);
+}
+.modo-nota-icone { flex-shrink: 0; margin-top: 0.1rem; color: var(--color-info); }
 
 /* Busca (resultados em camada flutuante via Teleport) */
 .busca-canto { position: relative; }

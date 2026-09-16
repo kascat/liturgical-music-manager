@@ -73,6 +73,7 @@ Relações: `links`, `dias → CantoDia[]`, `semanas → CantoSemana[]`.
 | tipo | String | `Cifra | Partitura | Audio | Video` |
 | descricao | String? | |
 | exibirVisualizacao | Boolean | default false — player embed na página do canto (máx. 1 Video/Audio) |
+| exibirPartitura | Boolean | default false — partitura exibida no modo Partitura (pode haver **várias** por canto) |
 
 ### CantoDia (N:N — Canto ⇄ DiasLiturgicos)
 `@@id([cantoId, diaId])`, cascade nas duas FKs.

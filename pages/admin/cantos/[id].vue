@@ -250,7 +250,7 @@ const form = ref({
   tempos: [] as string[],
   momentos: [] as string[],
   genericoTempos: [] as string[],
-  links: [] as { url: string; tipo: string; descricao: string; exibirVisualizacao: boolean }[],
+  links: [] as { url: string; tipo: string; descricao: string; exibirVisualizacao: boolean; exibirPartitura: boolean }[],
   diasIds: [] as number[],
   semanasIds: [] as number[],
 })
@@ -358,6 +358,7 @@ if (!isNovo) {
       tipo: l.tipo,
       descricao: l.descricao || '',
       exibirVisualizacao: l.exibirVisualizacao ?? false,
+      exibirPartitura: l.exibirPartitura ?? false,
     })),
     diasIds: canto.dias.map((d: any) => d.diaId),
     semanasIds: canto.semanas.map((s: any) => s.semanaId),
