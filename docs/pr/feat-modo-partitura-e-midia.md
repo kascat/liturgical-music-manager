@@ -21,6 +21,11 @@ Principais pontos:
 - **Modal de áudios e vídeos** por canto (`CantoMidiaModal`) com player embutido.
 - **`LinksInput` agrupado por tipo** e opção "Exibir" também para Partitura.
 - **Script** `db:marcar-partituras` para marcar em massa as partituras do Drive (idempotente).
+  É **manual** — não roda no deploy (o entrypoint de produção só executa migrations e o seed
+  quando o banco está vazio). Para rodar em prod:
+  `docker exec -it liturgical-music-app npm run db:marcar-partituras`.
+- **Dockerfile**: a imagem de produção passou a copiar `utils/`, necessário para os scripts
+  que importam `utils/media.ts` (ex.: `db:marcar-partituras`).
 
 Ajustes finais: rótulos nos botões de mídia/troca de partitura, botão de fechar e tamanho
 maior na modal, fallback do modo Partitura exibindo a **cifra**, aviso de edição só em
@@ -48,6 +53,7 @@ também acima dos embeds, correção do posicionamento dos resultados de busca, 
   `CantoMidiaModal.vue` (novo), `BaseModal.vue`, `MediaEmbed.vue`, `ListaCantoCard.vue`,
   `ListaHeader.vue`, `ListaSidebar.vue`, `LinksInput.vue`.
 - **Scripts:** `scripts/marcar-partituras-drive.ts` (novo), `package.json`.
+- **Infra:** `Dockerfile` (copia `utils/` na imagem de produção), `docs/operacoes.md`, `AGENTS.md`.
 - **Estilos/Tipos:** `assets/css/main.css`, `types/lista.ts`.
 - **Docs:** `docs/frontend.md`, `docs/banco-de-dados.md`, `docs/estado-atual.md`,
   `docs/plans/roadmap.md`, `docs/plans/partitura-embed-e-cifra-canto.md`,
