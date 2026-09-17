@@ -56,7 +56,6 @@ model Canto {
   rascunho       Boolean  @default(false)
   sugestao       Boolean  @default(false)
   ritmo          String?
-  anos           String   @default("[]")
   tempos         String   @default("[]")
   momentos       String   @default("[]")
   genericoTempos String   @default("[]")
@@ -83,6 +82,7 @@ model Link {
 model CantoDia {
   cantoId Int
   diaId   Int
+  anos    String         @default("[]")
   canto   Canto          @relation(fields: [cantoId], references: [id], onDelete: Cascade)
   dia     DiasLiturgicos @relation(fields: [diaId], references: [id], onDelete: Cascade)
 

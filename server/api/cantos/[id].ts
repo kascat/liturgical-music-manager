@@ -18,12 +18,11 @@ export default defineEventHandler(async (event) => {
         sugestao: true,
         ritmo: true,
         observacoes: true,
-        anos: true,
         tempos: true,
         momentos: true,
         genericoTempos: true,
         links: { select: { id: true, url: true, tipo: true, descricao: true, exibirVisualizacao: true, exibirPartitura: true } },
-        dias: { select: { diaId: true } },
+        dias: { select: { diaId: true, anos: true } },
         semanas: { select: { semanaId: true } },
       },
     })

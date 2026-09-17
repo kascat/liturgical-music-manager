@@ -117,7 +117,9 @@ function toggleExibir(i: number, campo: 'exibirVisualizacao' | 'exibirPartitura'
 
 function adicionar() {
   if (!novoLink.value.tipo || !novoLink.value.url) return
-  emit('update:modelValue', [...props.modelValue, { ...novoLink.value }])
+  // Novos links de Partitura já entram marcados para exibição no modo Partitura
+  const exibirPartitura = novoLink.value.tipo === 'Partitura'
+  emit('update:modelValue', [...props.modelValue, { ...novoLink.value, exibirPartitura }])
   novoLink.value = { url: '', tipo: '', descricao: '', exibirVisualizacao: false, exibirPartitura: false }
   formAberto.value = false
 }

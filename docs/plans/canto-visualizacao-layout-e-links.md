@@ -1,8 +1,8 @@
 # Plano: Layout da tela de visualização do canto (`/canto/[id]`) + links
 
-**Status:** 📝 parcial — itens 1 (coluna lateral + vídeo) e 2 (links slim agrupados) ✅
-concluídos; **modo partitura**, **controle de tamanho da fonte**, **ordem dos blocos no
-mobile** (item 5) e **fonte proporcional da cifra no desktop** (item 6) pendentes.
+**Status:** 📝 parcial — itens 1 (coluna lateral + vídeo), 2 (links slim agrupados) e
+5 (ordem dos blocos no mobile) ✅ concluídos; **controle de tamanho da fonte** (item 4) e
+**fonte proporcional da cifra no desktop** (item 6) pendentes.
 **Área:** `pages/canto/[id].vue`, `components/MediaEmbed.vue`, `constants/links.ts`,
 possível novo componente de links.
 
@@ -90,6 +90,9 @@ possível novo componente de links.
 ---
 
 ## 5. Ordem dos blocos no mobile
+
+**Status:** ✅ concluído — removido o `order: -1` do `.canto-side`; no mobile a ordem
+passou a ser a natural do DOM (letra/cifra → vídeo → links → outras informações).
 
 ### Comportamento desejado
 - Hoje, no mobile (≤ 900px), o `.canto-side` recebe `order: -1`, então **vídeo + links**

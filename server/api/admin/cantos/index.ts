@@ -1,5 +1,6 @@
 import { prisma } from '~/server/utils/prisma'
 import { requireAuth } from '~/server/utils/auth'
+import { parseDiasPayload } from '~/server/utils/canto-dias'
 
 export default defineEventHandler(async (event) => {
   const method = event.method
@@ -16,7 +17,6 @@ export default defineEventHandler(async (event) => {
         fonteBiblica: body.fonteBiblica || null,
         rascunho: body.rascunho ?? false,
         sugestao: body.sugestao ?? false,
-        anos: JSON.stringify(body.anos || []),
         tempos: JSON.stringify(body.tempos || []),
         momentos: JSON.stringify(body.momentos || []),
         genericoTempos: JSON.stringify(body.genericoTempos || []),
@@ -25,8 +25,11 @@ export default defineEventHandler(async (event) => {
       },
     })
 
-    if (body.diasIds?.length) {
-      await prisma.cantoDia.createMany({ data: body.diasIds.map((diaId: number) => ({ cantoId: canto.id, diaId })) })
+    const dias = parseDiasPayload(body)
+    if (dias.length) {
+      await prisma.cantoDia.createMany({
+        data: dias.map((d) => ({ cantoId: canto.id, diaId: d.diaId, anos: JSON.stringify(d.anos) })),
+      })
     }
     if (body.semanasIds?.length) {
       await prisma.cantoSemana.createMany({ data: body.semanasIds.map((semanaId: number) => ({ cantoId: canto.id, semanaId })) })

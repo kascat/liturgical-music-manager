@@ -6,6 +6,11 @@ ao finalizar tarefas relevantes. Para o funcionamento em si, ver `docs/frontend.
 
 ## Entregue recentemente
 
+- **Ano litúrgico por dia** (`CantoDia.anos`): no cadastro do canto, cada dia selecionado
+  tem checkboxes **A/B/C** (vazio = todos os anos); a tela do dia filtra pelo ano da data
+  (`anoLiturgico`). Migration `anos_por_dia_remove_canto_anos`. O campo `Canto.anos` (não
+  usado) foi **removido**; vínculos existentes ficam `"[]"` (todos). Semanas seguem como
+  estão. Pendente: **momento por vínculo** (`docs/plans/ano-liturgico-e-cantos-por-momento.md`).
 - **Modo Partitura + mídia embutida** (plano `docs/plans/concluidos/modo-partitura-e-midia.md`):
   - `utils/media.ts` normaliza URLs para embed (Drive `/view`/`/edit`/`open?id=` →
     `/preview`; PDFs diretos; Google Docs) — `MediaEmbed` e `PartituraEmbed` usam.

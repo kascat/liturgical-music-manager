@@ -93,16 +93,6 @@
         <p class="section-hint">Estas tags são descritivas — para organização e busca futura.</p>
 
         <div class="form-group">
-          <label class="form-label">Anos litúrgicos</label>
-          <div class="checkboxes-row">
-            <label v-for="ano in ['A','B','C']" :key="ano" class="checkbox-label">
-              <input v-model="form.anos" type="checkbox" :value="ano" />
-              <span>Ano {{ ano }}</span>
-            </label>
-          </div>
-        </div>
-
-        <div class="form-group">
           <label class="form-label">Tempos litúrgicos</label>
           <div class="checkboxes-grid">
             <label v-for="t in tempos" :key="t.valor" class="checkbox-label">
@@ -177,16 +167,26 @@
           <div class="multi-select-search">
             <input v-model="buscaDia" type="text" class="form-input" placeholder="Buscar dia..." @input="buscarDias" />
             <div class="multi-select-list">
-              <!-- Selecionados sempre no topo -->
+              <!-- Selecionados sempre no topo (com anos A/B/C por dia) -->
               <template v-if="diasSelecionados.length">
-                <label
+                <div
                   v-for="d in diasSelecionados"
                   :key="`sel-${d.id}`"
-                  class="multi-select-item checked"
+                  class="multi-select-item checked dia-com-anos"
                 >
-                  <input v-model="form.diasIds" type="checkbox" :value="d.id" @change="onAlternarDia(d, ($event.target as HTMLInputElement).checked)" />
-                  <span>{{ d.nome }}</span>
-                </label>
+                  <label class="dia-sel">
+                    <input v-model="form.diasIds" type="checkbox" :value="d.id" @change="onAlternarDia(d, ($event.target as HTMLInputElement).checked)" />
+                    <span class="dia-sel-nome">{{ d.nome }}</span>
+                  </label>
+                  <div class="dia-anos" title="Anos litúrgicos em que o canto aparece neste dia (vazio = todos)">
+                    <span class="dia-anos-label">Anos:</span>
+                    <label v-for="ano in ANOS" :key="ano" class="ano-toggle">
+                      <input type="checkbox" :checked="temAno(d.id, ano)" @change="toggleAno(d.id, ano)" />
+                      <span>{{ ano }}</span>
+                    </label>
+                    <span v-if="!anosPorDia[d.id]?.length" class="dia-anos-vazio">todos</span>
+                  </div>
+                </div>
                 <div class="multi-select-divider" />
               </template>
               <label
@@ -246,7 +246,6 @@ const form = ref({
   sugestao: false,
   ritmo: '',
   observacoes: '',
-  anos: [] as string[],
   tempos: [] as string[],
   momentos: [] as string[],
   genericoTempos: [] as string[],
@@ -254,6 +253,19 @@ const form = ref({
   diasIds: [] as number[],
   semanasIds: [] as number[],
 })
+
+// Anos litúrgicos por dia vinculado (vazio = todos os anos)
+const ANOS = ['A', 'B', 'C'] as const
+const anosPorDia = ref<Record<number, string[]>>({})
+
+function temAno(diaId: number, ano: string): boolean {
+  return (anosPorDia.value[diaId] || []).includes(ano)
+}
+function toggleAno(diaId: number, ano: string) {
+  const atual = anosPorDia.value[diaId] || []
+  const novo = atual.includes(ano) ? atual.filter((a) => a !== ano) : [...atual, ano]
+  anosPorDia.value = { ...anosPorDia.value, [diaId]: novo }
+}
 
 const { data: todasSemanas } = await useFetch<{ id: number; nome: string; tempo: string }[]>('/api/admin/semanas')
 
@@ -287,6 +299,9 @@ function onAlternarDia(d: { id: number; nome: string }, checked: boolean) {
   }
   if (!checked) {
     diasSelecionadosObj.value = diasSelecionadosObj.value.filter((x) => x.id !== d.id)
+    const next = { ...anosPorDia.value }
+    delete next[d.id]
+    anosPorDia.value = next
   }
 }
 
@@ -349,7 +364,6 @@ if (!isNovo) {
     rascunho: canto.rascunho,
     ritmo: canto.ritmo || '',
     observacoes: canto.observacoes || '',
-    anos: parseJsonArray<string>(canto.anos),
     tempos: parseJsonArray<string>(canto.tempos),
     momentos: parseJsonArray<string>(canto.momentos),
     genericoTempos: parseJsonArray<string>(canto.genericoTempos),
@@ -363,6 +377,14 @@ if (!isNovo) {
     diasIds: canto.dias.map((d: any) => d.diaId),
     semanasIds: canto.semanas.map((s: any) => s.semanaId),
   }
+
+  // Anos por dia (só preenche quando houver restrição)
+  const mapaAnos: Record<number, string[]> = {}
+  for (const d of canto.dias) {
+    const anos = parseJsonArray<string>(d.anos)
+    if (anos.length) mapaAnos[d.diaId] = anos
+  }
+  anosPorDia.value = mapaAnos
 }
 
 async function salvar() {
@@ -373,6 +395,7 @@ async function salvar() {
     const payload = {
       ...form.value,
       artistas: form.value.artistas.filter((a) => a.trim()),
+      dias: form.value.diasIds.map((diaId) => ({ diaId, anos: anosPorDia.value[diaId] || [] })),
     }
     if (isNovo) {
       const novo = await $fetch<{ id: number }>('/api/admin/cantos', { method: 'POST', body: payload })
@@ -421,6 +444,16 @@ useHead({ title: isNovo ? 'Novo canto' : 'Editar canto' })
 .multi-select-item:last-child { border-bottom: none; }
 .multi-select-item:hover { background: var(--bg-hover); }
 .multi-select-item.checked { background: var(--color-primary-soft); color: var(--color-primary); font-weight: 500; }
+
+/* Dias selecionados com anos A/B/C por vínculo */
+.multi-select-item.dia-com-anos { flex-direction: column; align-items: stretch; gap: 0.3rem; cursor: default; }
+.dia-sel { display: flex; align-items: center; gap: 0.5rem; cursor: pointer; min-width: 0; }
+.dia-sel-nome { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dia-anos { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; padding-left: 1.4rem; }
+.dia-anos-label { font-size: 0.72rem; color: var(--text-muted); }
+.ano-toggle { display: inline-flex; align-items: center; gap: 0.2rem; font-size: 0.72rem; color: var(--text-secondary); cursor: pointer; }
+.ano-toggle input { margin: 0; }
+.dia-anos-vazio { font-size: 0.7rem; color: var(--text-muted); font-style: italic; }
 .multi-select-divider { height: 2px; background: var(--border-color); margin: 0; }
 .empty-select { padding: 0.75rem; font-size: 0.8rem; color: var(--text-muted); text-align: center; }
 
