@@ -1,6 +1,7 @@
 import { prisma } from '~/server/utils/prisma'
 import { requireAuth } from '~/server/utils/auth'
 import { parseDiasPayload } from '~/server/utils/canto-dias'
+import { sanitizarCifra } from '~/server/utils/cifra-html'
 
 export default defineEventHandler(async (event) => {
   const method = event.method
@@ -13,7 +14,7 @@ export default defineEventHandler(async (event) => {
       data: {
         nome: body.nome,
         artistas: JSON.stringify(body.artistas || []),
-        cifra: body.cifra || null,
+        cifra: sanitizarCifra(body.cifra),
         fonteBiblica: body.fonteBiblica || null,
         rascunho: body.rascunho ?? false,
         sugestao: body.sugestao ?? false,

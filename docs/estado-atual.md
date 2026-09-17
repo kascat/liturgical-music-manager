@@ -6,11 +6,24 @@ ao finalizar tarefas relevantes. Para o funcionamento em si, ver `docs/frontend.
 
 ## Entregue recentemente
 
+- **Negrito na cifra (HTML mínimo)**: o cadastro do canto (`/admin/cantos/[id]`) agora tem
+  editor de cifra com botão **N** e **Ctrl+B**; salva `Canto.cifra` no formato canônico
+  **"texto puro + `<strong>`"**. Novo `utils/cifra-html.ts` (`normalizarCifraHtml`,
+  `extrairCanonicoDoEditor`) e `server/utils/cifra-html.ts` (`sanitizarCifra` aplicado em
+  POST/PUT admin). `useCifra` preserva negrito em `renderCifra`/`renderLetra`/
+  `renderCifraTransposta` e detecta acordes ignorando as tags; `/lista` transpõe preservando
+  negrito; `.docx` (fallback) lê HTML. **Cantos legados (texto puro) permanecem idênticos**
+  (fast-path, sem migração). Plano em `docs/plans/concluidos/cifra-negrito-html.md`.
 - **Ano litúrgico por dia** (`CantoDia.anos`): no cadastro do canto, cada dia selecionado
   tem checkboxes **A/B/C** (vazio = todos os anos); a tela do dia filtra pelo ano da data
   (`anoLiturgico`). Migration `anos_por_dia_remove_canto_anos`. O campo `Canto.anos` (não
   usado) foi **removido**; vínculos existentes ficam `"[]"` (todos). Semanas seguem como
-  estão. Pendente: **momento por vínculo** (`docs/plans/ano-liturgico-e-cantos-por-momento.md`).
+  estão. A associação de **momento por ano** foi **descartada** — o ano é por dia e o
+  momento continua por canto (`Canto.momentos`).
+- **Ajustes de UX recentes**: ordem dos blocos no **mobile** em `/canto/[id]` (letra/cifra →
+  vídeo → links → outras informações); novos links de **Partitura** já entram com **"Exibir"
+  marcado** (`LinksInput`); botão **"Áudios e vídeos"** da `/lista` não quebra linha com
+  título grande.
 - **Modo Partitura + mídia embutida** (plano `docs/plans/concluidos/modo-partitura-e-midia.md`):
   - `utils/media.ts` normaliza URLs para embed (Drive `/view`/`/edit`/`open?id=` →
     `/preview`; PDFs diretos; Google Docs) — `MediaEmbed` e `PartituraEmbed` usam.
@@ -69,8 +82,11 @@ Ver `docs/plans/roadmap.md` e os planos ativos em `docs/plans/`. Destaques:
 
 - Revisar/validar todos os dias litúrgicos (fontes oficiais) **antes** de testar o calendário.
 - Transpose por canto na URL; tamanho da fonte; cores por prioridade.
-- `/canto/[id]`: **reordenar blocos no mobile** (cabeçalho → letra/cifra → vídeo → links →
-  outras informações) e **fonte proporcional da cifra no desktop** (reduzir a fonte em vez
-  de scroll horizontal, mantendo scroll só no breakpoint de 1 coluna). Anotados em
-  `docs/plans/canto-visualizacao-layout-e-links.md` (itens 5 e 6).
+- `/canto/[id]`: **fonte proporcional da cifra no desktop** (item 6 de
+  `canto-visualizacao-layout-e-links.md`). (Ordem dos blocos no mobile ✅ feita.)
+- **Encurtador de links das listas** (`docs/plans/encurtador-links-listas.md`).
 - Acervo de partituras (Google Drive); página Contato/Sobre + `SiteInfo`.
+
+> **Projeto paralelo** (sistema de escalas litúrgicas) em planejamento isolado em
+> `docs/planejamento-sistema-escalas/` — não usar os docs atuais do Canto Sacro para
+> tratá-lo; o desenvolvimento será fora deste repositório.

@@ -75,10 +75,22 @@
       <!-- CIFRA -->
       <section v-if="!form.sugestao" class="form-section card">
         <h2 class="section-title">Cifra</h2>
-        <p class="section-hint">Cole o texto em formato monoespaçado. Linhas com apenas acordes serão destacadas automaticamente na visualização.</p>
-        <div class="form-group">
-          <textarea v-model="form.cifra" class="form-textarea" style="font-size: 0.875rem;" placeholder="C       G7      C&#10;Texto da cifra aqui..." />
+        <p class="section-hint">Cole o texto em formato monoespaçado. Selecione um trecho e use o botão <strong>N</strong> (ou Ctrl+B) para negrito. Linhas com apenas acordes são destacadas automaticamente.</p>
+        <div class="cifra-edit-bar">
+          <button type="button" class="toolbar-btn" title="Negrito na seleção (Ctrl+B)" @click="aplicarNegritoCifra">
+            <strong>N</strong>
+          </button>
+          <span class="toolbar-hint">Selecione o texto e clique em N</span>
         </div>
+        <div
+          ref="cifraEl"
+          class="cifra-editor"
+          contenteditable="true"
+          spellcheck="false"
+          @input="sincronizarCifraEditor"
+          @keydown.ctrl.b.prevent="aplicarNegritoCifra"
+          @keydown.meta.b.prevent="aplicarNegritoCifra"
+        />
       </section>
 
       <!-- LINKS -->
@@ -224,6 +236,8 @@
 import Toast from '~/components/Toast.vue'
 import { TEMPOS as tempos, MOMENTOS as momentos } from '~/constants/liturgia'
 import { parseJsonArray } from '~/utils/json'
+import { renderCifra } from '~/composables/useCifra'
+import { normalizarCifraHtml, extrairCanonicoDoEditor } from '~/utils/cifra-html'
 definePageMeta({ layout: 'admin' })
 
 const route = useRoute()
@@ -236,6 +250,25 @@ const { toast, mostrarToast } = useAppToast()
 const buscaSemana = ref('')
 const buscaDia = ref('')
 const sugestoesArtistas = ref<string[]>([])
+const cifraEl = ref<HTMLElement | null>(null)
+
+// Renderiza o conteúdo canônico no editor quando ele monta (ou ao sair de "Sugestão")
+watch(cifraEl, (el) => {
+  if (!el || el.dataset.carregado === '1') return
+  el.innerHTML = renderCifra(form.value.cifra || '')
+  el.dataset.carregado = '1'
+})
+
+function aplicarNegritoCifra() {
+  cifraEl.value?.focus()
+  document.execCommand('bold', false)
+  sincronizarCifraEditor()
+}
+
+function sincronizarCifraEditor() {
+  if (!cifraEl.value) return
+  form.value.cifra = normalizarCifraHtml(extrairCanonicoDoEditor(cifraEl.value))
+}
 
 const form = ref({
   nome: '',
@@ -392,6 +425,10 @@ async function salvar() {
   salvando.value = true
   erro.value = ''
   try {
+    // Sincroniza a cifra do editor (HTML) para o formato canônico salvo
+    if (cifraEl.value) {
+      form.value.cifra = normalizarCifraHtml(extrairCanonicoDoEditor(cifraEl.value))
+    }
     const payload = {
       ...form.value,
       artistas: form.value.artistas.filter((a) => a.trim()),
@@ -434,6 +471,26 @@ useHead({ title: isNovo ? 'Novo canto' : 'Editar canto' })
 .artista-row .form-input { flex: 1; }
 .artista-remove { background: none; border: 1px solid var(--border-color); border-radius: var(--radius-sm); width: 1.875rem; height: 1.875rem; display: flex; align-items: center; justify-content: center; cursor: pointer; color: var(--text-muted); font-size: 0.75rem; flex-shrink: 0; }
 .artista-remove:hover { background: var(--color-danger-soft); color: var(--color-danger); border-color: var(--color-danger); }
+
+/* Editor de cifra com negrito */
+.cifra-edit-bar { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.4rem; }
+.toolbar-btn { background: var(--bg-primary); color: var(--text-secondary); border: 1px solid var(--border-color); border-radius: 4px; padding: 0.2rem 0.6rem; cursor: pointer; font-size: 0.875rem; }
+.toolbar-btn:hover { background: var(--bg-hover); }
+.toolbar-hint { font-size: 0.72rem; color: var(--text-muted); }
+.cifra-editor {
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  line-height: 1.2;
+  white-space: pre;
+  overflow-x: auto;
+  background: var(--bg-secondary);
+  padding: 1rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  outline: none;
+  min-height: 8rem;
+}
+.cifra-editor:focus { border-color: var(--color-primary); }
 
 .checkboxes-row { display: flex; gap: 1rem; flex-wrap: wrap; }
 .checkboxes-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 0.4rem; }

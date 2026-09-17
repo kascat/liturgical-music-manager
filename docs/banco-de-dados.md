@@ -50,7 +50,7 @@ Relações: `cantos → CantoDia[]`, `calendario → Calendario[]`.
 | id | Int PK | |
 | nome | String | |
 | artistas | String | JSON-string `string[]` (default `"[]"`) |
-| cifra | String? | texto com linhas de acordes/letra |
+| cifra | String? | linhas de acordes/letra; pode conter `<strong>` (negrito do usuário) — formato canônico "texto puro + `<strong>`" (`utils/cifra-html.ts`) |
 | fonteBiblica | String? | |
 | rascunho | Boolean | pendente de revisão (filtro admin) |
 | sugestao | Boolean | canto "sugestão" (sem cifra; não vai para impressão) |

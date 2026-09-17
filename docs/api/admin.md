@@ -55,7 +55,9 @@ Cria canto. Body:
 }
 ```
 Arrays são persistidos via `JSON.stringify`. Relações criadas após o canto.
-Resposta: canto com `links`, `dias` (com `dia`), `semanas` (com `semana`).
+A `cifra` é **sanitizada** no servidor (`sanitizarCifra`): só é permitido negrito
+(`<strong>`), normalizado para "texto puro + `<strong>`"; HTML/atributos/scripts são
+removidos. Resposta: canto com `links`, `dias` (com `dia`), `semanas` (com `semana`).
 
 ### `PUT /api/admin/cantos/:id` (auth)
 Mesmo body do POST. Recria as relações: `deleteMany` + `createMany` de

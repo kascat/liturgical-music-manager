@@ -36,7 +36,7 @@ Itens que **alteram lógica, dados, schema ou APIs** — continuam nos planos pr
 - **Cor litúrgica no cadastro do dia** (`DiasLiturgicos.cor`) → `calendario-cores-e-performance.md`
 - **Auditoria de performance das APIs** → `calendario-cores-e-performance.md`
 - **Liturgia do dia** (leituras/salmo/etc.) → `dia-coluna-lateral-calendario-liturgia.md`
-- **Ano litúrgico A/B/C e cantos por momento × ano** → `ano-liturgico-e-cantos-por-momento.md`
+- **Ano litúrgico A/B/C** — ano por dia implementado (`CantoDia.anos`); a associação de momento × ano foi **descartada**.
 - **Acervo de partituras** (feature + armazenamento) → `site-publico-e-acervo.md`
 - **Contato/Sobre editável + tabela `SiteInfo`** → `site-publico-e-acervo.md`
 - **Aba "Partitura" (embed)** — depende do campo `exibirPartitura` → `partitura-embed-e-cifra-canto.md`

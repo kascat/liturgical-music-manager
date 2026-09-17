@@ -32,12 +32,10 @@ marque-o como ✅ e mova o arquivo para `docs/plans/concluidos/`.
       dias associados (prioridade por `ordemDestaque` decide o título).
       Documentado em `docs/calendario-liturgico.md`.
 - [ ] Testar anos além de 2024–2030 e ajustar regras se necessário.
-- [~] Suporte ao **ano litúrgico A/B/C**: **badges A/B/C e Par/Ímpar** na tela do dia e
-      **ano por dia** (`CantoDia.anos`; checkboxes A/B/C por dia no cadastro) **feitos** —
-      a tela do dia filtra pelo ano da data. **Pendente**: **momento por vínculo** (ex.: o
-      mesmo canto no **3º Domingo da Quaresma ano B** como comunhão e no **23º Domingo do
-      Tempo Comum ano A** como ofertório). Ver
-      [`ano-liturgico-e-cantos-por-momento.md`](ano-liturgico-e-cantos-por-momento.md).
+- [x] Suporte ao **ano litúrgico A/B/C**: **badges A/B/C e Par/Ímpar** na tela do dia e
+      **ano por dia** (`CantoDia.anos`; checkboxes A/B/C por dia no cadastro) — a tela do
+      dia filtra pelo ano da data. A associação de **momento por ano** foi **descartada**:
+      o ano já é por dia e o momento continua por canto (`Canto.momentos`).
 - [~] **Cores por prioridade + tooltip no calendário**: **tooltip feito** (nome do dia;
   `mes.get` retorna `nome`/`ordemDestaque`). **Cores por faixa de prioridade e regra de
   domingo ainda pendentes**. Ver
@@ -59,8 +57,14 @@ marque-o como ✅ e mova o arquivo para `docs/plans/concluidos/`.
 - [ ] Importação de cantos via `.docx`.
 - [ ] Editor rich text para cifras (mantendo monospace do Word) — hoje é `contenteditable`
       com negrito apenas.
-- [ ] **Negrito simples na cifra no cadastro** (salvar HTML mínimo, só `<strong>`, com botão
-      e `Ctrl+B`; ex.: refrão) — ver [`cifra-negrito-html.md`](cifra-negrito-html.md).
+- [x] **Negrito simples na cifra no cadastro** (HTML mínimo, só `<strong>`, com botão e
+      `Ctrl+B`; compatível com cantos legados sem HTML) — ver
+      [`concluidos/cifra-negrito-html.md`](concluidos/cifra-negrito-html.md).
+- [ ] *(futuro, sem prioridade)* **Associação de cantos ao calendário normalizada**:
+      tabela única com `cantoId`, `momento` e colunas opcionais `diaId`/`semanaId`/`tempo` +
+      `anos`, permitindo variar o **momento por associação**. Só se for necessário; exige
+      refatoração do BD e migração por script. Ver
+      [`cantos-associacao-normalizada.md`](cantos-associacao-normalizada.md).
 - [ ] Exportação para **PDF**.
 - [ ] Transposição de cifra na tela do canto já existe; avaliar persistir tom favorito.
 - [x] **Modo de visualização "Partitura"** (embed do link do tipo Partitura) nas telas

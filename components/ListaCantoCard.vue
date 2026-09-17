@@ -70,6 +70,8 @@
         :contenteditable="modoEdicao ? 'true' : 'false'"
         @mouseup="$emit('selecao')"
         @input="$emit('editor-input', $event)"
+        @keydown.ctrl.b.prevent="$emit('negrito')"
+        @keydown.meta.b.prevent="$emit('negrito')"
         :data-canto-id="canto.id"
       />
       <div v-else class="sem-cifra-imp">Cifra não cadastrada.</div>

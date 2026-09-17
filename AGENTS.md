@@ -155,6 +155,7 @@ bash devops/stop.sh
 │   ├── json.ts                # parseJsonArray/parseJson (JSON-string tolerante)
 │   ├── date.ts                # hojeLocal (UTC-3), formatarDataBR
 │   ├── file.ts                # sanitizeFilename, baixarBlob
+│   ├── cifra-html.ts          # normalizarCifraHtml/extrairCanonicoDoEditor (negrito na cifra)
 │   └── liturgia.ts            # anoLiturgico (A/B/C), anoParImpar
 ├── types/
 │   └── lista.ts               # CantoImpressao, LinkImpressao, OpcoesImpressao
@@ -178,6 +179,7 @@ bash devops/stop.sh
 │       ├── auth.ts            # JWT/bcrypt/requireAuth
 │       ├── prisma.ts          # Singleton do PrismaClient
 │       ├── text.ts            # normalizarTexto (busca acento-insensível)
+│       ├── cifra-html.ts      # sanitizarCifra (mantém apenas negrito <strong>)
 │       └── liturgical-calendar.ts    # MOTOR ÚNICO (cálculo + identificadores + gerador)
 ├── prisma/
 │   ├── schema.prisma
@@ -233,10 +235,17 @@ Variáveis principais em `:root`:
 - Fundo do `body`: `background.webp` repetido com overlay branco semitransparente.
 
 ### 6.3 Cifras (`composables/useCifra.ts`)
-- `renderCifra(cifra)` → HTML escapado com linhas de acordes em `<strong class="cifra-acordes">`.
-- `renderLetra(cifra)` → remove linhas de acordes (exportação).
+- `Canto.cifra` pode conter **negrito do usuário** (`<strong>`) no formato canônico
+  **"texto puro + `<strong>`"** — normalizado por `utils/cifra-html.ts`
+  (`normalizarCifraHtml`/`extrairCanonicoDoEditor`) e sanitizado no servidor
+  (`server/utils/cifra-html.ts` → `sanitizarCifra`, só negrito). Cantos sem HTML seguem
+  idênticos (fast-path, sem migração).
+- `renderCifra(cifra)` → HTML escapado com linhas de acordes em `<strong class="cifra-acordes">`
+  e negrito do usuário preservado; a detecção de acordes ignora as tags (`stripNegritoHtml`).
+- `renderLetra(cifra)` → remove linhas de acordes (exportação), preservando o negrito.
 - `renderCifraTransposta(cifra, semitones, preferFlats?, alignSpaces?)` → transposição
-  de −6 a +6 semitons preservando sufixos, baixo (slash) e alinhamento de espaços.
+  de −6 a +6 semitons preservando sufixos, baixo (slash), alinhamento de espaços e o
+  negrito das linhas de letra.
 - Regex de acordes suportam: `C`, `C#`, `Bb`, `m`, `maj7`, `sus4`, `add9`, `dim`, `aug`,
   `°`, inversões `C/E`, tensões `7(b9)`, parênteses.
 - Na exportação **sem cifras**: remova somente as linhas de acordes e os espaços/linhas

@@ -56,8 +56,8 @@ Body:
 }
 ```
 Gera `.docx` (lib `docx`): título, metadados opcionais, cifra (preservando negrito
-multi-linha do HTML) ou fallback em texto puro. `Content-Disposition` com nome
-sanitizado.
+multi-linha do HTML) ou fallback a partir de `canto.cifra` (também interpretando
+`<strong>`). `Content-Disposition` com nome sanitizado.
 
 ## Tela do dia
 
