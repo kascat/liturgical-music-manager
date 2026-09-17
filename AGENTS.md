@@ -53,8 +53,8 @@ repensada.
    acesso ao banco → resposta. Sem regra de negócio litúrgica nelas.
 3. **Datas sempre em UTC** no motor litúrgico (`Date.UTC`, hora 12:00) para evitar
    bugs de fuso. No frontend, o fuso é tratado com offset fixo UTC-3 (Brasil).
-4. **Arrays (artistas, anos, tempos, momentos, genericoTempos, cantos de lista) são
-   gravados como JSON-string** no SQLite (campos `TEXT`), não como relacionamentos.
+4. **Arrays (artistas, tempos, momentos, genericoTempos, `CantoDia.anos`, cantos de lista)
+   são gravados como JSON-string** no SQLite (campos `TEXT`), não como relacionamentos.
    Use `JSON.parse`/`JSON.stringify` (com fallback tolerante) ao ler/gravar.
 5. **Filtros no Prisma sobre JSON-string** usam `contains: '"valor"'` (token com aspas).
 6. **Nomes de campos/rotas/valores de enum em inglês (slugs)**; **textos de UI em pt-BR**.
@@ -281,6 +281,8 @@ Variáveis principais em `:root`:
   entrega", a skill `finalizar-entrega` (`.opencode/skills/`) gera a descrição a partir do
   template e salva em `docs/pr/<nome-da-branch-sem-barra>.md`; se estiver na `main`, pergunta
   antes de criar a branch (`feat/`, `fix/`, `refactor/`, `docs/`, `style/`, `chore/`).
+  **O usuário abre a PR manualmente** — a IA deve criar/empurrar a branch (`git push -u`) e
+  gerar a descrição, mas **não** abrir a PR (nem via `gh`).
 
 ### Qualidade
 - Sempre valide com `npm run build` após mudanças de lógica (compila server + client).

@@ -9,7 +9,7 @@
       <p>
         O Drive abaixo reúne os <strong>áudios e partituras</strong> dos cantos do acervo.
         Para ter acesso, clique em <strong>Abrir Drive</strong> e solicite a permissão pelo próprio
-        Google Drive — o dono da conta libera o acesso a quem fizer o pedido.
+        Google Drive — o administrador da conta libera o acesso a quem fizer o pedido.
       </p>
       <div class="info-card-actions">
         <a v-if="form.driveUrl" :href="form.driveUrl" target="_blank" rel="noopener" class="btn btn-primary">
@@ -20,7 +20,7 @@
 
     <div class="card">
       <h2>Configurações</h2>
-      <p class="config-hint">Informe o link da pasta principal e o e-mail do dono da conta. Nenhuma senha ou credencial é armazenada.</p>
+      <p class="config-hint">Informe o link da pasta principal e o e-mail do projeto. Nenhuma senha ou credencial é armazenada.</p>
 
       <div class="form-group">
         <label class="form-label">Link do Drive</label>
@@ -28,7 +28,7 @@
       </div>
 
       <div class="form-group">
-        <label class="form-label">E-mail do dono da conta</label>
+        <label class="form-label">E-mail do projeto</label>
         <input v-model="form.email" type="email" class="form-input" placeholder="email@gmail.com" />
       </div>
 

@@ -55,12 +55,14 @@ Relações: `cantos → CantoDia[]`, `calendario → Calendario[]`.
 | rascunho | Boolean | pendente de revisão (filtro admin) |
 | sugestao | Boolean | canto "sugestão" (sem cifra; não vai para impressão) |
 | ritmo | String? | |
-| anos | String | JSON-string `string[]` (A/B/C) |
 | tempos | String | JSON-string `string[]` |
 | momentos | String | JSON-string `string[]` (momentos da missa) |
 | genericoTempos | String | JSON-string `string[]` — aparece em todos os dias do tempo |
 | observacoes | String? | |
 | createdAt / updatedAt | DateTime | |
+
+> O antigo `Canto.anos` foi **removido** (não era usado). Os anos litúrgicos agora ficam
+> no vínculo canto×dia (`CantoDia.anos`).
 
 Relações: `links`, `dias → CantoDia[]`, `semanas → CantoSemana[]`.
 
@@ -77,6 +79,12 @@ Relações: `links`, `dias → CantoDia[]`, `semanas → CantoSemana[]`.
 
 ### CantoDia (N:N — Canto ⇄ DiasLiturgicos)
 `@@id([cantoId, diaId])`, cascade nas duas FKs.
+
+| Campo | Tipo | Obs |
+|---|---|---|
+| cantoId | Int | PK composta |
+| diaId | Int | PK composta |
+| anos | String | JSON-string `string[]` (`A`/`B`/`C`); **vazio = todos os anos** |
 
 ### CantoSemana (N:N — Canto ⇄ SemanasLiturgicas)
 `@@id([cantoId, semanaId])`, cascade nas duas FKs.

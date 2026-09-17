@@ -150,8 +150,9 @@ defineExpose({ getEditorEl })
 .canto-impressao:last-child { border-bottom: none; }
 .canto-imp-header { margin-bottom: 0.5rem; }
 .canto-imp-top { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; }
-.canto-imp-titulo { font-family: var(--font-display); font-size: 1.4rem; margin: 0 0 0.1rem; }
-.canto-imp-actions { display: flex; align-items: center; gap: 0.5rem; }
+.canto-imp-titulo { flex: 1; min-width: 0; font-family: var(--font-display); font-size: 1.4rem; margin: 0 0 0.1rem; overflow-wrap: anywhere; }
+.canto-imp-actions { display: flex; align-items: center; gap: 0.5rem; flex-shrink: 0; }
+.canto-imp-actions .btn { white-space: nowrap; }
 .canto-imp-meta { display: flex; gap: 1rem; flex-wrap: wrap; font-size: 0.8rem; color: var(--text-secondary); margin-bottom: 0.2rem; align-items: center; }
 .canto-imp-meta > span { display: inline-flex; align-items: center; gap: 0.3rem; }
 

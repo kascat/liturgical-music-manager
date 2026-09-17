@@ -52,7 +52,7 @@ nenhum registro daquele ano, o gerador popula o ano inteiro. Para regenerar apó
 algoritmo, use `/api/admin/calendario/reset` (botão reset em `/admin/calendario`).
 
 ### 4. Persistência de arrays como JSON-string
-Arrays de domínio (artistas, anos, tempos, momentos, genericoTempos) e a lista
+Arrays de domínio (artistas, tempos, momentos, genericoTempos) e a lista
 de cantos de uma `ListaCantos` são gravados como **texto JSON** em colunas `TEXT`.
 Consequências:
 - Leitura: `JSON.parse` com `try/catch` (fallback `[]`).

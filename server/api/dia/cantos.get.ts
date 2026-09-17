@@ -1,6 +1,7 @@
 import { prisma } from '~/server/utils/prisma'
 import { obterQueryDiaLiturgico, gerarCalendarioAno } from '~/server/utils/liturgical-calendar'
 import { MOMENTOS as ORDEM_MOMENTOS } from '~/constants/liturgia'
+import { anoLiturgico } from '~/utils/liturgia'
 
 export default defineEventHandler(async (event) => {
   const query = getQuery(event)
@@ -32,6 +33,7 @@ export default defineEventHandler(async (event) => {
           semana: { select: { id: true, nome: true } },
           cantos: {
             select: {
+              anos: true,
               canto: {
                 select: {
                   id: true,
@@ -50,6 +52,14 @@ export default defineEventHandler(async (event) => {
   })
 
   const diasRaw = entradas.map((e) => e.diaLiturgico)
+
+  // Ano litúrgico (A/B/C) da data — usado para filtrar os vínculos canto×dia
+  const anoData = anoLiturgico(data)
+
+  const parseArray = (json: string | null | undefined) => {
+    if (!json) return [] as string[]
+    try { return JSON.parse(json) } catch { return [] as string[] }
+  }
 
   // Buscar cantos das semanas relacionadas em um único roundtrip
   const semanaIds = Array.from(new Set(diasRaw.map((d: any) => d.semanaId).filter(Boolean))) as number[]
@@ -100,7 +110,13 @@ export default defineEventHandler(async (event) => {
     dataFixa: dia.dataFixa,
     semanaId: dia.semanaId,
     semanaNome: dia.semana?.nome || (dia.semanaId ? cantosPorSemana[dia.semanaId]?.semanaNome : undefined),
-    cantos: (dia.cantos || []).map((c: any) => ({ canto: c.canto })),
+    cantos: (dia.cantos || [])
+      .filter((c: any) => {
+        const anos: string[] = parseArray(c.anos)
+        // anos vazio = aparece em todos os anos
+        return anos.length === 0 || anos.includes(anoData)
+      })
+      .map((c: any) => ({ canto: c.canto })),
     cantosSemana: dia.semanaId ? (cantosPorSemana[dia.semanaId]?.itens || []) : [],
   }))
 
@@ -115,11 +131,6 @@ export default defineEventHandler(async (event) => {
   type Item = { canto: any; prioridade: number; tags: string[] }
   const grupos: Record<string, { nome: string; cantos: Item[] }> = {}
   const multiDia = diasOrdenados.length > 1
-
-  const parseArray = (json: string | null | undefined) => {
-    if (!json) return [] as string[]
-    try { return JSON.parse(json) } catch { return [] as string[] }
-  }
 
   const adicionar = (canto: any, prioridade: number, tag?: string) => {
     const momentos: string[] = parseArray(canto.momentos)

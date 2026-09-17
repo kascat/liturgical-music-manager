@@ -32,10 +32,11 @@ marque-o como ✅ e mova o arquivo para `docs/plans/concluidos/`.
       dias associados (prioridade por `ordemDestaque` decide o título).
       Documentado em `docs/calendario-liturgico.md`.
 - [ ] Testar anos além de 2024–2030 e ajustar regras se necessário.
-- [~] Suporte ao **ano litúrgico A/B/C**: **badges A/B/C e Par/Ímpar feitos** na tela do
-      dia (`utils/liturgia.ts`). **Pendente** aplicar o ano litúrgico no mapeamento de
-      cantos (`anos`) **e cantos por momento × ano** (o mesmo canto pode ser, p.ex.,
-      comunhão no ano A e final no ano B). Ver
+- [~] Suporte ao **ano litúrgico A/B/C**: **badges A/B/C e Par/Ímpar** na tela do dia e
+      **ano por dia** (`CantoDia.anos`; checkboxes A/B/C por dia no cadastro) **feitos** —
+      a tela do dia filtra pelo ano da data. **Pendente**: **momento por vínculo** (ex.: o
+      mesmo canto no **3º Domingo da Quaresma ano B** como comunhão e no **23º Domingo do
+      Tempo Comum ano A** como ofertório). Ver
       [`ano-liturgico-e-cantos-por-momento.md`](ano-liturgico-e-cantos-por-momento.md).
 - [~] **Cores por prioridade + tooltip no calendário**: **tooltip feito** (nome do dia;
   `mes.get` retorna `nome`/`ordemDestaque`). **Cores por faixa de prioridade e regra de
@@ -58,6 +59,8 @@ marque-o como ✅ e mova o arquivo para `docs/plans/concluidos/`.
 - [ ] Importação de cantos via `.docx`.
 - [ ] Editor rich text para cifras (mantendo monospace do Word) — hoje é `contenteditable`
       com negrito apenas.
+- [ ] **Negrito simples na cifra no cadastro** (salvar HTML mínimo, só `<strong>`, com botão
+      e `Ctrl+B`; ex.: refrão) — ver [`cifra-negrito-html.md`](cifra-negrito-html.md).
 - [ ] Exportação para **PDF**.
 - [ ] Transposição de cifra na tela do canto já existe; avaliar persistir tom favorito.
 - [x] **Modo de visualização "Partitura"** (embed do link do tipo Partitura) nas telas
@@ -80,8 +83,8 @@ marque-o como ✅ e mova o arquivo para `docs/plans/concluidos/`.
 - [ ] **Controle de tamanho da fonte** para ler o canto/cifra, refletindo (se possível) na
       impressão e no `.docx`. Ver
       [`canto-visualizacao-layout-e-links.md`](canto-visualizacao-layout-e-links.md).
-- [ ] **Ordem dos blocos no mobile** (`/canto/[id]`): cabeçalho → letra/cifra → vídeo →
-      links → outras informações (hoje o vídeo/links vêm antes da cifra). Ver
+- [x] **Ordem dos blocos no mobile** (`/canto/[id]`): cabeçalho → letra/cifra → vídeo →
+      links → outras informações (antes o vídeo/links vinham antes da cifra). Ver
       [`canto-visualizacao-layout-e-links.md`](canto-visualizacao-layout-e-links.md).
 - [ ] **Fonte proporcional da cifra no desktop** (`/canto/[id]`): em vez de scroll
       horizontal no bloco, reduzir a fonte até caber; manter scroll só no breakpoint de
@@ -108,6 +111,9 @@ marque-o como ✅ e mova o arquivo para `docs/plans/concluidos/`.
       [`lista-layout-transpose-e-aviso.md`](lista-layout-transpose-e-aviso.md).
 - [x] **Aviso sutil** de que edições na letra/cifra não são persistidas ao salvar/
       compartilhar a lista. Ver [`lista-layout-transpose-e-aviso.md`](lista-layout-transpose-e-aviso.md).
+- [ ] **Encurtador de links das listas**: gerar um link curto no próprio sistema e, ao
+      acessá-lo, carregar a lista completa (query atual: cantos, nome, modo, partituras).
+      Ver [`encurtador-links-listas.md`](encurtador-links-listas.md).
 
 ## Tela do dia (`/dia/[data]`)
 

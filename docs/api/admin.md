@@ -45,10 +45,13 @@ Cria canto. Body:
 ```ts
 {
   nome, artistas: string[], cifra?, fonteBiblica?, rascunho?, sugestao?,
-  ritmo?, observacoes?, anos: string[], tempos: string[], momentos: string[],
+  ritmo?, observacoes?, tempos: string[], momentos: string[],
   genericoTempos: string[],
-  diasIds?: number[], semanasIds?: number[],
-  links?: Array<{ url, tipo, descricao?, exibirVisualizacao? }>
+  // Dias: anos vazio = todos os anos (A/B/C)
+  dias?: Array<{ diaId: number, anos: string[] }>,
+  diasIds?: number[], // formato antigo (retrocompatível; anos = [])
+  semanasIds?: number[],
+  links?: Array<{ url, tipo, descricao?, exibirVisualizacao?, exibirPartitura? }>
 }
 ```
 Arrays são persistidos via `JSON.stringify`. Relações criadas após o canto.

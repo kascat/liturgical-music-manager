@@ -227,8 +227,11 @@ Todas usam `definePageMeta({ layout: 'admin' })` (exceto `login.vue`: `layout: f
 - `POST`/`PUT /api/admin/cantos` + `GET /api/cantos/{id}`.
 - Campos: nome, artistas (inputs dinâmicos + datalist de sugestão), cifra (oculto se
   sugestão; textarea monoespaçada alta, `min-height: 540px`), links (`LinksInput`,
-  agrupados por tipo), tags (anos A/B/C, tempos, momentos), uso litúrgico
-  (`genericoTempos`, semanas, dias — multi-select com busca).
+  agrupados por tipo), tags (tempos, momentos), uso litúrgico (`genericoTempos`, semanas,
+  dias).
+- **Dias litúrgicos específicos**: multi-select com busca; cada **dia selecionado** tem
+  **checkboxes de ano A/B/C** na mesma linha (vazio = aparece em todos os anos). Persistido
+  em `CantoDia.anos`.
 - Toggles "Pendente" e "Sugestão".
 
 ### `/admin/dias` — Dias litúrgicos (CRUD em modal)
@@ -255,7 +258,7 @@ Todas usam `definePageMeta({ layout: 'admin' })` (exceto `login.vue`: `layout: f
 - `GET/POST /api/admin/drive-config` — salva apenas **link do Drive** (`driveUrl`) e
   **e-mail do dono** (`email`). Nenhuma credencial/senha é armazenada.
 - Card informativo: o Drive reúne áudios/partituras; acesso é solicitado pelo próprio
-  Google Drive ao dono da conta. Botão "Abrir Drive" no card informativo.
+  Google Drive ao administrador (dono da conta). Botão "Abrir Drive" no card informativo.
 
 ---
 
@@ -273,7 +276,7 @@ Todas usam `definePageMeta({ layout: 'admin' })` (exceto `login.vue`: `layout: f
 | `Pagination.vue` | `/admin/cantos`, `/cantos` | Botões ‹/› + "X / Y". Props: `pagina`, `totalPaginas`. Emite `update:pagina`. |
 | `TransposeControls.vue` | `/canto/[id]`, `/lista` | Controles de transposição (−/valor/+/reset `#`/`b`). Props: `modelValue`, `preferFlats`, `min`/`max`, `showReset`, `showAccidentalToggle`. Emite `update:modelValue`/`update:preferFlats`. O reset fica à esquerda do "−" e reserva espaço (não pula o layout). |
 | `Toast.vue` | várias páginas | Toast fixo inferior direito. Props: `message`, `type` (`ok|erro|info`). Exibição orquestrada por `useAppToast`. |
-| `LinksInput.vue` | form de canto | Gerencia links do canto (v-model `LinkForm[]`), **agrupados por tipo**. "Exibir" em Video/Audio grava `exibirVisualizacao` (máx. **1**); em Partitura grava `exibirPartitura` (sem limite). |
+| `LinksInput.vue` | form de canto | Gerencia links do canto (v-model `LinkForm[]`), **agrupados por tipo**. "Exibir" em Video/Audio grava `exibirVisualizacao` (máx. **1**); em Partitura grava `exibirPartitura` (sem limite; **novos links de Partitura já entram marcados**). |
 | `MediaEmbed.vue` | `/canto/[id]`, modal de mídia | Embed responsivo por plataforma (ver tabela abaixo). Prop: `url`. Google Drive normalizado via `utils/media.ts`. |
 | `PartituraEmbed.vue` | `/canto/[id]`, `/lista` | Exibe PDF em `<iframe>` (Drive normalizado para `/preview`), com seleção entre várias partituras (`v-model` do id do link) e ações Imprimir/Abrir em nova aba. Fallback para link externo quando não há embed. |
 | `CantoMidiaModal.vue` | `/lista` | Modal (`BaseModal` `xlarge` + `closable`) com áudios/vídeos do canto: lista à esquerda, `MediaEmbed` à direita, download de áudio. Prop: `canto`. Emite `close`. |

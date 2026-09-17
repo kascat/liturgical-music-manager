@@ -20,7 +20,6 @@
           <span v-for="a in artistas" :key="a" class="tag tag-artista">{{ a }}</span>
           <span v-for="m in momentos" :key="m" class="tag tag-momento">{{ m }}</span>
           <span v-if="canto.ritmo" class="tag tag-ritmo"><Icon name="mdi:music-clef-treble" /> {{ canto.ritmo }}</span>
-          <span v-for="ano in anos" :key="ano" class="tag tag-ano">Ano {{ ano }}</span>
           <span v-for="t in tempos" :key="t" :class="`tempo-badge tempo-${t}`">{{ tempoLabel(t) }}</span>
         </div>
         <div v-if="canto.fonteBiblica" class="fonte-biblica"><Icon name="mdi:book-open-variant" /> {{ canto.fonteBiblica }}</div>
@@ -128,7 +127,6 @@ const { data: canto, pending } = await useFetch<any>(`/api/cantos/${id}`)
 
 const artistas = computed(() => parseJsonArray<string>(canto.value?.artistas))
 const momentos = computed(() => parseJsonArray<string>(canto.value?.momentos))
-const anos = computed(() => parseJsonArray<string>(canto.value?.anos))
 const tempos = computed(() => parseJsonArray<string>(canto.value?.tempos))
 
 // Transposição em semitons (-6 .. +6)
@@ -278,7 +276,7 @@ useHead({ title: canto.value ? canto.value.nome : 'Detalhes do Canto' })
 .loading-state { text-align: center; padding: 3rem; color: var(--text-muted); }
 
 @media (max-width: 900px) {
+  /* Ordem no mobile: letra/cifra → vídeo → links (DOM natural) → outras informações */
   .canto-grid { display: flex; flex-direction: column; align-items: stretch; }
-  .canto-side { order: -1; }
 }
 </style>
