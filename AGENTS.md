@@ -281,6 +281,8 @@ Variáveis principais em `:root`:
   entrega", a skill `finalizar-entrega` (`.opencode/skills/`) gera a descrição a partir do
   template e salva em `docs/pr/<nome-da-branch-sem-barra>.md`; se estiver na `main`, pergunta
   antes de criar a branch (`feat/`, `fix/`, `refactor/`, `docs/`, `style/`, `chore/`).
+  **O usuário abre a PR manualmente** — a IA deve criar/empurrar a branch (`git push -u`) e
+  gerar a descrição, mas **não** abrir a PR (nem via `gh`).
 
 ### Qualidade
 - Sempre valide com `npm run build` após mudanças de lógica (compila server + client).
