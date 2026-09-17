@@ -41,8 +41,8 @@ Principais pontos:
 - **Docs:** `AGENTS.md`, `docs/arquitetura.md`, `docs/banco-de-dados.md`,
   `docs/frontend.md`, `docs/api/README.md`, `docs/api/admin.md`, `docs/estado-atual.md`,
   `docs/plans/roadmap.md`,
-  `docs/plans/canto-visualizacao-layout-e-links.md`, `docs/plans/cifra-negrito-html.md`
-  (novo), `docs/plans/encurtador-links-listas.md` (novo),
+  `docs/plans/canto-visualizacao-layout-e-links.md`, `docs/plans/encurtador-links-listas.md`
+  (novo),
   `docs/planejamento-sistema-escalas/` (novo, projeto paralelo).
 
 ## Como testar

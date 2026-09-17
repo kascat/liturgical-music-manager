@@ -113,6 +113,8 @@ Toast global compartilhado (uma mensagem por vez na aplicação).
 - `utils/json.ts` — `parseJsonArray<T>()` (parse tolerante de JSON-string/arrays).
 - `utils/date.ts` — `hojeLocal()` (data atual em UTC-3) e `formatarDataBR()`.
 - `utils/file.ts` — `sanitizeFilename()` e `baixarBlob()` (download no cliente).
+- `utils/cifra-html.ts` — `normalizarCifraHtml()` (canônico "texto puro + `<strong>`") e
+  `extrairCanonicoDoEditor()` (negrito na cifra); ver seção `useCifra.ts`.
 - `constants/links.ts` — `LINK_TIPOS`, `linkTipoIcon(tipo)` (nome `mdi:` por tipo de link).
 - `constants/liturgia.ts` — `TEMPOS`, `MOMENTOS`, `PRIORIDADES_LITURGICAS`, `IDENTIFICADORES_MOVEIS`.
 - `utils/liturgia.ts` — `anoLiturgico(data)` (ciclo A/B/C, começando no Advento) e

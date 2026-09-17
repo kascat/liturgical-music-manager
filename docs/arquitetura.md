@@ -122,7 +122,9 @@ Ver a seção "Estrutura do Projeto" no [`AGENTS.md`](../AGENTS.md). Pontos-chav
 ### Cifras
 `composables/useCifra.ts` centraliza renderização e transposição. Linhas que contêm
 somente acordes são destacadas com `<strong class="cifra-acordes">`. A transposição
-preserva sufixos, inversões (slash) e alinhamento de espaços. Ver `docs/frontend.md`.
+preserva sufixos, inversões (slash), alinhamento de espaços e o **negrito do usuário**.
+`Canto.cifra` aceita `<strong>` (formato canônico "texto puro + `<strong>`"), normalizado
+por `utils/cifra-html.ts` e sanitizado no servidor. Ver `docs/frontend.md`.
 
 ### Exportação .docx
 `server/api/cantos/exportar-docx.post.ts` monta o documento com a lib `docx`,
