@@ -84,7 +84,7 @@ function isChordToken(token: string): boolean {
   return CHORD_REGEX.test(token.trim())
 }
 
-function isChordLine(line: string): boolean {
+export function isChordLine(line: string): boolean {
   if (!line.trim()) return false
   const tokens = line.trim().split(/\s+/)
   if (tokens.length === 0) return false
@@ -92,11 +92,48 @@ function isChordLine(line: string): boolean {
   return tokens.every(isChordToken) && tokens.length >= 1
 }
 
+// Detecta se o texto contém tags de negrito (<strong>/<b>, com ou sem atributos)
+const NEGRITO_TEST = /<(\/?)(?:strong|b)\b[^>]*>/i
+const NEGRITO_STRIP = /<\/?(?:strong|b)\b[^>]*>/gi
+const NEGRITO_SPLIT = /(<\/?(?:strong|b)\b[^>]*>)/gi
+
+export function temNegritoHtml(texto: string): boolean {
+  return NEGRITO_TEST.test(texto || '')
+}
+
+// Remove APENAS as tags de negrito, preservando o restante (inclui < e & literais)
+export function stripNegritoHtml(texto: string): string {
+  if (!texto) return ''
+  return texto.replace(NEGRITO_STRIP, '')
+}
+
+// Escapa o texto e reemite apenas <strong> (normaliza <b>/atributos; tolera tags não fechadas)
+export function preservarNegrito(line: string): string {
+  if (!line) return ''
+  const partes = line.split(NEGRITO_SPLIT)
+  let out = ''
+  let aberto = false
+  for (const parte of partes) {
+    if (/^<(?:strong|b)\b[^>]*>$/i.test(parte)) {
+      if (!aberto) { out += '<strong>'; aberto = true }
+    } else if (/^<\/(?:strong|b)\s*>$/i.test(parte)) {
+      if (aberto) { out += '</strong>'; aberto = false }
+    } else {
+      out += escapeHtml(parte)
+    }
+  }
+  if (aberto) out += '</strong>'
+  return out
+}
+
 export function renderLetra(cifra: string): string {
   if (!cifra) return ''
 
   const lines = cifra.split('\n')
-  return lines.map(escapeHtml).filter(line => !isChordLine(line)).join('\n')
+  return lines
+    .filter(line => !isChordLine(stripNegritoHtml(line)))
+    .map(preservarNegrito)
+    .join('\n')
 }
 
 export function renderCifra(cifra: string): string {
@@ -105,10 +142,11 @@ export function renderCifra(cifra: string): string {
   const lines = cifra.split('\n')
   return lines
     .map((line) => {
-      if (isChordLine(line)) {
-        return `<strong class="cifra-acordes">${escapeHtml(line)}</strong>`
+      const plain = stripNegritoHtml(line)
+      if (isChordLine(plain)) {
+        return `<strong class="cifra-acordes">${escapeHtml(plain)}</strong>`
       }
-      return escapeHtml(line)
+      return preservarNegrito(line)
     })
     .join('\n')
 }
@@ -129,9 +167,10 @@ export function renderCifraTransposta(
   const lines = cifra.split('\n')
   return lines
     .map((line) => {
-      if (!isChordLine(line)) return escapeHtml(line)
+      const plain = stripNegritoHtml(line)
+      if (!isChordLine(plain)) return preservarNegrito(line)
       // Preservar separadores originais (espaços/tabs). parts alterna [token|separador|token|...]
-      const parts = line.match(/\S+|\s+/g) || [line]
+      const parts = plain.match(/\S+|\s+/g) || [plain]
 
       // Pré-calcular versões transpostas dos tokens de acorde e aplicar compensação de espaços
       // sem alterar o conteúdo não-acorde. Modificamos somente as strings de separadores (\s+).

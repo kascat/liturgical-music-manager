@@ -130,15 +130,12 @@ export default defineEventHandler(async (event) => {
         spacing: { before: 0, after: 0 },
       }))
     } else if (canto.cifra) {
-      // Fallback: texto puro
+      // Fallback: cifra salva (texto puro + eventual negrito em <strong>)
       children.push(new Paragraph({ children: [], spacing: { before: 0, after: 0 } }))
-      const linhas = canto.cifra.split('\n')
-      for (const linha of linhas) {
-        children.push(new Paragraph({
-          children: [new TextRun({ text: linha || ' ', font: 'Courier New', size: 21 })],
-          spacing: { before: 0, after: 0 },
-        }))
-      }
+      children.push(new Paragraph({
+        children: htmlParaTextRuns(canto.cifra),
+        spacing: { before: 0, after: 0 },
+      }))
     } else {
       children.push(new Paragraph({
         children: [new TextRun({ text: '(Cifra não cadastrada)', italics: true, color: '999999', font: 'Courier New', size: 21 })],

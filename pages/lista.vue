@@ -63,7 +63,8 @@
 </template>
 
 <script setup lang="ts">
-import { renderCifraTransposta } from '~/composables/useCifra'
+import { renderCifraTransposta, isChordLine, stripNegritoHtml } from '~/composables/useCifra'
+import { extrairCanonicoDoEditor } from '~/utils/cifra-html'
 import ListaHeader from '~/components/ListaHeader.vue'
 import ListaSidebar from '~/components/ListaSidebar.vue'
 import ListaCantoCard from '~/components/ListaCantoCard.vue'
@@ -118,7 +119,7 @@ const cantosQuery = computed(() =>
 // Transposição individual por canto (id)
 const transposeById = ref<Record<number, number>>({}) // -6..+6 por id
 const preferFlatsById = ref<Record<number, boolean>>({}) // false = # (padrão); true = b
-// HTML base (acordes no tom 0) — referência imutável para transposição correta
+// Texto canônico base (acordes no tom 0) — referência imutável para transposição correta
 const htmlBaseById = ref<Record<number, string>>({})
 
 // Referências aos componentes de canto (para acessar o editor de cada um)
@@ -207,11 +208,12 @@ function remontarEditores() {
       const el = obterEditor(c.id)
       if (!el) return
       if (!htmlBaseById.value[c.id]) {
-        const base = renderCifraTransposta(c.cifra || '', 0, undefined)
+        const base = c.cifra || ''
+        const html = renderCifraTransposta(base, 0, undefined)
         htmlBaseById.value = { ...htmlBaseById.value, [c.id]: base }
-        cifrasEditadas.value = { ...cifrasEditadas.value, [c.id]: base }
+        cifrasEditadas.value = { ...cifrasEditadas.value, [c.id]: html }
       }
-      el.innerHTML = cifrasEditadas.value[c.id] || htmlBaseById.value[c.id] || ''
+      el.innerHTML = cifrasEditadas.value[c.id] || renderCifraTransposta(c.cifra || '', 0, undefined)
     })
   })
 }
@@ -290,8 +292,8 @@ function initEditor(id: number) {
     const el = obterEditor(id)
     if (!el) return
     const html = renderCifraTransposta(canto.cifra, 0, undefined)
-    // Guardar html base para usar como referência em transposições
-    htmlBaseById.value = { ...htmlBaseById.value, [id]: html }
+    // Guardar o texto canônico base para usar como referência em transposições
+    htmlBaseById.value = { ...htmlBaseById.value, [id]: canto.cifra }
     el.innerHTML = html
     cifrasEditadas.value = { ...cifrasEditadas.value, [id]: html }
   })
@@ -308,19 +310,23 @@ function applyTransposeToEditor(id: number) {
   const canto = obterCanto(id)
   if (!canto?.cifra) return
 
-  // Usar html base como fonte dos acordes originais
-  const baseHtml = htmlBaseById.value[id] || renderCifraTransposta(canto.cifra, 0, undefined)
-  const baseEl = document.createElement('div')
-  baseEl.innerHTML = baseHtml
-  const baseAcordes = Array.from(baseEl.querySelectorAll('.cifra-acordes'))
+  // Acordes originais (tom 0) a partir do texto canônico base
+  const baseCanonica = htmlBaseById.value[id] ?? canto.cifra
+  const baseAcordes = baseCanonica
+    .split('\n')
+    .filter((linha) => isChordLine(stripNegritoHtml(linha)))
 
-  // Substituir textContent de cada acorde/linha no editor usando o valor BASE para depois reaplicar a transposição
-  const editorAcordes = Array.from(el.querySelectorAll('.cifra-acordes'))
-  editorAcordes.forEach((node, idx) => {
-    node.textContent = baseAcordes[idx]?.textContent || node.textContent || ''
+  // Texto canônico atual do editor (preserva edições de letra e o negrito)
+  const atual = extrairCanonicoDoEditor(el)
+  let idx = 0
+  const linhas = atual.split('\n').map((linha) => {
+    if (isChordLine(stripNegritoHtml(linha))) {
+      return baseAcordes[idx++] ?? stripNegritoHtml(linha)
+    }
+    return linha
   })
 
-  el.innerHTML = renderCifraTransposta(el.textContent, semitones, prefer as any)
+  el.innerHTML = renderCifraTransposta(linhas.join('\n'), semitones, prefer as any)
 
   cifrasEditadas.value = { ...cifrasEditadas.value, [id]: el.innerHTML }
 }

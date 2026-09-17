@@ -76,15 +76,31 @@ State global único de autenticação (`useState('auth_user')`).
 
 ### `useCifra.ts`
 - `renderCifra(cifra)` → HTML escapado; linhas só de acordes viram
-  `<strong class="cifra-acordes">`.
-- `renderLetra(cifra)` → remove linhas de acordes (para exportação/aba letra).
+  `<strong class="cifra-acordes">`. Preserva **negrito do usuário** (`<strong>`) nas
+  demais linhas; o texto fora do negrito continua escapado.
+- `renderLetra(cifra)` → remove linhas de acordes (para exportação/aba letra),
+  preservando o negrito do restante.
 - `renderCifraTransposta(cifra, semitones, preferFlats?, alignSpaces?)` → transposição
-  de −6 a +6 semitons preservando sufixo, inversão (slash) e alinhamento de espaços.
+  de −6 a +6 semitons preservando sufixo, inversão (slash), alinhamento de espaços e
+  **negrito do usuário** nas linhas de letra.
   - Se `semitones === 0` e `preferFlats` indefinido, apenas renderiza.
   - `preferFlats` controla grafia `#` vs `b`.
+- `isChordLine`, `stripNegritoHtml` (remove só tags de negrito) e `preservarNegrito`
+  (escapa o texto e reemite apenas `<strong>`) — usados na detecção de acordes com HTML.
 - Regex `CHORD_REGEX` (detecção) e `CHORD_PARSE` (parse em partes).
   Suportam: `C`, `C#`, `Bb`, `m`, `maj7`, `sus4`, `add9`, `dim`, `aug`, `°`, `ø`,
   inversões `C/E`, tensões `7(b9)`, parênteses.
+
+### `utils/cifra-html.ts` (negrito na cifra)
+Formato canônico de `Canto.cifra`: **"texto puro + `<strong>`"** (sem atributos). Cantos
+sem negrito permanecem idênticos (fast-path) — sem migração.
+- `normalizarCifraHtml(input)` → converte HTML de editor/colagem em canônico: aceita
+  `<b>`/`<strong>` (com atributos/maiúsculas), `<br>`/blocos (`<div>`/`<p>`) → `\n`,
+  `&nbsp;`/entidades, `span` do Word com `font-weight:bold`; remove `<script>`/`<style>` e
+  demais tags; rebalanceia `<strong>` por linha; remove negrito de linhas de acorde.
+- `extrairCanonicoDoEditor(el)` → lê um `contenteditable` (client-only) e devolve o canônico.
+- `server/utils/cifra-html.ts` → `sanitizarCifra()` aplica o mesmo normalizador nas rotas
+  admin (POST/PUT de canto) — garante apenas negrito, sem XSS.
 
 ### `useAppToast.ts`
 Toast global compartilhado (uma mensagem por vez na aplicação).
