@@ -303,6 +303,16 @@ Variáveis principais em `:root`:
 - Prefira `select` mínimo no Prisma; evite `include` de relação inteira em listagens.
 - Trate `JSON.parse` com `try/catch` (dados legados podem estar malformados).
 
+### Scripts (Docker/produção)
+- Os scripts (`scripts/*.ts`, rodados por `npm run db:*`) executam **dentro da imagem de
+  produção**, que copia apenas `prisma/`, `scripts/`, `utils/` e `constants/` (estágio
+  `production` do `Dockerfile`).
+- **Ao criar/alterar um script que importe de outra pasta**, adicione
+  `COPY --from=base /app/<pasta> ./<pasta>` no estágio `production` e reconstrua a imagem
+  (`bash devops/deploy.sh`). Sem isso o script funciona no dev, mas **falha em produção**.
+- Comandos manuais pós-deploy (container `liturgical-music-app`): `docker exec -it
+  liturgical-music-app npm run <script>`; migrations rodam sozinhas no deploy/entrypoint.
+
 ### Manutenção do motor litúrgico
 - Mudanças de regra litúrgica: altere **somente** `server/utils/liturgical-calendar.ts`
   e o `prisma/seed.ts` (que cria os dias). Documente a mudança em `docs/calendario-liturgico.md`.
