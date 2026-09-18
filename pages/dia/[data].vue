@@ -21,7 +21,7 @@
                 <ImagemCruz :size="64" />
               </div>
               <div class="cab-textos">
-                <span :class="`tempo-badge tempo-${dados.tempo}`">{{ tempoLabel(dados.tempo) }}</span>
+              <span class="tempo-badge" :class="classeTempo">{{ tempoLabel(dados.tempo) }}</span>
                 <h1 class="cab-titulo">{{ tituloPrincipal }}</h1>
                 <div v-if="subtitulosLiturgicos.length" class="cab-subtitulos">
                   <span v-for="sub in subtitulosLiturgicos" :key="sub" class="cab-subtitulo">{{ sub }}</span>
@@ -74,7 +74,7 @@
           <div class="side-card">
             <h3 class="side-titulo">Liturgia do dia</h3>
             <div class="liturgia-badges">
-              <span :class="`tempo-badge tempo-${dados.tempo}`">{{ tempoLabel(dados.tempo) }}</span>
+              <span class="tempo-badge" :class="classeTempo">{{ tempoLabel(dados.tempo) }}</span>
               <span class="badge-ano">Ano {{ anoLiturgico(data) }}</span>
               <span class="badge-ano">Ano {{ anoParImpar(data) }}</span>
             </div>
@@ -183,6 +183,12 @@ const imagemPrincipal = computed(() => {
   const principal = diaPrioritario(dias)
   if (principal?.imagemUrl) return principal.imagemUrl
   return dias.find((d: any) => d.imagemUrl)?.imagemUrl || null
+})
+
+// Cor do dia: cor litúrgica cadastrada (dia principal) ou cor do tempo.
+const classeTempo = computed(() => {
+  const cor = diaPrioritario(dados.value?.dias || [])?.cor
+  return cor ? `cor-${cor}` : `tempo-${dados.value?.tempo}`
 })
 
 const todosPorMomento = computed(() => {

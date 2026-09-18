@@ -6,6 +6,21 @@ ao finalizar tarefas relevantes. Para o funcionamento em si, ver `docs/frontend.
 
 ## Entregue recentemente
 
+- **Regra automática de Glória/Creio na lista do dia** (`server/utils/regras-cantos-dia.ts`):
+  para cantos de semana e genéricos, o **Glória** só entra em domingos fora do
+  Advento/Quaresma, festas e solenidades; o **Creio** só em domingos e solenidades
+  (exceções: Oitava da Páscoa, Quinta-feira Santa, Sábado Santo/Vigília, Oitava do Natal).
+  Cantos vinculados ao dia (`CantoDia`) sempre entram. Novo campo **`DiasLiturgicos.grau`**
+  (migration `add_grau_cor_dias`), persistido pelo `db:sync` e inferido pelo novo script
+  **`npm run db:inferir-grau`** (sufixo do nome; o restante é editado no admin). Novo
+  **`npm run db:generico-gloria-creio`** marca Glória/Creio como genéricos em todos os
+  tempos (para serem candidatos e a regra filtrar). Teste leve:
+  `npm run test:regras-cantos`. Plano em
+  `docs/plans/concluidos/regra-gloria-creio-na-lista-do-dia.md`.
+- **Cor litúrgica no cadastro do dia** (`DiasLiturgicos.cor`, migration `add_grau_cor_dias`):
+  select no `/admin/dias` e fallback para a cor do tempo no calendário (`CalendarioMensal`) e
+  na tela do dia; `GET /api/calendario/mes` retorna `cor`. Admin de dias ganhou ícones de
+  ajuda explicando **prioridade litúrgica** e **identificador (datas móveis)**.
 - **Negrito na cifra (HTML mínimo)**: o cadastro do canto (`/admin/cantos/[id]`) agora tem
   editor de cifra com botão **N** e **Ctrl+B**; salva `Canto.cifra` no formato canônico
   **"texto puro + `<strong>`"**. Novo `utils/cifra-html.ts` (`normalizarCifraHtml`,
@@ -81,7 +96,8 @@ ao finalizar tarefas relevantes. Para o funcionamento em si, ver `docs/frontend.
 Ver `docs/plans/roadmap.md` e os planos ativos em `docs/plans/`. Destaques:
 
 - Revisar/validar todos os dias litúrgicos (fontes oficiais) **antes** de testar o calendário.
-- Transpose por canto na URL; tamanho da fonte; cores por prioridade.
+- Transpose por canto na URL; tamanho da fonte; **cores por prioridade** no calendário
+  (a cor litúrgica do dia já está feita).
 - `/canto/[id]`: **fonte proporcional da cifra no desktop** (item 6 de
   `canto-visualizacao-layout-e-links.md`). (Ordem dos blocos no mobile ✅ feita.)
 - **Encurtador de links das listas** (`docs/plans/encurtador-links-listas.md`).

@@ -68,10 +68,15 @@ Rota otimizada da tela do dia.
 - Busca os dias litúrgicos da data + cantos do dia e das semanas + cantos genéricos do tempo.
 - Agrupa por momento com prioridade: **0 = dia**, **1 = semana**, **2 = genérico do tempo**.
 - Ordena grupos pela ordem de `MOMENTOS` (constantes).
+- **Regra de Glória/Creio** (`server/utils/regras-cantos-dia.ts`): para cantos de **semana** e
+  **genéricos** (prioridade > 0), o momento só entra na lista se o dia permitir — Glória em
+  domingos fora do Advento/Quaresma, festas e solenidades; Creio em domingos e solenidades
+  (exceções: Oitava da Páscoa, Quinta-feira Santa, Sábado Santo/Vigília, Oitava do Natal).
+  Cantos **vinculados ao dia** (`CantoDia`, prioridade 0) são exceção e sempre entram.
 
 Resposta:
 ```ts
-{ data, tempo, dias: [{ id, nome, imagemUrl, ordemDestaque, diaSemana }], grupos: [{ nome, cantos: [{ canto, prioridade, tags[] }] }] }
+{ data, tempo, dias: [{ id, nome, imagemUrl, ordemDestaque, diaSemana, grau, cor }], grupos: [{ nome, cantos: [{ canto, prioridade, tags[] }] }] }
 ```
 `dias` traz apenas os campos usados pela tela; os demais (cantos do dia/semana, semana, dataFixa)
 são usados só no servidor para montar `grupos`.
@@ -81,9 +86,10 @@ são usados só no servidor para montar `grupos`.
 ### `GET /api/calendario/mes?ano=2026&mes=3`
 Dados do calendário mensal (home, `/calendario`, coluna lateral do dia).
 Query: `ano` (obrigatório), `mes` 1–12 (obrigatório).
-Resposta: `{ "YYYY-MM-DD": { tempo, nome, ordemDestaque, isDestaque } }` para cada dia do mês.
+Resposta: `{ "YYYY-MM-DD": { tempo, nome, ordemDestaque, cor, isDestaque } }` para cada dia do mês.
 - `tempo`: tempo litúrgico (motor); `nome`: nome do dia de maior prioridade (ou `null`);
-  `ordemDestaque`: prioridade da entrada escolhida;
+  `ordemDestaque`: prioridade da entrada escolhida; `cor`: cor litúrgica cadastrada no dia
+  (ou `null`, caindo no fallback para a cor do tempo no front);
 - `isDestaque` = domingo **ou** `ordemDestaque >= 45` (Festas).
 - Faz **uma única consulta** por mês (sem N+1).
 

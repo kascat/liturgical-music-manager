@@ -59,7 +59,18 @@ CLI interativa (`npm run create-user` / `bash devops/create-user.sh`):
 nome, email e senha (mín. 8). Rejeita email duplicado. Hash bcrypt 12 rounds.
 
 ### `sync-dias-liturgicos.ts` (`npm run db:sync`)
-Sincroniza os dias litúrgicos com a referência canônica (não-destrutivo). **Manual.**
+Sincroniza os dias litúrgicos com a referência canônica (nome/tempo/prioridade/**grau**,
+não-destrutivo). **Manual.**
+
+### `inferir-grau-dias.ts` (`npm run db:inferir-grau`)
+Preenche `DiasLiturgicos.grau` a partir do sufixo do nome nos dias com `grau` nulo e lista os
+não identificados (editar manualmente em `/admin/dias`). **Idempotente. Manual.**
+
+### `marcar-generico-gloria-creio.ts` (`npm run db:generico-gloria-creio`)
+Marca como "Genérico para os tempos" (todos os tempos) os cantos com momento **Glória** ou
+**Creio**. Necessário para que sejam candidatos em qualquer tempo (inclusive Advento/
+Quaresma) e a regra do dia (`server/utils/regras-cantos-dia.ts`) decida a exibição.
+**Idempotente** (mescla com o que já existe). **Manual.**
 
 ### `marcar-partituras-drive.ts` (`npm run db:marcar-partituras`)
 Marca (`exibirPartitura = true`) todas as partituras do Google Drive, para aparecerem no
@@ -77,9 +88,12 @@ npm run preview          # roda o build
 npm run db:migrate       # prisma migrate deploy
 npm run db:seed          # tsx prisma/seed.ts
 npm run db:sync          # sincroniza dias litúrgicos (manual)
+npm run db:inferir-grau  # infere o grau dos dias pelo nome (manual, idempotente)
+npm run db:generico-gloria-creio  # marca Glória/Creio como genéricos em todos os tempos (manual, idempotente)
 npm run db:marcar-partituras  # marca partituras do Drive para exibição (manual, idempotente)
 npm run db:studio        # prisma studio
 npm run create-user      # cria usuário admin
+npm run test:regras-cantos  # regra de Glória/Creio na lista do dia
 ```
 
 > Não há linter/typecheck configurado; validação manual via `npm run build` ou dev server.

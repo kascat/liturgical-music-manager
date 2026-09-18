@@ -15,8 +15,10 @@ Lista dias com filtros opcionais: `tempo`, `semanaId`, `busca` (nome contains).
 Ordena por nome asc. Retorna registros completos.
 
 ### `POST /api/admin/dias` (auth)
-Body: `{ nome, semanaId?, diaSemana?, tempo?, dataFixa?, identificador?, ordemDestaque?, imagemUrl? }`.
-Cria dia (relação `semana` incluída na resposta).
+Body: `{ nome, semanaId?, diaSemana?, tempo?, dataFixa?, identificador?, ordemDestaque?, grau?, cor?, imagemUrl? }`.
+`grau` (`Solenidade`/`Festa`/`Memória`/`Memória facultativa`) e `cor` (`branco`/`vermelho`/
+`verde`/`roxo`/`rosa`/`preto`/`dourado`) são opcionais. Cria dia (relação `semana` incluída
+na resposta).
 
 ### `GET /api/admin/dias/:id`
 Detalhe com `semana`, `cantos` (com `canto.links`). 404 se não existir.

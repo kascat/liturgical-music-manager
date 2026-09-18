@@ -30,6 +30,8 @@ export default defineEventHandler(async (event) => {
         dataFixa: body.dataFixa || null,
         identificador: body.identificador || null,
         ordemDestaque: body.ordemDestaque ?? 0,
+        grau: body.grau || null,
+        cor: body.cor || null,
         imagemUrl: body.imagemUrl || null,
       },
       include: { semana: true },

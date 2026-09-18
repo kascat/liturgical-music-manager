@@ -85,7 +85,9 @@ npm run preview
 # Prisma
 npm run db:migrate        # prisma migrate deploy
 npm run db:seed           # tsx prisma/seed.ts (estrutura + dias litúrgicos canônicos via referência)
-npm run db:sync           # sincroniza dias com a referência canônica (cadastra faltantes + atualiza nome/prioridade, NÃO deleta)
+npm run db:sync           # sincroniza dias com a referência canônica (cadastra faltantes + atualiza nome/tempo/prioridade/grau, NÃO deleta)
+npm run db:inferir-grau   # infere DiasLiturgicos.grau pelo sufixo do nome (preenche só os nulos)
+npm run db:generico-gloria-creio  # marca Glória/Creio como genéricos em todos os tempos (a regra filtra no dia)
 npm run db:marcar-partituras  # marca partituras do Drive para exibição (exibirPartitura; idempotente)
 npm run db:studio         # prisma studio
 
@@ -94,6 +96,7 @@ npm run create-user       # tsx scripts/create-user.ts
 
 # Testes (rápidos, sem build/seed)
 npm run test:liturgical   # motor do calendário litúrgico (funções puras)
+npm run test:regras-cantos  # regra de Glória/Creio na lista do dia
 
 # Deploy/operacional (Docker)
 bash devops/start-dev.sh
@@ -105,7 +108,8 @@ bash devops/stop.sh
 
 > O projeto **não possui linter nem typecheck configurado**. Após alterações, valide
 > manualmente com `npm run build` (compila TS + Nitro) ou rodando o dev server.
-> Há um teste leve do motor litúrgico: `npm run test:liturgical` (sem build/seed).
+> Há testes leves (sem build/seed): `npm run test:liturgical` (motor do calendário) e
+> `npm run test:regras-cantos` (regra de Glória/Creio na lista do dia).
 
 ---
 
@@ -160,7 +164,7 @@ bash devops/stop.sh
 ├── types/
 │   └── lista.ts               # CantoImpressao, LinkImpressao, OpcoesImpressao
 ├── constants/
-│   ├── liturgia.ts            # TEMPOS, MOMENTOS, PRIORIDADES_LITURGICAS, IDENTIFICADORES_MOVEIS
+│   ├── liturgia.ts            # TEMPOS, MOMENTOS, PRIORIDADES_LITURGICAS, GRAUS, CORES_LITURGICAS, IDENTIFICADORES_MOVEIS
 │   └── links.ts               # LINK_TIPOS + linkTipoIcon
 ├── layouts/
 │   ├── default.vue            # Topbar pública
@@ -169,7 +173,7 @@ bash devops/stop.sh
 │   ├── api/                   # Rotas Nitro (file-based)
 │   │   ├── auth/              # login, logout, me
 │   │   ├── cantos/            # listagem, [id], artistas, download-audio, exportar-docx
-│   │   ├── dia/cantos.get.ts  # Rota otimizada da tela do dia (agrupada por momento)
+│   │   ├── dia/cantos.get.ts  # Rota otimizada da tela do dia (agrupada por momento + regra Glória/Creio)
 │   │   ├── calendario/mes.get.ts  # Dados do mês (cores/tooltip/lista de dias)
 │   │   ├── destaques/proximos.get.ts
 │   │   ├── listas/            # index, [id]
@@ -180,6 +184,7 @@ bash devops/stop.sh
 │       ├── prisma.ts          # Singleton do PrismaClient
 │       ├── text.ts            # normalizarTexto (busca acento-insensível)
 │       ├── cifra-html.ts      # sanitizarCifra (mantém apenas negrito <strong>)
+│       ├── regras-cantos-dia.ts      # Regra de Glória/Creio na lista do dia
 │       └── liturgical-calendar.ts    # MOTOR ÚNICO (cálculo + identificadores + gerador)
 ├── prisma/
 │   ├── schema.prisma
@@ -191,7 +196,7 @@ bash devops/stop.sh
 │   ├── css/main.css           # Design system (CSS custom properties + utilitários)
 │   └── images/background.webp
 ├── public/icon.webp           # Logo/favicon
-├── scripts/                   # create-user, sync-dias-liturgicos, test-liturgical-calendar
+├── scripts/                   # create-user, sync-dias-liturgicos, inferir-grau-dias, test-liturgical-calendar, test-regras-cantos-dia
 ├── .github/                   # Template de Pull Request
 ├── .opencode/skills/          # Skills do opencode (ex.: finalizar-entrega)
 ├── docs/                      # Documentação (fonte de verdade técnica)

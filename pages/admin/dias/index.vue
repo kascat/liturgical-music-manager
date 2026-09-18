@@ -20,7 +20,7 @@
       <table>
         <thead>
         <tr>
-          <th>Nome</th><th>Tempo</th><th>Data fixa</th><th>Prioridade</th><th>Ações</th>
+          <th>Nome</th><th>Tempo</th><th>Data fixa</th><th>Prioridade</th><th>Grau</th><th>Ações</th>
         </tr>
         </thead>
         <tbody>
@@ -37,6 +37,10 @@
           <td class="td-meta">{{ dia.dataFixa ? formatarDataFixa(dia.dataFixa) : '—' }}</td>
           <td>
             <span v-if="dia.ordemDestaque > 0" class="badge-destaque">{{ prioridadeLabel(dia.ordemDestaque) }}</span>
+            <span v-else>—</span>
+          </td>
+          <td class="td-meta">
+            <span v-if="dia.grau" class="badge-grau">{{ dia.grau }}</span>
             <span v-else>—</span>
           </td>
           <td>
@@ -103,9 +107,37 @@
           </div>
       </div>
 
+      <div class="form-row">
+        <!-- Grau litúrgico -->
+        <div class="form-group">
+          <label class="form-label">
+            Grau litúrgico
+            <span class="label-help" title="Grau do dia (Solenidade, Festa, Memória...). Usado, por exemplo, para decidir se o Glória e o Creio entram na lista de cantos do dia."><Icon name="mdi:help-circle-outline" /></span>
+          </label>
+          <select v-model="form.grau" class="form-select">
+            <option :value="null">—</option>
+            <option v-for="g in graus" :key="g.valor" :value="g.valor">{{ g.label }}</option>
+          </select>
+        </div>
+        <!-- Cor litúrgica -->
+        <div class="form-group">
+          <label class="form-label">
+            Cor litúrgica
+            <span class="label-help" title="Cor do dia. Quando vazia, o sistema usa a cor do tempo litúrgico."><Icon name="mdi:help-circle-outline" /></span>
+          </label>
+          <select v-model="form.cor" class="form-select">
+            <option :value="null">— (cor do tempo)</option>
+            <option v-for="c in coresLiturgicas" :key="c.valor" :value="c.valor">{{ c.label }}</option>
+          </select>
+        </div>
+      </div>
+
       <!-- Prioridade litúrgica -->
       <div class="form-group">
-        <label class="form-label">Prioridade litúrgica</label>
+        <label class="form-label">
+          Prioridade litúrgica
+          <span class="label-help" title="Define qual dia prevalece quando dois dias litúrgicos caem na mesma data. Ex.: se um domingo do Tempo Comum coincidir com uma solenidade, a solenidade (maior prioridade) é o dia principal."><Icon name="mdi:help-circle-outline" /></span>
+        </label>
         <select v-model="form.ordemDestaque" class="form-select">
           <option :value="0">—</option>
           <option v-for="p in prioridadesLiturgicas" :key="p.valor" :value="p.valor">{{ p.label }}</option>
@@ -114,7 +146,10 @@
 
       <!-- Identificador (datas móveis) -->
       <div class="form-group">
-        <label class="form-label">Identificador (datas móveis)</label>
+        <label class="form-label">
+          Identificador (datas móveis)
+          <span class="label-help" title="Slug usado pelo motor para calcular os dias de data variável no ano. Ex.: PASCOA localiza o Domingo de Páscoa; dele derivam Quarta-feira de Cinzas, Domingo de Ramos, Ascensão etc."><Icon name="mdi:help-circle-outline" /></span>
+        </label>
         <select v-model="form.identificador" class="form-select">
           <option value="">—</option>
           <option v-for="opt in identificadoresMoveis" :key="opt" :value="opt">{{ opt }}</option>
@@ -160,7 +195,7 @@
 <script setup lang="ts">
 import ConfirmDialog from '~/components/ConfirmDialog.vue'
 import Toast from '~/components/Toast.vue'
-import { TEMPOS as tempos, tempoLabel, PRIORIDADES_LITURGICAS as prioridadesLiturgicas, prioridadeLabel, IDENTIFICADORES_MOVEIS as identificadoresMoveis } from '~/constants/liturgia'
+import { TEMPOS as tempos, tempoLabel, PRIORIDADES_LITURGICAS as prioridadesLiturgicas, prioridadeLabel, IDENTIFICADORES_MOVEIS as identificadoresMoveis, GRAUS as graus, CORES_LITURGICAS as coresLiturgicas } from '~/constants/liturgia'
 definePageMeta({ layout: 'admin' })
 
 const loading = ref(true)
@@ -180,7 +215,7 @@ const diasSemana = [
   { valor: 6, label: 'Sábado' },
 ]
 
-const form = ref({ nome: '', semanaId: null as number | null, diaSemana: null as number | null, tempo: null as string | null, dataFixa: '', imagemUrl: '', ordemDestaque: 0 as number, identificador: '' as string | null })
+const form = ref({ nome: '', semanaId: null as number | null, diaSemana: null as number | null, tempo: null as string | null, dataFixa: '', imagemUrl: '', ordemDestaque: 0 as number, identificador: '' as string | null, grau: null as string | null, cor: null as string | null })
 // Data fixa exibida como DD/MM (gravada no banco como MM-DD)
 const dataFixaTexto = ref('')
 const dias = ref<any[]>([])
@@ -228,10 +263,10 @@ function abrirForm(dia?: any) {
   erroForm.value = ''; previewErro.value = false
   if (dia) {
     editando.value = { id: dia.id }
-    form.value = { nome: dia.nome, semanaId: dia.semanaId || null, diaSemana: dia.diaSemana ?? null, tempo: dia.tempo || null, dataFixa: dia.dataFixa || '', imagemUrl: dia.imagemUrl || '', ordemDestaque: dia.ordemDestaque || 0, identificador: dia.identificador || '' }
+    form.value = { nome: dia.nome, semanaId: dia.semanaId || null, diaSemana: dia.diaSemana ?? null, tempo: dia.tempo || null, dataFixa: dia.dataFixa || '', imagemUrl: dia.imagemUrl || '', ordemDestaque: dia.ordemDestaque || 0, identificador: dia.identificador || '', grau: dia.grau || null, cor: dia.cor || null }
   } else {
     editando.value = null
-    form.value = { nome: '', semanaId: null, diaSemana: null, tempo: null, dataFixa: '', imagemUrl: '', ordemDestaque: 0, identificador: '' }
+    form.value = { nome: '', semanaId: null, diaSemana: null, tempo: null, dataFixa: '', imagemUrl: '', ordemDestaque: 0, identificador: '', grau: null, cor: null }
   }
   dataFixaTexto.value = mmddParaExibicao(form.value.dataFixa || '')
   formAberto.value = true
@@ -284,6 +319,10 @@ useHead({ title: 'Dias Litúrgicos' })
 .filtros { display: flex; gap: 1rem; margin-bottom: 1.25rem; flex-wrap: wrap; }
 .filtros .form-input, .filtros .form-select { flex: 1; min-width: 180px; }
 .dias-tabela { min-width: 580px; }
+
+.label-help { display: inline-flex; vertical-align: middle; margin-left: 0.3rem; color: var(--text-muted, #6b7280); cursor: help; }
+.label-help :deep(svg) { width: 0.95em; height: 0.95em; }
+.badge-grau { display: inline-block; padding: 0.1rem 0.45rem; border-radius: 999px; background: var(--color-primary-soft); color: var(--color-primary); font-size: 0.72rem; font-weight: 600; }
 
 .imagem-preview { margin-top: 0.75rem; }
 .preview-img { width: 200px; height: 200px; object-fit: cover; border-radius: var(--radius-md); border: 1px solid var(--border-color); display: block; }

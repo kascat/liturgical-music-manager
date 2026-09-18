@@ -20,7 +20,7 @@
         type="button"
         :title="dadosDia(dia.dataStr)?.nome || undefined"
         :class="[
-          dadosDia(dia.dataStr)?.tempo ? `tempo-${dadosDia(dia.dataStr)?.tempo}` : '',
+          classeCor(dadosDia(dia.dataStr)),
           { 'hoje': dia.dataStr === dataHoje },
           { 'selecionado': diaSelecionado === dia.dataStr },
         ]"
@@ -70,7 +70,7 @@ const anoAtual = ref(base.getFullYear())
 const mesAtual = ref(base.getMonth() + 1)
 const diaSelecionado = ref<string | null>(props.dataInicial ?? null)
 const loadingMes = ref(false)
-const dadosMes = ref<Record<string, { tempo: string; nome: string | null; ordemDestaque: number; isDestaque: boolean }>>({})
+const dadosMes = ref<Record<string, { tempo: string; nome: string | null; ordemDestaque: number; cor: string | null; isDestaque: boolean }>>({})
 
 const tituloMes = computed(() => {
   const d = new Date(anoAtual.value, mesAtual.value - 1, 1)
@@ -89,6 +89,13 @@ const diasDoMes = computed(() => {
 const offsetDias = computed(() => new Date(anoAtual.value, mesAtual.value - 1, 1).getDay())
 
 function dadosDia(dataStr: string) { return dadosMes.value[dataStr] }
+
+// Cor do dia: usa a cor litúrgica cadastrada; senão, a cor do tempo.
+function classeCor(d?: { cor: string | null; tempo: string }): string {
+  if (!d) return ''
+  if (d.cor) return `cor-${d.cor}`
+  return d.tempo ? `tempo-${d.tempo}` : ''
+}
 
 async function carregarMes() {
   loadingMes.value = true
@@ -156,6 +163,15 @@ onMounted(carregarMes)
 .dia-btn.tempo-semana_santa { background: var(--color-semana-santa-soft); color: var(--color-semana-santa); }
 .dia-btn.tempo-pascal { background: var(--color-pascal-soft); color: #555; border: 1px solid #ddd; }
 .dia-btn.tempo-tempo_comum { background: var(--color-tempo-comum-soft); color: var(--color-tempo-comum); }
+
+/* Cor litúrgica cadastrada no dia (sobrepõe a cor do tempo) */
+.dia-btn.cor-branco { background: var(--cor-branco-soft); color: var(--cor-branco); }
+.dia-btn.cor-vermelho { background: var(--cor-vermelho-soft); color: var(--cor-vermelho); }
+.dia-btn.cor-verde { background: var(--cor-verde-soft); color: var(--cor-verde); }
+.dia-btn.cor-roxo { background: var(--cor-roxo-soft); color: var(--cor-roxo); }
+.dia-btn.cor-rosa { background: var(--cor-rosa-soft); color: var(--cor-rosa); }
+.dia-btn.cor-preto { background: var(--cor-preto-soft); color: var(--cor-preto); }
+.dia-btn.cor-dourado { background: var(--cor-dourado-soft); color: var(--cor-dourado); }
 
 .dia-btn.hoje { outline: 2px solid var(--color-primary); outline-offset: 1px; font-weight: 700; }
 .dia-btn.selecionado { outline: 2px solid var(--text-primary); outline-offset: 1px; }

@@ -39,6 +39,8 @@ model DiasLiturgicos {
   dataFixa       String?
   identificador  String?
   ordemDestaque  Int                @default(0)
+  grau           String?
+  cor            String?
   imagemUrl      String?
 
   cantos         CantoDia[]
