@@ -39,6 +39,8 @@ Relações: `dias → DiasLiturgicos[]`, `cantos → CantoSemana[]`.
 | dataFixa | String? | formato `MM-DD` |
 | identificador | String? | slug de data móvel (ex.: `PASCOA`, `EPIFANIA`) |
 | ordemDestaque | Int | prioridade litúrgica (0 = nenhuma; ver constantes) |
+| grau | String? | grau do dia (`Solenidade`, `Festa`, `Memória`, `Memória facultativa`); `null` = sem grau (férias, oitavas, Semana Santa, Cinzas). Alimenta a regra de Glória/Creio |
+| cor | String? | cor litúrgica do dia (`branco`, `vermelho`, `verde`, `roxo`, `rosa`, `preto`, `dourado`); `null` = usar a cor do tempo |
 | imagemUrl | String? | imagem do dia (home/dia) |
 
 Relações: `cantos → CantoDia[]`, `calendario → Calendario[]`.
@@ -124,9 +126,21 @@ Relações: `links`, `dias → CantoDia[]`, `semanas → CantoSemana[]`.
 | `0004_add_ritmo` | `Canto.ritmo` |
 | `0005_add_listas` | Tabela `ListaCantos` |
 | `20260616221123_auto` | `DiasLiturgicos.identificador` (TEXT) + índice |
+| `20260915220339_add_exibir_partitura` | `Link.exibirPartitura` |
+| `20260917100410_anos_por_dia_remove_canto_anos` | `CantoDia.anos`; remove `Canto.anos` |
+| `20260918003747_add_grau_cor_dias` | `DiasLiturgicos.grau` e `DiasLiturgicos.cor` (TEXT) |
 
 > A migration `20260616221123_auto` acompanha o trabalho v2 do gerador. Quando a v2
 > for concluída, ela é aplicada via `prisma migrate deploy`.
+
+## Scripts de dias
+
+- `npm run db:sync` — sincroniza com a referência canônica (nome/tempo/prioridade/**grau**).
+- `npm run db:inferir-grau` — preenche `DiasLiturgicos.grau` a partir do **sufixo do nome**
+  (`", Festa"`, `", Solenidade"`, ...) nos dias com `grau` nulo; lista os não identificados
+  para edição manual em `/admin/dias`.
+- `npm run db:generico-gloria-creio` — marca `Canto.genericoTempos` com **todos os tempos**
+  para os cantos com momento **Glória** ou **Creio** (a regra do dia filtra a exibição).
 
 ## Seed (`prisma/seed.ts`)
 

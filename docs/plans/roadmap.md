@@ -37,11 +37,13 @@ marque-o como ✅ e mova o arquivo para `docs/plans/concluidos/`.
       dia filtra pelo ano da data. A associação de **momento por ano** foi **descartada**:
       o ano já é por dia e o momento continua por canto (`Canto.momentos`).
 - [~] **Cores por prioridade + tooltip no calendário**: **tooltip feito** (nome do dia;
-  `mes.get` retorna `nome`/`ordemDestaque`). **Cores por faixa de prioridade e regra de
-  domingo ainda pendentes**. Ver
+  `mes.get` retorna `nome`/`ordemDestaque`/`cor`) e **cor litúrgica do dia** ✅ (fallback
+  para a cor do tempo). **Cores por faixa de prioridade e regra de domingo ainda
+  pendentes**. Ver
   [`calendario-cores-e-performance.md`](calendario-cores-e-performance.md).
-- [ ] **Cor litúrgica no cadastro do dia** (`DiasLiturgicos.cor`), com **fallback** para a
-      cor do tempo quando não definida. Ver
+- [x] **Cor litúrgica no cadastro do dia** (`DiasLiturgicos.cor`), com **fallback** para a
+      cor do tempo quando não definida (migration `add_grau_cor_dias`; select no
+      `/admin/dias`; usada no `CalendarioMensal` e na tela do dia). Ver
       [`calendario-cores-e-performance.md`](calendario-cores-e-performance.md).
 - [ ] **Revisar/validar todos os dias litúrgicos** (fontes oficiais): ajustar
       `prisma/referencia-dias-liturgicos.ts`; comparar com o BD, **cadastrar faltantes** e
@@ -51,6 +53,13 @@ marque-o como ✅ e mova o arquivo para `docs/plans/concluidos/`.
 
 ## Cantos e cifras
 
+- [x] **Regra automática de Glória e Creio na lista do dia**: o Glória só aparece em
+      **domingos, festas e solenidades**; o Creio só em **domingos e solenidades** — a
+      regra passou a ser aplicada no código (`/api/dia/cantos`, helper
+      `server/utils/regras-cantos-dia.ts`) em vez de depender de marcações manuais de
+      `genericoTempos`. Cantos com **dia litúrgico vinculado** são exceção (sempre
+      aparecem). Novo campo `DiasLiturgicos.grau`. Ver
+      [`concluidos/regra-gloria-creio-na-lista-do-dia.md`](concluidos/regra-gloria-creio-na-lista-do-dia.md).
 - [ ] **Busca full-text** de cantos (nome, letra, artistas) — hoje a busca é `contains`
       simples no Prisma. Obs.: a busca por nome/artistas/fonte já é **acento-insensível**
       (normalização em memória na rota `GET /api/cantos`).
@@ -181,7 +190,7 @@ marque-o como ✅ e mova o arquivo para `docs/plans/concluidos/`.
 - [ ] Correção do `docker-compose.dev.yml` (`apk` em imagem Debian).
 - [ ] Migração SQLite → MySQL/PostgreSQL (trocar provider no Prisma + connection string).
 - [ ] **Framework de testes** (ex.: Vitest) + **ESLint/typecheck** (`vue-tsc`) — hoje há
-      apenas um teste leve do motor litúrgico (`npm run test:liturgical`, zero deps).
+      dois testes leves sem deps (`npm run test:liturgical` e `npm run test:regras-cantos`).
       Ideal: padronizar rodada de testes/lint por commit.
 - [x] Substituir `alert()`/toasts manuais por componentes `Toast`/`ConfirmDialog` onde faltar.
 

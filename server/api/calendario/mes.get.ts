@@ -23,17 +23,21 @@ export default defineEventHandler(async (event) => {
     where: { data: { gte: inicio, lte: fim } },
     select: {
       data: true,
-      diaLiturgico: { select: { nome: true, ordemDestaque: true } },
+      diaLiturgico: { select: { nome: true, ordemDestaque: true, cor: true } },
     },
   })
 
   // Agrupa por data, mantendo a entrada de maior prioridade
-  const porData = new Map<string, { nome: string; ordemDestaque: number }>()
+  const porData = new Map<string, { nome: string; ordemDestaque: number; cor: string | null }>()
   for (const e of entradas) {
     const ordem = e.diaLiturgico?.ordemDestaque ?? 0
     const atual = porData.get(e.data)
     if (!atual || ordem > atual.ordemDestaque) {
-      porData.set(e.data, { nome: e.diaLiturgico?.nome ?? '', ordemDestaque: ordem })
+      porData.set(e.data, {
+        nome: e.diaLiturgico?.nome ?? '',
+        ordemDestaque: ordem,
+        cor: e.diaLiturgico?.cor ?? null,
+      })
     }
   }
 
@@ -41,6 +45,7 @@ export default defineEventHandler(async (event) => {
     tempo: string
     nome: string | null
     ordemDestaque: number
+    cor: string | null
     isDestaque: boolean
   }> = {}
 
@@ -55,6 +60,7 @@ export default defineEventHandler(async (event) => {
       tempo: q.tempo,
       nome: entrada?.nome || null,
       ordemDestaque,
+      cor: entrada?.cor ?? null,
       // Destaque: domingo ou prioridade >= 45 (Festas)
       isDestaque: isDomingo || ordemDestaque >= 45,
     }

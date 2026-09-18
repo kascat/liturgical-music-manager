@@ -2,6 +2,12 @@ import { prisma } from '~/server/utils/prisma'
 import { obterQueryDiaLiturgico, gerarCalendarioAno } from '~/server/utils/liturgical-calendar'
 import { MOMENTOS as ORDEM_MOMENTOS } from '~/constants/liturgia'
 import { anoLiturgico } from '~/utils/liturgia'
+import {
+  MOMENTO_GLORIA,
+  MOMENTO_CREIO,
+  diaPermiteMomento,
+  type ContextoDia,
+} from '~/server/utils/regras-cantos-dia'
 
 export default defineEventHandler(async (event) => {
   const query = getQuery(event)
@@ -29,6 +35,8 @@ export default defineEventHandler(async (event) => {
           ordemDestaque: true,
           diaSemana: true,
           dataFixa: true,
+          grau: true,
+          cor: true,
           semanaId: true,
           semana: { select: { id: true, nome: true } },
           cantos: {
@@ -55,6 +63,19 @@ export default defineEventHandler(async (event) => {
 
   // Ano litúrgico (A/B/C) da data — usado para filtrar os vínculos canto×dia
   const anoData = anoLiturgico(data)
+
+  // Regra de Glória/Creio: tempo/semana vêm do motor (mais confiáveis que o
+  // registro do dia); grau vem do cadastro do dia. A data permite se qualquer
+  // um dos dias associados permitir.
+  const contextosDia: ContextoDia[] = diasRaw.map((d: any) => ({
+    diaSemana: d.diaSemana,
+    grau: d.grau,
+    tempo: q.tempo,
+    semanaNumero: q.semanaNumero,
+    dataFixaMM_DD: q.dataFixaMM_DD,
+  }))
+  const permiteGloria = diaPermiteMomento(MOMENTO_GLORIA, contextosDia)
+  const permiteCreio = diaPermiteMomento(MOMENTO_CREIO, contextosDia)
 
   const parseArray = (json: string | null | undefined) => {
     if (!json) return [] as string[]
@@ -108,6 +129,8 @@ export default defineEventHandler(async (event) => {
     ordemDestaque: dia.ordemDestaque,
     diaSemana: dia.diaSemana,
     dataFixa: dia.dataFixa,
+    grau: dia.grau,
+    cor: dia.cor,
     semanaId: dia.semanaId,
     semanaNome: dia.semana?.nome || (dia.semanaId ? cantosPorSemana[dia.semanaId]?.semanaNome : undefined),
     cantos: (dia.cantos || [])
@@ -136,6 +159,12 @@ export default defineEventHandler(async (event) => {
     const momentos: string[] = parseArray(canto.momentos)
     const listaMomentos = momentos.length ? momentos : ['_outros']
     for (const m of listaMomentos) {
+      // Glória/Creio: só entram se o dia permitir. Cantos vinculados ao dia
+      // (prioridade 0) são exceção e sempre passam.
+      if (prioridade > 0) {
+        if (m === MOMENTO_GLORIA && !permiteGloria) continue
+        if (m === MOMENTO_CREIO && !permiteCreio) continue
+      }
       const nome = m === '_outros' ? 'Outros' : m
       if (!grupos[nome]) grupos[nome] = { nome, cantos: [] }
       const existente = grupos[nome].cantos.find((c) => c.canto.id === canto.id)
@@ -185,6 +214,8 @@ export default defineEventHandler(async (event) => {
       imagemUrl: d.imagemUrl,
       ordemDestaque: d.ordemDestaque,
       diaSemana: d.diaSemana,
+      grau: d.grau,
+      cor: d.cor,
     })),
     grupos: gruposOrdenados,
   }

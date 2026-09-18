@@ -40,7 +40,8 @@ Esta documentação cobre as **páginas**, **componentes**, **composables** e o
 ### Classes utilitárias
 - `.btn` + `.btn-primary`, `.btn-secondary`, `.btn-danger`, `.btn-sm`
 - `.card`, `.form-group`, `.form-label`, `.form-input`, `.form-select`, `.form-textarea`, `.form-row`
-- `.tempo-badge`, `.tempo-<slug>` (badges coloridos por tempo), `.separador`
+- `.tempo-badge`, `.tempo-<slug>` (badges coloridos por tempo), `.cor-<cor>` (cor litúrgica
+  do dia — sobrepõe a do tempo quando cadastrada), `.separador`
 - `.cifra` (bloco monoespaçado), `.cifra-acordes` (acordes em negrito marrom)
 - `.topbar-*` (topbar pública)
 - `body` usa `background.webp` (repeat) + overlay branco semitransparente.
@@ -116,7 +117,7 @@ Toast global compartilhado (uma mensagem por vez na aplicação).
 - `utils/cifra-html.ts` — `normalizarCifraHtml()` (canônico "texto puro + `<strong>`") e
   `extrairCanonicoDoEditor()` (negrito na cifra); ver seção `useCifra.ts`.
 - `constants/links.ts` — `LINK_TIPOS`, `linkTipoIcon(tipo)` (nome `mdi:` por tipo de link).
-- `constants/liturgia.ts` — `TEMPOS`, `MOMENTOS`, `PRIORIDADES_LITURGICAS`, `IDENTIFICADORES_MOVEIS`.
+- `constants/liturgia.ts` — `TEMPOS`, `MOMENTOS`, `PRIORIDADES_LITURGICAS`, `GRAUS`, `CORES_LITURGICAS`, `IDENTIFICADORES_MOVEIS`.
 - `utils/liturgia.ts` — `anoLiturgico(data)` (ciclo A/B/C, começando no Advento) e
   `anoParImpar(data)` (paridade do **ano civil** da data), usados nos badges da tela do dia.
 
@@ -155,10 +156,13 @@ menu expansivo **Cantos** (Buscar cantos / Listas de cantos) e botão **Entrar**
 - `definePageMeta({ key: (route) => route.fullPath })`: **remonta** a página ao trocar de dia
   (necessário porque o calendário compacto navega entre dias na mesma rota).
 - Layout em **duas colunas**: conteúdo à esquerda e **coluna lateral** à direita.
-- Cabeçalho litúrgico: tempo (badge), título principal (maior `ordemDestaque`,
-  senão féria, senão primeiro), subtítulos (demais dias), imagem (ou **cruz padrão**
-  `ImagemCruz` quando não há imagem).
+- Cabeçalho litúrgico: tempo (badge, usando a **cor litúrgica** do dia quando cadastrada e
+  caindo para a cor do tempo), título principal (maior `ordemDestaque`, senão féria, senão
+  primeiro), subtítulos (demais dias), imagem (ou **cruz padrão** `ImagemCruz` quando não
+  há imagem).
 - Lista de cantos agrupados por **momento da missa**, com prioridade: dia → semana → genérico.
+  **Glória/Creio** seguem a regra litúrgica no servidor (`server/utils/regras-cantos-dia.ts`):
+  só entram se o dia permitir (exceto cantos vinculados ao dia).
 - Tags de origem (nome do dia / "da semana") e badge "Sugestão".
 - Checkbox de seleção → `/lista?cantos=id,id,...`.
 - Coluna lateral (nesta ordem): **Liturgia do dia** (título fixo) com badges de tempo,
@@ -255,9 +259,13 @@ Todas usam `definePageMeta({ layout: 'admin' })` (exceto `login.vue`: `layout: f
 ### `/admin/dias` — Dias litúrgicos (CRUD em modal)
 - `GET/POST/PUT/DELETE /api/admin/dias`.
 - Filtros: busca + tempo. Modal com nome, semana (ou avulso), dia da semana, tempo,
-  data fixa (**DD/MM com máscara**; gravada como `MM-DD`), prioridade,
-  **identificador (datas móveis)**, imagem com preview.
-- A listagem converte a coluna "Data fixa" de `MM-DD` para `DD/MM` na exibição.
+  data fixa (**DD/MM com máscara**; gravada como `MM-DD`), **grau** (Solenidade/Festa/
+  Memória/Memória facultativa), **cor litúrgica** (com fallback para a cor do tempo),
+  prioridade, **identificador (datas móveis)**, imagem com preview. Campos com ícone de
+  ajuda (`title`) explicando **prioridade** (desempate quando dois dias caem na mesma data)
+  e **identificador** (slug usado pelo motor para as datas móveis).
+- A listagem converte a coluna "Data fixa" de `MM-DD` para `DD/MM` na exibição e mostra o
+  **grau** de cada dia.
 - Exclusão via `ConfirmDialog`.
 
 ### `/admin/calendario` — Calendário anual
@@ -298,7 +306,7 @@ Todas usam `definePageMeta({ layout: 'admin' })` (exceto `login.vue`: `layout: f
 | `MediaEmbed.vue` | `/canto/[id]`, modal de mídia | Embed responsivo por plataforma (ver tabela abaixo). Prop: `url`. Google Drive normalizado via `utils/media.ts`. |
 | `PartituraEmbed.vue` | `/canto/[id]`, `/lista` | Exibe PDF em `<iframe>` (Drive normalizado para `/preview`), com seleção entre várias partituras (`v-model` do id do link) e ações Imprimir/Abrir em nova aba. Fallback para link externo quando não há embed. |
 | `CantoMidiaModal.vue` | `/lista` | Modal (`BaseModal` `xlarge` + `closable`) com áudios/vídeos do canto: lista à esquerda, `MediaEmbed` à direita, download de áudio. Prop: `canto`. Emite `close`. |
-| `CalendarioMensal.vue` | `/calendario`, `/dia/[data]` | Calendário mensal reutilizável (cores por tempo, destaque, tooltip com o nome do dia). Props: `size` (`full`\|`compact`), `dataInicial`, `showLegend`. Emite `selecionar` (data clicada) e `carregado` (`{ ano, mes, dados }`). |
+| `CalendarioMensal.vue` | `/calendario`, `/dia/[data]` | Calendário mensal reutilizável (cores por **cor litúrgica do dia** com fallback para o tempo, destaque, tooltip com o nome do dia). Props: `size` (`full`\|`compact`), `dataInicial`, `showLegend`. Emite `selecionar` (data clicada) e `carregado` (`{ ano, mes, dados }`). |
 | `CantoLinks.vue` | `/canto/[id]` | Lista de links **slim** agrupada por tipo, com URL em elipsis e ícone de acesso. Props: `links`, `downloading`. Emite `download`. |
 | `ImagemCruz.vue` | `/`, `/dia/[data]` | Cruz padrão (SVG) exibida quando não há imagem do dia. Prop: `size`. |
 | `SalvarLista.vue` | `/lista` (cabeçalho) | Ações da lista: pública, salvar/atualizar/cópia e "Acessar listas de cantos". Props: `nome`, `cantosQuery`. Emite `update:nome`. Feedback via `useAppToast`. |

@@ -1,16 +1,18 @@
 # Plano: Cores por prioridade + tooltip no calendário e auditoria de performance das APIs
 
-**Status:** 📝 parcial — **tooltip** e **auditoria de performance das APIs** ✅ concluídos;
-**cores por prioridade** e **cor litúrgica no cadastro do dia** pendentes.
+**Status:** 📝 parcial — **tooltip**, **auditoria de performance das APIs** e **cor litúrgica
+no cadastro do dia** ✅ concluídos; **cores por prioridade** pendente.
 **Área:** calendário (hoje `pages/index.vue`; futuramente tela dedicada), telas `/dia/[data]`,
 rotas `server/api/calendario/*` e `server/api/dia/cantos.get.ts`.
 
-> **Atualização:** `GET /api/calendario/mes` retorna `nome`/`ordemDestaque` em **consulta
-> única** (sem N+1) e o **tooltip** com o nome do dia foi implementado no `CalendarioMensal`
-> (a lista de dias também já é exibida em `/calendario`). A **auditoria de APIs** foi
-> concluída: `/api/dia/cantos` e `/api/destaques/proximos` foram enxugados e a rota sem uso
-> `/api/calendario` (index) foi **removida**. As **cores por prioridade** e a **cor
-> litúrgica no cadastro do dia** seguem pendentes.
+> **Atualização:** `GET /api/calendario/mes` retorna `nome`/`ordemDestaque`/`cor` em
+> **consulta única** (sem N+1) e o **tooltip** com o nome do dia foi implementado no
+> `CalendarioMensal` (a lista de dias também já é exibida em `/calendario`). A **auditoria de
+> APIs** foi concluída: `/api/dia/cantos` e `/api/destaques/proximos` foram enxugados e a
+> rota sem uso `/api/calendario` (index) foi **removida**. A **cor litúrgica no cadastro do
+> dia** (`DiasLiturgicos.cor`, migration `add_grau_cor_dias`) foi **concluída** — ver
+> [`concluidos/regra-gloria-creio-na-lista-do-dia.md`](concluidos/regra-gloria-creio-na-lista-do-dia.md).
+> As **cores por prioridade** seguem pendentes.
 
 ---
 

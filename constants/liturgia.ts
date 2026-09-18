@@ -95,3 +95,30 @@ export function prioridadeLabel(v?: number | null): string {
   if (v == null || v === 0) return ''
   return PRIORIDADE_LABELS[v] || String(v)
 }
+
+// Grau litúrgico do dia (mesmos valores da referência canônica)
+export type GrauValor = 'Solenidade' | 'Festa' | 'Memória' | 'Memória facultativa'
+
+export const GRAUS: { valor: GrauValor; label: string }[] = [
+  { valor: 'Solenidade', label: 'Solenidade' },
+  { valor: 'Festa', label: 'Festa' },
+  { valor: 'Memória', label: 'Memória' },
+  { valor: 'Memória facultativa', label: 'Memória facultativa' },
+]
+
+// Cores litúrgicas (cor do dia; fallback para a cor do tempo)
+export type CorLiturgicaValor = 'branco' | 'vermelho' | 'verde' | 'roxo' | 'rosa' | 'preto' | 'dourado'
+
+export const CORES_LITURGICAS: { valor: CorLiturgicaValor; label: string }[] = [
+  { valor: 'branco', label: 'Branco' },
+  { valor: 'vermelho', label: 'Vermelho' },
+  { valor: 'verde', label: 'Verde' },
+  { valor: 'roxo', label: 'Roxo' },
+  { valor: 'rosa', label: 'Rosa' },
+  { valor: 'preto', label: 'Preto' },
+  { valor: 'dourado', label: 'Dourado' },
+]
+
+export function corLabel(v?: string | null): string {
+  return CORES_LITURGICAS.find((c) => c.valor === v)?.label || ''
+}

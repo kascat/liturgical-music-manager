@@ -35,6 +35,22 @@
   --color-destaque-soft: #fddcaa;
   --color-destaque-num: #b8860b;
 
+  /* Cores litúrgicas do dia (override opcional do tempo) */
+  --cor-branco: #8a7a3f;
+  --cor-branco-soft: #f7f2e2;
+  --cor-vermelho: #8b1a1a;
+  --cor-vermelho-soft: #f5d0d0;
+  --cor-verde: #1a6b2d;
+  --cor-verde-soft: #c8e8d0;
+  --cor-roxo: #5b2d8e;
+  --cor-roxo-soft: #e8d5f5;
+  --cor-rosa: #b0417a;
+  --cor-rosa-soft: #f7d9e6;
+  --cor-preto: #222222;
+  --cor-preto-soft: #e2e2e2;
+  --cor-dourado: #8a6d1a;
+  --cor-dourado-soft: #f5e6b8;
+
   --color-danger: #c0392b;
   --color-danger-soft: #fdf0f0;
   --color-danger-dark: #b91c1c;
@@ -154,6 +170,15 @@ a:hover { text-decoration: underline; }
 .tempo-pascal { background: var(--color-pascal-soft); color: var(--color-pascal); }
 .tempo-tempo_comum { background: var(--color-tempo-comum-soft); color: var(--color-tempo-comum); }
 .tempo-destaque { background: var(--color-destaque-soft); color: var(--color-destaque); }
+
+/* Cor litúrgica do dia (sobrepõe a cor do tempo quando cadastrada) */
+.cor-branco { background: var(--cor-branco-soft); color: var(--cor-branco); }
+.cor-vermelho { background: var(--cor-vermelho-soft); color: var(--cor-vermelho); }
+.cor-verde { background: var(--cor-verde-soft); color: var(--cor-verde); }
+.cor-roxo { background: var(--cor-roxo-soft); color: var(--cor-roxo); }
+.cor-rosa { background: var(--cor-rosa-soft); color: var(--cor-rosa); }
+.cor-preto { background: var(--cor-preto-soft); color: var(--cor-preto); }
+.cor-dourado { background: var(--cor-dourado-soft); color: var(--cor-dourado); }
 
 .btn {
   display: inline-flex;

@@ -132,6 +132,21 @@ domingos, visando favorecer a participação plena do povo de Deus:
 3. **Memórias obrigatórias**: lembrança canônica obrigatória do santo nas orações do dia.
 4. **Memórias facultativas**: escolha discricionária do celebrante conforme a pastoral.
 
+### 4.0. Glória e Creio (quando são cantados/recitados)
+
+- **Glória** (GIRM §53): domingos **fora** do Advento e da Quaresma, **solenidades**,
+  **festas** e celebrações de caráter mais solene. Fica **omitido** nos domingos/férias do
+  Advento e da Quaresma (Semana Santa inclusive), mas é cantado nas solenidades/festas que
+  caem nesses tempos (ex.: Imaculada 08/12, Guadalupe 12/12, São José 19/03, Anunciação
+  25/03).
+- **Creio** (GIRM §67): **domingos** (qualquer tempo) e **solenidades**.
+- **Exceções** de dias com Glória sem grau de Festa/Solenidade: **Oitava da Páscoa** (todos
+  os 8 dias), **Quinta-feira Santa (Ceia do Senhor)**, **Sábado Santo (Vigília Pascal)** e
+  **Oitava do Natal** (29–31/12).
+
+> Implementado em `server/utils/regras-cantos-dia.ts` (consumido por `/api/dia/cantos`),
+> usando o campo `DiasLiturgicos.grau` + `tempo`/`semana` do motor.
+
 ---
 
 ## 4.1. Padrão de nomes dos dias (convenção de exibição)

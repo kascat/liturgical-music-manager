@@ -6,7 +6,7 @@ calculado, como cada data civil é mapeada para um dia litúrgico e como a tabel
 
 **Arquivos envolvidos:**
 - `server/utils/liturgical-calendar.ts` — **motor único** (cálculo + identificadores + gerador).
-- `constants/liturgia.ts` — slugs de tempos, momentos, prioridades, `IDENTIFICADORES_MOVEIS`.
+- `constants/liturgia.ts` — slugs de tempos, momentos, prioridades, graus, cores litúrgicas, `IDENTIFICADORES_MOVEIS`.
 - `prisma/seed.ts` — cria semanas, dias litúrgicos e atribui identificadores.
 - `docs/calendario-liturgico-brasil.md` — **diretório de regras de referência (CNBB)**:
   toda alteração de regra de calendário/liturgia deve estar em conformidade com ele.

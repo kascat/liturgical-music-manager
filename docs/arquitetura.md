@@ -87,11 +87,12 @@ Ver a seção "Estrutura do Projeto" no [`AGENTS.md`](../AGENTS.md). Pontos-chav
 - `utils/` → `json.ts` (parse tolerante), `date.ts` (UTC-3), `file.ts` (sanitizar nome/download),
   `liturgia.ts` (ano litúrgico A/B/C e par/ímpar).
 - `types/` → `lista.ts` (`CantoImpressao`, `LinkImpressao`, `OpcoesImpressao`).
-- `constants/` → `liturgia.ts` (slugs de tempo, momentos, prioridades, identificadores móveis),
-  `links.ts` (tipos + ícones de link).
+- `constants/` → `liturgia.ts` (slugs de tempo, momentos, prioridades, graus, cores litúrgicas,
+  identificadores móveis), `links.ts` (tipos + ícones de link).
 - `layouts/` → `default.vue` (pública) e `admin.vue` (exige login).
 - `server/api/` → rotas Nitro. `admin/` protegido (escrita; algumas leituras não — ver `docs/api/README.md`).
-- `server/utils/` → `prisma.ts`, `auth.ts`, `text.ts` (normalização de busca), motores litúrgicos.
+- `server/utils/` → `prisma.ts`, `auth.ts`, `text.ts` (normalização de busca), `regras-cantos-dia.ts`
+  (regra de Glória/Creio), motores litúrgicos.
 - `prisma/` → schema, seed, migrations.
 - `assets/css/main.css` → design system.
 

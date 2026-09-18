@@ -43,10 +43,11 @@ export async function upsertDiasFixos(prisma: PrismaClient): Promise<ResultadoUp
       alvo = fixos[0]
     }
 
-    const data = { nome, tempo: f.tempo, ordemDestaque: prioridade }
+    const grau = f.grau ?? null
+    const data = { nome, tempo: f.tempo, ordemDestaque: prioridade, grau }
 
     if (alvo) {
-      if (alvo.nome !== nome || alvo.tempo !== f.tempo || alvo.ordemDestaque !== prioridade) {
+      if (alvo.nome !== nome || alvo.tempo !== f.tempo || alvo.ordemDestaque !== prioridade || alvo.grau !== grau) {
         await prisma.diasLiturgicos.update({ where: { id: alvo.id }, data })
         atualizados++
       }
@@ -76,10 +77,11 @@ export async function upsertDiasMoveis(prisma: PrismaClient): Promise<ResultadoU
       alvo = candidatos.find((d) => chaveBusca(d.nome).includes(key) && !pareceEstrutural(d.nome)) || null
     }
 
-    const data = { nome, tempo: m.tempo, ordemDestaque: prioridade, identificador: m.identificador }
+    const grau = m.grau ?? null
+    const data = { nome, tempo: m.tempo, ordemDestaque: prioridade, identificador: m.identificador, grau }
 
     if (alvo) {
-      if (alvo.nome !== nome || alvo.tempo !== m.tempo || alvo.ordemDestaque !== prioridade || alvo.identificador !== m.identificador) {
+      if (alvo.nome !== nome || alvo.tempo !== m.tempo || alvo.ordemDestaque !== prioridade || alvo.identificador !== m.identificador || alvo.grau !== grau) {
         await prisma.diasLiturgicos.update({ where: { id: alvo.id }, data })
         atualizados++
       }
