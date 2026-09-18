@@ -72,6 +72,11 @@ Marca como "Genérico para os tempos" (todos os tempos) os cantos com momento **
 Quaresma) e a regra do dia (`server/utils/regras-cantos-dia.ts`) decida a exibição.
 **Idempotente** (mescla com o que já existe). **Manual.**
 
+> Os scripts são executados de dentro da imagem de produção, que copia `prisma/`, `scripts/`,
+> `utils/` e `constants/`. Se um script novo passar a importar outra pasta, adicione o
+> `COPY --from=base /app/<pasta> ./<pasta>` no estágio `production` do `Dockerfile` e
+> reconstrua a imagem.
+
 ### `marcar-partituras-drive.ts` (`npm run db:marcar-partituras`)
 Marca (`exibirPartitura = true`) todas as partituras do Google Drive, para aparecerem no
 modo Partitura. **Idempotente** e não-destrutivo. **Manual** — não roda no deploy. No
