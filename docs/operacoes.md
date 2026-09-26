@@ -59,8 +59,25 @@ CLI interativa (`npm run create-user` / `bash devops/create-user.sh`):
 nome, email e senha (mín. 8). Rejeita email duplicado. Hash bcrypt 12 rounds.
 
 ### `sync-dias-liturgicos.ts` (`npm run db:sync`)
-Sincroniza os dias litúrgicos com a referência canônica (nome/tempo/prioridade/**grau**,
-não-destrutivo). **Manual.**
+Sincroniza os dias litúrgicos com o **dataset canônico**
+(`docs/liturgia/dias-liturgicos.csv` → `prisma/referencia-dias-liturgicos.ts`): cria os
+faltantes e atualiza `nome/tipo/grau/cor/tempo/dataFixa/semana/dia/ordem/regra` por **slug**,
+sem deletar (preserva `CantoDia`). **Manual.**
+
+### `normalizar-dias-liturgicos.ts` (`npm run db:normalizar`)
+Reconciliação de **banco legado** (com `identificador` / sem `slug`): casa cada dia com o
+dataset (via `identificador` legado → `dataFixa` → `semana+diaSemana` → nome → aliases de
+móveis), preenche `slug`, roda o upsert canônico, remapeia `CantoDia` e gera o relatório
+`docs/liturgia/reconciliacao-cantos.md`. Dias legados sem vínculo são removidos; com vínculo
+não remapeável ficam com slug `legado-<id>` e vão para revisão manual. **Manual / one-off.**
+
+### `gerar-dados-dias-liturgicos.ts` (dev)
+Regenera `docs/liturgia/dias-liturgicos.csv` (a partir de `dias-fixos.csv` + `dias-moveis.csv`
++ regras estruturais) e `prisma/referencia-dias-liturgicos.ts`. **Dev** (precisa de `docs/`).
+
+### `validar-calendario.ts` (dev)
+Apaga e regenera o `Calendario` de 2024–2030 e confere cada dia canônico na data esperada.
+**Dev** (importa `server/`, que não vai para a imagem de produção).
 
 ### `inferir-grau-dias.ts` (`npm run db:inferir-grau`)
 Preenche `DiasLiturgicos.grau` a partir do sufixo do nome nos dias com `grau` nulo e lista os
@@ -92,7 +109,11 @@ npm run build            # compila (TS server + client) — usado para validar a
 npm run preview          # roda o build
 npm run db:migrate       # prisma migrate deploy
 npm run db:seed          # tsx prisma/seed.ts
-npm run db:sync          # sincroniza dias litúrgicos (manual)
+npm run db:sync          # sincroniza dias litúrgicos com o dataset canônico (manual)
+npm run db:normalizar    # reconciliação de banco legado (slug/CantoDia) + relatório (manual, one-off)
+# dev-only (precisam de docs/ e de server/):
+npx tsx scripts/gerar-dados-dias-liturgicos.ts                     # regenera CSV + referência TS
+npx tsx --tsconfig .nuxt/tsconfig.json scripts/validar-calendario.ts  # regenera/valida 2024–2030
 npm run db:inferir-grau  # infere o grau dos dias pelo nome (manual, idempotente)
 npm run db:generico-gloria-creio  # marca Glória/Creio como genéricos em todos os tempos (manual, idempotente)
 npm run db:marcar-partituras  # marca partituras do Drive para exibição (manual, idempotente)
@@ -118,6 +139,35 @@ npm run test:regras-cantos  # regra de Glória/Creio na lista do dia
 4. Atualizações: `bash devops/deploy.sh` (pull + rebuild + migrate). As **migrations**
    rodam automaticamente; `db:sync` e `db:marcar-partituras` são **manuais**.
 5. Proxy: Nginx/Caddy na frente para portas 80/443.
+
+## Migrar banco legado para o schema normalizado (one-off)
+
+Para aplicar a normalização de dias (`.db` legado com `identificador`, sem `slug`) **sem
+quebrar** o `migrate deploy` (a fase 2 exige `slug NOT NULL`), faça em **duas etapas**:
+
+1. **Backup** do `.db` (dev/prod) e da cópia a normalizar.
+2. Com o container parado, coloque o `.db` legado em `data/liturgy.db` e **afaste** a pasta
+   `prisma/migrations/20260925234500_dias_slug_unico_remove_identificador`.
+3. Aplique só a fase 1 e rode a reconciliação (evitando o comando de dev, que roda seed):
+   ```bash
+   docker compose -f docker-compose.dev.yml run --rm --no-deps app \
+     sh -c 'cd /app && ./node_modules/.bin/prisma migrate deploy && node_modules/.bin/tsx scripts/normalizar-dias-liturgicos.ts'
+   ```
+4. Revise `docs/liturgia/reconciliacao-cantos.md` (dias `legado-*`, cantos não remapeados).
+5. **Restaure** a pasta da fase 2 e aplique-a + `generate`:
+   ```bash
+   mv <pasta-afastada> prisma/migrations/ && \
+   docker compose -f docker-compose.dev.yml run --rm --no-deps app \
+     sh -c 'cd /app && ./node_modules/.bin/prisma migrate deploy && ./node_modules/.bin/prisma generate'
+   ```
+6. Regenere/valide o calendário: `docker compose ... run --rm --no-deps app sh -c 'cd /app && node_modules/.bin/tsx --tsconfig .nuxt/tsconfig.json scripts/validar-calendario.ts'`.
+7. O `.db` resultante já tem as migrations **registradas**; o deploy em prod (`migrate deploy`)
+   não terá pendentes e o seed é pulado.
+
+> ⚠️ **Não** suba o container com o comando normal de dev/prod sobre um `.db` legado: o
+> `migrate deploy` aplicaria as duas fases de uma vez (falha) e o fallback de seed do
+> `docker-compose.dev.yml` pode rodar `upsertDiasReferencia` e **criar os 629 canônicos ao
+> lado dos legados** (porque o legado tem `slug` nulo). Use os containers `run --rm` acima.
 
 ## Pitfalls conhecidos (Docker)
 

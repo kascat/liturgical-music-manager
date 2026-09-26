@@ -117,7 +117,7 @@ Toast global compartilhado (uma mensagem por vez na aplicação).
 - `utils/cifra-html.ts` — `normalizarCifraHtml()` (canônico "texto puro + `<strong>`") e
   `extrairCanonicoDoEditor()` (negrito na cifra); ver seção `useCifra.ts`.
 - `constants/links.ts` — `LINK_TIPOS`, `linkTipoIcon(tipo)` (nome `mdi:` por tipo de link).
-- `constants/liturgia.ts` — `TEMPOS`, `MOMENTOS`, `PRIORIDADES_LITURGICAS`, `GRAUS`, `CORES_LITURGICAS`, `IDENTIFICADORES_MOVEIS`.
+- `constants/liturgia.ts` — `TEMPOS`, `MOMENTOS`, `PRIORIDADES_LITURGICAS`, `GRAUS`, `CORES_LITURGICAS`, `SLUGS_MOVEIS`, `corEfetiva()`.
 - `utils/liturgia.ts` — `anoLiturgico(data)` (ciclo A/B/C, começando no Advento) e
   `anoParImpar(data)` (paridade do **ano civil** da data), usados nos badges da tela do dia.
 
@@ -261,9 +261,10 @@ Todas usam `definePageMeta({ layout: 'admin' })` (exceto `login.vue`: `layout: f
 - Filtros: busca + tempo. Modal com nome, semana (ou avulso), dia da semana, tempo,
   data fixa (**DD/MM com máscara**; gravada como `MM-DD`), **grau** (Solenidade/Festa/
   Memória/Memória facultativa), **cor litúrgica** (com fallback para a cor do tempo),
-  prioridade, **identificador (datas móveis)**, imagem com preview. Campos com ícone de
-  ajuda (`title`) explicando **prioridade** (desempate quando dois dias caem na mesma data)
-  e **identificador** (slug usado pelo motor para as datas móveis).
+  prioridade, imagem com preview. Campos com ícone de ajuda (`title`) explicando
+  **prioridade** (desempate quando dois dias caem na mesma data). O `slug` de resolução
+  das datas móveis vem do dataset canônico (`docs/liturgia/dias-liturgicos.csv`), não é
+  mais editado no formulário.
 - A listagem converte a coluna "Data fixa" de `MM-DD` para `DD/MM` na exibição e mostra o
   **grau** de cada dia.
 - Exclusão via `ConfirmDialog`.

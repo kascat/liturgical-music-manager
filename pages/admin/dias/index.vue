@@ -144,18 +144,6 @@
         </select>
       </div>
 
-      <!-- Identificador (datas móveis) -->
-      <div class="form-group">
-        <label class="form-label">
-          Identificador (datas móveis)
-          <span class="label-help" title="Slug usado pelo motor para calcular os dias de data variável no ano. Ex.: PASCOA localiza o Domingo de Páscoa; dele derivam Quarta-feira de Cinzas, Domingo de Ramos, Ascensão etc."><Icon name="mdi:help-circle-outline" /></span>
-        </label>
-        <select v-model="form.identificador" class="form-select">
-          <option value="">—</option>
-          <option v-for="opt in identificadoresMoveis" :key="opt" :value="opt">{{ opt }}</option>
-        </select>
-      </div>
-
       <!-- Imagem -->
       <div class="form-group">
         <label class="form-label">URL da imagem</label>
@@ -195,7 +183,7 @@
 <script setup lang="ts">
 import ConfirmDialog from '~/components/ConfirmDialog.vue'
 import Toast from '~/components/Toast.vue'
-import { TEMPOS as tempos, tempoLabel, PRIORIDADES_LITURGICAS as prioridadesLiturgicas, prioridadeLabel, IDENTIFICADORES_MOVEIS as identificadoresMoveis, GRAUS as graus, CORES_LITURGICAS as coresLiturgicas } from '~/constants/liturgia'
+import { TEMPOS as tempos, tempoLabel, PRIORIDADES_LITURGICAS as prioridadesLiturgicas, prioridadeLabel, GRAUS as graus, CORES_LITURGICAS as coresLiturgicas } from '~/constants/liturgia'
 definePageMeta({ layout: 'admin' })
 
 const loading = ref(true)
@@ -215,7 +203,7 @@ const diasSemana = [
   { valor: 6, label: 'Sábado' },
 ]
 
-const form = ref({ nome: '', semanaId: null as number | null, diaSemana: null as number | null, tempo: null as string | null, dataFixa: '', imagemUrl: '', ordemDestaque: 0 as number, identificador: '' as string | null, grau: null as string | null, cor: null as string | null })
+const form = ref({ nome: '', semanaId: null as number | null, diaSemana: null as number | null, tempo: null as string | null, dataFixa: '', imagemUrl: '', ordemDestaque: 0 as number, grau: null as string | null, cor: null as string | null })
 // Data fixa exibida como DD/MM (gravada no banco como MM-DD)
 const dataFixaTexto = ref('')
 const dias = ref<any[]>([])
@@ -263,10 +251,10 @@ function abrirForm(dia?: any) {
   erroForm.value = ''; previewErro.value = false
   if (dia) {
     editando.value = { id: dia.id }
-    form.value = { nome: dia.nome, semanaId: dia.semanaId || null, diaSemana: dia.diaSemana ?? null, tempo: dia.tempo || null, dataFixa: dia.dataFixa || '', imagemUrl: dia.imagemUrl || '', ordemDestaque: dia.ordemDestaque || 0, identificador: dia.identificador || '', grau: dia.grau || null, cor: dia.cor || null }
+    form.value = { nome: dia.nome, semanaId: dia.semanaId || null, diaSemana: dia.diaSemana ?? null, tempo: dia.tempo || null, dataFixa: dia.dataFixa || '', imagemUrl: dia.imagemUrl || '', ordemDestaque: dia.ordemDestaque || 0, grau: dia.grau || null, cor: dia.cor || null }
   } else {
     editando.value = null
-    form.value = { nome: '', semanaId: null, diaSemana: null, tempo: null, dataFixa: '', imagemUrl: '', ordemDestaque: 0, identificador: '', grau: null, cor: null }
+    form.value = { nome: '', semanaId: null, diaSemana: null, tempo: null, dataFixa: '', imagemUrl: '', ordemDestaque: 0, grau: null, cor: null }
   }
   dataFixaTexto.value = mmddParaExibicao(form.value.dataFixa || '')
   formAberto.value = true

@@ -31,13 +31,15 @@ model SemanasLiturgicas {
 
 model DiasLiturgicos {
   id             Int                @id @default(autoincrement())
+  slug           String             @unique
+  tipo           String?
   nome           String
   semanaId       Int?
   semana         SemanasLiturgicas? @relation(fields: [semanaId], references: [id])
   diaSemana      Int?
   tempo          String?
   dataFixa       String?
-  identificador  String?
+  regra          String?
   ordemDestaque  Int                @default(0)
   grau           String?
   cor            String?
@@ -45,8 +47,6 @@ model DiasLiturgicos {
 
   cantos         CantoDia[]
   calendario     Calendario[]
-
-  @@index([identificador])
 }
 
 model Canto {

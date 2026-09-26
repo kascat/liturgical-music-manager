@@ -46,28 +46,31 @@ export const MOMENTOS: string[] = [
   'Velas',
 ]
 
-// Identificadores de datas móveis (usados pelo gerador v2)
-export const IDENTIFICADORES_MOVEIS: string[] = [
-  'PASCOA',
-  'DOMINGO_RAMOS',
-  'QUARTA_CINZAS',
-  'ASCENSAO',
-  'PENTECOSTES',
-  'SANTISSIMA_TRINDADE',
-  'CORPUS_CHRISTI',
-  'SAGRADO_CORACAO',
-  'IMACULADO_CORACAO_MARIA',
-  'CRISTO_REI',
-  'EPIFANIA',
-  'BATISMO_DO_SENHOR',
-  'SAGRADA_FAMILIA',
-  'MAE_DE_DEUS',
-  'MAE_DA_IGREJA',
-  'JESUS_SUMO_SACERDOTE',
-  'DOMINGO_PALAVRA_DE_DEUS',
-  'SAO_PEDRO_E_SAO_PAULO',
-  'ASSUNCAO',
-  'TODOS_OS_SANTOS',
+// Slugs das celebrações de data móvel (códigos de resolução do motor).
+// Mantidos em sincronia com `docs/liturgia/dias-liturgicos.csv` (tipo = movel).
+export const SLUGS_MOVEIS: string[] = [
+  'sagrada-familia',
+  'epifania',
+  'batismo-do-senhor',
+  'quarta-feira-de-cinzas',
+  'domingo-de-ramos',
+  'pascoa',
+  'ascensao',
+  'pentecostes',
+  'santissima-trindade',
+  'corpus-christi',
+  'sagrado-coracao',
+  'imaculado-coracao',
+  'cristo-rei',
+  'mae-da-igreja',
+  'santa-maria-mae-de-deus',
+]
+
+// Solenidades de data fixa que o motor transfere para o domingo (regra CNBB).
+export const SLUGS_TRANSFERIDAS: string[] = [
+  'santos-pedro-e-sao-paulo',
+  'assuncao',
+  'todos-os-santos',
 ]
 
 // Prioridade litúrgica (ordemDestaque)
@@ -121,4 +124,21 @@ export const CORES_LITURGICAS: { valor: CorLiturgicaValor; label: string }[] = [
 
 export function corLabel(v?: string | null): string {
   return CORES_LITURGICAS.find((c) => c.valor === v)?.label || ''
+}
+
+/**
+ * Cor exibida do dia: a cor própria da celebração, **com override de estação**.
+ * Memórias (obrigatórias ou facultativas) em Advento/Quaresma aparecem na cor do
+ * tempo (violeta/roxo); festas e solenidades mantêm a cor própria. Quando a cor
+ * é nula (`null`), a UI usa o fallback `tempo-<tempo>`.
+ */
+export function corEfetiva(
+  cor: string | null | undefined,
+  tempo: string | null | undefined,
+  grau: string | null | undefined
+): string | null {
+  if (!cor) return null
+  const memoria = grau === 'Memória' || grau === 'Memória facultativa'
+  if ((tempo === 'advento' || tempo === 'quaresma') && memoria) return null
+  return cor
 }

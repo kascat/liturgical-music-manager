@@ -6,6 +6,45 @@ ao finalizar tarefas relevantes. Para o funcionamento em si, ver `docs/frontend.
 
 ## Entregue recentemente
 
+- **Dias litúrgicos normalizados (slug/cores/tempos) + regras móveis corrigidas**:
+  - **Dataset canônico** `docs/liturgia/dias-liturgicos.csv` (**629** dias = 233 fixos +
+    15 móveis + 381 estruturais), com `slug`/`tipo`/`grau`/`cor`/`tempo`/`regra`.
+    Gerado por `scripts/gerar-dados-dias-liturgicos.ts`, que também produz
+    `prisma/referencia-dias-liturgicos.ts` (fonte do seed/`db:sync`).
+  - `DiasLiturgicos` ganhou **`slug` único e estável** (+ `tipo`, `regra`) e **perdeu
+    `identificador`** (migrations `dias_slug_tipo_regra` e
+    `dias_slug_unico_remove_identificador`). O motor resolve datas móveis por **slug**
+    (`pascoa`, `domingo-de-ramos`, ...): `mapSlugsPorData` + `constants.liturgia.SLUGS_MOVEIS`.
+  - **Regra de transferência** corrigida para **domingo seguinte** (São Pedro e Paulo em
+    2ª-feira → domingo anterior; Todos os Santos em sábado → permanece 01/11). Removidos
+    `JESUS_SUMO_SACERDOTE` e `DOMINGO_PALAVRA_DE_DEUS` (não estão no dataset).
+  - `seed`/`db:sync` reescritos para **upsert por slug** (não-destrutivo, cria semanas e
+    dias faltantes). **Reconciliação** do banco legado (`scripts/normalizar-dias-liturgicos.ts`):
+    585 dias casados, 44 criados, 11 legados removidos, **136 `CantoDia` preservados** —
+    relatório em `docs/liturgia/reconciliacao-cantos.md`.
+  - **Cores**: cor própria preenchida; override de estação (`corEfetiva`) aplica violeta a
+    memórias em Advento/Quaresma; domingos estruturais têm prioridade 60/85 (a memória no
+    domingo é exibida, mas o domingo continua principal).
+  - Validação: `scripts/validar-calendario.ts` regenera 2024–2030 e confere cada dia
+    canônico (0 divergências); `test:liturgical` (218 verificações) e `test:regras-cantos`
+    passam; `npm run build` OK.
+  - **Banco de produção normalizado**: a cópia do `.db` de prod foi reconciliada
+    (`db:normalizar`), preservando **137 `CantoDia`**, e o arquivo final (schema +
+    migrations registradas) foi deixado como `data/liturgy.db` para subir ao servidor.
+    O `migrate deploy` no deploy não terá pendentes e o seed é pulado.
+  - Plano em `docs/plans/concluidos/dias-liturgicos-slugs-e-normalizacao.md`.
+
+- **Calendário litúrgico consolidado e validado** em `docs/liturgia/`:
+  - **234 datas fixas** (`dias-fixos.csv`), **21 móveis** (`dias-moveis.csv`) e a estrutura
+    de tempos/férias descrita em `calendario-liturgico-geral.md`.
+  - Fontes: `.ics` GCatholic 2025–2027 + páginas HTML 2028–2029 (cores extraídas das classes
+    CSS) + conferência no site CNBB `pocketterco.com.br`
+    (`docs/liturgia/verificacao-cnbb-pocketterco.md`).
+  - Regra de transferência corrigida para **"domingo seguinte"** (com exceções); Finados =
+    **Solenidade**; memórias **exibidas** mesmo no domingo (decisão do site CNBB).
+  - Plano de aplicação no sistema em
+    `docs/plans/concluidos/dias-liturgicos-slugs-e-normalizacao.md`.
+
 - **Regra automática de Glória/Creio na lista do dia** (`server/utils/regras-cantos-dia.ts`):
   para cantos de semana e genéricos, o **Glória** só entra em domingos fora do
   Advento/Quaresma, festas e solenidades; o **Creio** só em domingos e solenidades
@@ -95,7 +134,9 @@ ao finalizar tarefas relevantes. Para o funcionamento em si, ver `docs/frontend.
 
 Ver `docs/plans/roadmap.md` e os planos ativos em `docs/plans/`. Destaques:
 
-- Revisar/validar todos os dias litúrgicos (fontes oficiais) **antes** de testar o calendário.
+- Conteúdo litúrgico por dia (leituras, salmos, antífonas, orações) — tabela aditiva
+  `DiaConteudo` (ciclo A/B/C, ferial I/II). **Próxima etapa**: ver
+  `docs/plans/conteudo-liturgico-por-dia.md` (design na §15 do plano de normalização).
 - Transpose por canto na URL; tamanho da fonte; **cores por prioridade** no calendário
   (a cor litúrgica do dia já está feita).
 - `/canto/[id]`: **fonte proporcional da cifra no desktop** (item 6 de

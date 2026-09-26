@@ -32,19 +32,21 @@ Relações: `dias → DiasLiturgicos[]`, `cantos → CantoSemana[]`.
 | Campo | Tipo | Obs |
 |---|---|---|
 | id | Int PK | |
-| nome | String | ex.: "Domingo de Ramos" |
+| slug | String `@unique` | chave estável do dia **e** código de resolução das datas móveis (ex.: `pascoa`, `tc-s25-qua`, `sao-jose`). Nunca renomeie sem migrar vínculos |
+| tipo | String? | `fixo` \| `movel` \| `estrutural` (como o dia é localizado) |
+| nome | String | ex.: "Domingo de Ramos e da Paixão do Senhor" (sem sufixo de grau) |
 | semanaId | Int? | FK → SemanasLiturgicas. `null` = dia avulso |
 | diaSemana | Int? | 0=Dom … 6=Sáb |
-| tempo | String? | usado quando `semanaId` é null |
+| tempo | String? | usado quando `semanaId` é null; nos santos fica `null` (tempo derivado pelo motor) |
 | dataFixa | String? | formato `MM-DD` |
-| identificador | String? | slug de data móvel (ex.: `PASCOA`, `EPIFANIA`) |
+| regra | String? | documentação da regra (data-fixa, pascoa-46, ...); não consumida em runtime |
 | ordemDestaque | Int | prioridade litúrgica (0 = nenhuma; ver constantes) |
 | grau | String? | grau do dia (`Solenidade`, `Festa`, `Memória`, `Memória facultativa`); `null` = sem grau (férias, oitavas, Semana Santa, Cinzas). Alimenta a regra de Glória/Creio |
-| cor | String? | cor litúrgica do dia (`branco`, `vermelho`, `verde`, `roxo`, `rosa`, `preto`, `dourado`); `null` = usar a cor do tempo |
+| cor | String? | cor própria da celebração (`branco`, `vermelho`, ...); `null` = usar a cor do tempo. O override de estação é aplicado na exibição (`corEfetiva`) |
 | imagemUrl | String? | imagem do dia (home/dia) |
 
 Relações: `cantos → CantoDia[]`, `calendario → Calendario[]`.
-Índice: `@@index([identificador])`.
+Índice: `slug` único.
 
 ### Canto
 | Campo | Tipo | Obs |
@@ -125,51 +127,45 @@ Relações: `links`, `dias → CantoDia[]`, `semanas → CantoSemana[]`.
 | `0003_add_sugestao` | `Canto.sugestao` |
 | `0004_add_ritmo` | `Canto.ritmo` |
 | `0005_add_listas` | Tabela `ListaCantos` |
-| `20260616221123_auto` | `DiasLiturgicos.identificador` (TEXT) + índice |
+| `20260616221123_auto` | `DiasLiturgicos.identificador` (TEXT) + índice — **removido** na normalização |
 | `20260915220339_add_exibir_partitura` | `Link.exibirPartitura` |
 | `20260917100410_anos_por_dia_remove_canto_anos` | `CantoDia.anos`; remove `Canto.anos` |
 | `20260918003747_add_grau_cor_dias` | `DiasLiturgicos.grau` e `DiasLiturgicos.cor` (TEXT) |
+| `20260925233000_dias_slug_tipo_regra` | `DiasLiturgicos.slug`/`tipo`/`regra` (slug único, backfill) |
+| `20260925234500_dias_slug_unico_remove_identificador` | `slug` NOT NULL/único; remove `identificador` |
 
 > A migration `20260616221123_auto` acompanha o trabalho v2 do gerador. Quando a v2
 > for concluída, ela é aplicada via `prisma migrate deploy`.
 
-## Scripts de dias
+## Dataset canônico e scripts de dias
 
-- `npm run db:sync` — sincroniza com a referência canônica (nome/tempo/prioridade/**grau**).
-- `npm run db:inferir-grau` — preenche `DiasLiturgicos.grau` a partir do **sufixo do nome**
-  (`", Festa"`, `", Solenidade"`, ...) nos dias com `grau` nulo; lista os não identificados
-  para edição manual em `/admin/dias`.
-- `npm run db:generico-gloria-creio` — marca `Canto.genericoTempos` com **todos os tempos**
-  para os cantos com momento **Glória** ou **Creio** (a regra do dia filtra a exibição).
+O **dataset canônico** é `docs/liturgia/dias-liturgicos.csv` (fixos + móveis +
+estruturais, com `slug`/`tipo`/`regra`). `prisma/referencia-dias-liturgicos.ts` é
+**gerado** dele (`scripts/gerar-dados-dias-liturgicos.ts`) e consumido pelo
+`seed`/`db:sync`.
+
+- `npm run db:sync` — upsert **por slug** (não-destrutivo): atualiza
+  nome/tipo/grau/cor/tempo/dataFixa/semana/diaSemana/ordemDestaque/regra e cria faltantes.
+- `npm run db:seed` — idempotente; cria semanas e aplica o dataset (banco vazio ou existente).
+- `npm run db:inferir-grau` — preenche `DiasLiturgicos.grau` a partir do sufixo do nome
+  (legado; o dataset já traz o grau explícito).
+- `npm run db:generico-gloria-creio` — marca `Canto.genericoTempos` com todos os tempos
+  para cantos de Glória/Creio (a regra do dia filtra a exibição).
+- `scripts/normalizar-dias-liturgicos.ts` — reconciliação de bancos legados: casa por
+  `dataFixa`/`identificador`/`semana+diaSemana`/nome, preenche `slug`, remapeia `CantoDia`
+  e gera `docs/liturgia/reconciliacao-cantos.md`.
+- `scripts/validar-calendario.ts` — regenera 2024–2030 e confere cada dia canônico na data
+  esperada.
 
 ## Seed (`prisma/seed.ts`)
 
-**Idempotente.** Na primeira execução cria semanas + dias; em execuções seguintes
-roda apenas `atualizarIdentificadores()`. Cria:
+**Idempotente.** Chama `upsertDiasReferencia`, que a partir do dataset:
+cria/atualiza as **54 semanas litúrgicas** necessárias e todos os dias
+(fixos, móveis e estruturais). Não deleta registros (preserva `CantoDia`).
 
-1. **54 semanas litúrgicas** (`upsert`): Advento 1–4, Natal 1–2, Quaresma 1–6,
-   Páscoa 1–8, Tempo Comum 1–34.
-2. **Dias litúrgicos** por tempo:
-   - Advento: 7 dias × 4 semanas.
-   - Natal: solenidades fixas (`Natal do Senhor` 12-25, `Maria, Mãe de Deus` 01-01)
-     + móveis (`Sagrada Família`, `Epifania`, `Batismo do Senhor`, sem `dataFixa`)
-     + 2ª a sábado das 2 semanas (sem domingos).
-   - Quaresma: Cinzas + Quinta/Sexta/Sábado pós-Cinzas (avulsos, `tempo: 'quaresma'`),
-     dias das semanas 1–5, e Semana Santa (6ª semana, 7 dias especiais).
-   - Páscoa: Domingo de Páscoa (avulso), dias das 8 semanas (sem domingos nas
-     semanas 7–8 — Ascensão/Pentecostes são avulsos) + `Ascensão do Senhor`,
-     `Pentecostes`, `Mãe da Igreja` e `Sumo e Eterno Sacerdote` (novos, pós-Pentecostes).
-   - Tempo Comum: 7 dias × 34 semanas.
-   - **~70 solenidades/festas fixas** com `dataFixa` MM-DD e solenidades móveis
-     (Sagrado Coração, Imaculado Coração, Santíssima Trindade, Corpus Christi, Cristo Rei).
-
-3. **`atualizarIdentificadores()`** (sempre, idempotente): atribui `identificador`
-   aos dias móveis, **remove `dataFixa`** das celebrações transferidas no Brasil
-   (Epifania, Santos Pedro e Paulo, Assunção, Todos os Santos) e cria os 2 novos
-   dias pós-Pentecostes (`MAE_DA_IGREJA`, `JESUS_SUMO_SACERDOTE`).
-
-> Para aplicar num banco existente: `prisma migrate deploy` → `npm run db:seed`
-> → reset dos anos em `/admin/calendario` (repopula a tabela `Calendario`).
+> Para aplicar num banco existente: `prisma migrate deploy` → `npm run db:sync`
+> → reset dos anos em `/admin/calendario` (repopula `Calendario`). Para bancos
+> legados (com `identificador`), rodar a reconciliação descrita acima.
 
 ## Convenções de Consulta
 

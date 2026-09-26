@@ -88,7 +88,7 @@ Ver a seção "Estrutura do Projeto" no [`AGENTS.md`](../AGENTS.md). Pontos-chav
   `liturgia.ts` (ano litúrgico A/B/C e par/ímpar).
 - `types/` → `lista.ts` (`CantoImpressao`, `LinkImpressao`, `OpcoesImpressao`).
 - `constants/` → `liturgia.ts` (slugs de tempo, momentos, prioridades, graus, cores litúrgicas,
-  identificadores móveis), `links.ts` (tipos + ícones de link).
+  slugs móveis), `links.ts` (tipos + ícones de link).
 - `layouts/` → `default.vue` (pública) e `admin.vue` (exige login).
 - `server/api/` → rotas Nitro. `admin/` protegido (escrita; algumas leituras não — ver `docs/api/README.md`).
 - `server/utils/` → `prisma.ts`, `auth.ts`, `text.ts` (normalização de busca), `regras-cantos-dia.ts`
