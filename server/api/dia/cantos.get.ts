@@ -1,6 +1,6 @@
 import { prisma } from '~/server/utils/prisma'
 import { obterQueryDiaLiturgico, gerarCalendarioAno } from '~/server/utils/liturgical-calendar'
-import { MOMENTOS as ORDEM_MOMENTOS } from '~/constants/liturgia'
+import { MOMENTOS as ORDEM_MOMENTOS, corEfetiva } from '~/constants/liturgia'
 import { anoLiturgico } from '~/utils/liturgia'
 import {
   MOMENTO_GLORIA,
@@ -130,7 +130,7 @@ export default defineEventHandler(async (event) => {
     diaSemana: dia.diaSemana,
     dataFixa: dia.dataFixa,
     grau: dia.grau,
-    cor: dia.cor,
+    cor: corEfetiva(dia.cor, q.tempo, dia.grau),
     semanaId: dia.semanaId,
     semanaNome: dia.semana?.nome || (dia.semanaId ? cantosPorSemana[dia.semanaId]?.semanaNome : undefined),
     cantos: (dia.cantos || [])

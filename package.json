@@ -11,6 +11,7 @@
     "db:migrate": "prisma migrate deploy",
     "db:seed": "tsx prisma/seed.ts",
     "db:sync": "tsx scripts/sync-dias-liturgicos.ts",
+    "db:normalizar": "tsx scripts/normalizar-dias-liturgicos.ts",
     "db:inferir-grau": "tsx scripts/inferir-grau-dias.ts",
     "db:generico-gloria-creio": "tsx scripts/marcar-generico-gloria-creio.ts",
     "db:marcar-partituras": "tsx scripts/marcar-partituras-drive.ts",

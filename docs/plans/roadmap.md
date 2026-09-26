@@ -9,9 +9,10 @@ marque-o como ✅ e mova o arquivo para `docs/plans/concluidos/`.
 - [x] **Concluída a v2 do gerador** (motor único em `liturgical-calendar.ts`):
       identificadores no seed, gerador centralizado, sem artefatos de debug.
       Ver `docs/calendario-liturgico.md`.
-- [x] **Transferências CNBB = domingo mais próximo** (São Pedro e Paulo, Assunção,
-      Todos os Santos): anterior se a data cair de 2ª a 4ª-feira, seguinte se cair
-      de 5ª a sábado. Ex.: 29/06/2026 → 28/06/2026.
+- [x] **Transferências CNBB = domingo seguinte** (São Pedro e Paulo, Assunção,
+      Todos os Santos). Exceções: São Pedro e Paulo em 2ª-feira → domingo **anterior**;
+      Todos os Santos em sábado → permanece em 01/11. Implementado em
+      `mapSlugsPorData`/`calcularDestinoSolenidade`. Ex.: 29/06/2026 → 28/06/2026.
 - [x] **Semanas do Tempo Comum (domingo inicia a semana)**: a semana vai de domingo
       a sábado. Ex.: 20/07/2026 é a 16ª semana (não 17ª). Fórmula em
       `docs/plans/concluidos/semanas-tempo-comum.md`; implementado em `calcularSemanaTempoComum`
@@ -31,6 +32,9 @@ marque-o como ✅ e mova o arquivo para `docs/plans/concluidos/`.
       for editado/removido/transferido, e a tela do dia mostra cantos de todos os
       dias associados (prioridade por `ordemDestaque` decide o título).
       Documentado em `docs/calendario-liturgico.md`.
+- [x] **Dias litúrgicos normalizados** (slug único, dataset canônico, motor por slug,
+      reconciliação do banco legado com cantos preservados). Ver
+      [`concluidos/dias-liturgicos-slugs-e-normalizacao.md`](concluidos/dias-liturgicos-slugs-e-normalizacao.md).
 - [ ] Testar anos além de 2024–2030 e ajustar regras se necessário.
 - [x] Suporte ao **ano litúrgico A/B/C**: **badges A/B/C e Par/Ímpar** na tela do dia e
       **ano por dia** (`CantoDia.anos`; checkboxes A/B/C por dia no cadastro) — a tela do
@@ -45,11 +49,10 @@ marque-o como ✅ e mova o arquivo para `docs/plans/concluidos/`.
       cor do tempo quando não definida (migration `add_grau_cor_dias`; select no
       `/admin/dias`; usada no `CalendarioMensal` e na tela do dia). Ver
       [`calendario-cores-e-performance.md`](calendario-cores-e-performance.md).
-- [ ] **Revisar/validar todos os dias litúrgicos** (fontes oficiais): ajustar
-      `prisma/referencia-dias-liturgicos.ts`; comparar com o BD, **cadastrar faltantes** e
-      **corrigir nome/prioridade** (ex.: dias marcados como "memória facultativa" que na
-      verdade são memória obrigatória). Ao final, atualizar a doc e o arquivo para a versão
-      final. (Fazer **antes** de testar o calendário em outros anos.)
+- [x] **Revisar/validar todos os dias litúrgicos** (fontes oficiais): feito em
+      `docs/liturgia/` (234 fixas + 21 móveis) e aplicado via slug/dataset canônico.
+      Ver
+      [`concluidos/dias-liturgicos-slugs-e-normalizacao.md`](concluidos/dias-liturgicos-slugs-e-normalizacao.md).
 
 ## Cantos e cifras
 
@@ -136,8 +139,10 @@ marque-o como ✅ e mova o arquivo para `docs/plans/concluidos/`.
 - [x] **Calendário reutilizável** (mesmo componente na home e na coluna lateral, com
       `size`/`mode`). Ver [`dia-coluna-lateral-calendario-liturgia.md`](dia-coluna-lateral-calendario-liturgia.md).
 - [ ] **Liturgia do dia** na coluna lateral (leituras, salmo, aclamação, evangelho,
-      antífonas) — exige salvar essas infos no cadastro do dia litúrgico. Ver
-      [`dia-coluna-lateral-calendario-liturgia.md`](dia-coluna-lateral-calendario-liturgia.md).
+      antífonas, orações) — **próxima etapa**: conteúdo por dia via tabela aditiva
+      `DiaConteudo` (ciclo A/B/C, ferial I/II). Design na §15 de
+      [`concluidos/dias-liturgicos-slugs-e-normalizacao.md`](concluidos/dias-liturgicos-slugs-e-normalizacao.md)
+      e plano de execução em [`conteudo-liturgico-por-dia.md`](conteudo-liturgico-por-dia.md).
 
 ## Site público e Acervo
 

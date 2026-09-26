@@ -11,7 +11,7 @@ import {
   obterQueryDiaLiturgico,
   calcularDatasLiturgicas,
   calcularPascoa,
-  mapIdentificadoresPorData,
+  mapSlugsPorData,
   calcularDestinoSolenidade,
 } from '~/server/utils/liturgical-calendar'
 
@@ -32,7 +32,7 @@ function dowBR(data: string): number {
   return new Date(data + 'T12:00:00Z').getUTCDay()
 }
 function identEm(ano: number, data: string): string | undefined {
-  return mapIdentificadoresPorData(ano).get(data)
+  return mapSlugsPorData(ano).get(data)
 }
 
 let passou = 0
@@ -57,65 +57,68 @@ for (const ano of ANOS) {
   ok(dowBR(fmt(d.cristoRei)) === 0, `Cristo Rei ${ano} é domingo`)
 
   const checks: Array<[string, string]> = [
-    ['DOMINGO_RAMOS', fmt(addDias(d.pascoa, -7))],
-    ['QUARTA_CINZAS', fmt(d.quartaCinzas)],
-    ['PASCOA', fmt(d.pascoa)],
-    ['ASCENSAO', fmt(d.ascensao)],
-    ['PENTECOSTES', fmt(d.pentecostes)],
-    ['SANTISSIMA_TRINDADE', fmt(addDias(d.pentecostes, 7))],
-    ['CORPUS_CHRISTI', fmt(addDias(d.pentecostes, 11))],
-    ['SAGRADO_CORACAO', fmt(addDias(d.pentecostes, 19))],
-    ['IMACULADO_CORACAO_MARIA', fmt(addDias(d.pentecostes, 20))],
-    ['MAE_DA_IGREJA', fmt(addDias(d.pentecostes, 1))],
-    ['JESUS_SUMO_SACERDOTE', fmt(addDias(d.pentecostes, 4))],
-    ['MAE_DE_DEUS', `${ano}-01-01`],
-    ['EPIFANIA', fmt(d.epifania)],
-    ['BATISMO_DO_SENHOR', fmt(d.batismoSenhor)],
-    ['CRISTO_REI', fmt(d.cristoRei)],
+    ['domingo-de-ramos', fmt(addDias(d.pascoa, -7))],
+    ['quarta-feira-de-cinzas', fmt(d.quartaCinzas)],
+    ['pascoa', fmt(d.pascoa)],
+    ['ascensao', fmt(d.ascensao)],
+    ['pentecostes', fmt(d.pentecostes)],
+    ['santissima-trindade', fmt(addDias(d.pentecostes, 7))],
+    ['corpus-christi', fmt(addDias(d.pentecostes, 11))],
+    ['sagrado-coracao', fmt(addDias(d.pentecostes, 19))],
+    ['imaculado-coracao', fmt(addDias(d.pentecostes, 20))],
+    ['mae-da-igreja', fmt(addDias(d.pentecostes, 1))],
+    ['santa-maria-mae-de-deus', `${ano}-01-01`],
+    ['epifania', fmt(d.epifania)],
+    ['batismo-do-senhor', fmt(d.batismoSenhor)],
+    ['cristo-rei', fmt(d.cristoRei)],
   ]
   for (const [ident, data] of checks) {
-    ok(identEm(ano, data) === ident, `ident ${ident} ${ano} (${data})`)
+    ok(identEm(ano, data) === ident, `slug ${ident} ${ano} (${data})`)
   }
 
   // Sagrada Família: domingo da oitava do Natal (26-31/12) ou 30/12
-  const sfData = Array.from(mapIdentificadoresPorData(ano).entries())
-    .find(([, v]) => v === 'SAGRADA_FAMILIA')?.[0]
+  const sfData = Array.from(mapSlugsPorData(ano).entries())
+    .find(([, v]) => v === 'sagrada-familia')?.[0]
   ok(!!sfData, `Sagrada Família ${ano} presente`)
   const sf = new Date(sfData! + 'T12:00:00Z')
   ok(sf.getUTCDay() === 0, `Sagrada Família ${ano} é domingo`)
   ok(sf.getUTCMonth() === 11 && sf.getUTCDate() >= 26 && sf.getUTCDate() <= 31, `Sagrada Família ${ano} na oitava do Natal (${sfData})`)
 }
 
-// ── Transferências CNBB — DOMINGO MAIS PRÓXIMO ───────────────────────────────
+// ── Transferências CNBB — "domingo seguinte" (com exceções) ──────────────────
 const TRANSFERENCIAS: Array<[number, string, string]> = [
-  // São Pedro e São Paulo (29/06)
-  [2024, 'SAO_PEDRO_E_SAO_PAULO', '2024-06-30'], // sáb → dom seguinte
-  [2025, 'SAO_PEDRO_E_SAO_PAULO', '2025-06-29'], // domingo → permanece
-  [2026, 'SAO_PEDRO_E_SAO_PAULO', '2026-06-28'], // seg → dom ANTERIOR
-  [2027, 'SAO_PEDRO_E_SAO_PAULO', '2027-06-27'], // ter → dom anterior
-  [2028, 'SAO_PEDRO_E_SAO_PAULO', '2028-07-02'], // qui → dom seguinte
-  [2029, 'SAO_PEDRO_E_SAO_PAULO', '2029-07-01'], // sex → dom seguinte
-  [2030, 'SAO_PEDRO_E_SAO_PAULO', '2030-06-30'], // sáb → dom seguinte
-  // Assunção (15/08)
-  [2024, 'ASSUNCAO', '2024-08-18'], // qui → dom seguinte
-  [2026, 'ASSUNCAO', '2026-08-16'], // sáb → dom seguinte
-  [2027, 'ASSUNCAO', '2027-08-15'], // domingo → permanece
-  // Todos os Santos (01/11)
-  [2025, 'TODOS_OS_SANTOS', '2025-11-02'], // sáb → dom seguinte
-  [2026, 'TODOS_OS_SANTOS', '2026-11-01'], // domingo → permanece
+  // São Pedro e São Paulo (29/06): 2ª-feira → domingo ANTERIOR; senão domingo seguinte
+  [2024, 'santos-pedro-e-sao-paulo', '2024-06-30'], // sáb → dom seguinte
+  [2025, 'santos-pedro-e-sao-paulo', '2025-06-29'], // domingo → permanece
+  [2026, 'santos-pedro-e-sao-paulo', '2026-06-28'], // seg → dom ANTERIOR
+  [2027, 'santos-pedro-e-sao-paulo', '2027-07-04'], // ter → dom seguinte
+  [2028, 'santos-pedro-e-sao-paulo', '2028-07-02'], // qui → dom seguinte
+  [2029, 'santos-pedro-e-sao-paulo', '2029-07-01'], // sex → dom seguinte
+  [2030, 'santos-pedro-e-sao-paulo', '2030-06-30'], // sáb → dom seguinte
+  // Assunção (15/08): domingo seguinte
+  [2024, 'assuncao', '2024-08-18'], // qui → dom seguinte
+  [2026, 'assuncao', '2026-08-16'], // sáb → dom seguinte
+  [2027, 'assuncao', '2027-08-15'], // domingo → permanece
+  // Todos os Santos (01/11): domingo seguinte; em sábado permanece em 01/11
+  [2025, 'todos-os-santos', '2025-11-01'], // sáb → permanece (domingo seguinte seria Finados)
+  [2026, 'todos-os-santos', '2026-11-01'], // domingo → permanece
+  [2029, 'todos-os-santos', '2029-11-04'], // qui → dom seguinte
 ]
 for (const [ano, ident, data] of TRANSFERENCIAS) {
   ok(identEm(ano, data) === ident, `${ident} ${ano} → ${data}`)
-  ok(dowBR(data) === 0, `${ident} ${ano} cai em domingo`)
+  // Todas as transferências caem em domingo, exceto Todos os Santos em sábado (permanece).
+  if (data !== '2025-11-01') ok(dowBR(data) === 0, `${ident} ${ano} cai em domingo`)
 }
 // O antigo comportamento ("sempre o domingo seguinte") NÃO deve ocorrer:
-ok(identEm(2026, '2026-07-05') !== 'SAO_PEDRO_E_SAO_PAULO', 'SPP 2026 NÃO está em 05/07 (domingo seguinte)')
+ok(identEm(2026, '2026-07-05') !== 'santos-pedro-e-sao-paulo', 'SPP 2026 NÃO está em 05/07 (domingo seguinte)')
+// Todos os Santos 2025 (sábado) não é transferido para o domingo de Finados:
+ok(identEm(2025, '2025-11-02') !== 'todos-os-santos', 'Todos os Santos 2025 permanece em 01/11 (não em 02/11)')
 
 // ── Cristo Rei sempre na 34ª semana do Tempo Comum ───────────────────────────
 for (const ano of ANOS) {
   const data = fmt(calcularDatasLiturgicas(ano).cristoRei)
   const q = obterQueryDiaLiturgico(data)
-  ok(q.semanaNumero === 34 && q.identificador === 'CRISTO_REI', `Cristo Rei ${ano} = semana 34 (${data})`)
+  ok(q.semanaNumero === 34 && q.slug === 'cristo-rei', `Cristo Rei ${ano} = semana 34 (${data})`)
 }
 
 // ── Semanas do Tempo Comum (regra regressiva + domingo inicia a semana) ───────
@@ -149,11 +152,10 @@ for (const [data, semana] of TC_REGRESSAO) {
 }
 
 // ── consistência via obterQueryDiaLiturgico (rota usa o mesmo resultado) ─────
-ok(obterQueryDiaLiturgico('2026-04-05').identificador === 'PASCOA', '2026-04-05 = PASCOA')
-ok(obterQueryDiaLiturgico('2026-05-25').identificador === 'MAE_DA_IGREJA', '2026-05-25 = MAE_DA_IGREJA')
-ok(obterQueryDiaLiturgico('2026-05-28').identificador === 'JESUS_SUMO_SACERDOTE', '2026-05-28 = JESUS_SUMO_SACERDOTE')
-ok(obterQueryDiaLiturgico('2026-06-28').identificador === 'SAO_PEDRO_E_SAO_PAULO', '2026-06-28 = SPP (domingo mais próximo)')
-ok(obterQueryDiaLiturgico('2026-01-06').identificador !== 'EPIFANIA', '2026-01-06 não é Epifania (móvel no Brasil)')
+ok(obterQueryDiaLiturgico('2026-04-05').slug === 'pascoa', '2026-04-05 = pascoa')
+ok(obterQueryDiaLiturgico('2026-05-25').slug === 'mae-da-igreja', '2026-05-25 = mae-da-igreja')
+ok(obterQueryDiaLiturgico('2026-06-28').slug === 'santos-pedro-e-sao-paulo', '2026-06-28 = SPP (transferida)')
+ok(obterQueryDiaLiturgico('2026-01-06').slug !== 'epifania', '2026-01-06 não é Epifania (móvel no Brasil)')
 
 // ── Tempo do Natal: Oitava + antes/depois da Epifania ────────────────────────
 // Oitava (26–31/12): resolvida por dataFixa, sem semana.
@@ -163,28 +165,28 @@ for (const [data, mmdd] of [['2025-12-26', '12-26'], ['2025-12-29', '12-29'], ['
 }
 // 2026: Epifania 04/01, Batismo 11/01.
 const N2026: Array<[string, number | undefined, number, string | undefined]> = [
-  ['2026-01-01', undefined, 4, 'MAE_DE_DEUS'],
+  ['2026-01-01', undefined, 4, 'santa-maria-mae-de-deus'],
   ['2026-01-02', 1, 5, undefined], // antes da Epifania
   ['2026-01-03', 1, 6, undefined], // Sábado antes da Epifania
-  ['2026-01-04', undefined, 0, 'EPIFANIA'],
+  ['2026-01-04', undefined, 0, 'epifania'],
   ['2026-01-05', 2, 1, undefined], // depois da Epifania (Segunda)
   ['2026-01-10', 2, 6, undefined], // Sábado depois da Epifania
-  ['2026-01-11', undefined, 0, 'BATISMO_DO_SENHOR'],
+  ['2026-01-11', undefined, 0, 'batismo-do-senhor'],
 ]
 for (const [data, semana, dow, ident] of N2026) {
   const q = obterQueryDiaLiturgico(data)
-  ok(q.tempo === 'natal' && q.semanaNumero === semana && q.diaSemana === dow && q.identificador === ident, `Natal 2026 ${data} (semana ${semana}, dow ${dow})`)
+  ok(q.tempo === 'natal' && q.semanaNumero === semana && q.diaSemana === dow && q.slug === ident, `Natal 2026 ${data} (semana ${semana}, dow ${dow})`)
 }
 ok(obterQueryDiaLiturgico('2026-01-12').tempo === 'tempo_comum' && obterQueryDiaLiturgico('2026-01-12').semanaNumero === 1, '2026-01-12 = 1ª Semana do Tempo Comum')
 // 2024: Epifania 07/01 (dom), Batismo 08/01 (seg) → NÃO existe faixa "depois da Epifania".
 ok(obterQueryDiaLiturgico('2024-01-03').tempo === 'natal' && obterQueryDiaLiturgico('2024-01-03').semanaNumero === 1, '2024-01-03 = Natal antes da Epifania (semana 1)')
-ok(obterQueryDiaLiturgico('2024-01-07').identificador === 'EPIFANIA', '2024-01-07 = EPIFANIA')
-ok(obterQueryDiaLiturgico('2024-01-08').identificador === 'BATISMO_DO_SENHOR', '2024-01-08 = BATISMO (segunda)')
+ok(obterQueryDiaLiturgico('2024-01-07').slug === 'epifania', '2024-01-07 = epifania')
+ok(obterQueryDiaLiturgico('2024-01-08').slug === 'batismo-do-senhor', '2024-01-08 = batismo (segunda)')
 ok(obterQueryDiaLiturgico('2024-01-09').tempo === 'tempo_comum' && obterQueryDiaLiturgico('2024-01-09').semanaNumero === 1 && obterQueryDiaLiturgico('2024-01-09').diaSemana === 2, '2024-01-09 = 3ª feira da 1ª Semana do Tempo Comum')
 // 2028: Epifania 02/01 (dom) → NÃO existe faixa "antes da Epifania".
-ok(obterQueryDiaLiturgico('2028-01-02').identificador === 'EPIFANIA', '2028-01-02 = EPIFANIA')
+ok(obterQueryDiaLiturgico('2028-01-02').slug === 'epifania', '2028-01-02 = epifania')
 ok(obterQueryDiaLiturgico('2028-01-03').tempo === 'natal' && obterQueryDiaLiturgico('2028-01-03').semanaNumero === 2, '2028-01-03 = Natal depois da Epifania (semana 2)')
-ok(obterQueryDiaLiturgico('2028-01-09').identificador === 'BATISMO_DO_SENHOR', '2028-01-09 = BATISMO')
+ok(obterQueryDiaLiturgico('2028-01-09').slug === 'batismo-do-senhor', '2028-01-09 = batismo')
 
 // ── Transferência de solenidades fixas sobre domingos fortes ─────────────────
 function destinoSolenidade(ano: number, mes: number, dia: number, dataFixa: string): string | null {

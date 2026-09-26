@@ -85,7 +85,10 @@ npm run preview
 # Prisma
 npm run db:migrate        # prisma migrate deploy
 npm run db:seed           # tsx prisma/seed.ts (estrutura + dias litúrgicos canônicos via referência)
-npm run db:sync           # sincroniza dias com a referência canônica (cadastra faltantes + atualiza nome/tempo/prioridade/grau, NÃO deleta)
+npm run db:sync           # sincroniza dias com o dataset canônico (upsert por slug; cadastra faltantes + atualiza, NÃO deleta)
+npm run db:normalizar     # reconciliação de banco legado (slug/CantoDia) + relatório
+npx tsx scripts/gerar-dados-dias-liturgicos.ts  # regenera docs/liturgia/dias-liturgicos.csv + prisma/referencia-dias-liturgicos.ts (dev, precisa de docs/)
+npx tsx --tsconfig .nuxt/tsconfig.json scripts/validar-calendario.ts  # regenera e valida 2024–2030 (dev)
 npm run db:inferir-grau   # infere DiasLiturgicos.grau pelo sufixo do nome (preenche só os nulos)
 npm run db:generico-gloria-creio  # marca Glória/Creio como genéricos em todos os tempos (a regra filtra no dia)
 npm run db:marcar-partituras  # marca partituras do Drive para exibição (exibirPartitura; idempotente)
@@ -164,7 +167,7 @@ bash devops/stop.sh
 ├── types/
 │   └── lista.ts               # CantoImpressao, LinkImpressao, OpcoesImpressao
 ├── constants/
-│   ├── liturgia.ts            # TEMPOS, MOMENTOS, PRIORIDADES_LITURGICAS, GRAUS, CORES_LITURGICAS, IDENTIFICADORES_MOVEIS
+│   ├── liturgia.ts            # TEMPOS, MOMENTOS, PRIORIDADES_LITURGICAS, GRAUS, CORES_LITURGICAS, SLUGS_MOVEIS, corEfetiva
 │   └── links.ts               # LINK_TIPOS + linkTipoIcon
 ├── layouts/
 │   ├── default.vue            # Topbar pública
@@ -185,18 +188,19 @@ bash devops/stop.sh
 │       ├── text.ts            # normalizarTexto (busca acento-insensível)
 │       ├── cifra-html.ts      # sanitizarCifra (mantém apenas negrito <strong>)
 │       ├── regras-cantos-dia.ts      # Regra de Glória/Creio na lista do dia
-│       └── liturgical-calendar.ts    # MOTOR ÚNICO (cálculo + identificadores + gerador)
+│       └── liturgical-calendar.ts    # MOTOR ÚNICO (cálculo + slugs móveis + gerador)
 ├── prisma/
 │   ├── schema.prisma
-│   ├── seed.ts                # Semeia semanas + dias litúrgicos + solenidades fixas
-│   ├── referencia-dias-liturgicos.ts   # Lista canônica (fonte do db:sync)
+│   ├── seed.ts                # Semeia semanas + dias litúrgicos a partir do dataset canônico
+│   ├── referencia-dias-liturgicos.ts   # GERADO de docs/liturgia/dias-liturgicos.csv (fonte do db:sync)
 │   ├── upsert-dias-referencia.ts       # Lógica de upsert (seed/sync)
 │   └── migrations/
 ├── assets/
 │   ├── css/main.css           # Design system (CSS custom properties + utilitários)
 │   └── images/background.webp
 ├── public/icon.webp           # Logo/favicon
-├── scripts/                   # create-user, sync-dias-liturgicos, inferir-grau-dias, test-liturgical-calendar, test-regras-cantos-dia
+├── scripts/                   # create-user, sync-dias-liturgicos, gerar-dados-dias-liturgicos,
+│                              # normalizar-dias-liturgicos, validar-calendario, inferir-grau-dias, test-*
 ├── .github/                   # Template de Pull Request
 ├── .opencode/skills/          # Skills do opencode (ex.: finalizar-entrega)
 ├── docs/                      # Documentação (fonte de verdade técnica)
@@ -271,9 +275,12 @@ Variáveis principais em `:root`:
   `CantoDia` (N:N), `CantoSemana` (N:N), `Calendario`, `ListaCantos`.
 - `Calendario` é a tabela de associação `data → diaLiturgico`, com `@@unique([data, diaLiturgicoId])`.
   É **gerada pelo algoritmo** (lazy: na primeira consulta de um ano, popula o ano inteiro).
-- `DiasLiturgicos`: campos-chave `semanaId` (nullable — `null` = dia avulso),
-  `diaSemana` (0-6), `tempo` (nullable), `dataFixa` (MM-DD), `identificador` (slug de
-  data móvel — ex.: `PASCOA`, `EPIFANIA`), `ordemDestaque` (prioridade litúrgica), `imagemUrl`.
+- `DiasLiturgicos`: campos-chave `slug` (**único e estável** — código de resolução das
+  datas móveis, ex.: `pascoa`, `tc-s25-qua`; nunca renomeie sem migrar vínculos),
+  `tipo` (`fixo|movel|estrutural`), `regra` (documentação), `semanaId` (nullable — `null`
+  = dia avulso), `diaSemana` (0-6), `tempo` (nullable; nulo nos santos), `dataFixa` (MM-DD),
+  `ordemDestaque` (prioridade litúrgica), `grau`, `cor`, `imagemUrl`. O antigo
+  `identificador` foi removido (o `slug` assumiu o papel).
 - Migração: sempre criar migrations com `prisma migrate` (nunca editar o `.db` na mão).
 
 ### 6.6 Contexto de desenvolvimento
@@ -319,11 +326,12 @@ Variáveis principais em `:root`:
 - **Toda alteração de calendário/liturgia deve estar em conformidade** com o
   diretório de regras `docs/calendario-liturgico-brasil.md` (fonte de verdade das
   datas, precedência e transferências — CNBB).
-- A lista canônica de dias (nomes padrão "Nome, Grau") fica em
-  `prisma/referencia-dias-liturgicos.ts` — **fonte de dados** do `npm run db:sync`
-  (cadastra faltantes e atualiza nome/tempo/prioridade dos existentes, **sem
-  deletar** — preserva vínculos de cantos). Ao adicionar/renomear um dia, atualize
-  esse módulo e a doc.
+- A lista canônica de dias fica em `docs/liturgia/dias-liturgicos.csv` (**fonte de verdade**:
+  slug/tipo/nome/grau/cor/tempo/regra). `prisma/referencia-dias-liturgicos.ts` é **gerado
+  do CSV** por `scripts/gerar-dados-dias-liturgicos.ts` e é a **fonte de dados** do
+  `npm run db:sync`/seed (upsert **por slug**, cadastra faltantes e atualiza os existentes
+  **sem deletar** — preserva vínculos de cantos). Ao adicionar/renomear um dia, edite o CSV,
+  regenere o módulo e atualize a doc.
 - Teste vários anos (ex.: 2024–2030) ao alterar o algoritmo; datas móveis mudam por ano.
 - O gerador de ano é **lazy**: depois de mudar o algoritmo, **resete o ano** no admin
   (`/admin/calendario` → reset) para que a tabela `Calendario` seja repopulada.

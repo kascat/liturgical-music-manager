@@ -5,9 +5,10 @@ calculado, como cada data civil é mapeada para um dia litúrgico e como a tabel
 `Calendario` é populada.
 
 **Arquivos envolvidos:**
-- `server/utils/liturgical-calendar.ts` — **motor único** (cálculo + identificadores + gerador).
-- `constants/liturgia.ts` — slugs de tempos, momentos, prioridades, graus, cores litúrgicas, `IDENTIFICADORES_MOVEIS`.
-- `prisma/seed.ts` — cria semanas, dias litúrgicos e atribui identificadores.
+- `server/utils/liturgical-calendar.ts` — **motor único** (cálculo + slugs móveis + gerador).
+- `constants/liturgia.ts` — slugs de tempos, momentos, prioridades, graus, cores litúrgicas, `SLUGS_MOVEIS`.
+- `docs/liturgia/dias-liturgicos.csv` — **dataset canônico** dos dias (fixos + móveis + estruturais).
+- `prisma/referencia-dias-liturgicos.ts` — referência TS (gerada do CSV) usada por `seed`/`db:sync`.
 - `docs/calendario-liturgico-brasil.md` — **diretório de regras de referência (CNBB)**:
   toda alteração de regra de calendário/liturgia deve estar em conformidade com ele.
 
@@ -33,7 +34,7 @@ Cada tempo tem suas semanas (cadastradas no seed):
   `dataFixa` 12-26..12-31, não por semana)
 - Quaresma: Cinzas + 1–5 + Semana Santa (6)
 - Páscoa: Oitava + 1–8 (a 1ª semana **não tem domingo**: o Domingo de Páscoa é
-  solenidade própria avulsa com identificador `PASCOA`; 7ª/8ª também não têm,
+  solenidade própria avulsa com slug `pascoa`; 7ª/8ª também não têm,
   resolvidas por Ascensão/Pentecostes)
 - Tempo Comum: 1–34 (1ª parte antes da Quaresma; 2ª parte calculada **regressivamente** após Pentecostes)
 
@@ -81,14 +82,14 @@ Retorna as datas do ano em `Date` (UTC, hora 12:00):
 - **Advento**: semana = `floor(diff desde inicioAdvento / 7) + 1`, máximo 4.
 - **Natal**: classificado por faixa usando Epifania/Batismo:
   - Oitava (26–31/12), Natal (25/12), Mãe de Deus (01/01), Epifania e Batismo →
-    **sem semana** (resolvidos por `dataFixa`/`identificador` no gerador).
+    **sem semana** (resolvidos por `dataFixa`/`slug` no gerador).
   - `02/jan ≤ d < Epifania` → faixa "antes da Epifania" (`semanaNumero: 1`).
   - `Epifania < d < Batismo` → faixa "depois da Epifania" (`semanaNumero: 2`).
   - Anos sem uma das faixas (Epifania em 02/01; Batismo na 2ª-feira após Epifania
     em 07–08/01) simplesmente não usam o registro.
 - **Quaresma**: Cinzas (diff 0) e dias pós-Cinzas (diff 1–3) **sem semana** (são
-  resolvidos por identificador/avulso); semanas 1–5; semana 6 = Semana Santa.
-- **Pascal**: semana 1–8 (Páscoa, Ascensão e Pentecostes são resolvidos por identificador).
+  resolvidos por slug/avulso); semanas 1–5; semana 6 = Semana Santa.
+- **Pascal**: semana 1–8 (Páscoa, Ascensão e Pentecostes são resolvidos por slug).
 - **Tempo Comum**: `calcularSemanaTempoComum` (regra regressiva).
 
 ### Semana do Tempo Comum (`calcularSemanaTempoComum`)
@@ -103,38 +104,41 @@ então todos os dias após o domingo continuam na mesma semana.
   domingo da semana e Cristo Rei). Isso corrige o desvio do antigo v1 (que podia
   terminar o ano na 33ª semana, ex.: 2026).
 
-### Identificadores de datas móveis (`mapIdentificadoresPorData(ano)`)
-Mapeia a data real de cada identificador. A lista completa fica em
-`constants/liturgia.ts` (`IDENTIFICADORES_MOVEIS`):
+### Slugs de datas móveis (`mapSlugsPorData(ano)`)
+Mapeia a data real de cada celebração móvel para o seu **slug**. A lista dos móveis
+"puros" fica em `constants/liturgia.ts` (`SLUGS_MOVEIS`) e o dataset canônico em
+`docs/liturgia/dias-liturgicos.csv` (tipo `movel`):
 
-| Identificador | Data no ano |
+| Slug | Data no ano |
 |---|---|
-| `DOMINGO_RAMOS` | Páscoa − 7 |
-| `QUARTA_CINZAS` | Páscoa − 46 |
-| `PASCOA` | Páscoa (computus) |
-| `ASCENSAO` | Páscoa + 42 (domingo, Brasil) |
-| `PENTECOSTES` | Páscoa + 49 |
-| `SANTISSIMA_TRINDADE` | Pentecostes + 7 |
-| `CORPUS_CHRISTI` | Pentecostes + 11 |
-| `SAGRADO_CORACAO` | Pentecostes + 19 (Corpus + 8) |
-| `IMACULADO_CORACAO_MARIA` | Pentecostes + 20 |
-| `MAE_DA_IGREJA` | Pentecostes + 1 (2ª feira) |
-| `JESUS_SUMO_SACERDOTE` | Pentecostes + 4 (5ª feira) |
-| `MAE_DE_DEUS` | 1º/jan |
-| `EPIFANIA` | Domingo entre 2 e 8/jan |
-| `BATISMO_DO_SENHOR` | Domingo pós-Epifania (ou 2ª feira se Epifania ≥ 7/jan) |
-| `SAGRADA_FAMILIA` | Domingo da oitava de Natal (ou 30/dez) |
-| `CRISTO_REI` | `cristoRei` (antes do Advento) |
-| `SAO_PEDRO_E_SAO_PAULO` | Domingo mais próximo de 29/jun (transferência BR) |
-| `ASSUNCAO` | Domingo mais próximo de 15/ago (transferência BR) |
-| `TODOS_OS_SANTOS` | Domingo mais próximo de 1/nov (transferência BR) |
+| `domingo-de-ramos` | Páscoa − 7 |
+| `quarta-feira-de-cinzas` | Páscoa − 46 |
+| `pascoa` | Páscoa (computus) |
+| `ascensao` | Páscoa + 42 (domingo, Brasil) |
+| `pentecostes` | Páscoa + 49 |
+| `santissima-trindade` | Pentecostes + 7 |
+| `corpus-christi` | Pentecostes + 11 |
+| `sagrado-coracao` | Pentecostes + 19 |
+| `imaculado-coracao` | Pentecostes + 20 |
+| `mae-da-igreja` | Pentecostes + 1 (2ª feira) |
+| `santa-maria-mae-de-deus` | 1º/jan |
+| `epifania` | Domingo entre 2 e 8/jan |
+| `batismo-do-senhor` | Domingo pós-Epifania (ou 2ª feira se Epifania ≥ 7/jan) |
+| `sagrada-familia` | Domingo da oitava de Natal (ou 30/dez) |
+| `cristo-rei` | `cristoRei` (antes do Advento) |
+| `santos-pedro-e-sao-paulo` | Domingo de destino (29/jun; 2ª-feira → anterior) |
+| `assuncao` | Domingo de destino (15/ago) |
+| `todos-os-santos` | Domingo de destino (01/nov; sábado → permanece) |
 
-> `DOMINGO_PALAVRA_DE_DEUS` (3º domingo do TC) é **reservado** no mapa, mas **não**
-> tem dia próprio no seed — é tema do 3º domingo do Tempo Comum, então o gerador
-> resolve essa data normalmente pela semana.
+> As três últimas são **dias fixos transferidos** (não estão em `SLUGS_MOVEIS`): o
+> mapa devolve o slug na **data de destino**. O gerador as associa pela etapa de
+> transferências (`calcularTransferenciasSolenidades`), não pela etapa de móveis.
+> O antigo `JESUS_SUMO_SACERDOTE` não existe no dataset canônico (não consta nas
+> fontes GCatholic/CNBB usadas); `DOMINGO_PALAVRA_DE_DEUS` é tema do 3º domingo do
+> TC (sem dia próprio).
 
 ### Consulta principal (`obterQueryDiaLiturgico(dataStr)`)
-Retorna `{ tempo, semanaNumero?, diaSemana, identificador?, dataFixaMM_DD }`.
+Retorna `{ tempo, semanaNumero?, diaSemana, slug?, dataFixaMM_DD }`.
 Usado pelas rotas para o lookup na tabela `DiasLiturgicos`/`Calendario`.
 
 ### Gerador compartilhado (`gerarCalendarioAno(ano)`)
@@ -149,7 +153,8 @@ O gerador associa `DiasLiturgicos` a cada data nesta ordem:
 
 1. **Datas fixas**: `findMany({ where: { dataFixa: MM-DD } })` — pode retornar várias
    (exceto as transferidas por precedência — ver abaixo).
-2. **Datas móveis**: `findMany({ where: { identificador: q.identificador } })`.
+2. **Datas móveis**: `findMany({ where: { slug: q.slug } })` (somente os slugs de
+   `SLUGS_MOVEIS`; as solenidades fixas transferidas chegam pela etapa 3).
 3. **Solenidades transferidas** que chegam na data (ver "Precedência/transferência").
 4. **Dia regular da semana** (sempre que `q.semanaNumero` estiver definido):
    `findFirst({ semana: { numero: q.semanaNumero, tempo: q.tempo }, diaSemana })`.
@@ -176,11 +181,11 @@ IDs deduplicados.
 - Ascensão: celebrada no domingo (Páscoa + 42) — não na quinta (Páscoa + 39).
 - Corpus Christi: quinta-feira após a Trindade.
 - Transferências para o domingo: Santos Pedro e Paulo (29/jun), Assunção (15/ago),
-  Todos os Santos (1/nov) — **domingo mais próximo** no Brasil (anterior se a data
-  cair de 2ª a 4ª-feira; seguinte se cair de 5ª a sábado; se já for domingo,
-  permanece). Ex.: 29/06/2026 (2ª-feira) → 28/06/2026. O dia fixo vira féria.
-- Mãe da Igreja: segunda-feira pós-Pentecostes (`MAE_DA_IGREJA`).
-- Jesus Cristo, Sumo e Eterno Sacerdote: quinta-feira pós-Pentecostes (`JESUS_SUMO_SACERDOTE`).
+  Todos os Santos (1/nov) — **domingo seguinte** no Brasil. Exceções: São Pedro e
+  Paulo em **2ª-feira** → domingo **anterior**; Todos os Santos em **sábado** →
+  permanece em 01/11 (o domingo seguinte seria Finados). Ex.: 29/06/2026 (2ª-feira)
+  → 28/06/2026; 01/11/2025 (sábado) → permanece.
+- Mãe da Igreja: segunda-feira pós-Pentecostes (`mae-da-igreja`).
 - Sagrada Família: domingo da oitava de Natal (ou 30/dez).
 - Oitava do Natal (26–31/12): dias "Xº Dia na Oitava do Natal" por `dataFixa`
   (25/12 = 1º Dia). As festas da oitava (26–28/12) são cadastradas via admin como
@@ -210,8 +215,10 @@ IDs deduplicados.
     Vaticano — não é regra geral e não está codificado (ver `calendario-liturgico-brasil.md`).
 
 > Mudanças de regra litúrgica devem ser feitas **apenas** em `liturgical-calendar.ts`
-> e no `seed.ts`, documentando aqui. Teste vários anos (2024–2030) e **resete o ano**
-> no admin após mudar o algoritmo.
+> e no dataset canônico (`docs/liturgia/dias-liturgicos.csv`, regenerando
+> `prisma/referencia-dias-liturgicos.ts` com `scripts/gerar-dados-dias-liturgicos.ts`),
+> documentando aqui. Teste vários anos (2024–2030, `npm run test:liturgical` e
+> `scripts/validar-calendario.ts`) e **resete o ano** no admin após mudar o algoritmo.
 
 ---
 

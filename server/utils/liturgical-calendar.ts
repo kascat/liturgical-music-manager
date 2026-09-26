@@ -5,16 +5,18 @@
  * `docs/calendario-liturgico-brasil.md` (fonte das datas/regras) e
  * `docs/calendario-liturgico.md` (como está implementado).
  *
- * - Datas móveis são mapeadas por `identificador` (coluna `DiasLiturgicos.identificador`).
+ * - Datas móveis são mapeadas por `slug` (coluna `DiasLiturgicos.slug`), que é o
+ *   próprio código de resolução do motor (ex.: `pascoa`, `domingo-de-ramos`).
  * - Tempo Comum: 1ª parte começa na 2ª feira após o Batismo do Senhor; 2ª parte é
  *   calculada regressivamente a partir de Cristo Rei (sempre a 34ª semana).
  * - Este arquivo é a ÚNICA fonte das regras de cálculo. Rotas apenas consomem
  *   `obterQueryDiaLiturgico`/`gerarCalendarioAno`.
- * - As funções puras (datas, tempos, identificadores) não dependem do banco;
+ * - As funções puras (datas, tempos, slugs) não dependem do banco;
  *   o Prisma é carregado dinamicamente apenas no gerador (`gerarCalendarioAno`).
  */
 
 // NOTA: não importar prisma no topo — mantém o módulo testável sem banco.
+import { SLUGS_MOVEIS as SLUGS_MOVEIS_CONST } from '~/constants/liturgia'
 
 // ─────────────────────────────────────────────────────────────────────────────
 // TIPOS
@@ -50,7 +52,7 @@ export interface QueryDiaLiturgico {
   tempo: TempoLiturgico
   semanaNumero?: number
   diaSemana: number // 0=Dom ... 6=Sab
-  identificador?: string
+  slug?: string
   dataFixaMM_DD: string
 }
 
@@ -291,96 +293,58 @@ function calcularSemanaTempoComum(d: Date, datas: DatasLiturgicas): number {
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
-// IDENTIFICADORES DE DATAS MÓVEIS
+// SLUGS DE DATAS MÓVEIS
 // ─────────────────────────────────────────────────────────────────────────────
 
 /**
- * Mapeia a data real (YYYY-MM-DD) de cada identificador de data móvel no ano civil `ano`.
- * A lista de identificadores fica em `constants/liturgia.ts` (`IDENTIFICADORES_MOVEIS`).
+ * Mapeia a data real (YYYY-MM-DD) de cada celebração móvel no ano civil `ano` para
+ * o seu `slug` (o código de resolução do motor).
+ *
+ * Inclui também as **solenidades fixas transferidas para o domingo** (São Pedro e
+ * Paulo, Assunção, Todos os Santos): o mapa devolve o slug na data de destino.
+ * A lista dos móveis "puros" fica em `constants/liturgia.ts` (`SLUGS_MOVEIS`).
  */
-export function mapIdentificadoresPorData(ano: number): Map<string, string> {
+export function mapSlugsPorData(ano: number): Map<string, string> {
   const datas = calcularDatasLiturgicas(ano)
-  const mapa = new Map<string, string>() // dateStr -> IDENT
+  const mapa = new Map<string, string>() // dateStr -> slug
 
   // Núcleo Pascal
-  mapa.set(formatDate(addDias(datas.pascoa, -7)), 'DOMINGO_RAMOS')
-  mapa.set(formatDate(datas.quartaCinzas), 'QUARTA_CINZAS')
-  mapa.set(formatDate(datas.pascoa), 'PASCOA')
-  mapa.set(formatDate(datas.ascensao), 'ASCENSAO')
-  mapa.set(formatDate(datas.pentecostes), 'PENTECOSTES')
-  mapa.set(formatDate(addDias(datas.pentecostes, 7)), 'SANTISSIMA_TRINDADE')
-  mapa.set(formatDate(addDias(datas.pentecostes, 11)), 'CORPUS_CHRISTI')
-  mapa.set(formatDate(addDias(datas.pentecostes, 19)), 'SAGRADO_CORACAO') // Corpus + 8
-  mapa.set(formatDate(addDias(datas.pentecostes, 20)), 'IMACULADO_CORACAO_MARIA')
+  mapa.set(formatDate(addDias(datas.pascoa, -7)), 'domingo-de-ramos')
+  mapa.set(formatDate(datas.quartaCinzas), 'quarta-feira-de-cinzas')
+  mapa.set(formatDate(datas.pascoa), 'pascoa')
+  mapa.set(formatDate(datas.ascensao), 'ascensao')
+  mapa.set(formatDate(datas.pentecostes), 'pentecostes')
+  mapa.set(formatDate(addDias(datas.pentecostes, 7)), 'santissima-trindade')
+  mapa.set(formatDate(addDias(datas.pentecostes, 11)), 'corpus-christi')
+  mapa.set(formatDate(addDias(datas.pentecostes, 19)), 'sagrado-coracao')
+  mapa.set(formatDate(addDias(datas.pentecostes, 20)), 'imaculado-coracao')
 
   // Pós-Pentecostes (Tempo Comum — 2ª parte)
-  mapa.set(formatDate(addDias(datas.pentecostes, 1)), 'MAE_DA_IGREJA')          // 2ª feira
-  mapa.set(formatDate(addDias(datas.pentecostes, 4)), 'JESUS_SUMO_SACERDOTE')   // 5ª feira
+  mapa.set(formatDate(addDias(datas.pentecostes, 1)), 'mae-da-igreja') // 2ª feira
 
   // Ciclo do Natal
-  mapa.set(formatDate(criarData(ano, 0, 1)), 'MAE_DE_DEUS') // Maria, Mãe de Deus
-  // Epifania no Brasil: domingo entre 2 e 8 de janeiro
-  for (let dia = 2; dia <= 8; dia++) {
-    const d = criarData(ano, 0, dia)
-    if (d.getUTCDay() === 0) {
-      mapa.set(formatDate(d), 'EPIFANIA')
-      // Batismo: se Epifania >= 7 → segunda-feira seguinte; senão, domingo seguinte
-      if (dia >= 7) {
-        mapa.set(formatDate(addDias(d, 1)), 'BATISMO_DO_SENHOR')
-      } else {
-        let x = addDias(d, 1)
-        while (x.getUTCDay() !== 0) x = addDias(x, 1)
-        mapa.set(formatDate(x), 'BATISMO_DO_SENHOR')
-      }
-      break
-    }
-  }
-
-  // Sagrada Família: domingo dentro da oitava do Natal; se 25/12 cair no domingo, 30/12
-  const natal = datas.natal
-  let sagradaFamilia = cloneData(natal)
-  let dias = 1
-  while (sagradaFamilia.getUTCDay() !== 0 && dias <= 7) {
-    sagradaFamilia = addDias(natal, dias++)
-  }
-  if (sagradaFamilia.getUTCDay() === 0) {
-    mapa.set(formatDate(sagradaFamilia), 'SAGRADA_FAMILIA')
-  } else {
-    mapa.set(formatDate(criarData(ano, 11, 30)), 'SAGRADA_FAMILIA')
-  }
+  mapa.set(formatDate(criarData(ano, 0, 1)), 'santa-maria-mae-de-deus')
+  mapa.set(formatDate(datas.epifania), 'epifania')
+  mapa.set(formatDate(datas.batismoSenhor), 'batismo-do-senhor')
+  mapa.set(formatDate(datas.sagradaFamilia), 'sagrada-familia')
 
   // Cristo Rei: último domingo do Tempo Comum (domingo anterior ao Advento)
-  mapa.set(formatDate(datas.cristoRei), 'CRISTO_REI')
+  mapa.set(formatDate(datas.cristoRei), 'cristo-rei')
 
-  // Transferências para o domingo no Brasil: São Pedro e São Paulo (29/06),
-  // Assunção (15/08), Todos os Santos (01/11) — DOMINGO MAIS PRÓXIMO
-  // (anterior se cair de 2ª a 4ª; seguinte se cair de 5ª a sábado; se já for domingo, permanece).
-  const transferencias: Array<{ mes: number; dia: number; ident: string }> = [
-    { mes: 5, dia: 29, ident: 'SAO_PEDRO_E_SAO_PAULO' },
-    { mes: 7, dia: 15, ident: 'ASSUNCAO' },
-    { mes: 10, dia: 1, ident: 'TODOS_OS_SANTOS' },
+  // Solenidades fixas transferidas para o domingo no Brasil (regra CNBB):
+  //   - São Pedro e Paulo (29/06): em 2ª-feira → domingo anterior; senão domingo seguinte;
+  //   - Assunção (15/08): domingo seguinte;
+  //   - Todos os Santos (01/11): domingo seguinte, mas permanece em 01/11 se sábado.
+  const transferidas: Array<{ dataFixa: string; slug: string }> = [
+    { dataFixa: '06-29', slug: 'santos-pedro-e-sao-paulo' },
+    { dataFixa: '08-15', slug: 'assuncao' },
+    { dataFixa: '11-01', slug: 'todos-os-santos' },
   ]
-  for (const t of transferencias) {
-    const fixa = criarData(ano, t.mes, t.dia)
-    const dow = fixa.getUTCDay()
-    // domingo mais próximo: anterior (dow 1-3) ou seguinte (dow 4-6); dow 0 permanece
-    const x = dow === 0 ? cloneData(fixa) : dow <= 3 ? addDias(fixa, -dow) : addDias(fixa, 7 - dow)
-    mapa.set(formatDate(x), t.ident)
-  }
-
-  // Domingo da Palavra de Deus: 3º domingo do Tempo Comum.
-  // Reservado: não há dia litúrgico próprio no seed (é tema do 3º domingo do TC),
-  // portanto o gerador resolve a data normalmente pela semana.
-  let encontrados = 0
-  for (let dia = 10; dia <= 31; dia++) {
-    const d = criarData(ano, 0, dia)
-    if (d.getUTCDay() === 0) {
-      encontrados++
-      if (encontrados === 3) {
-        mapa.set(formatDate(d), 'DOMINGO_PALAVRA_DE_DEUS')
-        break
-      }
-    }
+  for (const t of transferidas) {
+    const [mes, dia] = t.dataFixa.split('-').map(Number)
+    const fixa = criarData(ano, mes - 1, dia)
+    const destino = calcularDestinoSolenidade(fixa, datas, t.dataFixa)
+    mapa.set(destino || formatDate(fixa), t.slug)
   }
 
   return mapa
@@ -393,13 +357,13 @@ export function mapIdentificadoresPorData(ano: number): Map<string, string> {
 export function obterQueryDiaLiturgico(dataStr: string): QueryDiaLiturgico {
   const d = dateFromStr(dataStr)
   const ano = d.getUTCFullYear()
-  return montarQuery(d, calcularDatasLiturgicas(ano), mapIdentificadoresPorData(ano))
+  return montarQuery(d, calcularDatasLiturgicas(ano), mapSlugsPorData(ano))
 }
 
 function montarQuery(
   d: Date,
   datas: DatasLiturgicas,
-  mapaIdent: Map<string, string>
+  mapaSlug: Map<string, string>
 ): QueryDiaLiturgico {
   const tempo = determinarTempo(d, datas)
   const { semanaNumero } = calcularSemanaEEspecial(d, datas, tempo)
@@ -411,7 +375,7 @@ function montarQuery(
     tempo,
     semanaNumero,
     diaSemana: d.getUTCDay(),
-    identificador: mapaIdent.get(formatDate(d)),
+    slug: mapaSlug.get(formatDate(d)),
     dataFixaMM_DD: `${mm}-${dd}`,
   }
 }
@@ -429,6 +393,9 @@ function montarQuery(
  * - Regra geral: a solenidade transfere para a 2ª-feira seguinte.
  * - Exceções que NÃO transferem (assumem o domingo): Natal (12-25) e Imaculada
  *   Conceição (12-08).
+ * - Transferências para o domingo (regra CNBB): São Pedro e Paulo (06-29) — se
+ *   2ª-feira, vai para o domingo ANTERIOR; Assunção (08-15) — domingo seguinte;
+ *   Todos os Santos (11-01) — domingo seguinte, mas permanece em 01/11 se sábado.
  * - São José (03-19): se cair em Domingo de Ramos ou na Semana Santa → sábado
  *   anterior ao Domingo de Ramos; senão, em domingo forte → 2ª-feira seguinte.
  * - Anunciação (03-25): se cair em Domingo de Ramos, Semana Santa ou Oitava da
@@ -443,6 +410,21 @@ export function calcularDestinoSolenidade(
   if (dataFixa === '12-08' || dataFixa === '12-25') return null
 
   const dow = d.getUTCDay()
+
+  // Transferências para o domingo com regra própria (CNBB).
+  if (dataFixa === '06-29') {
+    if (dow === 0) return null
+    return formatDate(dow === 1 ? addDias(d, -1) : addDias(d, 7 - dow))
+  }
+  if (dataFixa === '08-15') {
+    if (dow === 0) return null
+    return formatDate(addDias(d, 7 - dow))
+  }
+  if (dataFixa === '11-01') {
+    if (dow === 0 || dow === 6) return null
+    return formatDate(addDias(d, 7 - dow))
+  }
+
   const tempo = determinarTempo(d, datas)
   const ramos = addDias(datas.pascoa, -7)
   const sabadoSanto = addDias(datas.pascoa, -1)
@@ -478,7 +460,7 @@ export function calcularDestinoSolenidade(
 
 /**
  * Popula a tabela `Calendario` para um ano inteiro. Ordem de associação:
- * 1) datas fixas (dataFixa MM-DD); 2) datas móveis (identificador);
+ * 1) datas fixas (dataFixa MM-DD); 2) datas móveis (slug);
  * 3) solenidades transferidas (chegando); 4) dia regular da semana
  * (semana + dia da semana); 5) dia avulso (tempo + dia).
  *
@@ -491,8 +473,8 @@ export function calcularDestinoSolenidade(
 export async function gerarCalendarioAno(ano: number): Promise<number> {
   const { prisma } = await import('~/server/utils/prisma')
   const datas = calcularDatasLiturgicas(ano)
-  const mapaIdent = mapIdentificadoresPorData(ano)
-  const { saindo, chegando } = await calcularTransferenciasSolenidades(prisma, ano, datas, mapaIdent)
+  const mapaSlug = mapSlugsPorData(ano)
+  const { saindo, chegando } = await calcularTransferenciasSolenidades(prisma, ano, datas, mapaSlug)
   let criados = 0
 
   const inicio = criarData(ano, 0, 1)
@@ -500,7 +482,7 @@ export async function gerarCalendarioAno(ano: number): Promise<number> {
 
   for (let d = cloneData(inicio); d <= fim; d = addDias(d, 1)) {
     const dataStr = formatDate(d)
-    const q = montarQuery(d, datas, mapaIdent)
+    const q = montarQuery(d, datas, mapaSlug)
     const diasLiturgicos: number[] = []
     const adicionar = (id: number) => { if (!diasLiturgicos.includes(id)) diasLiturgicos.push(id) }
 
@@ -512,9 +494,10 @@ export async function gerarCalendarioAno(ano: number): Promise<number> {
       adicionar(f.id)
     }
 
-    // 2) Datas móveis por identificador
-    if (q.identificador) {
-      const moveis = await prisma.diasLiturgicos.findMany({ where: { identificador: q.identificador } })
+    // 2) Celebrações móveis por slug (apenas os códigos móveis "puros"; as
+    // solenidades fixas transferidas chegam pela etapa 3)
+    if (q.slug && SLUGS_MOVEIS_CONST.includes(q.slug)) {
+      const moveis = await prisma.diasLiturgicos.findMany({ where: { slug: q.slug } })
       for (const m of moveis) adicionar(m.id)
     }
 
@@ -564,7 +547,7 @@ async function calcularTransferenciasSolenidades(
   prisma: any,
   ano: number,
   datas: DatasLiturgicas,
-  mapaIdent: Map<string, string>
+  mapaSlug: Map<string, string>
 ): Promise<{ saindo: Map<string, Set<number>>; chegando: Map<string, Set<number>> }> {
   const saindo = new Map<string, Set<number>>()
   const chegando = new Map<string, Set<number>>()
@@ -588,7 +571,7 @@ async function calcularTransferenciasSolenidades(
   const diaOcupado = (dataStr: string): boolean => {
     if (ocupados.has(dataStr) || chegando.has(dataStr)) return true
     const d = dateFromStr(dataStr)
-    const q = montarQuery(d, datas, mapaIdent)
+    const q = montarQuery(d, datas, mapaSlug)
     return d.getUTCDay() === 0 && (q.tempo === 'advento' || q.tempo === 'quaresma' || q.tempo === 'pascal')
   }
 

@@ -1,0 +1,22 @@
+regra,nome,grau,sigla,cor,observacoes
+Domingo entre 02 e 08 de janeiro,Epifania do Senhor,Solenidade,S,Branco,Data fixa universal 06/01; transferida pela CNBB para o Domingo entre 02 e 08/01.
+Domingo após a Epifania (ou 2ª-feira 08–09/01),Batismo do Senhor,Festa,F,Branco,"Se a Epifania cair em 07 ou 08/01, o Batismo passa para a 2ª-feira seguinte (confirmado em 2023 e 2029)."
+Páscoa − 47 dias,Terça-feira de Carnaval,,,Verde,Não consta nos .ics; encerra a 1ª parte do Tempo Comum.
+Páscoa − 46 dias,Quarta-feira de Cinzas,,,Roxo,Início da Quaresma.
+Páscoa − 7 dias,Domingo de Ramos e da Paixão do Senhor,,,Vermelho,Início da Semana Santa.
+Páscoa − 3 dias,Quinta-feira da Ceia do Senhor,,,Branco,Início do Tríduo Pascal.
+Páscoa − 2 dias,Sexta-feira da Paixão do Senhor,,,Vermelho,Tríduo Pascal.
+Páscoa − 1 dia,Sábado Santo,,,Branco,Tríduo Pascal (Vigília Pascal à noite).
+Páscoa,Domingo de Páscoa da Ressurreição do Senhor,,,Branco,Solenidade das solenidades (sem sigla de grau nos .ics).
+Páscoa + 1 a + 6 dias,Segunda a Sábado na Oitava da Páscoa,Solenidade,S,Branco,Oito dias solenes.
+Páscoa + 7 dias,Domingo II da Páscoa ou da Divina Misericórdia,,,Branco,Encerramento da Oitava da Páscoa.
+Páscoa + 42 dias (7º Domingo da Páscoa),Ascensão do Senhor,Solenidade,S,Branco,Data universal 40 dias (5ª-feira); transferida pela CNBB para o domingo seguinte.
+Páscoa + 49 dias,Domingo de Pentecostes,Solenidade,S,Vermelho,Encerramento do Tempo Pascal.
+2ª-feira após Pentecostes,"Bem-aventurada Virgem Maria, Mãe da Igreja",Memória,M,Branco,Memória obrigatória.
+Domingo após Pentecostes,Santíssima Trindade,Solenidade,S,Branco,
+5ª-feira após a Santíssima Trindade,Santíssimo Corpo e Sangue de Cristo,Solenidade,S,Branco,Corpus Christi; mantida na 5ª-feira (feriado civil nacional).
+6ª-feira após o 2º Domingo após Pentecostes,Sagrado Coração de Jesus,Solenidade,S,Branco,
+Sábado após o Sagrado Coração,Imaculado Coração da Virgem Santa Maria,Memória,M,Branco,
+Último Domingo do Tempo Comum (1º Advento − 7 dias),"Nosso Senhor Jesus Cristo, Rei do Universo",Solenidade,S,Branco,
+Domingo dentro da Oitava do Natal (30/12 quando 25/12 for domingo),"Sagrada Família de Jesus, Maria e José",Festa,F,Branco,
+Sábados do Tempo Comum,Nossa Senhora no Sábado,Memória facultativa,m,Branco,Observância do .ics (memória facultativa da Bem-aventurada Virgem aos sábados); não é celebração de data fixa.

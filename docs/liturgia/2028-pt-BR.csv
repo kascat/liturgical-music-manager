@@ -1,0 +1,494 @@
+data,nome,grau,sigla,cor
+01-01,"Santa Maria, Mãe de Deus",Solenidade,S,Branco
+01-02,Epifania do Senhor,Solenidade,S,Branco
+01-03,Segunda-Feira depois da Epifania,—,,Branco
+01-03,Santíssimo Nome de Jesus,Memória facultativa,m,Branco
+01-04,Terça-Feira depois da Epifania,—,,Branco
+01-05,Quarta-Feira depois da Epifania,—,,Branco
+01-06,Quinta-Feira depois da Epifania,—,,Branco
+01-07,Sexta-Feira depois da Epifania,—,,Branco
+01-07,"São Raimundo de Peñafort, presbítero",Memória facultativa,m,Branco
+01-08,Sábado depois da Epifania,—,,Branco
+01-09,Baptismo do Senhor,Festa,F,Branco
+01-10,Segunda-Feira da Semana I do Tempo Comum,—,,Verde
+01-11,Terça-Feira da Semana I do Tempo Comum,—,,Verde
+01-12,Quarta-Feira da Semana I do Tempo Comum,—,,Verde
+01-13,Quinta-Feira da Semana I do Tempo Comum,—,,Verde
+01-13,"Santo Hilário, bispo e doutor da Igreja",Memória facultativa,m,Branco
+01-14,Sexta-Feira da Semana I do Tempo Comum,—,,Verde
+01-15,Sábado da Semana I do Tempo Comum,—,,Verde
+01-15,Nossa Senhora no Sábado,Memória facultativa,m,Branco
+01-16,Domingo II do Tempo Comum,—,,Verde
+01-17,"Santo Antão, abade",Memória,M,Branco
+01-18,Terça-Feira da Semana II do Tempo Comum,—,,Verde
+01-19,Quarta-Feira da Semana II do Tempo Comum,—,,Verde
+01-20,Quinta-Feira da Semana II do Tempo Comum,—,,Verde
+01-20,"São Fabião, papa e mártir",Memória facultativa,m,Vermelho
+01-20,"São Sebastião, mártir",Memória facultativa,m,Vermelho
+01-21,"Santa Inês, virgem e mártir",Memória,M,Vermelho
+01-22,Sábado da Semana II do Tempo Comum,—,,Verde
+01-22,"São Vicente, diácono e mártir",Memória facultativa,m,Vermelho
+01-22,Nossa Senhora no Sábado,Memória facultativa,m,Branco
+01-23,Domingo III do Tempo Comum,—,,Verde
+01-24,"São Francisco de Sales, bispo e doutor da Igreja",Memória,M,Branco
+01-25,"Conversão de São Paulo, apóstolo",Festa,F,Branco
+01-26,"Santos Timóteo e Tito, bispos",Memória,M,Branco
+01-27,Quinta-Feira da Semana III do Tempo Comum,—,,Verde
+01-27,"Santa Ângela Merici, virgem",Memória facultativa,m,Branco
+01-28,"São Tomás de Aquino, presbítero e doutor da Igreja",Memória,M,Branco
+01-29,Sábado da Semana III do Tempo Comum,—,,Verde
+01-29,Nossa Senhora no Sábado,Memória facultativa,m,Branco
+01-30,Domingo IV do Tempo Comum,—,,Verde
+01-31,"São João Bosco, presbítero",Memória,M,Branco
+02-01,Terça-Feira da Semana IV do Tempo Comum,—,,Verde
+02-02,Apresentação do Senhor,Festa,F,Branco
+02-03,Quinta-Feira da Semana IV do Tempo Comum,—,,Verde
+02-03,"Santo Anscário, bispo",Memória facultativa,m,Branco
+02-03,"São Brás, bispo e mártir",Memória facultativa,m,Vermelho
+02-04,Sexta-Feira da Semana IV do Tempo Comum,—,,Verde
+02-05,"Santa Águeda, virgem e mártir",Memória,M,Vermelho
+02-06,Domingo V do Tempo Comum,—,,Verde
+02-07,Segunda-Feira da Semana V do Tempo Comum,—,,Verde
+02-08,Terça-Feira da Semana V do Tempo Comum,—,,Verde
+02-08,"Santa Josefina Bakhita, virgem",Memória facultativa,m,Branco
+02-08,São Jerónimo Emiliano,Memória facultativa,m,Branco
+02-09,Quarta-Feira da Semana V do Tempo Comum,—,,Verde
+02-10,"Santa Escolástica, virgem",Memória,M,Branco
+02-11,Sexta-Feira da Semana V do Tempo Comum,—,,Verde
+02-11,Nossa Senhora de Lurdes,Memória facultativa,m,Branco
+02-12,Sábado da Semana V do Tempo Comum,—,,Verde
+02-12,Nossa Senhora no Sábado,Memória facultativa,m,Branco
+02-13,Domingo VI do Tempo Comum,—,,Verde
+02-14,"Santos Cirilo, monge, e Metódio, bispo",Memória,M,Branco
+02-15,Terça-Feira da Semana VI do Tempo Comum,—,,Verde
+02-16,Quarta-Feira da Semana VI do Tempo Comum,—,,Verde
+02-17,Quinta-Feira da Semana VI do Tempo Comum,—,,Verde
+02-17,Santos Sete Fundadores da Ordem dos Servitas,Memória facultativa,m,Branco
+02-18,Sexta-Feira da Semana VI do Tempo Comum,—,,Verde
+02-19,Sábado da Semana VI do Tempo Comum,—,,Verde
+02-19,Nossa Senhora no Sábado,Memória facultativa,m,Branco
+02-20,Domingo VII do Tempo Comum,—,,Verde
+02-21,Segunda-Feira da Semana VII do Tempo Comum,—,,Verde
+02-21,"São Pedro Damião, bispo e doutor da Igreja",Memória facultativa,m,Branco
+02-22,"Cadeira de São Pedro, apóstolo",Festa,F,Branco
+02-23,"São Policarpo, bispo e mártir",Memória,M,Vermelho
+02-24,Quinta-Feira da Semana VII do Tempo Comum,—,,Verde
+02-25,Sexta-Feira da Semana VII do Tempo Comum,—,,Verde
+02-26,Sábado da Semana VII do Tempo Comum,—,,Verde
+02-26,Nossa Senhora no Sábado,Memória facultativa,m,Branco
+02-27,Domingo VIII do Tempo Comum,—,,Verde
+02-28,Segunda-Feira da Semana VIII do Tempo Comum,—,,Verde
+02-29,Terça-Feira da Semana VIII do Tempo Comum,—,,Verde
+03-01,Quarta-feira de Cinzas,—,,Roxo
+03-02,Quinta-Feira depois das Cinzas,—,,Roxo
+03-03,Sexta-Feira depois das Cinzas,—,,Roxo
+03-04,Sábado depois das Cinzas,—,,Roxo
+03-04,São Casimiro,Memória facultativa (reduzida),m*,Roxo
+03-05,Domingo I da Quaresma,—,,Roxo
+03-06,Segunda-Feira da Semana I da Quaresma,—,,Roxo
+03-07,Terça-Feira da Semana I da Quaresma,—,,Roxo
+03-07,"Santas Perpétua e Felicidade, mártires",Memória facultativa (reduzida),m*,Roxo
+03-08,Quarta-Feira da Semana I da Quaresma,—,,Roxo
+03-08,"São João de Deus, religiosos",Memória facultativa (reduzida),m*,Roxo
+03-09,Quinta-Feira da Semana I da Quaresma,—,,Roxo
+03-09,"Santa Francisca Romana, religiosa",Memória facultativa (reduzida),m*,Roxo
+03-10,Sexta-Feira da Semana I da Quaresma,—,,Roxo
+03-11,Sábado da Semana I da Quaresma,—,,Roxo
+03-12,Domingo II da Quaresma,—,,Roxo
+03-13,Segunda-Feira da Semana II da Quaresma,—,,Roxo
+03-14,Terça-Feira da Semana II da Quaresma,—,,Roxo
+03-15,Quarta-Feira da Semana II da Quaresma,—,,Roxo
+03-16,Quinta-Feira da Semana II da Quaresma,—,,Roxo
+03-17,Sexta-Feira da Semana II da Quaresma,—,,Roxo
+03-17,"São Patrício, bispo",Memória facultativa (reduzida),m*,Roxo
+03-18,Sábado da Semana II da Quaresma,—,,Roxo
+03-18,"São Cirilo de Jerusalém, bispo e doutor da Igreja",Memória facultativa (reduzida),m*,Roxo
+03-19,Domingo III da Quaresma,—,,Roxo
+03-20,"São José, esposo da Virgem Santa Maria",Solenidade,S,Branco
+03-21,Terça-Feira da Semana III da Quaresma,—,,Roxo
+03-22,Quarta-Feira da Semana III da Quaresma,—,,Roxo
+03-23,Quinta-Feira da Semana III da Quaresma,—,,Roxo
+03-23,"São Turíbio de Mongrovejo, bispo",Memória facultativa (reduzida),m*,Roxo
+03-24,Sexta-Feira da Semana III da Quaresma,—,,Roxo
+03-25,Anunciação do Senhor,Solenidade,S,Branco
+03-26,Domingo IV da Quaresma,—,,Rosa/Roxo
+03-27,Segunda-Feira da Semana IV da Quaresma,—,,Roxo
+03-28,Terça-Feira da Semana IV da Quaresma,—,,Roxo
+03-29,Quarta-Feira da Semana IV da Quaresma,—,,Roxo
+03-30,Quinta-Feira da Semana IV da Quaresma,—,,Roxo
+03-31,Sexta-Feira da Semana IV da Quaresma,—,,Roxo
+04-01,Sábado da Semana IV da Quaresma,—,,Roxo
+04-02,Domingo V da Quaresma,—,,Roxo
+04-03,Segunda-Feira da Semana V da Quaresma,—,,Roxo
+04-04,Terça-Feira da Semana V da Quaresma,—,,Roxo
+04-04,"Santo Isidoro, bispo e doutor da Igreja",Memória facultativa (reduzida),m*,Roxo
+04-05,Quarta-Feira da Semana V da Quaresma,—,,Roxo
+04-05,"São Vicente Ferrer, presbítero",Memória facultativa (reduzida),m*,Roxo
+04-06,Quinta-Feira da Semana V da Quaresma,—,,Roxo
+04-07,Sexta-Feira da Semana V da Quaresma,—,,Roxo
+04-07,"São João Batista de La Salle, presbítero",Memória facultativa (reduzida),m*,Roxo
+04-08,Sábado da Semana V da Quaresma,—,,Roxo
+04-09,Domingo de Ramos e da Paixão do Senhor,—,,Vermelho
+04-10,Segunda-feira da Semana Santa,—,,Roxo
+04-11,Terça-feira da Semana Santa,—,,Roxo
+04-12,Quarta-feira da Semana Santa,—,,Roxo
+04-13,Quinta-feira da Ceia do Senhor,—,,Branco
+04-14,Sexta-feira da Paixão do Senhor,—,,Vermelho
+04-15,Sábado Santo,—,,Branco
+04-16,Domingo de Páscoa da Ressurreição do Senhor,—,,Branco
+04-17,Segunda-Feira na Oitava da Páscoa,Solenidade,S,Branco
+04-18,Terça-Feira na Oitava da Páscoa,Solenidade,S,Branco
+04-19,Quarta-Feira na Oitava da Páscoa,Solenidade,S,Branco
+04-20,Quinta-Feira na Oitava da Páscoa,Solenidade,S,Branco
+04-21,Sexta-Feira na Oitava da Páscoa,Solenidade,S,Branco
+04-22,Sábado na Oitava da Páscoa,Solenidade,S,Branco
+04-23,Domingo II da Páscoa ou da Divina Misericórdia,—,,Branco
+04-24,Segunda-Feira da Semana II da Páscoa,—,,Branco
+04-24,"São Fiel de Sigmaringa, presbítero e mártir",Memória facultativa,m,Vermelho
+04-25,"São Marcos, evangelista",Festa,F,Vermelho
+04-26,Quarta-Feira da Semana II da Páscoa,—,,Branco
+04-27,Quinta-Feira da Semana II da Páscoa,—,,Branco
+04-28,Sexta-Feira da Semana II da Páscoa,—,,Branco
+04-28,"São Luís Maria Grignion de Montfort, presbítero",Memória facultativa,m,Branco
+04-28,"São Pedro Chanel, presbítero e mártir",Memória facultativa,m,Vermelho
+04-29,"Santa Catarina de Siena, virgem e doutor da Igreja",Memória,M,Branco
+04-30,Domingo III da Páscoa,—,,Branco
+05-01,Segunda-Feira da Semana III da Páscoa,—,,Branco
+05-01,São José Operário,Memória facultativa,m,Branco
+05-02,"Santo Atanasio, bispo e doutor da Igreja",Memória,M,Branco
+05-03,"Santos Filipe e Tiago, apóstolos",Festa,F,Vermelho
+05-04,Quinta-Feira da Semana III da Páscoa,—,,Branco
+05-05,Sexta-Feira da Semana III da Páscoa,—,,Branco
+05-06,Sábado da Semana III da Páscoa,—,,Branco
+05-07,Domingo IV da Páscoa,—,,Branco
+05-08,Segunda-Feira da Semana IV da Páscoa,—,,Branco
+05-09,Terça-Feira da Semana IV da Páscoa,—,,Branco
+05-10,Quarta-Feira da Semana IV da Páscoa,—,,Branco
+05-10,"São João de Ávila, presbítero e doutor da Igreja",Memória facultativa,m,Branco
+05-11,Quinta-Feira da Semana IV da Páscoa,—,,Branco
+05-12,Sexta-Feira da Semana IV da Páscoa,—,,Branco
+05-12,"Santos Nereu e Aquileu, mártires",Memória facultativa,m,Vermelho
+05-12,"São Pancrácio, mártir",Memória facultativa,m,Vermelho
+05-13,Sábado da Semana IV da Páscoa,—,,Branco
+05-13,Nossa Senhora de Fátima,Memória facultativa,m,Branco
+05-14,Domingo V da Páscoa,—,,Branco
+05-15,Segunda-Feira da Semana V da Páscoa,—,,Branco
+05-16,Terça-Feira da Semana V da Páscoa,—,,Branco
+05-17,Quarta-Feira da Semana V da Páscoa,—,,Branco
+05-18,Quinta-Feira da Semana V da Páscoa,—,,Branco
+05-18,"São João I, papa e mártir",Memória facultativa,m,Vermelho
+05-19,Sexta-Feira da Semana V da Páscoa,—,,Branco
+05-20,Sábado da Semana V da Páscoa,—,,Branco
+05-20,"São Bernardino de Siena, presbítero",Memória facultativa,m,Branco
+05-21,Domingo VI da Páscoa,—,,Branco
+05-22,Segunda-Feira da Semana VI da Páscoa,—,,Branco
+05-22,"Santa Rita de Cássia, religiosa",Memória facultativa,m,Branco
+05-23,Terça-Feira da Semana VI da Páscoa,—,,Branco
+05-24,Quarta-Feira da Semana VI da Páscoa,—,,Branco
+05-25,Quinta-Feira da Semana VI da Páscoa,—,,Branco
+05-25,"Santa Maria Madalena de Pazzi, virgem",Memória facultativa,m,Branco
+05-25,"São Beda Venerável, presbítero e doutor da Igreja",Memória facultativa,m,Branco
+05-25,"São Gregório VII, papa",Memória facultativa,m,Branco
+05-26,"São Filipe Néri, presbítero",Memória,M,Branco
+05-27,Sábado da Semana VI da Páscoa,—,,Branco
+05-27,"Santo Agostinho de Cantuária, bispo",Memória facultativa,m,Branco
+05-28,Ascensão do Senhor,Solenidade,S,Branco
+05-29,Segunda-Feira da Semana VII da Páscoa,—,,Branco
+05-29,"São Paulo VI, papa",Memória facultativa,m,Branco
+05-30,Terça-Feira da Semana VII da Páscoa,—,,Branco
+05-31,Visitação da Nossa Senhora,Festa,F,Branco
+06-01,"São Justino, mártir",Memória,M,Vermelho
+06-02,Sexta-Feira da Semana VII da Páscoa,—,,Branco
+06-02,"Santos Marcelino e Pedro, mártires",Memória facultativa,m,Vermelho
+06-03,"Santos Carlos Lwanga e Companheiros, mártires",Memória,M,Vermelho
+06-04,Domingo de Pentecostes,Solenidade,S,Vermelho
+06-05,"Bem-aventurada Virgem Maria, Mãe da Igreja",Memória,M,Branco
+06-06,Terça-Feira da Semana IX do Tempo Comum,—,,Verde
+06-06,"São Norberto, obispo",Memória facultativa,m,Branco
+06-07,Quarta-Feira da Semana IX do Tempo Comum,—,,Verde
+06-08,Quinta-Feira da Semana IX do Tempo Comum,—,,Verde
+06-08,"Santo Efrém, diácono e doutor da Igreja",Memória facultativa,m,Branco
+06-09,"São José de Anchieta, presbítero",Memória,M,Branco
+06-10,Sábado da Semana IX do Tempo Comum,—,,Verde
+06-10,Nossa Senhora no Sábado,Memória facultativa,m,Branco
+06-11,Santíssima Trindade,Solenidade,S,Branco
+06-12,Segunda-Feira da Semana X do Tempo Comum,—,,Verde
+06-13,"Santo António de Lisboa, presbítero e doutor da Igreja",Memória,M,Branco
+06-14,Quarta-Feira da Semana X do Tempo Comum,—,,Verde
+06-15,Santíssimo Corpo e Sangue de Cristo,Solenidade,S,Branco
+06-16,Sexta-Feira da Semana X do Tempo Comum,—,,Verde
+06-17,Sábado da Semana X do Tempo Comum,—,,Verde
+06-17,Nossa Senhora no Sábado,Memória facultativa,m,Branco
+06-18,Domingo XI do Tempo Comum,—,,Verde
+06-19,Segunda-Feira da Semana XI do Tempo Comum,—,,Verde
+06-19,"São Romualdo, abade",Memória facultativa,m,Branco
+06-20,Terça-Feira da Semana XI do Tempo Comum,—,,Verde
+06-21,"São Luís Gonzaga, religioso",Memória,M,Branco
+06-22,Quinta-Feira da Semana XI do Tempo Comum,—,,Verde
+06-22,"Santos João Fisher, bispo, e Tomás Moro, mártires",Memória facultativa,m,Vermelho
+06-22,"São Paulino de Nola, bispo",Memória facultativa,m,Branco
+06-23,Sagrado Coração de Jesus,Solenidade,S,Branco
+06-24,Nascimento de São João Batista,Solenidade,S,Branco
+06-25,Domingo XII do Tempo Comum,—,,Verde
+06-26,Segunda-Feira da Semana XII do Tempo Comum,—,,Verde
+06-27,Terça-Feira da Semana XII do Tempo Comum,—,,Verde
+06-27,"São Cirilo de Alexandria, bispo e doutor da Igreja",Memória facultativa,m,Branco
+06-28,"Santo Ireneu, bispo, mártir e doutor da Igreja",Memória,M,Vermelho
+06-29,Quinta-Feira da Semana XII do Tempo Comum,—,,Verde
+06-30,Sexta-Feira da Semana XII do Tempo Comum,—,,Verde
+06-30,Primeiros Santos Mártires da Igreja de Roma,Memória facultativa,m,Vermelho
+07-01,Sábado da Semana XII do Tempo Comum,—,,Verde
+07-01,Nossa Senhora no Sábado,Memória facultativa,m,Branco
+07-02,"Santos Pedro e Paulo, apóstolos",Solenidade,S,Vermelho
+07-03,"São Tomé, apóstolo",Festa,F,Vermelho
+07-04,Terça-Feira da Semana XIII do Tempo Comum,—,,Verde
+07-04,Santa Isabel de Portugal,Memória facultativa,m,Branco
+07-05,Quarta-Feira da Semana XIII do Tempo Comum,—,,Verde
+07-05,"Santo António Maria Zaccaria, presbítero",Memória facultativa,m,Branco
+07-06,Quinta-Feira da Semana XIII do Tempo Comum,—,,Verde
+07-06,"Santa Maria Goretti, virgem e mártir",Memória facultativa,m,Vermelho
+07-07,Sexta-Feira da Semana XIII do Tempo Comum,—,,Verde
+07-08,Sábado da Semana XIII do Tempo Comum,—,,Verde
+07-08,"Santos Agostinho Zao Rong, presbítero, e Companheiros, mártires",Memória facultativa,m,Vermelho
+07-08,Nossa Senhora no Sábado,Memória facultativa,m,Branco
+07-09,Domingo XIV do Tempo Comum,—,,Verde
+07-10,Segunda-Feira da Semana XIV do Tempo Comum,—,,Verde
+07-11,"São Bento, abade",Memória,M,Branco
+07-12,Quarta-Feira da Semana XIV do Tempo Comum,—,,Verde
+07-13,Quinta-Feira da Semana XIV do Tempo Comum,—,,Verde
+07-13,Santo Henrique,Memória facultativa,m,Branco
+07-14,Sexta-Feira da Semana XIV do Tempo Comum,—,,Verde
+07-14,"São Camilo de Lellis, presbítero",Memória facultativa,m,Branco
+07-15,"São Boaventura, bispo e doutor da Igreja",Memória,M,Branco
+07-16,Domingo XV do Tempo Comum,—,,Verde
+07-17,"Beatos Inácio de Azevedo, presbítero, e companheiros, mártires",Memória,M,Vermelho
+07-18,Terça-Feira da Semana XV do Tempo Comum,—,,Verde
+07-19,Quarta-Feira da Semana XV do Tempo Comum,—,,Verde
+07-20,Quinta-Feira da Semana XV do Tempo Comum,—,,Verde
+07-20,"Santo Apolinário, bispo e mártir",Memória facultativa,m,Vermelho
+07-21,Sexta-Feira da Semana XV do Tempo Comum,—,,Verde
+07-21,"São Lourenço de Brindes, presbítero e doutor da Igreja",Memória facultativa,m,Branco
+07-22,Santa Maria Madalena,Festa,F,Branco
+07-23,Domingo XVI do Tempo Comum,—,,Verde
+07-24,Segunda-Feira da Semana XVI do Tempo Comum,—,,Verde
+07-24,"São Charbel Makhluf, presbítero",Memória facultativa,m,Branco
+07-25,"São Tiago, apóstolo",Festa,F,Vermelho
+07-26,"Santos Joaquim e Ana, pais da Virgem Santa Maria",Memória,M,Branco
+07-27,Quinta-Feira da Semana XVI do Tempo Comum,—,,Verde
+07-28,Sexta-Feira da Semana XVI do Tempo Comum,—,,Verde
+07-29,"Santos Marta, Maria e Lázaro",Memória,M,Branco
+07-30,Domingo XVII do Tempo Comum,—,,Verde
+07-31,"Santo Inácio de Loiola, presbítero",Memória,M,Branco
+08-01,"Santo Afonso de Ligório, bispo e doutor da Igreja",Memória,M,Branco
+08-02,Quarta-Feira da Semana XVII do Tempo Comum,—,,Verde
+08-02,"Santo Eusébio de Vercelas, bispo",Memória facultativa,m,Branco
+08-02,"São Pedro Juliano Eymard, presbítero",Memória facultativa,m,Branco
+08-03,Quinta-Feira da Semana XVII do Tempo Comum,—,,Verde
+08-04,"São João Maria Vianney, presbítero",Memória,M,Branco
+08-05,Sábado da Semana XVII do Tempo Comum,—,,Verde
+08-05,Dedicação da Basílica de Santa Maria Maior,Memória facultativa,m,Branco
+08-05,Nossa Senhora no Sábado,Memória facultativa,m,Branco
+08-06,Transfiguração do Senhor,Festa,F,Branco
+08-07,Segunda-Feira da Semana XVIII do Tempo Comum,—,,Verde
+08-07,"Santos Sixto II, papa, e Compañeros, mártires",Memória facultativa,m,Vermelho
+08-07,"São Caetano, presbítero",Memória facultativa,m,Branco
+08-08,"São Domingos, presbítero",Memória,M,Branco
+08-09,Quarta-Feira da Semana XVIII do Tempo Comum,—,,Verde
+08-09,"Santa Teresa Benedita da Cruz, virgem e mártir",Memória facultativa,m,Vermelho
+08-10,"São Lourenço, diácono e mártir",Festa,F,Vermelho
+08-11,"Santa Clara, virgem",Memória,M,Branco
+08-12,Sábado da Semana XVIII do Tempo Comum,—,,Verde
+08-12,"Santa Joana Francisca de Chantal, religiosa",Memória facultativa,m,Branco
+08-12,"Santos Ponciano, papa, e Hipólito, presbítero, mártires",Memória facultativa,m,Vermelho
+08-12,Nossa Senhora no Sábado,Memória facultativa,m,Branco
+08-13,Domingo XIX do Tempo Comum,—,,Verde
+08-14,"São Maximiliano Maria Kolbe, presbitero e mártir",Memória,M,Vermelho
+08-15,Terça-Feira da Semana XIX do Tempo Comum,—,,Verde
+08-16,Quarta-Feira da Semana XIX do Tempo Comum,—,,Verde
+08-16,Santo Estêvão da Hungria,Memória facultativa,m,Branco
+08-17,Quinta-Feira da Semana XIX do Tempo Comum,—,,Verde
+08-18,Sexta-Feira da Semana XIX do Tempo Comum,—,,Verde
+08-19,Sábado da Semana XIX do Tempo Comum,—,,Verde
+08-19,"São João Eudes, presbítero",Memória facultativa,m,Branco
+08-19,Nossa Senhora no Sábado,Memória facultativa,m,Branco
+08-20,Assunção da Nossa Senhora,Solenidade,S,Branco
+08-21,"São Pio X, papa",Memória,M,Branco
+08-22,"Virgem Santa Maria, Rainha",Memória,M,Branco
+08-23,"Santa Rosa de Lima, virgem",Festa,F,Branco
+08-24,"São Bartolomeu, apóstolo",Festa,F,Vermelho
+08-25,Sexta-Feira da Semana XX do Tempo Comum,—,,Verde
+08-25,"São José de Calasanz, presbítero",Memória facultativa,m,Branco
+08-25,São Luis de França,Memória facultativa,m,Branco
+08-26,Sábado da Semana XX do Tempo Comum,—,,Verde
+08-26,Nossa Senhora no Sábado,Memória facultativa,m,Branco
+08-27,Domingo XXI do Tempo Comum,—,,Verde
+08-28,"Santo Agostinho, bispo e doutor da Igreja",Memória,M,Branco
+08-29,Martírio de São João Batista,Memória,M,Vermelho
+08-30,Quarta-Feira da Semana XXI do Tempo Comum,—,,Verde
+08-31,Quinta-Feira da Semana XXI do Tempo Comum,—,,Verde
+09-01,Sexta-Feira da Semana XXI do Tempo Comum,—,,Verde
+09-02,Sábado da Semana XXI do Tempo Comum,—,,Verde
+09-02,Nossa Senhora no Sábado,Memória facultativa,m,Branco
+09-03,Domingo XXII do Tempo Comum,—,,Verde
+09-04,Segunda-Feira da Semana XXII do Tempo Comum,—,,Verde
+09-05,Terça-Feira da Semana XXII do Tempo Comum,—,,Verde
+09-05,"Santa Teresa de Calcutá, virgem",Memória facultativa,m,Branco
+09-06,Quarta-Feira da Semana XXII do Tempo Comum,—,,Verde
+09-07,Quinta-Feira da Semana XXII do Tempo Comum,—,,Verde
+09-08,Natividade da Virgem Santa Maria,Festa,F,Branco
+09-09,Sábado da Semana XXII do Tempo Comum,—,,Verde
+09-09,"São Pedro Claver, presbítero",Memória facultativa,m,Branco
+09-09,Nossa Senhora no Sábado,Memória facultativa,m,Branco
+09-10,Domingo XXIII do Tempo Comum,—,,Verde
+09-11,Segunda-Feira da Semana XXIII do Tempo Comum,—,,Verde
+09-12,Terça-Feira da Semana XXIII do Tempo Comum,—,,Verde
+09-12,Santíssimo Nome de Maria,Memória facultativa,m,Branco
+09-13,"São João Crisóstomo, bispo e doutor da Igreja",Memória,M,Branco
+09-14,Exaltação da Santa Cruz,Festa,F,Vermelho
+09-15,Nossa Senhora das Dores,Memória,M,Branco
+09-16,"Santos Cornélio, papa, e Cipriano, bispo, mártires",Memória,M,Vermelho
+09-17,Domingo XXIV do Tempo Comum,—,,Verde
+09-18,Segunda-Feira da Semana XXIV do Tempo Comum,—,,Verde
+09-19,Terça-Feira da Semana XXIV do Tempo Comum,—,,Verde
+09-19,"São Januário, bispo e mártir",Memória facultativa,m,Vermelho
+09-20,"Santos André Kim Taegon, presbítero, Paulo Chong Hasang e Companheiros, mártires",Memória,M,Vermelho
+09-21,"São Mateus, apóstolo e evangelista",Festa,F,Vermelho
+09-22,Sexta-Feira da Semana XXIV do Tempo Comum,—,,Verde
+09-23,"São Pio de Pietrelcina, presbítero",Memória,M,Branco
+09-24,Domingo XXV do Tempo Comum,—,,Verde
+09-25,Segunda-Feira da Semana XXV do Tempo Comum,—,,Verde
+09-26,Terça-Feira da Semana XXV do Tempo Comum,—,,Verde
+09-26,"Santos Cosme e Damião, mártires",Memória facultativa,m,Vermelho
+09-27,"São Vicente de Paulo, presbítero",Memória,M,Branco
+09-28,Quinta-Feira da Semana XXV do Tempo Comum,—,,Verde
+09-28,"Santos Lourenço Ruiz e Companheiros, mártires",Memória facultativa,m,Vermelho
+09-28,"São Venceslau, mártir",Memória facultativa,m,Vermelho
+09-29,"Santos Miguel, Gabriel e Rafael, Arcanjos",Festa,F,Branco
+09-30,"São Jerônimo, presbítero e doutor da Igreja",Memória,M,Branco
+10-01,Domingo XXVI do Tempo Comum,—,,Verde
+10-02,Santos Anjos da Guarda,Memória,M,Branco
+10-03,"Santos André de Soveral, Ambrósio Francisco Ferro, presbíteros, e Companheiros, mártires",Memória,M,Vermelho
+10-04,"São Francisco de Assis, religioso",Memória,M,Branco
+10-05,Quinta-Feira da Semana XXVI do Tempo Comum,—,,Verde
+10-05,"São Benedito, religioso",Memória facultativa,m,Branco
+10-06,Sexta-Feira da Semana XXVI do Tempo Comum,—,,Verde
+10-06,"Santa Faustina Kowalska, virgem",Memória facultativa,m,Branco
+10-06,"São Bruno, presbítero",Memória facultativa,m,Branco
+10-07,Nossa Senhora do Rosário,Memória,M,Branco
+10-08,Domingo XXVII do Tempo Comum,—,,Verde
+10-09,Segunda-Feira da Semana XXVII do Tempo Comum,—,,Verde
+10-09,"Santos Dionísio, bispo, e Companheiros, mártires",Memória facultativa,m,Vermelho
+10-09,"São João Henrique Newman, presbítero e doutor da Igreja",Memória facultativa,m,Branco
+10-09,"São João Leonardo, presbítero",Memória facultativa,m,Branco
+10-10,Terça-Feira da Semana XXVII do Tempo Comum,—,,Verde
+10-11,Quarta-Feira da Semana XXVII do Tempo Comum,—,,Verde
+10-11,"São João XXIII, papa",Memória facultativa,m,Branco
+10-12,Nossa Senhora da Conceição Aparecida,Solenidade,S,Branco
+10-13,Sexta-Feira da Semana XXVII do Tempo Comum,—,,Verde
+10-14,Sábado da Semana XXVII do Tempo Comum,—,,Verde
+10-14,"São Calixto I, papa e mártir",Memória facultativa,m,Vermelho
+10-14,Nossa Senhora no Sábado,Memória facultativa,m,Branco
+10-15,Domingo XXVIII do Tempo Comum,—,,Verde
+10-16,Segunda-Feira da Semana XXVIII do Tempo Comum,—,,Verde
+10-16,"Santa Edviges, religiosa",Memória facultativa,m,Branco
+10-16,"Santa Margarida Maria Alacoque, virgem",Memória facultativa,m,Branco
+10-17,"Santo Inácio de Antioquia, bispo e mártir",Memória,M,Vermelho
+10-18,"São Lucas, evangelista",Festa,F,Vermelho
+10-19,Quinta-Feira da Semana XXVIII do Tempo Comum,—,,Verde
+10-19,"Santos João de Brébeuf, Isaac Jogues, presbíteros, e Companheiros, mártires",Memória facultativa,m,Vermelho
+10-19,"São Paulo da Cruz, presbítero",Memória facultativa,m,Branco
+10-19,"São Pedro de Alcântara, presbítero",Memória facultativa,m,Branco
+10-20,Sexta-Feira da Semana XXVIII do Tempo Comum,—,,Verde
+10-21,Sábado da Semana XXVIII do Tempo Comum,—,,Verde
+10-21,Nossa Senhora no Sábado,Memória facultativa,m,Branco
+10-22,Domingo XXIX do Tempo Comum,—,,Verde
+10-23,Segunda-Feira da Semana XXIX do Tempo Comum,—,,Verde
+10-23,"São João de Capistrano, presbítero",Memória facultativa,m,Branco
+10-24,Terça-Feira da Semana XXIX do Tempo Comum,—,,Verde
+10-24,"Santo Antônio Maria Claret, bispo",Memória facultativa,m,Branco
+10-25,"Santo Antônio de Sant’Ana Galvão, presbítero",Memória,M,Branco
+10-26,Quinta-Feira da Semana XXIX do Tempo Comum,—,,Verde
+10-27,Sexta-Feira da Semana XXIX do Tempo Comum,—,,Verde
+10-28,"Santos Simão e Judas Tadeu, apóstolos",Festa,F,Vermelho
+10-29,Domingo XXX do Tempo Comum,—,,Verde
+10-30,Segunda-Feira da Semana XXX do Tempo Comum,—,,Verde
+10-31,Terça-Feira da Semana XXX do Tempo Comum,—,,Verde
+11-01,Quarta-Feira da Semana XXX do Tempo Comum,—,,Verde
+11-02,Comemoração de Todos os Fiéis Defuntos,—,,Roxo/Preto/Branco
+11-03,Sexta-Feira da Semana XXX do Tempo Comum,—,,Verde
+11-03,"São Martinho de Lima, religioso",Memória facultativa,m,Branco
+11-04,"São Carlos Borromeu, bispo",Memória,M,Branco
+11-05,Todos os Santos,Solenidade,S,Branco
+11-06,Segunda-Feira da Semana XXXI do Tempo Comum,—,,Verde
+11-07,Terça-Feira da Semana XXXI do Tempo Comum,—,,Verde
+11-08,Quarta-Feira da Semana XXXI do Tempo Comum,—,,Verde
+11-09,Dedicação da Basílica de Latrão,Festa,F,Branco
+11-10,"São Leão Magno, papa e doutor da Igreja",Memória,M,Branco
+11-11,"São Martinho de Tours, bispo",Memória,M,Branco
+11-12,Domingo XXXII do Tempo Comum,—,,Verde
+11-13,Segunda-Feira da Semana XXXII do Tempo Comum,—,,Verde
+11-14,Terça-Feira da Semana XXXII do Tempo Comum,—,,Verde
+11-15,Quarta-Feira da Semana XXXII do Tempo Comum,—,,Verde
+11-15,"Santo Alberto Magno, bispo e doutor da Igreja",Memória facultativa,m,Branco
+11-16,Quinta-Feira da Semana XXXII do Tempo Comum,—,,Verde
+11-16,"Santa Gertrudes, virgem",Memória facultativa,m,Branco
+11-16,Santa Margarida da Escócia,Memória facultativa,m,Branco
+11-17,"Santa Isabel da Hungría, religiosa",Memória,M,Branco
+11-18,Sábado da Semana XXXII do Tempo Comum,—,,Verde
+11-18,"Dedicação das Basílicas dos Santos Pedro e Paulo, apóstolos",Memória facultativa,m,Branco
+11-18,Nossa Senhora no Sábado,Memória facultativa,m,Branco
+11-19,Domingo XXXIII do Tempo Comum,—,,Verde
+11-20,Segunda-Feira da Semana XXXIII do Tempo Comum,—,,Verde
+11-21,Apresentação de Nossa Senhora,Memória,M,Branco
+11-22,"Santa Cecília, virgem e mártir",Memória,M,Vermelho
+11-23,Quinta-Feira da Semana XXXIII do Tempo Comum,—,,Verde
+11-23,"São Clemente I, papa e mártir",Memória facultativa,m,Vermelho
+11-23,"São Columbano, abade",Memória facultativa,m,Branco
+11-24,"Santos André Dũng Lạc, presbítero, e Companheiros, mártires",Memória,M,Vermelho
+11-25,Sábado da Semana XXXIII do Tempo Comum,—,,Verde
+11-25,"Santa Catarina de Alexandria, virgem e mártir",Memória facultativa,m,Vermelho
+11-25,Nossa Senhora no Sábado,Memória facultativa,m,Branco
+11-26,"Nosso Senhor Jesus Cristo, Rei do Universo",Solenidade,S,Branco
+11-27,Segunda-Feira da Semana XXXIV do Tempo Comum,—,,Verde
+11-28,Terça-Feira da Semana XXXIV do Tempo Comum,—,,Verde
+11-29,Quarta-Feira da Semana XXXIV do Tempo Comum,—,,Verde
+11-30,"Santo André, apóstolo",Festa,F,Vermelho
+12-01,Sexta-Feira da Semana XXXIV do Tempo Comum,—,,Verde
+12-02,Sábado da Semana XXXIV do Tempo Comum,—,,Verde
+12-02,Nossa Senhora no Sábado,Memória facultativa,m,Branco
+12-03,Domingo I do Advento,—,,Roxo
+12-04,Segunda-Feira da Semana I do Advento,—,,Roxo
+12-04,"São João Damasceno, presbítero e doutor da Igreja",Memória facultativa,m,Branco
+12-05,Terça-Feira da Semana I do Advento,—,,Roxo
+12-06,Quarta-Feira da Semana I do Advento,—,,Roxo
+12-06,"São Nicolau, bispo",Memória facultativa,m,Branco
+12-07,"Santo Ambrósio, bispo e doutor da Igreja",Memória,M,Branco
+12-08,Imaculada Conceição de Nossa Senhora,Solenidade,S,Branco
+12-09,Sábado da Semana I do Advento,—,,Roxo
+12-09,São João Diego,Memória facultativa,m,Branco
+12-10,Domingo II do Advento,—,,Roxo
+12-11,Segunda-Feira da Semana II do Advento,—,,Roxo
+12-11,"São Dâmaso I, papa",Memória facultativa,m,Branco
+12-12,Nossa Senhora de Guadalupe,Festa,F,Branco
+12-13,"Santa Luzia, virgem e mártir",Memória,M,Vermelho
+12-14,"São João da Cruz, presbítero e doutor da Igreja",Memória,M,Branco
+12-15,Sexta-Feira da Semana II do Advento,—,,Roxo
+12-16,Sábado da Semana II do Advento,—,,Roxo
+12-17,Domingo III do Advento,—,,Rosa/Roxo
+12-18,Féria do Advento (Dezembro 18),—,,Roxo
+12-19,Féria do Advento (Dezembro 19),—,,Roxo
+12-20,Féria do Advento (Dezembro 20),—,,Roxo
+12-21,Féria do Advento (Dezembro 21),—,,Roxo
+12-21,"São Pedro Canísio, presbítero e doutor da Igreja",Memória facultativa (reduzida),m*,Roxo
+12-22,Féria do Advento (Dezembro 22),—,,Roxo
+12-23,Féria do Advento (Dezembro 23),—,,Roxo
+12-23,"São João de Quenty, presbítero",Memória facultativa (reduzida),m*,Roxo
+12-24,Domingo IV do Advento,—,,Roxo
+12-25,Natal do Senhor,Solenidade,S,Branco
+12-26,"Santo Estêvão, primeiro mártir",Festa,F,Vermelho
+12-27,"São João, apóstolo e evangelista",Festa,F,Branco
+12-28,"Santos Inocentes, mártires",Festa,F,Vermelho
+12-29,5º dia da Oitava do Natal,—,,Branco
+12-29,"São Tomás Becket, bispo e mártir",Memória facultativa (reduzida),m*,Branco
+12-30,6º dia da Oitava do Natal,—,,Branco
+12-31,"Sagrada Familia de Jesus, Maria e José",Festa,F,Branco
