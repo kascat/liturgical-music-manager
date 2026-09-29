@@ -14,7 +14,7 @@ ao finalizar tarefas relevantes. Para o funcionamento em si, ver `docs/frontend.
     **dourado** aos domingos, senão a **cor do tempo**); **sublinhado** em Festa/Solenidade
     (`ordemDestaque >= 45`); tooltip lista os nomes da data.
   - `/calendario`: lista lateral com **bolinha de cor** (`classeCorDia` + `.ponto-dia`) e
-    todos os dias da data (até 3, excedente como `+N`).
+    todos os dias da data (sem limite).
   - `/dia/[data]`: bolinha de cor antes dos nomes dos demais dias.
   - Nomes da lista lateral e dos subtítulos do dia mostram o **grau** ao lado (`— Grau`).
   - A cor `branco` usa **branco de exibição com borda** na bolinha (e sombra no número do
@@ -195,10 +195,21 @@ Ver `docs/plans/roadmap.md` e os planos ativos em `docs/plans/`. Destaques:
   `...-vigilia`); a **Missa do Dia mantém o nome original**. Vigílias **fixas** ficam no
   **mesmo dia** da celebração e transferem juntas (convenção de slug `-vigilia`); vigílias
   **móveis** ficam na véspera com prioridade 5 (não viram título). A **Páscoa não é
-  duplicada** (Sábado Santo = `quar-s6-sab`). Regra em
-  `docs/calendario-liturgico-brasil.md` §9; implementação em
-  `docs/plans/conteudo-liturgico-por-dia.md` §11. Falta o **seletor** de celebração no
-  dia e a Missa da Aurora/Vigília do Natal.
+  duplicada** (Sábado Santo = `quar-s6-sab`). **Natal completo** (4 formulários):
+  `natal-noite` (60, título de 24/12) + `adv-d24` (féria, 20) + `natal-vigilia` (5,
+  secundária) em 24/12; `natal-do-senhor` (70, título) + `natal-aurora` (60) em 25/12.
+  Regra em `docs/calendario-liturgico-brasil.md` §9; implementação em
+  `docs/plans/conteudo-liturgico-por-dia.md` §11. Falta o **seletor** de celebração no dia.
+- **Advento 17–24/12**: o sistema **não gera** mais a féria semanal ("X-feira da Nª Semana")
+  nesse trecho (exceto o **4º Domingo**, que é mantido). O dia passa a ser só o registro
+  fixo `adv-d17..d24` ("Féria do Advento (N de dezembro)"). Ver
+  `docs/calendario-liturgico-brasil.md` §8.3.
+- **Coleta de conteúdo litúrgico (Pocket Terço)**: cuidados anotados em
+  `docs/liturgia/verificacao-cnbb-pocketterco.md` e no plano
+  `docs/plans/conteudo-liturgico-por-dia.md` §§12–13 (a fonte **não** traz todos os
+  formulários — ex.: Vigília/Aurora do Natal — e a associação ao dia do BD exige
+  verificação cruzada; processo assistido, não automático). Modelo de conteúdo por dia
+  (`DiaConteudo`, com `ciclo` A/B/C e `ferial` I/II) preparado no §3.
 - Transpose por canto na URL; tamanho da fonte.
 - **Carregar mais cantos por momento** na tela do dia (~5 + "Carregar mais" via backend,
   scroll por momento ou sanfoninha) — plano em `docs/plans/dia-carregar-mais-cantos.md`.

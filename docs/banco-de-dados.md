@@ -150,6 +150,10 @@ estruturais, com `slug`/`tipo`/`regra`). `prisma/referencia-dias-liturgicos.ts` 
 
 - `npm run db:sync` — upsert **por slug** (não-destrutivo): atualiza
   nome/tipo/grau/cor/tempo/dataFixa/semana/diaSemana/ordemDestaque/regra e cria faltantes.
+  **Não apaga** dias que saíram do dataset (para preservar `CantoDia`). Se um dia for
+  **removido/renomeado** no dataset, o registro antigo **permanece** — para removê-lo,
+  apague antes as linhas de `Calendario` que o referenciam e depois o dia (o `CantoDia`
+  cai em cascade). Ex.: `pascoa-vigilia` foi descartado e precisou de remoção manual.
 - `npm run db:seed` — idempotente; cria semanas e aplica o dataset (banco vazio ou existente).
 - `npm run db:inferir-grau` — preenche `DiasLiturgicos.grau` a partir do sufixo do nome
   (legado; o dataset já traz o grau explícito).

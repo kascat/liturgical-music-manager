@@ -328,7 +328,17 @@ Variáveis principais em `:root`:
 
 ### Manutenção do motor litúrgico
 - Mudanças de regra litúrgica: altere **somente** `server/utils/liturgical-calendar.ts`
-  e o `prisma/seed.ts` (que cria os dias). Documente a mudança em `docs/calendario-liturgico.md`.
+  e o dataset canônico (o CSV — ver abaixo). Documente em `docs/calendario-liturgico.md`
+  (implementação) e em `docs/calendario-liturgico-brasil.md` (regra/fonte de verdade —
+  inclui **§8 antífonas** e **§9 missas próprias/Vigília/Noite**).
+- **Formulários de Missa (Vigília/Noite/Aurora)**: dias duplicados usam **sufixo no nome**
+  (a Missa do Dia mantém o nome original) e a convenção de `slug` **`-vigilia`** (o motor
+  move o grupo na transferência); vigílias **móveis** ficam na **véspera** com prioridade 5.
+  Ver `docs/calendario-liturgico-brasil.md` §9 e `docs/plans/conteudo-liturgico-por-dia.md` §11.
+- **Coleta de conteúdo (Pocket Terço)**: a fonte **não** traz todos os formulários e a
+  associação ao dia exige **verificação cruzada** (ex.: Natal — "Dia" é a féria, não a
+  "Missa do Dia"). Ver `docs/liturgia/verificacao-cnbb-pocketterco.md` e o plano de
+  conteúdo (`docs/plans/conteudo-liturgico-por-dia.md` §§12–13).
 - **Toda alteração de calendário/liturgia deve estar em conformidade** com o
   diretório de regras `docs/calendario-liturgico-brasil.md` (fonte de verdade das
   datas, precedência e transferências — CNBB).

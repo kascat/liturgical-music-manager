@@ -212,4 +212,12 @@ ok(destinoSolenidade(2024, 3, 19, '03-19') === null, 'São José 2024 (3ª-feira
 ok(destinoSolenidade(2008, 3, 19, '03-19') === '2008-03-15', 'São José 2008 (Semana Santa) → sábado antes de Ramos')
 ok(destinoSolenidade(2008, 3, 25, '03-25') === '2008-03-31', 'Anunciação 2008 (Oitava da Páscoa) → 2ª após 2º Dom. da Páscoa')
 
+// ── Advento 17–24/12: féria por DATA (sem semana), exceto o Domingo ───────────
+ok(obterQueryDiaLiturgico('2026-12-16').semanaNumero === 3, '2026-12-16 = 3ª semana do Advento')
+ok(obterQueryDiaLiturgico('2026-12-17').semanaNumero === undefined, '2026-12-17 = féria por data (sem semana)')
+ok(obterQueryDiaLiturgico('2026-12-19').semanaNumero === undefined, '2026-12-19 = féria por data (sem semana)')
+ok(obterQueryDiaLiturgico('2026-12-20').semanaNumero === 4 && obterQueryDiaLiturgico('2026-12-20').diaSemana === 0, '2026-12-20 = 4º Domingo do Advento (semana 4)')
+ok(obterQueryDiaLiturgico('2025-12-21').semanaNumero === 4 && obterQueryDiaLiturgico('2025-12-21').diaSemana === 0, '2025-12-21 = 4º Domingo do Advento (semana 4)')
+ok(obterQueryDiaLiturgico('2025-12-22').semanaNumero === undefined, '2025-12-22 = féria por data (sem semana)')
+
 console.log(`🎉 ${passou} verificações passaram.`)

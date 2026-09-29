@@ -251,6 +251,12 @@ Valores usados pelo sistema (`PRIORIDADES_LITURGICAS` em `constants/liturgia.ts`
 | 8 | Memórias facultativas | n.12 |
 | 5 | Vigília (formulário secundário) | exceção do sistema (§9) |
 
+> **Duas fontes de prioridade (manter em sincronia):** ao criar/alterar uma faixa, atualize
+> **as duas** — `PRIORIDADES_LITURGICAS` (`constants/liturgia.ts`, usada no admin/exibição)
+> **e** `GRAU_PRIORIDADE` do gerador (`scripts/gerar-dados-dias-liturgicos.ts`, que grava
+> `ordemDestaque` no dataset) — e regenere o dataset + `db:sync`. Os dias **móveis**
+> definem a `ordem` direto no gerador (ex.: `movel({ ..., ordem })`).
+
 ### 6.2 Desvios intencionais/observados do sistema
 
 - **n.2 em três faixas (90/85/80)**: a tabela trata o n.2 como um único grau. Separar
@@ -331,21 +337,24 @@ antífona (vínculo por dia/semana, ver `docs/plans/conteudo-liturgico-por-dia.m
   textos fixos buscados por **dia da semana** (ex.: segunda-feira da 1ª Semana do
   Advento, terça-feira da 2ª Semana do Advento).
 
-### 8.3 Advento (2ª parte — 17 a 23/12): organização por data fixa
-- De **17 a 23 de dezembro** (a "reta final"), o Missal Romano **interrompe a contagem
+### 8.3 Advento (2ª parte — 17 a 24/12): organização por data fixa
+- De **17 a 24 de dezembro** (a "reta final"), o Missal Romano **interrompe a contagem
   das semanas** e passa a organizar as missas **estritamente pelo dia do mês**. Busca-se
   o título "**Dia 17 de dezembro**", "**Dia 18 de dezembro**", …, **independentemente de
   qual dia da semana** caia no calendário civil.
 - É nesta seção por **data fixa** que se encontram as célebres **Antífonas do Ó** na
   **aclamação ao Evangelho**, além de antífonas de **entrada** e de **comunhão** próprias
   de cada um desses dias da contagem regressiva para o Natal.
-- São **férias privilegiadas** (`ordemDestaque` 20 — ver §6). O **24/12** (véspera do
-  Natal) tem formulário próprio e **não** entra nas Antífonas do Ó.
+- São **férias privilegiadas** (`ordemDestaque` 20 — ver §6). O **24/12** tem a **féria do
+  dia** + a **Missa da Vigília** (formulário secundário, 5) + a **Missa da Noite** (60) —
+  ver §9.
 
-> **Consequência para o sistema:** de 17 a 23/12 **não** é possível vincular antífonas
-> nem cantos "por dia da semana" (o dia do mês cai em dias da semana diferentes a cada
-> ano). O vínculo tem de ser pela **data fixa do mês** — via **dias litúrgicos fixos**
-> (`dataFixa` 12-17..12-23). Solução de modelagem em
+> **No sistema:** de **17 a 24/12** (exceto o **Domingo**) **não** se gera a féria semanal
+> ("X-feira da Nª Semana do Advento"); o dia é o registro fixo **`adv-d17..d24`**
+> ("Féria do Advento (N de dezembro)"). O **4º Domingo do Advento** (que pode cair de
+> 18 a 24/12) é mantido como Domingo (semana 4) e, nele, o formulário "Dia N de dezembro"
+> **não** se aplica. Motivo: no trecho por data, o vínculo de antífonas/cantos é pela
+> **data fixa** (o dia do mês cai em dias da semana diferentes a cada ano) — ver
 > `docs/plans/conteudo-liturgico-por-dia.md` §10.
 
 ---
@@ -380,11 +389,23 @@ exibir/planejar será feita por um seletor (etapa futura).
 | Santos Pedro e Paulo (29/06) | Vigília + Dia | ambos na **data da solenidade** (transferem juntos ao domingo) |
 | Assunção (15/08) | Vigília + Dia | ambos na **data da solenidade** (transferem juntos) |
 | Todos os Santos (01/11) | Vigília + Dia | ambos na **data da solenidade** (transferem juntos) |
-| Natal | Missa da Noite (noite de 24/12) + Missa do Dia (25/12) | `natal-noite` (12-24) / `natal-do-senhor` (12-25) |
+| Natal | **4 formulários**: Vigília (tarde de 24/12), Noite (24→25), Aurora (amanhecer de 25/12) e Dia (25/12) | `natal-vigilia`/`natal-noite` (12-24) · `natal-aurora`/`natal-do-senhor` (12-25) |
 
-> O **dia 24/12** tem dois itens: a **féria do Advento** `adv-d24` ("Féria do Advento
-> (24 de dezembro)") e a **`natal-noite`** ("Natal do Senhor (Missa da Noite)"). A
-> Missa da Aurora e a Vigília do Natal ainda **não** estão modeladas.
+> **Natal — como fica no sistema:**
+> - **24/12**: `adv-d24` = **Féria do Advento** (20; "Missa do dia" — Evangelho
+>   **Lc 1,67-79**) + `natal-noite` = **Missa da Noite** (60, **título do dia** —
+>   Evangelho **Lc 2,1-14**) + `natal-vigilia` = **Missa da Vigília** (5, formulário
+>   secundário — Evangelho **Mt 1**).
+> - **25/12**: `natal-do-senhor` = **Missa do Dia** (70, **título** — Evangelho **Jo 1**)
+>   + `natal-aurora` = **Missa da Aurora** (60 — Evangelho **Lc 2,15-20**).
+>
+> A **Vigília** fica com prioridade baixa (5) porque o Pocket Terço/CNBB exibe a **Missa da
+> Noite** como a celebração do dia 24; a Vigília é um formulário próprio adicional.
+>
+> **Atenção (fonte Pocket Terço/CNBB):** em 24/12 o site exibe apenas **"Dia"** (a féria)
+> e **"Noite"**; **não** exibe a **Vigília** nem a **Aurora**. Essas duas são formulários
+> próprios do Missal e precisam ser conferidos em outra fonte ao coletar conteúdo — ver
+> `docs/liturgia/verificacao-cnbb-pocketterco.md` e §12 do plano de conteúdo.
 
 ### 9.3 Ancoragem e exibição
 - **Vigílias de data fixa** (São João Batista, SP&Paulo, Assunção, Todos os Santos):

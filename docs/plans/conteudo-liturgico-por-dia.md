@@ -294,12 +294,77 @@ Natal, `nat-oitava-d2..d7`, com `dataFixa` 12-26..12-31):
 - **Vigílias móveis** (Pentecostes/Epifania) permanecem na **véspera** com
   `ordemDestaque` **5**: **não** viram título do dia anterior (a féria é), mas aparecem
   como formulário da data. **Páscoa** não tem duplicata (Sábado Santo = `quar-s6-sab`).
-- **Natal**: `natal-noite` (24/12) é o título do dia 24; `adv-d24` é a féria do dia.
+- **Natal** (4 formulários): `natal-noite` (60, **título de 24/12**), `adv-d24` (féria, 20)
+  e `natal-vigilia` (5, secundária) em **24/12**; `natal-do-senhor` (70, título) e
+  `natal-aurora` (60) em **25/12**. A Vigília fica em 5 porque a Noite é a celebração
+  exibida pela fonte (Pocket Terço/CNBB) — ver §12.
 - Ex.: 14/08/2026 **não** mostra mais a Assunção (vai para 16/08 com a Missa do Dia);
   28/06/2026 → Missa do Dia + Vigília; 04/04/2026 (Sábado Santo) → só `quar-s6-sab`
   (a Páscoa não é duplicada).
 
 ### 11.3 Pendências
-- Missa da **Aurora** e **Vigília** do Natal (4 formulários) não modeladas.
 - Seletor de celebração no dia + filtro no `DiaConteudo`/cantos por formulário.
 - O seletor deve trocar o **título** do dia entre os formulários disponíveis.
+- Preencher o **conteúdo** (leituras/antífonas) de cada formulário — ver §§12–13.
+
+---
+
+## 12. Coleta de conteúdo (Pocket Terço e outras fontes) — cuidados
+
+> Referência: `docs/liturgia/verificacao-cnbb-pocketterco.md`. Fonte primária CNBB:
+> `https://pocketterco.com.br/liturgia/DD/MM/AAAA`. **Cruzar com outras fontes confiáveis.**
+
+### 12.1 O que o Pocket Terço NÃO garante
+- **Nem toda celebração tem a liturgia completa no site.** Em dias com **mais de um
+  formulário** (Natal — Vigília/Noite/Aurora/Dia; vigílias de solenidades; Vigília Pascal),
+  o site costuma exibir **apenas um ou dois**. **Anotar as celebrações/dias que ficarem
+  faltando** e buscar a liturgia em outra fonte.
+- **Exemplo real (24/12/2025):** o Pocket Terço exibe **"Dia"** = féria do Advento
+  (**Lc 1,67-79**) e **"Noite"** = Missa da Noite (**Lc 2,1-14**). **Não** exibe a
+  **Missa da Vigília** (Mt 1) nem a **Aurora** (Lc 2,15-20).
+- **Cuidado ao associar**: casar a liturgia exibida com o **dia certo do BD**. No exemplo,
+  o "Dia" **não** é a "Missa do Dia do Natal" — é a **féria** (`adv-d24`); e a "Noite" é a
+  `natal-noite` (não a `natal-vigilia`). Erro comum: colar o "Dia" em `natal-do-senhor` ou
+  a "Noite" em `natal-vigilia`.
+
+### 12.2 Verificação cruzada (obrigatória)
+- Conferir **leituras, salmo, aclamação (versículo), evangelho, antífonas e orações** em
+  **pelo menos duas fontes** confiáveis, além do Pocket Terço (edições oficiais
+  CNBB/Missal Romano; lecionário/liturgia das horas citando a fonte).
+- Registrar **fonte** e **observação** em cada registro (`DiaConteudo.fonte/observacao`).
+- Só cadastrar após o conteúdo **bater** entre as fontes; em divergência, anotar e **não**
+  cadastrar.
+
+### 12.3 Processo sugerido (não é cadastro automático)
+1. Coletar **por data** (`DD/MM/AAAA`) e **salvar em arquivo** nomeado pela **data
+   litúrgica** (ex.: `2025-12-24.json`/`.md` ou `<dia-slug>-<ano>.<ext>`), cobrindo
+   **2021 → atual** (e anos variáveis relevantes).
+2. Buscar **vários dias por vez** (ex.: um mês) para agilizar, mas **sem** gravar direto
+   no BD.
+3. **Análise humana/assistida** decidindo o que é próprio do dia, qual ciclo (A/B/C) ou
+   par/ímpar, e qual antífona/formulário corresponde — **antes** de gerar o dataset.
+4. Gerar `docs/liturgia/dias-conteudo.csv` e sincronizar no mesmo padrão do `db:sync`
+   (upsert **não-destrutivo**, por chave).
+
+---
+
+## 13. Regras de ciclo (A/B/C e par/ímpar) aplicadas ao conteúdo
+
+> Regras litúrgicas na íntegra em `docs/calendario-liturgico-brasil.md` §8.
+
+| Tipo de dia | Leituras | Salmo | Evangelho | Antífonas | Campo no conteúdo |
+|---|---|---|---|---|---|
+| Domingo / Solenidade | **A/B/C** | A/B/C | A/B/C | entrada **fixa**; comunhão A/B/C só no Advento/Quaresma | `ciclo = 'A'\|'B'\|'C'` |
+| Féria (2ª–sáb) | **I/II** (par/ímpar) na 1ª leitura; demais próprias | I/II (1ª leitura) | **próprio** (não varia por ciclo) | **estáticas** (não variam por par/ímpar) | `ferial = 'I'\|'II'` |
+| Memória/Festa/Próprio | próprio | próprio | próprio | próprio/Comum | `ciclo`/`ferial` nulos |
+
+- **A/B/C** = ciclo do **ano litúrgico** (`utils/liturgia.ts` → `anoLiturgico`), não o civil.
+- **I/II (par/ímpar)** = paridade do **ano litúrgico** (`anoParImpar`); aplicar **somente**
+  à **1ª leitura e ao salmo** das férias — **evangelho e antífonas não mudam**.
+- **Tempo Comum/Natal/Páscoa (féria)**: sem textos próprios → **regra da extensão**
+  (repetem as antífonas do domingo anterior) — referenciar em vez de duplicar.
+- **Modelo**: relação `DiaConteudo` (§3), **aditiva** — mantém `DiasLiturgicos` enxuto
+  (1:N dia → conteúdo; cada linha tem `ciclo`/`ferial`/`tipo`/`ordem`). Colocar tudo em
+  colunas de `DiasLiturgicos` incharia a tabela (vários tipos × ciclos por dia).
+- **Consultar sempre pelo dia + ciclo/ferial da data** no servidor
+  (`utils/liturgia.ts`), como já é feito para os cantos (`CantoDia.anos`).

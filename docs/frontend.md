@@ -149,8 +149,8 @@ menu expansivo **Cantos** (Buscar cantos / Listas de cantos) e botão **Entrar**
   os **nomes de todos os dias** da data.
 - **Coluna à direita** lista todos os dias do mês, recebidos pelo evento `carregado`:
   **bolinha de cor** (cor do dia; fallback para a cor do tempo) + **nome com o grau ao
-  lado** (`— Solenidade`, `— Memória`...), com **até 3 dias** por data (ordenados por
-  prioridade; excedente como `+N`). A cor `branco` na bolinha usa **branco de exibição com
+  lado** (`— Solenidade`, `— Memória`...), com **todos os dias** da data (ordenados por
+  prioridade). A cor `branco` na bolinha usa **branco de exibição com
   borda** (`--cor-branco-ponto`/`--cor-branco-borda`). Cada dia é um link (`/dia/<data>`) —
   **texto copiável** (não é botão) — e só leva **negrito** quando `ordemDestaque >= 45`;
   a **data** fica em negrito aos **domingos**; entre as datas há um **divisor sutil**. A

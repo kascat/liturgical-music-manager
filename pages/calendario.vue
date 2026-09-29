@@ -30,7 +30,6 @@
                   </span>
                 </NuxtLink>
                 <span v-if="!d.dias.length" class="dia-lista-nome">—</span>
-                <span v-if="d.restantes > 0" class="dia-lista-mais">+{{ d.restantes }}</span>
               </span>
             </div>
           </div>
@@ -59,8 +58,6 @@ const tituloMes = computed(() => {
   return d.toLocaleDateString('pt-BR', { month: 'long', year: 'numeric' })
 })
 
-const LIMITE_DIAS = 3
-
 const diasLista = computed(() => {
   const p = mesDados.value
   if (!p) return []
@@ -70,14 +67,12 @@ const diasLista = computed(() => {
     const dataStr = `${p.ano}-${String(p.mes).padStart(2, '0')}-${String(n).padStart(2, '0')}`
     const info = p.dados[dataStr] || {}
     const d = new Date(p.ano, p.mes - 1, n)
-    const todos = info.dias || []
     return {
       dataStr,
       label: d.toLocaleDateString('pt-BR', { weekday: 'short', day: '2-digit' }),
       isDomingo: info.isDomingo || false,
       tempo: info.tempo || '',
-      dias: todos.slice(0, LIMITE_DIAS),
-      restantes: Math.max(0, todos.length - LIMITE_DIAS),
+      dias: info.dias || [],
     }
   })
 })
@@ -106,7 +101,6 @@ a.dia-lista-nome:hover { color: var(--text-primary); text-decoration: underline;
 .dia-lista-nome.destaque { color: var(--text-primary); font-weight: 600; }
 .dia-lista-nome-txt { min-width: 0; }
 .dia-lista-grau { color: var(--text-muted); font-weight: 400; font-size: 0.72rem; }
-.dia-lista-mais { font-size: 0.7rem; color: var(--text-muted); padding-left: 1rem; }
 
 @media (max-width: 900px) {
   .calendario-layout { display: block; }

@@ -222,6 +222,13 @@ function calcularSemanaEEspecial(
   tempo: TempoLiturgico
 ): { semanaNumero?: number } {
   if (tempo === 'advento') {
+    // De 17 a 24/12 o Missal organiza a Missa por DATA (não por semana): a féria do dia
+    // é o registro fixo `adv-d17..d24`. Portanto NÃO existe "X-feira da Nª Semana" nesse
+    // trecho — exceto o **Domingo** (4º Domingo do Advento), que mantém a semana.
+    // Ver `docs/calendario-liturgico-brasil.md` §8.3.
+    if (d.getUTCMonth() === 11 && d.getUTCDate() >= 17 && d.getUTCDate() <= 24 && d.getUTCDay() !== 0) {
+      return {}
+    }
     const diffDias = Math.floor((d.getTime() - datas.inicioAdvento.getTime()) / MS_DIA)
     return { semanaNumero: Math.min(Math.floor(diffDias / 7) + 1, 4) }
   }
@@ -501,6 +508,9 @@ export async function gerarCalendarioAno(ano: number): Promise<number> {
     const fixas = await prisma.diasLiturgicos.findMany({ where: { dataFixa: q.dataFixaMM_DD } })
     for (const f of fixas) {
       if (saindoHoje?.has(f.id)) continue // solenidade transferida para outra data
+      // No Domingo (4º Domingo do Advento) o formulário "Dia N de dezembro" (féria por
+      // data, `adv-d17..d24`) não é usado — o Domingo tem precedência (§8.3).
+      if (q.diaSemana === 0 && f.slug.startsWith('adv-d')) continue
       adicionar(f.id)
     }
 

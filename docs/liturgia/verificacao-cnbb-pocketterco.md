@@ -74,13 +74,33 @@ Confirmado em:
   (abaixo do conteúdo, com o grau); o domingo permanece como celebração principal.
   Portanto o sistema **não** deve omitir a memória só por ser domingo.
 
-## Próxima etapa de conferência (anotado — não urgente)
+## Próxima etapa de conferência: coleta de conteúdo (anotado — não urgente)
 
-- **Percorrer todos os dias de um ano** no `pocketterco`
-  (`.../liturgia/DD/MM/AAAA`) para capturar o **conteúdo litúrgico completo** (antífonas,
-  leituras, orações), pois há antífonas/leituras próprias de **solenidades e festas** (não da
-  féria) que precisam ser confirmadas.
-- **Repetir em mais anos** para cobrir datas que variam e celebrações **omitidas** em certos
-  anos (ex.: dias que caem em domingo/solenidade), consultando pontualmente as dúvidas.
-- Objetivo futuro: uma base de conteúdo litúrgico por dia, além dos metadados (nome/grau/cor).
+- **Percorrer todos os dias** no `pocketterco` (`.../liturgia/DD/MM/AAAA`) para capturar o
+  **conteúdo litúrgico completo** (antífonas, leituras, salmo, aclamação, evangelho,
+  orações) — há textos próprios de **solenidades e festas** (não da féria).
+- Cobertura sugerida: **2021 → atual** (e anos variáveis relevantes), repetindo em mais
+  anos para datas que variam e celebrações **omitidas** em certos anos.
+- Objetivo: base de conteúdo litúrgico por dia (ver plano
+  [`../plans/conteudo-liturgico-por-dia.md`](../plans/conteudo-liturgico-por-dia.md) §§12–13).
+
+### ⚠️ Cuidados ao coletar (importante)
+
+1. **Nem toda celebração tem a liturgia completa no site.** Em dias com **mais de um
+   formulário** (Natal — Vigília/Noite/Aurora/Dia; vigílias; Vigília Pascal), o site costuma
+   exibir **apenas um ou dois**. **Anotar os dias/celebrações faltantes** e buscar a
+   liturgia em **outra fonte**.
+   - **24/12/2025 (exemplo real):** o site traz **"Dia"** = **féria do Advento**
+     (`Lc 1,67-79`) e **"Noite"** = **Missa da Noite** (`Lc 2,1-14`). **Não** traz a
+     **Missa da Vigília** (`Mt 1`) nem a **Aurora** (`Lc 2,15-20`) — ficam pendentes de
+     consulta em outra fonte.
+2. **Cuidado ao associar a liturgia ao dia do BD.** O rótulo do site ("Dia"/"Noite") **não**
+   corresponde necessariamente ao registro do sistema. No exemplo, "Dia" é a **féria**
+   (`adv-d24`), não a "Missa do Dia do Natal"; "Noite" é `natal-noite`, não `natal-vigilia`.
+3. **Verificação cruzada obrigatória:** conferir leituras, salmo, **versículo de aclamação**,
+   evangelho, antífonas e orações em **≥ 2 fontes** confiáveis (CNBB/Missal oficial etc.)
+   antes de cadastrar; registrar a fonte e divergências em `observação`.
+4. **Processo não automático:** baixar **vários dias por vez** e salvar em arquivos nomeados
+   pela data/dia litúrgico; a decisão final de "qual texto é o do dia/qual ciclo" é
+   **analisada** (humana/assistida) antes de montar o dataset — **não** gravar direto no BD.
 

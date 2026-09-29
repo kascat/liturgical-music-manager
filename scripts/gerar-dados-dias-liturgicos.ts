@@ -241,9 +241,19 @@ fixoExtra({ slug: 'natividade-de-sao-joao-batista-vigilia', nome: 'Natividade de
 fixoExtra({ slug: 'santos-pedro-e-sao-paulo-vigilia', nome: 'Santos Pedro e Paulo, apóstolos (Missa da Vigília)', grau: 'Solenidade', sigla: 'S', cor: 'vermelho', dataFixa: '06-29', ordem: 60, regra: 'vigilia-solenidade' })
 fixoExtra({ slug: 'assuncao-vigilia', nome: 'Assunção de Nossa Senhora (Missa da Vigília)', grau: 'Solenidade', sigla: 'S', cor: 'branco', dataFixa: '08-15', ordem: 60, regra: 'vigilia-solenidade' })
 fixoExtra({ slug: 'todos-os-santos-vigilia', nome: 'Todos os Santos (Missa da Vigília)', grau: 'Solenidade', sigla: 'S', cor: 'branco', dataFixa: '11-01', ordem: 60, regra: 'vigilia-solenidade' })
-// Missa da Noite do Natal: caso específico — a noite de 24/12 (a Féria do dia 24 é a
-// "(Missa do dia)" e o dia 25 é a "(Missa do Dia)"; a noite fica no dia 24).
+// Natal tem 4 formulários (Missal): Vigília (tarde/noite de 24/12), Noite (24→25),
+// Aurora (amanhecer de 25/12) e Dia (25/12). O dia 24 também tem a Féria do Advento
+// (`adv-d24`, "Missa do dia" — Evangelho Lc 1,67-79), que é a liturgia diurna do dia 24.
+// Ver `docs/calendario-liturgico-brasil.md` §9 e `docs/liturgia/verificacao-cnbb-pocketterco.md`.
+//
+// ATENÇÃO: o Pocket Terço (CNBB) exibe em 24/12 apenas "Dia" (féria) e "Noite"; NÃO
+// exibe a Vigília nem a Aurora. São formulários próprios do Missal (Evangelhos Mt 1 e
+// Lc 2,15-20) — ao coletar conteúdo, confirmar em outra fonte (ver §12 do plano).
+// Vigília (5 = formulário secundário, abaixo da Noite): o Pocket Terço/CNBB exibe a
+// Missa da Noite como a celebração do dia 24 — ver §12 do plano de conteúdo.
+fixoExtra({ slug: 'natal-vigilia', nome: 'Natal do Senhor (Missa da Vigília)', grau: 'Solenidade', sigla: 'S', cor: 'branco', dataFixa: '12-24', ordem: 5, regra: 'missa-vigilia-natal' })
 fixoExtra({ slug: 'natal-noite', nome: 'Natal do Senhor (Missa da Noite)', grau: 'Solenidade', sigla: 'S', cor: 'branco', dataFixa: '12-24', ordem: 60, regra: 'missa-noturna-natal' })
+fixoExtra({ slug: 'natal-aurora', nome: 'Natal do Senhor (Missa da Aurora)', grau: 'Solenidade', sigla: 'S', cor: 'branco', dataFixa: '12-25', ordem: 60, regra: 'missa-aurora-natal' })
 
 // ─────────────────────────────────────────────────────────────────────────────
 // 2) Móveis (slug = código de resolução do motor)

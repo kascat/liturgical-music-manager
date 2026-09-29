@@ -79,7 +79,10 @@ Retorna as datas do ano em `Date` (UTC, hora 12:00):
 5. Senão: Tempo Comum.
 
 ### Número da semana (`calcularSemanaEEspecial`)
-- **Advento**: semana = `floor(diff desde inicioAdvento / 7) + 1`, máximo 4.
+- **Advento**: semana = `floor(diff desde inicioAdvento / 7) + 1`, máximo 4. **Exceção**:
+  de **17 a 24/12** (exceto o **Domingo**) não há semana — a Missa segue a **data fixa**
+  (`adv-d17..d24`); o 4º Domingo do Advento (18–24/12) mantém a semana 4.
+  Ver `calendario-liturgico-brasil.md` §8.3.
 - **Natal**: classificado por faixa usando Epifania/Batismo:
   - Oitava (26–31/12), Natal (25/12), Mãe de Deus (01/01), Epifania e Batismo →
     **sem semana** (resolvidos por `dataFixa`/`slug` no gerador).
@@ -139,6 +142,12 @@ Mapeia a data real de cada celebração móvel para o seu **slug**. A lista dos 
 > fontes GCatholic/CNBB usadas); `DOMINGO_PALAVRA_DE_DEUS` é tema do 3º domingo do
 > TC (sem dia próprio).
 
+> **Limitação do `mapSlugsPorData`:** devolve **um slug por data** (`Map<string, string>`
+> — `obterQueryDiaLiturgico().slug` é único). **Não** dá para ter **duas** celebrações
+> móveis resolvidas por slug na **mesma data**. Para duplicar formulários de um móvel,
+> use datas distintas (véspera, como as vigílias de Pentecostes/Epifania) ou o padrão de
+> **formulários fixos** (`dataFixa`) + grupo `-vigilia` (ver §"Formulários de Missa").
+
 ### Consulta principal (`obterQueryDiaLiturgico(dataStr)`)
 Retorna `{ tempo, semanaNumero?, diaSemana, slug?, dataFixaMM_DD }`.
 Usado pelas rotas para o lookup na tabela `DiasLiturgicos`/`Calendario`.
@@ -196,6 +205,23 @@ IDs deduplicados.
   antes/depois da Epifania" (ver "Número da semana").
 - Cristo Rei: último domingo do Tempo Comum — sempre a 34ª semana.
 - Domingo da Palavra de Deus: 3º domingo do Tempo Comum (tema; sem dia próprio).
+- **Advento 17–24/12 (féria por data)**: nesse trecho **não** há semana (exceto o **4º
+  Domingo**, que fica na semana 4) — `calcularSemanaEEspecial` devolve `{}` para os dias
+  17–24/12 que **não** são domingo. O dia é o registro fixo `adv-d17..d24` ("Féria do
+  Advento (N de dezembro)"). No gerador, os `adv-d*` são **omitidos no Domingo** (`slug`
+  começa com `adv-d`), pois o Domingo tem precedência. Ver `calendario-liturgico-brasil.md`
+  §8.3.
+- **Formulários de Missa (Vigília/Noite/Aurora)** — ver `calendario-liturgico-brasil.md` §9:
+  - Vigílias de **data fixa** (São João Batista, SP&Paulo, Assunção, Todos os Santos)
+    compartilham a `dataFixa` da solenidade e **transferem em grupo** com ela: em
+    `calcularTransferenciasSolenidades`, os dias cujo `slug` termina em `-vigilia`
+    acompanham a solenidade base para o **mesmo destino** (saindo da origem e chegando lá).
+  - Vigílias **móveis** (Pentecostes, Epifania) resolvidas por **slug** na **véspera**
+    (`mapSlugsPorData`) com `ordemDestaque` 5 — aparecem na data, mas **não viram título**.
+  - **Páscoa** não é duplicada: o Sábado Santo (`quar-s6-sab`, "Sábado Santo — Vigília
+    Pascal") é a única missa.
+  - **Natal** (4 formulários): `natal-noite` (24/12, título), `natal-vigilia` (24/12, 5),
+    `natal-do-senhor` (25/12, título) e `natal-aurora` (25/12).
 - **Precedência/transferência de solenidades fixas sobre domingos fortes**
   (implementado): domingos de Advento/Quaresma/Páscoa têm precedência sobre
   solenidades fixas (`ordemDestaque >= 70`), que transferem:
