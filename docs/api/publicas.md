@@ -86,11 +86,12 @@ são usados só no servidor para montar `grupos`.
 ### `GET /api/calendario/mes?ano=2026&mes=3`
 Dados do calendário mensal (home, `/calendario`, coluna lateral do dia).
 Query: `ano` (obrigatório), `mes` 1–12 (obrigatório).
-Resposta: `{ "YYYY-MM-DD": { tempo, nome, ordemDestaque, cor, isDestaque } }` para cada dia do mês.
-- `tempo`: tempo litúrgico (motor); `nome`: nome do dia de maior prioridade (ou `null`);
-  `ordemDestaque`: prioridade da entrada escolhida; `cor`: cor litúrgica cadastrada no dia
-  (ou `null`, caindo no fallback para a cor do tempo no front);
-- `isDestaque` = domingo **ou** `ordemDestaque >= 45` (Festas).
+Resposta: `{ "YYYY-MM-DD": { tempo, isDomingo, dias: [...] } }` para cada dia do mês.
+- `tempo`: tempo litúrgico (motor); `isDomingo`: se a data é domingo.
+- `dias`: lista dos dias litúrgicos da data, **ordenada por prioridade** (`ordemDestaque`
+  desc), cada um com `{ nome, cor, grau, ordemDestaque }`. `cor` é a **cor efetiva** do dia
+  (memórias em Advento/Quaresma assumem a cor do tempo — `corEfetiva`); `null` quando não há
+  cor definida (o front cai na cor do tempo). O primeiro item é o **dia principal**.
 - Faz **uma única consulta** por mês (sem N+1).
 
 ## Destaques

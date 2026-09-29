@@ -18,15 +18,16 @@
         :key="dia.numero"
         class="dia-btn"
         type="button"
-        :title="dadosDia(dia.dataStr)?.nome || undefined"
+        :title="tituloDia(dia.dataStr)"
         :class="[
-          classeCor(dadosDia(dia.dataStr)),
+          classeTempo(dadosDia(dia.dataStr)),
           { 'hoje': dia.dataStr === dataHoje },
           { 'selecionado': diaSelecionado === dia.dataStr },
         ]"
+        :style="estiloDia(dia.dataStr)"
         @click="selecionarDia(dia.dataStr)"
       >
-        <span class="dia-numero" :class="{ 'dia-destaque-num': dadosDia(dia.dataStr)?.isDestaque }">
+        <span class="dia-numero" :class="{ 'dia-festa': sublinhadoDia(dia.dataStr), 'dia-branco': ehBranco(dia.dataStr) }">
           {{ dia.numero }}
         </span>
       </button>
@@ -70,7 +71,19 @@ const anoAtual = ref(base.getFullYear())
 const mesAtual = ref(base.getMonth() + 1)
 const diaSelecionado = ref<string | null>(props.dataInicial ?? null)
 const loadingMes = ref(false)
-const dadosMes = ref<Record<string, { tempo: string; nome: string | null; ordemDestaque: number; cor: string | null; isDestaque: boolean }>>({})
+
+interface DiaCalendario {
+  nome: string
+  cor: string | null
+  grau: string | null
+  ordemDestaque: number
+}
+interface InfoDia {
+  tempo: string
+  isDomingo: boolean
+  dias: DiaCalendario[]
+}
+const dadosMes = ref<Record<string, InfoDia>>({})
 
 const tituloMes = computed(() => {
   const d = new Date(anoAtual.value, mesAtual.value - 1, 1)
@@ -89,12 +102,42 @@ const diasDoMes = computed(() => {
 const offsetDias = computed(() => new Date(anoAtual.value, mesAtual.value - 1, 1).getDay())
 
 function dadosDia(dataStr: string) { return dadosMes.value[dataStr] }
+function diaPrincipal(dataStr: string): DiaCalendario | null {
+  return dadosMes.value[dataStr]?.dias?.[0] || null
+}
 
-// Cor do dia: usa a cor litúrgica cadastrada; senão, a cor do tempo.
-function classeCor(d?: { cor: string | null; tempo: string }): string {
-  if (!d) return ''
-  if (d.cor) return `cor-${d.cor}`
-  return d.tempo ? `tempo-${d.tempo}` : ''
+// Fundo do dia = cor do tempo litúrgico (sempre).
+function classeTempo(d?: InfoDia): string {
+  return d?.tempo ? `tempo-${d.tempo}` : ''
+}
+
+// Cor do número: cor própria do dia principal; senão dourado (domingo); senão a cor do tempo.
+function estiloDia(dataStr: string): Record<string, string> {
+  const d = dadosMes.value[dataStr]
+  const top = d?.dias?.[0]
+  let cor: string | undefined
+  // "Branco" usa o branco de exibição (com sombra no número), não o dourado escuro do badge.
+  if (top?.cor === 'branco') cor = 'var(--cor-branco-ponto)'
+  else if (top?.cor) cor = `var(--cor-${top.cor})`
+  else if (d?.isDomingo) cor = 'var(--color-destaque-num)'
+  else if (d?.tempo) cor = `var(--color-${d.tempo})`
+  return cor ? { '--cor-numero': cor } : {}
+}
+
+function ehBranco(dataStr: string): boolean {
+  return diaPrincipal(dataStr)?.cor === 'branco'
+}
+
+// Alta prioridade (Festa/Solenidade e dias fortes): número sublinhado.
+function sublinhadoDia(dataStr: string): boolean {
+  return (diaPrincipal(dataStr)?.ordemDestaque || 0) >= 45
+}
+
+// Tooltip com todos os nomes da data.
+function tituloDia(dataStr: string): string | undefined {
+  const dias = dadosMes.value[dataStr]?.dias || []
+  if (!dias.length) return undefined
+  return dias.map((d) => d.nome).join(' · ')
 }
 
 async function carregarMes() {
@@ -157,27 +200,24 @@ onMounted(carregarMes)
 }
 .dia-btn:hover { filter: brightness(0.92); }
 
-.dia-btn.tempo-advento { background: var(--color-advento-soft); color: var(--color-advento); }
-.dia-btn.tempo-natal { background: var(--color-natal-soft); color: #555; border: 1px solid #ddd; }
-.dia-btn.tempo-quaresma { background: var(--color-quaresma-soft); color: var(--color-quaresma); }
-.dia-btn.tempo-semana_santa { background: var(--color-semana-santa-soft); color: var(--color-semana-santa); }
-.dia-btn.tempo-pascal { background: var(--color-pascal-soft); color: #555; border: 1px solid #ddd; }
-.dia-btn.tempo-tempo_comum { background: var(--color-tempo-comum-soft); color: var(--color-tempo-comum); }
-
-/* Cor litúrgica cadastrada no dia (sobrepõe a cor do tempo) */
-.dia-btn.cor-branco { background: var(--cor-branco-soft); color: var(--cor-branco); }
-.dia-btn.cor-vermelho { background: var(--cor-vermelho-soft); color: var(--cor-vermelho); }
-.dia-btn.cor-verde { background: var(--cor-verde-soft); color: var(--cor-verde); }
-.dia-btn.cor-roxo { background: var(--cor-roxo-soft); color: var(--cor-roxo); }
-.dia-btn.cor-rosa { background: var(--cor-rosa-soft); color: var(--cor-rosa); }
-.dia-btn.cor-preto { background: var(--cor-preto-soft); color: var(--cor-preto); }
-.dia-btn.cor-dourado { background: var(--cor-dourado-soft); color: var(--cor-dourado); }
+/* Fundo do dia = cor do tempo litúrgico (a cor do dia vai no número, abaixo) */
+.dia-btn.tempo-advento { background: var(--color-advento-soft); }
+.dia-btn.tempo-natal { background: var(--color-natal-soft); border: 1px solid #ddd; }
+.dia-btn.tempo-quaresma { background: var(--color-quaresma-soft); }
+.dia-btn.tempo-semana_santa { background: var(--color-semana-santa-soft); }
+.dia-btn.tempo-pascal { background: var(--color-pascal-soft); border: 1px solid #ddd; }
+.dia-btn.tempo-tempo_comum { background: var(--color-tempo-comum-soft); }
 
 .dia-btn.hoje { outline: 2px solid var(--color-primary); outline-offset: 1px; font-weight: 700; }
 .dia-btn.selecionado { outline: 2px solid var(--text-primary); outline-offset: 1px; }
 
-.dia-numero { line-height: 1; }
-.dia-destaque-num { color: var(--color-destaque-num) !important; font-weight: 700; }
+.dia-numero { line-height: 1; color: var(--cor-numero, var(--text-primary)); }
+.dia-numero.dia-festa { text-decoration: underline; text-underline-offset: 2px; font-weight: 700; }
+/* Branco: com sombra para manter legibilidade sobre o fundo claro do tempo. */
+.dia-numero.dia-branco {
+  color: var(--cor-branco-ponto);
+  text-shadow: 0 1px 1px rgba(0, 0, 0, 0.5), 0 0 1px rgba(0, 0, 0, 0.35);
+}
 
 .calendario-loading { text-align: center; color: var(--text-muted); font-size: 0.875rem; padding: 0.75rem; }
 

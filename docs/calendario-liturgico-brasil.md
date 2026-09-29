@@ -198,25 +198,74 @@ seção 3. Em caso de divergência, prevalece o dataset canônico (`dias-liturgi
 
 ---
 
-## 6. Tabela de precedência (concorrência crítica)
+## 6. Tabela de precedência (Normas Universais n.59-61)
 
-Quando uma celebração móvel e uma fixa coincidem no mesmo dia civil, a primazia é
-estabelecida pela seguinte ordem (quanto maior o valor, maior a prioridade):
+Quando várias celebrações coincidem no mesmo dia civil, celebra-se a que ocupa **lugar
+superior** na tabela dos dias litúrgicos (Normas Universais sobre o Ano Litúrgico e o
+Calendário, **n.59-61**; "Tabela dos dias litúrgicos", CNBB — fonte:
+`https://dj.org.br/wp-content/uploads/2020/10/Tabela-dos-dias-liturgicos-1.pdf`).
+A ordem abaixo é a oficial (1 = maior), em três blocos:
 
-| Prioridade | Celebração |
-|---|---|
-| 100 | Tríduo Pascal |
-| 90 | Natal, Epifania, Ascensão, Pentecostes |
-| 85 | Domingos do Advento, da Quaresma e da Páscoa |
-| 80 | Quarta-feira de Cinzas; dias da Semana Santa; dias da Oitava da Páscoa |
-| 70 | Solenidades |
-| 60 | Domingos do Tempo Comum e do Tempo do Natal |
-| 50 | Festas do Senhor |
-| 45 | Festas |
-| 40 | Memórias obrigatórias |
-| 30 | Memórias facultativas |
-| 20 | Férias privilegiadas (17 a 24/12, oitava de Natal, etc.) |
-| 10 | Férias comuns |
+**I**
+1. Tríduo Pascal da Paixão e Ressurreição do Senhor.
+2. Natal, Epifania, Ascensão e Pentecostes; **Domingos do Advento, da Quaresma e da
+   Páscoa**; Quarta-feira de Cinzas; dias da Semana Santa (Segunda a Quinta); dias dentro
+   da oitava da Páscoa.
+3. Solenidades do Senhor, da Bem-aventurada Virgem Maria e dos Santos do Calendário
+   geral; Comemoração de todos os fiéis defuntos (Finados).
+4. Solenidades próprias (padroeiro, dedicação, titular...).
+
+**II**
+5. Festas do Senhor do Calendário geral.
+6. Domingos do Tempo do Natal e do Tempo Comum.
+7. Festas da Bem-aventurada Virgem Maria e dos Santos do Calendário geral.
+8. Festas próprias.
+9. Dias de semana do Advento (17-24/12); dias dentro da oitava do Natal; dias de semana da
+   Quaresma.
+
+**III**
+10. Memórias obrigatórias do Calendário geral.
+11. Memórias obrigatórias próprias.
+12. Memórias facultativas (podem ser celebradas também nos dias do n.9).
+13. Dias de semana do Advento até 16/12; do Tempo do Natal (2/jan até o sábado após a
+    Epifania); do Tempo Pascal; do Tempo Comum.
+
+### 6.1 Mapeamento no sistema (`ordemDestaque`)
+
+Valores usados pelo sistema (`PRIORIDADES_LITURGICAS` em `constants/liturgia.ts` e
+`GRAU_PRIORIDADE` do dataset `dias-liturgicos.csv`):
+
+| `ordemDestaque` | Celebração | Tabela oficial |
+|---|---|---|
+| 100 | Tríduo Pascal | n.1 |
+| 90 | Natal, Epifania, Ascensão, Pentecostes | n.2 |
+| 85 | Domingos do Advento/Quaresma/Páscoa | n.2 |
+| 80 | Cinzas, Semana Santa, Oitava da Páscoa | n.2 |
+| 70 | Solenidades (gerais e próprias) e Finados | n.3-4 |
+| 65 | Festas do Senhor (Calendário geral: Apresentação, Transfiguração, Santa Cruz, Latrão, Sagrada Família, Batismo) | n.5 |
+| 60 | Domingos do Tempo Comum e do Natal | n.6 |
+| 45 | Festas (BVM, Santos, apóstolos; próprias) | n.7-8 |
+| 40 | Memórias obrigatórias | n.10-11 |
+| 20 | Férias privilegiadas (17-24/12, oitava do Natal, férias da Quaresma) | n.9 |
+| 10 | Férias comuns | n.13 |
+| 8 | Memórias facultativas | n.12 |
+| 5 | Vigília (formulário secundário) | exceção do sistema (§9) |
+
+### 6.2 Desvios intencionais/observados do sistema
+
+- **n.2 em três faixas (90/85/80)**: a tabela trata o n.2 como um único grau. Separar
+  ajuda a ordenar a exibição quando dois dias do n.2 coincidem (raro).
+- **Memória facultativa (8) abaixo da féria (10)** — *desvio intencional*: pela tabela
+  (n.12) a memória facultativa está **acima** das férias comuns (n.13); no sistema ela fica
+  **abaixo** por **decisão de exibição**. Numa féria com memória facultativa, a **féria é o
+  título** do dia e o 1º item da lista do calendário; a memória aparece em seguida. Os dias
+  continuam cadastrados normalmente.
+- **Memórias obrigatórias (40) acima das férias privilegiadas (20)**: pela tabela, as
+  férias do n.9 (17-24/12, oitava do Natal, férias da Quaresma) precedem as memórias (n.10).
+  No sistema a memória obrigatória ainda titula esses dias. As facultativas já caem abaixo
+  (item anterior). **Rever se necessário.**
+- **Vigília (5)**: exceção do próprio sistema (formulário secundário de Vigília/Noite);
+  aparece na data, mas não vira título do dia anterior — ver §9.
 
 ---
 
@@ -248,6 +297,121 @@ Domingos do Advento, da Quaresma e da Páscoa têm precedência sobre qualquer
 solenidade de santo. A solenidade coincidente deve ser transferida para a data
 determinada pelas Normas Universais do Ano Litúrgico, normalmente o primeiro dia
 livre subsequente.
+
+---
+
+## 8. Antífonas (entrada e comunhão) — regras de variação
+
+As antífonas da Missa **não** seguem uma lógica única de variação: o rodízio
+dominical **A/B/C** só vale para domingos e grandes solenidades; nos **dias de semana**
+o texto é **estático**, buscado por **semana** (ou por **data fixa** no Advento). Isso
+define **como o sistema deve vincular** as antífonas e os cantos que usam a letra da
+antífona (vínculo por dia/semana, ver `docs/plans/conteudo-liturgico-por-dia.md` §10).
+
+### 8.1 Domingos e grandes solenidades (ciclos A, B e C)
+- O rodízio **A/B/C existe só** para **domingos** e **grandes solenidades**.
+- **Antífonas de entrada**: **sempre fixas** — não mudam com o ano litúrgico. O tom
+  espiritual do domingo é o mesmo nos três ciclos.
+- **Antífonas de comunhão**: podem variar em **A/B/C** nos **tempos fortes (Advento e
+  Quaresma)**, para que o texto da comunhão espelhe o **Evangelho** (Mateus, Marcos ou
+  Lucas) proclamado. No **Tempo Comum** permanecem **fixas**.
+
+### 8.2 Dias de semana (férias)
+- A variação dos Evangelhos dominicais (A/B/C) **não tem nenhuma influência** sobre os
+  dias de semana. No nível da semana, as antífonas são **100% fixas ano após ano**.
+- **Tempo Comum, Natal e Páscoa**: **não** há textos próprios para cada dia de semana.
+  Vale a **regra da extensão**: a missa ferial **repete as mesmas antífonas do domingo
+  anterior**.
+- **Quaresma**: cada dia (segunda a sábado) possui formulário **próprio e exclusivo**,
+  mas **estático**. A antífona, p. ex., da terça-feira da 3ª semana da Quaresma é
+  rigorosamente a mesma em qualquer ano, **sem** impacto de ciclo dominical nem de anos
+  **pares/ímpares**. Os anos **par/ímpar** (ciclo ferial **I/II**) alteram **apenas a 1ª
+  leitura e o salmo** das férias — **nunca** as **antífonas** nem o **Evangelho** diário.
+- **Advento (1ª parte — início até 16/12)**: organização **por semana litúrgica**;
+  textos fixos buscados por **dia da semana** (ex.: segunda-feira da 1ª Semana do
+  Advento, terça-feira da 2ª Semana do Advento).
+
+### 8.3 Advento (2ª parte — 17 a 23/12): organização por data fixa
+- De **17 a 23 de dezembro** (a "reta final"), o Missal Romano **interrompe a contagem
+  das semanas** e passa a organizar as missas **estritamente pelo dia do mês**. Busca-se
+  o título "**Dia 17 de dezembro**", "**Dia 18 de dezembro**", …, **independentemente de
+  qual dia da semana** caia no calendário civil.
+- É nesta seção por **data fixa** que se encontram as célebres **Antífonas do Ó** na
+  **aclamação ao Evangelho**, além de antífonas de **entrada** e de **comunhão** próprias
+  de cada um desses dias da contagem regressiva para o Natal.
+- São **férias privilegiadas** (`ordemDestaque` 20 — ver §6). O **24/12** (véspera do
+  Natal) tem formulário próprio e **não** entra nas Antífonas do Ó.
+
+> **Consequência para o sistema:** de 17 a 23/12 **não** é possível vincular antífonas
+> nem cantos "por dia da semana" (o dia do mês cai em dias da semana diferentes a cada
+> ano). O vínculo tem de ser pela **data fixa do mês** — via **dias litúrgicos fixos**
+> (`dataFixa` 12-17..12-23). Solução de modelagem em
+> `docs/plans/conteudo-liturgico-por-dia.md` §10.
+
+---
+
+## 9. Missas próprias dentro da mesma celebração (Vigília / Noite / Dia)
+
+Em várias celebrações, a liturgia da **véspera** tem leituras, orações e antífonas
+**completamente diferentes** da missa celebrada no dia seguinte. Para permitir
+vincular antífonas e cantos ao **formulário correto**, o sistema cadastra **um
+`DiasLiturgicos` por formulário**. Apenas os formulários próprios de **Vigília/Noite**
+ganham sufixo entre parênteses no **nome** (`(Missa da Vigília)`, `(Missa da Noite)`,
+`(Missa da Aurora)`); a **Missa do Dia mantém o nome original** da celebração, **sem**
+sufixo. Ancoragem por `dataFixa` (fixas) ou resolvida pelo motor (móveis).
+
+### 9.1 Regra geral
+1. **Até o meio da tarde da véspera**: reza-se a liturgia comum daquele dia (féria).
+2. **Do fim da tarde da véspera**: usa-se o formulário da **Missa da Vigília/Noite**
+   (próprio e fixo ano após ano).
+3. **No dia seguinte**: usa-se o formulário da **Missa do Dia** (outras antífonas).
+O sistema **não** distingue horário; por isso, na **mesma data civil** podem coexistir
+o dia comum (féria/domingo) e a Missa da Vigília/Noite — ambos aparecem na data e a
+prioridade (`ordemDestaque`) decide o título. A seleção explícita de qual celebração
+exibir/planejar será feita por um seletor (etapa futura).
+
+### 9.2 Celebrações com formulários distintos
+| Celebração | Formulários | Ancoragem (slug) |
+|---|---|---|
+| Páscoa | **Sem duplicata**: a Vigília Pascal é a única missa do Sábado Santo (`quar-s6-sab`, "Sábado Santo — Vigília Pascal"); o Domingo é `pascoa` | — |
+| Pentecostes | Missa da Vigília (sábado) + Missa do Dia (domingo) | `pentecostes-vigilia` (Pentecostes−1) / `pentecostes` |
+| Epifania | Missa da Vigília (véspera) + Missa do Dia | `epifania-vigilia` (Epifania−1) / `epifania` |
+| Natividade de São João Batista (24/06) | Vigília + Dia | ambos em **24/06** (`...-vigilia` / base) |
+| Santos Pedro e Paulo (29/06) | Vigília + Dia | ambos na **data da solenidade** (transferem juntos ao domingo) |
+| Assunção (15/08) | Vigília + Dia | ambos na **data da solenidade** (transferem juntos) |
+| Todos os Santos (01/11) | Vigília + Dia | ambos na **data da solenidade** (transferem juntos) |
+| Natal | Missa da Noite (noite de 24/12) + Missa do Dia (25/12) | `natal-noite` (12-24) / `natal-do-senhor` (12-25) |
+
+> O **dia 24/12** tem dois itens: a **féria do Advento** `adv-d24` ("Féria do Advento
+> (24 de dezembro)") e a **`natal-noite`** ("Natal do Senhor (Missa da Noite)"). A
+> Missa da Aurora e a Vigília do Natal ainda **não** estão modeladas.
+
+### 9.3 Ancoragem e exibição
+- **Vigílias de data fixa** (São João Batista, SP&Paulo, Assunção, Todos os Santos):
+  ficam na **mesma data da celebração** (compartilham a `dataFixa` da Missa do Dia) e
+  **transferem em grupo** para o domingo, quando for o caso. Usam `ordemDestaque` 60
+  (abaixo da Missa do Dia, 70), então a **Missa do Dia é o título** e a Vigília aparece
+  como formulário alternativo **no mesmo dia**. O motor move junto os dias cujo slug
+  termina em `-vigilia` (`calcularTransferenciasSolenidades`).
+- **Vigílias móveis** (Pentecostes, Epifania): resolvidas pelo motor
+  (`SLUGS_MOVEIS` + `mapSlugsPorData`) e permanecem na **véspera** (sábado), como
+  vigílias reais. Usam `ordemDestaque` **5** (abaixo da féria, 10) para **não virarem
+  título** do dia anterior — a Missa do Dia é a celebração. O valor 5 está em
+  `PRIORIDADES_LITURGICAS` como "Vigília (formulário secundário)" (`constants/liturgia.ts`),
+  para aparecer corretamente na lista/select do admin.
+- **Páscoa**: **não** há duplicata. O Sábado Santo tem **uma só missa** — a Vigília
+  Pascal — já representada pelo registro estrutural `quar-s6-sab` ("Sábado Santo —
+  Vigília Pascal"). O Domingo de Páscoa é o registro `pascoa`, sem sufixo.
+- **Natal** (caso específico): a **Missa da Noite** fica em **24/12** (`natal-noite`,
+  título do dia por ser o formulário do Natal celebrado à noite) e a **Missa do Dia** em
+  **25/12**.
+- **Caso Epifania em 02/01**: a véspera é 01/01 (Santa Maria, Mãe de Deus); a vigília
+  **não** se aplica e não é mapeada naquele ano.
+
+> Implementação: `scripts/gerar-dados-dias-liturgicos.ts` (seções `1b` e `2`),
+> `constants/liturgia.ts` (`SLUGS_MOVEIS`), `server/utils/liturgical-calendar.ts`
+> (`mapSlugsPorData` + transferência em grupo) e `prisma/upsert-dias-referencia.ts`.
+> Sincronização: `npm run db:sync`.
 
 ---
 

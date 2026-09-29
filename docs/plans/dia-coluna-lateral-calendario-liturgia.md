@@ -57,8 +57,8 @@ calendário, model `DiasLiturgicos`/relacionada.
 
 ### Observações
 - Aplicar também as **cores por prioridade + tooltip** planejadas em
-  [`calendario-cores-e-performance.md`](calendario-cores-e-performance.md) — já no
-  componente extraído (uma implementação serve aos dois lugares).
+  [`concluidos/calendario-cores-e-performance.md`](concluidos/calendario-cores-e-performance.md)
+  — já no componente extraído (uma implementação serve aos dois lugares).
 - Ver também o calendário na tela dedicada em
   [`site-publico-e-acervo.md`](site-publico-e-acervo.md).
 

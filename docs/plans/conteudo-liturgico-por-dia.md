@@ -175,3 +175,131 @@ preencher `dias-conteudo.csv`. Ver `docs/liturgia/verificacao-cnbb-pocketterco.m
   litúrgico. Hoje já existe `Oração dos Fiéis` na lista — avaliar se `Preces` é um item
   distinto (decisão do dono). **❓** `Preces` e `Resposta das preces` são **um** momento ou
   **dois**?
+
+---
+
+## 10. Vínculo por data fixa do Advento (17–23/12) e antífonas
+
+> Regras litúrgicas em `docs/calendario-liturgico-brasil.md` §8 (Advento em duas partes e
+> Antífonas do Ó). Aqui fica o **desenho técnico** de como permitir os vínculos.
+
+> **Status:** os dias fixos `adv-d17..adv-d24` e os **formulários de Missa**
+> (Vigília/Noite/Dia — §11) foram **implementados** no gerador
+> (`scripts/gerar-dados-dias-liturgicos.ts`), no dataset (`docs/liturgia/dias-liturgicos.csv`),
+> no módulo `prisma/referencia-dias-liturgicos.ts` e no motor (vigílias móveis), e
+> sincronizados no banco (`npm run db:sync`). Falta: resetar os anos no admin (regeração
+> lazy), preencher o `DiaConteudo` das antífonas, vincular os cantos e o **seletor** de
+> celebração no dia.
+
+### 10.1 Problema
+- Hoje o vínculo do canto é por **dia** (`CantoDia` → `slug` do dia) ou por **semana**
+  (`Canto.semanas` → `semanaSlug`). Nenhum dos dois representa "**todo 17 de dezembro**":
+  de 17 a 23/12 a liturgia é regida pela **data fixa do mês**, e o dia da semana varia a
+  cada ano (um canto vinculado a `adv-s4-seg` só apareceria quando 17/12 caísse numa
+  segunda-feira).
+- Vale para **antífonas/leituras** (conteúdo do dia — futuro `DiaConteudo`) e para
+  **cantos com a letra da antífona** (vínculo do canto ao dia).
+
+### 10.2 Solução recomendada — cadastrar os dias fixos 17–24/12
+Criar **7 dias litúrgicos estruturais de data fixa** (o mesmo padrão já usado na Oitava do
+Natal, `nat-oitava-d2..d7`, com `dataFixa` 12-26..12-31):
+
+| slug | nome (sugerido) | tipo | dataFixa | tempo | semanaSlug | diaSemana | ordemDestaque | regra |
+|---|---|---|---|---|---|---|---|---|
+| `adv-d17` | Féria do Advento (17 de dezembro) | estrutural | 12-17 | advento | null | null | 20 | `feria-advento-data` |
+| `adv-d18` | Féria do Advento (18 de dezembro) | estrutural | 12-18 | advento | null | null | 20 | `feria-advento-data` |
+| … | … | … | … | … | … | … | … | … |
+| `adv-d23` | Féria do Advento (23 de dezembro) | estrutural | 12-23 | advento | null | null | 20 | `feria-advento-data` |
+| `adv-d24` (opcional) | Véspera do Natal (24 de dezembro) | estrutural | 12-24 | advento | null | null | 20 | `feria-advento-data` |
+
+- **`slug` estável e próprio** (`adv-d17`…) → vira a **âncora** de `CantoDia`,
+  `DiaConteudo` (antífonas/leituras) e dos cantos das antífonas.
+- `semanaSlug`/`diaSemana` **nulos** — quem manda é a `dataFixa`.
+- O motor já associa **por `dataFixa`** (etapa 1 do gerador) **e** mantém o dia regular
+  da semana (etapa 4, sempre gerada). Logo, 17/12 ganha o **dia fixo** **e** a **féria
+  semanal**; a `ordemDestaque` decide o título (fixo 20 > féria 10).
+- O **24/12** (véspera) tem formulário próprio e **não** entra nas Antífonas do Ó; o
+  cadastro é opcional.
+
+**Por que é a melhor solução:**
+- **Zero mudança de schema**: reusa `DiasLiturgicos.dataFixa`, o gerador e os vínculos.
+- **Consistente** com a Oitava do Natal (mesmo padrão) e com o dataset canônico
+  (`docs/liturgia/dias-liturgicos.csv`).
+- Serve para **antífonas/leituras** e para **cantos** no **mesmo dia-âncora**.
+- Os filtros **A/B/C** (`CantoDia.anos`) e **par/ímpar** continuam valendo por cima.
+
+### 10.3 Alternativas consideradas (e por que não)
+| Alternativa | Problema |
+|---|---|
+| Novo campo `datasFixas` (JSON) em `Canto` | cria um **segundo** modelo de vínculo só para esse caso; **não** serve às antífonas/leituras (que precisam de um dia-âncora para `DiaConteudo`) e foge dos dias canônicos. |
+| Estender `Canto.semanas`/`semanaSlug` com um "dia do mês" | a semana **não** identifica o dia do mês (17–23 variam); exigiria lógica nova no motor. |
+| Slug de semana especial `advento-reta-final` | agruparia **os 7 dias juntos**, sem distinguir 17 de 18 nem a antífona de cada dia. |
+| Regra só no frontend, sem cadastrar dia | conteúdo/canto sem âncora, sem curadoria no admin e sem prioridade/título. |
+
+### 10.4 Modelagem das antífonas (encadeia com §3)
+- Cada dia fixo recebe seu `DiaConteudo` do tipo `antifona_entrada` | `aclamacao` |
+  `antifona_comunhao`. A **Antífona do Ó** entra como **`aclamacao`** do respectivo dia
+  (17–23/12) — ou como tipo próprio `antifona_o`, se valer separar.
+- `ciclo` (A/B/C): **nulo** aqui (antífonas de 17–23/12 são fixas).
+- `ferial` (I/II): **nulo** aqui — par/ímpar **não** afeta antífonas (só 1ª leitura/salmo).
+- **Cantos com a letra da antífona**: vinculados ao dia fixo via `CantoDia` com
+  `anos = []` (não varia por ciclo) → aparecem na tela do dia **todos os anos**.
+
+### 10.5 Casos de borda
+- **4º Domingo do Advento** (pode cair entre 18 e 24/12): o domingo tem precedência
+  (`ordemDestaque` 85) e seu formulário substitui a féria; o dia fixo continua gerado
+  (inofensivo, prioridade menor). Avaliar se canto/antífona por data deve seguir
+  aparecendo como opção no domingo.
+- **Memórias facultativas fixas** de 21/12 (São Pedro Canísio) e 23/12 (São João de Kenty):
+  hoje têm `ordemDestaque` 30 > 20 (são de férias privilegiadas, sigla `m*`). Não é
+  regressão (já vinham por `dataFixa`), mas o **título** do dia pode ficar com o santo.
+- **24/12**: véspera do Natal, formulário próprio — não confundir com o "Ó".
+
+### 10.6 Passos de implementação
+1. Adicionar as 7 (ou 8) linhas em `docs/liturgia/dias-liturgicos.csv` (**fonte de verdade**).
+2. `npx tsx scripts/gerar-dados-dias-liturgicos.ts` (regenera
+   `prisma/referencia-dias-liturgicos.ts`).
+3. `npm run db:sync` (upsert por `slug`, não-destrutivo).
+4. Validar: `npm run test:liturgical` e conferir `/dia/2026-12-17` … `/dia/2026-12-24`
+   (e um ano em que o 4º Domingo caia na faixa); resetar o ano no admin se preciso.
+5. (Depois) preencher `DiaConteudo` e vincular os cantos das antífonas aos slugs `adv-d17…`.
+
+---
+
+## 11. Formulários de Missa (Vigília / Noite / Dia)
+
+> Regra litúrgica na íntegra em `docs/calendario-liturgico-brasil.md` §9. Aqui fica o
+> registro da **implementação** (v1).
+
+### 11.1 O que foi feito (v1)
+- Um `DiasLiturgicos` por formulário. Só os formulários de **Vigília/Noite** ganham
+  sufixo no nome (`(Missa da Vigília)`, `(Missa da Noite)`); a **Missa do Dia mantém o
+  nome original** da celebração (sem sufixo).
+- **Fixas ancoradas por `dataFixa` na MESMA data da solenidade** (`ordemDestaque` 60;
+  transferem em grupo com a base): `natividade-de-sao-joao-batista-vigilia` (06-24),
+  `santos-pedro-e-sao-paulo-vigilia` (06-29), `assuncao-vigilia` (08-15),
+  `todos-os-santos-vigilia` (11-01) e `natal-noite` (12-24, caso específico).
+- **Móveis resolvidas pelo motor** (`SLUGS_MOVEIS` + `mapSlugsPorData`):
+  `pentecostes-vigilia` (Pentecostes−1) e `epifania-vigilia` (Epifania−1). A **Páscoa
+  não é duplicada**: o Sábado Santo tem uma só missa, já representada por
+  `quar-s6-sab` ("Sábado Santo — Vigília Pascal"), e o Domingo é `pascoa` sem sufixo.
+- **24/12**: `adv-d24` ("Féria do Advento (24 de dezembro)") + `natal-noite`
+  ("Natal do Senhor (Missa da Noite)"); 25/12 = `natal-do-senhor` ("Natal do Senhor").
+
+### 11.2 Comportamento
+- **Vigílias de data fixa** ficam no **mesmo dia** da celebração e **transferem juntas**
+  para o domingo: o motor move em grupo os dias cujo `slug` termina em `-vigilia`
+  (`calcularTransferenciasSolenidades`). A **Missa do Dia** (70) é o título; a Vigília
+  (60) aparece como formulário alternativo no mesmo dia.
+- **Vigílias móveis** (Pentecostes/Epifania) permanecem na **véspera** com
+  `ordemDestaque` **5**: **não** viram título do dia anterior (a féria é), mas aparecem
+  como formulário da data. **Páscoa** não tem duplicata (Sábado Santo = `quar-s6-sab`).
+- **Natal**: `natal-noite` (24/12) é o título do dia 24; `adv-d24` é a féria do dia.
+- Ex.: 14/08/2026 **não** mostra mais a Assunção (vai para 16/08 com a Missa do Dia);
+  28/06/2026 → Missa do Dia + Vigília; 04/04/2026 (Sábado Santo) → só `quar-s6-sab`
+  (a Páscoa não é duplicada).
+
+### 11.3 Pendências
+- Missa da **Aurora** e **Vigília** do Natal (4 formulários) não modeladas.
+- Seletor de celebração no dia + filtro no `DiaConteudo`/cantos por formulário.
+- O seletor deve trocar o **título** do dia entre os formulários disponíveis.

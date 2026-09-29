@@ -1,7 +1,9 @@
 # Plano: Cores por prioridade + tooltip no calendário e auditoria de performance das APIs
 
-**Status:** 📝 parcial — **tooltip**, **auditoria de performance das APIs** e **cor litúrgica
-no cadastro do dia** ✅ concluídos; **cores por prioridade** pendente.
+**Status:** ✅ concluído — **tooltip**, **auditoria de performance das APIs**, **cor litúrgica
+no cadastro do dia** e as **cores por prioridade / visual do calendário** implementadas
+(este item foi absorvido por
+[`calendario-visual-e-form-dias.md`](calendario-visual-e-form-dias.md), também concluído).
 **Área:** calendário (hoje `pages/index.vue`; futuramente tela dedicada), telas `/dia/[data]`,
 rotas `server/api/calendario/*` e `server/api/dia/cantos.get.ts`.
 

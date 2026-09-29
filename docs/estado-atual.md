@@ -6,6 +6,36 @@ ao finalizar tarefas relevantes. Para o funcionamento em si, ver `docs/frontend.
 
 ## Entregue recentemente
 
+- **Calendário: visual por cor do tempo/prioridade + lista lateral + form de dias completo**:
+  - `GET /api/calendario/mes` devolve **a lista de dias** de cada data
+    (`dias: [{ nome, cor, grau, ordemDestaque }]`, ordenada por prioridade) + `tempo`/
+    `isDomingo`.
+  - `CalendarioMensal`: **fundo = cor do tempo**; **número = cor do dia** (sem cor própria:
+    **dourado** aos domingos, senão a **cor do tempo**); **sublinhado** em Festa/Solenidade
+    (`ordemDestaque >= 45`); tooltip lista os nomes da data.
+  - `/calendario`: lista lateral com **bolinha de cor** (`classeCorDia` + `.ponto-dia`) e
+    todos os dias da data (até 3, excedente como `+N`).
+  - `/dia/[data]`: bolinha de cor antes dos nomes dos demais dias.
+  - Nomes da lista lateral e dos subtítulos do dia mostram o **grau** ao lado (`— Grau`).
+  - A cor `branco` usa **branco de exibição com borda** na bolinha (e sombra no número do
+    calendário) — `--cor-branco-ponto`/`--cor-branco-borda`; `--cor-branco` (dourado escuro)
+    segue para badges/textos.
+  - **Memória facultativa = `ordemDestaque` 8** (abaixo da féria, 10): numa féria com
+    memória facultativa, a féria é o título e o 1º item da lista. Tabela oficial × sistema
+    documentada em `docs/calendario-liturgico-brasil.md` §6.
+  - **Festas do Senhor = `ordemDestaque` 65** (n.5), acima dos Domingos do Tempo Comum/
+    Natal (60): Apresentação, Transfiguração, Santa Cruz, Dedicação de Latrão, Sagrada
+    Família e Batismo do Senhor. As demais Festas seguem em 45.
+  - Lista do mês: nomes **copiáveis** (link, não botão), **negrito só em `ordemDestaque
+    >= 45`**, **data em negrito aos domingos** e **divisor sutil** entre as datas.
+  - `/calendario`: calendário **menor** e **sticky** (fixa no topo ao rolar); lista
+    **mais larga**, rolando com a página.
+  - `/admin/dias`: form/listagem expõem **`slug`/`tipo`/`regra`** (slug gerado do nome,
+    editável; `TIPOS_DIA` em `constants/liturgia.ts`); APIs `admin/dias` geram/validam o
+    slug e devolvem erro amigável (409) em slug duplicado.
+  - Planos concluídos: `docs/plans/concluidos/calendario-visual-e-form-dias.md` e
+    `docs/plans/concluidos/calendario-cores-e-performance.md`.
+
 - **Semanas litúrgicas como constantes (slug); vínculo do canto em coluna JSON**:
   - As semanas deixaram de ser tabela (`SemanasLiturgicas`/`CantoSemana` removidas) e agora
     são constantes em `constants/liturgia.ts` (`SEMANAS`, `semanaSlug`, `semanaLabel`,
@@ -123,8 +153,9 @@ ao finalizar tarefas relevantes. Para o funcionamento em si, ver `docs/frontend.
   (hero + "Próximos dias" em colunas + coluna lateral); menu público com itens expansivos e
   "Entrar"; nova busca pública `/cantos`.
   Ver `docs/plans/concluidos/implementacao-frontend-visual.md`.
-- **Calendário**: `GET /api/calendario/mes` retorna `{ tempo, nome, ordemDestaque, isDestaque }`
-  em **consulta única** (sem N+1); tooltip com o nome do dia no `CalendarioMensal`.
+- **Calendário**: `GET /api/calendario/mes` retorna `{ tempo, isDomingo, dias: [...] }`
+  em **consulta única** (sem N+1); tooltip com os nomes dos dias no `CalendarioMensal`.
+  (Payload atualizado na entrega de calendário/visual — ver o topo deste arquivo.)
 - **Tela do dia**: badges de **Ano A/B/C** e **Par/Ímpar** (`utils/liturgia.ts`) e **cruz
   padrão** (`ImagemCruz`) quando não há imagem; seleção de cantos persistida em
   `localStorage` (`canto-sacro:cantos-selecionados`), com **Limpar lista** e limpeza ao
@@ -154,16 +185,21 @@ Ver `docs/plans/roadmap.md` e os planos ativos em `docs/plans/`. Destaques:
   (`CantoComum`), **vínculo por ano par/ímpar** (`CantoDia.paridade`) e novo momento
   **`Preces`/`Resposta das preces`**. **Próxima etapa**: ver
   `docs/plans/conteudo-liturgico-por-dia.md` (design na §15 do plano de normalização).
-- Transpose por canto na URL; tamanho da fonte; **cores por prioridade** no calendário
-  (a cor litúrgica do dia já está feita).
-- **Visual do calendário revisado** (fundo = cor do **tempo**/legenda; número = cor do dia
-  cadastrada, default por tempo ou cinza, **dourado** no domingo e **sublinhado** em
-  Festa/Solenidade) e **lista lateral** com **bolinha de cor** + todos os dias da data
-  (até 3 linhas, ordenadas por prioridade). Plano em
-  `docs/plans/calendario-visual-e-form-dias.md`.
-- **Form e listagem de dias litúrgicos refletem todos os campos**: expor `slug`, `tipo`
-  (`fixo|movel|estrutural`) e `regra` — a API já aceita, mas o form não os exibe (e a
-  criação pelo admin quebra por `slug` obrigatório). Mesmo plano acima.
+- **Antífonas (entrada/comunhão) — regras de variação** em
+  `docs/calendario-liturgico-brasil.md` §8 (A/B/C só em domingos/solenidades; férias
+  estáticas; Advento em duas partes). Implementados os **dias fixos do Advento
+  `adv-d17..adv-d24`** (`dataFixa`), que permitem vincular antífonas/cantos por dia do
+  mês — `docs/plans/conteudo-liturgico-por-dia.md` §10.
+- **Formulários de Missa (Vigília/Noite/Dia)** separados em `DiasLiturgicos` próprios.
+  Só Vigília/Noite têm sufixo no nome (ex.: `natal-noite`, `pentecostes-vigilia`,
+  `...-vigilia`); a **Missa do Dia mantém o nome original**. Vigílias **fixas** ficam no
+  **mesmo dia** da celebração e transferem juntas (convenção de slug `-vigilia`); vigílias
+  **móveis** ficam na véspera com prioridade 5 (não viram título). A **Páscoa não é
+  duplicada** (Sábado Santo = `quar-s6-sab`). Regra em
+  `docs/calendario-liturgico-brasil.md` §9; implementação em
+  `docs/plans/conteudo-liturgico-por-dia.md` §11. Falta o **seletor** de celebração no
+  dia e a Missa da Aurora/Vigília do Natal.
+- Transpose por canto na URL; tamanho da fonte.
 - **Carregar mais cantos por momento** na tela do dia (~5 + "Carregar mais" via backend,
   scroll por momento ou sanfoninha) — plano em `docs/plans/dia-carregar-mais-cantos.md`.
 - `/canto/[id]`: **fonte proporcional da cifra no desktop** (item 6 de

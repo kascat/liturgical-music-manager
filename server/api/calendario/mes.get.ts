@@ -3,8 +3,10 @@ import { obterQueryDiaLiturgico } from '~/server/utils/liturgical-calendar'
 import { corEfetiva } from '~/constants/liturgia'
 
 // GET /api/calendario/mes?ano=2025&mes=3
-// Retorna dados resumidos de todos os dias do mês para colorir o calendário,
-// listar os dias e montar o tooltip (nome + prioridade).
+// Retorna, para cada dia do mês: o tempo litúrgico (fundo do calendário), se é domingo
+// e a LISTA de dias litúrgicos associados (nome/cor/grau/prioridade), ordenada por
+// prioridade (ordemDestaque desc). O frontend usa a lista para o número do calendário,
+// o tooltip e a lista lateral com bolinha de cor (ver `docs/plans/calendario-visual-e-form-dias.md`).
 export default defineEventHandler(async (event) => {
   const query = getQuery(event)
   const ano = Number(query.ano)
@@ -28,44 +30,37 @@ export default defineEventHandler(async (event) => {
     },
   })
 
-  // Agrupa por data, mantendo a entrada de maior prioridade
-  const porData = new Map<string, { nome: string; ordemDestaque: number; cor: string | null; grau: string | null }>()
+  // Agrupa os dias por data
+  const porData = new Map<string, Array<{ nome: string; ordemDestaque: number; cor: string | null; grau: string | null }>>()
   for (const e of entradas) {
-    const ordem = e.diaLiturgico?.ordemDestaque ?? 0
-    const atual = porData.get(e.data)
-    if (!atual || ordem > atual.ordemDestaque) {
-      porData.set(e.data, {
-        nome: e.diaLiturgico?.nome ?? '',
-        ordemDestaque: ordem,
-        cor: e.diaLiturgico?.cor ?? null,
-        grau: e.diaLiturgico?.grau ?? null,
-      })
-    }
+    const d = e.diaLiturgico
+    if (!d) continue
+    if (!porData.has(e.data)) porData.set(e.data, [])
+    porData.get(e.data)!.push(d)
   }
 
   const resultado: Record<string, {
     tempo: string
-    nome: string | null
-    ordemDestaque: number
-    cor: string | null
-    isDestaque: boolean
+    isDomingo: boolean
+    dias: Array<{ nome: string; cor: string | null; grau: string | null; ordemDestaque: number }>
   }> = {}
 
   for (let dia = 1; dia <= diasNoMes; dia++) {
     const dataStr = `${ano}-${mesStr}-${String(dia).padStart(2, '0')}`
     const q = obterQueryDiaLiturgico(dataStr)
     const isDomingo = new Date(ano, mes - 1, dia).getDay() === 0
-    const entrada = porData.get(dataStr)
-    const ordemDestaque = entrada?.ordemDestaque ?? 0
 
-    resultado[dataStr] = {
-      tempo: q.tempo,
-      nome: entrada?.nome || null,
-      ordemDestaque,
-      cor: corEfetiva(entrada?.cor ?? null, q.tempo, entrada?.grau ?? null),
-      // Destaque: domingo ou prioridade >= 45 (Festas)
-      isDestaque: isDomingo || ordemDestaque >= 45,
-    }
+    const dias = (porData.get(dataStr) || [])
+      .map((d) => ({
+        nome: d.nome,
+        // Cor efetiva do dia (memórias em Advento/Quaresma assumem a cor do tempo).
+        cor: corEfetiva(d.cor, q.tempo, d.grau),
+        grau: d.grau,
+        ordemDestaque: d.ordemDestaque,
+      }))
+      .sort((a, b) => b.ordemDestaque - a.ordemDestaque)
+
+    resultado[dataStr] = { tempo: q.tempo, isDomingo, dias }
   }
 
   return resultado

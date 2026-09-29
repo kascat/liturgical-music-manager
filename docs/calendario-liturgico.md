@@ -116,6 +116,7 @@ Mapeia a data real de cada celebração móvel para o seu **slug**. A lista dos 
 | `pascoa` | Páscoa (computus) |
 | `ascensao` | Páscoa + 42 (domingo, Brasil) |
 | `pentecostes` | Páscoa + 49 |
+| `pentecostes-vigilia` | Páscoa + 48 (sábado; formulário próprio) |
 | `santissima-trindade` | Pentecostes + 7 |
 | `corpus-christi` | Pentecostes + 11 |
 | `sagrado-coracao` | Pentecostes + 19 |
@@ -123,6 +124,7 @@ Mapeia a data real de cada celebração móvel para o seu **slug**. A lista dos 
 | `mae-da-igreja` | Pentecostes + 1 (2ª feira) |
 | `santa-maria-mae-de-deus` | 1º/jan |
 | `epifania` | Domingo entre 2 e 8/jan |
+| `epifania-vigilia` | Véspera da Epifania (não se aplica se Epifania em 02/01) |
 | `batismo-do-senhor` | Domingo pós-Epifania (ou 2ª feira se Epifania ≥ 7/jan) |
 | `sagrada-familia` | Domingo da oitava de Natal (ou 30/dez) |
 | `cristo-rei` | `cristoRei` (antes do Advento) |

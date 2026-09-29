@@ -311,9 +311,13 @@ export function mapSlugsPorData(ano: number): Map<string, string> {
   // Núcleo Pascal
   mapa.set(formatDate(addDias(datas.pascoa, -7)), 'domingo-de-ramos')
   mapa.set(formatDate(datas.quartaCinzas), 'quarta-feira-de-cinzas')
+  // Páscoa: o Sábado Santo (Páscoa−1) é resolvido pelo registro estrutural
+  // `quar-s6-sab` ("Sábado Santo — Vigília Pascal") — é a única missa do dia.
   mapa.set(formatDate(datas.pascoa), 'pascoa')
   mapa.set(formatDate(datas.ascensao), 'ascensao')
   mapa.set(formatDate(datas.pentecostes), 'pentecostes')
+  // Vigília de Pentecostes: sábado anterior (Missas da Vigília e do Dia distintas).
+  mapa.set(formatDate(addDias(datas.pentecostes, -1)), 'pentecostes-vigilia')
   mapa.set(formatDate(addDias(datas.pentecostes, 7)), 'santissima-trindade')
   mapa.set(formatDate(addDias(datas.pentecostes, 11)), 'corpus-christi')
   mapa.set(formatDate(addDias(datas.pentecostes, 19)), 'sagrado-coracao')
@@ -325,6 +329,12 @@ export function mapSlugsPorData(ano: number): Map<string, string> {
   // Ciclo do Natal
   mapa.set(formatDate(criarData(ano, 0, 1)), 'santa-maria-mae-de-deus')
   mapa.set(formatDate(datas.epifania), 'epifania')
+  // Vigília da Epifania (véspera). Se a Epifania cai em 02/01, a véspera é a
+  // solenidade de Santa Maria, Mãe de Deus (01/01) — a vigília não se aplica.
+  const vigiliaEpifania = addDias(datas.epifania, -1)
+  if (formatDate(vigiliaEpifania) !== formatDate(criarData(ano, 0, 1))) {
+    mapa.set(formatDate(vigiliaEpifania), 'epifania-vigilia')
+  }
   mapa.set(formatDate(datas.batismoSenhor), 'batismo-do-senhor')
   mapa.set(formatDate(datas.sagradaFamilia), 'sagrada-familia')
 
@@ -556,15 +566,30 @@ async function calcularTransferenciasSolenidades(
     where: { dataFixa: { not: null }, ordemDestaque: { gte: 70 } },
   })
 
+  // Formulários vinculados à solenidade (ex.: "(Missa da Vigília)"), identificados
+  // pela convenção de slug `<base>-vigilia`. Eles compartilham a mesma `dataFixa` e
+  // devem **transferir junto** com a solenidade base (mesmo dia de destino). Não são
+  // processados como solenidades (ordem < 70), apenas acompanham.
+  const vigilias = await prisma.diasLiturgicos.findMany({
+    where: { slug: { endsWith: '-vigilia' } },
+    select: { id: true, slug: true },
+  })
+  const vigiliasPorBase = new Map<string, number[]>()
+  for (const v of vigilias) {
+    const base = v.slug.slice(0, -'-vigilia'.length)
+    if (!vigiliasPorBase.has(base)) vigiliasPorBase.set(base, [])
+    vigiliasPorBase.get(base)!.push(v.id)
+  }
+
   const ocupados = new Set<string>()
-  const transferencias: Array<{ id: number; origem: string; destino: string }> = []
+  const transferencias: Array<{ id: number; origem: string; destino: string; baseSlug: string }> = []
 
   for (const sol of solenidades) {
     const [mes, dia] = sol.dataFixa.split('-').map(Number)
     const dataSolem = criarData(ano, mes - 1, dia)
     const origem = formatDate(dataSolem)
     const destino = calcularDestinoSolenidade(dataSolem, datas, sol.dataFixa)
-    if (destino) transferencias.push({ id: sol.id, origem, destino })
+    if (destino) transferencias.push({ id: sol.id, origem, destino, baseSlug: sol.slug })
     else ocupados.add(origem) // solenidade permanece no próprio dia
   }
 
@@ -586,6 +611,12 @@ async function calcularTransferenciasSolenidades(
     saindo.get(t.origem)!.add(t.id)
     if (!chegando.has(destino)) chegando.set(destino, new Set())
     chegando.get(destino)!.add(t.id)
+    // Formulários da mesma celebração (ex.: Missa da Vigília) saem da origem e
+    // chegam no MESMO dia de destino.
+    for (const id of vigiliasPorBase.get(t.baseSlug) || []) {
+      saindo.get(t.origem)!.add(id)
+      chegando.get(destino)!.add(id)
+    }
   }
 
   return { saindo, chegando }
