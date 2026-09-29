@@ -13,6 +13,10 @@ rotas `server/api/calendario/*` e `server/api/dia/cantos.get.ts`.
 > dia** (`DiasLiturgicos.cor`, migration `add_grau_cor_dias`) foi **concluída** — ver
 > [`concluidos/regra-gloria-creio-na-lista-do-dia.md`](concluidos/regra-gloria-creio-na-lista-do-dia.md).
 > As **cores por prioridade** seguem pendentes.
+>
+> **Ver também** [`calendario-visual-e-form-dias.md`](calendario-visual-e-form-dias.md)
+> (revisão do visual do calendário/lista lateral, que absorve a parte visual deste plano,
+> + campos que faltam no form de dias litúrgicos).
 
 ---
 

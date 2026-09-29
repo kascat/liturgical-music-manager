@@ -33,7 +33,7 @@ Resposta: `{ cantos[], total, pagina, porPagina, totalPaginas }`.
 `cantos` usa `select` mínimo (id, nome, artistas, fonteBiblica, momentos, rascunho, sugestao).
 
 ### `GET /api/cantos/:id`
-Detalhe do canto com `links`, `dias` (diaId) e `semanas` (semanaId).
+Detalhe do canto com `links`, `dias` (diaId) e `semanas` (JSON-string de slugs de semana).
 404 se não existir.
 
 ### `GET /api/cantos/artistas?q=`

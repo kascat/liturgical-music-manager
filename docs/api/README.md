@@ -24,11 +24,11 @@ Nitro (file-based routing). Toda resposta é JSON, exceto download de arquivos
 | `/api/calendario/mes` | público | dados do mês (cores/tooltip/lista de dias) |
 | `/api/destaques/proximos` | público | destaques dos próximos 30 dias (home) |
 | `/api/listas/*` | leitura pública; escrita autenticada | CRUD de listas de cantos |
-| `/api/admin/*` | **autenticado** (escrita) | dias, semanas, cantos, calendario, destaques, stats, backup, restore, drive-config |
+| `/api/admin/*` | **autenticado** (escrita) | dias, cantos, calendario, destaques, stats, backup, restore, drive-config |
 
 > ⚠️ Algumas rotas de **leitura** em `admin/**` estão **sem autenticação**:
 > `GET /api/admin/dias`, `GET /api/admin/dias/:id`, `GET /api/admin/dias/select`,
-> `GET /api/admin/semanas`, `GET /api/admin/calendario`, `GET /api/admin/stats`.
+> `GET /api/admin/calendario`, `GET /api/admin/stats`.
 > `GET /api/admin/backup` e `GET /api/admin/drive-config` exigem auth. Idealmente
 > todas as leituras admin devem ser protegidas.
 | `/api/health` | público | healthcheck |

@@ -7,12 +7,13 @@
  * NÃO-DESTRUTIVO: nunca deleta registros (preserva vínculos de `CantoDia`).
  * - A chave de casamento é o `slug` (estável).
  * - **Cria** os dias fixos/móveis/estruturais que ainda não existem.
- * - **Atualiza** nome, tipo, grau, cor, tempo, dataFixa, semana, diaSemana,
+ * - **Atualiza** nome, tipo, grau, cor, tempo, dataFixa, semana (slug), diaSemana,
  *   ordemDestaque e regra dos existentes.
- * - Garante as `SemanasLiturgicas` necessárias (find-or-create) para os dias
- *   estruturais.
+ * - As semanas são **constantes** (`constants/liturgia.ts`): aqui só derivamos o
+ *   `semanaSlug` de `(semanaTempo, semanaNumero)`.
  */
 import type { PrismaClient } from '@prisma/client'
+import { semanaSlug as paraSemanaSlug } from '../constants/liturgia'
 import { DIAS, type DiaRef } from './referencia-dias-liturgicos'
 
 export interface ResultadoUpsert {
@@ -21,41 +22,7 @@ export interface ResultadoUpsert {
   inalterados: number
 }
 
-// Nome canônico das semanas litúrgicas por tempo/número.
-function nomeSemanaEstutural(tempo: string, numero: number): string {
-  if (tempo === 'natal') {
-    return numero === 2 ? 'Tempo do Natal depois da Epifania' : 'Tempo do Natal antes da Epifania'
-  }
-  const nomes: Record<string, string> = {
-    advento: 'Semana do Advento',
-    quaresma: 'Semana da Quaresma',
-    pascal: 'Semana da Páscoa',
-    tempo_comum: 'Semana do Tempo Comum',
-  }
-  return `${numero}ª ${nomes[tempo] || 'Semana'}`
-}
-
-async function garantirSemana(
-  prisma: PrismaClient,
-  cache: Map<string, number>,
-  tempo: string,
-  numero: number
-): Promise<number> {
-  const chave = `${tempo}-${numero}`
-  if (cache.has(chave)) return cache.get(chave)!
-  const existing = await prisma.semanasLiturgicas.findFirst({ where: { tempo, numero } })
-  if (existing) {
-    cache.set(chave, existing.id)
-    return existing.id
-  }
-  const criada = await prisma.semanasLiturgicas.create({
-    data: { nome: nomeSemanaEstutural(tempo, numero), numero, tempo },
-  })
-  cache.set(chave, criada.id)
-  return criada.id
-}
-
-function campos(ref: DiaRef, semanaId: number | null) {
+function campos(ref: DiaRef) {
   return {
     slug: ref.slug,
     tipo: ref.tipo,
@@ -66,7 +33,9 @@ function campos(ref: DiaRef, semanaId: number | null) {
     dataFixa: ref.dataFixa,
     regra: ref.regra,
     ordemDestaque: ref.ordemDestaque,
-    semanaId,
+    semanaSlug: ref.semanaTempo && ref.semanaNumero != null
+      ? paraSemanaSlug(ref.semanaTempo, ref.semanaNumero)
+      : null,
     diaSemana: ref.diaSemana,
   }
 }
@@ -80,14 +49,8 @@ export async function upsertDiasReferencia(prisma: PrismaClient): Promise<Result
   let atualizados = 0
   let inalterados = 0
 
-  const cacheSemanas = new Map<string, number>()
-
   for (const ref of DIAS) {
-    const semanaId = ref.semanaTempo && ref.semanaNumero != null
-      ? await garantirSemana(prisma, cacheSemanas, ref.semanaTempo, ref.semanaNumero)
-      : null
-
-    const data = campos(ref, semanaId)
+    const data = campos(ref)
     const alvo = await prisma.diasLiturgicos.findUnique({ where: { slug: ref.slug } })
 
     if (alvo) {

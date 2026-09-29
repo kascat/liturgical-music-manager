@@ -4,41 +4,33 @@ Todas sob `/api/admin/**`. **Toda rota de escrita exige `requireAuth(event)`**
 (cookie `auth_token`).
 
 > ⚠️ **Leituras não autenticadas**: `GET /api/admin/dias`, `GET /api/admin/dias/:id`,
-> `GET /api/admin/dias/select`, `GET /api/admin/semanas`, `GET /api/admin/calendario`
+> `GET /api/admin/dias/select`, `GET /api/admin/calendario`
 > e `GET /api/admin/stats` **não** chamam `requireAuth`. Apenas `GET /api/admin/backup`
 > e `GET /api/admin/drive-config` protegem a leitura. Recomenda-se proteger as demais.
 
 ## Dias litúrgicos
 
 ### `GET /api/admin/dias`
-Lista dias com filtros opcionais: `tempo`, `semanaId`, `busca` (nome contains).
+Lista dias com filtros opcionais: `tempo`, `semanaSlug`, `busca` (nome contains).
 Ordena por nome asc. Retorna registros completos.
 
 ### `POST /api/admin/dias` (auth)
-Body: `{ nome, semanaId?, diaSemana?, tempo?, dataFixa?, slug?, tipo?, regra?, ordemDestaque?, grau?, cor?, imagemUrl? }`.
+Body: `{ nome, semanaSlug?, diaSemana?, tempo?, dataFixa?, slug?, tipo?, regra?, ordemDestaque?, grau?, cor?, imagemUrl? }`.
 `grau` (`Solenidade`/`Festa`/`Memória`/`Memória facultativa`) e `cor` (`branco`/`vermelho`/
-`verde`/`roxo`/`rosa`/`preto`/`dourado`) são opcionais. Cria dia (relação `semana` incluída
-na resposta).
+`verde`/`roxo`/`rosa`/`preto`/`dourado`) são opcionais. Cria dia. `semanaSlug` referencia
+as semanas constantes (`constants/liturgia.ts`).
 
 ### `GET /api/admin/dias/:id`
-Detalhe com `semana`, `cantos` (com `canto.links`). 404 se não existir.
+Detalhe com `cantos` (com `canto.links`). 404 se não existir.
 
 ### `PUT /api/admin/dias/:id` (auth)
-Body: mesmos campos do POST. Atualiza (com `semana` incluída).
+Body: mesmos campos do POST. Atualiza.
 
 ### `DELETE /api/admin/dias/:id` (auth)
 Remove. Resposta: `{ ok: true }`.
 
 ### `GET /api/admin/dias/select?busca=&limit=`
 Busca de dias para selects (sem auth). Retorna `[{ id, nome }]`, `limit` máx. 100 (default 20).
-
-## Semanas litúrgicas
-
-### `GET /api/admin/semanas?tempo=`
-Lista semanas (filtro opcional por tempo), ordenadas por `tempo` + `numero`.
-
-### `POST /api/admin/semanas` (auth)
-Body: `{ nome, numero?, tempo }`. Cria semana.
 
 ## Cantos (admin)
 
@@ -49,21 +41,21 @@ Cria canto. Body:
   nome, artistas: string[], cifra?, fonteBiblica?, rascunho?, sugestao?,
   ritmo?, observacoes?, tempos: string[], momentos: string[],
   genericoTempos: string[],
+  semanas: string[], // slugs das semanas constantes (ex.: ['tempo-comum-25'])
   // Dias: anos vazio = todos os anos (A/B/C)
   dias?: Array<{ diaId: number, anos: string[] }>,
   diasIds?: number[], // formato antigo (retrocompatível; anos = [])
-  semanasIds?: number[],
   links?: Array<{ url, tipo, descricao?, exibirVisualizacao?, exibirPartitura? }>
 }
 ```
 Arrays são persistidos via `JSON.stringify`. Relações criadas após o canto.
 A `cifra` é **sanitizada** no servidor (`sanitizarCifra`): só é permitido negrito
 (`<strong>`), normalizado para "texto puro + `<strong>`"; HTML/atributos/scripts são
-removidos. Resposta: canto com `links`, `dias` (com `dia`), `semanas` (com `semana`).
+removidos. Resposta: canto com `links` e `dias` (com `dia`); `semanas` é o array JSON.
 
 ### `PUT /api/admin/cantos/:id` (auth)
 Mesmo body do POST. Recria as relações: `deleteMany` + `createMany` de
-`CantoDia`, `CantoSemana` e `Link`. Resposta: canto completo.
+`CantoDia` e `Link` (as semanas vão no campo JSON `Canto.semanas`). Resposta: canto completo.
 
 ### `DELETE /api/admin/cantos/:id` (auth)
 Remove o canto (cascata em links e relações N:N). Resposta: `{ ok: true }`.

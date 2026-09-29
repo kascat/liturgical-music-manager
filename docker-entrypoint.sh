@@ -12,7 +12,7 @@ echo "🌱 Checking if seed is needed..."
 node -e "
 const { PrismaClient } = require('@prisma/client');
 const prisma = new PrismaClient();
-prisma.semanasLiturgicas.count().then(count => {
+prisma.diasLiturgicos.count().then(count => {
   if (count === 0) {
     console.log('Database is empty, running seed...');
     process.exit(1);
@@ -22,6 +22,10 @@ prisma.semanasLiturgicas.count().then(count => {
   }
 }).catch(() => process.exit(1));
 " && echo "Seed skipped." || (echo "Running seed..." && ./node_modules/.bin/tsx prisma/seed.ts)
+
+# Normalize week references (constantes/slug) — idempotente; não bloqueia o start
+echo "🧹 Normalizando semanas litúrgicas..."
+./node_modules/.bin/tsx scripts/normalizar-semanas.ts || echo "⚠️  Normalização de semanas falhou (seguindo)."
 
 echo "🚀 Starting application..."
 exec node .output/server/index.mjs

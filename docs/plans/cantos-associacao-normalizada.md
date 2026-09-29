@@ -9,6 +9,10 @@ ideia), `docs/banco-de-dados.md`, `docs/frontend.md`.
 > **Contexto:** o caso atual já é atendido por `CantoDia.anos` (ano por dia). Esta proposta
 > é uma **normalização mais ampla**, só justificável se surgir a necessidade de variar o
 > **momento** (abertura, comunhão, ofertório…) **por associação**.
+>
+> **Atualização:** as semanas deixaram de ser tabela (`CantoSemana`/`SemanasLiturgicas`
+> removidas) e viraram **constantes**, com o vínculo em `Canto.semanas` (JSON). Ao planejar
+> esta normalização, partir do modelo atual.
 
 ---
 

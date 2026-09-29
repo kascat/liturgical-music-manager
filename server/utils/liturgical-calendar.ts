@@ -16,7 +16,7 @@
  */
 
 // NOTA: não importar prisma no topo — mantém o módulo testável sem banco.
-import { SLUGS_MOVEIS as SLUGS_MOVEIS_CONST } from '~/constants/liturgia'
+import { SLUGS_MOVEIS as SLUGS_MOVEIS_CONST, semanaSlug as paraSemanaSlug } from '~/constants/liturgia'
 
 // ─────────────────────────────────────────────────────────────────────────────
 // TIPOS
@@ -508,13 +508,13 @@ export async function gerarCalendarioAno(ano: number): Promise<number> {
     // 4) Dia regular da semana — SEMPRE gerado (mesmo com dia especial na data)
     if (q.semanaNumero !== undefined) {
       const diaRegular = await prisma.diasLiturgicos.findFirst({
-        where: { semana: { numero: q.semanaNumero, tempo: q.tempo }, diaSemana: q.diaSemana },
+        where: { semanaSlug: paraSemanaSlug(q.tempo, q.semanaNumero), diaSemana: q.diaSemana },
       })
       if (diaRegular) adicionar(diaRegular.id)
     } else {
-      // 5) Dia avulso por tempo/dia da semana (sem semanaId) — SEMPRE gerado
+      // 5) Dia avulso por tempo/dia da semana (sem semanaSlug) — SEMPRE gerado
       const diaAvulso = await prisma.diasLiturgicos.findFirst({
-        where: { semanaId: null, diaSemana: q.diaSemana, tempo: q.tempo },
+        where: { semanaSlug: null, diaSemana: q.diaSemana, tempo: q.tempo },
       })
       if (diaAvulso) adicionar(diaAvulso.id)
     }

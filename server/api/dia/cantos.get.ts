@@ -1,6 +1,6 @@
 import { prisma } from '~/server/utils/prisma'
 import { obterQueryDiaLiturgico, gerarCalendarioAno } from '~/server/utils/liturgical-calendar'
-import { MOMENTOS as ORDEM_MOMENTOS, corEfetiva } from '~/constants/liturgia'
+import { MOMENTOS as ORDEM_MOMENTOS, corEfetiva, semanaLabel } from '~/constants/liturgia'
 import { anoLiturgico } from '~/utils/liturgia'
 import {
   MOMENTO_GLORIA,
@@ -37,8 +37,7 @@ export default defineEventHandler(async (event) => {
           dataFixa: true,
           grau: true,
           cor: true,
-          semanaId: true,
-          semana: { select: { id: true, nome: true } },
+          semanaSlug: true,
           cantos: {
             select: {
               anos: true,
@@ -82,35 +81,31 @@ export default defineEventHandler(async (event) => {
     try { return JSON.parse(json) } catch { return [] as string[] }
   }
 
-  // Buscar cantos das semanas relacionadas em um único roundtrip
-  const semanaIds = Array.from(new Set(diasRaw.map((d: any) => d.semanaId).filter(Boolean))) as number[]
-  const cantosPorSemana: Record<number, { semanaNome: string; itens: any[] }> = {}
-  if (semanaIds.length) {
-    const semanas = await prisma.semanasLiturgicas.findMany({
-      where: { id: { in: semanaIds } },
-      select: { id: true, nome: true },
-    })
-    const mapaSemanaNome = new Map(semanas.map((s) => [s.id, s.nome]))
-    const semanaCantos = await prisma.cantoSemana.findMany({
-      where: { semanaId: { in: semanaIds } },
+  // Buscar cantos das semanas relacionadas em um único roundtrip.
+  // `Canto.semanas` é um array JSON de slugs; filtra por token contendo as semanas
+  // dos dias da data e agrupa em memória por semana.
+  const semanaSlugs = Array.from(new Set(diasRaw.map((d: any) => d.semanaSlug).filter(Boolean))) as string[]
+  const cantosPorSemana: Record<string, { semanaNome: string; itens: any[] }> = {}
+  if (semanaSlugs.length) {
+    const possiveis = await prisma.canto.findMany({
+      where: { OR: semanaSlugs.map((s) => ({ semanas: { contains: `"${s}"` } })) },
       select: {
-        semanaId: true,
-        canto: {
-          select: {
-            id: true,
-            nome: true,
-            artistas: true,
-            fonteBiblica: true,
-            momentos: true,
-            sugestao: true,
-          },
-        },
+        id: true,
+        nome: true,
+        artistas: true,
+        fonteBiblica: true,
+        momentos: true,
+        sugestao: true,
+        semanas: true,
       },
     })
-    for (const sc of semanaCantos) {
-      const nome = mapaSemanaNome.get(sc.semanaId) || 'Semana'
-      if (!cantosPorSemana[sc.semanaId]) cantosPorSemana[sc.semanaId] = { semanaNome: nome, itens: [] }
-      cantosPorSemana[sc.semanaId].itens.push(sc)
+    for (const canto of possiveis) {
+      const doCanto: string[] = parseArray(canto.semanas)
+      for (const slug of semanaSlugs) {
+        if (!doCanto.includes(slug)) continue
+        if (!cantosPorSemana[slug]) cantosPorSemana[slug] = { semanaNome: semanaLabel(slug), itens: [] }
+        cantosPorSemana[slug].itens.push({ canto })
+      }
     }
   }
 
@@ -131,8 +126,8 @@ export default defineEventHandler(async (event) => {
     dataFixa: dia.dataFixa,
     grau: dia.grau,
     cor: corEfetiva(dia.cor, q.tempo, dia.grau),
-    semanaId: dia.semanaId,
-    semanaNome: dia.semana?.nome || (dia.semanaId ? cantosPorSemana[dia.semanaId]?.semanaNome : undefined),
+    semanaSlug: dia.semanaSlug,
+    semanaNome: semanaLabel(dia.semanaSlug) || undefined,
     cantos: (dia.cantos || [])
       .filter((c: any) => {
         const anos: string[] = parseArray(c.anos)
@@ -140,7 +135,7 @@ export default defineEventHandler(async (event) => {
         return anos.length === 0 || anos.includes(anoData)
       })
       .map((c: any) => ({ canto: c.canto })),
-    cantosSemana: dia.semanaId ? (cantosPorSemana[dia.semanaId]?.itens || []) : [],
+    cantosSemana: dia.semanaSlug ? (cantosPorSemana[dia.semanaSlug]?.itens || []) : [],
   }))
 
   // Ordenar dias: data fixa primeiro (solenidades)

@@ -18,15 +18,21 @@ Provedor: **SQLite** via Prisma 5. Arquivo `data/liturgy.db` (fora do git, volum
 
 Relações: `listas → ListaCantos[]`. Sem CRUD de usuário (criação via CLI).
 
-### SemanasLiturgicas
-| Campo | Tipo | Obs |
-|---|---|---|
-| id | Int PK | |
-| nome | String | ex.: "1ª Semana do Advento" |
-| numero | Int? | número da semana dentro do tempo |
-| tempo | String | slug do tempo (advento, natal, quaresma, pascal, tempo_comum) |
+### Semanas litúrgicas (constantes — sem tabela)
+As semanas **não são uma tabela**: são constantes em `constants/liturgia.ts`
+(`SEMANAS`), com identificador estável (slug) e nome derivado. O conjunto é canônico e
+finito:
 
-Relações: `dias → DiasLiturgicos[]`, `cantos → CantoSemana[]`.
+| Tempo | Slugs | Nome |
+|---|---|---|
+| advento | `advento-1` … `advento-4` | `Nª Semana do Advento` |
+| natal | `natal-antes-epifania`, `natal-depois-epifania` | `Tempo do Natal antes/depois da Epifania` |
+| quaresma | `quaresma-1` … `quaresma-6` | `Nª Semana da Quaresma` (a 6ª = Semana Santa) |
+| pascal | `pascal-1` … `pascal-8` | `Nª Semana do Tempo Pascal` (`pascal-1` = Oitava da Páscoa) |
+| tempo_comum | `tempo-comum-1` … `tempo-comum-34` | `Nª Semana do Tempo Comum` |
+
+Helpers: `semanaSlug(tempo, numero)`, `semanaLabel(slug)` e `semanaTempo(slug)`.
+Vínculos: `DiasLiturgicos.semanaSlug` (string) e `Canto.semanas` (JSON-string de slugs).
 
 ### DiasLiturgicos
 | Campo | Tipo | Obs |
@@ -35,9 +41,9 @@ Relações: `dias → DiasLiturgicos[]`, `cantos → CantoSemana[]`.
 | slug | String `@unique` | chave estável do dia **e** código de resolução das datas móveis (ex.: `pascoa`, `tc-s25-qua`, `sao-jose`). Nunca renomeie sem migrar vínculos |
 | tipo | String? | `fixo` \| `movel` \| `estrutural` (como o dia é localizado) |
 | nome | String | ex.: "Domingo de Ramos e da Paixão do Senhor" (sem sufixo de grau) |
-| semanaId | Int? | FK → SemanasLiturgicas. `null` = dia avulso |
+| semanaSlug | String? | slug da semana (constantes). `null` = dia avulso |
 | diaSemana | Int? | 0=Dom … 6=Sáb |
-| tempo | String? | usado quando `semanaId` é null; nos santos fica `null` (tempo derivado pelo motor) |
+| tempo | String? | usado quando `semanaSlug` é null; nos santos fica `null` (tempo derivado pelo motor) |
 | dataFixa | String? | formato `MM-DD` |
 | regra | String? | documentação da regra (data-fixa, pascoa-46, ...); não consumida em runtime |
 | ordemDestaque | Int | prioridade litúrgica (0 = nenhuma; ver constantes) |
@@ -62,13 +68,14 @@ Relações: `cantos → CantoDia[]`, `calendario → Calendario[]`.
 | tempos | String | JSON-string `string[]` |
 | momentos | String | JSON-string `string[]` (momentos da missa) |
 | genericoTempos | String | JSON-string `string[]` — aparece em todos os dias do tempo |
+| semanas | String | JSON-string `string[]` de **slugs** de semanas (`constants/liturgia.ts`); aparece em todos os dias da semana. Substitui a antiga `CantoSemana` |
 | observacoes | String? | |
 | createdAt / updatedAt | DateTime | |
 
 > O antigo `Canto.anos` foi **removido** (não era usado). Os anos litúrgicos agora ficam
 > no vínculo canto×dia (`CantoDia.anos`).
 
-Relações: `links`, `dias → CantoDia[]`, `semanas → CantoSemana[]`.
+Relações: `links`, `dias → CantoDia[]`.
 
 ### Link
 | Campo | Tipo | Obs |
@@ -89,9 +96,6 @@ Relações: `links`, `dias → CantoDia[]`, `semanas → CantoSemana[]`.
 | cantoId | Int | PK composta |
 | diaId | Int | PK composta |
 | anos | String | JSON-string `string[]` (`A`/`B`/`C`); **vazio = todos os anos** |
-
-### CantoSemana (N:N — Canto ⇄ SemanasLiturgicas)
-`@@id([cantoId, semanaId])`, cascade nas duas FKs.
 
 ### Calendario (associação data → dia litúrgico)
 | Campo | Tipo | Obs |

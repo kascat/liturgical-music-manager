@@ -21,6 +21,7 @@ export default defineEventHandler(async (event) => {
         tempos: JSON.stringify(body.tempos || []),
         momentos: JSON.stringify(body.momentos || []),
         genericoTempos: JSON.stringify(body.genericoTempos || []),
+        semanas: JSON.stringify(body.semanas || []),
         ritmo: body.ritmo || null,
         observacoes: body.observacoes || null,
       },
@@ -31,9 +32,6 @@ export default defineEventHandler(async (event) => {
       await prisma.cantoDia.createMany({
         data: dias.map((d) => ({ cantoId: canto.id, diaId: d.diaId, anos: JSON.stringify(d.anos) })),
       })
-    }
-    if (body.semanasIds?.length) {
-      await prisma.cantoSemana.createMany({ data: body.semanasIds.map((semanaId: number) => ({ cantoId: canto.id, semanaId })) })
     }
     if (body.links?.length) {
       await prisma.link.createMany({
@@ -47,7 +45,7 @@ export default defineEventHandler(async (event) => {
 
     return prisma.canto.findUnique({
       where: { id: canto.id },
-      include: { links: true, dias: { include: { dia: true } }, semanas: { include: { semana: true } } },
+      include: { links: true, dias: { include: { dia: true } } },
     })
   }
 

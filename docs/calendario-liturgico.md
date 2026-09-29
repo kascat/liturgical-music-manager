@@ -157,8 +157,8 @@ O gerador associa `DiasLiturgicos` a cada data nesta ordem:
    `SLUGS_MOVEIS`; as solenidades fixas transferidas chegam pela etapa 3).
 3. **Solenidades transferidas** que chegam na data (ver "Precedência/transferência").
 4. **Dia regular da semana** (sempre que `q.semanaNumero` estiver definido):
-   `findFirst({ semana: { numero: q.semanaNumero, tempo: q.tempo }, diaSemana })`.
-5. **Dia avulso** (quando não há semana): `findFirst({ semanaId: null, diaSemana, tempo: q.tempo })`.
+   `findFirst({ semanaSlug: semanaSlug(q.tempo, q.semanaNumero), diaSemana })`.
+5. **Dia avulso** (quando não há semana): `findFirst({ semanaSlug: null, diaSemana, tempo: q.tempo })`.
 
 Cada associação é gravada com `upsert` em `Calendario` (`data_diaLiturgicoId`), com
 IDs deduplicados.

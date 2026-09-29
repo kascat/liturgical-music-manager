@@ -63,7 +63,7 @@ repensada.
    `constants/liturgia.ts` acrescenta `semana_santa`. Mantenha a coerência entre eles.
 8. **Toda rota de escrita exige `requireAuth(event)`**. Atenção: algumas rotas de
    **leitura** em `server/api/admin/**` não estão autenticadas (ex.: `admin/dias` GET,
-   `admin/semanas` GET, `admin/calendario` GET, `admin/stats`). Idealmente devem ser
+   `admin/calendario` GET, `admin/stats`). Idealmente devem ser
    protegidas; antes de alterar, confira cada rota.
 9. **Backup do banco**: o admin pode baixar/restaurar o `.db` inteiro. Nada de estrutura
    que dependa de dados fora do SQLite (exceto `data/drive-config.json`).
@@ -87,6 +87,7 @@ npm run db:migrate        # prisma migrate deploy
 npm run db:seed           # tsx prisma/seed.ts (estrutura + dias litúrgicos canônicos via referência)
 npm run db:sync           # sincroniza dias com o dataset canônico (upsert por slug; cadastra faltantes + atualiza, NÃO deleta)
 npm run db:normalizar     # reconciliação de banco legado (slug/CantoDia) + relatório
+npm run db:normalizar-semanas  # normaliza semanas (constantes/slug) no BD (idempotente; roda no entrypoint)
 npx tsx scripts/gerar-dados-dias-liturgicos.ts  # regenera docs/liturgia/dias-liturgicos.csv + prisma/referencia-dias-liturgicos.ts (dev, precisa de docs/)
 npx tsx --tsconfig .nuxt/tsconfig.json scripts/validar-calendario.ts  # regenera e valida 2024–2030 (dev)
 npm run db:inferir-grau   # infere DiasLiturgicos.grau pelo sufixo do nome (preenche só os nulos)
@@ -180,7 +181,7 @@ bash devops/stop.sh
 │   │   ├── calendario/mes.get.ts  # Dados do mês (cores/tooltip/lista de dias)
 │   │   ├── destaques/proximos.get.ts
 │   │   ├── listas/            # index, [id]
-│   │   ├── admin/             # dias, semanas, cantos, calendario, destaques, backup, restore, stats, drive-config
+│   │   ├── admin/             # dias, cantos, calendario, destaques, backup, restore, stats, drive-config
 │   │   └── health.get.ts
 │   └── utils/
 │       ├── auth.ts            # JWT/bcrypt/requireAuth
@@ -191,7 +192,7 @@ bash devops/stop.sh
 │       └── liturgical-calendar.ts    # MOTOR ÚNICO (cálculo + slugs móveis + gerador)
 ├── prisma/
 │   ├── schema.prisma
-│   ├── seed.ts                # Semeia semanas + dias litúrgicos a partir do dataset canônico
+│   ├── seed.ts                # Semeia os dias litúrgicos a partir do dataset canônico
 │   ├── referencia-dias-liturgicos.ts   # GERADO de docs/liturgia/dias-liturgicos.csv (fonte do db:sync)
 │   ├── upsert-dias-referencia.ts       # Lógica de upsert (seed/sync)
 │   └── migrations/
@@ -271,17 +272,22 @@ Variáveis principais em `:root`:
   de listagem (perf). Relações usadas: `include`, `where: { diaLiturgico: { OR: [...] } }`.
 
 ### 6.5 Banco (Prisma/SQLite)
-- Modelos: `User`, `SemanasLiturgicas`, `DiasLiturgicos`, `Canto`, `Link`,
-  `CantoDia` (N:N), `CantoSemana` (N:N), `Calendario`, `ListaCantos`.
+- Modelos: `User`, `DiasLiturgicos`, `Canto`, `Link`, `CantoDia` (N:N), `Calendario`,
+  `ListaCantos`. As **semanas litúrgicas são constantes** em `constants/liturgia.ts`
+  (`SEMANAS`, com slug estável) — não há tabela de semanas; os vínculos são
+  `DiasLiturgicos.semanaSlug` (string) e `Canto.semanas` (JSON-string de slugs), no padrão
+  de `Canto.genericoTempos`.
 - `Calendario` é a tabela de associação `data → diaLiturgico`, com `@@unique([data, diaLiturgicoId])`.
   É **gerada pelo algoritmo** (lazy: na primeira consulta de um ano, popula o ano inteiro).
 - `DiasLiturgicos`: campos-chave `slug` (**único e estável** — código de resolução das
   datas móveis, ex.: `pascoa`, `tc-s25-qua`; nunca renomeie sem migrar vínculos),
-  `tipo` (`fixo|movel|estrutural`), `regra` (documentação), `semanaId` (nullable — `null`
+  `tipo` (`fixo|movel|estrutural`), `regra` (documentação), `semanaSlug` (nullable — `null`
   = dia avulso), `diaSemana` (0-6), `tempo` (nullable; nulo nos santos), `dataFixa` (MM-DD),
   `ordemDestaque` (prioridade litúrgica), `grau`, `cor`, `imagemUrl`. O antigo
   `identificador` foi removido (o `slug` assumiu o papel).
 - Migração: sempre criar migrations com `prisma migrate` (nunca editar o `.db` na mão).
+  A normalização das semanas é idempotente: `npm run db:normalizar-semanas` (roda no
+  entrypoint do container após o `migrate deploy`).
 
 ### 6.6 Contexto de desenvolvimento
 - O **estado atual e o histórico recente** ficam em [`docs/estado-atual.md`](docs/estado-atual.md)

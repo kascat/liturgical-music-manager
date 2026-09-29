@@ -8,12 +8,11 @@ export default defineEventHandler(async (event) => {
   if (method === 'GET') {
     const where: Record<string, unknown> = {}
     if (query.tempo) where.tempo = query.tempo
-    if (query.semanaId) where.semanaId = Number(query.semanaId)
+    if (query.semanaSlug) where.semanaSlug = query.semanaSlug
     if (query.busca) where.nome = { contains: query.busca as string }
 
     return prisma.diasLiturgicos.findMany({
       where,
-      // select: { id: true, nome: true },
       orderBy: { nome: 'asc' },
     })
   }
@@ -24,7 +23,7 @@ export default defineEventHandler(async (event) => {
     return prisma.diasLiturgicos.create({
       data: {
         nome: body.nome,
-        semanaId: body.semanaId || null,
+        semanaSlug: body.semanaSlug || null,
         diaSemana: body.diaSemana ?? null,
         tempo: body.tempo || null,
         dataFixa: body.dataFixa || null,
@@ -36,7 +35,6 @@ export default defineEventHandler(async (event) => {
         cor: body.cor || null,
         imagemUrl: body.imagemUrl || null,
       },
-      include: { semana: true },
     })
   }
 

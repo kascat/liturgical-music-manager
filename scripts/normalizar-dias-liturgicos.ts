@@ -20,6 +20,7 @@
 import { writeFileSync, mkdirSync } from 'node:fs'
 import { resolve, dirname } from 'node:path'
 import { PrismaClient } from '@prisma/client'
+import { semanaSlug } from '../constants/liturgia'
 import { DIAS, type DiaRef } from '../prisma/referencia-dias-liturgicos'
 import { upsertDiasReferencia } from '../prisma/upsert-dias-referencia'
 
@@ -113,7 +114,7 @@ async function main() {
       canonByDataFixa.get(d.dataFixa)!.push(d)
     }
     if (d.semanaTempo && d.semanaNumero != null && d.diaSemana != null) {
-      canonByEstrutura.set(`${d.semanaTempo}-${d.semanaNumero}-${d.diaSemana}`, d)
+      canonByEstrutura.set(`${semanaSlug(d.semanaTempo, d.semanaNumero)}-${d.diaSemana}`, d)
     }
     if (d.tempo && d.semanaTempo == null && d.diaSemana != null) {
       canonByAvulso.set(`${d.tempo}-${d.diaSemana}`, d)
@@ -123,9 +124,6 @@ async function main() {
     canonByChave.get(k)!.push(d)
   }
 
-  const semanas = await prisma.semanasLiturgicas.findMany()
-  const semanaById = new Map(semanas.map((s) => [s.id, s]))
-
   // Lê os dias via SQL cru: assim funciona tanto antes quanto depois das migrations
   // (o cliente Prisma gerado do schema final não expõe `identificador`; e `slug`
   // pode ser nulo na fase 1).
@@ -133,14 +131,17 @@ async function main() {
   const temIdent = colunas.some((c) => c.name === 'identificador')
   const temSlug = colunas.some((c) => c.name === 'slug')
   const temTipo = colunas.some((c) => c.name === 'tipo')
+  const temSemanaSlug = colunas.some((c) => c.name === 'semanaSlug')
   const selecao = [
-    'id', 'nome', 'dataFixa', 'semanaId', 'diaSemana', 'tempo',
+    'id', 'nome', 'dataFixa',
+    temSemanaSlug ? 'semanaSlug' : 'NULL AS semanaSlug',
+    'diaSemana', 'tempo',
     temSlug ? 'slug' : 'NULL AS slug',
     temIdent ? 'identificador' : 'NULL AS identificador',
     temTipo ? 'tipo' : 'NULL AS tipo',
   ].join(', ')
   const dias = await prisma.$queryRawUnsafe<Array<{
-    id: number; nome: string; dataFixa: string | null; semanaId: number | null
+    id: number; nome: string; dataFixa: string | null; semanaSlug: string | null
     diaSemana: number | null; tempo: string | null; slug: string | null
     identificador: string | null; tipo: string | null
   }>>(`SELECT ${selecao} FROM DiasLiturgicos ORDER BY id`)
@@ -156,7 +157,7 @@ async function main() {
       id: Number(diaRaw.id),
       nome: diaRaw.nome,
       dataFixa: diaRaw.dataFixa,
-      semanaId: diaRaw.semanaId != null ? Number(diaRaw.semanaId) : null,
+      semanaSlug: diaRaw.semanaSlug,
       diaSemana: diaRaw.diaSemana != null ? Number(diaRaw.diaSemana) : null,
       tempo: diaRaw.tempo,
       slug: diaRaw.slug,
@@ -174,11 +175,10 @@ async function main() {
     if (!match && dia.dataFixa) {
       match = casarPorChave(dia.nome, canonByDataFixa.get(dia.dataFixa) || [])
     }
-    if (!match && dia.semanaId != null) {
-      const sem = semanaById.get(dia.semanaId)
-      if (sem) match = canonByEstrutura.get(`${sem.tempo}-${sem.numero}-${dia.diaSemana}`) ?? null
+    if (!match && dia.semanaSlug && dia.diaSemana != null) {
+      match = canonByEstrutura.get(`${dia.semanaSlug}-${dia.diaSemana}`) ?? null
     }
-    if (!match && dia.semanaId == null && dia.diaSemana != null && dia.tempo) {
+    if (!match && !dia.semanaSlug && dia.diaSemana != null && dia.tempo) {
       match = canonByAvulso.get(`${dia.tempo}-${dia.diaSemana}`) ?? null
     }
     if (!match) {
