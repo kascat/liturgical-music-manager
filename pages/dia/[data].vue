@@ -22,9 +22,14 @@
               </div>
               <div class="cab-textos">
               <span class="tempo-badge" :class="classeTempo">{{ tempoLabel(dados.tempo) }}</span>
-                <h1 class="cab-titulo">{{ tituloPrincipal }}</h1>
+                <h1 class="cab-titulo">
+                  {{ tituloPrincipal }}<span v-if="grauPrincipal" class="cab-titulo-grau"> — {{ grauPrincipal }}</span>
+                </h1>
                 <div v-if="subtitulosLiturgicos.length" class="cab-subtitulos">
-                  <span v-for="sub in subtitulosLiturgicos" :key="sub" class="cab-subtitulo">{{ sub }}</span>
+                  <span v-for="sub in subtitulosLiturgicos" :key="sub.id" class="cab-subtitulo">
+                    <span class="ponto-dia" :class="classeCorDia(sub.cor, dados.tempo)"></span>
+                    <span>{{ sub.nome }}<span v-if="sub.grau" class="cab-subtitulo-grau"> — {{ sub.grau }}</span></span>
+                  </span>
                 </div>
               </div>
             </div>
@@ -120,7 +125,7 @@
 </template>
 
 <script setup lang="ts">
-import { tempoLabel } from '~/constants/liturgia'
+import { tempoLabel, classeCorDia } from '~/constants/liturgia'
 import { parseJsonArray } from '~/utils/json'
 import { anoLiturgico, anoParImpar } from '~/utils/liturgia'
 
@@ -165,7 +170,9 @@ function diaPrioritario(dias: any[]): any | null {
   return dias[0]
 }
 
-const tituloPrincipal = computed(() => diaPrioritario(dados.value?.dias || [])?.nome || '')
+const diaPrincipal = computed(() => diaPrioritario(dados.value?.dias || []))
+const tituloPrincipal = computed(() => diaPrincipal.value?.nome || '')
+const grauPrincipal = computed(() => diaPrincipal.value?.grau || '')
 
 const subtitulosLiturgicos = computed(() => {
   const dias = dados.value?.dias || []
@@ -174,7 +181,7 @@ const subtitulosLiturgicos = computed(() => {
   return dias
     .filter((d: any) => d.id !== principal?.id)
     .sort((a: any, b: any) => (Number(b.ordemDestaque) || 0) - (Number(a.ordemDestaque) || 0))
-    .map((d: any) => d.nome)
+    .map((d: any) => ({ id: d.id, nome: d.nome, cor: d.cor, grau: d.grau }))
 })
 
 const imagemPrincipal = computed(() => {
@@ -344,8 +351,10 @@ useHead({ title: `${dataFormatada.value} — Cantos Litúrgicos` })
 .cab-imagem-padrao { display: flex; align-items: center; justify-content: center; background: var(--bg-secondary); color: var(--text-muted); }
 .cab-textos { flex: 1; display: flex; flex-direction: column; gap: 0.4rem; align-self: stretch; background: var(--bg-secondary); border-radius: var(--radius-md); padding: 0.75rem; min-height: 80px; }
 .cab-titulo { font-family: var(--font-display); font-size: 1.25rem; margin: 0; line-height: 1.3; }
+.cab-titulo-grau { color: var(--text-muted); font-family: var(--font-body); font-size: 0.75rem; font-weight: 400; }
 .cab-subtitulos { display: flex; flex-direction: column; gap: 0.2rem; margin-top: 0.25rem; }
-.cab-subtitulo { font-size: 0.78rem; color: var(--text-muted); font-style: italic; }
+.cab-subtitulo { display: flex; align-items: center; gap: 0.4rem; font-size: 0.78rem; color: var(--text-muted); font-style: italic; }
+.cab-subtitulo-grau { color: var(--text-muted); font-size: 0.72rem; }
 
 @media (max-width: 480px) {
   .cabecalho-topo { flex-direction: column; align-items: center; }

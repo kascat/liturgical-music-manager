@@ -128,12 +128,14 @@ export const MOMENTOS: string[] = [
 export const SLUGS_MOVEIS: string[] = [
   'sagrada-familia',
   'epifania',
+  'epifania-vigilia',
   'batismo-do-senhor',
   'quarta-feira-de-cinzas',
   'domingo-de-ramos',
   'pascoa',
   'ascensao',
   'pentecostes',
+  'pentecostes-vigilia',
   'santissima-trindade',
   'corpus-christi',
   'sagrado-coracao',
@@ -157,13 +159,18 @@ export const PRIORIDADES_LITURGICAS: { valor: number; label: string }[] = [
   { valor: 85, label: 'Domingos do Advento, Quaresma, Páscoa' },
   { valor: 80, label: 'Quarta-feira de Cinzas, Semana Santa, Oitava da Páscoa' },
   { valor: 70, label: 'Solenidades' },
+  { valor: 65, label: 'Festas do Senhor' },
   { valor: 60, label: 'Domingos do Tempo Comum e do Natal' },
-  { valor: 50, label: 'Festas do Senhor' },
   { valor: 45, label: 'Festas' },
   { valor: 40, label: 'Memória' },
-  { valor: 30, label: 'Memória facultativa' },
   { valor: 20, label: 'Férias privilegiadas (17 a 24 de dezembro, oitava de Natal, etc.)' },
   { valor: 10, label: 'Férias comuns' },
+  // Abaixo das férias por decisão de exibição: numa féria com memória facultativa, a
+  // féria é o título/1º item. Ver `docs/calendario-liturgico-brasil.md` §6.2.
+  { valor: 8, label: 'Memória facultativa' },
+  // Formulários secundários (ex.: Missa da Vigília): aparecem na data, mas não viram
+  // título do dia anterior — ver `docs/calendario-liturgico-brasil.md` §9.
+  { valor: 5, label: 'Vigília (formulário secundário)' },
 ]
 
 export const PRIORIDADE_LABELS: Record<number, string> = PRIORIDADES_LITURGICAS.reduce((acc, p) => {
@@ -218,4 +225,27 @@ export function corEfetiva(
   const memoria = grau === 'Memória' || grau === 'Memória facultativa'
   if ((tempo === 'advento' || tempo === 'quaresma') && memoria) return null
   return cor
+}
+
+// ── Tipos de dia litúrgico (campo `tipo` de DiasLiturgicos) ──────────────────
+export type TipoDiaValor = 'fixo' | 'movel' | 'estrutural'
+
+export const TIPOS_DIA: { valor: TipoDiaValor; label: string }[] = [
+  { valor: 'fixo', label: 'Fixo (data fixa)' },
+  { valor: 'movel', label: 'Móvel (resolvido pelo motor)' },
+  { valor: 'estrutural', label: 'Estrutural (semana/féria/oitava)' },
+]
+
+export function tipoDiaLabel(v?: string | null): string {
+  return TIPOS_DIA.find((t) => t.valor === v)?.label || (v || '')
+}
+
+/**
+ * Classe de cor para a "bolinha" de um dia (cor sólida): usa a cor própria do dia;
+ * quando ausente, cai na cor do tempo litúrgico. Combine com `.ponto-dia`
+ * (`assets/css/main.css`).
+ */
+export function classeCorDia(cor?: string | null, tempo?: string | null): string {
+  if (cor) return `cor-${cor}`
+  return tempo ? `tempo-${tempo}` : ''
 }

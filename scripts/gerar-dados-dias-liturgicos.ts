@@ -90,12 +90,26 @@ function slugify(nome: string): string {
     .replace(/^-+|-+$/g, '')
 }
 
+// Ordem de exibição (`ordemDestaque`) por grau. Pela tabela oficial (Normas n.59-61) a
+// memória facultativa está ACIMA das férias comuns; no sistema ela fica ABAIXO (8) por
+// decisão de exibição: numa féria com memória facultativa, a féria é o título/1º item.
+// Ver `docs/calendario-liturgico-brasil.md` §6.2.
 const GRAU_PRIORIDADE: Record<string, number> = {
   Solenidade: 70,
   Festa: 45,
   'Memória': 40,
-  'Memória facultativa': 30,
+  'Memória facultativa': 8,
 }
+
+// "Festas do Senhor" do Calendário geral (tabela oficial n.5): ficam ACIMA dos Domingos
+// do Tempo Comum/Natal (n.6, 60) e abaixo das Solenidades (70). As demais Festas
+// (BVM/Santos/apóstolos, n.7/8) permanecem em 45. Ver docs §6.
+const FESTAS_DO_SENHOR = new Set([
+  'apresentacao-do-senhor',
+  'transfiguracao-do-senhor',
+  'exaltacao-da-santa-cruz',
+  'dedicacao-da-basilica-de-latrao',
+])
 
 const DIA_NOME = ['Domingo', 'Segunda-feira', 'Terça-feira', 'Quarta-feira', 'Quinta-feira', 'Sexta-feira', 'Sábado']
 const DIA_SLUG = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sab']
@@ -165,6 +179,7 @@ for (const row of parseCsv(readFileSync(CSV_FIXOS, 'utf8'))) {
   const slug = slugFixo(nome, dataFixa)
   slugsUsados.set(slug, (slugsUsados.get(slug) || 0) + 1)
   const grau = row.grau || ''
+  const ordemDestaque = FESTAS_DO_SENHOR.has(slug) ? 65 : (GRAU_PRIORIDADE[grau] ?? 0)
   fixos.push({
     slug,
     tipo: 'fixo',
@@ -177,11 +192,58 @@ for (const row of parseCsv(readFileSync(CSV_FIXOS, 'utf8'))) {
     semanaTempo: '',
     semanaNumero: '',
     diaSemana: '',
-    ordemDestaque: GRAU_PRIORIDADE[grau] ?? 0,
+    ordemDestaque,
     regra: regraFixa(dataFixa),
     observacoes: row.observacoes || '',
   })
 }
+
+// ─────────────────────────────────────────────────────────────────────────────
+// 1b) Formulários próprios de Vigília / Noite (duplicatas)
+// ─────────────────────────────────────────────────────────────────────────────
+// Algumas solenidades têm formulário próprio para a Missa da Vigília/Noite,
+// distinto da Missa do Dia (leituras, orações e antífonas diferentes). Só os
+// formulários da Vigília/Noite ganham sufixo entre parênteses no nome, para
+// vincular cantos/antífonas corretamente. A **Missa do Dia mantém o nome
+// original** (sem "(Missa do Dia)"). Regra litúrgica em
+// `docs/calendario-liturgico-brasil.md` §9.
+
+function fixoExtra(p: {
+  slug: string; nome: string; grau: string; sigla: string; cor: string;
+  dataFixa: string; ordem: number; regra: string; observacoes?: string
+}) {
+  fixos.push({
+    slug: p.slug,
+    tipo: 'fixo',
+    nome: p.nome,
+    grau: p.grau,
+    sigla: p.sigla,
+    cor: p.cor,
+    tempo: '',
+    dataFixa: p.dataFixa,
+    semanaTempo: '',
+    semanaNumero: '',
+    diaSemana: '',
+    ordemDestaque: p.ordem,
+    regra: p.regra,
+    observacoes: p.observacoes || '',
+  })
+  slugsUsados.set(p.slug, (slugsUsados.get(p.slug) || 0) + 1)
+}
+
+// Vigílias de solenidades de data fixa: ficam na MESMA data da celebração (aparecem
+// juntas no calendário). Usam `dataFixa` = data da solenidade e `ordemDestaque` 60
+// (abaixo da Missa do Dia, que é 70) — assim a "Missa do Dia" é o título e a Vigília
+// aparece como formulário alternativo. A transferência para o domingo acompanha a
+// solenidade base (o motor move, junto, os dias `slug` + `-vigilia` — ver
+// `calcularTransferenciasSolenidades` em `liturgical-calendar.ts`).
+fixoExtra({ slug: 'natividade-de-sao-joao-batista-vigilia', nome: 'Natividade de São João Batista (Missa da Vigília)', grau: 'Solenidade', sigla: 'S', cor: 'branco', dataFixa: '06-24', ordem: 60, regra: 'vigilia-solenidade' })
+fixoExtra({ slug: 'santos-pedro-e-sao-paulo-vigilia', nome: 'Santos Pedro e Paulo, apóstolos (Missa da Vigília)', grau: 'Solenidade', sigla: 'S', cor: 'vermelho', dataFixa: '06-29', ordem: 60, regra: 'vigilia-solenidade' })
+fixoExtra({ slug: 'assuncao-vigilia', nome: 'Assunção de Nossa Senhora (Missa da Vigília)', grau: 'Solenidade', sigla: 'S', cor: 'branco', dataFixa: '08-15', ordem: 60, regra: 'vigilia-solenidade' })
+fixoExtra({ slug: 'todos-os-santos-vigilia', nome: 'Todos os Santos (Missa da Vigília)', grau: 'Solenidade', sigla: 'S', cor: 'branco', dataFixa: '11-01', ordem: 60, regra: 'vigilia-solenidade' })
+// Missa da Noite do Natal: caso específico — a noite de 24/12 (a Féria do dia 24 é a
+// "(Missa do dia)" e o dia 25 é a "(Missa do Dia)"; a noite fica no dia 24).
+fixoExtra({ slug: 'natal-noite', nome: 'Natal do Senhor (Missa da Noite)', grau: 'Solenidade', sigla: 'S', cor: 'branco', dataFixa: '12-24', ordem: 60, regra: 'missa-noturna-natal' })
 
 // ─────────────────────────────────────────────────────────────────────────────
 // 2) Móveis (slug = código de resolução do motor)
@@ -211,14 +273,23 @@ function movel(p: {
   slugsUsados.set(p.slug, (slugsUsados.get(p.slug) || 0) + 1)
 }
 
-movel({ slug: 'sagrada-familia', nome: 'Sagrada Família de Jesus, Maria e José', grau: 'Festa', sigla: 'F', cor: 'branco', tempo: 'natal', ordem: 45, regra: 'domingo-oitava-natal' })
+// Festa do Senhor (n.5): 65 (acima dos Domingos TC/Natal, 60).
+movel({ slug: 'sagrada-familia', nome: 'Sagrada Família de Jesus, Maria e José', grau: 'Festa', sigla: 'F', cor: 'branco', tempo: 'natal', ordem: 65, regra: 'domingo-oitava-natal' })
 movel({ slug: 'epifania', nome: 'Epifania do Senhor', grau: 'Solenidade', sigla: 'S', cor: 'branco', tempo: 'natal', ordem: 90, regra: 'domingo-02-08-jan' })
-movel({ slug: 'batismo-do-senhor', nome: 'Batismo do Senhor', grau: 'Festa', sigla: 'F', cor: 'branco', tempo: 'natal', ordem: 50, regra: 'domingo-apos-epifania' })
+// Vigílias das solenidades MÓVEIS: ficam na véspera (sábado), como vigílias reais.
+// `ordemDestaque` 5 (abaixo da féria, que é 10) para NÃO virarem título do dia
+// anterior — a Missa do Dia é que é a celebração. Ver §9.3 das regras.
+movel({ slug: 'epifania-vigilia', nome: 'Epifania do Senhor (Missa da Vigília)', grau: 'Solenidade', sigla: 'S', cor: 'branco', tempo: 'natal', ordem: 5, regra: 'vigilia-solenidade' })
+movel({ slug: 'batismo-do-senhor', nome: 'Batismo do Senhor', grau: 'Festa', sigla: 'F', cor: 'branco', tempo: 'natal', ordem: 65, regra: 'domingo-apos-epifania' })
 movel({ slug: 'quarta-feira-de-cinzas', nome: 'Quarta-feira de Cinzas', cor: 'roxo', tempo: 'quaresma', ordem: 80, regra: 'pascoa-46' })
 movel({ slug: 'domingo-de-ramos', nome: 'Domingo de Ramos e da Paixão do Senhor', cor: 'vermelho', tempo: 'quaresma', ordem: 80, regra: 'pascoa-7' })
+// Páscoa: a Vigília Pascal é a ÚNICA missa do Sábado Santo (registro estrutural
+// `quar-s6-sab`, "Sábado Santo — Vigília Pascal"). Por isso NÃO há duplicata
+// "(Missa da Vigília)" nem sufixo na Missa do Dia do Domingo de Páscoa.
 movel({ slug: 'pascoa', nome: 'Domingo de Páscoa da Ressurreição do Senhor', grau: 'Solenidade', sigla: 'S', cor: 'branco', tempo: 'pascal', ordem: 100, regra: 'pascoa' })
 movel({ slug: 'ascensao', nome: 'Ascensão do Senhor', grau: 'Solenidade', sigla: 'S', cor: 'branco', tempo: 'pascal', ordem: 90, regra: 'pascoa+42' })
 movel({ slug: 'pentecostes', nome: 'Domingo de Pentecostes', grau: 'Solenidade', sigla: 'S', cor: 'vermelho', tempo: 'pascal', ordem: 90, regra: 'pascoa+49' })
+movel({ slug: 'pentecostes-vigilia', nome: 'Domingo de Pentecostes (Missa da Vigília)', grau: 'Solenidade', sigla: 'S', cor: 'vermelho', tempo: 'pascal', ordem: 5, regra: 'vigilia-solenidade' })
 movel({ slug: 'santissima-trindade', nome: 'Santíssima Trindade', grau: 'Solenidade', sigla: 'S', cor: 'branco', tempo: 'tempo_comum', ordem: 70, regra: 'domingo-apos-pentecostes' })
 movel({ slug: 'corpus-christi', nome: 'Santíssimo Corpo e Sangue de Cristo', grau: 'Solenidade', sigla: 'S', cor: 'branco', tempo: 'tempo_comum', ordem: 70, regra: 'quinta-apos-trindade' })
 movel({ slug: 'sagrado-coracao', nome: 'Sagrado Coração de Jesus', grau: 'Solenidade', sigla: 'S', cor: 'branco', tempo: 'tempo_comum', ordem: 70, regra: 'sexta-apos-2dom-pentecostes' })
@@ -263,6 +334,31 @@ for (let s = 1; s <= 4; s++) {
     estrutural({ slug: `adv-s${s}-${DIA_SLUG[dow]}`, nome: `${DIA_NOME[dow]} da ${ORDINAL[s - 1]} Semana do Advento`, tempo: 'advento', semanaTempo: 'advento', semanaNumero: s, diaSemana: dow, ordem, regra: `semana-advento-${s}` })
   }
 }
+
+// Advento — reta final (17–23/12): a partir de 17/12 o Missal organiza as missas por
+// DATA FIXA (dia do mês), não por semana/dia da semana. São férias privilegiadas e é
+// onde ficam as Antífonas do Ó. Ver `docs/calendario-liturgico-brasil.md` §8 e
+// `docs/plans/conteudo-liturgico-por-dia.md` §10.
+for (let dia = 17; dia <= 23; dia++) {
+  estrutural({
+    slug: `adv-d${dia}`,
+    nome: `Féria do Advento (${dia} de dezembro)`,
+    tempo: 'advento',
+    dataFixa: `12-${dia}`,
+    ordem: 20,
+    regra: 'feria-advento-data',
+  })
+}
+// Dia 24 tem dois formulários: a féria do dia e a Missa da Noite do Natal (ver
+// `natal-noite`, cadastrada em 1b).
+estrutural({
+  slug: 'adv-d24',
+  nome: 'Féria do Advento (24 de dezembro)',
+  tempo: 'advento',
+  dataFixa: '12-24',
+  ordem: 20,
+  regra: 'feria-advento-data',
+})
 
 // Natal — Oitava (26–31/12) e faixas antes/depois da Epifania
 for (let d = 2; d <= 7; d++) {
@@ -415,7 +511,8 @@ export const GRAU_PRIORIDADE: Record<Grau, number> = {
   Solenidade: 70,
   Festa: 45,
   'Memória': 40,
-  'Memória facultativa': 30,
+  // Abaixo das férias (10) por decisão de exibição — ver docs §6.2.
+  'Memória facultativa': 8,
 }
 
 export function prioridadeDoRef(ref: { grau?: Grau | string | null; ordemDestaque?: number | null }): number {

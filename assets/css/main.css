@@ -38,6 +38,10 @@
   /* Cores litúrgicas do dia (override opcional do tempo) */
   --cor-branco: #8a7a3f;
   --cor-branco-soft: #f7f2e2;
+  /* Branco "de exibição" (bolinha e número do calendário), com borda para contraste.
+     `--cor-branco` (dourado escuro) é mantido para badges/textos sobre fundo claro. */
+  --cor-branco-ponto: #ffffff;
+  --cor-branco-borda: #b9b9b9;
   --cor-vermelho: #8b1a1a;
   --cor-vermelho-soft: #f5d0d0;
   --cor-verde: #1a6b2d;
@@ -179,6 +183,31 @@ a:hover { text-decoration: underline; }
 .cor-rosa { background: var(--cor-rosa-soft); color: var(--cor-rosa); }
 .cor-preto { background: var(--cor-preto-soft); color: var(--cor-preto); }
 .cor-dourado { background: var(--cor-dourado-soft); color: var(--cor-dourado); }
+
+/* Bolinha de cor do dia (cor sólida; fallback para a cor do tempo).
+   Use `class="ponto-dia"` + `classeCorDia(cor, tempo)` de constants/liturgia.ts. */
+.ponto-dia {
+  display: inline-block;
+  width: 0.6em;
+  height: 0.6em;
+  border-radius: 50%;
+  flex-shrink: 0;
+  background: var(--text-muted);
+  vertical-align: middle;
+}
+.ponto-dia.cor-branco { background: var(--cor-branco-ponto); border: 1px solid var(--cor-branco-borda); }
+.ponto-dia.cor-vermelho { background: var(--cor-vermelho); }
+.ponto-dia.cor-verde { background: var(--cor-verde); }
+.ponto-dia.cor-roxo { background: var(--cor-roxo); }
+.ponto-dia.cor-rosa { background: var(--cor-rosa); }
+.ponto-dia.cor-preto { background: var(--cor-preto); }
+.ponto-dia.cor-dourado { background: var(--cor-dourado); }
+.ponto-dia.tempo-advento { background: var(--color-advento); }
+.ponto-dia.tempo-natal { background: var(--color-natal); }
+.ponto-dia.tempo-quaresma { background: var(--color-quaresma); }
+.ponto-dia.tempo-semana_santa { background: var(--color-semana-santa); }
+.ponto-dia.tempo-pascal { background: var(--color-pascal); }
+.ponto-dia.tempo-tempo_comum { background: var(--color-tempo-comum); }
 
 .btn {
   display: inline-flex;

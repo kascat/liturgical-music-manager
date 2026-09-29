@@ -39,19 +39,17 @@ marque-o como ✅ e mova o arquivo para `docs/plans/concluidos/`.
       **ano por dia** (`CantoDia.anos`; checkboxes A/B/C por dia no cadastro) — a tela do
       dia filtra pelo ano da data. A associação de **momento por ano** foi **descartada**:
       o ano já é por dia e o momento continua por canto (`Canto.momentos`).
-- [~] **Cores por prioridade + tooltip no calendário**: **tooltip feito** (nome do dia;
-  `mes.get` retorna `nome`/`ordemDestaque`/`cor`) e **cor litúrgica do dia** ✅ (fallback
-  para a cor do tempo). **Cores por faixa de prioridade e regra de domingo ainda
-  pendentes**. Ver
-  [`calendario-cores-e-performance.md`](calendario-cores-e-performance.md).
-- [ ] **Visual do calendário revisado** (fundo = cor do **tempo**; número = cor do dia/
+- [x] **Cores por prioridade + tooltip no calendário**: tooltip com o nome do dia; cor
+  litúrgica do dia (fallback para a cor do tempo). Ver
+  [`concluidos/calendario-cores-e-performance.md`](concluidos/calendario-cores-e-performance.md).
+- [x] **Visual do calendário revisado** (fundo = cor do **tempo**; número = cor do dia/
   prioridade, dourado no domingo e **sublinhado** em Festa/Solenidade) e **lista lateral**
   com **bolinha de cor** + todos os dias da data (até 3 linhas, ordenadas por prioridade).
-  Ver [`calendario-visual-e-form-dias.md`](calendario-visual-e-form-dias.md).
+  Ver [`concluidos/calendario-visual-e-form-dias.md`](concluidos/calendario-visual-e-form-dias.md).
 - [x] **Cor litúrgica no cadastro do dia** (`DiasLiturgicos.cor`), com **fallback** para a
       cor do tempo quando não definida (migration `add_grau_cor_dias`; select no
       `/admin/dias`; usada no `CalendarioMensal` e na tela do dia). Ver
-      [`calendario-cores-e-performance.md`](calendario-cores-e-performance.md).
+      [`concluidos/calendario-cores-e-performance.md`](concluidos/calendario-cores-e-performance.md).
 - [x] **Revisar/validar todos os dias litúrgicos** (fontes oficiais): feito em
       `docs/liturgia/` (234 fixas + 21 móveis) e aplicado via slug/dataset canônico.
       Ver
@@ -160,6 +158,11 @@ marque-o como ✅ e mova o arquivo para `docs/plans/concluidos/`.
       `DiaConteudo` (+ `Comum`/`DiaComum`/`CantoComum`). Design na §15 de
       [`concluidos/dias-liturgicos-slugs-e-normalizacao.md`](concluidos/dias-liturgicos-slugs-e-normalizacao.md)
       e plano de execução em [`conteudo-liturgico-por-dia.md`](conteudo-liturgico-por-dia.md).
+      Inclui **antífonas** (regras em [`calendario-liturgico-brasil.md`](../calendario-liturgico-brasil.md) §8)
+      e o vínculo de **17–24/12** por **data fixa** (dias `adv-d17..d24`), além dos
+      **formulários de Missa** (Vigília/Noite/Dia — §9 das regras) separados em dias
+      próprios (`natal-noite`, `pentecostes-vigilia`, etc.) — §§10–11 do plano de execução.
+      Falta o **seletor** de celebração no dia.
 
 ## Site público e Acervo
 
@@ -193,10 +196,10 @@ marque-o como ✅ e mova o arquivo para `docs/plans/concluidos/`.
 ## Admin e UX
 
 - [ ] Paginação na lista de dias litúrgicos (hoje carrega tudo).
-- [ ] **Form e listagem de dias litúrgicos refletem todos os campos**: expor `slug`,
-  `tipo` (`fixo|movel|estrutural`) e `regra` (a API já aceita; o form não os exibe, o que
-  também quebra a criação pelo admin por `slug` obrigatório). Ver
-  [`calendario-visual-e-form-dias.md`](calendario-visual-e-form-dias.md).
+- [x] **Form e listagem de dias litúrgicos refletem todos os campos**: `slug`, `tipo`
+  (`fixo|movel|estrutural`) e `regra` expostos no form/listagem; slug gerado do nome
+  (editável) e erro amigável de slug duplicado. Ver
+  [`concluidos/calendario-visual-e-form-dias.md`](concluidos/calendario-visual-e-form-dias.md).
 - [x] **Semanas litúrgicas como constantes** (slug) em vez da tabela: `SemanasLiturgicas` e
       `CantoSemana` removidas; vínculos em `DiasLiturgicos.semanaSlug` e `Canto.semanas`
       (JSON). Migration com backfill + `npm run db:normalizar-semanas` no entrypoint. Ver
@@ -209,11 +212,11 @@ marque-o como ✅ e mova o arquivo para `docs/plans/concluidos/`.
 
 ## Infraestrutura
 
-- [~] **Auditoria de performance das APIs do calendário e do dia** (`/api/calendario/mes`,
+- [x] **Auditoria de performance das APIs do calendário e do dia** (`/api/calendario/mes`,
       `/api/dia/cantos`, `/api/destaques/proximos`): **N+1 de `/api/calendario/mes`
       eliminado**; **`/api/dia/cantos` e `/api/destaques/proximos` enxugados** (campos não
-      usados pelo front removidos). Pendente decidir o destino de `/api/calendario` (index,
-      sem uso no front). Ver [`calendario-cores-e-performance.md`](calendario-cores-e-performance.md).
+      usados pelo front removidos); rota `/api/calendario` (index) removida. Ver
+      [`concluidos/calendario-cores-e-performance.md`](concluidos/calendario-cores-e-performance.md).
 - [ ] **PWA real** (manifest + service worker) — hoje o projeto é mobile-first mas não
       possui módulo PWA instalado.
 - [ ] Correção do healthcheck Docker (`wget` → `curl`).

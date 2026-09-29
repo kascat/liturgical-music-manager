@@ -1,8 +1,20 @@
 # Plano: Visual do calendário (cor do tempo × prioridade) + form/listagem de dias litúrgicos
 
-**Status:** 📝 backlog — nada implementado (anotações de melhorias a fazer).
-**Área:** `pages/admin/dias/index.vue` (form/listagem), `components/CalendarioMensal.vue`,
-`pages/calendario.vue` (lista lateral), `server/api/calendario/mes.get.ts`.
+**Status:** ✅ concluído (implementado). Decisões tomadas:
+- Fundo do dia no calendário = **cor do tempo** (sempre); número = **cor do dia**;
+  sem cor própria → **dourado** aos domingos, senão a **cor do tempo**; **sublinhado**
+  quando `ordemDestaque >= 45` (Festa/Solenidade e dias fortes).
+- `GET /api/calendario/mes` passou a devolver **a lista de dias** da data
+  (`dias: [{ nome, cor, grau, ordemDestaque }]`, ordenada por prioridade) + `tempo`/
+  `isDomingo`, alimentando o grid, o tooltip e a lista lateral.
+- Lista lateral (`/calendario`): **bolinha de cor** + todos os dias da data (até **3**;
+  excedente indicado como `+N`).
+- Admin `/admin/dias`: form/listagem expõem `slug`/`tipo`/`regra`; slug **gerado do nome**
+  (editável) e erro amigável de slug duplicado.
+
+**Área:** `pages/admin/dias/index.vue`, `components/CalendarioMensal.vue`,
+`pages/calendario.vue`, `server/api/calendario/mes.get.ts`, `constants/liturgia.ts`,
+`assets/css/main.css`, `pages/dia/[data].vue`.
 
 > Anotado a partir da atualização/normalização dos dias litúrgicos (novos campos
 > `slug`/`tipo`/`regra`/`cor`/`grau`). O form e o visual do calendário ainda não refletem
@@ -10,7 +22,7 @@
 
 ---
 
-## 1. Form (e listagem) do dia litúrgico reflete todos os campos
+## 1. Form (e listagem) do dia litúrgico reflete todos os campos ✅
 
 ### Situação atual
 - `DiasLiturgicos` hoje tem: `slug` (**único/obrigatório**), `tipo`, `nome`, `semanaSlug`,
@@ -43,7 +55,7 @@
 
 ---
 
-## 2. Visual do dia no calendário: fundo = cor do **tempo**, número = **cor do dia**/prioridade
+## 2. Visual do dia no calendário: fundo = cor do **tempo**, número = **cor do dia**/prioridade ✅
 
 ### Situação atual (`components/CalendarioMensal.vue`)
 - `classeCor()` usa a **cor do dia cadastrada** (`cor-<cor>`) e, só na ausência, `tempo-<tempo>`.
@@ -76,7 +88,7 @@
 
 ---
 
-## 3. Lista ao lado do calendário (`/calendario`): bolinha de cor + vários dias por data
+## 3. Lista ao lado do calendário (`/calendario`): bolinha de cor + vários dias por data ✅
 
 ### Situação atual (`pages/calendario.vue`)
 - `diasLista` mostra **um nome por data** (`info.nome`) e um destaque binário; sem indicador

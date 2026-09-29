@@ -72,6 +72,12 @@ for (const ano of ANOS) {
     ['batismo-do-senhor', fmt(d.batismoSenhor)],
     ['cristo-rei', fmt(d.cristoRei)],
   ]
+  // Vigílias das solenidades móveis com formulário próprio (Páscoa não tem:
+  // o Sábado Santo é `quar-s6-sab`).
+  checks.push(['pentecostes-vigilia', fmt(addDias(d.pentecostes, -1))])
+  // A vigília da Epifania não se aplica quando a véspera é 01/01 (Santa Maria, Mãe de Deus).
+  const vigiliaEpif = addDias(d.epifania, -1)
+  if (fmt(vigiliaEpif) !== `${ano}-01-01`) checks.push(['epifania-vigilia', fmt(vigiliaEpif)])
   for (const [ident, data] of checks) {
     ok(identEm(ano, data) === ident, `slug ${ident} ${ano} (${data})`)
   }
@@ -167,7 +173,7 @@ for (const [data, mmdd] of [['2025-12-26', '12-26'], ['2025-12-29', '12-29'], ['
 const N2026: Array<[string, number | undefined, number, string | undefined]> = [
   ['2026-01-01', undefined, 4, 'santa-maria-mae-de-deus'],
   ['2026-01-02', 1, 5, undefined], // antes da Epifania
-  ['2026-01-03', 1, 6, undefined], // Sábado antes da Epifania
+  ['2026-01-03', 1, 6, 'epifania-vigilia'], // Sábado antes da Epifania (Missa da Vigília)
   ['2026-01-04', undefined, 0, 'epifania'],
   ['2026-01-05', 2, 1, undefined], // depois da Epifania (Segunda)
   ['2026-01-10', 2, 6, undefined], // Sábado depois da Epifania

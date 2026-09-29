@@ -139,11 +139,23 @@ menu expansivo **Cantos** (Buscar cantos / Listas de cantos) e botão **Entrar**
 - O calendário foi movido para `/calendario`.
 
 ### `/calendario` — Calendário litúrgico (`pages/calendario.vue`)
-- Usa o componente `CalendarioMensal` (`size="full"`), cores por tempo e `isDestaque`;
-  tooltip nativo com o **nome do dia**.
-- **Coluna à direita** lista todos os dias do mês (nome + destaque), recebidos pelo evento
-  `carregado` do componente. Coluna **dinâmica** (ocupa a largura restante) e **sem scroll
-  independente**; no breakpoint o calendário fica centralizado.
+- **Layout**: calendário à esquerda (coluna ~340px) e **lista à direita (mais larga)**. O
+  calendário é **sticky** (`position: sticky`, `top = --app-topbar-h + 1rem`): rola com a
+  página até "bater" no topo e aí fica **fixo** enquanto a lista (e o título) somem; no
+  mobile volta ao fluxo normal.
+- Usa o componente `CalendarioMensal` (`size="full"`). **Fundo do dia = cor do tempo**;
+  **número = cor do dia** (sem cor própria: **dourado** aos domingos, senão a **cor do
+  tempo**); **sublinhado** em Festa/Solenidade (`ordemDestaque >= 45`). Tooltip nativo com
+  os **nomes de todos os dias** da data.
+- **Coluna à direita** lista todos os dias do mês, recebidos pelo evento `carregado`:
+  **bolinha de cor** (cor do dia; fallback para a cor do tempo) + **nome com o grau ao
+  lado** (`— Solenidade`, `— Memória`...), com **até 3 dias** por data (ordenados por
+  prioridade; excedente como `+N`). A cor `branco` na bolinha usa **branco de exibição com
+  borda** (`--cor-branco-ponto`/`--cor-branco-borda`). Cada dia é um link (`/dia/<data>`) —
+  **texto copiável** (não é botão) — e só leva **negrito** quando `ordemDestaque >= 45`;
+  a **data** fica em negrito aos **domingos**; entre as datas há um **divisor sutil**. A
+  coluna rola com a página (o calendário fica sticky); no breakpoint empilha abaixo do
+  calendário.
 - Clique no dia → `/dia/YYYY-MM-DD`.
 - Subtítulo: "Toque em um dia para ver as sugestões de cantos."
 
@@ -158,8 +170,10 @@ menu expansivo **Cantos** (Buscar cantos / Listas de cantos) e botão **Entrar**
 - Layout em **duas colunas**: conteúdo à esquerda e **coluna lateral** à direita.
 - Cabeçalho litúrgico: tempo (badge, usando a **cor litúrgica** do dia quando cadastrada e
   caindo para a cor do tempo), título principal (maior `ordemDestaque`, senão féria, senão
-  primeiro), subtítulos (demais dias), imagem (ou **cruz padrão** `ImagemCruz` quando não
-  há imagem).
+  primeiro) **com o grau ao lado quando houver** (`— Solenidade`, `— Festa`...), subtítulos
+  (demais dias, cada um com uma **bolinha de cor** —
+  `classeCorDia`/`.ponto-dia`; fallback para a cor do tempo — e o **grau** ao lado),
+  imagem (ou **cruz padrão** `ImagemCruz` quando não há imagem).
 - Lista de cantos agrupados por **momento da missa**, com prioridade: dia → semana → genérico.
   **Glória/Creio** seguem a regra litúrgica no servidor (`server/utils/regras-cantos-dia.ts`):
   só entram se o dia permitir (exceto cantos vinculados ao dia).
@@ -258,15 +272,17 @@ Todas usam `definePageMeta({ layout: 'admin' })` (exceto `login.vue`: `layout: f
 
 ### `/admin/dias` — Dias litúrgicos (CRUD em modal)
 - `GET/POST/PUT/DELETE /api/admin/dias`.
-- Filtros: busca + tempo. Modal com nome, semana (ou avulso), dia da semana, tempo,
-  data fixa (**DD/MM com máscara**; gravada como `MM-DD`), **grau** (Solenidade/Festa/
-  Memória/Memória facultativa), **cor litúrgica** (com fallback para a cor do tempo),
-  prioridade, imagem com preview. Campos com ícone de ajuda (`title`) explicando
-  **prioridade** (desempate quando dois dias caem na mesma data). O `slug` de resolução
-  das datas móveis vem do dataset canônico (`docs/liturgia/dias-liturgicos.csv`), não é
-  mais editado no formulário.
-- A listagem converte a coluna "Data fixa" de `MM-DD` para `DD/MM` na exibição e mostra o
-  **grau** de cada dia.
+- Filtros: busca + tempo. Modal com **nome**, **slug** (kebab-case, gerado
+  automaticamente do nome e editável; chave estável dos dias), **tipo**
+  (`fixo|movel|estrutural`, `TIPOS_DIA`), **regra** (documentação livre), semana (ou
+  avulso), dia da semana, tempo, data fixa (**DD/MM com máscara**; gravada como `MM-DD`),
+  **grau** (Solenidade/Festa/Memória/Memória facultativa), **cor litúrgica** (com fallback
+  para a cor do tempo), prioridade, imagem com preview. Campos com ícone de ajuda
+  (`title`) explicando **prioridade** (desempate quando dois dias caem na mesma data).
+- A API gera/valida o `slug` (obrigatório) e devolve **409** com mensagem amigável em caso
+  de slug duplicado.
+- A listagem converte a coluna "Data fixa" de `MM-DD` para `DD/MM`, mostra **tipo**
+  (`tipoDiaLabel`) e exibe `slug`/semana/`regra` como info secundária sob o nome.
 - Exclusão via `ConfirmDialog`.
 
 ### `/admin/calendario` — Calendário anual
@@ -307,7 +323,7 @@ Todas usam `definePageMeta({ layout: 'admin' })` (exceto `login.vue`: `layout: f
 | `MediaEmbed.vue` | `/canto/[id]`, modal de mídia | Embed responsivo por plataforma (ver tabela abaixo). Prop: `url`. Google Drive normalizado via `utils/media.ts`. |
 | `PartituraEmbed.vue` | `/canto/[id]`, `/lista` | Exibe PDF em `<iframe>` (Drive normalizado para `/preview`), com seleção entre várias partituras (`v-model` do id do link) e ações Imprimir/Abrir em nova aba. Fallback para link externo quando não há embed. |
 | `CantoMidiaModal.vue` | `/lista` | Modal (`BaseModal` `xlarge` + `closable`) com áudios/vídeos do canto: lista à esquerda, `MediaEmbed` à direita, download de áudio. Prop: `canto`. Emite `close`. |
-| `CalendarioMensal.vue` | `/calendario`, `/dia/[data]` | Calendário mensal reutilizável (cores por **cor litúrgica do dia** com fallback para o tempo, destaque, tooltip com o nome do dia). Props: `size` (`full`\|`compact`), `dataInicial`, `showLegend`. Emite `selecionar` (data clicada) e `carregado` (`{ ano, mes, dados }`). |
+| `CalendarioMensal.vue` | `/calendario`, `/dia/[data]` | Calendário mensal reutilizável. **Fundo = cor do tempo**; **número = cor do dia** (sem cor própria: **dourado** aos domingos, senão a **cor do tempo**); **sublinhado** em `ordemDestaque >= 45`; tooltip com os nomes de todos os dias da data. Props: `size` (`full`\|`compact`), `dataInicial`, `showLegend`. Emite `selecionar` (data clicada) e `carregado` (`{ ano, mes, dados }`, com `dados[data].dias` — lista ordenada por prioridade). |
 | `CantoLinks.vue` | `/canto/[id]` | Lista de links **slim** agrupada por tipo, com URL em elipsis e ícone de acesso. Props: `links`, `downloading`. Emite `download`. |
 | `ImagemCruz.vue` | `/`, `/dia/[data]` | Cruz padrão (SVG) exibida quando não há imagem do dia. Prop: `size`. |
 | `SalvarLista.vue` | `/lista` (cabeçalho) | Ações da lista: pública, salvar/atualizar/cópia e "Acessar listas de cantos". Props: `nome`, `cantosQuery`. Emite `update:nome`. Feedback via `useAppToast`. |

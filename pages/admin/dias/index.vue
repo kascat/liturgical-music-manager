@@ -20,14 +20,20 @@
       <table>
         <thead>
         <tr>
-          <th>Nome</th><th>Tempo</th><th>Data fixa</th><th>Prioridade</th><th>Grau</th><th>Ações</th>
+          <th>Nome</th><th>Tipo</th><th>Tempo</th><th>Data fixa</th><th>Prioridade</th><th>Grau</th><th>Ações</th>
         </tr>
         </thead>
         <tbody>
         <tr v-for="dia in diasFiltrados" :key="dia.id">
           <td class="td-nome">
             <div>{{ dia.nome }}</div>
+            <div v-if="dia.slug" class="td-info td-slug">{{ dia.slug }}</div>
             <div v-if="dia.semanaSlug" class="td-info">{{ semanaLabel(dia.semanaSlug) }}</div>
+            <div v-if="dia.regra" class="td-info">{{ dia.regra }}</div>
+          </td>
+          <td class="td-meta">
+            <span v-if="dia.tipo" class="badge-tipo">{{ tipoDiaLabel(dia.tipo) }}</span>
+            <span v-else>—</span>
           </td>
           <td>
               <span v-if="semanaTempo(dia.semanaSlug) || dia.tempo" :class="`tempo-badge tempo-${semanaTempo(dia.semanaSlug) || dia.tempo}`">
@@ -64,7 +70,32 @@
     >
       <div class="form-group">
         <label class="form-label">Nome *</label>
-        <input v-model="form.nome" type="text" class="form-input" placeholder="Ex: Assunção de Nossa Senhora" />
+        <input v-model="form.nome" type="text" class="form-input" placeholder="Ex: Assunção de Nossa Senhora" @input="onNomeInput" />
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label">
+            Slug *
+            <span class="label-help" title="Código estável do dia (kebab-case, sem acento). É a chave de resolução das datas móveis e dos vínculos de cantos — não renomeie sem migrar."><Icon name="mdi:help-circle-outline" /></span>
+          </label>
+          <input v-model="form.slug" type="text" class="form-input" placeholder="ex: assuncao" @input="slugTocado = true" />
+        </div>
+        <div class="form-group">
+          <label class="form-label">Tipo</label>
+          <select v-model="form.tipo" class="form-select">
+            <option :value="null">—</option>
+            <option v-for="t in tiposDia" :key="t.valor" :value="t.valor">{{ t.label }}</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">
+          Regra
+          <span class="label-help" title="Documentação livre da regra do dia (ex.: 'domingo após o Batismo do Senhor')."><Icon name="mdi:help-circle-outline" /></span>
+        </label>
+        <textarea v-model="form.regra" class="form-textarea" rows="2" placeholder="Ex: domingo após o Batismo do Senhor" />
       </div>
 
       <div class="form-row">
@@ -183,7 +214,8 @@
 <script setup lang="ts">
 import ConfirmDialog from '~/components/ConfirmDialog.vue'
 import Toast from '~/components/Toast.vue'
-import { TEMPOS as tempos, tempoLabel, PRIORIDADES_LITURGICAS as prioridadesLiturgicas, prioridadeLabel, GRAUS as graus, CORES_LITURGICAS as coresLiturgicas, SEMANAS as semanas, semanaLabel, semanaTempo } from '~/constants/liturgia'
+import { TEMPOS as tempos, tempoLabel, PRIORIDADES_LITURGICAS as prioridadesLiturgicas, prioridadeLabel, GRAUS as graus, CORES_LITURGICAS as coresLiturgicas, SEMANAS as semanas, semanaLabel, semanaTempo, TIPOS_DIA as tiposDia, tipoDiaLabel } from '~/constants/liturgia'
+import { slugify } from '~/utils/slug'
 definePageMeta({ layout: 'admin' })
 
 const loading = ref(true)
@@ -203,10 +235,16 @@ const diasSemana = [
   { valor: 6, label: 'Sábado' },
 ]
 
-const form = ref({ nome: '', semanaSlug: null as string | null, diaSemana: null as number | null, tempo: null as string | null, dataFixa: '', imagemUrl: '', ordemDestaque: 0 as number, grau: null as string | null, cor: null as string | null })
+const form = ref({ nome: '', slug: '', tipo: null as string | null, regra: '', semanaSlug: null as string | null, diaSemana: null as number | null, tempo: null as string | null, dataFixa: '', imagemUrl: '', ordemDestaque: 0 as number, grau: null as string | null, cor: null as string | null })
 // Data fixa exibida como DD/MM (gravada no banco como MM-DD)
 const dataFixaTexto = ref('')
 const dias = ref<any[]>([])
+// Quando o usuário edita o slug manualmente, para de gerar automático pelo nome.
+const slugTocado = ref(false)
+
+function onNomeInput() {
+  if (!editando.value && !slugTocado.value) form.value.slug = slugify(form.value.nome)
+}
 
 const diasFiltrados = computed(() => {
   let lista = dias.value
@@ -250,10 +288,12 @@ function abrirForm(dia?: any) {
   erroForm.value = ''; previewErro.value = false
   if (dia) {
     editando.value = { id: dia.id }
-    form.value = { nome: dia.nome, semanaSlug: dia.semanaSlug || null, diaSemana: dia.diaSemana ?? null, tempo: dia.tempo || null, dataFixa: dia.dataFixa || '', imagemUrl: dia.imagemUrl || '', ordemDestaque: dia.ordemDestaque || 0, grau: dia.grau || null, cor: dia.cor || null }
+    slugTocado.value = true
+    form.value = { nome: dia.nome, slug: dia.slug || '', tipo: dia.tipo || null, regra: dia.regra || '', semanaSlug: dia.semanaSlug || null, diaSemana: dia.diaSemana ?? null, tempo: dia.tempo || null, dataFixa: dia.dataFixa || '', imagemUrl: dia.imagemUrl || '', ordemDestaque: dia.ordemDestaque || 0, grau: dia.grau || null, cor: dia.cor || null }
   } else {
     editando.value = null
-    form.value = { nome: '', semanaSlug: null, diaSemana: null, tempo: null, dataFixa: '', imagemUrl: '', ordemDestaque: 0, grau: null, cor: null }
+    slugTocado.value = false
+    form.value = { nome: '', slug: '', tipo: null, regra: '', semanaSlug: null, diaSemana: null, tempo: null, dataFixa: '', imagemUrl: '', ordemDestaque: 0, grau: null, cor: null }
   }
   dataFixaTexto.value = mmddParaExibicao(form.value.dataFixa || '')
   formAberto.value = true
@@ -264,6 +304,7 @@ function onSemanaChange() { if (form.value.semanaSlug) form.value.tempo = null }
 
 async function salvar() {
   if (!form.value.nome.trim()) { erroForm.value = 'O nome é obrigatório.'; return }
+  if (!form.value.slug.trim()) { erroForm.value = 'O slug é obrigatório.'; return }
   salvando.value = true; erroForm.value = ''
   try {
     if (editando.value) {
@@ -310,6 +351,8 @@ useHead({ title: 'Dias Litúrgicos' })
 .label-help { display: inline-flex; vertical-align: middle; margin-left: 0.3rem; color: var(--text-muted, #6b7280); cursor: help; }
 .label-help :deep(svg) { width: 0.95em; height: 0.95em; }
 .badge-grau { display: inline-block; padding: 0.1rem 0.45rem; border-radius: 999px; background: var(--color-primary-soft); color: var(--color-primary); font-size: 0.72rem; font-weight: 600; }
+.badge-tipo { display: inline-block; padding: 0.1rem 0.45rem; border-radius: 999px; background: var(--bg-hover); color: var(--text-secondary); font-size: 0.7rem; font-weight: 600; }
+.td-slug { font-family: var(--font-mono, monospace); font-size: 0.72rem; }
 
 .imagem-preview { margin-top: 0.75rem; }
 .preview-img { width: 200px; height: 200px; object-fit: cover; border-radius: var(--radius-md); border: 1px solid var(--border-color); display: block; }
