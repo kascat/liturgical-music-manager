@@ -20,7 +20,6 @@ async function main() {
 
   console.log('✅ Seed concluído com sucesso!')
   console.log('\n📊 Resumo:')
-  console.log(`  Semanas: ${await prisma.semanasLiturgicas.count()}`)
   console.log(`  Dias litúrgicos: ${await prisma.diasLiturgicos.count()}`)
 }
 

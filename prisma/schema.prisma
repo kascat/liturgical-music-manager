@@ -19,28 +19,17 @@ model User {
   listas    ListaCantos[]
 }
 
-model SemanasLiturgicas {
-  id      Int    @id @default(autoincrement())
-  nome    String
-  numero  Int?
-  tempo   String
-
-  dias    DiasLiturgicos[]
-  cantos  CantoSemana[]
-}
-
 model DiasLiturgicos {
-  id             Int                @id @default(autoincrement())
-  slug           String             @unique
+  id             Int            @id @default(autoincrement())
+  slug           String         @unique
   tipo           String?
   nome           String
-  semanaId       Int?
-  semana         SemanasLiturgicas? @relation(fields: [semanaId], references: [id])
+  semanaSlug     String?
   diaSemana      Int?
   tempo          String?
   dataFixa       String?
   regra          String?
-  ordemDestaque  Int                @default(0)
+  ordemDestaque  Int            @default(0)
   grau           String?
   cor            String?
   imagemUrl      String?
@@ -61,13 +50,13 @@ model Canto {
   tempos         String   @default("[]")
   momentos       String   @default("[]")
   genericoTempos String   @default("[]")
+  semanas        String   @default("[]")
   observacoes    String?
   createdAt      DateTime @default(now())
   updatedAt      DateTime @updatedAt
 
   links          Link[]
   dias           CantoDia[]
-  semanas        CantoSemana[]
 }
 
 model Link {
@@ -89,15 +78,6 @@ model CantoDia {
   dia     DiasLiturgicos @relation(fields: [diaId], references: [id], onDelete: Cascade)
 
   @@id([cantoId, diaId])
-}
-
-model CantoSemana {
-  cantoId  Int
-  semanaId Int
-  canto    Canto             @relation(fields: [cantoId], references: [id], onDelete: Cascade)
-  semana   SemanasLiturgicas @relation(fields: [semanaId], references: [id], onDelete: Cascade)
-
-  @@id([cantoId, semanaId])
 }
 
 model Calendario {

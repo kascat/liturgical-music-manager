@@ -151,21 +151,21 @@
               <template v-if="semanasSelcionadas.length">
                 <label
                   v-for="s in semanasSelcionadas"
-                  :key="`sel-${s.id}`"
+                  :key="`sel-${s.slug}`"
                   class="multi-select-item checked"
                 >
-                  <input v-model="form.semanasIds" type="checkbox" :value="s.id" />
+                  <input v-model="form.semanas" type="checkbox" :value="s.slug" />
                   <span>{{ s.nome }}</span>
                 </label>
                 <div class="multi-select-divider" />
               </template>
               <label
                 v-for="s in semanasFiltradas"
-                :key="s.id"
+                :key="s.slug"
                 class="multi-select-item"
-                :class="{ checked: form.semanasIds.includes(s.id) }"
+                :class="{ checked: form.semanas.includes(s.slug) }"
               >
-                <input v-model="form.semanasIds" type="checkbox" :value="s.id" />
+                <input v-model="form.semanas" type="checkbox" :value="s.slug" />
                 <span>{{ s.nome }}</span>
               </label>
               <div v-if="semanasFiltradas.length === 0 && !semanasSelcionadas.length" class="empty-select">Nenhuma semana encontrada.</div>
@@ -234,7 +234,7 @@
 
 <script setup lang="ts">
 import Toast from '~/components/Toast.vue'
-import { TEMPOS as tempos, MOMENTOS as momentos } from '~/constants/liturgia'
+import { TEMPOS as tempos, MOMENTOS as momentos, SEMANAS as todasSemanas } from '~/constants/liturgia'
 import { parseJsonArray } from '~/utils/json'
 import { renderCifra } from '~/composables/useCifra'
 import { normalizarCifraHtml, extrairCanonicoDoEditor } from '~/utils/cifra-html'
@@ -284,7 +284,7 @@ const form = ref({
   genericoTempos: [] as string[],
   links: [] as { url: string; tipo: string; descricao: string; exibirVisualizacao: boolean; exibirPartitura: boolean }[],
   diasIds: [] as number[],
-  semanasIds: [] as number[],
+  semanas: [] as string[],
 })
 
 // Anos litúrgicos por dia vinculado (vazio = todos os anos)
@@ -300,8 +300,6 @@ function toggleAno(diaId: number, ano: string) {
   anosPorDia.value = { ...anosPorDia.value, [diaId]: novo }
 }
 
-const { data: todasSemanas } = await useFetch<{ id: number; nome: string; tempo: string }[]>('/api/admin/semanas')
-
 // Dias litúrgicos: busca no backend ao digitar + selecionados sempre visíveis
 const diasBusca = ref<{ id: number; nome: string }[]>([])
 const diasSelecionadosObj = ref<{ id: number; nome: string }[]>([])
@@ -309,17 +307,16 @@ let timerBuscaDia: ReturnType<typeof setTimeout> | null = null
 
 // Selecionados sempre visíveis
 const semanasSelcionadas = computed(() =>
-  (todasSemanas.value || []).filter((s) => form.value.semanasIds.includes(s.id))
+  todasSemanas.filter((s) => form.value.semanas.includes(s.slug))
 )
 const diasSelecionados = computed(() =>
   diasSelecionadosObj.value.filter((d) => form.value.diasIds.includes(d.id))
 )
 
 const semanasFiltradas = computed(() => {
-  if (!todasSemanas.value) return []
   const q = buscaSemana.value.toLowerCase()
-  return todasSemanas.value
-    .filter((s) => !form.value.semanasIds.includes(s.id) && s.nome.toLowerCase().includes(q))
+  return todasSemanas
+    .filter((s) => !form.value.semanas.includes(s.slug) && s.nome.toLowerCase().includes(q))
 })
 
 const diasFiltrados = computed(() =>
@@ -408,7 +405,7 @@ if (!isNovo) {
       exibirPartitura: l.exibirPartitura ?? false,
     })),
     diasIds: canto.dias.map((d: any) => d.diaId),
-    semanasIds: canto.semanas.map((s: any) => s.semanaId),
+    semanas: parseJsonArray<string>(canto.semanas),
   }
 
   // Anos por dia (só preenche quando houver restrição)

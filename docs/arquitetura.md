@@ -116,7 +116,9 @@ Ver a seção "Estrutura do Projeto" no [`AGENTS.md`](../AGENTS.md). Pontos-chav
 ### Prisma
 - Singleton em `server/utils/prisma.ts`.
 - Listagens com `select` mínimo (perf); `include` apenas quando o payload pede relação.
-- Relações N:N usadas: `CantoDia` e `CantoSemana` (com `onDelete: Cascade`).
+- Relação N:N usada: `CantoDia` (com `onDelete: Cascade`). As semanas viraram
+  **constantes** (`constants/liturgia.ts`) e o vínculo canto×semana ficou no campo JSON
+  `Canto.semanas` (a antiga tabela `CantoSemana` e a `SemanasLiturgicas` foram removidas).
 
 ## Tópicos Transversais
 

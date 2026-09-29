@@ -24,9 +24,10 @@ services:
         node -e \"
           const { PrismaClient } = require('@prisma/client');
           const p = new PrismaClient();
-          p.semanasLiturgicas.count()
+          p.diasLiturgicos.count()
             .then(n => { p.\$disconnect(); process.exit(n === 0 ? 1 : 0); })
             .catch(() => { process.exit(1); });
         \" || ./node_modules/.bin/tsx prisma/seed.ts &&
+        ./node_modules/.bin/tsx scripts/normalizar-semanas.ts &&
         npm run dev
       "

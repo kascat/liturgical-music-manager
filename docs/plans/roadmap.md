@@ -35,7 +35,6 @@ marque-o como ✅ e mova o arquivo para `docs/plans/concluidos/`.
 - [x] **Dias litúrgicos normalizados** (slug único, dataset canônico, motor por slug,
       reconciliação do banco legado com cantos preservados). Ver
       [`concluidos/dias-liturgicos-slugs-e-normalizacao.md`](concluidos/dias-liturgicos-slugs-e-normalizacao.md).
-- [ ] Testar anos além de 2024–2030 e ajustar regras se necessário.
 - [x] Suporte ao **ano litúrgico A/B/C**: **badges A/B/C e Par/Ímpar** na tela do dia e
       **ano por dia** (`CantoDia.anos`; checkboxes A/B/C por dia no cadastro) — a tela do
       dia filtra pelo ano da data. A associação de **momento por ano** foi **descartada**:
@@ -45,6 +44,10 @@ marque-o como ✅ e mova o arquivo para `docs/plans/concluidos/`.
   para a cor do tempo). **Cores por faixa de prioridade e regra de domingo ainda
   pendentes**. Ver
   [`calendario-cores-e-performance.md`](calendario-cores-e-performance.md).
+- [ ] **Visual do calendário revisado** (fundo = cor do **tempo**; número = cor do dia/
+  prioridade, dourado no domingo e **sublinhado** em Festa/Solenidade) e **lista lateral**
+  com **bolinha de cor** + todos os dias da data (até 3 linhas, ordenadas por prioridade).
+  Ver [`calendario-visual-e-form-dias.md`](calendario-visual-e-form-dias.md).
 - [x] **Cor litúrgica no cadastro do dia** (`DiasLiturgicos.cor`), com **fallback** para a
       cor do tempo quando não definida (migration `add_grau_cor_dias`; select no
       `/admin/dias`; usada no `CalendarioMensal` e na tela do dia). Ver
@@ -55,6 +58,14 @@ marque-o como ✅ e mova o arquivo para `docs/plans/concluidos/`.
       [`concluidos/dias-liturgicos-slugs-e-normalizacao.md`](concluidos/dias-liturgicos-slugs-e-normalizacao.md).
 
 ## Cantos e cifras
+
+- [ ] **Novo momento `Preces` / `Resposta das preces`** em `MOMENTOS`
+      (`constants/liturgia.ts`) — hoje já existe `Oração dos Fiéis`; avaliar se é item
+      distinto e se são um ou dois momentos. Ver
+      [`conteudo-liturgico-por-dia.md`](conteudo-liturgico-por-dia.md) §9.
+- [ ] **Vínculo do canto a Comuns** (Comum dos Santos/Mártires/Pastores/Virgens) e
+      **vínculo por ano par/ímpar** (ferial I/II), análogos ao A/B/C de `CantoDia`. Ver
+      [`conteudo-liturgico-por-dia.md`](conteudo-liturgico-por-dia.md) §7/§8.
 
 - [x] **Regra automática de Glória e Creio na lista do dia**: o Glória só aparece em
       **domingos, festas e solenidades**; o Creio só em **domingos e solenidades** — a
@@ -138,9 +149,15 @@ marque-o como ✅ e mova o arquivo para `docs/plans/concluidos/`.
       [`dia-coluna-lateral-calendario-liturgia.md`](dia-coluna-lateral-calendario-liturgia.md).
 - [x] **Calendário reutilizável** (mesmo componente na home e na coluna lateral, com
       `size`/`mode`). Ver [`dia-coluna-lateral-calendario-liturgia.md`](dia-coluna-lateral-calendario-liturgia.md).
-- [ ] **Liturgia do dia** na coluna lateral (leituras, salmo, aclamação, evangelho,
-      antífonas, orações) — **próxima etapa**: conteúdo por dia via tabela aditiva
-      `DiaConteudo` (ciclo A/B/C, ferial I/II). Design na §15 de
+- [ ] **Carregar mais cantos por momento** na tela do dia: mostrar ~5 por momento com botão
+      "Carregar mais" que busca mais no backend (scroll individual por momento ou
+      sanfoninha). Hoje `/api/dia/cantos` devolve tudo de uma vez. Ver
+      [`dia-carregar-mais-cantos.md`](dia-carregar-mais-cantos.md).
+- [ ] **Liturgia do dia** na coluna lateral (leituras A/B/C e ferial **par/ímpar**, salmo,
+      aclamação, evangelho, antífonas, orações) + **Comum dos santos/Mártires/Pastores/
+      Virgens** (dias referenciam Comuns) + **vínculo do canto ao Comum** e **vínculo por
+      ano par/ímpar** — **próxima etapa**: conteúdo por dia via tabela aditiva
+      `DiaConteudo` (+ `Comum`/`DiaComum`/`CantoComum`). Design na §15 de
       [`concluidos/dias-liturgicos-slugs-e-normalizacao.md`](concluidos/dias-liturgicos-slugs-e-normalizacao.md)
       e plano de execução em [`conteudo-liturgico-por-dia.md`](conteudo-liturgico-por-dia.md).
 
@@ -176,7 +193,15 @@ marque-o como ✅ e mova o arquivo para `docs/plans/concluidos/`.
 ## Admin e UX
 
 - [ ] Paginação na lista de dias litúrgicos (hoje carrega tudo).
-- [ ] CRUD de semanas litúrgicas no admin (hoje só via API/seed).
+- [ ] **Form e listagem de dias litúrgicos refletem todos os campos**: expor `slug`,
+  `tipo` (`fixo|movel|estrutural`) e `regra` (a API já aceita; o form não os exibe, o que
+  também quebra a criação pelo admin por `slug` obrigatório). Ver
+  [`calendario-visual-e-form-dias.md`](calendario-visual-e-form-dias.md).
+- [x] **Semanas litúrgicas como constantes** (slug) em vez da tabela: `SemanasLiturgicas` e
+      `CantoSemana` removidas; vínculos em `DiasLiturgicos.semanaSlug` e `Canto.semanas`
+      (JSON). Migration com backfill + `npm run db:normalizar-semanas` no entrypoint. Ver
+      [`semanas-constantes.md`](concluidos/semanas-constantes.md). *Substitui o item de CRUD de semanas
+      no admin.*
 - [ ] Dashboard com mais métricas (cantos por tempo, por momento, listas criadas).
 - [ ] Página de destaques (drag & drop) — a rota admin/destaques existe na API mas a
       página foi removida; reavaliar se deve voltar.

@@ -6,6 +6,20 @@ ao finalizar tarefas relevantes. Para o funcionamento em si, ver `docs/frontend.
 
 ## Entregue recentemente
 
+- **Semanas litúrgicas como constantes (slug); vínculo do canto em coluna JSON**:
+  - As semanas deixaram de ser tabela (`SemanasLiturgicas`/`CantoSemana` removidas) e agora
+    são constantes em `constants/liturgia.ts` (`SEMANAS`, `semanaSlug`, `semanaLabel`,
+    `semanaTempo`). Vínculos: `DiasLiturgicos.semanaSlug` (string) e `Canto.semanas`
+    (JSON-string de slugs, no padrão de `genericoTempos`).
+  - Migration `semanas_slug_e_canto_semanas` faz o **backfill** dos dados legados (dias e
+    cantos) antes de remover as tabelas antigas — roda sozinha no `migrate deploy` (dev e
+    prod). Novo script idempotente **`npm run db:normalizar-semanas`** roda no entrypoint do
+    container após o migrate.
+  - Rotas ajustadas (`admin/dias`, `admin/cantos`, `cantos/[id]`, `dia/cantos`); rota
+    `admin/semanas` removida; UI admin (`dias`/`cantos`) usa as constantes. Seed/upsert e
+    motor (`liturgical-calendar`) usam `semanaSlug`. Plano em
+    `docs/plans/concluidos/semanas-constantes.md`.
+
 - **Dias litúrgicos normalizados (slug/cores/tempos) + regras móveis corrigidas**:
   - **Dataset canônico** `docs/liturgia/dias-liturgicos.csv` (**629** dias = 233 fixos +
     15 móveis + 381 estruturais), com `slug`/`tipo`/`grau`/`cor`/`tempo`/`regra`.
@@ -134,11 +148,24 @@ ao finalizar tarefas relevantes. Para o funcionamento em si, ver `docs/frontend.
 
 Ver `docs/plans/roadmap.md` e os planos ativos em `docs/plans/`. Destaques:
 
-- Conteúdo litúrgico por dia (leituras, salmos, antífonas, orações) — tabela aditiva
-  `DiaConteudo` (ciclo A/B/C, ferial I/II). **Próxima etapa**: ver
+- Conteúdo litúrgico por dia (leituras **A/B/C** e ferial **par/ímpar**, salmos,
+  antífonas, orações) — tabela aditiva `DiaConteudo`. Inclui **Comum dos santos**
+  (Mártires/Pastores/Virgens — `Comum`/`DiaComum`), **vínculo do canto ao Comum**
+  (`CantoComum`), **vínculo por ano par/ímpar** (`CantoDia.paridade`) e novo momento
+  **`Preces`/`Resposta das preces`**. **Próxima etapa**: ver
   `docs/plans/conteudo-liturgico-por-dia.md` (design na §15 do plano de normalização).
 - Transpose por canto na URL; tamanho da fonte; **cores por prioridade** no calendário
   (a cor litúrgica do dia já está feita).
+- **Visual do calendário revisado** (fundo = cor do **tempo**/legenda; número = cor do dia
+  cadastrada, default por tempo ou cinza, **dourado** no domingo e **sublinhado** em
+  Festa/Solenidade) e **lista lateral** com **bolinha de cor** + todos os dias da data
+  (até 3 linhas, ordenadas por prioridade). Plano em
+  `docs/plans/calendario-visual-e-form-dias.md`.
+- **Form e listagem de dias litúrgicos refletem todos os campos**: expor `slug`, `tipo`
+  (`fixo|movel|estrutural`) e `regra` — a API já aceita, mas o form não os exibe (e a
+  criação pelo admin quebra por `slug` obrigatório). Mesmo plano acima.
+- **Carregar mais cantos por momento** na tela do dia (~5 + "Carregar mais" via backend,
+  scroll por momento ou sanfoninha) — plano em `docs/plans/dia-carregar-mais-cantos.md`.
 - `/canto/[id]`: **fonte proporcional da cifra no desktop** (item 6 de
   `canto-visualizacao-layout-e-links.md`). (Ordem dos blocos no mobile ✅ feita.)
 - **Encurtador de links das listas** (`docs/plans/encurtador-links-listas.md`).

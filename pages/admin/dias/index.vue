@@ -27,11 +27,11 @@
         <tr v-for="dia in diasFiltrados" :key="dia.id">
           <td class="td-nome">
             <div>{{ dia.nome }}</div>
-            <div v-if="dia.semana?.nome" class="td-info">{{ dia.semana.nome }}</div>
+            <div v-if="dia.semanaSlug" class="td-info">{{ semanaLabel(dia.semanaSlug) }}</div>
           </td>
           <td>
-              <span v-if="dia.semana?.tempo || dia.tempo" :class="`tempo-badge tempo-${dia.semana?.tempo || dia.tempo}`">
-                {{ tempoLabel(dia.semana?.tempo || dia.tempo || '') }}
+              <span v-if="semanaTempo(dia.semanaSlug) || dia.tempo" :class="`tempo-badge tempo-${semanaTempo(dia.semanaSlug) || dia.tempo}`">
+                {{ tempoLabel(semanaTempo(dia.semanaSlug) || dia.tempo || '') }}
               </span>
           </td>
           <td class="td-meta">{{ dia.dataFixa ? formatarDataFixa(dia.dataFixa) : '—' }}</td>
@@ -70,9 +70,9 @@
       <div class="form-row">
         <div class="form-group">
           <label class="form-label">Semana litúrgica</label>
-          <select v-model="form.semanaId" class="form-select" @change="onSemanaChange">
+          <select v-model="form.semanaSlug" class="form-select" @change="onSemanaChange">
             <option :value="null">Nenhuma (dia avulso)</option>
-            <option v-for="s in todasSemanas" :key="s.id" :value="s.id">{{ s.nome }}</option>
+            <option v-for="s in semanas" :key="s.slug" :value="s.slug">{{ s.nome }}</option>
           </select>
         </div>
         <div class="form-group">
@@ -88,7 +88,7 @@
         <div class="form-group">
           <label class="form-label">Tempo litúrgico</label>
           <p class="field-hint">Preencher apenas quando não houver semana.</p>
-          <select v-model="form.tempo" class="form-select" :disabled="!!form.semanaId">
+          <select v-model="form.tempo" class="form-select" :disabled="!!form.semanaSlug">
             <option :value="null">—</option>
             <option v-for="t in tempos" :key="t.valor" :value="t.valor">{{ t.label }}</option>
           </select>
@@ -183,7 +183,7 @@
 <script setup lang="ts">
 import ConfirmDialog from '~/components/ConfirmDialog.vue'
 import Toast from '~/components/Toast.vue'
-import { TEMPOS as tempos, tempoLabel, PRIORIDADES_LITURGICAS as prioridadesLiturgicas, prioridadeLabel, GRAUS as graus, CORES_LITURGICAS as coresLiturgicas } from '~/constants/liturgia'
+import { TEMPOS as tempos, tempoLabel, PRIORIDADES_LITURGICAS as prioridadesLiturgicas, prioridadeLabel, GRAUS as graus, CORES_LITURGICAS as coresLiturgicas, SEMANAS as semanas, semanaLabel, semanaTempo } from '~/constants/liturgia'
 definePageMeta({ layout: 'admin' })
 
 const loading = ref(true)
@@ -203,16 +203,15 @@ const diasSemana = [
   { valor: 6, label: 'Sábado' },
 ]
 
-const form = ref({ nome: '', semanaId: null as number | null, diaSemana: null as number | null, tempo: null as string | null, dataFixa: '', imagemUrl: '', ordemDestaque: 0 as number, grau: null as string | null, cor: null as string | null })
+const form = ref({ nome: '', semanaSlug: null as string | null, diaSemana: null as number | null, tempo: null as string | null, dataFixa: '', imagemUrl: '', ordemDestaque: 0 as number, grau: null as string | null, cor: null as string | null })
 // Data fixa exibida como DD/MM (gravada no banco como MM-DD)
 const dataFixaTexto = ref('')
 const dias = ref<any[]>([])
-const { data: todasSemanas } = await useFetch<{ id: number; nome: string; tempo: string }[]>('/api/admin/semanas')
 
 const diasFiltrados = computed(() => {
   let lista = dias.value
   if (busca.value) lista = lista.filter((d) => d.nome.toLowerCase().includes(busca.value.toLowerCase()))
-  if (filtroTempo.value) lista = lista.filter((d) => (d.semana?.tempo || d.tempo) === filtroTempo.value)
+  if (filtroTempo.value) lista = lista.filter((d) => (semanaTempo(d.semanaSlug) || d.tempo) === filtroTempo.value)
   return lista
 })
 
@@ -251,17 +250,17 @@ function abrirForm(dia?: any) {
   erroForm.value = ''; previewErro.value = false
   if (dia) {
     editando.value = { id: dia.id }
-    form.value = { nome: dia.nome, semanaId: dia.semanaId || null, diaSemana: dia.diaSemana ?? null, tempo: dia.tempo || null, dataFixa: dia.dataFixa || '', imagemUrl: dia.imagemUrl || '', ordemDestaque: dia.ordemDestaque || 0, grau: dia.grau || null, cor: dia.cor || null }
+    form.value = { nome: dia.nome, semanaSlug: dia.semanaSlug || null, diaSemana: dia.diaSemana ?? null, tempo: dia.tempo || null, dataFixa: dia.dataFixa || '', imagemUrl: dia.imagemUrl || '', ordemDestaque: dia.ordemDestaque || 0, grau: dia.grau || null, cor: dia.cor || null }
   } else {
     editando.value = null
-    form.value = { nome: '', semanaId: null, diaSemana: null, tempo: null, dataFixa: '', imagemUrl: '', ordemDestaque: 0, grau: null, cor: null }
+    form.value = { nome: '', semanaSlug: null, diaSemana: null, tempo: null, dataFixa: '', imagemUrl: '', ordemDestaque: 0, grau: null, cor: null }
   }
   dataFixaTexto.value = mmddParaExibicao(form.value.dataFixa || '')
   formAberto.value = true
 }
 
 function fecharForm() { formAberto.value = false }
-function onSemanaChange() { if (form.value.semanaId) form.value.tempo = null }
+function onSemanaChange() { if (form.value.semanaSlug) form.value.tempo = null }
 
 async function salvar() {
   if (!form.value.nome.trim()) { erroForm.value = 'O nome é obrigatório.'; return }

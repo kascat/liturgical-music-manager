@@ -19,6 +19,83 @@ export function tempoLabel(t: string): string {
   return (TEMPO_LABELS as Record<string, string>)[t] || t
 }
 
+// ── Semanas litúrgicas ──────────────────────────────────────────────────────
+// Conjunto canônico e finito. Substituem a antiga tabela `SemanasLiturgicas`:
+// o `slug` é o identificador estável usado em `DiasLiturgicos.semanaSlug` e no
+// array `Canto.semanas`. O nome exibido vem de `semanaLabel`/`SEMANA_LABELS`.
+export interface SemanaInfo {
+  slug: string
+  nome: string
+  numero: number
+  tempo: TempoValor
+}
+
+/** Nome canônico da semana (o mesmo antes gerado no seed). */
+function semanaNomeCanonico(tempo: string, numero: number): string {
+  if (tempo === 'natal') {
+    return numero >= 2 ? 'Tempo do Natal depois da Epifania' : 'Tempo do Natal antes da Epifania'
+  }
+  if (tempo === 'pascal' && numero === 1) return '1ª Semana do Tempo Pascal (Oitava da Páscoa)'
+  const base: Record<string, string> = {
+    advento: 'Semana do Advento',
+    quaresma: 'Semana da Quaresma',
+    pascal: 'Semana do Tempo Pascal',
+    tempo_comum: 'Semana do Tempo Comum',
+  }
+  return `${numero}ª ${base[tempo] || 'Semana'}`
+}
+
+/**
+ * Slug estável da semana a partir do tempo + número.
+ * Ex.: `('tempo_comum', 25)` → `tempo-comum-25`; `('natal', 2)` → `natal-depois-epifania`.
+ */
+export function semanaSlug(tempo: string, numero: number): string {
+  if (tempo === 'natal') return numero >= 2 ? 'natal-depois-epifania' : 'natal-antes-epifania'
+  return `${tempo.replace(/_/g, '-')}-${numero}`
+}
+
+function gerarSemanas(): SemanaInfo[] {
+  const grupos: { tempo: TempoValor; numeros: number[] }[] = [
+    { tempo: 'advento', numeros: [1, 2, 3, 4] },
+    // 1 = antes da Epifania; 2 = depois da Epifania
+    { tempo: 'natal', numeros: [1, 2] },
+    // 6ª semana da Quaresma = Semana Santa
+    { tempo: 'quaresma', numeros: [1, 2, 3, 4, 5, 6] },
+    { tempo: 'pascal', numeros: [1, 2, 3, 4, 5, 6, 7, 8] },
+    { tempo: 'tempo_comum', numeros: Array.from({ length: 34 }, (_, i) => i + 1) },
+  ]
+  return grupos.flatMap((g) =>
+    g.numeros.map((n) => ({
+      slug: semanaSlug(g.tempo, n),
+      nome: semanaNomeCanonico(g.tempo, n),
+      numero: n,
+      tempo: g.tempo,
+    }))
+  )
+}
+
+export const SEMANAS: SemanaInfo[] = gerarSemanas()
+
+export const SEMANA_LABELS: Record<string, string> = SEMANAS.reduce((acc, s) => {
+  acc[s.slug] = s.nome
+  return acc
+}, {} as Record<string, string>)
+
+const SEMANA_POR_SLUG: Record<string, SemanaInfo> = SEMANAS.reduce((acc, s) => {
+  acc[s.slug] = s
+  return acc
+}, {} as Record<string, SemanaInfo>)
+
+export function semanaLabel(slug?: string | null): string {
+  if (!slug) return ''
+  return SEMANA_LABELS[slug] || slug
+}
+
+export function semanaTempo(slug?: string | null): TempoValor | null {
+  if (!slug) return null
+  return SEMANA_POR_SLUG[slug]?.tempo ?? null
+}
+
 export const MOMENTOS: string[] = [
   'Refrão orante',
   'Abertura',
