@@ -7,3 +7,8 @@ dist/
 data/
 *.db
 *.db-journal
+
+# Markers operacionais de checkpoint da extração da liturgia (ver INSTRUCOES.md §15).
+# São locais (crash-safety); o histórico fica no PROGRESSO.md e nas `evidencias` dos canônicos.
+docs/liturgia/conteudo/_progresso/*.json
+docs/liturgia/conteudo/_progresso-slugs/*.json

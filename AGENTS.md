@@ -339,6 +339,18 @@ Variáveis principais em `:root`:
   associação ao dia exige **verificação cruzada** (ex.: Natal — "Dia" é a féria, não a
   "Missa do Dia"). Ver `docs/liturgia/verificacao-cnbb-pocketterco.md` e o plano de
   conteúdo (`docs/plans/conteudo-liturgico-por-dia.md` §§12–13).
+- **Extração do conteúdo do Pocket Terço (100% IA, direto do HTML)**: o canônico é **um JSON
+  por dia litúrgico** em `docs/liturgia/conteudo/dias/<slug>.json`; o vocabulário de `slot`
+  (tipos `canto`/`oracao`) e as regras estão em **`docs/liturgia/conteudo/INSTRUCOES.md`**.
+  **Modo ATUAL (desde 2026-10-10): por FALTANTES (gap-fill por dia litúrgico)** — detecta o que
+  falta (canônico/ciclo A/B/C/ferial I/II) e busca só isso na fonte, nas datas daquele dia em
+  outros anos. Retome com o **comando `/faltantes`** (plano
+  `docs/plans/conteudo-liturgico-faltantes.md`; `INSTRUCOES.md` §16). O **sweep cronológico
+  dia-a-dia está PAUSADO** (QA): seu processo é `INSTRUCOES.md` §§6/10/15 + `PROGRESSO.md`, e
+  seus atalhos (legado) são a skill `extrair-liturgia-pt` e `/continuar-liturgia` (`/liturgia`).
+  **Não confundir:** cobertura/faltantes medem-se pelos **arquivos** `dias/*.json`; o DB
+  (`DiasLiturgicos`+`Calendario`) serve só de **calendário** (datas/ciclo/ferial/dia-título);
+  a fonte de texto é o HTML do PT. **Nunca** usar `DiaConteudo`/`dias-conteudo.csv` como fonte.
 - **Toda alteração de calendário/liturgia deve estar em conformidade** com o
   diretório de regras `docs/calendario-liturgico-brasil.md` (fonte de verdade das
   datas, precedência e transferências — CNBB).
@@ -381,6 +393,11 @@ A documentação técnica fica em `docs/` e é a fonte de verdade para contexto 
 - `docs/operacoes.md` — Docker, devops, deploy.
 - `docs/api/` — referência da API (pública + admin).
 - `docs/plans/` — backlog ativo; `docs/plans/concluidos/` — planos já implementados (histórico).
+- `docs/liturgia/conteudo/` — extração da liturgia do Pocket Terço por IA: meta (`INSTRUCOES.md`,
+  `PROGRESSO.md`, `PENDENCIAS.md`, `CHAVES.md`, `_TEMPLATE.json`, `_progresso/`) e os canônicos
+  em `dias/<slug>.json`. Modo atual por faltantes: `FALTANTES.md` + comando `/faltantes`
+  (`docs/plans/conteudo-liturgico-faltantes.md`, `INSTRUCOES.md` §16). Sweep (pausado/QA):
+  skill `extrair-liturgia-pt` + `/continuar-liturgia`.
 - `docs/pr/` — descrições de Pull Request por branch.
 - `docs/legacy/` — docs antigos (ChatGPT/Claude); consultar só se necessário.
 

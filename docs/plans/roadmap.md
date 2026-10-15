@@ -57,6 +57,12 @@ marque-o como ✅ e mova o arquivo para `docs/plans/concluidos/`.
 
 ## Cantos e cifras
 
+- [ ] **Extração da liturgia por IA** (vigente): o processo e o ledger vivem com o trabalho de
+      extração, na pasta `docs/liturgia/conteudo/` (`INSTRUCOES.md`, `PROGRESSO.md`) — presentes
+      apenas na branch de extração. Skill `extrair-liturgia-pt`.
+- [ ] **Limpeza pós-extração** (⬜ bloqueado — só após concluir/validar/importar e com
+      confirmação do dono): plano `docs/plans/limpeza-conteudo-liturgico.md` (na branch de
+      extração).
 - [ ] **Novo momento `Preces` / `Resposta das preces`** em `MOMENTOS`
       (`constants/liturgia.ts`) — hoje já existe `Oração dos Fiéis`; avaliar se é item
       distinto e se são um ou dois momentos. Ver
