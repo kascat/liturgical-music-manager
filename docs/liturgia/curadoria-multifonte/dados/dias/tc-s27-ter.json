@@ -1,0 +1,163 @@
+{
+  "slug": "tc-s27-ter",
+  "nome": "Terça-feira da 27ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "ad libitum",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Is 49, 1. 2; Cf. LH: Sl 91, 1",
+      "titulo": "Antífona de entrada (ad libitum)",
+      "refrao": "",
+      "texto": "Desde o ventre de minha mãe, pronunciou o meu nome. Fez de minha boca uma espada afiada, protegeu-me à sombra de sua mão, fez de mim como uma seta escolhida. Sl. Como é bom agradecermos ao Senhor e cantar salmos de louvor ao Deus Altíssimo!",
+      "textoLatim": "De ventre matris meae vocávit me Dóminus nómine meo: et pósuit os meum ut gládium acútum: sub teguménto manus suae protéxit me, pósuit me quasi sagíttam eléctam. Ps. Bonum est confitéri Dómino: et psállere nómini tuo, Altíssime. (Is. 49, 1. 2; Ps. 91)",
+      "melodia": "https://gradualromano.com.br/a/27o-domingo-do-tempo-comum-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-10-08"
+      ],
+      "observacao": "Antífona de entrada alternativa (ad libitum) apresentada pelo PT em 2024."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Jn 3, 1-10",
+      "titulo": "Leitura da Profecia de Jonas",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Jonas\n\n1A palavra do Senhor foi dirigida a Jonas, pela segunda vez: 2“Levanta-te e põe-te a caminho da grande cidade de Nínive e anuncia-lhe a mensagem que eu te vou confiar”. 3Jonas pôs-se a caminho de Nínive, conforme a ordem do Senhor. Ora, Nínive era uma cidade muito grande; eram necessários três dias para ser atravessada. 4Jonas entrou na cidade, percorrendo o caminho de um dia; pregava ao povo, dizendo: “Ainda quarenta dias, e Nínive será destruída”. 5Os ninivitas acreditaram em Deus; aceitaram fazer jejum, e vestiram sacos, desde o superior ao inferior. 6A pregação chegara aos ouvidos do rei de Nínive; ele levantou-se do trono e pôs de lado o manto real, vestiu-se de saco e sentou-se em cima de cinza. 7Em seguida, fez proclamar, em Nínive, como decreto do rei e dos príncipes: “Homens e animais bovinos e ovinos não provarão nada! Não comerão e não beberão água. 8Homens e animais se cobrirão de sacos, e os homens rezarão a Deus com força; cada um deve afastar-se do mau caminho e de suas práticas perversas. 9Deus talvez volte atrás, para perdoar-nos e aplacar sua ira, e assim não venhamos a perecer”. 10Vendo Deus as suas obras de conversão e que os ninivitas se afastavam do mau caminho, compadeceu-se e suspendeu o mal, que tinha ameaçado fazer-lhes, e não o fez.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-05",
+        "2023-10-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Gl 1, 13-24",
+      "titulo": "Leitura da Carta de São Paulo aos Gálatas",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Gálatas\n\nIrmãos, 13certamente ouvistes falar como foi outrora a minha conduta no judaísmo, com que excessos perseguia e devastava a Igreja de Deus 14e como progredia no judaísmo mais do que muitos judeus de minha idade, mostrando-me extremamente zeloso das tradições paternas. 15Quando, porém, aquele que me separou desde o ventre materno e me chamou por sua graça 16se dignou revelar-me o seu Filho, para que eu o pregasse entre os pagãos, não consultei carne nem sangue 17nem subi, logo, a Jerusalém para estar com os que eram apóstolos antes de mim. Pelo contrário, parti para a Arábia e, depois, voltei ainda a Damasco. 18Três anos mais tarde, fui a Jerusalém para conhecer Cefas e fiquei com ele quinze dias. 19E não estive com nenhum outro apóstolo, a não ser Tiago, o irmão do Senhor. 20Escrevendo estas coisas, afirmo diante de Deus que não estou mentindo. 21Depois, fui para as regiões da Síria e da Cilícia. 22Ainda não era pessoalmente conhecido das Igrejas da Judeia que estão em Cristo. 23Apenas tinham ouvido dizer que “aquele que, antes, nos perseguia, está agora pregando a fé que, antes, procurava destruir”. 24E glorificavam a Deus por minha causa.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-10-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 129",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Se levardes em conta nossas faltas, quem haverá de subsistir?",
+      "texto": "Das profundezas eu clamo a vós, Senhor, escutai a minha voz! Vossos ouvidos estejam bem atentos ao clamor da minha prece!\nSe levardes em conta nossas faltas, quem haverá de subsistir? Mas em vós se encontra o perdão, eu vos temo e em vós espero.\nEspere Israel pelo Senhor mais que o vigia pela aurora! Pois no Senhor se encontra toda graça e copiosa redenção. Ele vem libertar a Israel de toda a sua culpa.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/CB895W1fZQ0?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-05",
+        "2023-10-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 138",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Conduzi-me no caminho para a vida, ó Senhor!",
+      "texto": "Senhor, vós me sondais e conheceis, sabeis quando me sento ou me levanto; de longe penetrais meus pensamentos, percebeis quando me deito e quando eu ando, os meus caminhos vos são todos conhecidos.\nFostes vós que me formastes as entranhas, e no seio de minha mãe vós me tecestes. Eu vos louvo e vos dou graças, ó Senhor, porque de modo admirável me formastes! Que prodígio e maravilha as vossas obras!\nAté o mais íntimo, Senhor, me conheceis; nenhuma sequer de minhas fibras ignoráveis; quando eu era modelado ocultamente, era formado nas entranhas subterrâneas.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/3ciG5wJA12A?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-10-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 11, 28",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Feliz quem ouve e observa a palavra de Deus!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-05",
+        "2023-10-10",
+        "2024-10-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 10, 38-42",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 38Jesus entrou num povoado, e certa mulher, de nome Marta, recebeu-o em sua casa. 39Sua irmã, chamada Maria, sentou-se aos pés do Senhor, e escutava a sua palavra. 40Marta, porém, estava ocupada com muitos afazeres. Ela aproximou-se e disse: “Senhor, não te importas que minha irmã me deixe sozinha, com todo o serviço? Manda que ela me venha ajudar!” 41O Senhor, porém, lhe respondeu: “Marta, Marta! Tu te preocupas e andas agitada por muitas coisas. 42Porém, uma só coisa é necessária. Maria escolheu a melhor parte e esta não lhe será tirada”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-05",
+        "2023-10-10",
+        "2024-10-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Lc 10, 42b",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Maria escolheu a melhor parte, e esta não lhe será tirada.",
+      "textoLatim": "Optimam partem elégit sibi María, quae non auferétur ab ea in aetérnum. (Lc. 10, 42; ℣. Ps. 33)",
+      "melodia": "https://gradualromano.com.br/a/27o-domingo-do-tempo-comum-comunhao-feria-3-custom-2",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-10-10",
+        "2024-10-08"
+      ],
+      "observacao": "Gradual da comunhão próprio da féria (terça-feira), ligado ao Evangelho (Lc 10, 42). Em 2021 o PT não trazia o Gradual da comunhão."
+    }
+  ],
+  "divergencias": []
+}

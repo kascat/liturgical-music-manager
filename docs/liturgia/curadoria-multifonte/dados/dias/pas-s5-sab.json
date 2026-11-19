@@ -1,0 +1,299 @@
+{
+  "slug": "pas-s5-sab",
+  "nome": "Sábado da 5ª Semana da Páscoa",
+  "atualizadoEm": "2026-10-09",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cl 2, 12",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Com Cristo fostes sepultados no Batismo; com ele também fostes ressuscitados, por meio da fé no poder de Deus, que ressuscitou a Cristo dentre os mortos, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-09",
+        "2025-05-24",
+        "2024-05-04"
+      ],
+      "observacao": "Própria da féria."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 97, 1-2; Cf. LH: Sl 97, 1cd",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Cantai ao Senhor um cântico novo, porque ele fez maravilhas! Aos olhos das nações revelou sua justiça, aleluia! Sl. Sua mão e o seu braço forte e santo alcançaram-lhe a vitória.",
+      "textoLatim": "Cantate Dómino cánticum novum, allelúia: quia mirabília fecit Dóminus, allelúia: ante conspéctum géntium revelávit iustítiam suam, allelúia, allelúia. Ps. Salvávit sibi déxtera eius: et bráchium sanctum eius. (Ps. 97, 1. 2)",
+      "melodia": "https://gradualromano.com.br/a/5o-domingo-da-pascoa-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-05-04",
+        "2025-05-24",
+        "2026-05-09"
+      ],
+      "observacao": "Gradual do 5º Domingo da Páscoa. Em 2025 a referência LH vinha como Sl 97, 1b."
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, que renovastes na fonte do Batismo os que creem em vós, protegei os que renasceram em Cristo para que, vencidos os ataques do erro, permaneçam fiéis à graça da vossa bênção. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-09",
+        "2025-05-24",
+        "2024-05-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "At 16, 1-10",
+      "titulo": "Leitura dos Atos dos Apóstolos",
+      "refrao": "",
+      "texto": "Leitura dos Atos dos Apóstolos\n\nNaqueles dias, 1Paulo foi para Derbe e Listra. Havia em Listra um discípulo chamado Timóteo, filho de uma judia, crente, e de pai grego. 2Os irmãos de Listra e Icônio davam bom testemunho de Timóteo. 3Paulo quis então que Timóteo partisse com ele. Tomou-o consigo e circuncidou-o, por causa dos judeus que se encontravam nessas regiões, pois todos sabiam que o pai de Timóteo era grego.\n\n4Percorrendo as cidades, Paulo e Timóteo transmitiam as decisões que os apóstolos e anciãos de Jerusalém haviam tomado. E recomendavam que fossem observadas. 5As Igrejas fortaleciam-se na fé e, de dia para dia, cresciam em número. 6Paulo e Timóteo atravessaram a Frígia e a região da Galácia, pois o Espírito Santo os proibira de pregar a Palavra de Deus na Ásia.\n\n7Chegando perto da Mísia, eles tentaram entrar na Bitínia, mas o Espírito de Jesus os impediu. 8Então atravessaram a Mísia e desceram para Trôade. 9Durante a noite, Paulo teve uma visão: na sua frente, estava de pé um macedônio que lhe suplicava: “Vem à Macedônia e ajuda-nos!” 10Depois dessa visão, procuramos partir imediatamente para a Macedônia, pois estávamos convencidos de que Deus acabava de nos chamar para pregar-lhes o Evangelho.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-09",
+        "2025-05-24",
+        "2024-05-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 99(100), 2. 3. 5 (R. 2a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Aclamai o Senhor, ó terra inteira.",
+      "texto": "Aclamai o Senhor, ó terra inteira, servi ao Senhor com alegria, ide a ele cantando jubilosos!\nSabei que o Senhor, só ele, é Deus, Ele mesmo nos fez, e somos seus, nós somos seu povo e seu rebanho.\nSim, é bom o Senhor e nosso Deus, sua bondade perdura para sempre, seu amor é fiel eternamente!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/Jh4NuvaL8ms?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-09",
+        "2025-05-24",
+        "2024-05-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cl 3, 1",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Se com Cristo ressurgistes, procurai o que é do alto, onde Cristo está sentando à direita de Deus Pai.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-09",
+        "2025-05-24",
+        "2024-05-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 15, 18-21",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\nNaquele tempo, disse Jesus aos seus discípulos: 18“Se o mundo vos odeia, sabei que primeiro me odiou a mim. 19Se fôsseis do mundo, o mundo gostaria daquilo que lhe pertence. Mas, porque não sois do mundo, porque eu vos escolhi e apartei do mundo, o mundo por isso vos odeia.\n\n20Lembrai-vos daquilo que eu vos disse: ‘O servo não é maior que seu senhor’. Se me perseguiram a mim, também perseguirão a vós. Se guardaram a minha palavra, também guardarão a vossa. 21Tudo isto eles farão contra vós por causa do meu nome, porque não conhecem aquele que me enviou”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-09",
+        "2025-05-24",
+        "2024-05-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 65, 1. 2a. 16",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Aclamai o Senhor Deus, ó terra inteira, aclamai o Senhor Deus, ó terra inteira, cantai salmos a seu nome glorioso! Todos vós que a Deus temeis, vinde escutar: vou contar-vos todo bem que ele me fez, aleluia!",
+      "textoLatim": "Iubiláte Deo univérsa terra: iubiláte Deo univérsa terra: psalmum dícite nómini eius: veníte, et audíte, et narrábo vobis, omnes qui timétis Deum, quanta fecit Dóminus ánimae meae, allelúia. (Ps. 65, 1. 2. 16)",
+      "melodia": "https://gradualromano.com.br/a/5o-domingo-da-pascoa-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-09",
+        "2025-05-24",
+        "2024-05-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, aceitai compassivo as oferendas da vossa família e concedei que, sob o auxílio de vossa proteção, não percamos os dons que nos destes e alcancemos os bens eternos. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-09",
+        "2025-05-24",
+        "2024-05-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Jo 17, 20-21",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Pai, rogo por eles, para que sejam um em nós, a fim de que o mundo creia que tu me enviaste, diz o Senhor, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-09",
+        "2025-05-24",
+        "2024-05-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Cf. Jo 14, 18; 16, 22",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Não vos deixarei órfãos, diz o Senhor: virei de novo a vós, e vosso coração se alegrará, aleluia.",
+      "textoLatim": "Non vos relínquam órphanos: véniam ad vos íterum, allelúia: et gaudébit cor vestrum, allelúia, allelúia. (Io. 14, 18; ℣. Ps. 121, 1. 2. 3. 4. 5. 6. 7. 8. 9)",
+      "melodia": "https://gradualromano.com.br/a/5o-domingo-da-pascoa-comunhao-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-09"
+      ],
+      "observacao": "No ciclo A o PT usa o gradual do domingo (comunhao-a). Nos ciclos B/C (2024-05-04, 2025-05-24) o PT trouxe outro gradual (Ego sum vitis vera, Jo 15, 5)."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ferial": "*",
+      "referencia": "Cf. MR: Jo 15, 1. 5",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Eu sou a videira verdadeira e vós os ramos, diz o Senhor. Aquele que permaneceu em mim, e eu nele, esse produz muito fruto, aleluia.",
+      "textoLatim": "Ego sum vitis vera et vos pálmites, qui manet in me, et ego in eo, hic fert fructum multum, allelúia, allelúia. (Io. 15, 5; ℣. Ps. 79, 2ab. 9. 10. 11. 12. 16. 18. 19)",
+      "melodia": "https://gradualromano.com.br/a/5o-domingo-da-pascoa-comunhao-sabado-a-2",
+      "fonte": "pocketterco",
+      "ciclo": "B",
+      "evidencias": [
+        "2024-05-04"
+      ],
+      "observacao": "Antífona da comunhão (Gradual) usada nos ciclos B/C (a fonte remete a um gradual próprio da féria, distinto do domingo usado no ciclo A)."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ferial": "*",
+      "referencia": "Cf. MR: Jo 15, 1. 5",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Eu sou a videira verdadeira e vós os ramos, diz o Senhor. Aquele que permaneceu em mim, e eu nele, esse produz muito fruto, aleluia.",
+      "textoLatim": "Ego sum vitis vera et vos pálmites, qui manet in me, et ego in eo, hic fert fructum multum, allelúia, allelúia. (Io. 15, 5; ℣. Ps. 79, 2ab. 9. 10. 11. 12. 16. 18. 19)",
+      "melodia": "https://gradualromano.com.br/a/5o-domingo-da-pascoa-comunhao-sabado-a-2",
+      "fonte": "pocketterco",
+      "ciclo": "C",
+      "evidencias": [
+        "2025-05-24"
+      ],
+      "observacao": "Antífona da comunhão (Gradual) usada nos ciclos B/C (a fonte remete a um gradual próprio da féria, distinto do domingo usado no ciclo A)."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Nós vos pedimos, Senhor: guardai em vosso constante amor os que salvastes, para que, redimidos pela paixão do vosso Filho, se alegrem com a sua ressurreição. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-09",
+        "2025-05-24",
+        "2024-05-04"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2024-05-04",
+      "slot": "antifona_comunhao/gradual",
+      "descricao": "O gradual da comunhão varia: ciclo A = comunhao-a (Jo 14,18); ciclos B/C = comunhao-sabado-a-2 (Ego sum vitis vera, Jo 15,5). Confirmado em 2023/2026 (A), 2024-05-04 (B) e 2025-05-24 (C)."
+    },
+    {
+      "data": "2023-05-13",
+      "slot": "coleta/sobre_oferendas/apos_comunhao",
+      "descricao": "Em 2023 (ciclo A) o PT usava redação mais antiga dessas orações; a partir de 2024 a redação é a registrada (revisão de redação)."
+    }
+  ]
+}

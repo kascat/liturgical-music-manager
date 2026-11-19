@@ -1,0 +1,124 @@
+{
+  "slug": "tc-s15-qui",
+  "nome": "Quinta-feira da 15ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Ex 3, 13-20",
+      "titulo": "Leitura do Livro do Êxodo",
+      "refrao": "",
+      "texto": "Leitura do Livro do Êxodo\n\nNaqueles dias, ouvindo a voz do Senhor no meio da sarça, 13Moisés disse a Deus: “Sim, eu irei aos filhos de Israel e lhes direi: ‘O Deus de vossos pais enviou-me a vós’. Mas, se eles perguntarem: ‘Qual é o seu nome?’ o que lhes devo responder?”\n\n14Deus disse a Moisés: “Eu sou aquele que sou”. E acrescentou: “Assim responderás aos filhos de Israel: ‘Eu sou enviou-me a vós’”.\n\n15E Deus disse ainda a Moisés: “Assim dirás aos filhos de Israel: ‘O Senhor, o Deus de vossos pais, o Deus de Abraão, o Deus de Isaac e o Deus de Jacó, enviou-me a vós’. Este é o meu nome para sempre, e assim serei lembrado de geração em geração. 16Vai, reúne os anciãos de Israel e dize-lhes: ‘O Senhor, o Deus de vossos pais, o Deus de Abraão, o Deus de Isaac e o Deus de Jacó, apareceu-me, dizendo: Eu vos visitei e vi tudo o que vos sucede no Egito. 17E decidi tirar-vos da opressão do Egito e conduzir-vos à terra dos cananeus, dos hititas, dos amorreus, dos fereseus, dos heveus e dos jebuseus, a uma terra onde corre leite e mel.\n\n18Eles te escutarão e tu, com os anciãos de Israel, irás ao rei do Egito e lhe dirás: ʽO Senhor, o Deus dos hebreus, veio ao nosso encontro. E, agora, temos que ir, a três dias de marcha no deserto, para oferecermos sacrifícios ao Senhor nosso Deus’.\n\n19Eu sei, no entanto, que o rei do Egito não vos deixará partir, se não for obrigado por mão forte. 20Por isso, estenderei minha mão e castigarei o Egito com toda a sorte de prodígios que vou realizar no meio deles. Depois disso, o rei do Egito vos deixará partir”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-17"
+      ],
+      "observacao": "Ferial I. Em 2025-07-17 a memória dos Beatos Inácio de Azevedo e companheiros assume o dia; a féria fornece as leituras ferais."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 104(105), 1 e 5. 8-9. 24-25. 26-27 (R. 8a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor se lembra sempre da Aliança.",
+      "texto": "Dai graças ao Senhor, gritai seu nome, anunciai entre as nações seus grandes feitos! Lembrai as maravilhas que ele fez, seus prodígios e as palavras de seus lábios!\nEle sempre se recorda da Aliança, promulgada a incontáveis gerações; da Aliança que ele fez com Abraão, e do seu santo juramento a Isaac.\nDeus deu um grande crescimento a seu povo e o fez mais forte que os próprios opressores. Ele mudou seus corações para odiá-lo, e trataram com má-fé seus servidores.\nEntão mandou Moisés, seu mensageiro, e igualmente Aarão, seu escolhido; por meio deles realizou muitos prodígios e, na terra do Egito, maravilhas.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/SMFHL4WzbsU?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-17"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Is 26, 7-9. 12. 16-19",
+      "titulo": "Leitura do Livro do Profeta Isaías",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Isaías\n\n7O caminho do justo é reto, e tu ainda aplainas a estrada ao justo. 8Sim, no caminho dos teus juízos esperamos em ti, Senhor; para o teu nome e para a tua memória volta-se o nosso desejo. 9Quando vem a noite anseia por ti a minh’alma e com a força do espírito te procuro no meu íntimo. Quando brilharem na terra teus juízos, os habitantes do mundo aprenderão a ser justos.\n\n12Senhor, hás de dar-nos a paz, como nos deste a mão em nossos trabalhos. 16Senhor, eles a ti recorreram na angústia; exageraram na superstição, e veio-lhes o teu castigo. 17Como a mulher grávida, ao aproximar-se o parto geme e chora em suas dores, assim nós, Senhor, em tua presença.\n\n18Concebemos e sofremos dores de parto, e o que geramos foi vento. Não demos à terra frutos de salvação, não fizemos nascer habitantes para o mundo. 19Reviverão os teus mortos e se levantarão também os meus mortos. Despertai, cantai louvores, vós que jazeis no pó! Senhor, é orvalho de luz o teu orvalho, e a terra trará à luz os falecidos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-07-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 101(102), 13-15. 16-18. 19-21 (R. 20b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor olhou a terra do alto do céu.",
+      "texto": "Vós, Senhor, permaneceis eternamente, de geração em geração sereis lembrado! Levantai-vos, tende pena de Sião, já é tempo de mostrar misericórdia! Pois vossos servos têm amor aos seus escombros e sentem compaixão de sua ruína.\nAs nações respeitarão o vosso nome, e os reis de toda a terra, a vossa glória; quando o Senhor reconstruir Jerusalém e aparecer com gloriosa majestade, ele ouvirá a oração dos oprimidos e não desprezará a sua prece.\nPara as futuras gerações se escreva isto, e um povo novo a ser criado louve a Deus. Ele inclinou-se de seu templo nas alturas, e o Senhor olhou a terra do alto céu, para os gemidos dos cativos escutar e da morte libertar os condenados.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/cVxnPbSsLZc?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-07-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 11, 28",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Vinde a mim, todos vós que estais cansados, e descanso eu vos darei, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 11, 28-30",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, tomou Jesus a palavra e disse: 28“Vinde a mim todos vós que estais cansados e fatigados sob o peso dos vossos fardos, e eu vos darei descanso. 29Tomai sobre vós o meu jugo e aprendei de mim, porque sou manso e humilde de coração, e vós encontrareis descanso. 30Pois o meu jugo é suave e o meu fardo é leve”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-17"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-07-17",
+      "slot": "memoria",
+      "descricao": "Memória dos Beatos Inácio de Azevedo e companheiros mártires (ordemDestaque 40) assume o dia; antífonas/orações próprias no slug beatos-inacio-de-azevedo-presbitero-e-companheiros-martires; a féria fornece as leituras ferais."
+    }
+  ]
+}

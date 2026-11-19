@@ -1,0 +1,165 @@
+{
+  "slug": "santa-teresinha-do-menino-jesus-virgem-e-doutora-da-igreja",
+  "nome": "Santa Teresinha do Menino Jesus, virgem e doutora da Igreja",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Dt 32, 10-12",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "O Senhor cercou-a de cuidados e a instruiu; guardou-a como a pupila dos seus olhos. Como águia estendeu as suas asas, tomou-a e levou-a nos seus ombros. Somente o Senhor foi o seu guia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 30, 7-8; Cf. LH: Sl 30, 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Confio em vós, Senhor. Exultarei e me alegrarei em vossa misericórdia, pois olhastes a minha pequenez. Sl. Senhor, eu ponho em vós minha esperança; que eu não fique envergonhado eternamente! Porque sois justo, defendei-me e libertai-me.",
+      "textoLatim": "Ego autem in Dómino sperávi: exsultábo, et laetábor in tua misericórdia: quia respexísti humilitátem meam. Ps. In te Dómine sperávi, non confúndar in aetérnum: in iustítia tua líbera me. (Ps. 30, 7. 8 et 2)",
+      "melodia": "https://gradualromano.com.br/a/santa-teresinha-do-menino-jesus-virgem-e-doutora-da-igreja-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, que preparais o vosso reino para os pequenos e humildes, fazei-nos seguir confiantes o caminho de Santa Teresinha do Menino Jesus, para que, por sua intercessão, nos seja revelada a vossa glória eterna. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 102, 2. 5",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Bendize, ó minha alma, ao Senhor, não te esqueças de nenhum de seus favores! De bens ele sacia tua vida, e te tornas sempre jovem como a águia!",
+      "textoLatim": "Benedic ánima mea Dómino, et noli oblivísci omnes retributiónes eius: et renovábitur, sicut áquilae, iuvéntus tua. (Ps. 102, 2. 5)",
+      "melodia": "https://gradualromano.com.br/a/santa-teresinha-do-menino-jesus-virgem-e-doutora-da-igreja-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, proclamando-vos admirável, em Santa Teresinha do Menino Jesus, humildemente nós vos pedimos: como vos foram agradáveis os méritos da sua vida, assim também vos agrade o serviço do nosso culto. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 18, 3",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Se não vos converterdes, e não vos tornardes como crianças, não entrareis no reino dos céus, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 9, 2-3",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Senhor, de coração vos darei graças, as vossas maravilhas cantarei! Em vós exultarei de alegria, cantarei ao vosso nome, Deus Altíssimo!",
+      "textoLatim": "Narrábo ómnia mirabília tua: laetábor, et exsultábo in te: psallam nómini tuo, Altíssime. (Ps. 9, 2. 3; ℣. Ps. 9, 8. 9. 10. 11. 12. 13)",
+      "melodia": "https://gradualromano.com.br/a/santa-teresinha-do-menino-jesus-virgem-e-doutora-da-igreja-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor, o sacramento que recebemos acenda em nós a força daquele amor que levou Santa Teresinha do Menino Jesus a se consagrar inteiramente a vós e a implorar vossa misericórdia para todos. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-01"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-10-01",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras ferais do dia (Ne 2,1-8 / Sl 136 / Lc 9,57-62) atribuídas à féria tc-s26-qua; Santa Teresinha tem apenas antífonas/orações próprias."
+    }
+  ],
+  "categorias": [
+    "comum-doutores",
+    "comum-virgens"
+  ]
+}

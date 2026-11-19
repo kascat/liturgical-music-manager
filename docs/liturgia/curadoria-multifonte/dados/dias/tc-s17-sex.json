@@ -1,0 +1,120 @@
+{
+  "slug": "tc-s17-sex",
+  "nome": "Sexta-feira da 17ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Jr 26, 1-9",
+      "titulo": "Leitura do Livro do Profeta Jeremias",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Jeremias\n\n1No início do reinado de Joaquim, filho de Josias, rei de Judá, foi comunicada da parte do Senhor esta palavra, que dizia: 2“Assim fala o Senhor: Põe-te de pé no átrio da casa do Senhor e fala a todos os que vêm das cidades de Judá, para adorar o Senhor no templo, todas as palavras que eu te mandei dizer. Não retires uma só palavra; 3talvez eles as ouçam e voltem do mau caminho, e eu me arrependa da decisão de castigá-los por suas más obras. 4A eles então dirás: Isto diz o Senhor: Se não vos dispuserdes a viver segundo a lei que vos dei, 5a escutar as palavras dos meus servos, os profetas, que eu vos tenho enviado com solicitude e para vossa orientação, e que vós não tendes escutado, 6farei desta casa uma segunda Silo e farei desta uma cidade amaldiçoada por todos os povos da terra”.\n\n7Os sacerdotes e profetas, e todo o povo presente ouviram Jeremias dizer estas palavras na casa do Senhor. 8Quando Jeremias acabou de dizer tudo e que o Senhor lhe ordenara falasse a todo o povo, prenderam-no os sacerdotes, os profetas e o povo, dizendo: “Este homem tem que morrer! 9Por que dizes, em nome do Senhor, a profecia: ‘Esta casa será como Silo, e esta cidade será devastada e vazia de habitantes?’” Todo o povo juntou-se contra Jeremias na casa do Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-31"
+      ],
+      "observacao": "Ferial II (memória de Santo Inácio assume o dia; leituras ferais). Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Lv 23, 1. 4-11. 15-16. 27. 34b-37",
+      "titulo": "Leitura do Livro do Levítico",
+      "refrao": "",
+      "texto": "Leitura do Livro do Levítico\n\n1O Senhor falou a Moisés, dizendo: 4“São estas as solenidades do Senhor em que convocareis santas assembleias no devido tempo: 5No dia catorze do primeiro mês, ao entardecer, é a Páscoa do Senhor. 6No dia quinze do mesmo mês é a festa dos Ázimos, em honra do Senhor. Durante sete dias comereis pães ázimos. 7No primeiro dia tereis uma santa assembleia, não fareis nenhum trabalho servil; 8oferecereis ao Senhor sacrifícios pelo fogo durante sete dias. No sétimo dia haverá uma santa assembleia, e não fareis também nenhum trabalho servil”.\n\n9O Senhor falou a Moisés, dizendo: 10“Fala aos filhos de Israel e dize-lhes: ʽQuando tiverdes entrado na terra que vos darei, e tiverdes feito a colheita, levareis ao sacerdote um feixe de espigas como primeiros frutos da vossa colheita. 11O sacerdote elevará este feixe de espigas diante do Senhor, para que ele vos seja favorável: e fará isto no dia seguinte ao sábado. 15A partir do dia seguinte ao sábado, desde o dia em que tiverdes trazido o feixe de espigas para ser apresentado, contareis sete semanas completas. 16Contareis cinquenta dias até o dia seguinte ao sétimo sábado, e apresentareis ao Senhor uma nova oferta. 27O décimo dia do sétimo mês é o dia da Expiação. Nele tereis uma santa assembleia, jejuareis e oferecereis ao Senhor um sacrifício pelo fogo.\n\n34bNo dia quinze deste sétimo mês, começa a festa das Tendas, que dura sete dias, em honra do Senhor. 35No primeiro dia haverá uma santa assembleia e não fareis nenhum trabalho servil. 36Durante sete dias oferecereis ao Senhor sacrifícios pelo fogo. No oitavo dia tereis uma santa assembleia, e oferecereis ao Senhor um sacrifício pelo fogo. É dia de reunião festiva: não fareis nenhum trabalho servil. 37Estas são as solenidades do Senhor, nas quais convocareis santas assembleias para oferecer ao Senhor sacrifícios pelo fogo, holocaustos e oblações, vítimas e libações, cada qual no dia prescritoʼ”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-01"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 80(81), 3-4. 5-6ab. 10-11ab (R. 2a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Exultai no Senhor, nossa força.",
+      "texto": "Cantai salmos, tocai tamborim, harpa e lira suaves tocai! Na lua nova tocai a trombeta, na lua cheia, na festa solene!\nPorque isto é costume em Jacó, um preceito do Deus de Israel; uma lei que foi dada a José, quando o povo saiu do Egito.\nEm teu meio não exista um deus estranho nem adores a um deus desconhecido! Porque eu sou o teu Deus e teu Senhor, que da terra do Egito te arranquei.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/uI3Xz-n0Noo?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-01"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 68(69), 5. 8-10. 14 (R. 14c)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Respondei-me, ó Senhor, pelo vosso imenso amor.",
+      "texto": "Mais numerosos que os cabelos da cabeça, são aqueles que me odeiam sem motivo; meus inimigos são mais fortes do que eu; contra mim eles se voltam com mentiras! Por acaso poderei restituir alguma coisa que de outros não roubei?\nPor vossa causa é que sofri tantos insultos, e o meu rosto se cobriu de confusão; eu me tornei como um estranho a meus irmãos, como estrangeiro para os filhos de minha mãe. Pois meu zelo e meu amor por vossa casa me devoram como fogo abrasador; e os insultos de infiéis que vos ultrajam recaíram todos eles sobre mim!\nPor isso elevo para vós minha oração, neste tempo favorável, Senhor Deus! Respondei-me pelo vosso imenso amor, pela vossa salvação que nunca falha!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/lLpytU8vEOw?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-31"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "1Pd 1, 25",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "A palavra do Senhor permanece eternamente, e esta é a palavra que vos foi anunciada.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-01",
+        "2026-07-31"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 13, 54-58",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 54dirigindo-se para a sua terra, Jesus ensinava na sinagoga, de modo que ficavam admirados. E diziam: “De onde lhe vem essa sabedoria e esses milagres? 55Não é ele o filho do carpinteiro? Sua mãe não se chama Maria, e seus irmãos não são Tiago, José, Simão e Judas? 56E suas irmãs não moram conosco? Então, de onde lhe vem tudo isso?” 57E ficaram escandalizados por causa dele. Jesus, porém, disse: “Um profeta só não é estimado em sua própria pátria e em sua família!” 58E Jesus não fez ali muitos milagres, porque eles não tinham fé.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-01",
+        "2026-07-31"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

@@ -1,0 +1,438 @@
+{
+  "slug": "santissima-trindade",
+  "nome": "Santíssima Trindade",
+  "atualizadoEm": "2026-10-16",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Tob 12, 6",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Bendito seja Deus Pai e seu Filho Unigênito, com o Espírito Santo, porque mostrou-nos a sua misericórdia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-15",
+        "2026-05-31"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Tob 12, 6; Cf. LH: Sl 8, 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Bendito seja Deus Pai e seu Filho Unigênito, com o Espírito Santo, porque mostrou-nos a sua misericórdia. Sl. Ó Senhor nosso Deus, como é grande vosso nome por todo o universo!",
+      "textoLatim": "Benedicta sit sancta Trínitas, atque indivísa Unitas: confitébimur ei, quia fecit nobíscum misericórdiam suam. Ps. Dómine Dóminus noster: quam admirábile est nomen tuum in univérsa terra! (Tob. 12, 6; Ps. 8)",
+      "melodia": "https://gradualromano.com.br/a/santissima-trindade-entrada-ab",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-31"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Deus, nosso Pai, enviando ao mundo a Palavra da verdade e o Espírito santificador, revelastes o vosso admirável mistério. Concedei-nos, na profissão da verdadeira fé, reconhecer a glória da Trindade e adorar a Unidade na sua onipotência. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-15",
+        "2026-05-31"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Ex 34, 4b-6. 8-9",
+      "titulo": "Leitura do Livro do Êxodo",
+      "refrao": "",
+      "texto": "Leitura do Livro do Êxodo\n\nNaqueles dias: 4bMoisés levantou-se, quando ainda era noite, e subiu ao monte Sinai, como o Senhor lhe havia mandado, levando consigo as duas tábuas de pedra.\n\n5O Senhor desceu na nuvem e permaneceu com Moisés, e este invocou o nome do Senhor. 6Enquanto o Senhor passava diante dele, Moisés gritou: “Senhor, Senhor! Deus misericordioso e clemente, paciente, rico em bondade e fiel”.\n\n8Imediatamente, Moisés curvou-se até o chão 9e, prostrado por terra, disse: “Senhor, se é verdade que gozo de teu favor, peço-te, caminha conosco; embora este seja um povo de cabeça dura, perdoa nossas culpas e nossos pecados e acolhe-nos como propriedade tua”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-31"
+      ],
+      "observacao": "Ciclo A."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Dn 3, 52. 53. 54. 55. 56 (R. 52b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "A vós louvor, honra e glória eternamente.",
+      "texto": "Sede bendito, Senhor Deus de nossos pais.\nSede bendito, nome santo e glorioso.\nNo templo santo onde refulge a vossa glória.\nE em vosso trono de poder vitorioso.\nSede bendito, que sondais as profundezas.\nE superior aos querubins vos assentais.\nSede bendito no celeste firmamento.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/tg_AAzWXYtI?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-31"
+      ],
+      "observacao": "Cântico de Daniel (Dn 3) usado como salmo responsorial. Ciclo A."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "2Cor 13, 11-13",
+      "titulo": "Leitura da Segunda Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Segunda Carta de São Paulo aos Coríntios\n\nIrmãos: Alegrai-vos, trabalhai no vosso aperfeiçoamento, encorajai-vos, cultivai a concórdia, vivei em paz, e o Deus do amor e da paz estará convosco. 12Saudai-vos uns aos outros com o beijo santo. Todos os santos vos saúdam. 13A graça do Senhor Jesus Cristo, o amor de Deus e a comunhão do Espírito Santo estejam com todos vós.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-31"
+      ],
+      "observacao": "Ciclo A."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Ap 1, 8",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Glória ao Pai e ao Filho e ao Espírito Divino, ao Deus que é, que era e que vem, pelos séculos. Amém!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-15",
+        "2026-05-31"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Jo 3, 16-18",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\nDeus amou tanto o mundo, que deu o seu Filho unigênito, para que não morra todo o que nele crer, mas tenha a vida eterna. 17De fato, Deus não enviou o seu Filho ao mundo para condenar o mundo, mas para que o mundo seja salvo por ele. 18Quem nele crê, não é condenado, mas quem não crê, já está condenado, porque não acreditou no nome do Filho unigênito.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-31"
+      ],
+      "observacao": "Ciclo A."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Tob 12, 6",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Bendito seja Deus Pai e seu Filho Unigênito, com o Espírito Santo, porque mostrou-nos a sua misericórdia.",
+      "textoLatim": "Benedíctus sit Deus Pater, unigenitúsque Dei Fílius, Sanctus quoque Spíritus: quia fecit nobíscum misericórdiam suam. (Cf. Tob. 12, 6)",
+      "melodia": "https://gradualromano.com.br/a/santissima-trindade-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-15",
+        "2026-05-31"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor nosso Deus, nós vos pedimos, santificai, pela invocação do vosso nome, esta nossa humilde oferenda, e, por meio dela, tornai-nos uma dádiva perene para vós. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-15",
+        "2026-05-31"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Gl 4, 6",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Porque sois filhos, Deus enviou aos nossos corações o Espírito do seu Filho, que clama: Abá, ó Pai!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-15",
+        "2026-05-31"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Tb 12, 6",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Bendizei a Deus e celebrai-o diante de todos os viventes, por todos os benefícios que ele vos fez.",
+      "textoLatim": "Benedícimus Deum caeli, et coram ómnibus vivéntibus confitébimur ei: quia fecit nobíscum misericórdiam suam. (Tob. 12, 6; ℣. Cant. Tobiae 13, 1. 3. 5. 6. 8. 9. 10 vel cant. Danielis 3, 52ab. 52cd. 53. 54. 55. 56. 57)",
+      "melodia": "https://gradualromano.com.br/a/santissima-trindade-comunhao-ac",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-15",
+        "2026-05-31"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor nosso Deus, proclamando nossa fé na Trindade eterna e santa e na sua indivisível Unidade, nós vos pedimos que a comunhão neste sacramento nos sirva para a saúde do corpo e da alma. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-31"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Cf. MR: Rm 5, 5; cf. 8, 11; Cf. LH: Sl 102, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "O amor de Deus foi derramado em nossos corações pelo seu Espírito que habita em nós, aleluia. Sl. Bendize, ó minha alma, ao Senhor, e todo o meu ser, seu santo nome!",
+      "textoLatim": "Caritas Dei diffúsa est in córdibus nostris, allelúia: per inhabitántem Spíritum eius in nobis, allelúia, allelúia. Ps. Bénedic ánima mea Dómino: et ómnia quae intra me sunt, nómini sancto eius. (Rom. 5. 5; 10, 11; Ps. 102)",
+      "melodia": "https://gradualromano.com.br/a/santissima-trindade-entrada-c",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-15"
+      ],
+      "observacao": "Antífona do Gradual própria do ciclo C (A/B usam 'entrada-ab')."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Pr 8, 22-31",
+      "titulo": "Leitura do Livro dos Provérbios",
+      "refrao": "",
+      "texto": "Leitura do Livro dos Provérbios\n\nAssim fala a Sabedoria de Deus: 22“O Senhor me possuiu como primícia de seus caminhos, antes de suas obras mais antigas; 23desde a eternidade fui constituída, desde o princípio, antes das origens da terra. 24Fui gerada quando não existiam os abismos, quando não havia os mananciais das águas, 25antes que fossem estabelecidas as montanhas, antes das colinas fui gerada.\n\n26Ele ainda não havia feito as terras e os campos, nem os primeiros vestígios de terra do mundo.\n\n27Quando preparava os céus, ali estava eu, quando traçava a abóbada sobre o abismo, 28quando firmava as nuvens lá no alto e reprimia as fontes do abismo, 29quando fixava ao mar os seus limites — de modo que as águas não ultrapassassem suas bordas — e lançava os fundamentos da terra, 30eu estava ao seu lado como mestre-de-obras; eu era seu encanto, dia após dia, brincando, todo o tempo, em sua presença, 31brincando na superfície da terra, e alegrando-me em estar com os filhos dos homens”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-15"
+      ],
+      "observacao": "Ciclo C."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Sl 8, 4-5. 6-7. 8-9 (R. 2a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Ó Senhor, nosso Deus, como é grande vosso nome por todo o universo!",
+      "texto": "Contemplando estes céus que plasmastes e formastes com dedos de artista; vendo a lua e estrelas brilhantes, perguntamos: “Senhor, que é o homem, para dele assim vos lembrardes e o tratardes com tanto carinho?”\nPouco abaixo de Deus o fizestes, coroando-o de glória e esplendor; vós lhe destes poder sobre tudo, vossas obras aos pés lhe pusestes:\nas ovelhas, os bois, os rebanhos, todo o gado e as feras da mata; passarinhos e peixes dos mares, todo ser que se move nas águas.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/iTQewUOXPjE?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-15"
+      ],
+      "observacao": "Ciclo C."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Rm 5, 1-5",
+      "titulo": "Leitura da Carta de São Paulo aos Romanos",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Romanos\n\nIrmãos: 1Justificados pela fé, estamos em paz com Deus, pela mediação do Senhor nosso, Jesus Cristo. 2Por ele tivemos acesso, pela fé, a esta graça, na qual estamos firmes e nos gloriamos, na esperança da glória de Deus.\n\n3E não só isso, pois nos gloriamos também de nossas tribulações, sabendo que a tribulação gera a constância, 4a constância leva a uma virtude provada, a virtude provada desabrocha em esperança; 5e a esperança não decepciona, porque o amor de Deus foi derramado em nossos corações pelo Espírito Santo que nos foi dado.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-15"
+      ],
+      "observacao": "Ciclo C."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Jo 16, 12-15",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\nNaquele tempo, disse Jesus a seus discípulos: 12“Tenho ainda muitas coisas a dizer-vos, mas não sois capazes de as compreender agora.\n\n13Quando, porém, vier o Espírito da Verdade, ele vos conduzirá à plena verdade. Pois ele não falará por si mesmo, mas dirá tudo o que tiver ouvido; e até as coisas futuras vos anunciará.\n\n14Ele me glorificará, porque receberá do que é meu e vo-lo anunciará. 15Tudo o que o Pai possui é meu. Por isso, disse que o que ele receberá e vos anunciará, é meu”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-15"
+      ],
+      "observacao": "Ciclo C."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Dt 4, 32-34. 39-40",
+      "titulo": "Leitura do Livro do Deuteronômio",
+      "refrao": "",
+      "texto": "Leitura do Livro do Deuteronômio\n\nMoisés falou ao povo, dizendo: 32“Interroga os tempos antigos que te precederam, desde o dia em que Deus criou o homem sobre a terra, e investiga, de um extremo ao outro dos céus, se houve jamais um acontecimento tão grande, ou se ouviu algo semelhante. 33Existe, porventura, algum povo que tenha ouvido a voz de Deus falando-lhe do meio do fogo, como tu ouviste, e tenha permanecido vivo?\n\n34Ou terá jamais algum Deus vindo escolher para si um povo entre as nações, por meio de provações, de sinais e prodígios, por meio de combates, com mão forte e braço estendido, e por meio de grandes terrores, como tudo o que por ti o Senhor vosso Deus fez no Egito, diante de teus próprios olhos?\n\n39Reconhece, pois, hoje, e grava-o em teu coração, que o Senhor é o Deus lá em cima no céu e cá embaixo na terra, e que não há outro além dele. 40Guarda suas leis e seus mandamentos que hoje te prescrevo, para que sejas feliz, tu e teus filhos depois de ti, e vivas longos dias sobre a terra que o Senhor teu Deus te vai dar para sempre”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-05-30",
+        "2024-05-26"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Sl 32(33), 4-5. 6. 18-19. 20. 22 (R. cf. 12b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Feliz o povo que o Senhor escolheu por sua herança.",
+      "texto": "Reta é a palavra do Senhor, e tudo o que ele faz merece fé. Deus ama o direito e a justiça, transborda em toda a terra a sua graça.\nA palavra do Senhor criou os céus, e o sopro de seus lábios, as estrelas. Ele falou e toda a terra foi criada, ele ordenou e as coisas todas existiram.\nMas o Senhor pousa o olhar sobre os que o temem, e que confiam esperando em seu amor, para da morte libertar as suas vidas e alimentá-los quando é tempo de penúria.\nNo Senhor nós esperamos confiantes, porque ele é nosso auxílio e proteção! Sobre nós venha, Senhor, a vossa graça, da mesma forma que em vós nós esperamos!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/HqgIUIiPBKo?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-05-30",
+        "2024-05-26"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Rm 8, 14-17",
+      "titulo": "Leitura da Carta de São Paulo aos Romanos",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Romanos\n\nIrmãos: 14Todos aqueles que se deixam conduzir pelo Espírito de Deus são filhos de Deus.\n\n15De fato, vós não recebestes um espírito de escravos, para recairdes no medo, mas recebestes um espírito de filhos adotivos, no qual todos nós clamamos: Abá, ó Pai!\n\n16O próprio Espírito se une ao nosso espírito para nos atestar que somos filhos de Deus.\n\n17E, se somos filhos, somos também herdeiros, herdeiros de Deus e coerdeiros de Cristo; se realmente sofremos com ele, é para sermos também glorificados com ele.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-05-30",
+        "2024-05-26"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Mt 28, 16-20",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 16os onze discípulos foram para a Galileia, ao monte que Jesus lhes tinha indicado.\n\n17Quando viram Jesus, prostraram-se diante dele. Ainda assim alguns duvidaram. 18Então Jesus aproximou-se e falou: “Toda a autoridade me foi dada no céu e sobre a terra. 19Portanto, ide e fazei discípulos meus todos os povos, batizando-os em nome do Pai e do Filho e do Espírito Santo, 20e ensinando-os a observar tudo o que vos ordenei! Eis que eu estarei convosco todos os dias, até ao fim do mundo”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-05-30",
+        "2024-05-26"
+      ],
+      "observacao": "Ciclo B."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-05-31",
+      "slot": "feria/domingo",
+      "descricao": "Solenidade da Santíssima Trindade (ordemDestaque 70) assume o dia; o Domingo da 9ª Semana do TC (tc-s9-dom, ordem 60) e a Festa da Visitação de Nossa Senhora (ordem 45) ficam suprimidos/transferidos neste ano (sem conteúdo). O evangelho/leituras variam por ciclo A/B/C; registrado o ciclo A (2026)."
+    },
+    {
+      "data": "2025-06-15",
+      "slot": "apos_comunhao",
+      "descricao": "O PT de 2025 traz 'para a salvação do corpo e da alma'; o canonical (2024 e 2026) traz 'para a saúde do corpo e da alma'. Mantida a redação mais recente ('saúde'); divergência registrada (não adicionada a 2025 às evidências do item)."
+    },
+    {
+      "data": "2025-06-15",
+      "slot": "feria/domingo",
+      "descricao": "Solenidade da Santíssima Trindade (ordemDestaque 70) assume o dia; o Domingo da 11ª Semana do TC (tc-s11-dom, ordem 60) fica suprimido neste ano (sem conteúdo)."
+    }
+  ]
+}

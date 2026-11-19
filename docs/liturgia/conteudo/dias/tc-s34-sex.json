@@ -1,0 +1,292 @@
+{
+  "slug": "tc-s34-sex",
+  "nome": "Sexta-feira da 34ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 84, 9",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "É de paz que o Senhor vai falar a seu povo e seus fiéis, e aos que a ele se converterem.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-28"
+      ],
+      "observacao": "Férial da 34ª semana do TC (última do ano); antífonas/orações próprias da féria, distintas das da solenidade de Cristo Rei (o Gradual usa os cantos de Cristo Rei)."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 84, 9; Cf. LH: Sl 84, 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "É de paz que o Senhor vai falar a seu povo e seus fiéis, e aos que a ele se converterem. Sl. Favorecestes, ó Senhor, a vossa terra, libertastes os cativos de Jacó.",
+      "textoLatim": "Loquétur Dóminus pacem in plebem suam: et super sanctos suos, et in eos qui convertúntur ad ipsum. Ps. Benedixísti, Dómine, terram tuam: avertísti captivitátem Iacob. (Ps. 84, 9 et 2)",
+      "melodia": "https://gradualromano.com.br/a/nosso-senhor-jesus-cristo-rei-do-universo-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Levantai, Senhor, nós vos pedimos, o ânimo dos vossos fiéis, para que, fazendo frutificar com solicitude a obra da salvação, recebam maiores auxílios de vossa paternal bondade. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Dn 7, 2-14",
+      "titulo": "Leitura da Profecia de Daniel",
+      "refrao": "",
+      "texto": "Eu, Daniel, 2tive uma visão durante a noite: eis que os quatro ventos do céu revolviam o vasto mar, 3e quatro grandes animais, diferentes uns dos outros, emergiam do mar. 4O primeiro era semelhante a um leão, e tinha asas de águia; ainda estava olhando, quando lhe foram arrancadas as asas; ele foi erguido da terra e posto de pé como um homem, e foi-lhe dado um coração de homem. 5Eis que surgiu outro animal, o segundo, semelhante a um urso, que estava erguido pela metade e tinha três costelas nas fauces entre os dentes; ouvia-se dizer: ‘Vamos, come mais carne’. 6Continuei a olhar, e eis que assomou outro animal, semelhante a um leopardo; tinha no dorso quatro asas de ave e havia no animal quatro cabeças. E foi-lhe dado poder. 7Depois, eu insistia em minha visão noturna, e eis que apareceu o quarto animal, terrível, estranho e extremamente forte; com suas dentuças de ferro, tudo devorava e triturava, calcando aos pés o que sobrava; era bem diferente dos outros animais que eu vi antes, e tinha dez chifres. 8Eu observava estes chifres, e eis que apontou entre eles outro chifre pequeno, e, em compensação, foram arrancados três dos primeiros chifres; e eis que neste chifre pequeno havia uns olhos como olhos de homem e uma boca que fazia ouvir uma fala muito forte. 9Eu continuava olhando até que foram colocados uns tronos, e um Ancião de muitos dias aí tomou lugar. Sua veste era branca como neve e os cabelos da cabeça, como lã pura; seu trono eram chamas de fogo, e as rodas do trono, como fogo em brasa.\n\n10Derramava-se aí um rio de fogo que nascia diante dele; serviam-no milhares de milhares, e milhões de milhões assistiam-no ao trono; foi instalado o tribunal e os livros foram abertos. 11Eu estava olhando para o lado das palavras fortes que o mencionado chifre fazia ouvir, quando percebi que o animal tinha sido morto, e vi que seu corpo fora feito em pedaços e tinha sido entregue ao fogo para queimar; 12percebi também que aos restantes animais foi-lhes tirado o poder, sendo-lhes prolongada a vida por certo tempo.\n\n13Continuei insistindo na visão noturna, e eis que, entre as nuvens do céu, vinha um como filho de homem, aproximando-se do Ancião de muitos dias, e foi conduzido à sua presença. 14Foram-lhe dados poder, glória e realeza, e todos os povos, nações e línguas o serviam: seu poder é um poder eterno que não lhe será tirado, e seu reino, um reino que não se dissolverá”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-28"
+      ],
+      "observacao": "Ferial I. Variante II pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Dn 3, 75-77. 78-79. 80-81 (R. 59b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Louvai-o e exaltai-o pelos séculos sem fim!",
+      "texto": "Montes e colinas, bendizei o Senhor! Plantas da terra, bendizei o Senhor! Mares e rios, bendizei o Senhor!\nFontes e nascentes, bendizei o Senhor! Baleias e peixes, bendizei o Senhor!\nPássaros do céu, bendizei o Senhor! Feras e rebanhos, bendizei o Senhor!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/2XE8STUxHx4?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-28"
+      ],
+      "observacao": "Ferial I. Variante II pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Ap 20, 1-4. 11–21, 2",
+      "titulo": "Leitura do Livro do Apocalipse de São João",
+      "refrao": "",
+      "texto": "Leitura do Livro do Apocalipse de São João\n\nEu, João, 20, 1vi um anjo descer do céu. Nas mãos tinha a chave do Abismo e uma grande corrente. 2Ele agarrou o Dragão, a antiga Serpente, que é o Diabo, Satanás. Acorrentou-o por mil anos 3e lançou-o dentro do Abismo. Depois, trancou e lacrou o Abismo, para que o Dragão não seduzisse mais as nações da terra, até que terminassem os mil anos. Depois dos mil anos, o Dragão deve ser solto, mas por pouco tempo.\n\n4Vi então tronos, e os seus ocupantes sentaram-se e receberam o poder de julgar. Vi também as almas daqueles que foram decapitados por causa do Testemunho de Jesus e da Palavra de Deus e aqueles que não tinham adorado a besta, nem a imagem dela, nem tinham recebido na fronte ou na mão a marca da besta. Eles voltaram a viver, para reinarem com Cristo durante mil anos.\n\n11Vi ainda um grande trono branco e aquele que estava sentado nele. O céu e a terra fugiram da sua presença e não se achou mais o lugar deles. 12Vi também os mortos, os grandes e os pequenos, em pé diante do trono. Foram abertos livros, e mais um outro livro ainda: o livro da vida. Então foram julgados os mortos, de acordo com sua conduta, conforme está escrito nos livros.\n\n13O mar devolveu os mortos que se encontravam nele. A morte e a morada dos mortos entregaram de volta os seus mortos. E cada um foi julgado conforme sua conduta. 14A morte e a morada dos mortos foram então lançados no lago de fogo. Esta é a segunda morte: o lago de fogo. 15Quem não tinha o seu nome escrito no livro da vida, foi também lançado no lago de fogo. 21, 1Vi então um novo céu e uma nova terra. Pois o primeiro céu e a primeira terra passaram, e o mar já não existe. 2Vi a cidade santa, a nova Jerusalém, que descia do céu, de junto de Deus, vestida qual esposa enfeitada para o seu marido.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-11-25",
+        "2024-11-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 83(84), 3. 4. 5-6a e 8a (R. Ap 21, 3b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Eis a tenda de Deus, no meio do povo!",
+      "texto": "Minha alma desfalece de saudades e anseia pelos átrios do Senhor! Meu coração e minha carne rejubilam e exultam de alegria no Deus vivo!\nMesmo o pardal encontra abrigo em vossa casa, e a andorinha ali prepara o seu ninho, para nele seus filhotes colocar: vossos altares, ó Senhor Deus do universo! Vossos altares, ó meu Rei e meu Senhor!\nFelizes os que habitam vossa casa; para sempre haverão de vos louvar! Felizes os que em vós têm sua força, caminharão com um ardor sempre crescente.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/5sDrxVVNqCE?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-11-25",
+        "2024-11-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 21, 28",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Levantai vossa cabeça e olhai, pois a vossa redenção se aproxima!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 21, 29-33",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Naquele tempo, 29Jesus contou-lhes uma parábola: “Olhai a figueira e todas as árvores. 30Quando vedes que elas estão dando brotos, logo sabeis que o verão está perto. 31Vós também, quando virdes acontecer essas coisas, ficai sabendo que o Reino de Deus está perto. 32Em verdade, eu vos digo: tudo isso vai acontecer antes que passe esta geração. 33O céu e a terra passarão, mas as minhas palavras não hão de passar.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 91, 2",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Como é bom agradecermos ao Senhor e cantar salmos de louvor ao Deus Altíssimo!",
+      "textoLatim": "Bonum est confitéri Dómino, et psállere nómini tuo, Altíssime. (Ps. 91, 2)",
+      "melodia": "https://gradualromano.com.br/a/nosso-senhor-jesus-cristo-rei-do-universo-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Acolhei, Senhor, os sagrados dons que mandastes oferecer ao vosso nome; e, para que eles nos tornem agradáveis aos olhos da vossa paternal bondade, fazei-nos sempre obedecer a vossos mandamentos. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 116, 1. 2",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Cantai louvores ao Senhor, todas as gentes, pois comprovado é seu amor para conosco.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 28, 20",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Eis que estarei convosco todos os dias até o fim do mundo, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-28"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 121, 3. 4",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Jerusalém, cidade bem edificada num conjunto harmonioso; para lá sobem as tribos de Israel, as tribos do Senhor.",
+      "textoLatim": "Ierúsalem, quae aedificátur ut cívitas, cuius participátio eius in idípsum: illuc enim ascendérunt tribus, tribus Dómini, ad confiténdum nómini tuo, Dómine. (Ps. 121, 3. 4; ℣. Ps. 121, 1. 2. 5. 6. 7. 8. 9)",
+      "melodia": "https://gradualromano.com.br/a/nosso-senhor-jesus-cristo-rei-do-universo-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Deus todo-poderoso, nós vos pedimos, não permitais que se separem de vós aqueles a quem concedeis a alegria de participar da vossa vida. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-28"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-11-28",
+      "slot": "antifonas/coleta/oferendas/apos_comunhao",
+      "descricao": "As férias da 34ª semana (última do ano) usam antífonas e orações próprias da féria, distintas das da solenidade de Cristo Rei; o Gradual (melodia) aponta para os cantos de Cristo Rei."
+    }
+  ]
+}

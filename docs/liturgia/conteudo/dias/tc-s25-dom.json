@@ -1,0 +1,456 @@
+{
+  "slug": "tc-s25-dom",
+  "nome": "Domingo da 25ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "A salvação do povo sou eu, diz o Senhor: de qualquer tribulação em que clamarem por mim, eu os ouvirei e serei seu Deus para sempre.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-21",
+        "2026-09-20"
+      ],
+      "observacao": "Base da extensão das férias da 25ª semana."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 36, 39. 40. 28; Cf. LH: Sl 77, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "A salvação do povo sou eu, diz o Senhor: de qualquer tribulação em que clamarem por mim, eu os ouvirei e serei seu Deus para sempre. Sl. Escuta, ó meu povo, a minha Lei, ouve atento as palavras que eu te digo.",
+      "textoLatim": "Salus pópuli ego sum, dicit Dóminus: de quacumque tribulatióne claméverint ad me, exáudiam eos: et ero illórum Dóminus in perpétuum. Ps. Atténdite pópule meus legem meam: inclináte aurem vestram in verba oris mei. (Cf. Ps. 36, 39. 40. 28; Ps. 77)",
+      "melodia": "https://gradualromano.com.br/a/25o-domingo-do-tempo-comum-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-21",
+        "2026-09-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, que resumistes toda a sagrada lei no amor a vós e ao próximo, concedei-nos que, observando os vossos mandamentos, mereçamos chegar à vida eterna. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-21",
+        "2026-09-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Is 55, 6-9",
+      "titulo": "Leitura do Livro do Profeta Isaías",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Isaías\n\nBuscai o Senhor, enquanto pode ser achado; invocai-o, enquanto ele está perto. 7Abandone o ímpio seu caminho, e o homem injusto, suas maquinações; volte para o Senhor, que terá piedade dele, volte para nosso Deus, que é generoso no perdão.\n\n8Meus pensamentos não são como os vossos pensamentos, e vossos caminhos não são como os meus caminhos, diz o Senhor. 9Estão meus caminhos tão acima dos vossos caminhos e meus pensamentos acima dos vossos pensamentos, quanto está o céu acima da terra.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Am 8, 4-7",
+      "titulo": "Leitura da Profecia de Amós",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Amós\n\nOuvi isto, vós, que maltratais os humildes e causais a prostração dos pobres da terra; 5vós que andais dizendo: “Quando passará a lua nova, para vendermos bem a mercadoria? E o sábado, para darmos pronta saída ao trigo, para diminuir medidas, aumentar pesos, e adulterar balanças, 6dominar os pobres com dinheiro e os humildes com um par de sandálias, e para pôr à venda o refugo do trigo?” 7Por causa da soberba de Jacó, jurou o Senhor: “Nunca mais esquecerei o que eles fizeram”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Sl 144(145), 2-3. 8-9. 17-18 (R. 18a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor está perto da pessoa que o invoca!",
+      "texto": "Todos os dias haverei de bendizer-vos, hei de louvar o vosso nome para sempre. Grande é o Senhor e muito digno de louvores, e ninguém pode medir sua grandeza.\nMisericórdia e piedade é o Senhor, ele é amor, é paciência, é compaixão. O Senhor é muito bom para com todos, sua ternura abraça toda criatura.\nÉ justo o Senhor em seus caminhos, é santo em toda obra que ele faz. Ele está perto da pessoa que o invoca, de todo aquele que o invoca lealmente.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/waQtIrVCpgQ?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Sl 112(113), 1-2. 4-6. 7-8 (R. cf. 1a. 7b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Louvai o Senhor, que eleva os pobres!",
+      "texto": "Louvai, louvai, ó servos do Senhor, louvai, louvai o nome do Senhor! Bendito seja o nome do Senhor, agora e por toda a eternidade!\nO Senhor está acima das nações, sua glória vai além dos altos céus. Quem pode comparar-se ao nosso Deus, ao Senhor, que no alto céu tem o seu trono e se inclina para olhar o céu e a terra?\nLevanta da poeira o indigente e do lixo ele retira o pobrezinho, para fazê-lo assentar-se com os nobres, assentar-se com os nobres do seu povo.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/hkZxF4zsbsQ?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Fl 1, 20c-24. 27a",
+      "titulo": "Leitura da Carta de São Paulo aos Filipenses",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Filipenses\n\nIrmãos: 20cCristo vai ser glorificado no meu corpo, seja pela minha vida, seja pela minha morte. 21Pois, para mim, o viver é Cristo e o morrer é lucro. 22Entretanto, se o viver na carne significa que meu trabalho será frutuoso, neste caso, não sei o que escolher.\n\n23Sinto-me atraído para os dois lados: tenho o desejo de partir, para estar com Cristo — o que para mim seria de longe o melhor — 24mas para vós é mais necessário que eu continue minha vida neste mundo. 27aSó uma coisa importa: vivei à altura do Evangelho de Cristo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "1Tm 2, 1-8",
+      "titulo": "Leitura da Primeira Carta de São Paulo a Timóteo",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo a Timóteo\n\nCaríssimo: 1Antes de tudo, recomendo que se façam preces e orações, súplicas e ações de graças, por todos os homens; 2pelos que governam e por todos que ocupam altos cargos, a fim de que possamos levar uma vida tranquila e serena, com toda piedade e dignidade.\n\n3Isto é bom e agradável a Deus, nosso Salvador; 4ele quer que todos os homens sejam salvos e cheguem ao conhecimento da verdade. 5Pois há um só Deus, e um só mediador entre Deus e os homens: o homem Cristo Jesus, 6que se entregou em resgate por todos. Este é o testemunho dado no tempo estabelecido por Deus, 7e para este testemunho eu fui designado pregador e apóstolo, e — falo a verdade, não minto — mestre das nações pagãs na fé e na verdade. 8Quero, portanto, que em todo lugar os homens façam a oração, erguendo mãos santas, sem ira e sem discussões.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "At 16, 14b",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Vinde abrir o nosso coração, Senhor; ó Senhor, abri o nosso coração, e, então, do vosso Filho a palavra, poderemos acolher com muito amor!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "2Cor 8, 9",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Jesus Cristo, sendo rico, se fez pobre, por amor; para que sua pobreza nos, assim, enriquecesse.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Mt 20, 1-16a",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, Jesus contou esta parábola a seus discípulos:\n\n1“O Reino dos Céus é como a história do patrão que saiu de madrugada para contratar trabalhadores para a sua vinha. 2Combinou com os trabalhadores uma moeda de prata por dia, e os mandou para a vinha. 3Às nove horas da manhã, o patrão saiu de novo, viu outros que estavam na praça, desocupados, 4e lhes disse: ‘Ide também vós para a minha vinha! E eu vos pagarei o que for justo’. 5E eles foram. O patrão saiu de novo ao meio-dia e às três horas da tarde, e fez a mesma coisa.\n\n6Saindo outra vez pelas cinco horas da tarde, encontrou outros que estavam na praça, e lhes disse: ‘Por que estais aí o dia inteiro desocupados?’ 7Eles responderam: ‘Porque ninguém nos contratou’. O patrão lhes disse: ‘Ide vós também para a minha vinha’.\n\n8Quando chegou a tarde, o patrão disse ao administrador: ‘Chama os trabalhadores e paga-lhes uma diária a todos, começando pelos últimos até os primeiros!’\n\n9Vieram os que tinham sido contratados às cinco da tarde e cada um recebeu uma moeda de prata. 10Em seguida vieram os que foram contratados primeiro, e pensavam que iam receber mais. Porém, cada um deles também recebeu uma moeda de prata.\n\n11Ao receberem o pagamento, começaram a resmungar contra o patrão: 12‘Estes últimos trabalharam uma hora só, e tu os igualaste a nós, que suportamos o cansaço e o calor o dia inteiro’.\n\n13Então o patrão disse a um deles: ‘Amigo, eu não fui injusto contigo. Não combinamos uma moeda de prata? 14Toma o que é teu e volta para casa! Eu quero dar a este que foi contratado por último o mesmo que dei a ti. 15Por acaso não tenho o direito de fazer o que quero com aquilo que me pertence? Ou estás com inveja, porque estou sendo bom?’\n\n16aAssim, os últimos serão os primeiros, e os primeiros serão os últimos”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "longa",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Lc 16, 1-13",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 1Jesus dizia aos discípulos: “Um homem rico tinha um administrador que foi acusado de esbanjar os seus bens. 2Ele o chamou e lhe disse: ‘Que é isto que ouço a teu respeito? Presta contas da tua administração, pois já não podes mais administrar meus bens’.\n\n3O administrador então começou a refletir: ‘O senhor vai me tirar a administração. Que vou fazer? Para cavar, não tenho forças; de mendigar, tenho vergonha. 4Ah! Já sei o que fazer, para que alguém me receba em sua casa, quando eu for afastado da administração’.\n\n5Então ele chamou cada um dos que estavam devendo ao seu patrão. E perguntou ao primeiro: ‘Quanto deves ao meu patrão?’ 6Ele respondeu: ‘Cem barris de óleo!’ O administrador disse: ‘Pega a tua conta, senta-te, depressa, e escreve cinquenta!’\n\n7Depois ele perguntou a outro: ‘E tu, quanto deves?’ Ele respondeu: ‘Cem medidas de trigo’. O administrador disse: ‘Pega tua conta e escreve oitenta’.\n\n8E o senhor elogiou o administrador desonesto, porque ele agiu com esperteza. Com efeito, os filhos deste mundo são mais espertos em seus negócios do que os filhos da luz. 9E eu vos digo: usai o dinheiro injusto para fazer amigos, pois, quando acabar, eles vos receberão nas moradas eternas.\n\n[10Quem é fiel nas pequenas coisas também é fiel nas grandes, e quem é injusto nas pequenas também é injusto nas grandes. 11Por isso, se vós não sois fiéis no uso do dinheiro injusto, quem vos confiará o verdadeiro bem? 12E se não sois fiéis no que é dos outros, quem vos dará aquilo que é vosso?\n\n13Ninguém pode servir a dois senhores; porque ou odiará um e amará o outro, ou se apegará a um e desprezará o outro. Vós não podeis servir a Deus e ao dinheiro”.]",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-21"
+      ],
+      "observacao": "Forma breve: Lc 16, 10-13 (trecho entre colchetes)."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 137, 7",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Se no meio da desgraça eu caminhar, vós me fazeis tornar à vida novamente; quando os meus perseguidores me atacarem e com ira investirem contra mim, estendereis o vosso braço em meu auxílio e havereis de me salvar com vossa destra.",
+      "textoLatim": "Si ambulávero in médio tribulatiónis, vivificábis me, Dómine: et super iram inimicórum meórum exténdes manum tuam, et salvum me fecit déxtera tua. (Ps. 137, 7)",
+      "melodia": "https://gradualromano.com.br/a/25o-domingo-do-tempo-comum-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-21",
+        "2026-09-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Acolhei benigno, Senhor, nós vos pedimos, as oferendas do vosso povo, para que alcancemos pelos celestes sacramentos o que professamos filialmente pela fé. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-21",
+        "2026-09-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 118, 4-5",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Os vossos mandamentos vós nos destes, para serem fielmente observados. Que seja bem firme a minha vida em cumprir vossa vontade e vossa lei!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-21",
+        "2026-09-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 10, 14",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Eu sou o bom pastor. Conheço as minhas ovelhas, e elas me conhecem, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-21",
+        "2026-09-20"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 118, 4-5",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Os vossos mandamentos vós nos destes, para serem fielmente observados. Que seja bem firme a minha vida em cumprir vossa vontade e vossa lei!",
+      "textoLatim": "Tu mandásti mandáta tua custodíri nimis: útinam dirigántur viae meae, ad custodiéndas iustificatiónes tuas. (Ps. 118, 4. 5; ℣. Ps. 118, 1. 2. 3. 8. 9. 26. 59. 60. 134. 168)",
+      "melodia": "https://gradualromano.com.br/a/25o-domingo-do-tempo-comum-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-21",
+        "2026-09-20"
+      ],
+      "observacao": "Corresponde à opção 1."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Sustentai, Senhor de bondade, com vosso constante auxílio, os que reconfortais com os vossos sacramentos, para podermos colher os frutos da redenção na liturgia e na vida. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-21",
+        "2026-09-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Sb 2, 12. 17-20",
+      "titulo": "Leitura do Livro da Sabedoria",
+      "refrao": "",
+      "texto": "Leitura do Livro da Sabedoria\n\nOs ímpios dizem: 12“Armemos ciladas ao justo, porque sua presença nos incomoda: ele se opõe ao nosso modo de agir, repreende em nós as transgressões da lei e nos reprova as faltas contra a nossa disciplina. 17Vejamos, pois, se é verdade o que ele diz, e comprovemos o que vai acontecer com ele. 18Se, de fato, o justo é ‘filho de Deus’, Deus o defenderá e o livrará das mãos dos seus inimigos.\n\n19Vamos pô-lo à prova com ofensas e torturas, para ver a sua serenidade e provar a sua paciência; 20vamos condená-lo à morte vergonhosa, porque, de acordo com suas palavras, virá alguém em seu socorro”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-09-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Sl 53(54)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "É o Senhor quem sustenta minha vida!",
+      "texto": "Por vosso nome, salvai-me, Senhor; e dai-me a vossa justiça! Ó meu Deus, atendei minha prece e escutai as palavras que eu digo!\n\nPois contra mim orgulhosos se insurgem, e violentos perseguem-me a vida: não há lugar para Deus aos seus olhos. Quem me protege e me ampara é meu Deus; é o Senhor quem sustenta minha vida!\n\nQuero ofertar-vos o meu sacrifício, de coração e com muita alegria; quero louvar, ó Senhor, vosso nome, quero cantar vosso nome que é bom!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/dmpU89wHeLU?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-09-22"
+      ],
+      "observacao": "PT (HTML antigo) traz a referência abreviada 'Sl 53' (Vg = Sl 53(54))."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Tg 3, 16-4, 3",
+      "titulo": "Leitura da Carta de São Tiago",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Tiago\n\nCaríssimos: 3, 16Onde há inveja e rivalidade, aí estão as desordens e toda espécie de obras más.\n\n17Por outra parte, a sabedoria que vem do alto é, antes de tudo, pura, depois pacífica, modesta, conciliadora, cheia de misericórdia e de bons frutos, sem parcialidade e sem fingimento. 18O fruto da justiça é semeado na paz, para aqueles que promovem a paz. 4, 1De onde vêm as guerras? De onde vêm as brigas entre vós? Não vêm, justamente, das paixões que estão em conflito dentro de vós?\n\n2Cobiçais, mas não conseguis ter. Matais e cultivais inveja, mas não conseguis êxito. Brigais e fazeis guerra, mas não conseguis possuir. E a razão está em que não pedis. 3Pedis, sim, mas não recebeis, porque pedis mal. Pois só quereis esbanjar o pedido nos vossos prazeres.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-09-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "2Ts 2, 14",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Pelo Evangelho o Pai nos chamou, a fim de alcançarmos a glória de Nosso Senhor Jesus Cristo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-09-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Mc 9, 30-37",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 30Jesus e seus discípulos atravessavam a Galileia. Ele não queria que ninguém soubesse disso, 31pois estava ensinando a seus discípulos. E dizia-lhes: “O Filho do Homem vai ser entregue nas mãos dos homens, e eles o matarão. Mas, três dias após sua morte, ele ressuscitará”.\n\n32Os discípulos, porém, não compreendiam estas palavras e tinham medo de perguntar. 33Eles chegaram a Cafarnaum. Estando em casa, Jesus perguntou-lhes: “O que discutíeis pelo caminho?”\n\n34Eles, porém, ficaram calados, pois pelo caminho tinham discutido quem era o maior. 35Jesus sentou-se, chamou os doze e lhes disse: “Se alguém quiser ser o primeiro, que seja o último de todos e aquele que serve a todos!”\n\n36Em seguida, pegou uma criança, colocou-a no meio deles e, abraçando-a, disse: 37“Quem acolher em meu nome uma destas crianças, é a mim que estará acolhendo. E quem me acolher, está acolhendo, não a mim, mas àquele que me enviou”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-09-22"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

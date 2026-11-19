@@ -1,0 +1,469 @@
+{
+  "slug": "corpus-christi",
+  "nome": "Santíssimo Corpo e Sangue de Cristo",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 80, 17",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "O Senhor os alimentou com a flor do trigo e com o mel do rochedo os saciou.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-19",
+        "2026-06-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 80, 17; Cf. LH: Sl 80, 2. 3. 11",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "O Senhor os alimentou com a flor do trigo e com o mel do rochedo os saciou. Sl. 1. Exultai no Senhor, nossa força, e ao Deus de Jacó aclamai! 2. Cantai salmos, tocai tamborim, harpa e lira suaves tocai! 3. Porque eu sou o teu Deus e teu Senhor, que da terra do Egito te arranquei. Abre bem a tua boca e eu te sacio!",
+      "textoLatim": "Cibavit eos ex ádipe frumenti, allelúia: et de petra, melle saturávit eos, allelúia, allelúia, allelúia. Ps. 1. Exsultáte Deo adiutóri nostro: iubiláte Deo Iacob. 2. Súmite psalmum, et date týmpanum: psaltérium iucúndum cum cíthara. 3. Ego enim sum Dóminus Deus tuus, qui edúxi te de terra Aegýpti: diláta os tuum, et implébo illud. (Ps. 80, 17 et 2. 3. 11)",
+      "melodia": "https://gradualromano.com.br/a/santissimo-sacramento-do-corpo-e-sangue-de-cristo-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-19",
+        "2026-06-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Senhor Jesus Cristo, neste admirável sacramento nos deixastes o memorial da vossa paixão; dai-nos venerar de tal modo o sagrado mistério do vosso Corpo e Sangue, que experimentemos continuamente os frutos da vossa redenção. Vós, que sois Deus, e viveis e reinais com o Pai, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-19",
+        "2026-06-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Dt 8, 2-3. 14b-16a",
+      "titulo": "Leitura do Livro do Deuteronômio",
+      "refrao": "",
+      "texto": "Leitura do Livro do Deuteronômio\n\nMoisés falou ao povo, dizendo: 2Lembra-te de todo o caminho por onde o Senhor teu Deus te conduziu, esses quarenta anos, no deserto, para te humilhar e te pôr à prova, para saber o que tinhas no teu coração, e para ver se observarias ou não seus mandamentos.\n\n3Ele te humilhou, fazendo-te passar fome e alimentando-te com o maná que nem tu nem teus pais conhecíeis, para te mostrar que nem só de pão vive o homem, mas de toda a palavra que sai da boca do Senhor.\n\n14bNão te esqueças do Senhor teu Deus que te fez sair do Egito, da casa da escravidão, 15e que foi teu guia no vasto e terrível deserto, onde havia serpentes abrasadoras, escorpiões, e uma terra árida e sem água nenhuma. Foi ele que fez jorrar água para ti da pedra duríssima, 16ae te alimentou no deserto com maná, que teus pais não conheciam.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-04"
+      ],
+      "observacao": "Ciclo A. Variante B (Êx 24, 3-8 / Hb 9, 11-15) pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Sl 147(147B), 12-13. 14-15. 19-20 (R. 12)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Glorifica o Senhor, Jerusalém; celebra teu Deus, ó Sião!",
+      "texto": "Glorifica o Senhor, Jerusalém! Ó Sião, canta louvores ao teu Deus! Pois reforçou com segurança as tuas portas, e os teus filhos em teu seio abençoou.\nA paz em teus limites garantiu e te dá como alimento a flor do trigo. Ele envia suas ordens para a terra, e a palavra que ele diz corre veloz.\nAnuncia a Jacó sua palavra, seus preceitos e suas leis a Israel. Nenhum povo recebeu tanto carinho, a nenhum outro revelou os seus preceitos.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/PAS78IULGXo?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-04"
+      ],
+      "observacao": "Ciclo A."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "1Cor 10, 16-17",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\nIrmãos: 16O cálice da bênção, o cálice que abençoamos, não é comunhão com o sangue de Cristo? E o pão que partimos, não é comunhão com o corpo de Cristo? 17Porque há um só pão, nós todos somos um só corpo, pois todos participamos desse único pão.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-04"
+      ],
+      "observacao": "Ciclo A."
+    },
+    {
+      "slot": "sequencia",
+      "tipo": "sequencia",
+      "ordem": 0,
+      "variante": "longa",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sequência (Lauda Sion)",
+      "refrao": "",
+      "texto": "Terra, exulta de alegria,\nlouva teu pastor e guia\ncom teus hinos, tua voz!\n\nTanto possas, tanto ouses,\nem louvá-lo não repouses:\nsempre excede o teu louvor!\n\nHoje a Igreja te convida:\nao pão vivo que dá vida\nvem com ela celebrar!\n\nEste pão, que o mundo o creia!\npor Jesus, na santa ceia,\nfoi entregue aos que escolheu.\n\nNosso júbilo cantemos,\nnosso amor manifestemos,\npois transborda o coração!\n\nQuão solene a festa, o dia\nque da santa Eucaristia\nnos recorda a instituição!\n\nNovo Rei e nova mesa,\nnova Páscoa e realeza,\nfoi-se a Páscoa dos judeus.\n\nEra sombra o antigo povo,\no que é velho cede ao novo:\nfoge a noite, chega a luz.\n\nO que o Cristo fez na ceia,\nmanda à Igreja que o rodeia\nrepeti-lo até voltar.\n\nSeu preceito conhecemos:\npão e vinho consagremos\npara nossa salvação.\n\nFaz-se carne o pão de trigo,\nfaz-se sangue o vinho amigo:\ndeve-o crer todo cristão.\n\nSe não vês nem compreendes,\ngosto e vista tu transcendes,\nelevado pela fé.\n\nPão e vinho, eis o que vemos;\nmas ao Cristo é que nós temos\nem tão ínfimos sinais...\n\nAlimento verdadeiro,\npermanece o Cristo inteiro\nquer no vinho, quer no pão.\n\nÉ por todos recebido,\nnão em parte ou dividido,\npois inteiro é que se dá!\n\nUm ou mil comungam dele,\ntanto este quanto aquele:\nmultiplica-se o Senhor.\n\nDá-se ao bom como ao perverso,\nmas o efeito é bem diverso:\nvida e morte traz em si...\n\nPensa bem: igual comida,\nse ao que é bom enche de vida,\ntraz a morte para o mau.\n\nEis a hóstia dividida...\nQuem hesita, quem duvida?\nComo é toda o autor da vida,\na partícula também.\n\nJesus não é atingido:\no sinal é que é partido;\nmas não é diminuído,\nnem se muda o que contém.\n\n[Eis o pão que os anjos comem\ntransformado em pão do homem;\nsó os filhos o consomem:\nnão será lançado aos cães!\n\nEm sinais prefigurado,\npor Abraão foi imolado,\nno cordeiro aos pais foi dado,\nno deserto foi maná...\n\nBom pastor, pão de verdade,\npiedade, ó Jesus, piedade,\nconservai-nos na unidade,\nextingui nossa orfandade,\ntransportai-nos para o Pai!\n\nAos mortais dando comida,\ndais também o pão da vida;\nque a família assim nutrida\nseja um dia reunida\naos convivas lá do céu!]",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-19",
+        "2026-06-04"
+      ],
+      "observacao": "Forma longa; a forma abreviada começa a partir dos colchetes."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 6, 51",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Eu sou o pão vivo descido do céu; quem deste pão come, sempre há de viver!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-19",
+        "2026-06-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Jo 6, 51-58",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\nNaquele tempo: disse Jesus às multidões dos judeus: 51“Eu sou o pão vivo descido do céu. Quem comer deste pão viverá eternamente. E o pão que eu darei é a minha carne dada para a vida do mundo”. 52Os judeus discutiam entre si, dizendo: “Como é que ele pode dar a sua carne a comer?”\n\n53Então Jesus disse: “Em verdade, em verdade vos digo: se não comerdes a carne do Filho do Homem e não beberdes o seu sangue, não tereis a vida em vós. 54Quem come a minha carne e bebe o meu sangue tem a vida eterna, e eu o ressuscitarei no último dia. 55Porque a minha carne é verdadeira comida, e o meu sangue, verdadeira bebida. 56Quem come a minha carne e bebe o meu sangue permanece em mim e eu nele. 57Como o Pai, que vive, me enviou, e eu vivo por causa do Pai, assim aquele que me recebe como alimento viverá por causa de mim. 58Este é o pão que desceu do céu. Não é como aquele que os vossos pais comeram. Eles morreram. Aquele que come este pão viverá para sempre”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-04"
+      ],
+      "observacao": "Ciclo A."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 77, 23. 24. 25",
+      "titulo": "Antífona do Ofertório (opção 1)",
+      "refrao": "",
+      "texto": "Ordenou, então, às nuvens lá dos céus, e as comportas das alturas fez abrir; fez chover-lhes o maná e alimentou-os, e lhes deu para comer o pão do céu. O homem se nutriu do pão dos anjos, e mandou-lhes alimento em abundância, aleluia.",
+      "textoLatim": "Portas caeli apéruit Dóminus: et pluit illis manna, ut éderent: panem caeli dedit illis: panem angelórum manducávit homo, allelúia. (Ps. 77, 23. 24. 25)",
+      "melodia": "https://gradualromano.com.br/a/santissimo-sacramento-do-corpo-e-sangue-de-cristo-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-19",
+        "2026-06-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Ex 24, 4. 5",
+      "titulo": "Antífona do Ofertório (opção 2)",
+      "refrao": "",
+      "texto": "Moisés edificou ao pé da montanha um altar, mandou alguns jovens israelitas oferecer holocaustos e imolar novilhos como sacrifícios de paz para o Senhor.",
+      "textoLatim": "Sanctificávit Móyses altáre Dómino, ófferens super illud holocáusta, et ímmolans víctimas: fecit sacrifícium vespertínum in odórem suavitátis Dómino Deo, in conspéctu filiórum Israel. (Cf. Ex. 24, 4. 5)",
+      "melodia": "https://gradualromano.com.br/a/santissimo-sacramento-do-corpo-e-sangue-de-cristo-ofertorio-abc-opcional",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-19",
+        "2026-06-04"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, nós vos pedimos, concedei benigno à vossa Igreja os dons da unidade e da paz, misticamente simbolizados por estas oferendas. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-19",
+        "2026-06-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 6, 56",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Quem come a minha carne e bebe o meu sangue, permanece em mim e eu nele, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-19",
+        "2026-06-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Jo 6, 56",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Quem come a minha carne e bebe o meu sangue, permanece em mim e eu nele, diz o Senhor.",
+      "textoLatim": "Qui mandúcat carnem meam, et bibit sánguinem meum, in me manet, et ego in eo, dicit Dóminus. (Io. 6, 57; ℣. Ps. 118, 1. 2. 11. 49. 50. 72. 103. 105. 162 vel Ps. 22, 1-2a. 2b-3a. 3b. 4ab. 4cd. 5ab. 5cd. 6ab)",
+      "melodia": "https://gradualromano.com.br/a/santissimo-sacramento-do-corpo-e-sangue-de-cristo-comunhao-ab",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Concedei-nos, Senhor, a participação eterna na vossa divindade que, no tempo presente, é prefigurada na comunhão do vosso precioso Corpo e Sangue. Vós que viveis e reinais pelos séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-19",
+        "2026-06-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Gn 14, 18-20",
+      "titulo": "Leitura do Livro do Gênesis",
+      "refrao": "",
+      "texto": "Leitura do Livro do Gênesis\n\nNaqueles dias, 18Melquisedec, rei de Salém, trouxe pão e vinho e, como sacerdote do Deus Altíssimo, 19abençoou Abrão, dizendo: “Bendito seja Abrão pelo Deus Altíssimo, criador do céu e da terra!\n\n20Bendito seja o Deus Altíssimo, que entregou teus inimigos em tuas mãos!” E Abrão entregou-lhe o dízimo de tudo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-19"
+      ],
+      "observacao": "Ciclo C."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Sl 109(110), 1. 2. 3. 4 (R. 4bc)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Tu és sacerdote eternamente segundo a ordem do rei Melquisedec!",
+      "texto": "Palavra do Senhor ao meu Senhor: “Assenta-te ao lado meu direito até que eu ponha os inimigos teus como escabelo por debaixo de teus pés!”\nO Senhor estenderá desde Sião vosso cetro de poder, pois Ele diz: “Domina com vigor teus inimigos;\ntu és príncipe desde o dia em que nasceste; na glória e esplendor da santidade, como o orvalho, antes da aurora, eu te gerei!”\nJurou o Senhor e manterá sua palavra: “Tu és sacerdote eternamente, segundo a ordem do rei Melquisedec!”",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/fS5LQlcv62U?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-19"
+      ],
+      "observacao": "Ciclo C."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "1Cor 11, 23-26",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\nIrmãos: 23O que eu recebi do Senhor foi isso que eu vos transmiti: Na noite em que foi entregue, o Senhor Jesus tomou o pão 24e, depois de dar graças, partiu-o e disse: “Isto é o meu corpo que é dado por vós. Fazei isto em minha memória”.\n\n25Do mesmo modo, depois da ceia, tomou também o cálice e disse: “Este cálice é a nova aliança, em meu sangue. Todas as vezes que dele beberdes, fazei isto em minha memória”.\n\n26Todas as vezes, de fato, que comerdes deste pão e beberdes deste cálice, estareis proclamando a morte do Senhor, até que ele venha.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-19"
+      ],
+      "observacao": "Ciclo C."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Lc 9, 11b-17",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 11bJesus acolheu as multidões, falava-lhes sobre o Reino de Deus e curava todos os que precisavam.\n\n12A tarde vinha chegando. Os doze apóstolos aproximaram-se de Jesus e disseram: “Despede a multidão, para que possa ir aos povoados e campos vizinhos procurar hospedagem e comida, pois estamos num lugar deserto”.\n\n13Mas Jesus disse: “Dai-lhes vós mesmos de comer”. Eles responderam: “Só temos cinco pães e dois peixes. A não ser que fôssemos comprar comida para toda essa gente”.\n\n14Estavam ali mais ou menos cinco mil homens. Mas Jesus disse aos discípulos: “Mandai o povo sentar-se em grupos de cinquenta”.\n\n15Os discípulos assim fizeram, e todos se sentaram. 16Então Jesus tomou os cinco pães e os dois peixes, elevou os olhos para o céu, abençoou-os, partiu-os e os deu aos discípulos para distribuí-los à multidão. 17Todos comeram e ficaram satisfeitos. E ainda foram recolhidos doze cestos dos pedaços que sobraram.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-19"
+      ],
+      "observacao": "Ciclo C."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Cf. MR: 1Cor 11, 24. 25",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Isto é o meu corpo entregue por vós. Este cálice é a nova aliança no meu sangue, diz o Senhor. Todas as vezes que dele beberdes fazei-o em memória de mim.",
+      "textoLatim": "Hoc corpus, quod pro vobis tradétur: hic calix novi testaménti est in meo sánguine, dicit Dóminus: hoc fácite, quotiescúmque súmitis, in meam commemoratiónem. (1 Cor. 11, 24. 25; Ps. 115, 10. 11. 12. 13. 14. 15. 16ab. 16c-17. 18. 19)",
+      "melodia": "https://gradualromano.com.br/a/santissimo-sacramento-do-corpo-e-sangue-de-cristo-comunhao-c",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-19"
+      ],
+      "observacao": "Antífona da comunhão do Gradual própria do ciclo C (A/B usam 'comunhao-ab')."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Ex 24, 3-8",
+      "titulo": "Leitura do Livro do Êxodo",
+      "refrao": "",
+      "texto": "Leitura do Livro do Êxodo\n\nNaqueles dias, 3Moisés veio e transmitiu ao povo todas as palavras do Senhor e todos os decretos. O povo respondeu em coro: “Faremos tudo o que o Senhor nos disse”. 4Então Moisés escreveu todas as palavras do Senhor. Levantando-se na manhã seguinte, ergueu ao pé da montanha um altar e doze marcos de pedra pelas doze tribos de Israel. 5Em seguida, mandou alguns jovens israelitas oferecer holocaustos e imolar novilhos como sacrifícios pacíficos ao Senhor. 6Moisés tomou metade do sangue e o pôs em vasilhas, e derramou a outra metade sobre o altar. 7Tomou depois o livro da aliança e o leu em voz alta ao povo, que respondeu: “Faremos tudo o que o Senhor disse e lhe obedeceremos”. 8Moisés, então, com o sangue separado, aspergiu o povo, dizendo: “Este é o sangue da aliança, que o Senhor fez convosco, segundo todas estas palavras”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-06-03",
+        "2024-05-30"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Sl 115",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Elevo o cálice da minha salvação, invocando o nome santo do Senhor.",
+      "texto": "Que poderei retribuir ao Senhor Deus por tudo aquilo que ele fez em meu favor? Elevo o cálice da minha salvação, invocando o nome santo do Senhor.\nÉ sentida por demais pelo Senhor a morte de seus santos, seus amigos. Eis que sou o vosso servo, ó Senhor, que nasceu de vossa serva; mas me quebrastes os grilhões da escravidão!\nPor isso oferto um sacrifício de louvor, invocando o nome santo do Senhor. Vou cumprir minhas promessas ao Senhor na presença de seu povo reunido.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/nEDEpjQIZO4?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-06-03",
+        "2024-05-30"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Hb 9, 11-15",
+      "titulo": "Leitura da Carta aos Hebreus",
+      "refrao": "",
+      "texto": "Leitura da Carta aos Hebreus\n\nIrmãos: 11Cristo veio como sumo sacerdote dos bens futuros. Através de uma tenda maior e mais perfeita, que não é obra de mãos humanas, isto é, que não faz parte desta criação, 12e não com o sangue de bodes e bezerros, mas com o seu próprio sangue, ele entrou no Santuário uma vez por todas, obtendo uma redenção eterna.\n\n13De fato, se o sangue de bodes e touros, e a cinza de novilhas espalhada sobre os seres impuros os santifica e realiza a pureza ritual dos corpos, 14quanto mais o Sangue de Cristo purificará a nossa consciência das obras mortas, para servirmos ao Deus vivo, pois, em virtude do espírito eterno, Cristo se ofereceu a si mesmo a Deus como vítima sem mancha.\n\n15Por isso, ele é mediador de uma nova aliança. Pela sua morte, ele reparou as transgressões cometidas no decorrer da primeira aliança. E, assim, aqueles que são chamados recebem a promessa da herança eterna.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-06-03",
+        "2024-05-30"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Mc 14, 12-16. 22-26",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNo primeiro dia dos Ázimos, quando se imolava o cordeiro pascal, os discípulos disseram a Jesus: “Onde queres que façamos os preparativos para comeres a Páscoa?”\n\n13Jesus enviou então dois dos seus discípulos e lhes disse: “Ide à cidade. Um homem carregando um jarro de água virá ao vosso encontro. Segui-o 14e dizei ao dono da casa em que ele entrar: ‘O Mestre manda dizer: onde está a sala em que vou comer a Páscoa com os meus discípulos?’ 15Então ele vos mostrará, no andar de cima, uma grande sala, arrumada com almofadas. Aí fareis os preparativos para nós!”16Os discípulos saíram e foram à cidade. Encontraram tudo como Jesus havia dito, e prepararam a Páscoa.\n\n22Enquanto comiam, Jesus tomou o pão e, tendo pronunciado a bênção, partiu-o e entregou-lhes, dizendo: “Tomai, isto é o meu corpo”.\n\n23Em seguida, tomou o cálice, deu graças, entregou-lhes, e todos beberam dele. 24Jesus lhes disse: “Isto é o meu sangue, o sangue da aliança, que é derramado em favor de muitos. 25Em verdade vos digo, não beberei mais do fruto da videira, até o dia em que beberei o vinho novo no Reino de Deus”. 26Depois de terem cantado o hino, foram para o monte das Oliveiras.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-06-03",
+        "2024-05-30"
+      ],
+      "observacao": "Ciclo B."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-06-19",
+      "slot": "antifona_comunhao",
+      "descricao": "A antífona da comunhão do Gradual de Corpus Christi varia por ciclo: A/B usam 'Qui mandúcat carnem meam...' (Jo 6, 57; link comunhao-ab); C usa 'Hoc corpus, quod pro vobis tradétur...' (1Cor 11, 24. 25; link comunhao-c). Registrado o item C."
+    }
+  ]
+}

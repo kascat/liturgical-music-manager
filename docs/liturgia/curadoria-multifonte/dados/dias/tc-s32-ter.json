@@ -1,0 +1,277 @@
+{
+  "slug": "tc-s32-ter",
+  "nome": "Terça-feira da 32ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 87, 3",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Chegue até vós a minha súplica; inclinai vosso ouvido à minha prece.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-11",
+        "2023-11-14"
+      ],
+      "observacao": "Extensão do 32º Domingo do TC (féria)."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 87, 3; Cf. LH: Sl 87, 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Chegue até vós a minha súplica; inclinai vosso ouvido à minha prece. Sl. A vós clamo, Senhor, sem cessar, todo o dia, e de noite se eleva até vós meu gemido.",
+      "textoLatim": "Intret orátio mea in conspéctu tuo: inclína aurem tuam ad precem meam Dómine. Ps. Dómine Deus salútis meae: in die clamávi, et nocte coram te. (Ps. 87, 3 et 2)",
+      "melodia": "https://gradualromano.com.br/a/32o-domingo-do-tempo-comum-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-11",
+        "2023-11-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Deus de poder e misericórdia, afastai de nós todo obstáculo para que, inteiramente disponíveis, nos dediquemos ao vosso serviço. Por nosso Senhor Jesus Cristo, vosso Filho, na unidade do Espírito Santo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-11",
+        "2023-11-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sb 2, 23–3, 9",
+      "titulo": "Leitura do Livro da Sabedoria",
+      "refrao": "",
+      "texto": "Leitura do Livro da Sabedoria\n\n2, 23Deus criou o homem para a imortalidade e o fez à imagem de sua própria natureza; 24foi por inveja do diabo que a morte entrou no mundo, e experimentam-na os que a ele pertencem. 3, 1A vida dos justos está nas mãos de Deus, e nenhum tormento os atingirá. 2Aos olhos dos insensatos parecem ter morrido; sua saída do mundo foi considerada uma desgraça, 3e sua partida do meio de nós, uma destruição; mas eles estão em paz. 4Aos olhos dos homens parecem ter sido castigados, mas sua esperança é cheia de imortalidade; 5tendo sofrido leves correções, serão cumulados de grandes bens, porque Deus os pôs à prova e os achou dignos de si. 6Provou-os como se prova o ouro no fogo e aceitou-os como ofertas de holocausto; 7no dia do seu julgamento hão de brilhar, correndo como centelhas no meio da palha; 8vão julgar as nações e dominar os povos, e o Senhor reinará sobre eles para sempre. 9Os que nele confiam compreenderão a verdade, e os que perseveram no amor ficarão junto dele, porque a graça e a misericórdia são para seus eleitos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-11",
+        "2023-11-14"
+      ],
+      "observacao": "Ferial I — confirmada no lecionário (2023 féria pura, ciclo A)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 33(34), 2-3. 16-17. 18-19 (R. 2a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Bendirei o Senhor Deus em todo o tempo!",
+      "texto": "Bendirei o Senhor Deus em todo o tempo, seu louvor estará sempre em minha boca. Minha alma se gloria no Senhor; que ouçam os humildes e se alegrem!\nO Senhor pousa seus olhos sobre os justos, e seu ouvido está atento ao seu chamado; mas ele volta a sua face contra os maus, para da terra apagar sua lembrança.\nClamam os justos, e o Senhor bondoso escuta e de todas as angústias os liberta. Do coração atribulado ele está perto e conforta os de espírito abatido.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/ESHNeJdNm-Q?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-11",
+        "2023-11-14"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Tt 2, 1-8. 11-14",
+      "titulo": "Leitura da Carta de São Paulo a Tito",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo a Tito\n\nCaríssimo, 1o teu ensino seja conforme à sã doutrina. 2Os mais velhos sejam sóbrios, ponderados, prudentes, fortes na fé, na caridade, na paciência. 3Assim também as mulheres idosas observem uma conduta santa, não sejam caluniadoras nem escravas do vinho, mas mestras do bem. 4Saibam ensinar as jovens a amarem seus maridos, a cuidarem dos filhos, 5a serem prudentes, castas, boas donas de casa, dóceis para os maridos, bondosas, para que a palavra de Deus não seja difamada.\n\n6Exorta igualmente os jovens a serem moderados 7e mostra-te em tudo exemplo de boas obras, de integridade na doutrina, de ponderação, 8de palavra sã e irrepreensível, para que os adversários se confundam, não tendo nada de mal para dizer de nós.\n\n11Pois a graça de Deus se manifestou trazendo salvação para todos os homens. 12Ela nos ensina a abandonar a impiedade e as paixões mundanas e a viver neste mundo com equilíbrio, justiça e piedade, 13aguardando a feliz esperança e a manifestação da glória do nosso grande Deus e Salvador, Jesus Cristo. 14Ele se entregou por nós, para nos resgatar de toda a maldade e purificar para si um povo que lhe pertença e que se dedique a praticar o bem.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-11-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 36",
+      "titulo": "Salmo Responsorial",
+      "refrao": "A salvação de quem é justo vem de Deus!",
+      "texto": "Confia no Senhor e faze o bem, e sobre a terra habitarás em segurança. Coloca no Senhor tua alegria, e ele dará o que pedir teu coração.\nO Senhor cuida da vida dos honestos, e sua herança permanece eternamente. É o Senhor quem firma os passos dos mortais e dirige o caminhar dos que lhe agradam.\nAfasta-te do mal e faze o bem, e terás tua morada para sempre. Os justos herdarão a nova terra e nela habitarão eternamente.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/EzHJ5XgB688?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-11-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 14, 23",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Quem me ama, realmente, guardará minha palavra, e meu Pai o amará e a ele nós viremos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-11",
+        "2023-11-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 17, 7-10",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, disse Jesus: 7“Se algum de vós tem um empregado que trabalha a terra ou cuida dos animais, por acaso vai dizer-lhe, quando ele volta do campo: ‘Vem depressa para a mesa?’ 8Pelo contrário, não vai dizer ao empregado: ‘Prepara-me o jantar, cinge-te e serve-me, enquanto eu como e bebo; depois disso poderás comer e beber?’ 9Será que vai agradecer ao empregado, porque fez o que lhe havia mandado? 10Assim também vós: quando tiverdes feito tudo o que vos mandaram, dizei: ‘Somos servos inúteis; fizemos o que devíamos fazer’”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-11",
+        "2023-11-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Lançai, ó Deus, sobre o nosso sacrifício um olhar de perdão e de paz, para que, celebrando a paixão do vosso Filho, possamos viver o seu mistério. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-11",
+        "2023-11-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 22, 1-2",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "O Senhor é o pastor que me conduz, não me falta coisa alguma. Pelos prados e campinas verdejantes ele me leva a descansar.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-11",
+        "2023-11-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 24, 35",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Os discípulos reconheceram o Senhor Jesus ao partir o pão.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-11",
+        "2023-11-14"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 22, 1. 2",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "O Senhor é meu pastor, nada me falta; em verdes pastagens me faz repousar. Ele me leva até águas tranquilas e refaz as minhas forças.",
+      "textoLatim": "Dominus regit me, et nihil mihi déerit: in loco páscuae ibi me collocávit: super aquam refectiónis educávit me. (Ps. 22, 1. 2; ℣. Ps. 22, 3b. 4ab. 4cd. 5ab. 5cd. 6ab. 6cd)",
+      "melodia": "https://gradualromano.com.br/a/32o-domingo-do-tempo-comum-comunhao-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-11",
+        "2023-11-14"
+      ],
+      "observacao": "Corresponde à opção 1."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Fortificados por este alimento sagrado, nós vos damos graças, ó Deus, e imploramos a vossa clemência; fazei que perseverem na sinceridade do vosso amor aqueles que fortalecestes pela infusão do Espírito Santo. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-11",
+        "2023-11-14"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

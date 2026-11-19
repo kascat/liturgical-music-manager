@@ -1,0 +1,126 @@
+{
+  "slug": "tc-s10-ter",
+  "nome": "Terça-feira da 10ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Rs 17, 7-16",
+      "titulo": "Leitura do Primeiro Livro dos Reis",
+      "refrao": "",
+      "texto": "Leitura do Primeiro Livro dos Reis\n\nNaqueles dias, 7secou a torrente do lugar onde Elias estava escondido, porque não tinha chovido no país. 8Então a palavra do Senhor foi-lhe dirigida nestes termos: 9“Levanta-te e vai a Sarepta dos sidônios, e fica morando lá, pois ordenei a uma viúva desse lugar que te dê sustento”.\n\n10Elias pôs-se a caminho e foi para Sarepta. Ao chegar à porta da cidade, viu uma viúva apanhando lenha. Ele chamou-a e disse: “Por favor, traze-me um pouco de água numa vasilha para eu beber”. 11Quando ela ia buscar água, Elias gritou-lhe: “Por favor, traze-me também um pedaço de pão em tua mão!”\n\n12Ela respondeu: “Pela vida do Senhor, teu Deus, não tenho pão. Só tenho um punhado de farinha numa vasilha e um pouco de azeite na jarra. Eu estava apanhando dois pedaços de lenha, a fim de preparar esse resto para mim e meu filho, para comermos e depois esperar a morte”.\n\n13Elias replicou-lhe: “Não te preocupes! Vai e faze como disseste. Mas, primeiro, prepara-me com isso um pãozinho, e traze-o. Depois farás o mesmo para ti e teu filho. 14Porque assim fala o Senhor, Deus de Israel: ‘A vasilha de farinha não acabará e a jarra de azeite não diminuirá, até ao dia em que o Senhor enviar a chuva sobre a face da terra’”.\n\n15A mulher foi e fez como Elias lhe tinha dito. E comeram, ele e ela e sua casa, durante muito tempo. 16A farinha da vasilha não acabou nem diminuiu o óleo da jarra, conforme o que o Senhor tinha dito por intermédio de Elias.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-06-07",
+        "2025-06-10",
+        "2026-06-09"
+      ],
+      "observacao": "Ferial II (leituras ferais do dia da memória de São José de Anchieta). Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "2Cor 1, 18-22",
+      "titulo": "Leitura da Segunda Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Segunda Carta de São Paulo aos Coríntios\n\nIrmãos, 18eu vos asseguro, pela fidelidade de Deus: O ensinamento que vos transmitimos não é “sim e não”. 19Pois o Filho de Deus, Jesus Cristo, que nós – a saber: eu, Silvano e Timóteo – pregamos entre vós, nunca foi “sim e não”, mas somente “sim”.\n\n20Com efeito, é nele que todas as promessas de Deus têm o seu “sim” garantido. Por isso também, é por ele que dizemos “amém” a Deus, para a sua glória.\n\n21É Deus que nos confirma, a nós e a vós, em nossa adesão a Cristo, como também é Deus que nos ungiu. 22Foi ele que nos marcou com o seu selo e nos adiantou como sinal o Espírito derramado em nossos corações.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-10"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 4, 2-3. 4-5. 7-8 (R. 7)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Sobre nós fazei brilhar o esplendor da vossa face!",
+      "texto": "Quando eu chamo, respondei-me, ó meu Deus, minha justiça! Vós que soubestes aliviar-me nos momentos de aflição, atendei-me por piedade e escutai minha oração! Filhos dos homens, até quando fechareis o coração? Por que amais a ilusão e procurais a falsidade?\nCompreendei que nosso Deus faz maravilhas por seu servo, e que o Senhor me ouvirá quando lhe faço a minha prece! Se ficardes revoltados, não pequeis por vossa ira; meditai nos vossos leitos e calai o coração!\nMuitos há que se perguntam: “Quem nos dá felicidade?” Sobre nós fazei brilhar o esplendor de vossa face! Vós me destes, ó Senhor, mais alegria ao coração, do que a outros na fartura do seu trigo e vinho novo.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/gcg7JGTlI_s?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-06-07",
+        "2025-06-10",
+        "2026-06-09"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 118(119), 129. 130. 131. 132. 133. 134. 135 (R. 135a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Fazei brilhar vosso semblante ao vosso servo!",
+      "texto": "Maravilhosos são os vossos testemunhos, eis por que meu coração os observa!\nVossa palavra, ao revelar-se, me ilumina, ela dá sabedoria aos pequeninos.\nAbro a boca e aspiro largamente, pois estou ávido de vossos mandamentos.\nSenhor, voltai-vos para mim, tende piedade, como fazeis para os que amam vosso nome!\nConforme a vossa lei firmai meus passos, para que não domine em mim a iniquidade!\nLibertai-me da opressão e da calúnia, para que eu possa observar vossos preceitos!\nFazei brilhar vosso semblante ao vosso servo, e ensinai-me vossas leis e mandamentos!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/ya-8CFKu260?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-10"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 5, 16",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Vós sois a luz do mundo; brilhe a todos vossa luz. Vendo eles vossas obras, deem glória ao Pai celeste!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-06-07",
+        "2025-06-10",
+        "2026-06-09"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 5, 13-16",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, disse Jesus aos seus discípulos: 13“Vós sois o sal da terra. Ora, se o sal se tornar insosso, com que salgaremos? Ele não servirá para mais nada, senão para ser jogado fora e ser pisado pelos homens.\n\n14Vós sois a luz do mundo. Não pode ficar escondida uma cidade construída sobre um monte. 15Ninguém acende uma lâmpada e a coloca debaixo de uma vasilha, mas sim num candeeiro, onde ela brilha para todos os que estão em casa. 16Assim também brilhe a vossa luz diante dos homens, para que vejam as vossas boas obras e louvem o vosso Pai que está nos céus”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-06-07",
+        "2025-06-10",
+        "2026-06-09"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

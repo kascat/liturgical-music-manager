@@ -1,0 +1,161 @@
+{
+  "slug": "sao-jeronimo-presbitero-e-doutor-da-igreja",
+  "nome": "São Jerônimo, presbítero e doutor da Igreja",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 1, 2-3",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Feliz o homem que medita a lei do Senhor dia e noite sem cessar: dará seu fruto no devido tempo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-30"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Eclo 15, 5; Cf. LH: Sl 91, 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "No meio da Igreja o Senhor abriu os seus lábios, encheu-o com o espírito de sabedoria e inteligência e o revestiu com um manto de glória. Sl. Como é bom agradecermos ao Senhor e cantar salmos de louvor ao Deus Altíssimo.",
+      "textoLatim": "In médio Ecclésiae apéruit os eius: et implévit eum Dóminus spíritu sapiéntiae, et intelléctus: stolam glóriae índuit eum. Ps. Bonum est confitéri Dómino: et psállere nómini tuo, Altíssime. (Sir. 15, 5; Ps. 91)",
+      "melodia": "https://gradualromano.com.br/a/sao-jeronimo-presbitero-e-doutor-da-igreja-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-30"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, que destes ao presbítero São Jerônimo um profundo amor pela Sagrada Escritura, concedei que o vosso povo seja alimentado cada vez mais com a vossa palavra e nela encontre a fonte da vida. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-30"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 91, 13",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "O justo crescerá como a palmeira, florirá igual ao cedro que há no Líbano.",
+      "textoLatim": "Iustus ut palma florébit: sicut cedrus, quae in Líbano est, multiplicábitur. (Ps. 91, 13)",
+      "melodia": "https://gradualromano.com.br/a/sao-jeronimo-presbitero-e-doutor-da-igreja-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-30"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Concedei-nos, Senhor, que a exemplo de São Jerônimo, tendo meditado a vossa palavra, sejamos mais solícitos em vos oferecer a oblação que nos salva. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-30"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Jr 15, 16",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Senhor Deus, quando encontrei tuas palavras, alimentei-me, elas se tornaram para mim uma delícia e a alegria do coração.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-30"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Lc 12, 42",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Eis o servo fiel e prudente, a quem o Senhor confiou a sua família para dar-lhe alimento no tempo oportuno.",
+      "textoLatim": "Fidélis servus et prudens, quem constítuit Dóminus super famíliam suam: ut del illis in témpore trítici mensúram. (Lc. 12, 42; ℣. Ps. 118)",
+      "melodia": "https://gradualromano.com.br/a/sao-jeronimo-presbitero-e-doutor-da-igreja-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-30"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor, os sacramentos que alegres recebemos na festa de São Jerônimo despertem nossos corações para que, voltados aos ensinamentos da Sagrada Escritura, conheçamos o caminho a seguir e, seguindo-o, alcancemos a vida eterna. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-30"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-09-30",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras ferais do dia (Zc 8,20-23 / Sl 86 / Lc 9,51-56) atribuídas à féria tc-s26-ter; São Jerônimo tem apenas antífonas/orações próprias."
+    }
+  ]
+}

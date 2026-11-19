@@ -1,0 +1,285 @@
+{
+  "slug": "nossa-senhora-rainha",
+  "nome": "Nossa Senhora Rainha",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 44, 10",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "A Rainha está à vossa direita com suas vestes de ouro, ornada de esplendor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-22",
+        "2025-08-22",
+        "2024-08-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sedúlio; Cf. LH: Sl 44, 2ab. 11. 12",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Salve, santa Mãe, vós destes à luz o Rei que governa o céu e a terra pelos séculos eternos. Sl. 1. Transborda um poema do meu coração; vou cantar-vos, ó Rei, esta minha canção. 2. Escutai, minha filha, olhai, ouvi isto: Esquecei vosso povo e a casa paterna! 3. Que o Rei se encante com vossa beleza! Prestai-lhe homenagem: é vosso Senhor!",
+      "textoLatim": "Salve sancta Parens, eníxa puérpera Regem, qui caelum terrámque regit in saécula saeculórum. Ps. 1. Eructávit cor meum verbum bonum: dico ego ópera mea regi. 2. Audi, fília, et vide, et inclína aurem tuam, et oblivíscere pópulum tuum et domum patris tui. 3. Et concupíscet rex spéciem tuam, quóniam ipse est dóminus tuus, et adóra eum. (Sedulius; Ps. 44, 2. 11. 12)",
+      "melodia": "https://gradualromano.com.br/a/nossa-senhora-rainha-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-22",
+        "2025-08-22",
+        "2024-08-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 44, 13b. 15b. 16 e 2",
+      "titulo": "Antífona de entrada (Gradual, opção 2)",
+      "refrao": "",
+      "texto": "Os grandes do povo vos pedem favores. As virgens amigas lhe formam cortejo entre cantos de festa e com grande alegria. Sl. Transborda um poema do meu coração; vou cantar-vos, ó Rei, esta minha canção.",
+      "textoLatim": "Vultum tuum deprecabúntur omnes dívites plebis: adducéntur regi vírgines post eam: próximae eius adducéntur tibi in laetítia et exsultatióne. Ps. Eructávit cor meum verbum bonum: dico ego ópera mea regi. (Ps. 44, 13. 15. 16 et 2)",
+      "melodia": "https://gradualromano.com.br/a/nossa-senhora-rainha-entrada-abc-opcional",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-22",
+        "2025-08-22",
+        "2024-08-22"
+      ],
+      "observacao": "Segunda opção do Gradual exibida pela fonte ('Vel:'/'Ou:'). A fonte de 2025 trazia a referência 'Sl 44, 13b. 15b. 16a e 2ab'.",
+      "opcao": 1
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, fizestes a Mãe do vosso Filho nossa Mãe e Rainha; concedei-nos propício que, apoiados por sua intercessão, alcancemos no reino do céu a glória dos vossos filhos e filhas. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-22",
+        "2025-08-22",
+        "2024-08-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Is 9, 1-6",
+      "titulo": "Leitura do Livro do Profeta Isaías",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Isaías\n\n1O povo, que andava na escuridão, viu uma grande luz; para os que habitavam nas sombras da morte, uma luz resplandeceu. 2Fizeste crescer a alegria, e aumentaste a felicidade; todos se regozijam em tua presença como alegres ceifeiros na colheita, ou como exaltados guerreiros ao dividirem os despojos. 3Pois o jugo que oprimia o povo, — a carga sobre os ombros, o orgulho dos fiscais — tu os abateste como na jornada de Madiã.\n\n4Botas de tropa de assalto, trajes manchados de sangue, tudo será queimado e devorado pelas chamas. 5Porque nasceu para nós um menino, foi-nos dado um filho; ele traz aos ombros a marca da realeza; o nome que lhe foi dado é: Conselheiro admirável, Deus forte, Pai dos tempos futuros, Príncipe da Paz.\n\n6Grande será o seu reino e a paz não há de ter fim sobre o trono de Davi e sobre o seu reinado, que ele irá consolidar e confirmar em justiça e santidade, a partir de agora e para todo o sempre. O amor zeloso do Senhor dos exércitos há de realizar estas coisas.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-22",
+        "2025-08-22",
+        "2024-08-22"
+      ],
+      "observacao": "Leitura própria da memória (não ferial); a fonte a repete em todos os anos."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 112(113), 1-2. 3-4. 5-6. 7-8 (R. 2)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Bendito seja o nome do Senhor, agora e por toda a eternidade!",
+      "texto": "Louvai, louvai, ó servos do Senhor, louvai, louvai o nome do Senhor! Bendito seja o nome do Senhor, agora e por toda a eternidade!\nDo nascer do sol até o seu ocaso, louvado seja o nome do Senhor! O Senhor está acima das nações, sua glória vai além dos altos céus.\nQuem pode comparar-se ao nosso Deus, ao Senhor, que no alto céu tem o seu trono e se inclina para olhar o céu e a terra?\nLevanta da poeira o indigente e do lixo ele retira o pobrezinho, para fazê-lo assentar-se com os nobres, assentar-se com os nobres do seu povo.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/-vQFhqyhHRQ?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-22",
+        "2025-08-22",
+        "2024-08-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Lc 1, 28",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Maria, alegra-te, ó cheia de graça, o Senhor é contigo; és bendita entre todas as mulheres da terra!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-22",
+        "2025-08-22",
+        "2024-08-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 1, 26-38",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 26o anjo Gabriel foi enviado por Deus a uma cidade da Galileia, chamada Nazaré, 27a uma virgem, prometida em casamento a um homem chamado José. Ele era descendente de Davi e o nome da Virgem era Maria.\n\n28O anjo entrou onde ela estava e disse: “Alegra-te, cheia de graça, o Senhor está contigo!” 29Maria ficou perturbada com estas palavras e começou a pensar qual seria o significado da saudação.\n\n30O anjo, então, disse-lhe: “Não tenhas medo, Maria, porque encontraste graça diante de Deus. 31Eis que conceberás e darás à luz um filho, a quem porás o nome de Jesus. 32Ele será grande, será chamado Filho do Altíssimo, e o Senhor Deus lhe dará o trono de seu pai Davi. 33Ele reinará para sempre sobre os descendentes de Jacó, e o seu reino não terá fim”.\n\n34Maria perguntou ao anjo: “Como acontecerá isso, se eu não conheço homem algum?” 35O anjo respondeu: “O Espírito virá sobre ti, e o poder do Altíssimo te cobrirá com sua sombra. Por isso, o menino que vai nascer será chamado Santo, Filho de Deus. 36Também Isabel, tua parenta, concebeu um filho na velhice. Este já é o sexto mês daquela que era considerada estéril, 37porque para Deus nada é impossível”. 38Maria, então, disse: “Eis aqui a serva do Senhor; faça-se em mim segundo a tua palavra!” E o anjo retirou-se.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-22",
+        "2025-08-22",
+        "2024-08-22"
+      ],
+      "observacao": "Evangelho próprio da memória (não ferial)."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Jr 18, 20",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Lembra-te de que me apresentava de ti para falar bem em favor deles e afastar deles o teu furor.",
+      "textoLatim": "Recordáre, Virgo Mater, in conspéctu Dei, ut loquáris pro nobis bona, et ut avértat indignatiónem suam a nobis. (Ier. 18, 20)",
+      "melodia": "https://gradualromano.com.br/a/nossa-senhora-rainha-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-22",
+        "2025-08-22",
+        "2024-08-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, celebrando a memória da Santa Virgem Maria, nós vos trazemos estas oferendas; venha em nosso auxílio o vosso Filho feito homem, que a vós se ofereceu na cruz como sacrifício sem mancha. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-22",
+        "2025-08-22",
+        "2024-08-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 1, 45",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Bem-aventurada aquela que acreditou, porque será cumprido, o que o Senhor lhe prometeu.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-22",
+        "2025-08-22",
+        "2024-08-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 44, 3",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Vossos lábios espalham a graça, o encanto, porque Deus, para sempre, vos deu sua bênção.",
+      "textoLatim": "Diffúsa est grátia in lábiis tuis: proptérea benedíxit te Deus in aetérnum. (Ps. 44, 3; ℣. Ps 44, 2ab. 11. 12. 13. 14. 15. 16)",
+      "melodia": "https://gradualromano.com.br/a/nossa-senhora-rainha-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-22",
+        "2025-08-22",
+        "2024-08-22"
+      ],
+      "observacao": "A fonte de 2024/2025 trazia a referência 'Cf. LH: Sl 44, 3bc'."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor, alimentados pelo sacramento celeste, suplicantes vos pedimos que, ao venerarmos a Virgem Maria, na celebração de sua memória, mereçamos participar eternamente do banquete do vosso Reino. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-22",
+        "2025-08-22",
+        "2024-08-22"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-08-22",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "A memória traz liturgia própria (leituras Is 9 / Sl 112 / Lc 1,26-38), assumindo o dia; por isso a féria tc-s20-sab não recebe conteúdo neste ano."
+    },
+    {
+      "data": "2025-08-22",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Em 2025-08-22 a memória caiu numa sexta-feira e trouxe liturgia própria (assumindo o dia); a féria tc-s20-sex não recebe conteúdo neste ano."
+    }
+  ]
+}

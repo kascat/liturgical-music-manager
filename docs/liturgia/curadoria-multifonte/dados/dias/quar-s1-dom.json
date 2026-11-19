@@ -1,0 +1,442 @@
+{
+  "slug": "quar-s1-dom",
+  "nome": "Domingo da 1ª Semana da Quaresma",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 90, 15-16",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Ele me invocará e eu o ouvirei; hei de livrá-lo e glorificá-lo, vou saciá-lo com longos dias.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-02-22",
+        "2024-02-18",
+        "2025-03-09"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 90, 15. 16; Cf. LH: Sl 90, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Ele me invocará e eu o ouvirei; hei de livrá-lo e glorificá-lo, vou saciá-lo com longos dias. Sl. Quem habita ao abrigo do Altíssimo e vive à sombra do Senhor onipotente.",
+      "textoLatim": "Invocabit me, et ego exaudiam eum: eripiam eum, et glorificabo eum: longitudine dierum adimplebo eum. Ps. Qui habitat in adiutorio Altissimi, in protectione Dei caeli commorabitur. (Ps. 90, 15. 16 et 1)",
+      "melodia": "https://gradualromano.com.br/a/1o-domingo-da-quaresma-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-02-22",
+        "2024-02-18",
+        "2025-03-09"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Deus todo-poderoso, através dos exercícios anuais do sacramento da Quaresma, concedei-nos progredir no conhecimento do mistério de Cristo e corresponder-lhe por uma vida santa. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-02-22",
+        "2024-02-18",
+        "2025-03-09"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Gn 2, 7-9; 3, 1-7",
+      "titulo": "Leitura do Livro do Gênesis",
+      "refrao": "",
+      "texto": "Leitura do Livro do Gênesis\n\nO Senhor Deus formou o homem do pó da terra, soprou-lhe nas narinas o sopro da vida e o homem tornou-se um ser vivente. 8Depois, o Senhor Deus plantou um jardim em Éden, ao oriente, e ali pôs o homem que havia formado. 9E o Senhor Deus fez brotar da terra toda sorte de árvores de aspecto atraente e de fruto saboroso ao paladar, a árvore da vida no meio do jardim e a árvore do conhecimento do bem e do mal.\n\n3, 1A serpente era o mais astuto de todos os animais dos campos que o Senhor Deus tinha feito. Ela disse à mulher: “É verdade que Deus vos disse: ‘Não comereis de nenhuma das árvores do jardim?’”\n\n2E a mulher respondeu à serpente: “Do fruto das árvores do jardim nós podemos comer. 3Mas do fruto da árvore que está no meio do jardim, Deus nos disse: ‘Não comais dele, nem sequer o toqueis, do contrário, morrereis’”.\n\n4A serpente disse à mulher: “Não, vós não morrereis. 5Mas Deus sabe que, no dia em que dele comerdes, vossos olhos se abrirão e vós sereis como Deus, conhecendo o bem e o mal”. 6A mulher viu que seria bom comer da árvore, pois era atraente para os olhos e desejável para se alcançar conhecimento. E colheu um fruto, comeu e deu também ao marido, que estava com ela, e ele comeu. 7Então, os olhos dos dois se abriram; e, vendo que estavam nus, teceram tangas para si com folhas de figueira.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-02-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Gn 9, 8-15",
+      "titulo": "Leitura do Livro do Gênesis",
+      "refrao": "",
+      "texto": "Leitura do Livro do Gênesis\n\nDisse Deus a Noé e a seus filhos: 9“Eis que vou estabelecer minha aliança convosco e com vossa descendência, 10com todos os seres vivos que estão convosco: aves, animais domésticos e selvagens, enfim, com todos os animais da terra, que saíram convosco da arca. 11Estabeleço convosco a minha aliança: nunca mais nenhuma criatura será exterminada pelas águas do dilúvio, e não haverá mais dilúvio para devastar a terra”.\n\n12E Deus disse: “Este é o sinal da aliança que coloco entre mim e vós, e todos os seres vivos que estão convosco, por todas as gerações futuras: 13ponho meu arco nas nuvens como sinal de aliança entre mim e a terra. 14Quando eu reunir as nuvens sobre a terra, aparecerá meu arco nas nuvens. 15Então eu me lembrarei de minha aliança convosco e com todas as espécies de seres vivos. E não tornará mais a haver dilúvio que faça perecer nas suas águas toda criatura”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-02-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Dt 26, 4-10",
+      "titulo": "Leitura do Livro do Deuteronômio",
+      "refrao": "",
+      "texto": "Leitura do Livro do Deuteronômio\n\nAssim Moisés falou ao povo: 4“O sacerdote receberá de tuas mãos a cesta e a colocará diante do altar do Senhor teu Deus. 5Dirás, então, na presença do Senhor teu Deus: ‘Meu pai era um arameu errante, que desceu ao Egito com um punhado de gente e ali viveu como estrangeiro. Ali se tornou um povo grande, forte e numeroso. 6Os egípcios nos maltrataram e oprimiram, impondo-nos uma dura escravidão.\n\n7Clamamos, então, ao Senhor, o Deus de nossos pais, e o Senhor ouviu a nossa voz e viu a nossa opressão, a nossa miséria e a nossa angústia. 8E o Senhor nos tirou do Egito com mão poderosa e braço estendido, no meio de grande pavor, com sinais e prodígios. 9E conduziu-nos a este lugar e nos deu esta terra, onde corre leite e mel.10Por isso, agora trago os primeiros frutos da terra que tu me deste, Senhor’. Depois de colocados os frutos diante do Senhor teu Deus, tu te inclinarás em adoração diante dele”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-09"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Sl 50(51), 3-4. 5-6a. 12-13. 14. 17 (R. cf. 3a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Piedade, ó Senhor, tende piedade, pois pecamos contra vós.",
+      "texto": "Tende piedade, ó meu Deus, misericórdia! Na imensidão de vosso amor, purificai-me! Lavai-me todo inteiro do pecado, e apagai completamente a minha culpa!\nEu reconheço toda a minha iniquidade, o meu pecado está sempre à minha frente. Foi contra vós, só contra vós que eu pequei, e pratiquei o que é mau aos vossos olhos!\nCriai em mim um coração que seja puro, dai-me de novo um espírito decidido. Ó Senhor, não me afasteis de vossa face, nem retireis de mim o vosso Santo Espírito!\nDai-me de novo a alegria de ser salvo e confirmai-me com espírito generoso! Abri meus lábios, ó Senhor, para cantar, e minha boca anunciará vosso louvor!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/_PBWNSs5muw?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-02-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Sl 24",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Verdade e amor, são os caminhos do Senhor.",
+      "texto": "Mostrai-me, ó Senhor, vossos caminhos, e fazei-me conhecer a vossa estrada! Vossa verdade me oriente e me conduza, porque sois o Deus da minha salvação.\nRecordai, Senhor meu Deus, vossa ternura e a vossa compaixão que são eternas! De mim lembrai-vos, porque sois misericórdia e sois bondade sem limites, ó Senhor!\nO Senhor é piedade e retidão, e reconduz ao bom caminho os pecadores. Ele dirige os humildes na justiça, e aos pobres ele ensina o seu caminho.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/mY43CLBul48?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-02-18"
+      ],
+      "observacao": "Referência da fonte: apenas “Sl 24” (sem versículos)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Sl 90(91), 1-2. 10-11. 12-13. 14-15 (R. cf. 15b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Em minhas dores, ó Senhor, permanecei junto de mim!",
+      "texto": "Quem habita ao abrigo do Altíssimo e vive à sombra do Senhor onipotente, diz ao Senhor: “Sois meu refúgio e proteção, sois o meu Deus, no qual confio inteiramente”.\nNenhum mal há de chegar perto de ti, nem a desgraça baterá à tua porta; pois o Senhor deu uma ordem a seus anjos para em todos os caminhos te guardarem.\nHaverão de te levar em suas mãos, para o teu pé não se ferir nalguma pedra. Passarás por sobre cobras e serpentes, pisarás sobre leões e outras feras.\n“Porque a mim se confiou, hei de livrá-lo e protegê-lo, pois meu nome ele conhece. Ao invocar-me hei de ouvi-lo e atendê-lo, e a seu lado eu estarei em suas dores”.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/8q-ctpOJ4qY?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-09"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Rm 5, 12-19 ou mais breve 5, 12. 17-19",
+      "titulo": "Leitura da Carta de São Paulo aos Romanos",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Romanos\n\nIrmãos: 12Consideremos o seguinte: O pecado entrou no mundo por um só homem. Através do pecado, entrou a morte. E a morte passou para todos os homens, porque todos pecaram.\n\n[13Na realidade, antes de ser dada a Lei, já havia pecado no mundo. Mas o pecado não pode ser imputado, quando não há lei. 14No entanto, a morte reinou, desde Adão até Moisés, mesmo sobre os que não pecaram como Adão, – o qual era a figura provisória daquele que devia vir –. 15Mas isso não quer dizer que o dom da graça de Deus seja comparável à falta de Adão! A transgressão de um só levou a multidão humana à morte, mas foi de modo bem superior que a graça de Deus, ou seja, o dom gratuito concedido através de um só homem, Jesus Cristo, se derramou em abundância sobres todos. 16Também, o dom é muito mais eficaz do que o pecado de um só. Pois a partir de um só pecado o julgamento resultou em condenação, mas o dom da graça frutifica em justificação, a partir de inúmeras faltas.]\n\n17Por um só homem, pela falta de um só homem, a morte começou a reinar. Muito mais reinarão na vida, pela mediação de um só, Jesus Cristo, os que recebem o dom gratuito e superabundante da justiça. 18Como a falta de um só acarretou condenação para todos os homens, assim o ato de justiça de um só trouxe, para todos os homens, a justificação que dá a vida.\n\n19Com efeito, como pela desobediência de um só homem a humanidade toda foi estabelecida numa situação de pecado, assim também, pela obediência de um só, toda a humanidade passará para uma situação de justiça.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-02-22"
+      ],
+      "observacao": "Forma longa; os colchetes delimitam o trecho suprimido na forma breve (5, 12. 17-19), conforme a fonte."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "1Pd 3, 18-22",
+      "titulo": "Leitura da Primeira Carta de São Pedro",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Pedro\n\nCaríssimos: 18Cristo morreu, uma vez por todas, por causa dos pecados, o justo pelos injustos, a fim de nos conduzir a Deus. Sofreu a morte, na sua existência humana, mas recebeu nova vida pelo Espírito.\n\n19No Espírito, ele foi também pregar aos espíritos na prisão, 20a saber, aos que foram desobedientes antigamente, quando Deus usava de longanimidade, nos dias em que Noé construía a arca. Nesta arca, umas poucas pessoas — oito — foram salvas por meio da água.\n\n21À arca corresponde o batismo, que hoje é a vossa salvação. Pois o batismo não serve para limpar o corpo da imundície, mas é um pedido a Deus para obter uma boa consciência, em virtude da ressurreição de Jesus Cristo.\n\n22Ele subiu ao céu e está à direita de Deus, submetendo-se a ele anjos, dominações e potestades.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-02-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Rm 10, 8-13",
+      "titulo": "Leitura da Carta de São Paulo aos Romanos",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Romanos\n\nIrmãos: 8O que diz a Escritura? “A palavra está perto de ti, em tua boca e em teu coração”. Essa palavra é a palavra da fé, que nós pregamos.\n\n9Se, pois, com tua boca confessares Jesus como Senhor e, no teu coração, creres que Deus o ressuscitou dos mortos, serás salvo. 10É crendo no coração que se alcança a justiça e é confessando a fé com a boca que se consegue a salvação. 11Pois a Escritura diz: “Todo aquele que nele crer não ficará confundido”.\n\n12Portanto, não importa a diferença entre judeu e grego; todos têm o mesmo Senhor, que é generoso para com todos os que o invocam. 13De fato, todo aquele que invocar o Nome do Senhor será salvo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-09"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 4, 4b",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Louvor e glória a ti, Senhor, Cristo, Palavra de Deus.",
+      "texto": "O homem não vive somente de pão, mas de toda a palavra da boca de Deus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-02-22",
+        "2024-02-18",
+        "2025-03-09"
+      ],
+      "observacao": "Refrão e versículo iguais nos três ciclos (verificado em 2024 B, 2025 C e 2026 A); gravado como comum (ciclo *)."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Mt 4, 1-11",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 1o Espírito conduziu Jesus ao deserto, para ser tentado pelo diabo. 2Jesus jejuou durante quarenta dias e quarenta noites, e, depois disso, teve fome. 3Então, o tentador aproximou-se e disse a Jesus: “Se és Filho de Deus, manda que estas pedras se transformem em pães!” 4Mas Jesus respondeu: “Está escrito: ‘Não só de pão vive o homem, mas de toda palavra que sai da boca de Deus’”.\n\n5Então o diabo levou Jesus à Cidade Santa, colocou-o sobre a parte mais alta do Templo, 6e lhe disse: “Se és Filho de Deus, lança-te daqui abaixo! Porque está escrito: ‘Deus dará ordens aos seus anjos a teu respeito, e eles te levarão nas mãos, para que não tropeces em alguma pedra’”. 7Jesus lhe respondeu: “Também está escrito: ‘Não tentarás o Senhor teu Deus!’”\n\n8Novamente, o diabo levou Jesus para um monte muito alto. Mostrou-lhe todos os reinos do mundo e sua glória, 9e lhe disse: “Eu te darei tudo isso, se te ajoelhares diante de mim, para me adorar”. 10Jesus lhe disse: “Vai-te embora, Satanás, porque está escrito: ‘Adorarás ao Senhor, teu Deus, e somente a ele prestarás culto’”.\n\n11Então o diabo o deixou. E os anjos se aproximaram e serviram a Jesus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-02-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Mc 1, 12-15",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 12o Espírito levou Jesus para o deserto. 13E ele ficou no deserto durante quarenta dias, e aí foi tentado por Satanás. Vivia entre os animais selvagens, e os anjos o serviam.\n\n14Depois que João Batista foi preso, Jesus foi para a Galileia, pregando o Evangelho de Deus e dizendo: 15“O tempo já se completou e o Reino de Deus está próximo. Convertei-vos e crede no Evangelho!”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-02-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Lc 4, 1-13",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 1Jesus, cheio do Espírito Santo, voltou do Jordão, e, no deserto, ele era guiado pelo Espírito. 2Ali foi tentado pelo diabo durante quarenta dias. Não comeu nada naqueles dias e, depois disso, sentiu fome. 3O diabo disse, então, a Jesus: “Se és Filho de Deus, manda que esta pedra se mude em pão”. 4Jesus respondeu: “A Escritura diz: ‘Não só de pão vive o homem’”.\n\n5O diabo levou Jesus para o alto, mostrou-lhe por um instante todos os reinos do mundo 6e lhe disse: “Eu te darei todo este poder e toda a sua glória, porque tudo isso foi entregue a mim e posso dá-lo a quem eu quiser. 7Portanto, se te prostrares diante de mim em adoração, tudo isso será teu”.\n\n8Jesus respondeu: “A Escritura diz: ‘Adorarás o Senhor teu Deus, e só a ele servirás’”.\n\n9Depois o diabo levou Jesus a Jerusalém, colocou-o sobre a parte mais alta do Templo, e lhe disse: “Se és Filho de Deus, atira-te daqui abaixo! 10Porque a Escritura diz: ‘Deus ordenará aos seus anjos a teu respeito, que te guardem com cuidado!’ 11E mais ainda: ‘Eles te levarão nas mãos, para que não tropeces em alguma pedra’”.\n\n12Jesus, porém, respondeu: “A Escritura diz: ‘Não tentarás o Senhor teu Deus’”. 13Terminada toda a tentação, o diabo afastou-se de Jesus, para retornar no tempo oportuno.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-09"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 90, 4-5",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Com suas asas haverá de proteger-te, com seu escudo e suas armas, defender-te. Não temerás terror algum durante a noite, nem a flecha disparada em pleno dia.",
+      "textoLatim": "Scápulis suis obumbrábit tibi Dóminus, et sub pennis eius sperábis: scuto circumdábit te véritas eius. (Ps. 90, 4-5)",
+      "melodia": "https://gradualromano.com.br/a/1o-domingo-da-quaresma-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-02-22",
+        "2024-02-18",
+        "2025-03-09"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Nós vos pedimos, Senhor, fazei que o nosso coração corresponda a estas oferendas com as quais iniciamos nossa caminhada para a Páscoa. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-02-22",
+        "2024-02-18",
+        "2025-03-09"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 4, 4",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Não só de pão vive o homem, mas de toda palavra que sai da boca de Deus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-02-22",
+        "2024-02-18",
+        "2025-03-09"
+      ],
+      "observacao": "Missal, opção 1."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 90, 4",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "O Senhor te cobrirá com sua sombra, sob suas asas encontrarás abrigo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-02-22",
+        "2024-02-18",
+        "2025-03-09"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 90, 4-5",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Com suas asas haverá de proteger-te, com seu escudo e suas armas, defender-te. Não temerás terror algum durante a noite, nem a flecha disparada em pleno dia.",
+      "textoLatim": "Scápulis suis obumbrábit tibi, et sub pennis eius sperábis: scuto circúmdabit te véritas eius. (Ps. 90, 4-5; ℣. Ps. 90, 1. 2. 3. 11. 12. 13. 14. 15. 16)",
+      "melodia": "https://gradualromano.com.br/a/1o-domingo-da-quaresma-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-02-22",
+        "2024-02-18",
+        "2025-03-09"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Ó Deus, que nos alimentastes com este pão que nutre a fé, incentiva a esperança e fortalece a caridade, dai-nos desejar Cristo, pão vivo e verdadeiro, e viver de toda palavra que sai de vossa boca. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-02-22",
+        "2024-02-18",
+        "2025-03-09"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-02-22",
+      "slot": "evangelho",
+      "descricao": "O PT traz o Creio logo após o Evangelho; desmembrado (não incluído no texto do Evangelho)."
+    },
+    {
+      "data": "2026-02-22",
+      "slot": "",
+      "descricao": "Cátedra de São Pedro (festa) coincide com o 1º Domingo da Quaresma; o domingo prevalece e o PT traz apenas a liturgia dominical."
+    }
+  ]
+}

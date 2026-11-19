@@ -1,0 +1,266 @@
+{
+  "slug": "tc-s13-qui",
+  "nome": "Quinta-feira da 13ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-09",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 46, 2",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Povos todos do universo, batei palmas, gritai a Deus aclamações de alegria.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-02"
+      ],
+      "observacao": "Extensão do 13º Domingo do TC (féria)."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 46, 2; Cf. LH: Sl 46, 3",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Povos todos do universo, batei palmas, gritai a Deus aclamações de alegria. Sl. Porque sublime é o Senhor, o Deus Altíssimo, o soberano que domina toda a terra.",
+      "textoLatim": "Omnes gentes pláudite mánibus: iubiláte Deo in voce exsultatiónis. Ps. Quóniam Dóminus excélsus, terríbilis: Rex magnus super omnem terram. (Ps. 46, 2. 3)",
+      "melodia": "https://gradualromano.com.br/a/13o-domingo-do-tempo-comum-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, pela graça da adoção nos tornastes filhos da luz; concedei que não sejamos envolvidos pelas trevas do erro, mas permaneçamos sempre no esplendor da verdade. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Am 7, 10-17",
+      "titulo": "Leitura da Profecia de Amós",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Amós\n\nNaqueles dias, 10Amasias, sacerdote de Betel, mandou dizer a Jeroboão, rei de Israel: “Amós conspira contra ti, dentro da própria casa de Israel; o país não consegue evitar que se espalhem todas as suas palavras. 11Ele anda dizendo: ‘Jeroboão morrerá pela espada, e Israel será deportado de sua pátria, como escravo’”.\n\n12Disse depois Amasias a Amós: “Vidente, sai e procura refúgio em Judá, onde possas ganhar teu pão e exercer a profecia; 13mas em Betel não deverás insistir em profetizar, porque aí fica o santuário do rei e a corte do reino”.\n\n14Respondeu Amós a Amasias, dizendo: “Não sou profeta nem sou filho de profeta; sou pastor de gado e cultivo sicômoros. 15O Senhor chamou-me, quando eu tangia o rebanho, e o Senhor me disse: ‘Vai profetizar para Israel, meu povo’”.\n\n16E agora ouve a palavra do Senhor. “Tu dizes: ‘Não profetizes contra Israel e não insinues palavras contra a casa de Isaac’. 17Pois bem, isto diz o Senhor: ‘Tua mulher se prostituirá na cidade, teus filhos e filhas morrerão pela espada, tuas terras serão tomadas e loteadas; tu mesmo morrerás em terra poluída, e Israel será levado em cativeiro para longe de seu país’”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-02"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 18(19), 8. 9. 10. 11 (R. 10b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Os julgamentos do Senhor são corretos e justos igualmente.",
+      "texto": "A lei do Senhor Deus é perfeita, conforto para a alma! O testemunho do Senhor é fiel, sabedoria dos humildes.\nOs preceitos do Senhor são precisos, alegria ao coração. O mandamento do Senhor é brilhante, para os olhos é uma luz.\nÉ puro o temor do Senhor, imutável para sempre. Os julgamentos do Senhor são corretos e justos igualmente.\nMais desejáveis do que o ouro são eles, do que o ouro refinado. Suas palavras são mais doces que o mel, que o mel que sai dos favos.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/NR6H6y_slFk?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-02"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Gn 22, 1-19",
+      "titulo": "Leitura do Livro do Gênesis",
+      "refrao": "",
+      "texto": "Leitura do Livro do Gênesis\n\nNaqueles dias, 1Deus pôs Abraão à prova. Chamando-o, disse: “Abraão!” E ele respondeu: “Aqui estou”. 2E Deus disse: “Toma teu filho único, Isaac, a quem tanto amas, dirige-te à terra de Moriá, e oferece-o ali em holocausto sobre um monte que eu te indicar”.\n\n3Abraão levantou-se bem cedo, selou o jumento, tomou consigo dois dos seus servos e seu filho Isaac. Depois de ter rachado lenha para o holocausto, pôs-se a caminho, para o lugar que Deus lhe havia ordenado. 4No terceiro dia, Abraão, levantando os olhos, viu de longe o lugar. 5Disse, então, aos seus servos: “Esperai aqui com o jumento, enquanto eu e o menino vamos até lá. Depois de adorarmos a Deus, voltaremos a vós”.\n\n6Abraão tomou a lenha para o holocausto e a pôs às costas do seu filho Isaac, enquanto ele levava o fogo e a faca. E os dois continuaram caminhando juntos. 7Isaac disse a Abraão: “Meu pai”. “Que queres, meu filho?”, respondeu ele. E o menino disse: “Temos o fogo e a lenha, mas onde está a vítima para o holocausto?” 8Abraão respondeu: “Deus providenciará a vítima para o holocausto, meu filho”. E os dois continuaram caminhando juntos.\n\n9Chegados ao lugar indicado por Deus, Abraão ergueu um altar, colocou a lenha em cima, amarrou o filho e o pôs sobre a lenha em cima do altar. 10Depois, estendeu a mão, empunhando a faca para sacrificar o filho. 11E eis que o anjo do Senhor gritou do céu, dizendo: “Abraão! Abraão!” Ele respondeu: “Aqui estou!” 12E o anjo lhe disse: “Não estendas a mão contra teu filho e não lhe faças nenhum mal! Agora sei que temes a Deus, pois não me recusaste teu filho único”. 13Abraão, erguendo os olhos, viu um carneiro preso num espinheiro pelos chifres; foi buscá-lo e ofereceu-o em holocausto no lugar do seu filho. 14Abraão passou a chamar aquele lugar: “O Senhor providenciará”. Donde até hoje se diz: “O monte onde o Senhor providenciará”.\n\n15O anjo do Senhor chamou Abraão, pela segunda vez, do céu, 16e lhe disse: “Juro por mim mesmo — oráculo do Senhor —, uma vez que agiste deste modo e não me recusaste teu filho único, 17eu te abençoarei e tornarei tão numerosa tua descendência como as estrelas do céu e como as areias da praia do mar. Teus descendentes conquistarão as cidades dos inimigos. 18Por tua descendência serão abençoadas todas as nações da terra, porque me obedeceste”. 19Abraão tornou para junto dos seus servos, e, juntos, puseram-se a caminho de Bersabeia, onde Abraão passou a morar.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-07-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 114(116), 1-2. 3-4. 5-6. 8-9 (R. 9)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Andarei na presença de Deus, junto a ele, na terra dos vivos.",
+      "texto": "Eu amo o Senhor, porque ouve o grito da minha oração. Inclinou para mim seu ouvido, no dia em que eu o invoquei.\nPrendiam-me as cordas da morte, apertavam-me os laços do abismo; invadiam-me angústia e tristeza: eu então invoquei o Senhor “Salvai, ó Senhor, minha vida!”\nO Senhor é justiça e bondade, nosso Deus é amor-compaixão. É o Senhor quem defende os humildes: eu estava oprimido, e salvou-me.\nLibertou minha vida da morte, enxugou de meus olhos o pranto e livrou os meus pés do tropeço. Andarei na presença de Deus, junto a ele na terra dos vivos.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/74WG0rln8uU?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-07-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "2Cor 5, 19",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Em Cristo, Deus reconciliou consigo mesmo a humanidade; e a nós ele entregou esta reconciliação.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 9, 1-8",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 1entrando em um barco, Jesus atravessou para a outra margem do lago e foi para a sua cidade. 2Apresentaram-lhe, então, um paralítico deitado numa cama. Vendo a fé que eles tinham, Jesus disse ao paralítico: “Coragem, filho, os teus pecados estão perdoados!”\n\n3Então alguns mestres da Lei pensaram: “Esse homem está blasfemando!” 4Mas Jesus, conhecendo os pensamentos deles, disse: “Por que tendes esses maus pensamentos em vossos corações? 5O que é mais fácil, dizer: ‘Os teus pecados estão perdoados’, ou dizer: ‘Levanta-te e anda?’ 6Pois bem, para que saibais que o Filho do Homem tem na terra poder para perdoar pecados, — disse, então, ao paralítico — “Levanta-te, pega a tua cama e vai para a tua casa”. 7O paralítico então se levantou e foi para a sua casa. 8Vendo isso, a multidão ficou com medo e glorificou a Deus, por ter dado tal poder aos homens.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Dn 3, 40",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Como em holocausto de carneiros e de touros, como milhares de gordos cordeiros. Seja este o sacrifício na tua presença, hoje, e leva à perfeição os que te seguem, pois para os que confiam em ti não há desilusão.",
+      "textoLatim": "Sicut in holocáusto aríetum et taurórum, et sicut in míllibus agnórum pínguium: sic fiat sacrifícium nostrum in conspéctu tuo hódie, ut pláceat tibi: quia non est confúsio confidéntibus in te Dómine. (Dan. 3, 40)",
+      "melodia": "https://gradualromano.com.br/a/13o-domingo-do-tempo-comum-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Ó Deus, que nos assegurais os frutos dos vossos mistérios, fazei que nosso serviço corresponda à santidade dos vossos dons. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 102, 1",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Bendize, ó minha alma, ao Senhor, não te esqueças de nenhum de seus favores!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Jo 17, 20-21",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Pai, rogo por eles, para que sejam um em nós, a fim de que o mundo creia que tu me enviaste, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-02"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Rm 6, 9",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Sabemos que Cristo, ressuscitado dos mortos, não morre mais. A morte não tem mais poder sobre ele.",
+      "textoLatim": "Christus resúrgens ex mórtuis, iam non móritur, allelúia: mors illi ultra non dominábitur, allelúia, allelúia. (Rom. 6, 9; ℣. Ps. 95, 1. 2. 3. 4. 7-8a. 8b-9a)",
+      "melodia": "https://gradualromano.com.br/a/13o-domingo-do-tempo-comum-comunhao-a-2",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-02"
+      ],
+      "observacao": "Gradual do 13º Domingo do TC (extensão da féria); sem variante própria da féria."
+    }
+  ],
+  "divergencias": []
+}

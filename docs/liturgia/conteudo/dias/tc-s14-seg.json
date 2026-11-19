@@ -1,0 +1,126 @@
+{
+  "slug": "tc-s14-seg",
+  "nome": "Segunda-feira da 14ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Os 2, 16. 17b-18. 21-22",
+      "titulo": "Leitura da Profecia de Oseias",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Oseias\n\nAssim fala o Senhor: 16“Eis que eu a vou seduzir, levando-a à solidão, onde lhe falarei ao coração; 17be ela aí responderá ao compromisso, como nos dias de sua juventude, nos dias da sua vinda da terra do Egito.\n\n18Acontecerá nesse dia, diz o Senhor, que ela me chamará ‘Meu marido’, e não mais chamará ‘Meu Baal’. 21Eu te desposarei para sempre; eu te desposarei conforme as sanções da justiça e conforme as práticas da misericórdia. 22Eu te desposarei para manter fidelidade e tu conhecerás o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-06"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Gn 28, 10-22a",
+      "titulo": "Leitura do Livro do Gênesis",
+      "refrao": "",
+      "texto": "Leitura do Livro do Gênesis\n\nNaqueles dias, 10Jacó saiu de Bersabeia e dirigiu-se a Harã. 11Chegando a certo lugar, quis passar ali a noite, pois o sol já se havia posto. Tomou uma das pedras do lugar, fez dela travesseiro e ali mesmo adormeceu. 12E viu em sonho uma escada apoiada no chão, com a outra ponta tocando o céu e os anjos de Deus subindo e descendo por ela.\n\n13No alto da escada estava o Senhor que lhe dizia: “Eu sou o Senhor, Deus de Abraão, teu pai, e Deus de Isaac; darei a ti e à tua descendência a terra em que dormes. 14A tua descendência será como o pó da terra, e te expandirás para o ocidente e o oriente, para o norte e para o sul. Em ti e em tua descendência serão abençoadas todas as nações da terra. 15Estou contigo e te guardarei onde quer que vás, e te reconduzirei a esta terra. Nunca te abandonarei até cumprir o que te prometi”.\n\n16Ao despertar, Jacó disse: “Sem dúvida, o Senhor está neste lugar e eu não sabia”. 17Cheio de pavor, disse: “Como é terrível este lugar! Isto aqui só pode ser a casa de Deus e a porta do céu”.\n\n18Jacó levantou-se bem cedo, tomou a pedra de que tinha feito travesseiro e colocou-a de pé para servir de coluna sagrada, derramando óleo sobre ela. 19E deu ao lugar o nome de “Betel”. Antes, porém, a cidade chamava-se Luza. 20Jacó fez um voto, dizendo: “Se Deus estiver comigo e me proteger nesta viagem, dando-me pão para comer e roupa para vestir, 21e se eu voltar são e salvo para a casa de meu pai, então o Senhor será o meu Deus. 22aE esta pedra que ergui como coluna sagrada, será uma ‘morada de Deus’”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-07"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 144(145), 2-3. 4-5. 6-7. 8-9 (R. 8a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Misericórdia e piedade é o Senhor.",
+      "texto": "Todos os dias haverei de bendizer-vos, hei de louvar o vosso nome para sempre. Grande é o Senhor e muito digno de louvores, e ninguém pode medir sua grandeza.\nUma idade conta à outra vossas obras e publica os vossos feitos poderosos; proclamam todos o esplendor de vossa glória e divulgam vossas obras portentosas!\nNarram todos vossas obras poderosas, e de vossa imensidade todos falam. Eles recordam vosso amor tão grandioso e exaltam, ó Senhor, vossa justiça.\nMisericórdia e piedade é o Senhor, ele é amor, é paciência, é compaixão. O Senhor é muito bom para com todos, sua ternura abraça toda criatura.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-06"
+      ],
+      "observacao": "Ferial II. Variante I pendente.",
+      "video": "https://www.youtube.com/embed/VaEk5beUi1o?rel=0"
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 90(91), 1-2. 3-4. 14-15ab (R. cf. 2b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Vós sois meu Deus, no qual confio inteiramente.",
+      "texto": "Quem habita ao abrigo do Altíssimo e vive à sombra do Senhor onipotente, diz ao Senhor: “Sois meu refúgio e proteção, sois o meu Deus, no qual confio inteiramente”.\nDo caçador e do seu laço ele te livra. Ele te salva da palavra que destrói. Com suas asas haverá de proteger-te, com seu escudo e suas armas, defender-te.\n“Porque a mim se confiou, hei de livrá-lo e protegê-lo, pois meu nome ele conhece. Ao invocar-me hei de ouvi-lo e atendê-lo, e a seu lado eu estarei em suas dores”.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/91xCg20jPSo?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-07"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. 2Tm 1, 10",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Jesus Cristo Salvador destruiu o mal e a morte; fez brilhar, pelo Evangelho, a luz e a vida imperecíveis.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-06",
+        "2025-07-07"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 9, 18-26",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\n18Enquanto Jesus estava falando, um chefe aproximou-se, inclinou-se profundamente diante dele, e disse: “Minha filha acaba de morrer. Mas vem, impõe tua mão sobre ela e ela viverá”.\n\n19Jesus levantou-se e o seguiu, junto com os seus discípulos. 20Nisto, uma mulher que sofria de hemorragia, há doze anos, veio por trás dele e tocou a barra do seu manto. 21Ela pensava consigo: “Se eu conseguir ao menos tocar no manto dele, ficarei curada”. 22Jesus voltou-se e, ao vê-la, disse: “Coragem, filha! A tua fé te salvou”. E a mulher ficou curada a partir daquele instante. 23Chegando à casa do chefe, Jesus viu os tocadores de flauta e a multidão alvoroçada, 24e disse: “Retirai-vos, porque a menina não morreu, mas está dormindo”. E começaram a caçoar dele.25Quando a multidão foi afastada, Jesus entrou, tomou a menina pela mão, e ela se levantou. 26Essa notícia espalhou-se por toda aquela região.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-06",
+        "2025-07-07"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-07-06",
+      "slot": "—",
+      "descricao": "Memória facultativa de Santa Maria Goretti apenas mencionada pela fonte, sem textos próprios; prevalece a liturgia ferial."
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "slug": "tc-s21-seg",
+  "nome": "Segunda-feira da 21ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "1Ts 1, 1-5. 8b-10",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Tessalonicenses",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Tessalonicenses\n\n1Paulo, Silvano e Timóteo, à Igreja dos tessalonicenses reunida em Deus Pai e no Senhor Jesus Cristo: a vós, graça e paz! 2Damos graças a Deus por todos vós, lembrando-vos sempre em nossas orações. 3Diante de Deus, nosso Pai, recordamos sem cessar a atuação da vossa fé, o esforço da vossa caridade e a firmeza da vossa esperança em nosso Senhor Jesus Cristo. 4Sabemos, irmãos amados por Deus, que sois do número dos escolhidos. 5Porque o nosso evangelho não chegou até vós somente por meio de palavras, mas também mediante a força que é o Espírito Santo; e isso, com toda a abundância.\n\nSabeis de que maneira procedemos entre vós, para o vosso bem. 8bA vossa fé em Deus propagou-se por toda parte. Assim, nós já nem precisamos falar, 9pois as pessoas mesmas contam como vós nos acolhestes e como vos convertestes, abandonando os falsos deuses, para servir ao Deus vivo e verdadeiro, 10esperando dos céus o seu Filho, a quem ele ressuscitou dentre os mortos: Jesus, que nos livra do castigo que está por vir.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-25"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 149, 1-2. 3-4. 5-6a e 9b (R. 4a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor ama seu povo de verdade.",
+      "texto": "Cantai ao Senhor Deus um canto novo, e o seu louvor na assembleia dos fiéis! Alegre-se Israel em Quem o fez, e Sião se rejubile no seu Rei!\nCom danças glorifiquem o seu nome, toquem harpa e tambor em sua honra! Porque, de fato, o Senhor ama seu povo e coroa com vitória os seus humildes.\nExultem os fiéis por sua glória, e cantando se levantem de seus leitos, com louvores do Senhor em sua boca. Eis a glória para todos os seus santos.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/t8hL3vomTrY?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-25"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "2Ts 1, 1-5. 11b-12",
+      "titulo": "Início da Segunda Carta de São Paulo aos Tessalonicenses",
+      "refrao": "",
+      "texto": "Início da Segunda Carta de São Paulo aos Tessalonicenses\n\n1Paulo, Silvano e Timóteo, à Igreja dos tessalonicenses reunida em Deus nosso Pai e no Senhor Jesus Cristo: 2a vós, graça e paz da parte de Deus Pai e do Senhor Jesus Cristo. 3Devemos agradecer sempre por vós, irmãos, com toda justiça, porque progredis sempre mais na fé e porque aumenta a caridade que tendes uns para com os outros. 4Assim, nos gloriamos nas igrejas de Deus por causa da vossa perseverança e da vossa fé em todas as perseguições e sofrimentos que suportais. 5Estes constituem um sinal do justo juízo de Deus, pois servem para serdes julgados dignos do reino de Deus, pelo qual também estais sofrendo. 11bQue o nosso Deus vos faça dignos da sua vocação. Que ele, por seu poder, realize todo o bem que desejais e torne ativa a vossa fé. 12bAssim o nome de nosso Senhor Jesus Cristo será glorificado em vós, e vós nele, em virtude da graça do nosso Deus e do Senhor Jesus Cristo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-08-26"
+      ],
+      "observacao": "Ferial II. O HTML da fonte (2024-08-26) não separa algumas palavras (layout poético); espaços restaurados."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 95",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Anunciai as maravilhas do Senhor entre todas as nações!",
+      "texto": "Cantai ao Senhor Deus um canto novo, cantai ao Senhor Deus, ó terra inteira! Cantai e bendizei seu santo nome!\nDia após dia anunciai sua salvação, manifestai a sua glória entre as nações, e entre os povos do universo seus prodígios!\nPois Deus é grande e muito digno de louvor, é mais terrível e maior que os outros deuses, porque um nada são os deuses dos pagãos. Foi o Senhor e nosso Deus quem fez os céus.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/0S3cGm_7jYk?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-08-26"
+      ],
+      "observacao": "Ferial II. O HTML da fonte (2024-08-26) não separa algumas palavras (layout poético); espaços restaurados."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 10, 27",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Minhas ovelhas escutam minha voz, eu as conheço e elas me seguem.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 23, 13-22",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, disse Jesus: 13“Ai de vós, mestres da Lei e fariseus hipócritas! Vós fechais o Reino dos Céus aos homens. Vós porém não entrais, 14nem deixais entrar aqueles que o desejam. 15Ai de vós, mestres da Lei e fariseus hipócritas! Vós percorreis o mar e a terra para converter alguém, e quando o conseguis, o tornais merecedor do inferno, duas vezes pior do que vós.\n\n16Ai de vós, guias cegos! Vós dizeis: ‘Se alguém jura pelo Templo, não vale; mas, se alguém jura pelo ouro do Templo, então vale!’ 17Insensatos e cegos! O que vale mais: o ouro ou o Templo que santifica o ouro? 18Vós dizeis também: ‘Se alguém jura pelo altar, não vale; mas, se alguém jura pela oferta que está sobre o altar, então vale!’\n\n19Cegos! O que vale mais: a oferta, ou o altar que santifica a oferta? 20Com efeito, quem jura pelo altar, jura por ele e por tudo o que está sobre ele. 21E quem jura pelo Templo, jura por ele e por Deus que habita no Templo. 22E quem jura pelo céu, jura pelo trono de Deus e por aquele que nele está sentado”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-25"
+      ],
+      "observacao": "Férial; memória facultativa (São Luís de França ou São José de Calasanz) sem texto próprio no PT."
+    }
+  ],
+  "divergencias": []
+}

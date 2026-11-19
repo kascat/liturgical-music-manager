@@ -1,0 +1,157 @@
+{
+  "slug": "tc-s23-ter",
+  "nome": "Terça-feira da 23ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, olhai com bondade os que redimistes e adotastes como filhos e filhas, e concedei aos que creem em Cristo a verdadeira liberdade e a herança eterna. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-09"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Cl 2, 6-15",
+      "titulo": "Leitura da Carta de São Paulo aos Colossenses",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Colossenses\n\nIrmãos, 6assim como aceitastes a Cristo Jesus como Senhor, assim continuai a guiar-vos por ele: 7enraizados nele e edificados sobre ele, apoiados na fé que vos foi ensinada, dando-lhe muitas ações de graças. 8Estai alerta, para que ninguém vos enrede com sua filosofia e com doutrina falsa, baseando-se em tradição humana e remontando às forças elementares do mundo, sem se fundamentar em Cristo. 9Pois nele habita corporalmente toda a plenitude da divindade. 10Dele também vós estais repletos, pois ele é a Cabeça de todas as forças e de todos os poderes. 11Nele, vós também recebestes uma circuncisão, não feita por mão humana, mas uma circuncisão que é de Cristo, pela qual renunciais ao corpo perecível.\n\n12Com Cristo fostes sepultados no batismo; com ele também fostes ressuscitados por meio da fé no poder de Deus, que ressuscitou a Cristo dentre os mortos.\n\n13Ora, vós estáveis mortos por causa dos vossos pecados, e vossos corpos não tinham recebido a circuncisão, até que Deus vos trouxe para a vida, junto com Cristo, e a todos nós perdoou os pecados. 14Existia contra nós uma conta a ser paga, mas ele a cancelou, apesar das obrigações legais, e a eliminou, pregando-a na cruz; 15Ele despojou as autoridades e os poderes sobre-humanos e os expôs publicamente em espetáculo, levando-os em cortejo triunfal.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-09"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 144(145), 1-2. 8-9. 10-11 (R. 9a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor é muito bom para com todos.",
+      "texto": "Ó meu Deus, quero exaltar-vos, ó meu Rei, e bendizer o vosso nome pelos séculos. Todos os dias haverei de bendizer-vos, hei de louvar o vosso nome para sempre.\nMisericórdia e piedade é o Senhor, ele é amor, é paciência, é compaixão. O Senhor é muito bom para com todos, sua ternura abraça toda criatura.\nQue vossas obras, ó Senhor, vos glorifiquem, e os vossos santos com louvores vos bendigam! Narrem a glória e o esplendor do vosso reino e saibam proclamar vosso poder!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/QW2UsZ0ZNPM?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-09"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Cor 6, 1-11",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\nIrmãos, 1quando um de vós tem uma questão com outro, como se atreve a entrar na justiça perante os injustos, em vez de recorrer aos santos? 2Será que ignorais que os santos julgarão o mundo? Ora, se o mundo está sujeito ao vosso julgamento, seríeis acaso indignos de deliberar e julgar sobre questões tão insignificantes?\n\n3Ignorais que julgaremos os anjos? Quanto mais, coisas desta vida! 4No entanto, se tendes dessas questões a resolver, recorreis a juízes que a Igreja não pode recomendar. 5Digo isso, para confusão vossa! Será, então, que aí entre vós não se encontra ninguém sensato e prudente que possa ser juiz entre irmãos? 6Ao invés disso, irmão contra irmão vai a juízo, e isso perante infiéis! 7Aliás, já é uma grande falta haver processos entre vós.\n\n8Por que não suportais, antes, a injustiça? Por que não tolerais, antes, ser prejudicado? Pelo contrário, vós é que cometeis injustiças e fraudes, e isso contra irmãos! 9Porventura ignorais que pessoas injustas não terão parte no reino de Deus? Não vos iludais: nem imorais, nem idólatras, nem adúlteros, nem efeminados, nem pederastas, 10nem ladrões, nem avarentos, nem beberrões, nem insolentes, nem salteadores terão parte no reino de Deus.\n\n11E vós, isto é, alguns de vós, éreis isso! Mas fostes lavados, fostes santificados, fostes justificados pelo nome do Senhor Jesus Cristo e pelo Espírito de nosso Deus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-09-06",
+        "2024-09-10"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 149",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor ama seu povo de verdade.",
+      "texto": "Cantai ao Senhor Deus um canto novo, e o seu louvor na assembleia dos fiéis! Alegre-se Israel em Quem o fez, e Sião se rejubile no seu Rei!\nCom danças glorifiquem o seu nome, toquem harpa e tambor em sua honra! Porque, de fato, o Senhor ama seu povo e coroa com vitória os seus humildes.\nExultem os fiéis por sua glória, e cantando se levantem de seus leitos, com louvores do Senhor em sua boca. Eis a glória para todos os seus santos.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/A9q-MEtxE_k?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-09-06",
+        "2024-09-10"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 15, 16",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Eu vos escolhi a fim de que deis, no meio do mundo, um fruto que dure.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-09"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 6, 12-19",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\n12Naqueles dias, Jesus foi à montanha para rezar. E passou a noite toda em oração a Deus. 13Ao amanhecer, chamou seus discípulos e escolheu doze dentre eles, aos quais deu o nome de apóstolos: 14Simão, a quem impôs o nome de Pedro, e seu irmão André; Tiago e João; Filipe e Bartolomeu; 15Mateus e Tomé; Tiago, filho de Alfeu, e Simão, chamado Zelota; 16Judas, filho de Tiago, e Judas Iscariotes, aquele que se tornou traidor. 17Jesus desceu da montanha com eles e parou num lugar plano. Ali estavam muitos dos seus discípulos e grande multidão de gente de toda a Judeia e de Jerusalém, do litoral de Tiro e Sidônia. 18Vieram para ouvir Jesus e serem curados de suas doenças. E aqueles que estavam atormentados por espíritos maus também foram curados. 19A multidão toda procurava tocar em Jesus, porque uma força saía dele, e curava a todos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-09"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Lc 6, 17b. 18. 19",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Muitos dos seus discípulos e uma grande multidão do povo vieram para ouvi-lo e serem curados de suas doenças. Também os atormentados por espíritos impuros eram curados. E toda a multidão tentava tocar nele, porque dele saía uma força que curava a todos.",
+      "textoLatim": "Multitúdo languéntium, et qui vexabántur a spirítibus immúndis, veniébant ad eum: quia virtus de illo exíbat, et sanábat omnes. (Lc. 6, 17. 18. 19; ℣. Ps. 33, 2. 6. 16. 18. 19. 20. 21. 23)",
+      "melodia": "https://gradualromano.com.br/a/23o-domingo-do-tempo-comum-comunhao-feria-3-custom-2",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-09"
+      ],
+      "observacao": "Gradual próprio da féria (3ª feira), distinto da antífona da comunhão do domingo."
+    }
+  ],
+  "divergencias": []
+}

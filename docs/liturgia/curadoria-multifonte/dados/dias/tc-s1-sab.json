@@ -1,0 +1,303 @@
+{
+  "slug": "tc-s1-sab",
+  "nome": "Sábado da 1ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Dn 7, 9. 10. 13. 14; Is 6, 1-3",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Vi um homem sentado num trono excelso; a multidão dos Anjos o adora, cantando a uma só voz: Eis aquele cujo nome e império permanecem eternamente.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-01-13"
+      ],
+      "observacao": "Extensão do 1º Domingo do TC (féria)."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR; Cf. Dn 7, 9. 10. 13. 14; Is 6, 1-3",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Vi um homem sentado num trono excelso; a multidão dos Anjos o adora, cantando a uma só voz: Eis aquele cujo nome e império permanecem eternamente.",
+      "textoLatim": "In excélso throno vidi sedére virum, quem adórat multitúdo angelórum, psalléntes in unum: ecce cuius impérii nomen est in aetérnum. Ps. Iubiláte Deo omnis terra: servíte Dómino in laetítia. (Cf. Dan. 7, 9. 10. 13. 14. et Is. 6, 1-3; ℣. Ps. 99)",
+      "melodia": "https://gradualromano.com.br/a/1o-domingo-do-tempo-comum-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-01-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Senhor, atendei com bondade paterna as preces do vosso povo suplicante, dai-lhe luz para ver o que deve ser feito e coragem para realizar o que viu. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-01-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Hb 4, 12-16",
+      "titulo": "Leitura da Carta aos Hebreus",
+      "refrao": "",
+      "texto": "Leitura da Carta aos Hebreus\n\nIrmãos, 12a Palavra de Deus é viva, eficaz e mais cortante do que qualquer espada de dois gumes. Penetra até dividir alma e espírito, articulações e medulas. Ela julga os pensamentos e as intenções do coração. 13E não há criatura que possa ocultar-se diante dela.\n\nTudo está nu e descoberto aos seus olhos, e é a ela que devemos prestar contas. 14Temos um sumo sacerdote eminente, que entrou no céu, Jesus, o Filho de Deus. Por isso, permaneçamos firmes na fé que professamos. 15Com efeito, temos um sumo sacerdote capaz de se compadecer de nossas fraquezas, pois ele mesmo foi provado em tudo como nós, com exceção do pecado.\n\n16Aproximemo-nos então, com toda a confiança, do trono da graça, para conseguirmos misericórdia e alcançarmos a graça de um auxílio no momento oportuno.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-01-16",
+        "2023-01-14",
+        "2025-01-18"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 18(19B), 8. 9. 10. 15 (R. cf. Jo 6, 63c)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Vossas palavras são espírito, são vida, tendes palavras, ó Senhor, de vida eterna.",
+      "texto": "A lei do Senhor Deus é perfeita, conforto para a alma! O testemunho do Senhor é fiel, sabedoria dos humildes.\nOs preceitos do Senhor são precisos, alegria ao coração. O mandamento do Senhor é brilhante, para os olhos é uma luz.\nÉ puro o temor do Senhor, imutável para sempre. Os julgamentos do Senhor são corretos e justos igualmente.\nQue vos agrade o cantar dos meus lábios e a voz da minha alma; que ela chegue até vós, ó Senhor, meu Rochedo e Redentor!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/Jaw8JyvpD3E?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-01-16",
+        "2023-01-14",
+        "2025-01-18"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Sm 9, 1-4. 17-19; 10, 1a",
+      "titulo": "Leitura do Primeiro Livro de Samuel",
+      "refrao": "",
+      "texto": "Leitura do Primeiro Livro de Samuel\n\n9, 1Havia um homem de Benjamin, chamado Cis, filho de Abiel, filho de Seror, filho de Becorat, filho de Afia, um benjaminita, homem forte e valente. 2Ele tinha um filho chamado Saul, de boa apresentação. Entre os filhos de Israel não havia outro melhor do que ele: dos ombros para cima sobressaía a todo o povo.\n\n3Ora, aconteceu que se perderam umas jumentas de Cis, pai de Saul. E Cis disse a seu filho Saul: “Toma contigo um dos criados, põe-te a caminho e vai procurar as jumentas”. Eles atravessaram a montanha de Efraim 4e a região de Salisa, mas não as encontraram. Passaram também pela região de Salim, sem encontrar nada; e, ainda pela terra de Benjamim, sem resultado algum.\n\n17Quando Samuel avistou Saul, o Senhor lhe disse: “Este é o homem de quem te falei. Ele reinará sobre o meu povo”. 18Saul aproximou-se de Samuel, na soleira da porta, e disse-lhe: “Peço-te que me informes onde é a casa do vidente”. 19Samuel respondeu a Saul: “Sou eu mesmo o vidente. Sobe na minha frente ao santuário da colina. Hoje comereis comigo, e amanhã de manhã te deixarei partir, depois de te ter revelado tudo o que tens no coração”.\n\n10, 1aNa manhã seguinte, Samuel tomou um pequeno frasco de azeite, derramou-o sobre a cabeça de Saul e beijou-o, dizendo: “Com isto o Senhor te ungiu como chefe do seu povo, Israel. Tu governarás o povo do Senhor e o livrarás das mãos de seus inimigos, que estão ao seu redor”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-01-13",
+        "2026-01-17"
+      ],
+      "observacao": "Ferial II — confirmada igual em 2024-01-13 (féria pura) e 2026-01-17 (Memória de Santo Antão, leituras ferais). Variante I pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 20(21), 2-3. 4-5. 6-7 (R. 2a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Ó Senhor, em vossa força o rei se alegra.",
+      "texto": "Ó Senhor, em vossa força o rei se alegra; quanto exulta de alegria em vosso auxílio! O que sonhou seu coração, lhe concedestes; não recusastes os pedidos de seus lábios.\nCom bênção generosa o preparastes; de ouro puro coroastes sua fronte. A vida ele pediu e vós lhe destes, longos dias, vida longa pelos séculos.\nÉ grande a sua glória em vosso auxílio; de esplendor e majestade o revestistes. Transformastes o seu nome numa bênção, e o cobristes de alegria em vossa face.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/wtddn6MeIn8?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-01-13",
+        "2026-01-17"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 4, 18",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "O Espírito do Senhor repousa sobre mim e enviou-me a anunciar aos pobres o Evangelho.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-01-13",
+        "2026-01-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 2, 13-17",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 13Jesus saiu de novo para a beira mar. Toda a multidão ia ao seu encontro e Jesus os ensinava. 14Enquanto passava, Jesus viu Levi, o filho de Alfeu, sentado na coletoria de impostos, e disse-lhe: “Segue-me!” Levi se levantou e o seguiu.\n\n15E aconteceu que, estando à mesa na casa de Levi, muitos cobradores de impostos e pecadores também estavam à mesa com Jesus e seus discípulos. Com efeito, eram muitos os que o seguiam.\n\n16Alguns doutores da Lei, que eram fariseus, viram que Jesus estava comendo com pecadores e cobradores de impostos. Então eles perguntaram aos discípulos: “Por que ele come com os cobradores de impostos e pecadores?”\n\n17Tendo ouvido, Jesus respondeu-lhes: “Não são as pessoas sadias que precisam de médico, mas as doentes. Eu não vim para chamar justos, mas sim pecadores”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-01-13",
+        "2026-01-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 99, 1. 2",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Aclamai o Senhor, ó terra inteira, servi ao Senhor com alegria, ide a ele cantando jubilosos!",
+      "textoLatim": "Iubiláte Deo omnis terra: iubiláte Deo omnis terra, servíte Dómino in laetítia: intráte in conspéctu eius in exsultatióne, quia Dóminus ipse est Deus. (Ps. 99, 1. 2)",
+      "melodia": "https://gradualromano.com.br/a/1o-domingo-do-tempo-comum-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-01-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Possa agradar-vos, Senhor, a oferenda do vosso povo; ela nos obtenha a santificação e o que confiantes vos pedimos. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-01-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 35, 10",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Junto de vós, Senhor, está a fonte da vida, e em vossa luz veremos a luz.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-01-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 10, 10",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Eu vim para que tenham vida e a tenham em abundância, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-01-13"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 15, 11",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Vós me ensinais vosso caminho para a vida; junto a vós, felicidade sem limites, delícia eterna e alegria ao vosso lado!",
+      "textoLatim": "Notas mihi fecísti vias vitae: adimplébis me laetítia cum vultu tuo, Dómine. (Ps. 15, 11; ℣. Ps. 15, 1. 2. 5. 6. 8. 9. 10)",
+      "melodia": "https://gradualromano.com.br/a/1o-domingo-do-tempo-comum-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-01-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Deus todo-poderoso, que refazeis nossas forças pelos vossos sacramentos, nós vos pedimos a graça de vos servir por uma vida que vos seja agradável. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-01-13"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-01-17",
+      "slot": "antifonas/orações",
+      "descricao": "Neste ano o dia foi assumido pela Memória de Santo Antão, que traz antífonas e orações próprias; as antífonas/coleta de extensão da féria foram confirmadas em 2024-01-13 (sábado da 1ª semana, féria pura). As leituras ferais (1Sm 9 / Sl 20 / Mc 2,13-17) vão para a féria."
+    },
+    {
+      "data": "2021-01-16",
+      "slot": "antifona_entrada/coleta",
+      "descricao": "Edições antigas do PT (2021-01-16 e 2023-01-14) trazem antífonas e coleta diferentes para a 1ª semana do TC (entrada \"Ergamos os nossos olhos para aquele que tem o céu como trono…\"; coleta \"Ó Deus, atendei como pai…\"). A partir de 2024 prevalece \"Vi um homem sentado num trono excelso…\". Provável revisão editorial do PT; mantida a versão recente (2024/2025/2026 concordam)."
+    }
+  ]
+}

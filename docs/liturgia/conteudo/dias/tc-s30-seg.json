@@ -1,0 +1,118 @@
+{
+  "slug": "tc-s30-seg",
+  "nome": "Segunda-feira da 30ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Rm 8, 12-17",
+      "titulo": "Leitura da Carta de São Paulo aos Romanos",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Romanos\n\n12Irmãos, temos uma dívida, mas não para com a carne, para vivermos segundo a carne. 13Pois, se viverdes segundo a carne, morrereis, mas se, pelo espírito, matardes o procedimento carnal, então vivereis. 14Todos aqueles que se deixam conduzir pelo Espírito de Deus são filhos de Deus. 15De fato, vós não recebestes um espírito de escravos, para recairdes no medo, mas recebestes um espírito de filhos adotivos, no qual todos nós clamamos: Abá — ó Pai! 16O próprio Espírito se une ao nosso espírito para nos atestar que somos filhos de Deus. 17E, se somos filhos, somos também herdeiros — herdeiros de Deus e co-herdeiros de Cristo —; se realmente sofremos com ele, é para sermos também glorificados com ele.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-27"
+      ],
+      "observacao": "Ferial I. Variante II pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 67(68), 2 e 4. 6-7ab. 20-21 (R. 21a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Nosso Deus é um Deus que salva, é um Deus libertador!",
+      "texto": "Eis que Deus se põe de pé, e os inimigos se dispersam! Fogem longe de sua face os que odeiam o Senhor! Mas os justos se alegram na presença do Senhor, rejubilam satisfeitos e exultam de alegria!\nDos órfãos ele é pai, e das viúvas, protetor; é assim o nosso Deus em sua santa habitação. É o Senhor quem dá abrigo, dá um lar aos deserdados, quem liberta os prisioneiros e os sacia com fartura.\nBendito seja Deus, bendito seja cada dia, o Deus da nossa salvação, que carrega os nossos fardos! Nosso Deus é um Deus que salva, é um Deus libertador; o Senhor, só o Senhor, nos poderá livrar da morte!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/VBmOZYirAH4?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-27"
+      ],
+      "observacao": "Ferial I. Variante II pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Ef 4, 32–5, 8",
+      "titulo": "Leitura da Carta de São Paulo aos Efésios",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Efésios\n\nIrmãos, 4, 32sede bons uns para com os outros, sede compassivos; perdoai-vos mutuamente, como Deus vos perdoou por meio de Cristo. 5, 1Sede imitadores de Deus, como filhos que ele ama. 2Vivei no amor, como Cristo nos amou e se entregou a si mesmo a Deus por nós, em oblação e sacrifício de suave odor. 3A devassidão, ou qualquer espécie de impureza ou cobiça sequer sejam mencionadas entre vós, como convém a santos. 4Nada de palavras grosseiras, insensatas ou obscenas, que são inconvenientes; dedicai-vos antes à ação de graças. 5Pois, sabei-o bem, o devasso, o impuro, o avarento – que é um idólatra – são excluídos da herança no reino de Cristo e de Deus. 6Que ninguém vos engane com palavras vazias. Tudo isso atrai a cólera de Deus sobre os que lhe desobedecem. 7Não sejais seus cúmplices. 8Outrora éreis trevas, mas agora sois luz no Senhor. Vivei como filhos da luz.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-10-24"
+      ],
+      "observacao": "Ferial II. Memória facultativa de Santo Antônio Maria Claret no dia; leituras ferais."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 1, 1-2. 3. 4 e 6 (R. Ef 5, 1)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Sejamos, pois, imitadores do Senhor, como convém aos amados filhos seus.",
+      "texto": "Feliz é todo aquele que não anda conforme os conselhos dos perversos; que não entra no caminho dos malvados, nem junto aos zombadores vai sentar-se; mas encontra seu prazer na lei de Deus e a medita, dia e noite, sem cessar.\nEis que ele é semelhante a uma árvore que à beira da torrente está plantada; ela sempre dá seus frutos a seu tempo, e jamais as suas folhas vão murchar. Eis que tudo o que ele faz vai prosperar,\nmas bem outra é a sorte dos perversos. Ao contrário, são iguais à palha seca espalhada e dispersada pelo vento. Pois Deus vigia o caminho dos eleitos, mas a estrada dos malvados leva à morte.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/jlVSZmNXcrA?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-10-24"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 17, 17ba",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Vossa palavra é a verdade; santificai-nos na verdade!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 13, 10-17",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 10Jesus estava ensinando numa sinagoga, em dia de sábado. 11Havia aí uma mulher que, fazia dezoito anos, estava com um espírito que a tornava doente. Era encurvada e incapaz de se endireitar. 12Vendo-a, Jesus chamou-a e lhe disse: “Mulher, estás livre da tua doença”. 13Jesus colocou as mãos sobre ela, e imediatamente a mulher se endireitou, e começou a louvar a Deus.\n\n14O chefe da sinagoga ficou furioso, porque Jesus tinha feito uma cura em dia de sábado. E, tomando a palavra, começou a dizer à multidão: “Existem seis dias para trabalhar. Vinde, então, nesses dias para serdes curados, mas não em dia de sábado”.\n\n15O Senhor lhe respondeu: “Hipócritas! Cada um de vós não solta do curral o boi ou o jumento, para dar-lhe de beber, mesmo que seja dia de sábado? 16Esta filha de Abraão, que Satanás amarrou durante dezoito anos, não deveria ser libertada dessa prisão, em dia de sábado?” 17Esta resposta envergonhou todos os inimigos de Jesus. E a multidão inteira se alegrava com as maravilhas que ele fazia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-27"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

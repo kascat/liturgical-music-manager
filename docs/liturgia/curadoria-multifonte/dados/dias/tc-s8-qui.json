@@ -1,0 +1,155 @@
+{
+  "slug": "tc-s8-qui",
+  "nome": "Quinta-feira da 8ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Pd 2, 2-5. 9-12",
+      "titulo": "Leitura da Primeira Carta de São Pedro",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Pedro\n\nCaríssimos: 2como criancinhas recém-nascidas, desejai o leite legítimo e puro, que vos vai fazer crescer na salvação. 3Pois já provastes que o Senhor é bom. 4Aproximai-vos do Senhor, pedra viva, rejeitada pelos homens, mas escolhida e honrosa aos olhos de Deus. 5Do mesmo modo, também vós, como pedras vivas, formai um edifício espiritual, um sacerdócio santo, a fim de oferecerdes sacrifícios espirituais, agradáveis a Deus, por Jesus Cristo. 9Mas vós sois a raça escolhida, o sacerdócio do Reino, a nação santa, o povo que ele conquistou para proclamar as obras admiráveis daquele que vos chamou das trevas para a sua luz maravilhosa. 10Vós sois aqueles que “antes não eram povo, agora porém são povo de Deus; os que não eram objeto de misericórdia, agora porém alcançaram misericórdia”. 11Amados, eu vos exorto como a estrangeiros e migrantes: afastai-vos das humanas paixões, que fazem guerra contra vós mesmos. 12Tende bom procedimento no meio dos gentios. Deste modo, mesmo caluniando-vos, como se fôsseis malfeitores, eles poderão observar a vossa boa atuação e glorificar a Deus, no dia de sua visitação.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-28"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 99(100), 2. 3. 4. 5 (R. 2c)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Com canto apresentai-vos diante do Senhor!",
+      "texto": "Aclamai o Senhor, ó terra inteira, servi ao Senhor com alegria, ide a ele cantando jubilosos!\nSabei que o Senhor, só ele, é Deus, Ele mesmo nos fez, e somos seus, nós somos seu povo e seu rebanho.\nEntrai por suas portas dando graças, e em seus átrios com hinos de louvor; dai-lhe graças, seu nome bendizei!\nSim, é bom o Senhor e nosso Deus, sua bondade perdura para sempre, seu amor é fiel eternamente!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-28"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Eclo 42, 15-26",
+      "titulo": "Leitura do Livro do Eclesiástico",
+      "refrao": "",
+      "texto": "Leitura do Livro do Eclesiástico\n\n15Vou recordar as obras do Senhor, vou descrever aquilo que vi. Pelas palavras do Senhor foram feitas as suas obras, de acordo com a sua vontade realizou-se o seu julgamento. 16O sol brilhante contempla todas as coisas, e a obra do Senhor está cheia da sua glória. 17Os santos do Senhor não são capazes de descrever todas as suas maravilhas. O Senhor todo-poderoso as confirmou, para que tudo continuasse firme para sua glória. 18Ele sonda o abismo e o coração, e penetra em todas as suas astúcias. 19Pois o Altíssimo possui toda a ciência e fixa o olhar nos sinais dos tempos; Ele manifesta o passado e o futuro e revela as coisas ocultas. 20Nenhum pensamento lhe escapa e nenhuma palavra lhe fica escondida. 21Pôs em ordem as maravilhas da sua sabedoria, pois só Ele existe antes dos séculos e para sempre. 22Nada lhe foi acrescentado, nada tirado, e Ele não precisa de conselheiro algum. 23Como são desejáveis todas as suas obras brilhando como centelha que se pode contemplar! 24Tudo isso vive e permanece sempre, e em todas as circunstâncias tudo lhe obedece. 25Todas as coisas existem aos pares, uma frente à outra, e Ele nada fez de incompleto: 26uma coisa completa a bondade da outra, quem, pois, se fartará de contemplar a sua glória?",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-05-27"
+      ],
+      "observacao": "Variante ferial I (ano ímpar)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 32",
+      "titulo": "Salmo Responsorial",
+      "refrao": "A palavra do Senhor criou os céus.",
+      "texto": "Dai graças ao Senhor ao som da harpa, na lira de dez cordas celebrai-o! Cantai para o Senhor um canto novo, com arte sustentai a louvação!\nPois reta é a palavra do Senhor, e tudo o que ele faz merece fé. Deus ama o direito e a justiça, transborda em toda a terra a sua graça.\nA palavra do Senhor criou os céus, e o sopro de seus lábios, as estrelas. Como num odre junta as águas do oceano, e mantém no seu limite as grandes águas.\nAdore ao Senhor a terra inteira, e o respeitem os que habitam o universo! Ele falou e toda a terra foi criada, ele ordenou e as coisas todas existiram.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/VDdr9e2Pvpg?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-05-27"
+      ],
+      "observacao": "Variante ferial I (ano ímpar)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Eu sou a luz do mundo, aquele que me segue, não caminha entre as trevas, mas terá a luz da vida.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-28"
+      ],
+      "observacao": "O PT não traz a referência bíblica do versículo."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 10, 46-52",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 46Jesus saiu de Jericó, junto com seus discípulos e uma grande multidão. O filho de Timeu, Bartimeu, cego e mendigo, estava sentado à beira do caminho. 47Quando ouviu dizer que Jesus, o Nazareno, estava passando, começou a gritar: “Jesus, filho de Davi, tem piedade de mim!” 48Muitos o repreendiam para que se calasse. Mas ele gritava mais ainda: “Filho de Davi, tem piedade de mim!” 49Então Jesus parou e disse: “Chamai-o”. Eles o chamaram e disseram: “Coragem, levanta-te, Jesus te chama!” 50O cego jogou o manto, deu um pulo e foi até Jesus. 51Então Jesus lhe perguntou: “O que queres que eu te faça?” O cego respondeu: “Mestre, que eu veja!” 52Jesus disse: “Vai, a tua fé te curou”. No mesmo instante, ele recuperou a vista e seguia Jesus pelo caminho.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 6, 5",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Oh! voltai-vos a mim e poupai-me, e salvai-me por vossa bondade!",
+      "textoLatim": "Domine convértere, et éripe ánimam meam: salvum me fac propter misericórdiam tuam. (Ps. 6, 5)",
+      "melodia": "https://gradualromano.com.br/a/8o-domingo-do-tempo-comum-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-28"
+      ],
+      "observacao": "Extensão do 8º Domingo do TC (féria)."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 6, 33",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Buscai em primeiro lugar o reino de Deus, e todas as coisas vos serão dadas por acréscimo, diz o Senhor.",
+      "textoLatim": "Primum quaérite regnum Dei, et ómnia adiciéntur vobis, dicit Dóminus. (Mt. 6, 33; ℣. Ps. 36, 1. 3. 16. 18. 19. 23. 27. 28ab. 28cd. 29. 34ab)",
+      "melodia": "https://gradualromano.com.br/a/8o-domingo-do-tempo-comum-comunhao-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-28"
+      ],
+      "observacao": "Extensão do 8º Domingo do TC (féria); gradual do domingo (a féria não traz próprio)."
+    }
+  ],
+  "divergencias": []
+}

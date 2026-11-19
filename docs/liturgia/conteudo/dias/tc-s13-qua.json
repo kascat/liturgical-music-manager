@@ -1,0 +1,326 @@
+{
+  "slug": "tc-s13-qua",
+  "nome": "Quarta-feira da 13ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 46, 2",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Povos todos do universo, batei palmas, gritai a Deus aclamações de alegria.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-02",
+        "2026-07-01"
+      ],
+      "observacao": "Extensão do 13º Domingo do TC (féria)."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 46, 2; Cf. LH: Sl 46, 3",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Povos todos do universo, batei palmas, gritai a Deus aclamações de alegria. Sl. Porque sublime é o Senhor, o Deus Altíssimo, o soberano que domina toda a terra.",
+      "textoLatim": "Omnes gentes pláudite mánibus: iubiláte Deo in voce exsultatiónis. Ps. Quóniam Dóminus excélsus, terríbilis: Rex magnus super omnem terram. (Ps. 46, 2. 3)",
+      "melodia": "https://gradualromano.com.br/a/13o-domingo-do-tempo-comum-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-02",
+        "2026-07-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, pela graça da adoção nos tornastes filhos da luz; concedei que não sejamos envolvidos pelas trevas do erro, mas permaneçamos sempre no esplendor da verdade. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-02",
+        "2026-07-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Am 5, 14-15. 21-24",
+      "titulo": "Leitura da Profecia de Amós",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Amós\n\n14Buscai o bem, não o mal, para terdes mais vida, só assim o Senhor Deus dos exércitos vos assistirá, como tendes afirmado. 15Odiai o mal, amai o bem, restabelecei a justiça no julgamento, talvez o Senhor Deus dos exércitos se compadeça do resto da tribo de José. 21“Aborreço, rejeito vossas festas, diz o Senhor, não me agradam vossas assembleias de culto. 22Se me oferecerdes holocaustos, não aceitarei vossas oblações e não farei caso de vossos gordos animais de sacrifício. 23Livra-me da balbúrdia dos teus cantos, não quero ouvir a toada de tuas liras. 24Que a justiça seja abundante como água e a vida honesta, como torrente perene”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-01"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 49(50), 7. 8-9. 10-11. 12-13. 16bc-17 (R. 23b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "A todos que procedem retamente, eu mostrarei a salvação que vem de Deus.",
+      "texto": "Escuta, ó meu povo, eu vou falar; ouve, Israel, eu testemunho contra ti: Eu, o Senhor, somente eu, sou o teu Deus!\nEu não venho censurar teus sacrifícios, pois sempre estão perante mim teus holocaustos; não preciso dos novilhos de tua casa nem dos carneiros que estão nos teus rebanhos.\nPorque as feras da floresta me pertencem e os animais que estão nos montes aos milhares. Conheço os pássaros que voam pelos céus e os seres vivos que se movem pelos campos.\nNão te diria, se com fome eu estivesse, porque é meu o universo e todo ser. Porventura comerei carne de touros? Beberei, acaso, o sangue de carneiros?\nComo ousas repetir os meus preceitos e trazer minha Aliança em tua boca? Tu que odiaste minhas leis e meus conselhos e deste as costas às palavras dos meus lábios!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/-erjhGnZa4I?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-01"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Gn 21, 5. 8-20",
+      "titulo": "Leitura do Livro do Gênesis",
+      "refrao": "",
+      "texto": "Leitura do Livro do Gênesis\n\n5Abraão tinha cem anos quando lhe nasceu o filho Isaac. 8Entretanto, o menino cresceu e foi desmamado; e no dia em que o menino foi desmamado, Abraão deu um grande banquete. 9Sara, porém, viu o filho que a egípcia Agar dera a Abraão brincando com Isaac. 10E disse a Abraão:\n\n“Manda embora essa escrava e seu filho, pois o filho de uma escrava não pode ser herdeiro com o meu filho Isaac”. 11Abraão ficou muito desgostoso com isso, por se tratar de um filho seu. 12Mas Deus lhe disse: “Não te aflijas por causa do menino e da tua escrava. Atende a tudo o que Sara te pedir, pois é por Isaac que uma descendência levará o teu nome. 13Mas do filho da escrava farei também um grande povo, por ele ser da tua raça”.\n\n14Abraão levantou-se de manhã, tomou pão e um odre de água e os deu a Agar, colocando-os nos ombros dela: depois, entregou-lhe o menino e despediu-a. Ela foi-se embora e andou vagueando pelo deserto de Bersabeia. 15Tendo acabado a água do odre, largou o menino debaixo de um arbusto, 16e foi sentar-se em frente dele, à distância de um tiro de arco. Pois dizia consigo: “Não quero ver o menino morrer”. Assim, ficou sentada defronte ao menino, e pôs-se a gritar e a chorar.\n\n17Deus ouviu o grito do menino e o anjo de Deus chamou do céu a Agar, dizendo: “Que tens Agar? Não tenhas medo, pois Deus ouviu a voz do menino do lugar em que está. 18Levanta-te, toma o menino e segura-o bem pela mão, porque farei dele um grande povo”.\n\n19Deus abriu-lhe os olhos, e ela viu um poço de água. Foi então encher o odre e deu de beber ao menino. 20Deus estava com o menino, que cresceu e habitou no deserto, tornando-se um jovem arqueiro.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-02"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 33(34), 7-8. 10-11. 12-13 (R. 7a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Este infeliz gritou a Deus, e foi ouvido.",
+      "texto": "Este infeliz gritou a Deus, e foi ouvido, e o Senhor o libertou de toda angústia. O anjo do Senhor vem acampar ao redor dos que o temem, e os salva.\nRespeitai o Senhor Deus, seus santos todos, porque nada faltará aos que o temem. Os ricos empobrecem, passam fome, mas aos que buscam o Senhor não falta nada.\nMeus filhos, vinde agora e escutai-me: vou ensinar-vos o temor do Senhor Deus. Qual o homem que não ama sua vida, procurando ser feliz todos os dias?",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/eAo_PQFbPfY?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-02"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Tg 1, 18",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Deus nos gerou pela palavra da verdade como as primícias de suas criaturas.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-02",
+        "2026-07-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 8, 28-34",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 28quando Jesus chegou à outra margem do lago, na região dos gadarenos, vieram ao seu encontro dois homens possuídos pelo demônio, saindo dos túmulos. Eram tão violentos, que ninguém podia passar por aquele caminho. 29Eles então gritaram: “O que tens a ver conosco, Filho de Deus? Tu vieste aqui para nos atormentar antes do tempo?”\n\n30Ora, a certa distância deles, estava pastando uma grande manada de porcos. 31Os demônios suplicavam-lhe: “Se nos expulsas, manda-nos para a manada de porcos”.\n\n32Jesus disse: “Ide”. Os demônios saíram, e foram para os porcos. E logo toda a manada atirou-se monte abaixo para dentro do mar, afogando-se nas águas. 33Os homens que guardavam os porcos fugiram e, indo até a cidade, contaram tudo, inclusive o caso dos possuídos pelo demônio. 34Então a cidade toda saiu ao encontro de Jesus. Quando o viram, pediram-lhe que se retirasse da região deles.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-02",
+        "2026-07-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Dn 3, 40",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Como em holocausto de carneiros e de touros, como milhares de gordos cordeiros. Seja este o sacrifício na tua presença, hoje, e leva à perfeição os que te seguem, pois para os que confiam em ti não há desilusão.",
+      "textoLatim": "Sicut in holocáusto aríetum et taurórum, et sicut in míllibus agnórum pínguium: sic fiat sacrifícium nostrum in conspéctu tuo hódie, ut pláceat tibi: quia non est confúsio confidéntibus in te Dómine. (Dan. 3, 40)",
+      "melodia": "https://gradualromano.com.br/a/13o-domingo-do-tempo-comum-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-02",
+        "2026-07-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Ó Deus, que nos assegurais os frutos dos vossos mistérios, fazei que nosso serviço corresponda à santidade dos vossos dons. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-02",
+        "2026-07-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 102, 1",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Bendize, ó minha alma, ao Senhor, não te esqueças de nenhum de seus favores!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-02",
+        "2026-07-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Jo 17, 20-21",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Pai, rogo por eles, para que sejam um em nós, a fim de que o mundo creia que tu me enviaste, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-02",
+        "2026-07-01"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Rm 6, 9",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Sabemos que Cristo, ressuscitado dos mortos, não morre mais. A morte não tem mais poder sobre ele.",
+      "textoLatim": "Christus resúrgens ex mórtuis, iam non móritur, allelúia: mors illi ultra non dominábitur, allelúia, allelúia. (Rom. 6, 9; ℣. Ps. 95, 1. 2. 3. 4. 7-8a. 8b-9a)",
+      "melodia": "https://gradualromano.com.br/a/13o-domingo-do-tempo-comum-comunhao-a-2",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-01"
+      ],
+      "observacao": "Gradual do 13º Domingo do TC (extensão da féria); sem variante própria da féria."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Rm 6, 9",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Sabemos que Cristo, ressuscitado dos mortos, não morre mais. A morte não tem mais poder sobre ele.",
+      "textoLatim": "Christus resúrgens ex mórtuis, iam non móritur, allelúia: mors illi ultra non dominábitur, allelúia, allelúia. (Rom. 6, 9; ℣. Ps. 95, 1. 2. 3. 4. 7-8a. 8b-9a)",
+      "melodia": "https://gradualromano.com.br/a/13o-domingo-do-tempo-comum-comunhao-a-2",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-07-05",
+        "2026-07-01"
+      ],
+      "observacao": "Ciclo A: gradual da comunhão do 13º Domingo do TC (extensão da féria)."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 30, 3ab",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Inclinai o vosso ouvido para mim; apressai-vos, ó Senhor, em socorrer-me!",
+      "textoLatim": "Inclína aurem tuam, accélera, ut éruas nos. (Ps. 30, 3ab; ℣. Ps. 30, 2. 3cd. 6. 7. 8ab. 8c-9. 20ab. 20cd. 21ab. 21cd. 24. 25)",
+      "melodia": "https://gradualromano.com.br/a/13o-domingo-do-tempo-comum-comunhao-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-07-01",
+        "2024-07-06"
+      ],
+      "observacao": "Ciclo B: gradual da comunhão do 13º Domingo do TC (extensão da féria); idêntico ao ciclo C. A quarta-feira do ciclo B (2024-07-03) suprimida pela Festa de São Tomé."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-07-02",
+      "slot": "antifona_comunhao",
+      "descricao": "A antífona da comunhão (Gradual) da féria da 13ª semana varia por ciclo: ciclo A = Rm 6, 9 (\"...-comunhao-a-2\"); ciclo C = Sl 30, 3ab (\"...-comunhao-a\"). Adicionada variante ciclo C."
+    },
+    {
+      "data": "2026-07-01",
+      "slot": "antifona_comunhao",
+      "descricao": "Gradual da comunhão da féria da 13ª semana varia por ciclo (A = Rm 6, 9; B/C = Sl 30, 3ab). Adicionadas as variantes A e B (havia ciclo * com a forma A e ciclo C)."
+    }
+  ]
+}

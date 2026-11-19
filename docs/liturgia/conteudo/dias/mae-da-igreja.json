@@ -1,0 +1,304 @@
+{
+  "slug": "mae-da-igreja",
+  "nome": "Bem-aventurada Virgem Maria, Mãe da Igreja",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. At 1, 14",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Os discípulos perseveraram unânimes em oração com Maria, a Mãe de Jesus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-09",
+        "2026-05-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 44, 13. 15. 16 e 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Os grandes do povo vos pedem favores. As virgens amigas lhe formam cortejo entre cantos de festa e com grande alegria. Sl. Transborda um poema do meu coração; vou cantar-vos, ó Rei, esta minha canção.",
+      "textoLatim": "Vultum tuum deprecabúntur omnes dívites plebis: adducéntur regi vírgines: post eam próximae eius adducéntur tibi in laetítia et exsultatióne. Ps. Eructávit cor meum verbum bonum: dico ego ópera mea regi. (Ps. 44, 13. 15. 16 et 2)",
+      "melodia": "https://gradualromano.com.br/a/bem-aventurada-virgem-maria-mae-da-igreja-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-09",
+        "2026-05-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, Pai das misericórdias, vosso Filho Unigênito, pregado na cruz, nos deu sua Mãe, a Bem-aventurada Virgem Maria, como nossa Mãe. Concedei que a vossa Igreja, cada dia mais fecunda em seu amor materno, exulte com a santidade dos seus filhos e filhas e atraia para o seu convívio todos os povos numa só família. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-09",
+        "2026-05-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Gn 3, 9-15. 20",
+      "titulo": "Leitura do Livro do Gênesis",
+      "refrao": "",
+      "texto": "Leitura do Livro do Gênesis\n\nDepois que Adão comera do fruto da árvore, 9o Senhor Deus o chamou, dizendo: “Onde estás?” 10E ele respondeu: “Ouvi tua voz no jardim, e fiquei com medo porque estava nu; e me escondi”. 11Disse-lhe o Senhor Deus: “E quem te disse que estavas nu? Então comeste da árvore, de cujo fruto te proibi comer?” 12Adão disse: “A mulher que tu me deste por companheira, foi ela que me deu do fruto da árvore, e eu comi”.\n\n13Disse o Senhor Deus à mulher: “Por que fizeste isso?” E a mulher respondeu: “A serpente enganou-me e eu comi”. 14Então o Senhor Deus disse à serpente: “Porque fizeste isso, serás maldita entre todos os animais domésticos e todos os animais selvagens! Rastejarás sobre o ventre e comerás pó todos os dias da tua vida! 15Porei inimizade entre ti e a mulher, entre a tua descendência e a dela. Esta te ferirá a cabeça e tu lhe ferirás o calcanhar”. 20E Adão chamou à sua mulher “Eva”, porque ela é a mãe de todos os viventes.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-05-24",
+        "2024-05-20",
+        "2025-06-09",
+        "2026-05-25"
+      ],
+      "observacao": "Primeira das duas opções de 1ª leitura trazidas pelo PT.",
+      "opcao": 0
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "At 1, 12-14",
+      "titulo": "Leitura dos Atos dos Apóstolos",
+      "refrao": "",
+      "texto": "Leitura dos Atos dos Apóstolos\n\n12Depois que Jesus subiu ao céu, os apóstolos voltaram para Jerusalém, vindo do monte das Oliveiras, que fica perto de Jerusalém, a mais ou menos um quilômetro. 13Entraram na cidade e subiram para a sala de cima, onde costumavam ficar.\n\nEram Pedro e João, Tiago e André, Filipe e Tomé, Bartolomeu e Mateus, Tiago, filho de Alfeu, Simão Zelota e Judas, filho de Tiago.\n\n14Todos eles perseveravam na oração em comum, junto com algumas mulheres, entre as quais Maria, mãe de Jesus, e com os irmãos de Jesus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-05-24",
+        "2024-05-20",
+        "2025-06-09",
+        "2026-05-25"
+      ],
+      "observacao": "Segunda das duas opções de 1ª leitura trazidas pelo PT.",
+      "opcao": 1
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 86(87), 1-2. 3 e 5. 6-7 (R. 3)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Dizem coisas gloriosas da Cidade do Senhor.",
+      "texto": "O Senhor ama a cidade que fundou no Monte santo; ama as portas de Sião mais que as casas de Jacó.\nDizem coisas gloriosas da Cidade do Senhor. De Sião, porém, se diz: “Nasceu nela todo homem; Deus é sua segurança”.\nDeus anota no seu livro, onde inscreve os povos todos: “Foi ali que estes nasceram”. Por isso todos juntos a cantar se alegrarão; e, dançando, exclamarão: “Estão em ti as nossas fontes!”.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/wDZUZomBZZ0?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-05-24",
+        "2024-05-20",
+        "2025-06-09",
+        "2026-05-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 1, 28",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Ó feliz Virgem, que geraste o Senhor; ó santa Mãe da Igreja, que nos alimenta com o Espírito do teu Filho, Jesus Cristo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 19, 25-34",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\nNaquele tempo, 25perto da cruz de Jesus, estavam de pé a sua mãe, a irmã da sua mãe, Maria de Cléofas, e Maria Madalena.\n\n26Jesus, ao ver sua mãe e, ao lado dela, o discípulo que ele amava, disse à mãe: “Mulher, este é o teu filho”. 27Depois disse ao discípulo: “Esta é a tua mãe”. Daquela hora em diante, o discípulo a acolheu consigo.\n\n28Depois disso, Jesus, sabendo que tudo estava consumado, e para que a Escritura se cumprisse até o fim, disse: “Tenho sede”.\n\n29Havia ali uma jarra cheia de vinagre. Amarraram numa vara uma esponja embebida de vinagre e levaram-na à boca de Jesus. 30Ele tomou o vinagre e disse: “Tudo está consumado”. E, inclinando a cabeça, entregou o espírito. 31Era o dia da preparação para a Páscoa. Os judeus queriam evitar que os corpos ficassem na cruz durante o sábado, porque aquele sábado era dia de festa solene. Então pediram a Pilatos que mandasse quebrar as pernas aos crucificados e os tirasse da cruz.\n\n32Os soldados foram e quebraram as pernas de um e depois do outro que foram crucificados com Jesus.\n\n33Ao se aproximarem de Jesus, e vendo que já estava morto, não lhe quebraram as pernas; 34mas um soldado abriu-lhe o lado com uma lança, e logo saiu sangue e água.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-05-24",
+        "2024-05-20",
+        "2025-06-09",
+        "2026-05-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MRQ: Est 14, 12. 13, p.787",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Senhor, vós que dominais sobre todas as potestades, lembrai-vos de mim; inspirai-me palavras conformes à justiça, para que elas agradem na presença do Rei.",
+      "textoLatim": "Recordáre mei, Dómine, omni potentátui dóminans: da sermónem rectum in os meum, ut pláceant verba mea in conspéctu príncipis. (Esth. 14, 12. 13)",
+      "melodia": "https://gradualromano.com.br/a/bem-aventurada-virgem-maria-mae-da-igreja-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-09",
+        "2026-05-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Acolhei, Senhor, as nossas oferendas e transformai-as em sacramento de salvação, pelo qual sejamos inflamados com o mesmo amor da Virgem Maria, Mãe da Igreja, e mereçamos ser associados com ela mais estreitamente à obra da redenção. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-09",
+        "2026-05-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Jo 2, 1. 11",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Houve um casamento em Caná da Galileia, e a mãe de Jesus estava lá. Então Jesus deu início aos sinais, manifestou a sua glória, e seus discípulos creram nele.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-09",
+        "2026-05-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Jo 19, 26-27",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Pendente da cruz, disse Jesus ao discípulo que ele amava: Eis a tua mãe!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-09",
+        "2026-05-25"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 26, 4",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Ao Senhor eu peço apenas uma coisa, e é só isto que eu desejo: habitar no santuário do Senhor por toda a minha vida.",
+      "textoLatim": "Unam pétii a Dómino, hanc requíram: ut inhábitem in domo Dómini ómnibus diébus vitae meae. (Ps. 26, 4; ℣. Ps. 26, 1a. 1b. 2ab. 3ab. 9ab. 9cd. 11. 13. 14)",
+      "melodia": "https://gradualromano.com.br/a/bem-aventurada-virgem-maria-mae-da-igreja-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-09",
+        "2026-05-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor, tendo recebido o penhor da redenção e da vida, nós vos pedimos que a vossa Igreja, com o auxílio materno da Virgem Maria, leve a todas as nações o anúncio do Evangelho e encha toda a terra com a efusão do Espírito Santo. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-09",
+        "2026-05-25"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-05-25",
+      "slot": "feria",
+      "descricao": "Memória (ordemDestaque 40) assume o dia com liturgia totalmente própria (leituras, salmo e evangelho próprios); a féria estrutural tc-s8-seg (ordem 10) fica suprimida neste ano (sem conteúdo)."
+    },
+    {
+      "data": "2025-06-09",
+      "slot": "aclamacao",
+      "descricao": "A aclamação própria da Memória tem redação diferente entre anos: 2026 (“Ó feliz Virgem, que geraste o Senhor; ó santa Mãe da Igreja, que nos alimenta com o Espírito do teu Filho, Jesus Cristo.”, ref. Lc 1, 28) e 2025 (“Sois feliz, Virgem santa, que gerastes o Senhor! Ó bendita Mãe da Igreja, alimentais em todos nós o Espírito de Jesus!”, sem referência na fonte). Mantida a redação de 2026 e registrada a divergência."
+    },
+    {
+      "data": "2025-06-09",
+      "slot": "feria",
+      "descricao": "No calendário de 2025 coincidem a Memória da Mãe da Igreja e a Memória de São José de Anchieta (ambas ordemDestaque 40); o PT celebrou a Mãe da Igreja, assumindo o dia com liturgia própria. A féria tc-s10-seg e a memória de São José de Anchieta ficam sem conteúdo nesta data."
+    }
+  ]
+}

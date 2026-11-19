@@ -1,0 +1,228 @@
+{
+  "slug": "adv-s3-seg",
+  "nome": "Segunda-feira da 3ª Semana do Advento",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Jr 31, 10; Is 35, 4",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Ó nações, escutai a palavra do Senhor e levai-a até os confins da terra: Eis que chega o nosso Salvador, não tenhais medo!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-15"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Fl 4, 4-5; Cf. Bíblia CNBB: Fl 4, 5; Cf. LH: Sl 84, 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Alegrai-vos sempre no Senhor! Repito, alegrai-vos! O Senhor está próximo. Seja a vossa amabilidade conhecida de todos! O Senhor está próximo. Sl. Favorecestes, ó Senhor, a vossa terra, libertastes os cativos de Jacó.",
+      "textoLatim": "Gaudéte in Dómino semper: íterum dico, gaudéte: modéstia vestra nota sit ómnibus homínibus: Dóminus prope est. Nihil sollíciti sitis: sed in omni oratióne petitiónes vestrae innotéscant apud Deum. Ps. Benedixísti, Dómine, terram tuam: avertísti captivitátem Iacob. (Phil. 4, 4. 5; Ps. 84)",
+      "melodia": "https://gradualromano.com.br/a/3o-domingo-do-advento-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-15"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Inclinai, Senhor, o vosso ouvido de Pai à voz da nossa súplica, e iluminai as trevas do nosso coração com a visita do vosso Filho. Ele, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-15"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Nm 24, 2-7. 15-17a",
+      "titulo": "Leitura do Livro dos Números",
+      "refrao": "",
+      "texto": "Leitura do Livro dos Números\n\nNaqueles dias, 2Balaão levantou os olhos e viu Israel acampado por tribos. O espírito de Deus veio sobre ele, 3e Balaão pronunciou seu poema: “Oráculo de Balaão, filho de Beor, oráculo do homem que tem os olhos abertos; 4oráculo daquele que ouve as palavras de Deus, que vê o que o poderoso lhe faz ver, que cai, e seus olhos se abrem.\n\n5Como são belas as tuas tendas, ó Jacó, e as tuas moradas, ó Israel! 6Elas se estendem como vales, como jardins ao longo de um rio, como aloés que o Senhor plantou, como cedros junto das águas. 7A água transborda de seus cântaros, e sua semente é ricamente regada. Seu rei é mais poderoso do que Agag, seu reino está em ascensão”.\n\n15E Balaão continuou pronunciando o seu poema: “Oráculo de Balaão, filho de Beor, oráculo do homem que tem os olhos abertos, 16oráculo daquele que ouve as palavras de Deus, e conhece os pensamentos do Altíssimo, que vê o que o Poderoso lhe faz ver, que cai, e seus olhos se abrem.\n\n17aEu o vejo, mas não agora; e o contemplo, mas não de perto. Uma estrela sai de Jacó, e um cetro se levanta de Israel”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-15"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 24(25), 4bc-5ab. 6-7bc. 8-9 (R. 4b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Fazei-me conhecer a vossa estrada, ó Senhor!",
+      "texto": "Mostrai-me, ó Senhor, vossos caminhos, e fazei-me conhecer a vossa estrada! Vossa verdade me oriente e me conduza, porque sois o Deus da minha salvação.\nRecordai, Senhor meu Deus, vossa ternura e a vossa compaixão que são eternas! De mim lembrai-vos, porque sois misericórdia e sois bondade sem limites, ó Senhor!\nO Senhor é piedade e retidão, e reconduz ao bom caminho os pecadores. Ele dirige os humildes na justiça, e aos pobres ele ensina o seu caminho.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/OfQM-HkEUmg?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-15"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 84, 8",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Mostrai-nos, ó Senhor, vossa bondade e a vossa salvação nos concedei!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-15"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 21, 23-27",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 23Jesus voltou ao Templo. Enquanto ensinava, os sumos sacerdotes e os anciãos do povo aproximaram-se dele e perguntaram: “Com que autoridade fazes estas coisas? Quem te deu tal autoridade?”\n\n24Jesus respondeu-lhes: “Também eu vos farei uma pergunta. Se vós me responderdes, também eu vos direi com que autoridade faço estas coisas. 25Donde vinha o batismo de João? Do céu ou dos homens?”\n\nEles refletiam entre si: “Se dissermos: ‘Do céu’, ele nos dirá: ‘Por que não acreditastes nele?’ 26Se dissermos: ‘Dos homens’, temos medo do povo, pois todos têm João Batista na conta de profeta”. 27Eles então responderam a Jesus: “Não sabemos”. Ao que Jesus também respondeu: “Eu também não vos direi com que autoridade faço estas coisas”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-15"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 84, 2-3a",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Favorecestes, ó Senhor, a vossa terra, libertastes os cativos de Jacó. Perdoastes o pecado ao vosso povo.",
+      "textoLatim": "Benedixísti, Dómine, terram tuam: avertísti captivitátem Iacob: remisísti iniquitátem plebis tuae. (Ps. 84, 2)",
+      "melodia": "https://gradualromano.com.br/a/3o-domingo-do-advento-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-15"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Aceitai, Senhor, os dons que vos oferecemos dentre os bens que nos destes; e os santos mistérios, que nos dais celebrar no tempo, se convertam para nós em prêmio de redenção eterna. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-15"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 105, 4-5; Is 38, 3",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Vinde, Senhor, visitai-nos na paz, para que nos alegremos de todo o coração na vossa presença.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-15"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Is 35, 4",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Dizei aos desanimados: coragem, não temais; eis que chega o nosso Deus, ele mesmo nos salvará.",
+      "textoLatim": "Dicite: Pusillánimes confortámini, et nolíte timére: ecce Deus noster véniet, et salvábit nos. (Cf. Is. 35, 4; ℣. Cant. Isaiae 35, 1. 2cd. 2ef. 3. 5. 6ab. 6cd. 7ab)",
+      "melodia": "https://gradualromano.com.br/a/3o-domingo-do-advento-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-15"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Fazei frutificar em nós, Senhor, a participação nos vossos mistérios; eles nos levem a amar desde agora os bens do céu e, caminhando entre as coisas que passam, abraçar as que não passam. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-15"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

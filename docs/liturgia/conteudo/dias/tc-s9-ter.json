@@ -1,0 +1,118 @@
+{
+  "slug": "tc-s9-ter",
+  "nome": "Terça-feira da 9ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "2Pd 3, 12-15a. 17-18",
+      "titulo": "Leitura da Segunda Carta de São Pedro",
+      "refrao": "",
+      "texto": "Leitura da Segunda Carta de São Pedro\n\nCaríssimos, 12esperais com anseio a vinda do Dia de Deus, quando os céus em chama se vão derreter, e os elementos, consumidos pelo fogo, se fundirão? 13O que nós esperamos, de acordo com a sua promessa, são novos céus e uma nova terra, onde habitará a justiça. 14Caríssimos, vivendo nesta esperança, esforçai-vos para que ele vos encontre numa vida pura e sem mancha e em paz. 15aConsiderai também como salvação a longanimidade de nosso Senhor. 17Vós, portanto, bem-amados, sabendo disto com antecedência, precavei-vos, para não suceder que, levados pelo engano destes ímpios, percais a própria firmeza. 18Antes procurai crescer na graça e no conhecimento de nosso Senhor e Salvador Jesus Cristo. A ele seja dada a glória, desde agora, até ao dia da eternidade. Amém.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-02"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 89(90), 2. 3-4. 10. 14 e 16 (R. 1)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Ó Senhor, vós fostes sempre um refúgio para nós!",
+      "texto": "Já bem antes que as montanhas fossem feitas ou a terra e o mundo se formassem, desde sempre e para sempre vós sois Deus.\nVós fazeis voltar ao pó todo mortal, quando dizeis: “Voltai ao pó, filhos de Adão!” Pois mil anos para vós são como ontem, qual vigília de uma noite que passou.\nPode durar setenta anos nossa vida, os mais fortes talvez cheguem a oitenta; a maior parte é ilusão e sofrimento: passam depressa e também nós assim passamos.\nSaciai-nos de manhã com vosso amor, e exultaremos de alegria todo o dia! Manifestai a vossa obra a vossos servos, e a seus filhos revelai a vossa glória!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/rWBRGR6UzsE?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-02"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Tb 2, 9-14",
+      "titulo": "Leitura do Livro de Tobias",
+      "refrao": "",
+      "texto": "Leitura do Livro de Tobias\n\nEu, Tobias, na noite de Pentecostes, depois de ter sepultado um morto, 9tomei banho, entrei no pátio de minha casa e deitei-me, junto à parede do pátio, deixando o rosto descoberto por causa do calor. 10Não sabia que, na parede, por cima de mim, havia pardais aninhados. Seu excremento quente caiu nos meus olhos e provocou manchas brancas. Fui procurar os médicos para me tratarem. Quanto mais remédios me aplicavam, mais meus olhos se obscureciam com as manchas, até que fiquei completamente cego. Durante quatro anos estive privado da vista. Todos os meus irmãos se afligiram por minha causa. Aicar cuidou do meu sustento, durante dois anos, até que partiu para Elimaida.\n\n11Naquela ocasião, Ana, minha mulher, dedicou-se a trabalhos femininos, tecendo lã. 12Entregava o produto aos patrões e estes lhe pagavam o salário. No sétimo dia do mês de Distros, ela separou a peça de tecido que estava pronta, e mandou-a aos patrões. Estes pagaram-lhe todo o salário e ainda lhe deram um cabrito para a mesa.\n\n13Quando entrou em minha casa, o cabrito começo a balar. Chamei minha mulher e perguntei-lhe: “De onde vem este cabrito? Não terá sido roubado? Devolve-o a seus donos, pois não temos o direito de comer coisa alguma roubada”. 14Ela respondeu-me: “É um presente que me foi dado além do salário”. Mas não acreditei nela e insisti que o devolvesse aos patrões, ficando bastante contrariado por causa disso. Ela então replicou: “Onde estão as tuas esmolas? Onde estão as tuas obras de justiça? Vê-se bem em ti o que elas são!”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-06-06"
+      ],
+      "observacao": "Variante ferial I (ano ímpar)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 111",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O coração do justo é firme e confiante no Senhor.",
+      "texto": "Feliz o homem que respeita o Senhor e que ama com carinho a sua lei! Sua descendência será forte sobre a terra, abençoada a geração dos homens retos!\nEle não teme receber notícias más: confiando em Deus, seu coração está seguro. Seu coração está tranquilo e nada teme, e confusos há de ver seus inimigos.\nEle reparte com os pobres os seus bens, permanece para sempre o bem que fez, e crescerão a sua glória e seu poder.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/UOIOEvmYRuo?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-06-06"
+      ],
+      "observacao": "Variante ferial I (ano ímpar)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Ef 1, 17-18",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Que o Pai do Senhor Jesus Cristo nos dê do saber o Espírito, para que conheçais a esperança, reservada para vós, como herança!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 12, 13-17",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 13as autoridades mandaram alguns fariseus e alguns partidários de Herodes, para apanharem Jesus em alguma palavra. 14Quando chegaram, disseram a Jesus: “Mestre, sabemos que tu és verdadeiro, e não dás preferência a ninguém. Com efeito, tu não olhas para as aparências do homem, mas ensinas, com verdade, o caminho de Deus. Dize-nos: É lícito ou não pagar o imposto a César? Devemos pagar ou não?” 15Jesus percebeu a hipocrisia deles, e respondeu: “Por que me tentais? Trazei-me uma moeda para que eu a veja”. 16Eles levaram a moeda, e Jesus perguntou: “De quem é a figura e a inscrição que estão nessa moeda?” Eles responderam: “De César”. 17Então Jesus disse: “Dai, pois, a César o que é de César, e a Deus o que é de Deus”. E eles ficaram admirados com Jesus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-02"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

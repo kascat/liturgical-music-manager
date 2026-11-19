@@ -1,0 +1,122 @@
+{
+  "slug": "tc-s15-qua",
+  "nome": "Quarta-feira da 15ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-09",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Is 10, 5-7. 13-16",
+      "titulo": "Leitura do Livro do Profeta Isaías",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Isaías\n\nAssim fala o Senhor: 5“Ai de Assur, vara de minha cólera, bastão em minhas mãos, instrumento de minha indignação! 6Eu o envio contra uma nação ímpia e ordeno-lhe, contra um povo que me excita à ira, que o submeta à pilhagem e ao saque, que o calque aos pés como lama nas ruas.\n\n7Mas ele assim não pensava, seu propósito não era esse; pelo contrário, sua intenção era esmagar e exterminar não poucas nações. 13Pois diz o rei da Assíria: ‘Realizei isso pela força da minha mão e com minha sagacidade, pois tenho experiência; aboli as fronteiras dos povos, saqueei seus tesouros, e derrubei de golpe os ocupantes de altos postos; 14minha mão empalmou como um ninho a riqueza dos povos; e como se apanha uma ninhada de ovos, assim ajuntei eu os povos da terra, e não houve quem batesse asa ou abrisse o bico e desse um pio’.\n\n15Mas acaso gloria-se o machado, em detrimento do lenhador que com ele corta? Ou se exalta a serra contra o serrador que a maneja? Como se a vara movesse quem a levanta e um bastão erguesse aquele que não é madeira. 16Por isso, enviará o Dominador, Senhor dos exércitos, contra aqueles fortes guerreiros o raquitismo; e abalará sua glória com convulsões que queimam como fogo”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-07-13",
+        "2026-07-15"
+      ],
+      "observacao": "Ferial II. Em 2026-07-15 a memória de São Boaventura assume o dia; a féria fornece as leituras ferais. Variante I pendente. Antífonas/orações de extensão do 15º Domingo a preencher em ano de féria pura."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 93(94), 5-6. 7-8. 9-10. 14-15 (R. 14a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor não rejeita o seu povo.",
+      "texto": "Eis que oprimem, Senhor, vosso povo e humilham a vossa herança; estrangeiro e viúva trucidam, e assassinam o pobre e o órfão!\nEles dizem: “O Senhor não nos vê e o Deus de Jacó não percebe!” Entendei, ó estultos do povo; insensatos, quando é que vereis?\nO que fez o ouvido não ouve? Quem os olhos formou, não verá? Quem educa as nações, não castiga? Quem os homens ensina, não sabe?\nO Senhor não rejeita o seu povo e não pode esquecer sua herança: voltarão a juízo as sentenças; quem é reto andará na justiça.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/gaV5QYP-Pac?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-07-13",
+        "2026-07-15"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Ex 3, 1-6. 9-12",
+      "titulo": "Leitura do Livro do Êxodo",
+      "refrao": "",
+      "texto": "Leitura do Livro do Êxodo\n\nNaqueles dias, 1Moisés apascentava o rebanho de Jetro, seu sogro, sacerdote de Madiã. Levou um dia, o rebanho deserto adentro e chegou ao monte de Deus, o Horeb. 2Apareceu-lhe o anjo do Senhor numa chama de fogo, do meio de uma sarça. Moisés notou que a sarça estava em chamas, mas não se consumia, e disse consigo: 3“Vou aproximar-me desta visão extraordinária, para ver porque a sarça não se consome”. 4O Senhor viu que Moisés se aproximava para observar e chamou-o do meio da sarça dizendo: “Moisés! Moisés!” Ele respondeu: “Aqui estou”. 5E Deus disse: “Não te aproximes! Tira as sandálias dos pés, porque o lugar onde estás é uma terra santa”. 6E acrescentou: “Eu sou o Deus de teus pais, o Deus de Abraão, o Deus de Isaac e o Deus de Jacó”. Moisés cobriu o rosto, pois temia olhar para Deus. 9E agora, o clamor dos filhos de Israel chegou até mim, e vi a opressão que os egípcios fazem pesar sobre eles. 10Mas vai, eu te envio ao Faraó, para que faças sair do Egito o meu povo, os filhos de Israel”. 11E Moisés disse a Deus: “Quem sou eu para ir ao Faraó e fazer sair os filhos de Israel do Egito?” 12Deus lhe disse: “Eu estarei contigo; e este será o sinal de que fui eu que te enviei: quando tiveres tirado do Egito o povo, vós servireis a Deus sobre esta montanha”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-07-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 102(103), 1-2. 3-4. 6-7 (R. 8a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor é indulgente, é favorável.",
+      "texto": "Bendize, ó minha alma, ao Senhor, e todo o meu ser, seu santo nome! Bendize, ó minha alma, ao Senhor, não te esqueças de nenhum de seus favores!\nPois ele te perdoa toda culpa, e cura toda a tua enfermidade; da sepultura ele salva a tua vida e te cerca de carinho e compaixão.\nO Senhor realiza obras de justiça e garante o direito aos oprimidos; revelou os seus caminhos a Moisés, e aos filhos de Israel, seus grandes feitos.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/Bj5khC7vuIo?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-07-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Mt 11, 25",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Graças te dou, ó Pai, Senhor do céu e da terra, pois revelaste os mistérios do teu Reino aos pequeninos, escondendo-os aos doutores!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-07-13",
+        "2026-07-15"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 11, 25-27",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\n25Naquele tempo, Jesus pôs-se a dizer: “Eu te louvo, ó Pai, Senhor do céu e da terra, porque escondeste estas coisas aos sábios e entendidos e as revelaste aos pequeninos. 26Sim, Pai, porque assim foi do teu agrado. 27Tudo me foi entregue por meu Pai, e ninguém conhece o Filho, senão o Pai, e ninguém conhece o Pai, senão o Filho e aquele a quem o Filho o quiser revelar”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-07-13",
+        "2026-07-15"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

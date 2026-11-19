@@ -1,0 +1,120 @@
+{
+  "slug": "tc-s28-qui",
+  "nome": "Quinta-feira da 28ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Rm 3, 21-30",
+      "titulo": "Leitura da Carta de São Paulo aos Romanos",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Romanos\n\nIrmãos, 21agora, sem depender do regime da Lei, a justiça de Deus se manifestou, atestada pela Lei e pelos Profetas; 22justiça de Deus essa, que se realiza mediante a fé em Jesus Cristo, para todos os que têm a fé. Pois diante desta justiça não há distinção: 23todos pecaram e estão privados da glória de Deus, 24e a justificação se dá gratuitamente, por sua graça, realizada em Jesus Cristo.\n\n25Deus destinou Jesus Cristo a ser, por seu próprio sangue, instrumento de expiação mediante a realidade da fé. Assim Deus mostrou sua justiça em ter deixado sem castigo os pecados cometidos outrora, 26no tempo de sua tolerância. Assim ainda ele demonstra sua justiça no tempo presente, para ser ele mesmo justo, e tornar justo aquele que vive a partir da fé em Jesus.\n\n27Onde estaria, então, o direito de alguém se gloriar? — Foi excluído. Por qual lei? Pela lei das obras? — Absolutamente não, mas, sim, pela lei da fé. 28Com efeito, julgamos que o homem é justificado pela fé, sem a prática da Lei judaica. 29Acaso Deus é só dos judeus? Não é também Deus dos pagãos? Sim, é também Deus dos pagãos. 30Pois Deus é um só.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-16"
+      ],
+      "observacao": "Ferial I. Variante II pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 129(130), 1-2. 3-4. 5-6 (R. 7)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "No Senhor se encontra toda graça e copiosa redenção!",
+      "texto": "Das profundezas eu clamo a vós, Senhor, escutai a minha voz! Vossos ouvidos estejam bem atentos ao clamor da minha prece!\nSe levardes em conta nossas faltas, quem haverá de subsistir? Mas em vós se encontra o perdão, eu vos temo e em vós espero.\nNo Senhor ponho a minha esperança, espero em sua palavra. A minh’alma espera no Senhor mais que o vigia pela aurora.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/2nKOjYW66hE?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-16"
+      ],
+      "observacao": "Ferial I. Variante II pendente."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 14, 6",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Sou o Caminho, a Verdade e a Vida, ninguém vem ao Pai, senão por mim.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 11, 47-54",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, disse o Senhor: 47“Ai de vós, porque construís os túmulos dos profetas; no entanto, foram vossos pais que os mataram. 48Com isso, vós sois testemunhas e aprovais as obras de vossos pais, pois eles mataram os profetas e vós construís os túmulos.\n\n49É por isso que a sabedoria de Deus afirmou: Eu lhes enviarei profetas e apóstolos, e eles matarão e perseguirão alguns deles, 50a fim de que se peçam contas a esta geração do sangue de todos os profetas, derramado desde a criação do mundo, 51desde o sangue de Abel até o sangue de Zacarias, que foi morto entre o altar e o santuário. Sim, eu vos digo: serão pedidas contas disso a esta geração. 52Ai de vós, mestres da Lei, porque tomastes a chave da ciência. Vós mesmos não entrastes, e ainda impedistes os que queriam entrar”.\n\n53Quando Jesus saiu daí, os mestres da Lei e os fariseus começaram a tratá-lo mal, e a provocá-lo sobre muitos pontos. 54Armavam ciladas, para pegá-lo de surpresa, por qualquer palavra que saísse de sua boca.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Ef 1, 1-10",
+      "titulo": "Início da Carta de São Paulo aos Efésios",
+      "refrao": "",
+      "texto": "Início da Carta de São Paulo aos Efésios\n\n1Paulo, apóstolo de Cristo Jesus pela vontade de Deus, aos santos e fiéis em Cristo Jesus: 2a vós, graça e paz, da parte de Deus, nosso Pai, e do Senhor Jesus Cristo. 3Bendito seja Deus, Pai de nosso Senhor Jesus Cristo. Ele nos abençoou com toda a bênção do seu Espírito em virtude de nossa união com Cristo, no céu. 4Em Cristo, ele nos escolheu, antes da fundação do mundo, para que sejamos santos e irrepreensíveis sob o seu olhar, no amor. 5Ele nos predestinou para sermos seus filhos adotivos por intermédio de Jesus Cristo, conforme a decisão da sua vontade, 6para o louvor da sua glória e da graça com que ele nos cumulou no seu Bem-amado. 7Pelo seu sangue, nós somos libertados. Nele, as nossas faltas são perdoadas, segundo a riqueza da sua graça, 8que Deus derramou profusamente sobre nós, abrindo-nos a toda a sabedoria e prudência. 9Ele nos fez conhecer o mistério da sua vontade, o desígnio benevolente que de antemão determinou em si mesmo, 10para levar à plenitude o tempo estabelecido e recapitular, em Cristo, o universo inteiro: tudo o que está nos céus e tudo o que está sobre a terra.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-10-13",
+        "2024-10-17"
+      ],
+      "observacao": "Ferial II (ano par). Em 2024 (17/10) a memória de Santo Inácio de Antioquia usa as leituras ferais."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 97 (98), 1. 2-3ab. 3cd-4. 5-6 (R. 2a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor fez conhecer seu poder salvador perante as nações.",
+      "texto": "Cantai ao Senhor Deus um canto novo, porque ele fez prodígios! Sua mão e o seu braço forte e santo alcançaram-lhe a vitória.\nO Senhor fez conhecer a salvação, e às nações, sua justiça; recordou o seu amor sempre fiel pela casa de Israel.\nOs confins do universo contemplaram a salvação do nosso Deus. Aclamai o Senhor Deus, ó terra inteira, alegrai-vos e exultai!\nCantai salmos ao Senhor ao som da harpa e da cítara suave! Aclamai, com os clarins e as trombetas, ao Senhor, o nosso Rei!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/s8czVr0PRmc?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-10-13",
+        "2024-10-17"
+      ],
+      "observacao": "Ferial II (ano par). Referência detalhada do PT (formato novo, 17/10/2024)."
+    }
+  ],
+  "divergencias": []
+}

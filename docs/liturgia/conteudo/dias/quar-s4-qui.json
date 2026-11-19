@@ -1,0 +1,234 @@
+{
+  "slug": "quar-s4-qui",
+  "nome": "Quinta-feira da 4ª Semana da Quaresma",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 104, 3-4",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Exulte o coração que busca a Deus! Procurai o Senhor Deus e seu poder, buscai constantemente a sua face.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 104, 3-4; Cf. LH: Sl 104, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Exulte o coração que busca a Deus! Procurai o Senhor Deus e seu poder, buscai constantemente a sua face. Sl. Dai graças ao Senhor, gritai seu nome, anunciai entre as nações seus grandes feitos!",
+      "textoLatim": "Laetétur cor quaeréntium Dóminum: quaérite Dóminum, et confirmámini: quaérite fáciem eius semper. Ps. Confitémini Dómino, et invocáte nomen eius: annuntiáte inter gentes ópera eius. (Ps. 104, 3. 4 et 1)",
+      "melodia": "https://gradualromano.com.br/a/5a-feira-da-4a-semana-da-quaresma-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Nós vos pedimos, ó Deus de bondade, que, purificados pela penitência e renovados pelas boas obras, possamos perseverar nos vossos mandamentos e chegar revigorados às festas pascais. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Ex 32, 7-14",
+      "titulo": "Leitura do Livro do Êxodo",
+      "refrao": "",
+      "texto": "Leitura do Livro do Êxodo\n\nNaqueles dias, 7o Senhor falou a Moisés: “Vai, desce, pois corrompeu-se o teu povo, que tiraste da terra do Egito. 8Bem depressa desviaram-se do caminho que lhes prescrevi. Fizeram para si um bezerro de metal fundido, inclinaram-se em adoração diante dele e ofereceram-lhe sacrifícios, dizendo: ‘Estes são os teus deuses, Israel, que te fizeram sair do Egito!’”\n\n9E o Senhor disse ainda a Moisés: “Vejo que este é um povo de cabeça dura. 10Deixa que minha cólera se inflame contra eles e que eu os extermine. Mas de ti farei uma grande nação”. 11Moisés, porém, suplicava ao Senhor seu Deus, dizendo: “Por que, ó Senhor, se inflama a tua cólera contra o teu povo, que fizeste sair do Egito com grande poder e mão forte? 12Não permitas, te peço, que os egípcios digam: ‘Foi com má intenção que ele os tirou, para fazê-los perecer nas montanhas e exterminá-los da face da terra’. Aplaque-se a tua ira e perdoa a iniquidade do teu povo.\n\n13Lembra-te de teus servos Abraão, Isaac e Israel, com os quais te comprometeste por juramento, dizendo: ‘Tornarei os vossos descendentes tão numerosos como as estrelas do céu; e toda esta terra de que vos falei, eu a darei aos vossos descendentes como herança para sempre”’. 14E o Senhor desistiu do mal que havia ameaçado fazer ao seu povo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 105(106), 19-20. 21-22. 23 (R. 4a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Lembrai-vos de nós, ó Senhor, segundo o amor para com vosso povo!",
+      "texto": "Construíram um bezerro no Horeb e adoraram uma estátua de metal; eles trocaram o seu Deus, que é sua glória, pela imagem de um boi que come feno.\nEsqueceram-se do Deus que os salvara, que fizera maravilhas no Egito; no país de Cam fez tantas obras admiráveis, no Mar Vermelho, tantas coisas assombrosas.\nAté pensava em acabar com sua raça, se não tivesse Moisés, o seu eleito, interposto, intercedendo junto a ele, para impedir que sua ira os destruísse.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/nor1z0wmYz8?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 3, 16",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Jesus Cristo, sois bendito, sois o Ungido de Deus Pai!",
+      "texto": "Deus o mundo tanto amou, que lhe deu seu próprio Filho, para que todo o que nele crer encontre vida eterna.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 5, 31-47",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\nNaquele tempo, disse Jesus aos judeus: 31“Se eu der testemunho de mim mesmo, meu testemunho não vale. 32Mas há um outro que dá testemunho de mim, e eu sei que o testemunho que ele dá de mim é verdadeiro. 33Vós mandastes mensageiros a João, e ele deu testemunho da verdade. 34Eu, porém, não dependo do testemunho de um ser humano. Mas falo assim para a vossa salvação. 35João era uma lâmpada que estava acesa e a brilhar, e vós com prazer vos alegrastes por um tempo com a sua luz.\n\n36Mas eu tenho um testemunho maior que o de João; as obras que o Pai me concedeu realizar. As obras que eu faço dão testemunho de mim, mostrando que o Pai me enviou. 37E também o Pai que me enviou dá testemunho a meu favor. Vós nunca ouvistes sua voz, nem vistes sua face, 38e sua palavra não encontrou morada em vós, pois não acreditais naquele que ele enviou. 39Vós examinais as Escrituras, pensando que nelas possuís a vida eterna. No entanto, as Escrituras dão testemunho de mim, 40mas não quereis vir a mim para ter a vida eterna! 41Eu não recebo a glória que vem dos homens. 42Mas eu sei que não tendes em vós o amor de Deus. 43Eu vim em nome do meu Pai, e vós não me recebeis. Mas, se um outro viesse em seu próprio nome, a este vós o receberíeis.\n\n44Como podereis acreditar, vós que recebeis glória uns dos outros e não buscais a glória que vem do único Deus? 45Não penseis que eu vos acusarei diante do Pai. Há alguém que vos acusa: Moisés, no qual colocais a vossa esperança. 46Se acreditásseis em Moisés, também acreditaríeis em mim, pois foi a respeito de mim que ele escreveu. 47Mas se não acreditais nos seus escritos, como acreditareis então nas minhas palavras?”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Ex. 32, 11. 12. 13. 14",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Moisés, porém, suplicou ao Senhor, seu Deus, dizendo: Por que se inflama, ó Senhor, tua ira contra teu povo? Desiste do ardor de tua ira, e abandona a ameaça contra teu povo. Lembra-te de Abraão, Isaac e Israel, teus servos, aos quais juraste por ti mesmo. E o Senhor desistiu do mal que prometeu fazer a seu povo.",
+      "textoLatim": "Precátus est Móyses in conspéctu Dómini Dei sui, et dixit. Precátus est Móyses in conspéctu Dómini Dei sui, et dixit: quare, Dómine, irásceris in pópulo tuo? Parce irae ánimae tuae: meménto Abraham, Isaac et Iacob, quibus iurásti dare terram fluéntem lac et mel. Et placátus factus est Dóminus de malignitáte, quam dixit fácere pópulo suo. (Cf. Ex. 32, 11. 12. 13. 14)",
+      "melodia": "https://gradualromano.com.br/a/5a-feira-da-4a-semana-da-quaresma-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-03"
+      ],
+      "observacao": "Fonte traz a referência do texto latino como “Cf. Ex.” (sem o “MR”)."
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Concedei, ó Deus todo-poderoso, que o dom oferecido neste sacrifício liberte-nos de todo o mal e fortifique a nossa fraqueza. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jr 31, 33",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Imprimirei minha lei em suas entranhas, e hei de escrevê-la em seu coração; serei seu Deus e eles serão meu povo, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 70, 16. 17. 18",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Cantarei vossos portentos, ó Senhor, lembrarei vossa justiça sem igual! Vós me ensinastes desde a minha juventude, e até hoje canto as vossas maravilhas. E na velhice, com os meus cabelos brancos, eu vos suplico, ó Senhor, não me deixeis!",
+      "textoLatim": "Domine, memorábor iustítiae tuae solíus: Deus, docuísti me a iuventúte mea, et usque in senéctam et sénium, Deus, ne derelínquas me. (Ps. 70, 16. 17. 18; ℣. Ps. 70, 1. 2. 3. 5. 6. 12. 14. 23)",
+      "melodia": "https://gradualromano.com.br/a/5a-feira-da-4a-semana-da-quaresma-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor, por estes sacramentos que recebemos, purificai-nos de toda a culpa, para que, libertos da opressão do pecado, nos alegremos com a plenitude do remédio celestial. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-03"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-04-03",
+      "slot": "",
+      "descricao": "Féria criada do zero: em 2026 (2026-03-19) esta data caiu na Solenidade de São José, cujo conteúdo está em `sao-jose`. H1 do PT = “5ª feira da 4ª Semana da Quaresma”."
+    }
+  ]
+}

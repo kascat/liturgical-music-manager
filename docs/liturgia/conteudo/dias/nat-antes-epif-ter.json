@@ -1,0 +1,294 @@
+{
+  "slug": "nat-antes-epif-ter",
+  "nome": "Terça-feira do Tempo do Natal antes da Epifania",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 117, 26-27",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Bendito o que vem em nome do Senhor: Deus é o Senhor, ele nos ilumina.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-01-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sb 18, 14-15; Sl 92",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "De fato, quando um tranquilo silêncio envolvia todas as coisas e a noite chegava ao meio do seu curso, a tua Palavra toda-poderosa, vinda do céu, do seu trono real, precipitou-se. (Cf. Bíblia CNBB: Sb 18, 14. 15a) Sl. Deus é Rei e se vestiu de majestade, revestiu-se de poder e de esplendor!",
+      "textoLatim": "Dum médium siléntium tenérent ómnia, et nox in suo cursu médium iter habéret, omnípotens sermo tuus, Dómine, de caelis a regálibus sédibus venit. Ps. Dóminus regnávit, decórem indútus est: indútus est Dóminus fortitúdinem, et praecínxit se. (Sap. 18, 14-15; Ps 92)",
+      "melodia": "https://gradualromano.com.br/a/4-de-janeiro-antes-da-epifania-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-01-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Is 9, 6; Cf. LH: Sl 97",
+      "titulo": "Antífona de entrada (Gradual, opção 2)",
+      "refrao": "",
+      "texto": "Um menino nasceu para nós: um filho nos foi dado! O poder repousa nos seus ombros. Ele será chamado “Mensageiro do Conselho de Deus”. (Cf. MR: Is 9, 6) Sl. Cantai ao Senhor Deus um canto novo, porque ele fez prodígios! (Cf. LH: Sl 97)",
+      "textoLatim": "Puer natus est nobis, et fílius datus est nobis: cuius impérium super húmerum eius: et vocábitur nomen eius, magni consílii Angelus. Ps. Cantáte Dómino cánticum novum: quia mirabília fecit. (Is. 9, 6; Ps. 97)",
+      "melodia": "https://gradualromano.com.br/a/4-de-janeiro-antes-da-epifania-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-01-03"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, quisestes que a humanidade do vosso Filho, nascendo da Virgem Maria, não fosse submetida à humilhação do homem decaído. Concedei que, participando desta nova criação, sejamos libertados da antiga culpa. Por nosso Senhor Jesus Cristo, vosso Filho, na unidade do Espírito Santo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-01-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "1Jo 2, 29–3, 6",
+      "titulo": "Leitura da Primeira Carta de São João",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São João\n\nCaríssimos: 29Já que sabeis que ele é justo, sabei também que todo aquele que pratica a justiça nasceu dele. 3, 1Vede que grande presente de amor o Pai nos deu: de sermos chamados filhos de Deus! E nós o somos! Se o mundo não nos conhece, é porque não conheceu o Pai. 2Caríssimos, desde já somos filhos de Deus, mas nem sequer se manifestou o que seremos! Sabemos que, quando Jesus se manifestar, seremos semelhantes a ele, porque o veremos tal como ele é. 3Todo o que espera nele, purifica-se a si mesmo, como também ele é puro. 4Todo o que comete pecado, comete também a iniquidade, porque o pecado é a iniquidade. 5Vós sabeis que ele se manifestou para tirar os pecados e que nele não há pecado. 6Todo aquele que peca mostra que não o viu, nem o conheceu.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-01-03"
+      ],
+      "observacao": "Leituras próprias da DATA (3 de janeiro). Ver divergencias."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 97(98), 1. 3cd-4. 5-6 (R. 3a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Os confins do universo contemplaram a salvação do nosso Deus.",
+      "texto": "Cantai ao Senhor Deus um canto novo, porque ele fez prodígios! Sua mão e o seu braço forte e santo alcançaram-lhe a vitória.\nOs confins do universo contemplaram a salvação do nosso Deus. Aclamai o Senhor Deus, ó terra inteira, alegrai-vos e exultai!\nCantai salmos ao Senhor ao som da harpa e da cítara suave! Aclamai, com os clarins e as trombetas, ao Senhor, o nosso Rei!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/ixFiNjrVBt8?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-01-03"
+      ],
+      "observacao": "Referência detalhada conforme o canônico irmão nat-antes-epif-sab (o PT abrevia como \"Sl 97\")."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 1, 14a. 12a",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "A Palavra se fez carne, entre nós ela habitou; e todos que a acolheram, de Deus filhos se tornaram.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-01-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 1, 29-34",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "29No dia seguinte, João viu Jesus aproximar-se dele e disse: “Eis o Cordeiro de Deus, que tira o pecado do mundo. 30Dele é que eu disse: Depois de mim vem um homem que passou à minha frente, porque existia antes de mim. 31Também eu não o conhecia, mas se eu vim batizar com água, foi para que ele fosse manifestado a Israel”.\n\n32E João deu testemunho, dizendo: “Eu vi o Espírito descer, como uma pomba do céu, e permanecer sobre ele. 33Também eu não o conhecia, mas aquele que me enviou a batizar com água me disse: ‘Aquele sobre quem vires o Espírito descer e permanecer, este é quem batiza com o Espírito Santo’. 34Eu vi e dou testemunho: Este é o Filho de Deus!”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-01-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 102, 2. 5b",
+      "titulo": "Antífona do Ofertório (Gradual)",
+      "refrao": "",
+      "texto": "Bendize, ó minha alma, ao Senhor, e todo o meu ser, seu santo nome! E te tornas sempre jovem como a águia! (Cf. LH: Sl 102, 2. 5b)",
+      "textoLatim": "Benedic ánima mea Dómino, et noli oblivísci omnes retributiónes eius: et renovábitur, sicut áquilae, iuvéntus tua. (Ps. 102, 2. 5)",
+      "melodia": "https://gradualromano.com.br/a/4-de-janeiro-antes-da-epifania-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-01-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 88, 12 e 15a",
+      "titulo": "Antífona do Ofertório (Gradual, opção 2)",
+      "refrao": "",
+      "texto": "É a vós que os céus pertencem, e a terra é também vossa! Vós fundastes o universo e tudo aquilo que contém. Vosso trono se baseia na justiça e no direito. (Cf. LH: Sl 88, 12 e 15a)",
+      "textoLatim": "Tui sunt caeli, et tua est terra: orbem terrárum, et plenitúdinem eius tu fundásti: iustítia et iudícium praeparátio sedis tuae. (Sl. 88, 12 et 15a)",
+      "melodia": "https://gradualromano.com.br/a/4-de-janeiro-antes-da-epifania-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-01-03"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Acolhei, ó Deus, nós vos pedimos, as oferendas do vosso povo, para que alcancemos nos celestes sacramentos o que professamos por nossa fé. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-01-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Ef 2, 4; Rm 8, 3",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Pela grande caridade com que nos amou, Deus nos mandou o seu Filho numa carne semelhante à do pecado.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-01-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 8, 2ab",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Ó Senhor nosso Deus, como é grande vosso nome por todo o universo! (Cf. LH: Sl 8, 2ab)",
+      "textoLatim": "Domine Dóminus noster, quam admirábile est nomen tuum in univérsa terra! (Ps. 8, 2ab; ℣. Ps 8, 2c. 3. 4. 5. 6-7a. 7b-8. 9)",
+      "melodia": "https://gradualromano.com.br/antifona?celebracao=3%C2%AA%20feira%20do%20Tempo%20do%20Natal%20antes%20da%20Epifania&tipo=comunhao&origem=romano&incipit=Domine%20D%C3%B3minus%20noster%2C%20quam%20admir%C3%A1bile%20est",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-01-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 97, 3cd",
+      "titulo": "Antífona da Comunhão (Gradual, opção 2)",
+      "refrao": "",
+      "texto": "Os confins do universo contemplaram a salvação do nosso Deus. (Cf. LH: Sl 97, 3cd)",
+      "textoLatim": "Vidérunt omnes fines terrae salutáre Dei nostri. (Ps. 97, 3cd; ℣. Ps. 97, 1ab. 1cd. 2. 3ab. 4. 5. 6. 7. 8-9a. 9bc)",
+      "melodia": "https://gradualromano.com.br/antifona?celebracao=3%C2%AA%20feira%20do%20Tempo%20do%20Natal%20antes%20da%20Epifania&tipo=comunhao&origem=romano&incipit=Vid%C3%A9runt%20omnes%20fines%20terrae%20salut%C3%A1re%20Dei",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-01-03"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Ó Deus, que pela nossa participação neste sacramento entrais em comunhão conosco, fazei que sua graça frutifique em nós e possamos conformar nossa vida aos dons que recebemos. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-01-03"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2023-01-03",
+      "slot": "leituras",
+      "descricao": "As férias do Tempo do Natal antes da Epifania são regidas pela DATA (não pelo dia da semana): o slug nat-antes-epif-ter (terça) ocorre em 2023-01-03 (data 3/1) e 2024-01-02 (data 2/1), com leituras diferentes. Canônico gravado com a data 3/1 (2023-01-03): 1Jo 2,29–3,6 / Sl 97 / Jo 1,29-34. A ocorrência de 2024-01-02 traz 1Jo 2,22-28 / Sl 97 / Jo 1,19-28."
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "slug": "tc-s12-qui",
+  "nome": "Quinta-feira da 12ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "2Rs 24, 8-17",
+      "titulo": "Leitura do Segundo Livro dos Reis",
+      "refrao": "",
+      "texto": "Leitura do Segundo Livro dos Reis\n\n8Joaquim tinha dezoito anos quando começou a reinar e reinou três meses em Jerusalém. Sua mãe chamava-se Noestã, filha de Elnatã, de Jerusalém. 9E ele fez o mal diante do Senhor, segundo tudo o que seu pai tinha feito. 10Naquele tempo, os oficiais de Nabucodonosor, rei da Babilônia, marcharam contra Jerusalém e a cidade foi sitiada. 11Nabucodonosor, rei da Babilônia, veio em pessoa atacar a cidade, enquanto seus soldados a sitiavam.\n\n12Então Joaquim, rei de Judá, apresentou-se ao rei da Babilônia, com sua mãe, seus servos, seus príncipes e seus eunucos. E o rei da Babilônia os fez prisioneiros.\n\nIsto aconteceu no oitavo ano do seu reinado. 13Nabucodonosor levou todos os tesouros do templo do Senhor e do palácio real, e quebrou todos os objetos de ouro que Salomão, rei de Israel, havia fabricado para o templo do Senhor, conforme o Senhor havia anunciado. 14Levou para o cativeiro Jerusalém inteira, todos os príncipes e todos os valentes do exército, num total de dez mil exilados, e todos os ferreiros e serralheiros; só deixou a população mais pobre do país.\n\n15Deportou Joaquim para a Babilônia, e do mesmo modo exilou de Jerusalém para a Babilônia a rainha-mãe, as mulheres do rei, seus eunucos e todos os nobres do país.  16Todos os homens fortes, num total de sete mil, os ferreiros e os serralheiros em número de mil, todos os homens capazes de empunhar armas, foram conduzidos para o exílio pelo rei da Babilônia. 17E, em lugar de Joaquim, ele nomeou seu tio paterno, Matanias, mudando-lhe o nome para Sedecias.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-25"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 78(79), 1-2. 3-5. 8-9 (R. 9b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Por vosso nome e vossa glória, libertai-nos, ó Senhor!",
+      "texto": "Invadiram vossa herança os infiéis, profanaram, ó Senhor, o vosso templo, Jerusalém foi reduzida a ruínas! Lançaram aos abutres como pasto os cadáveres dos vossos servidores; e às feras da floresta entregaram os corpos dos fiéis, vossos eleitos.\nDerramaram o seu sangue como água em torno das muralhas de Sião, e não houve quem lhes desse sepultura! Nós nos tornamos o opróbrio dos vizinhos, um objeto de desprezo e zombaria para os povos e àqueles que nos cercam. Mas até quando, ó Senhor, veremos isto? Conservareis eternamente a vossa ira? Como fogo arderá a vossa cólera?\nNão lembreis as nossas culpas do passado, mas venha logo sobre nós vossa bondade, pois estamos humilhados em extremo. Ajudai-nos, nosso Deus e Salvador! Por vosso nome e vossa glória, libertai-nos! Por vosso nome, perdoai nossos pecados!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/qRRsjm5pPuQ?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-25"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Gn 16, 6b-12. 15-16",
+      "titulo": "Leitura do Livro do Gênesis",
+      "refrao": "",
+      "texto": "Leitura do Livro do Gênesis\n\nNaqueles dias, 6bSarai maltratou tanto Agar que ela fugiu. 7Um anjo do Senhor, encontrando-a junto à fonte do deserto, no caminho de Sur, disse-lhe: 8“Agar, escrava de Sarai, de onde vens e para onde vais?” Ela respondeu: “Estou fugindo de Sarai, minha senhora”. 9E o anjo do Senhor lhe disse: “Volta para a tua senhora e sê submissa a ela”. 10E acrescentou: “Multiplicarei a tua descendência de tal forma, que não se poderá contar”. 11Disse, ainda, o anjo do Senhor: “Olha, estás grávida e darás à luz um filho e o chamarás Ismael, porque o Senhor te ouviu na tua aflição. 12Ele será indomável como um jumento selvagem, sua mão se levantará contra todos, e a mão de todos contra ele. E ele viverá separado de todos os seus irmãos”.\n\n15Agar deu à luz o filho de Abrão; e ele pôs o nome de Ismael ao filho que Agar lhe deu. 16Abrão tinha oitenta e seis anos, quando Agar deu à luz Ismael.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-26"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 105(106), 1-2. 3-4a. 4b-5 (R. 1a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Dai graças ao Senhor, porque ele é bom.",
+      "texto": "Dai graças ao Senhor, porque ele é bom, porque eterna é a sua misericórdia! Quem contará os grandes feitos do Senhor? Quem cantará todo o louvor que ele merece?\nFelizes os que guardam seus preceitos e praticam a justiça em todo o tempo! Lembrai-vos, ó Senhor, de mim, lembrai-vos, pelo amor que demonstrais ao vosso povo!\nVisitai-me com a vossa salvação, para que eu veja o bem-estar do vosso povo, e exulte na alegria dos eleitos, e me glorie com os que são vossa herança.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/pVU85H3rw7U?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-26"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 14, 23",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Quem me ama, realmente, guardará minha palavra e meu Pai o amará e a ele nós viremos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-26",
+        "2026-06-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 7, 21-29",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, disse Jesus aos seus discípulos: 21“Nem todo aquele que me diz: ‘Senhor, Senhor’, entrará no Reino dos Céus, mas o que põe em prática a vontade de meu Pai que está nos céus. 22Naquele dia, muitos vão me dizer: ‘Senhor, Senhor, não foi em teu nome que profetizamos? Não foi em teu nome que expulsamos demônios? E não foi em teu nome que fizemos muitos milagres? 23Então eu lhes direi publicamente: Jamais vos conheci. Afastai-vos de mim, vós que praticais o mal.\n\n24Portanto, quem ouve estas minhas palavras e as põe em prática, é como um homem prudente, que construiu sua casa sobre a rocha. 25Caiu a chuva, vieram as enchentes, os ventos deram contra a casa, mas a casa não caiu, porque estava construída sobre a rocha. 26Por outro lado, quem ouve estas minhas palavras e não as põe em prática, é como um homem sem juízo, que construiu sua casa sobre a areia. 27Caiu a chuva, vieram as enchentes, os ventos sopraram e deram contra a casa, e a casa caiu, e sua ruína foi completa!” 28Quando Jesus acabou de dizer estas palavras, as multidões ficaram admiradas com seu ensinamento. 29De fato, ele as ensinava como quem tem autoridade e não como os mestres da lei.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-26",
+        "2026-06-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 10, 27",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "O que vos digo na escuridão, dizei-o à luz do dia; o que escutais ao pé do ouvido, proclamai-o sobre os telhados, diz o Senhor.",
+      "textoLatim": "Quod dico vobis in ténebris, dícite in lúmine, dicit Dóminus: et quod in aure audítis, predicáte super tecta. (Mt. 10, 27; ℣. Ps. 33)",
+      "melodia": "https://gradualromano.com.br/a/12o-domingo-do-tempo-comum-comunhao-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-06-29",
+        "2026-06-25"
+      ],
+      "observacao": "Ciclo A: gradual da comunhão do 12º Domingo do TC (extensão da féria)."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Sl 26, 6",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Ofertarei um sacrifício de alegria, no templo do Senhor. Cantarei salmos ao Senhor ao som da harpa.",
+      "textoLatim": "Circuíbo, et immolábo in tabernáculo eius hóstiam iubilatiónis: cantábo, et psalmum dicam Dómino. (Ps. 26, 6; ℣. Ps. 26, 1a. 1b. 2ab. 3ab. 4abc. 4de. 5)",
+      "melodia": "https://gradualromano.com.br/a/12o-domingo-do-tempo-comum-comunhao-b",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-06-27"
+      ],
+      "observacao": "Ciclo B: gradual da comunhão do 12º Domingo do TC (extensão da féria)."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-06-26",
+      "slot": "antifona_comunhao",
+      "descricao": "Antífona da comunhão (Gradual) da féria varia por ciclo (A = Mt 10, 27; C = Mt 16, 24). Adicionada variante ciclo C."
+    },
+    {
+      "data": "2026-06-25",
+      "slot": "antifona_comunhao",
+      "descricao": "Gradual da comunhão da féria da 12ª semana varia por ciclo (A = Mt 10, 27; B = Sl 26, 6; C = Mt 16, 24). Adicionadas as variantes A e B (havia ciclo * com a forma A e ciclo C)."
+    }
+  ]
+}

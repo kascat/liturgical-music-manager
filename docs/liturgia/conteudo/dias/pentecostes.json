@@ -1,0 +1,505 @@
+{
+  "slug": "pentecostes",
+  "nome": "Domingo de Pentecostes",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sb 1, 7",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "O Espírito do Senhor encheu a terra inteira; ele, que abrange todo o universo, conhece também cada palavra, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-08",
+        "2026-05-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Rm 5, 5; Cf. 8, 11",
+      "titulo": "Antífona de entrada (Missal, opção 2)",
+      "refrao": "",
+      "texto": "O amor de Deus foi derramado em nossos corações pelo seu Espírito que habita em nós, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-08",
+        "2026-05-24"
+      ],
+      "observacao": "Alternativa (\"Ou:\") da antífona de entrada do Missal.",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sb 1, 7; Cf. LH: Sl 67, 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "O Espírito do Senhor encheu a terra inteira; ele, que abrange todo o universo, conhece também cada palavra, aleluia. Sl. Eis que Deus se põe de pé, e os inimigos se dispersam! Fogem longe de sua face os que odeiam o Senhor!",
+      "textoLatim": "Spiritus Dómini replévit orbem terrárum, allelúia: et hoc quod cóntinet ómnia, sciéntiam habet vocis, allelúia, allelúia, allelúia. Ps. Exsúrgat Deus, et dissipéntur inimíci eius: et fúgiant, qui odérunt eum, a fácie eius. (Sap. 1, 7; Ps. 67)",
+      "melodia": "https://gradualromano.com.br/a/domingo-de-pentecostes-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-08",
+        "2026-05-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, que pelo mistério da festa de hoje santificais vossa Igreja inteira, em todos os povos e nações, derramai por toda a extensão do mundo os dons do vosso Espírito Santo, e realizai agora, no coração dos que creem em vós, as maravilhas que operastes no início da pregação do Evangelho. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-05-19",
+        "2025-06-08",
+        "2026-05-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "At 2, 1-11",
+      "titulo": "Leitura dos Atos dos Apóstolos",
+      "refrao": "",
+      "texto": "Leitura dos Atos dos Apóstolos\n\nQuando chegou o dia de Pentecostes, os discípulos estavam todos reunidos no mesmo lugar. 2De repente, veio do céu um barulho como se fosse uma forte ventania, que encheu a casa onde eles se encontravam. 3Então apareceram línguas como de fogo que se repartiram e pousaram sobre cada um deles. 4Todos ficaram cheios do Espírito Santo e começaram a falar em outras línguas, conforme o Espírito os inspirava.\n\n5Moravam em Jerusalém judeus devotos, de todas as nações do mundo. 6Quando ouviram o barulho, juntou-se a multidão, e todos ficaram confusos, pois cada um ouvia os discípulos falar em sua própria língua.\n\n7Cheios de espanto e admiração, diziam: “Esses homens que estão falando não são todos galileus? 8Como é que nós os escutamos na nossa própria língua? 9Nós que somos partos, medos e elamitas, habitantes da Mesopotâmia, da Judeia e da Capadócia, do Ponto e da Ásia, 10da Frígia e da Panfília, do Egito e da parte da Líbia próxima de Cirene, também romanos que aqui residem; 11judeus e prosélitos, cretenses e árabes, todos nós os escutamos anunciarem as maravilhas de Deus na nossa própria língua!”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-05-19",
+        "2025-06-08",
+        "2026-05-24"
+      ],
+      "observacao": "At 2, 1-11 é a 1ª leitura de Pentecostes em todos os ciclos; o PT a apresenta igualmente em A/B/C."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Sl 103(104), 1ab. 24ac. 29bc-30. 31. 34 (R. cf. 30)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Enviai o vosso Espírito, Senhor, e da terra toda a face renovai.",
+      "texto": "Bendize, ó minha alma, ao Senhor! Ó meu Deus e meu Senhor, como sois grande! Quão numerosas, ó Senhor, são vossas obras! Encheu-se a terra com as vossas criaturas!\nSe tirais o seu respiro, elas perecem e voltam para o pó de onde vieram. Enviais o vosso espírito e renascem e da terra toda a face renovais.\nQue a glória do Senhor perdure sempre, e alegre-se o Senhor em suas obras! Hoje seja-lhe agradável o meu canto, pois o Senhor é a minha grande alegria!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/9KEM3CNmAao?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-05-19",
+        "2025-06-08",
+        "2026-05-24"
+      ],
+      "observacao": "O PT apresenta o mesmo salmo (Sl 103) em A/B/C."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "1Cor 12, 3b-7. 12-13",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\nIrmãos: 3bNinguém pode dizer: Jesus é o Senhor, a não ser no Espírito Santo. 4Há diversidade de dons, mas um mesmo é o Espírito. 5Há diversidade de ministérios, mas um mesmo é o Senhor. 6Há diferentes atividades, mas um mesmo Deus que realiza todas as coisas em todos.\n\n7A cada um é dada a manifestação do Espírito em vista do bem comum. 12Como o corpo é um, embora tenha muitos membros, e como todos os membros do corpo, embora sejam muitos, formam um só corpo, assim também acontece com Cristo.\n\n13De fato, todos nós, judeus ou gregos, escravos ou livres, fomos batizados num único Espírito, para formarmos um único corpo, e todos nós bebemos de um único Espírito.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-05-19",
+        "2025-06-08",
+        "2026-05-24"
+      ],
+      "observacao": "1Cor 12, 3b-7.12-13 corresponde ao ciclo A. O PT repete este texto nos ciclos B/C (ver divergência do dia)."
+    },
+    {
+      "slot": "sequencia",
+      "tipo": "sequencia",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sequência de Pentecostes",
+      "refrao": "",
+      "texto": "Espírito de Deus,\nenviai dos céus\num raio de luz!\n\nVinde, Pai dos pobres,\ndai aos corações\nvossos sete dons.\n\nConsolo que acalma,\nhóspede da alma,\ndoce alívio, vinde!\n\nNo labor descanso,\nna aflição remanso,\nno calor aragem.\n\nEnchei, luz bendita,\nchama que crepita,\no íntimo de nós!\n\nSem a luz que acode,\nnada o homem pode,\nnenhum bem há nele.\n\nAo sujo lavai,\nao seco regai,\ncurai o doente.\n\nDobrai o que é duro,\nguiai no escuro,\no frio aquecei.\n\nDai à vossa Igreja,\nque espera e deseja,\nvossos sete dons.\n\nDai em prêmio ao forte\numa santa morte,\nalegria eterna.\n\nAmém.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-05-19",
+        "2025-06-08",
+        "2026-05-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Vinde, Espírito Divino, e enchei com vossos dons os corações dos fiéis; e acendei neles o amor, como um fogo abrasador!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-05-19",
+        "2025-06-08",
+        "2026-05-24"
+      ],
+      "observacao": "O PT não traz referência bíblica para este versículo (é o versículo da Sequência) e o repete em A/B/C."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Jo 20, 19-23",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\nAo anoitecer daquele dia, o primeiro da semana, estando fechadas, por medo dos judeus, as portas do lugar onde os discípulos se encontravam, Jesus entrou e, pondo-se no meio deles, disse: “A paz esteja convosco”. 20Depois dessas palavras, mostrou-lhes as mãos e o lado. Então os discípulos se alegraram por verem o Senhor.\n\n21Novamente, Jesus disse: “A paz esteja convosco. Como o Pai me enviou, também eu vos envio”. 22E, depois de ter dito isso, soprou sobre eles e disse: “Recebei o Espírito Santo. 23A quem perdoardes os pecados, eles lhes serão perdoados; a quem não os perdoardes, eles lhes serão retidos”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-05-19",
+        "2025-06-08",
+        "2026-05-24"
+      ],
+      "observacao": "Jo 20, 19-23 corresponde ao ciclo A. O PT repete este evangelho nos ciclos B/C (ver divergência do dia)."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 67, 29-30",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Suscitai, ó Senhor Deus, suscitai vosso poder, confirmai este poder que por nós manifestastes, a partir de vosso templo, que está em Jerusalém, para vós venham os reis e vos ofertem seus presentes!",
+      "textoLatim": "Confírma hoc Deus, quod operátus es in nobis: a templo tuo, quod est in Ierúsalem, tibi ófferent reges múnera, allelúia. (Ps. 67, 29-30)",
+      "melodia": "https://gradualromano.com.br/a/domingo-de-pentecostes-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-08",
+        "2026-05-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Concedei, nós vos pedimos, Senhor, que, conforme a promessa do vosso Filho, o Espírito Santo nos revele mais abundantemente o mistério deste sacrifício e nos manifeste toda a verdade. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-05-19",
+        "2025-06-08",
+        "2026-05-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "At 2, 4. 11",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Todos ficaram repletos do Espírito Santo anunciando as maravilhas de Deus, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-08",
+        "2026-05-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: At 2, 2; Cf. MR: At 2, 4",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "De repente, veio do céu um ruído como de um vento forte, que encheu toda a casa em que se encontravam. Todos ficaram repletos do Espírito Santo anunciando as maravilhas de Deus, aleluia.",
+      "textoLatim": "Factus est repénte de caelo sonus adveniéntis spíritus veheméntis, ubi erant sedéntes, allelúia: et repléti sunt omnes Spíritu Sancto, loquéntes magnália Dei, allelúia, allelúia. (Act. 2, 2. 4; ℣. Ps. 67, 2. 4. 5abc. 5d-6. 8. 9. 20. 21. 29. 36)",
+      "melodia": "https://gradualromano.com.br/a/domingo-de-pentecostes-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-08",
+        "2026-05-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Ó Deus, que enriqueceis a Igreja com os bens do céu, conservai-a em vossa graça, para que o dom do alto, o Espírito Santo, nela continue sendo sua força, e o alimento espiritual que recebemos aperfeiçoe em nós a obra da redenção. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-05-19",
+        "2025-06-08",
+        "2026-05-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "At 2, 1-11",
+      "titulo": "Leitura dos Atos dos Apóstolos",
+      "refrao": "",
+      "texto": "Leitura dos Atos dos Apóstolos\n\nQuando chegou o dia de Pentecostes, os discípulos estavam todos reunidos no mesmo lugar. 2De repente, veio do céu um barulho como se fosse uma forte ventania, que encheu a casa onde eles se encontravam. 3Então apareceram línguas como de fogo que se repartiram e pousaram sobre cada um deles. 4Todos ficaram cheios do Espírito Santo e começaram a falar em outras línguas, conforme o Espírito os inspirava.\n\n5Moravam em Jerusalém judeus devotos, de todas as nações do mundo. 6Quando ouviram o barulho, juntou-se a multidão, e todos ficaram confusos, pois cada um ouvia os discípulos falar em sua própria língua.\n\n7Cheios de espanto e admiração, diziam: “Esses homens que estão falando não são todos galileus? 8Como é que nós os escutamos na nossa própria língua? 9Nós que somos partos, medos e elamitas, habitantes da Mesopotâmia, da Judeia e da Capadócia, do Ponto e da Ásia, 10da Frígia e da Panfília, do Egito e da parte da Líbia próxima de Cirene, também romanos que aqui residem; 11judeus e prosélitos, cretenses e árabes, todos nós os escutamos anunciarem as maravilhas de Deus na nossa própria língua!”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-05-23",
+        "2024-05-19"
+      ],
+      "observacao": "Ciclo B (At 2, 1-11 é a mesma em todos os ciclos)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Sl 103(104), 1ab. 24ac. 29bc-30. 31. 34 (R. cf. 30)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Enviai o vosso Espírito, Senhor, e da terra toda a face renovai.",
+      "texto": "Bendize, ó minha alma, ao Senhor! Ó meu Deus e meu Senhor, como sois grande! Quão numerosas, ó Senhor, são vossas obras! Encheu-se a terra com as vossas criaturas!\nSe tirais o seu respiro, elas perecem e voltam para o pó de onde vieram. Enviais o vosso espírito e renascem e da terra toda a face renovais.\nQue a glória do Senhor perdure sempre, e alegre-se o Senhor em suas obras! Hoje seja-lhe agradável o meu canto, pois o Senhor é a minha grande alegria!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/9KEM3CNmAao?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-05-23",
+        "2024-05-19"
+      ],
+      "observacao": "Ciclo B (o mesmo salmo em A/B/C)."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "1Cor 12, 3b-7. 12-13",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\nIrmãos: 3bNinguém pode dizer: Jesus é o Senhor, a não ser no Espírito Santo. 4Há diversidade de dons, mas um mesmo é o Espírito. 5Há diversidade de ministérios, mas um mesmo é o Senhor. 6Há diferentes atividades, mas um mesmo Deus que realiza todas as coisas em todos.\n\n7A cada um é dada a manifestação do Espírito em vista do bem comum. 12Como o corpo é um, embora tenha muitos membros, e como todos os membros do corpo, embora sejam muitos, formam um só corpo, assim também acontece com Cristo.\n\n13De fato, todos nós, judeus ou gregos, escravos ou livres, fomos batizados num único Espírito, para formarmos um único corpo, e todos nós bebemos de um único Espírito.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-05-23",
+        "2024-05-19"
+      ],
+      "observacao": "Ciclo B (o PT repete o texto do ciclo A; ver divergência do dia)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Vinde, Espírito Divino, e enchei com vossos dons os corações dos fiéis; e acendei neles o amor, como um fogo abrasador!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-05-23",
+        "2024-05-19"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Jo 20, 19-23",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\nAo anoitecer daquele dia, o primeiro da semana, estando fechadas, por medo dos judeus, as portas do lugar onde os discípulos se encontravam, Jesus entrou e, pondo-se no meio deles, disse: “A paz esteja convosco”. 20Depois dessas palavras, mostrou-lhes as mãos e o lado. Então os discípulos se alegraram por verem o Senhor.\n\n21Novamente, Jesus disse: “A paz esteja convosco. Como o Pai me enviou, também eu vos envio”. 22E, depois de ter dito isso, soprou sobre eles e disse: “Recebei o Espírito Santo. 23A quem perdoardes os pecados, eles lhes serão perdoados; a quem não os perdoardes, eles lhes serão retidos”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-05-23",
+        "2024-05-19"
+      ],
+      "observacao": "Ciclo B (o PT repete o texto do ciclo A; ver divergência do dia)."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "At 2, 1-11",
+      "titulo": "Leitura dos Atos dos Apóstolos",
+      "refrao": "",
+      "texto": "Leitura dos Atos dos Apóstolos\n\nQuando chegou o dia de Pentecostes, os discípulos estavam todos reunidos no mesmo lugar. 2De repente, veio do céu um barulho como se fosse uma forte ventania, que encheu a casa onde eles se encontravam. 3Então apareceram línguas como de fogo que se repartiram e pousaram sobre cada um deles. 4Todos ficaram cheios do Espírito Santo e começaram a falar em outras línguas, conforme o Espírito os inspirava.\n\n5Moravam em Jerusalém judeus devotos, de todas as nações do mundo. 6Quando ouviram o barulho, juntou-se a multidão, e todos ficaram confusos, pois cada um ouvia os discípulos falar em sua própria língua.\n\n7Cheios de espanto e admiração, diziam: “Esses homens que estão falando não são todos galileus? 8Como é que nós os escutamos na nossa própria língua? 9Nós que somos partos, medos e elamitas, habitantes da Mesopotâmia, da Judeia e da Capadócia, do Ponto e da Ásia, 10da Frígia e da Panfília, do Egito e da parte da Líbia próxima de Cirene, também romanos que aqui residem; 11judeus e prosélitos, cretenses e árabes, todos nós os escutamos anunciarem as maravilhas de Deus na nossa própria língua!”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-06-05",
+        "2025-06-08"
+      ],
+      "observacao": "Ciclo C (At 2, 1-11 é a mesma em todos os ciclos)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Sl 103(104), 1ab. 24ac. 29bc-30. 31. 34 (R. cf. 30)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Enviai o vosso Espírito, Senhor, e da terra toda a face renovai.",
+      "texto": "Bendize, ó minha alma, ao Senhor! Ó meu Deus e meu Senhor, como sois grande! Quão numerosas, ó Senhor, são vossas obras! Encheu-se a terra com as vossas criaturas!\nSe tirais o seu respiro, elas perecem e voltam para o pó de onde vieram. Enviais o vosso espírito e renascem e da terra toda a face renovais.\nQue a glória do Senhor perdure sempre, e alegre-se o Senhor em suas obras! Hoje seja-lhe agradável o meu canto, pois o Senhor é a minha grande alegria!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/9KEM3CNmAao?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-06-05",
+        "2025-06-08"
+      ],
+      "observacao": "Ciclo C (o mesmo salmo em A/B/C)."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "1Cor 12, 3b-7. 12-13",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\nIrmãos: 3bNinguém pode dizer: Jesus é o Senhor, a não ser no Espírito Santo. 4Há diversidade de dons, mas um mesmo é o Espírito. 5Há diversidade de ministérios, mas um mesmo é o Senhor. 6Há diferentes atividades, mas um mesmo Deus que realiza todas as coisas em todos.\n\n7A cada um é dada a manifestação do Espírito em vista do bem comum. 12Como o corpo é um, embora tenha muitos membros, e como todos os membros do corpo, embora sejam muitos, formam um só corpo, assim também acontece com Cristo.\n\n13De fato, todos nós, judeus ou gregos, escravos ou livres, fomos batizados num único Espírito, para formarmos um único corpo, e todos nós bebemos de um único Espírito.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-06-05",
+        "2025-06-08"
+      ],
+      "observacao": "Ciclo C (o PT repete o texto do ciclo A; ver divergência do dia)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Vinde, Espírito Divino, e enchei com vossos dons os corações dos fiéis; e acendei neles o amor, como um fogo abrasador!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-06-05",
+        "2025-06-08"
+      ],
+      "observacao": "Ciclo C."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Jo 20, 19-23",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\nAo anoitecer daquele dia, o primeiro da semana, estando fechadas, por medo dos judeus, as portas do lugar onde os discípulos se encontravam, Jesus entrou e, pondo-se no meio deles, disse: “A paz esteja convosco”. 20Depois dessas palavras, mostrou-lhes as mãos e o lado. Então os discípulos se alegraram por verem o Senhor.\n\n21Novamente, Jesus disse: “A paz esteja convosco. Como o Pai me enviou, também eu vos envio”. 22E, depois de ter dito isso, soprou sobre eles e disse: “Recebei o Espírito Santo. 23A quem perdoardes os pecados, eles lhes serão perdoados; a quem não os perdoardes, eles lhes serão retidos”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-06-05",
+        "2025-06-08"
+      ],
+      "observacao": "Ciclo C (o PT repete o texto do ciclo A; ver divergência do dia)."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-05-24",
+      "slot": "segunda_leitura/evangelho",
+      "descricao": "O PT apresenta a 2ª leitura (1Cor 12, 3b-7.12-13) e o Evangelho (Jo 20, 19-23) do ciclo A também nos anos B (2024-05-19) e C (2025-06-08), quando o Lecionário prevê 2ª leitura/Evangelho próprios (B: 1Cor 12, 4-13 / Jo 15, 26-27; 16, 12-15; C: Rm 8, 8-17 / Jo 14, 15-16.23b-26). A fonte não distingue o ciclo."
+    }
+  ]
+}

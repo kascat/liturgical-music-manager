@@ -1,0 +1,174 @@
+{
+  "slug": "sao-pio-de-pietrelcina-presbitero",
+  "nome": "São Pio de Pietrelcina, presbítero",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 15, 5",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Ó Senhor, sois minha herança e minha taça, meu destino está seguro em vossas mãos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-23",
+        "2026-09-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 118, 75 e 120; Cf. LH: Sl 118, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Sei que os vossos julgamentos são corretos, e com justiça me provastes, ó Senhor! Perante vós sinto tremer a minha carne, porque temo vosso justo julgamento! Sl. Feliz o homem sem pecado em seu caminho, que na lei do Senhor Deus vai progredindo.",
+      "textoLatim": "Cognóvi Dómine, quia aéquitas iudícia tua, et in veritáte tua humiliásti me: confíge timóre tuo carnes meas, a mandátis tuis non me repéllas. Ps. Beáti immaculáti in via: qui ámbulant in lege Dómini. (Ps. 118, 75 et 120)",
+      "melodia": "https://gradualromano.com.br/a/sao-pio-de-pietrelcina-presbitero-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-23",
+        "2026-09-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Deus eterno e todo-poderoso, que destes ao presbítero São Pio a graça singular de participar da cruz de vosso Filho e, por seu ministério, renovastes as maravilhas de vossa misericórdia, concedei-nos, por sua intercessão, que nos associemos continuamente à paixão de Cristo e cheguemos alegremente à glória da ressurreição. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-23",
+        "2026-09-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 88, 25",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Minha verdade e meu amor estarão sempre com ele, sua força e seu poder por meu nome crescerão.",
+      "textoLatim": "Veritas mea et misericórdia mea cum ipso: et in nómine meo exaltábitur cornu eius. (Ps. 88, 25)",
+      "melodia": "https://gradualromano.com.br/a/sao-pio-de-pietrelcina-presbitero-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-23",
+        "2026-09-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Deus de clemência, desfeito em São Pio de Pietrelcina o velho homem, vos dignastes formar nele uma nova criatura à vossa imagem; concedei benigno que nós, igualmente renovados, vos ofereçamos este agradável sacrifício de reconciliação. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-23",
+        "2026-09-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Mt 19, 27-29",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Em verdade vos digo: vós que deixastes tudo e me seguistes recebereis cem vezes mais e tereis como herança a vida eterna.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-23",
+        "2026-09-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 5, 8-10",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Bem-aventurados os puros no coração, porque verão a Deus. Bem-aventurados os que promovem a paz, porque serão chamados filhos de Deus. Bem-aventurados os que são perseguidos por causa da justiça, porque deles é o reino dos céus.",
+      "textoLatim": "Beáti mundo corde, quóniam ipsi Deum vidébunt: beáti pacífici, quóniam fílii Dei vocabúntur: beáti qui persecutiónem patiúntur propter iustítiam, quóniam ipsórum est regnum caelórum. (Mt. 5, 8. 9. 10; ℣. Ps. 33, vel ps. 36, 1. 3. 16. 18. 19. 23. 27)",
+      "melodia": "https://gradualromano.com.br/a/sao-pio-de-pietrelcina-presbitero-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-23",
+        "2026-09-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor, pela força deste sacramento, conduzi-nos constantemente no vosso amor e, como fizestes a São Pio de Pietrelcina, completai a boa obra que em nós começastes, até o dia de Cristo Jesus. Que vive e reina pelos séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-23",
+        "2026-09-23"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-09-23",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras ferais do dia (Pr 30,5-9 / Sl 118 / Mc 1,15 / Lc 9,1-6) foram atribuídas à féria tc-s25-qua, não ao santo (confirmado por 2024-09-25, feria pura). São Pio tem apenas antífonas/orações próprias."
+    },
+    {
+      "data": "2025-09-23",
+      "slot": "antifona_entrada/antifona_comunhao",
+      "descricao": "A fonte traz alternativas \"Ou:\" (entrada: Os 2, 21-22; comunhão: Lm 3, 24-25), provavelmente do Comum dos santos — não incorporadas (fase 2)."
+    }
+  ]
+}

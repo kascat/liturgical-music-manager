@@ -1,0 +1,120 @@
+{
+  "slug": "tc-s9-qui",
+  "nome": "Quinta-feira da 9ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "2Tm 2, 8-15",
+      "titulo": "Leitura da Segunda Carta de São Paulo a Timóteo",
+      "refrao": "",
+      "texto": "Leitura da Segunda Carta de São Paulo a Timóteo\n\nCaríssimo, 8lembra-te de Jesus Cristo, da descendência de Davi, ressuscitado dentre os mortos, segundo o meu evangelho. 9Por ele eu estou sofrendo até às algemas, como se eu fosse um malfeitor; mas a palavra de Deus não está algemada. 10Por isso suporto qualquer coisa pelos eleitos, para que eles também alcancem a salvação, que está em Cristo Jesus, com a glória eterna. 11Merece fé esta palavra: se com ele morremos, com ele viveremos. 12Se com ele ficamos firmes, com ele reinaremos. Se nós o negamos, também ele nos negará. 13Se lhe somos infiéis, ele permanece fiel, pois não pode negar-se a si mesmo. 14Lembra-lhes tais coisas e conjura-os por Deus a evitarem discussões vãs, que de nada servem a não ser para a perdição dos ouvintes. 15Empenha-te em apresentar-te diante de Deus como homem digno de aprovação, como operário que não tem de que se envergonhar, mas expõe corretamente a palavra da verdade.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-06-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 24",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Mostrai-me, ó Senhor, vossos caminhos!",
+      "texto": "Mostrai-me, ó Senhor, vossos caminhos, e fazei-me conhecer a vossa estrada! Vossa verdade me oriente e me conduza, porque sois o Deus da minha salvação.\nO Senhor é piedade e retidão, e reconduz ao bom caminho os pecadores. Ele dirige os humildes na justiça, e aos pobres ele ensina o seu caminho.\nVerdade e amor são os caminhos do Senhor para quem guarda sua Aliança e seus preceitos. O Senhor se torna íntimo aos que o temem e lhes dá a conhecer sua Aliança.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/qOF1Fyn9qrE?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-06-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. 2Tm 1, 10",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Jesus Cristo Salvador destruiu o mal e a morte; fez brilhar pelo Evangelho a luz e a vida imperecíveis.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-06-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 12, 28b-34",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 28bum mestre da Lei aproximou-se de Jesus e perguntou-lhe: “Qual é o primeiro de todos os mandamentos?” 29Jesus respondeu: “O primeiro é este: Ouve, ó Israel! O Senhor nosso Deus é o único Senhor. 30Amarás o Senhor teu Deus de todo o teu coração, de toda a tua alma, de todo o teu entendimento e com toda a tua força! 31O segundo mandamento é: Amarás o teu próximo como a ti mesmo! Não existe outro mandamento maior do que estes”.\n32O mestre da Lei disse a Jesus: “Muito bem, Mestre! Na verdade, é como disseste: Ele é o único Deus e não existe outro além dele. 33Amá-lo de todo o coração, de toda a mente, e com toda a força, e amar o próximo como a si mesmo é melhor do que todos os holocaustos e sacrifícios”. 34Jesus viu que ele tinha respondido com inteligência, e disse: “Tu não estás longe do Reino de Deus”. E ninguém mais tinha coragem de fazer perguntas a Jesus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-06-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 16, 6",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Eu vos chamo, ó meu Deus, porque me ouvis, inclinai o vosso ouvido e escutai-me!",
+      "textoLatim": "Ego clamávi, quóniam exaudísti me Deus: inclína aurem tuam, et exáudi verba mea. (Ps. 16, 6; ℣. Ps. 16, 1ab. 2. 5. 7. 8-9a. 15)",
+      "melodia": "https://gradualromano.com.br/a/9o-domingo-do-tempo-comum-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-06-06"
+      ],
+      "observacao": "Corresponde à opção 1."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mc 11, 23. 24",
+      "titulo": "Antífona da Comunhão (Gradual, opção 2)",
+      "refrao": "",
+      "texto": "Em verdade vos digo, tudo o que pedirdes em oração acreditai que já o recebestes, e assim será, diz o Senhor.",
+      "textoLatim": "Amen dico vobis, quidquid orántes pétitis, crédite quia accipiétis, et fiet vobis. (Mc. 11, 24; ℣. Ps. 60, 2. 3. 4. 5. 6. 7. 8. 9)",
+      "melodia": "https://gradualromano.com.br/a/9o-domingo-do-tempo-comum-comunhao-abc-opcional",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-06-06"
+      ],
+      "observacao": "Corresponde à opção 2 (gradual opcional).",
+      "opcao": 1
+    }
+  ],
+  "divergencias": []
+}

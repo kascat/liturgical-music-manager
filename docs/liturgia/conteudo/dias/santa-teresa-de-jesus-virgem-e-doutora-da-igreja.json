@@ -1,0 +1,225 @@
+{
+  "slug": "santa-teresa-de-jesus-virgem-e-doutora-da-igreja",
+  "nome": "Santa Teresa de Jesus, virgem e doutora da Igreja",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 41, 2-3",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Assim como a corça suspira, pelas águas correntes, suspira igualmente minh'alma por vós, ó meu Deus! Minha alma tem sede de Deus, e deseja o Deus vivo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-15"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 44, 8 e 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Vós amais a justiça e odiais a maldade. É por isso que Deus vos ungiu com seu óleo, deu-vos mais alegria que aos vossos amigos. Sl. Transborda um poema do meu coração; vou cantar-vos, ó Rei, esta minha canção.",
+      "textoLatim": "Dilexísti iustítiam, et odísti iniquitátem: proptérea unxit te Deus, Deus tuus, óleo laetítiae prae consórtibus tuis. Ps. Eructávit cor meum verbum bonum: dico ego ópera mea regi. (Ps. 44, 8 et 2)",
+      "melodia": "https://gradualromano.com.br/a/santa-teresa-de-jesus-virgem-e-doutora-da-igreja-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-15"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Eclo 44, 15. 14; Cf. LH: Sl 32",
+      "titulo": "Antífona de entrada (opção 2)",
+      "refrao": "",
+      "texto": "Os povos proclamem a sua sabedoria e a assembleia celebre o seu louvor. Seus corpos estão sepultados na paz, e seu nome dura através das gerações. Sl. Ó justos, alegrai-vos no Senhor! Aos retos fica bem glorificá-lo.",
+      "textoLatim": "Sapiéntiam sanctórum narrent pópuli, et laudes eórum núntiet ecclésia: nómina autem eórum vivent in saéculum saéculi. Ps. Exsultáte iusti in Dómino: rectos decet collaudátio. (Sir. 44, 15. 14; Ps. 32)",
+      "melodia": "https://gradualromano.com.br/a/santo-tomas-de-aquino-presbitero-e-doutor-da-igreja-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-15"
+      ],
+      "observacao": "Opção ad libitum (Comum dos Doutores).",
+      "opcao": 1
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Deus, pelo vosso Espírito suscitastes Santa Teresa para indicar à Igreja um novo caminho na busca da perfeição; concedei-nos encontrar sempre alimento em sua doutrina espiritual e ser inflamados pelo desejo da verdadeira santidade. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-15"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 44, 10",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "As filhas de reis vêm ao vosso encontro, e à vossa direita se encontra a rainha, com veste esplendente de ouro de Ofir.",
+      "textoLatim": "Filiae regum in honóre tuo, ástitit regína a dextris tuis in vestítu deauráto, circúmdata varietáte. (Ps. 44, 10)",
+      "melodia": "https://gradualromano.com.br/a/santa-teresa-de-jesus-virgem-e-doutora-da-igreja-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-15"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 15, 7. 8",
+      "titulo": "Antífona do Ofertório (opção 2)",
+      "refrao": "",
+      "texto": "Eu bendigo o Senhor, que me aconselha, e até de noite me adverte o coração. Tenho sempre o Senhor ante meus olhos, pois se o tenho a meu lado não vacilo.",
+      "textoLatim": "Benedícam Dóminum, qui mihi tríbuit intelléctum: providébam Deum in conspéctu meo semper: quóniam a dextris est mihi, ne commóvear. (Ps. 15, 7. 8)",
+      "melodia": "https://gradualromano.com.br/a/11o-domingo-do-tempo-comum-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-15"
+      ],
+      "observacao": "Opção ad libitum.",
+      "opcao": 1
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, que nossas oferendas agradem à vossa majestade como Santa Teresa soube agradar-vos, consagrando-se inteiramente a vós. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-15"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 88, 2",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Ó Senhor, eu cantarei eternamente o vosso amor, de geração em geração eu cantarei vossa verdade.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-15"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 25, 4. 6",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "As cinco virgens prudentes, ao tomarem suas lâmpadas, levaram óleo consigo. No meio da noite ouviu-se um grito: Eis, o Noivo está chegando: ide ao encontro do Cristo Senhor.",
+      "textoLatim": "Quinque prudéntes vírgines accepérunt óleum in vasis suis cum lampádibus: média autem nocte clamor factus est: ecce sponsus venit: exíte óbviam Christo Dómino. (Mt. 25, 4. 6; ℣. Ps. 44, 2ab. 11. 12. 13. 14. 15. 16)",
+      "melodia": "https://gradualromano.com.br/a/santa-teresa-de-jesus-virgem-e-doutora-da-igreja-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-15"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 9, 2-3",
+      "titulo": "Antífona da Comunhão (opção 2)",
+      "refrao": "",
+      "texto": "Senhor, de coração vos darei graças, as vossas maravilhas cantarei! Em vós exultarei de alegria, cantarai ao vosso nome, Deus altíssimo!",
+      "textoLatim": "Narrábo ómnia mirabília tua: laetábor, et exsultábo in te: psallam nómini tuo, Altíssime. (Ps. 9, 2. 3; ℣. Ps. 9, 8. 9. 10. 11. 12. 13)",
+      "melodia": "https://gradualromano.com.br/a/3a-feira-da-2a-semana-da-quaresma-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-15"
+      ],
+      "observacao": "Opção ad libitum.",
+      "opcao": 1
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor nosso Deus, que alimentastes a vossa família com o pão celeste, concedei-lhe, a exemplo de Santa Teresa, a alegria de cantar eternamente as vossas misericórdias. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-15"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-10-15",
+      "slot": "primeira_leitura",
+      "descricao": "Memória com antífonas/orações próprias (com opções); leituras ferais (Rm 2, 1-11 / Sl 61 / Lc 11, 42-46) gravadas na féria tc-s28-qua."
+    }
+  ],
+  "categorias": [
+    "comum-doutores",
+    "comum-virgens"
+  ]
+}

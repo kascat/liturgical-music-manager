@@ -1,0 +1,271 @@
+{
+  "slug": "quar-s5-sex",
+  "nome": "Sexta-feira da 5ª Semana da Quaresma",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 30, 10. 16. 18",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Tende piedade, estou sofrendo. Libertai-me do inimigo e do opressor! Não serei confundido, Senhor, porque vos invoquei.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-11",
+        "2026-03-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 30, 10. 16. 18; Cf. LH: Sl 30, 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Tende piedade, estou sofrendo. Libertai-me do inimigo e do opressor! Não serei confundido, Senhor, porque vos invoquei. Sl. Senhor, eu ponho em vós minha esperança; que eu não fique envergonhado eternamente! Porque sois justo, defendei-me e libertai-me.",
+      "textoLatim": "Miserére mihi Dómine, quóniam tríbulor: líbera me, et éripe me de mánibus inimicórum meórum, et a persequéntibus me: Dómine, non confúndar, quóniam invocávi te. Ps. In te Dómine sperávi, non confúndar in aetérnum: in iustítia tua líbera me. (Ps. 30, 10. 16. 18 et 2)",
+      "melodia": "https://gradualromano.com.br/a/6a-feira-da-5a-semana-da-quaresma-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-11",
+        "2026-03-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Perdoai, Senhor, as faltas do vosso povo e, na vossa bondade, desfazei os laços dos pecados que em nossa fraqueza cometemos. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-11",
+        "2026-03-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta (opção 2)",
+      "refrao": "",
+      "texto": "Deus de misericórdia, que concedeis neste tempo à vossa Igreja imitar piedosamente a Bem-aventurada Virgem Maria na contemplação da paixão de Cristo, fazei que, pela intercessão da mesma Virgem, sigamos cada vez mais firmemente o vosso Filho Unigênito e alcancemos um dia a plenitude da sua graça. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-11",
+        "2026-03-27"
+      ],
+      "observacao": "Segunda coleta (“Ou:”) própria da memória de Nossa Senhora das Dores (Sexta-feira da dor / Paixão de Nossa Senhora).",
+      "opcao": 1
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jr 20, 10-13",
+      "titulo": "Leitura do Livro do Profeta Jeremias",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Jeremias\n\n10Eu ouvi as injúrias de tantos homens e os vi espalhando o medo em redor: “Denunciai-o, denunciemo-lo”. Todos os amigos observavam minhas falhas: “Talvez ele cometa um engano e nós poderemos apanhá-lo e desforrar-nos dele”.\n\n11Mas o Senhor está ao meu lado, como forte guerreiro; por isso, os que me perseguem cairão vencidos. Por não terem tido êxito, eles se cobrirão de vergonha. Eterna infâmia, que nunca se apaga! 12Ó Senhor dos exércitos, que provas o homem justo e vês os sentimentos do coração, rogo-te me faças ver tua vingança sobre eles; pois eu te declarei a minha causa. 13Cantai ao Senhor, louvai o Senhor, pois ele salvou a vida de um pobre homem das mãos dos maus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-11",
+        "2026-03-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 17(18), 2-3a. 3bc-4. 5-6. 7 (R. cf. 7)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Ao Senhor eu invoquei na minha angústia e ele escutou a minha voz.",
+      "texto": "Eu vos amo, ó Senhor! Sois minha força, minha rocha, meu refúgio e Salvador!\nÓ meu Deus, sois o rochedo que me abriga, minha força e poderosa salvação, sois meu escudo e proteção: em vós espero! Invocarei o meu Senhor: a ele a glória! E dos meus perseguidores serei salvo!\nOndas da morte me envolveram totalmente, e as torrentes da maldade me aterraram; os laços do abismo me amarraram e a própria morte me prendeu em suas redes.\nAo Senhor eu invoquei na minha angústia e elevei o meu clamor para o meu Deus; de seu Templo ele escutou a minha voz, e chegou a seus ouvidos o meu grito.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/6ucCHTBAbWM?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-11",
+        "2026-03-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Jo 6, 63c. 68c",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Glória a Cristo, Palavra eterna do Pai, que é amor!",
+      "texto": "Senhor, tuas palavras são espírito, são vida; só tu tens palavras de vida eterna!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-11",
+        "2026-03-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 10, 31-42",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\nNaquele tempo, 31os judeus pegaram pedras para apedrejar Jesus. 32E ele lhes disse: “Por ordem do Pai, mostrei-vos muitas obras boas. Por qual delas me quereis apedrejar?”\n\n33Os judeus responderam: “Não queremos te apedrejar por causa das obras boas, mas por causa de blasfêmia, porque sendo apenas um homem, tu te fazes Deus!” 34Jesus disse: “Acaso não está escrito na vossa Lei: ‘Eu disse: vós sois deuses’?\n\n35Ora, ninguém pode anular a Escritura: se a Lei chama deuses as pessoas às quais se dirigiu a palavra de Deus, 36por que então me acusais de blasfêmia, quando eu digo que sou Filho de Deus, eu a quem o Pai consagrou e enviou ao mundo? 37Se não faço as obras do meu Pai, não acrediteis em mim. 38Mas, se eu as faço, mesmo que não queirais acreditar em mim, acreditai nas minhas obras, para que saibais e reconheçais que o Pai está em mim e eu no Pai”.\n\n39Outra vez procuravam prender Jesus, mas ele escapou das mãos deles. 40Jesus passou para o outro lado do Jordão, e foi para o lugar onde, antes, João tinha batizado. E permaneceu ali. 41Muitos foram ter com ele, e diziam: “João não realizou nenhum sinal, mas tudo o que ele disse a respeito deste homem, é verdade”. 42E muitos, ali, acreditaram nele.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-11",
+        "2026-03-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 118, 12. 121. 122. 42",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Ó Senhor, vós sois bendito para sempre; os vossos mandamentos ensinai-me! Pratiquei a equidade e a justiça; não me entregueis nas mãos daqueles que me oprimem! Assegurai tudo que é bom ao vosso servo, não permitais que me oprimam os soberbos! Esta será minha resposta aos que me insultam: 'Eu conto com a palavra do Senhor!'",
+      "textoLatim": "Benedíctus es, Dómine, doce me iustificatiónes tuas: et non tradas calumniántibus me supérbis: et respondébo exprobrántibus mihi verbum. (Ps. 118, 12. 121. 122. 42)",
+      "melodia": "https://gradualromano.com.br/a/6a-feira-da-5a-semana-da-quaresma-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-11",
+        "2026-03-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Concedei, ó Deus de misericórdia, que mereçamos sempre servir dignamente o vosso altar e, pela participação assídua neste sacrifício, alcançar a salvação. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-11",
+        "2026-03-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. 1Pd 2, 24",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Jesus carregou nossos pecados em seu próprio corpo, sobre o lenho da cruz, a fim de que, mortos para os pecados, vivamos para a justiça. Por suas chagas fomos curados.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-11",
+        "2026-03-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 26, 12",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Não me entregueis a seus desejos! Porque falsas testemunhas se ergueram e vomitam violência.",
+      "textoLatim": "Ne tradíderis me, Dómine, in ánimas persequéntium me: quia insurrexérunt in me testes iníqui, et mentíta est iníquitas sibi. (Ps. 26, 12; ℣. Ps. 26, 1a. 1b. 2ab. 3ab. 9ab. 9cd. 13. 14)",
+      "melodia": "https://gradualromano.com.br/a/6a-feira-da-5a-semana-da-quaresma-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-11",
+        "2026-03-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor, sejamos sempre protegidos pelo sacrifício que recebemos; que ele afaste sempre de nós tudo o que é nocivo. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-11",
+        "2026-03-27"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-03-27",
+      "slot": "",
+      "descricao": "H1 do PT = “6ª feira da 5ª Semana da Quaresma” (dia-título do sistema = “Sexta-feira da 5ª Semana da Quaresma”)."
+    },
+    {
+      "data": "2026-03-27",
+      "slot": "coleta",
+      "descricao": "PT traz segunda coleta (“Ou:”) para a memória de Nossa Senhora das Dores, preservada como variante “opção 2”."
+    }
+  ]
+}

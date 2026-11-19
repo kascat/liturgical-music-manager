@@ -1,0 +1,120 @@
+{
+  "slug": "tc-s11-qua",
+  "nome": "Quarta-feira da 11ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "2Rs 2, 1. 6-14",
+      "titulo": "Leitura do Segundo Livro dos Reis",
+      "refrao": "",
+      "texto": "Leitura do Segundo Livro dos Reis\n\n1Quando o Senhor quis arrebatar Elias ao céu, num redemoinho, Elias e Eliseu partiram de Guilgal. 6Tendo chegado a Jericó, Elias disse a Eliseu: “Permanece aqui, porque o Senhor me mandou até ao Jordão”. E ele respondeu: “Pela vida do Senhor e pela tua, eu não te deixarei”. E partiram os dois juntos.\n\n7Então, cinquenta dos filhos dos profetas os seguiram, e ficaram parados, à parte, a certa distância, enquanto eles dois chegaram à beira do Jordão. 8Elias tomou então o seu manto, enrolou-o e bateu com ele nas águas, que se dividiram para os dois lados, de modo que ambos passaram a pé enxuto. 9Depois que passaram, Elias disse a Eliseu: “Pede o que queres que eu te faça antes de ser arrebatado da tua presença”. Eliseu disse: “Que me seja dada uma dupla porção do teu espírito”.\n\n10Elias respondeu: “Tu pedes uma coisa muito difícil. Se me vires quando me arrebatarem da tua presença, isso te será concedido; caso contrário, isso não te será dado”. 11E aconteceu que, enquanto andavam e conversavam, um carro de fogo e cavalos de fogo os separaram um do outro, e Elias subiu ao céu num redemoinho. 12Eliseu o via e gritava: “Meu pai, meu pai, carro de Israel e seu condutor!” Depois, não o viu mais. E, tomando as vestes dele, rasgou-as em duas. 13Em seguida, apanhou o manto que Elias tinha deixado cair e, voltando sobre seus passos, estacou à margem do Jordão.\n\n14Tomou então o manto de Elias e bateu com ele nas águas dizendo: “Onde está agora o Deus de Elias?” E bateu nas águas, que se dividiram, para os dois lados, e Eliseu atravessou o rio.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-17"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 30(31), 20. 21. 24 (R. 25)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Fortalecei os corações, vós que ao Senhor vos confiais!",
+      "texto": "Como é grande, ó Senhor, vossa bondade, que reservastes para aqueles que vos temem! Para aqueles que em vós se refugiam, mostrando, assim, o vosso amor perante os homens.\nNa proteção de vossa face os defendeis bem longe das intrigas dos mortais. No interior de vossa tenda os escondeis, protegendo-os contra as línguas maldizentes.\nAmai o Senhor Deus, seus santos todos, ele guarda com carinho seus fiéis, mas pune os orgulhosos com rigor.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/FOgYhisMkZs?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-17"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 14, 23",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Quem me ama, realmente, guardará minha palavra e meu Pai o amará e a ele nós viremos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-18",
+        "2026-06-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 6, 1-6. 16-18",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, disse Jesus aos seus discípulos: 1“Ficai atentos para não praticar a vossa justiça na frente dos homens, só para serdes vistos por eles. Caso contrário, não recebereis a recompensa do vosso Pai que está nos céus.\n\n2Por isso, quando deres esmola, não toques a trombeta diante de ti, como fazem os hipócritas nas sinagogas e nas ruas, para serem elogiados pelos homens. Em verdade vos digo: eles já receberam a sua recompensa. 3Ao contrário, quando deres esmola, que a tua mão esquerda não saiba o que faz a tua mão direita, 4de modo que, a tua esmola fique oculta. E o teu Pai, que vê o que está oculto, te dará a recompensa.\n\n5Quando orardes, não sejais como os hipócritas, que gostam de rezar em pé, nas sinagogas e nas esquinas das praças, para serem vistos pelos homens. Em verdade vos digo: eles já receberam a sua recompensa. 6Ao contrário, quando tu orares, entra no teu quarto, fecha a porta, e reza ao teu Pai que está oculto. E o teu Pai, que vê o que está escondido, te dará a recompensa.\n\n16Quando jejuardes, não fiqueis com o rosto triste como os hipócritas. Eles desfiguram o rosto, para que os homens vejam que estão jejuando. Em verdade vos digo: Eles já receberam a sua recompensa. 17Tu, porém, quando jejuares, perfuma a cabeça e lava o rosto, 18para que os homens não vejam que tu estás jejuando, mas somente teu Pai, que está oculto. E o teu Pai, que vê o que está escondido, te dará a recompensa”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-18",
+        "2026-06-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "2Cor 9, 6-11",
+      "titulo": "Leitura da Segunda Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Segunda Carta de São Paulo aos Coríntios\n\nIrmãos, 6“quem semeia pouco colherá também pouco e quem semeia com largueza colherá também com largueza”. 7Dê cada um conforme tiver decidido em seu coração, sem pesar nem constrangimento; pois Deus “ama quem dá com alegria”.\n\n8Deus é poderoso para vos cumular de toda sorte de graças, para que, em tudo, tenhais sempre o necessário e ainda tenhais de sobra para toda obra boa, 9como está escrito: “Distribuiu generosamente, deu aos pobres; a sua justiça permanece para sempre”.\n\n10Aquele que dá a semente ao semeador e lhe dará o pão como alimento, ele mesmo multiplicará as vossas sementes e aumentará os frutos da vossa justiça. 11Assim, ficareis enriquecidos em tudo e podereis praticar toda espécie de liberalidade, que, através de nós, resultará em ação de graças a Deus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-18"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 111(112), 1-2. 3-4. 9 (R. 1a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Feliz aquele que respeita o Senhor!",
+      "texto": "Feliz o homem que respeita o Senhor e que ama com carinho a sua lei! Sua descendência será forte sobre a terra, abençoada a geração dos homens retos!\nHaverá glória e riqueza em sua casa, e permanece para sempre o bem que fez. Ele é correto, generoso e compassivo, como luz brilha nas trevas para os justos.\nEle reparte com os pobres os seus bens, permanece para sempre o bem que fez, e crescerão a sua glória e seu poder.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/yQpgaFQMgcc?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-18"
+      ],
+      "observacao": "Ferial I."
+    }
+  ],
+  "divergencias": []
+}

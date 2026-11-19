@@ -1,0 +1,118 @@
+{
+  "slug": "tc-s2-seg",
+  "nome": "Segunda-feira da 2ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Sm 15, 16-23",
+      "titulo": "Leitura do Primeiro Livro de Samuel",
+      "refrao": "",
+      "texto": "Leitura do Primeiro Livro de Samuel\n\nNaqueles dias, 16Samuel disse a Saul: “Basta! Deixa-me dizer-te o que o Senhor me revelou esta noite”. Saul disse: “Fala!” 17Então Samuel começou: “Por menor que sejas aos teus próprios olhos, acaso não és o chefe das tribos de Israel? O Senhor ungiu-te rei sobre Israel 18e te enviou em expedição, com a ordem de eliminar os amalecitas, esses malfeitores, combatendo-os até que fossem exterminados. 19Por que não ouviste a voz do Senhor, e te precipitaste sobre os despojos e fizeste o que desagrada ao Senhor?”\n\n20Saul respondeu a Samuel: “Mas eu obedeci ao Senhor! Realizei a expedição a que ele me enviou. Trouxe Agag, rei de Amalec, para cá, e exterminei os amalecitas. 21Quanto aos despojos, o povo reteve, das ovelhas e dos bois, o melhor do que devia ser eliminado, para sacrificar ao Senhor teu Deus em Guilgal”. 22Mas Samuel replicou: “O Senhor quer holocaustos e sacrifícios, ou quer a obediência à sua palavra? A obediência vale mais que o sacrifício, a docilidade mais que oferecer gordura de carneiros. 23A rebelião é um verdadeiro pecado de magia, um crime de idolatria, uma obstinação. Assim, porque rejeitaste a palavra do Senhor, ele te rejeitou: tu não és mais rei”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-19"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Hb 5, 1-10",
+      "titulo": "Leitura da Carta aos Hebreus",
+      "refrao": "",
+      "texto": "Leitura da Carta aos Hebreus\n\n1Todo sumo-sacerdote é tirado do meio dos homens e instituído em favor dos homens nas coisas que se referem a Deus, para oferecer dons e sacrifícios pelos pecados. 2Sabe ter compaixão dos que estão na ignorância e no erro, porque ele mesmo está cercado de fraqueza. 3Por isso, deve oferecer sacrifícios tanto pelos pecados do povo, quanto pelos seus próprios. 4Ninguém deve atribuir-se esta honra, senão o que foi chamado por Deus, como Aarão. 5Deste modo, também Cristo não se atribuiu a si mesmo a honra de ser sumo-sacerdote, mas foi aquele que lhe disse: “Tu és o meu Filho, eu hoje te gerei”. 6Como diz em outra passagem: “Tu és sacerdote para sempre, na ordem de Melquisedec”.\n\n7Cristo, nos dias de sua vida terrestre, dirigiu preces e súplicas, com forte clamor e lágrimas, àquele que era capaz de salvá-lo da morte. E foi atendido, por causa de sua entrega a Deus. 8Mesmo sendo Filho, aprendeu o que significa a obediência a Deus por aquilo que ele sofreu. 9Mas, na consumação de sua vida, tornou-se causa de salvação eterna para todos os que lhe obedecem. 10De fato, ele foi por Deus proclamado sumo-sacerdote na ordem de Melquisedec.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-20"
+      ],
+      "observacao": "Ferial I. Confirmado em 2023-01-16 e 2021-01-18 (ímpares)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 49(50), 8-9. 16bc-17. 21. 23 (R. 23b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "A todo homem que procede retamente, eu mostrarei a salvação que vem de Deus.",
+      "texto": "Eu não venho censurar teus sacrifícios, pois sempre estão perante mim teus holocaustos; não preciso dos novilhos de tua casa nem dos carneiros que estão nos teus rebanhos.\nComo ousas repetir os meus preceitos e trazer minha Aliança em tua boca? Tu que odiaste minhas leis e meus conselhos e deste as costas às palavras dos meus lábios!\nDiante disso que fizeste, eu calarei? Acaso pensas que eu sou igual a ti? É disso que te acuso e repreendo e manifesto essas coisas aos teus olhos.\nQuem me oferece um sacrifício de louvor, este sim é que me honra de verdade. A todo homem que procede retamente, eu mostrarei a salvação que vem de Deus”.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/4n5Fh1vhGFA?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-19"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 109(110), 1. 2. 3. 4 (R. 4bc)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Tu és sacerdote eternamente segundo a ordem do rei Melquisedec!",
+      "texto": "Palavra do Senhor ao meu Senhor: “Assenta-te ao lado meu direito até que eu ponha os inimigos teus como escabelo por debaixo de teus pés!”\nO Senhor estenderá desde Sião vosso cetro de poder, pois Ele diz: “Domina com vigor teus inimigos;\ntu és príncipe desde o dia em que nasceste; na glória e esplendor da santidade, como o orvalho, antes da aurora, eu te gerei!”\nJurou o Senhor e manterá sua palavra: “Tu és sacerdote eternamente, segundo a ordem do rei Melquisedec!”",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/LhbHv_8wElY?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-20"
+      ],
+      "observacao": "Ferial I. Confirmado em 2023-01-16 e 2021-01-18 (ímpares)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Hb 4, 12",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "A palavra do Senhor é viva e eficaz: ela julga os pensamentos e as intenções do coração.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 2, 18-22",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 18os discípulos de João Batista e os fariseus estavam jejuando. Então, vieram dizer a Jesus: “Por que os discípulos de João e os discípulos dos fariseus jejuam, e os teus discípulos não jejuam?” 19Jesus respondeu: “Os convidados de um casamento poderiam, por acaso, fazer jejum, enquanto o noivo está com eles? Enquanto o noivo está com eles, os convidados não podem jejuar. 20Mas vai chegar o tempo em que o noivo será tirado do meio deles; aí, então, eles vão jejuar. 21Ninguém põe um remendo de pano novo numa roupa velha; porque o remendo novo repuxa o pano velho e o rasgão fica maior ainda. 22Ninguém põe vinho novo em odres velhos; porque o vinho novo arrebenta os odres velhos e o vinho e os odres se perdem. Por isso, vinho novo em odres novos”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-19"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "curadoria-cantos-1",
+  "cantoId": "__FONTE__:__FONTE_ID__",
+  "slug": "__SLUG__",
+  "ciclo": "*",
+  "ferial": "*",
+  "momento": "",
+  "prioridade": 0,
+  "confianca": "media",
+  "motivo": "",
+  "referenciasBiblicas": [],
+  "evidencias": [],
+  "fonteAssociacao": "__FONTE__",
+  "status": "revisar",
+  "observacao": ""
+}

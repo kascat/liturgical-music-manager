@@ -1,0 +1,131 @@
+{
+  "slug": "tc-s19-qui",
+  "nome": "Quinta-feira da 19ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Ez 12, 1-12",
+      "titulo": "Leitura da Profecia de Ezequiel",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Ezequiel\n\n1A palavra do Senhor foi-me dirigida nestes termos: 2“Filho do homem, estás morando no meio de um povo rebelde. Eles têm olhos para ver e não veem, ouvidos para ouvir e não ouvem, pois são um povo rebelde. 3Quanto a ti, Filho do homem, prepara para ti uma bagagem de exilado, em pleno dia, à vista deles. Emigrarás do lugar onde estás, à vista deles, para outro lugar. Talvez percebam que são um povo rebelde. 4Deverás tirar a bagagem em pleno dia, à vista deles, como se fosse a bagagem de um exilado. Mas deverás sair à tarde, à vista deles, como quem vai para o exílio.\n\n5À vista deles deverás cavar para ti um buraco no muro, pelo qual sairás; 6deverás carregar a bagagem nas costas e retirá-la no escuro. Deverás cobrir a face para não ver o país, pois eu fiz de ti um sinal para a casa de Israel”.\n\n7Eu fiz assim como me foi ordenado. Tirei a bagagem durante o dia, como se fosse a bagagem de exilado; à tarde, abri com a mão um buraco no muro. Saí ao escuro, carregando a bagagem às costas, diante deles. 8De manhã, a palavra do Senhor foi-me dirigida nestes termos: 9“Filho do homem, não te perguntaram os da casa de Israel, essa gente rebelde, o que estavas fazendo?\n\n10Dize-lhes: Assim fala o Senhor Deus: Este oráculo refere-se ao príncipe de Jerusalém e a toda a casa de Israel que está na cidade. 11Dize: Eu sou um sinal para vós. Assim como eu fiz, assim será feito com eles: irão cativos para o exílio. 12O príncipe que está no meio deles levará a bagagem às costas e sairá ao escuro. Farão no muro um buraco para sair por ele. O príncipe cobrirá o rosto para não ver com seus olhos o país”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-13"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Js 3, 7-10a. 11. 13-17",
+      "titulo": "Leitura do Livro de Josué",
+      "refrao": "",
+      "texto": "Naqueles dias, 7o Senhor disse a Josué: “Hoje começarei a exaltar-te diante de todo Israel, para que saibas que estou contigo assim como estive com Moisés. 8Tu, ordena aos sacerdotes que levam a arca da aliança, dizendo-lhes: Quando chegardes à beira das águas do Jordão, ficai parados ali”.\n\n9Depois Josué disse aos filhos de Israel: “Aproximai-vos para ouvir as palavras do Senhor vosso Deus”. 10aE acrescentou: “Nisto sabereis que o Deus vivo está no meio de vós e que ele expulsará da vossa presença os cananeus. 11Eis que a arca da aliança do Senhor de toda a terra vai atravessar o Jordão adiante de vós. 13E logo que os sacerdotes, que levam a arca do Senhor de toda a terra, tocarem com a planta dos pés as águas do Jordão, elas se dividirão: as águas da parte de baixo continuarão a correr, mas as que vêm de cima pararão, formando uma barragem”.\n\n14Quando o povo levantou acampamento para passar o rio Jordão, os sacerdotes que levavam a arca da aliança puseram-se à frente de todo o povo. 15Quando chegaram ao rio Jordão e os pés dos sacerdotes se molharam nas águas da margem – pois o Jordão transborda e inunda suas margens durante todo o tempo da colheita –, 16então as águas que vinham de cima pararam, formando uma grande barragem até Adam, cidade que fica ao lado de Sartã, e as que estavam na parte de baixo, desceram para o mar da Arabá, o mar Salgado, até secarem completamente.\n\nEntão o povo atravessou, em frente a Jericó. 17E os sacerdotes que levavam a arca da aliança do Senhor conservaram-se firmes sobre a terra seca, no meio do rio, e ali permaneceram até que todo Israel acabasse de atravessar o rio Jordão a pé enxuto.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-14"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 77(78), 56-57. 58-59. 61-62 (R. cf. 7c)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Das obras do Senhor não se esqueçam.",
+      "texto": "Mesmo assim, eles tentaram o Altíssimo, recusando-se a guardar os seus preceitos. Como seus pais, se transviaram, e o traíram como um arco enganador que volta atrás;\nirritaram-no com seus lugares altos, provocaram-lhe o ciúme com seus ídolos. Deus ouviu e enfureceu-se contra eles, e repeliu com violência a Israel.\nEntregou a sua arca ao cativeiro, e às mãos do inimigo a sua glória; fez perecer seu povo eleito pela espada, e contra a sua herança enfureceu-se.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/xJ3o8QSjjN0?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-13"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 113A(114), 1-2. 3-4. 5-6 (R. Aleluia)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Aleluia! Aleluia! Aleluia!",
+      "texto": "Quando o povo de Israel saiu do Egito, e os filhos de Jacó, de um povo estranho, Judá tornou-se o templo do Senhor, e Israel se transformou em seu domínio.\nO mar, à vista disso, pôs-se em fuga, e as águas do Jordão retrocederam; as montanhas deram pulos como ovelhas, e as colinas, parecendo cordeirinhos.\nÓ mar, o que tens tu, para fugir? E tu, Jordão, por que recuas deste modo? Por que dais pulos como ovelhas, ó montanhas? E vós, colinas, parecendo cordeirinhos?",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/9oRvJqTiHC8?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-14"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 118, 135",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Fazei brilhar vosso semblante ao vosso servo e ensinai-me vossas leis e mandamentos!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-13",
+        "2025-08-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 18, 21-19, 1",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 18, 21Pedro aproximou-se de Jesus e perguntou: “Senhor, quantas vezes devo perdoar, se meu irmão pecar contra mim? Até sete vezes?” 22Jesus respondeu: “Não te digo até sete vezes, mas até setenta vezes sete. 23Porque o Reino dos Céus é como um rei que resolveu acertar as contas com seus empregados. 24Quando começou o acerto, trouxeram-lhe um que lhe devia uma enorme fortuna.\n\n25Como o empregado não tivesse com que pagar, o patrão mandou que fosse vendido como escravo, junto com a mulher e os filhos e tudo o que possuía, para que pagasse a dívida. 26O empregado, porém, caiu aos pés do patrão, e, prostrado, suplicava: ‘Dá-me um prazo! E eu te pagarei tudo’. 27Diante disso, o patrão teve compaixão, soltou o empregado e perdoou-lhe a dívida. 28Ao sair dali, aquele empregado encontrou um dos seus companheiros que lhe devia apenas cem moedas. Ele o agarrou e começou a sufocá-lo, dizendo: ‘Paga o que me deves’.\n\n29O companheiro, caindo aos seus pés, suplicava: ‘Dá-me um prazo! E eu te pagarei’. 30Mas o empregado não quis saber disso. Saiu e mandou jogá-lo na prisão, até que pagasse o que devia. 31Vendo o que havia acontecido, os outros empregados ficaram muito tristes, procuraram o patrão e lhe contaram tudo. 32Então o patrão mandou chamá-lo e lhe disse: ‘Empregado perverso, eu te perdoei toda a tua dívida, porque tu me suplicaste. 33Não devias tu também, ter compaixão do teu companheiro, como eu tive compaixão de ti?’\n\n34O patrão indignou-se e mandou entregar aquele empregado aos torturadores, até que pagasse toda a sua dívida. 35É assim que o meu Pai que está nos céus fará convosco, se cada um não perdoar de coração ao seu irmão”. 19, 1Ao terminar estes discursos, Jesus deixou a Galileia e veio para o território da Judeia além do Jordão.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-13",
+        "2025-08-14"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-08-13",
+      "slot": "antifona_entrada/coleta/ofertorio/sobre_oferendas/apos_comunhao",
+      "descricao": "Dia com memória de Santa Dulce Lopes Pontes (ordem 40): antífonas/orações próprias foram gravadas em santa-dulce-lopes-pontes-virgem; as de extensão (do 19º Domingo do TC) foram reconstruídas a partir do domingo-base (tc-s19-dom), pois o PT não as exibiu neste dia."
+    },
+    {
+      "data": "2025-08-14",
+      "slot": "leitura/salmo",
+      "descricao": "Memória de São Maximiliano Maria Kolbe (próprias no slug do santo); leituras ferais do dia em ano ímpar (ferial I): Js 3, 7-10a. 11. 13-17 / Sl 113A(114). Atribuídas à féria tc-s19-qui."
+    }
+  ]
+}

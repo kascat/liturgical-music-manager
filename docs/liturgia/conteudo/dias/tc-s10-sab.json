@@ -1,0 +1,124 @@
+{
+  "slug": "tc-s10-sab",
+  "nome": "Sábado da 10ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Rs 19, 19-21",
+      "titulo": "Leitura do Primeiro Livro dos Reis",
+      "refrao": "",
+      "texto": "Leitura do Primeiro Livro dos Reis\n\nNaqueles dias, 19o profeta Elias partiu dali e encontrou Eliseu, filho de Safat, lavrando a terra com doze juntas de bois; e ele mesmo conduzia a última. Elias, ao passar perto de Eliseu, lançou sobre ele o seu manto. 20Então Eliseu deixou os bois e correu atrás de Elias, dizendo: “Deixa-me primeiro ir beijar meu pai e minha mãe, depois te seguirei”. Elias respondeu: “Vai e volta! Pois o que te fiz eu?” 21Ele retirou-se, tomou a junta de bois e os imolou. Com a madeira do arado e da canga assou a carne e deu de comer à sua gente. Depois levantou-se, seguiu Elias e pôs-se ao seu serviço.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-06-15"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 15(16), 1-2a e 5. 7-8. 9-10 (R. cf. 5a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor é a porção da minha herança.",
+      "texto": "Guardai-me, ó Deus, porque em vós me refugio! Digo ao Senhor: “Somente vós sois meu Senhor. Ó Senhor, sois minha herança e minha taça, meu destino está seguro em vossas mãos!”\nEu bendigo o Senhor, que me aconselha, e até de noite me adverte o coração. Tenho sempre o Senhor ante meus olhos, pois se o tenho a meu lado não vacilo.\nEis por que meu coração está em festa, minha alma rejubila de alegria, e até meu corpo no repouso está tranquilo; pois não haveis de me deixar entregue à morte, nem vosso amigo conhecer a corrupção.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/Cqrpggx1cZI?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-06-15"
+      ],
+      "observacao": "Ferial II. O PT traz a referência abreviada (Sl 15); a 3ª estrofe corresponde a Sl 15(16), 9-10."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "2Cor 5, 14-21",
+      "titulo": "Leitura da Segunda Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Segunda Carta de São Paulo aos Coríntios\n\nIrmãos, 14o amor de Cristo nos pressiona, pois julgamos que um só morreu por todos, e que, logo, todos morreram. 15De fato, Cristo morreu por todos, para que os vivos não vivam mais para si mesmos, mas para aquele que por eles morreu e ressuscitou. 16Assim, doravante, não conhecemos ninguém conforme a natureza humana. E, se uma vez conhecemos Cristo segundo a carne, agora já não o conhecemos assim. 17Portanto, se alguém está em Cristo, é uma criatura nova. O mundo velho desapareceu. Tudo agora é novo. 18E tudo vem de Deus, que, por Cristo, nos reconciliou consigo e nos confiou o ministério da reconciliação. 19Com efeito, em Cristo, Deus reconciliou o mundo consigo, não imputando aos homens as suas faltas e colocando em nós a palavra da reconciliação. 20Somos, pois, embaixadores de Cristo, e é Deus mesmo que exorta através de nós. Em nome de Cristo, nós vos suplicamos: deixai-vos reconciliar com Deus. 21Aquele que não cometeu nenhum pecado, Deus o fez pecado por nós, para que nele nós nos tornemos justiça de Deus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-14"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 102(103), 1-2. 3-4. 8-9. 11-12 (R. 8a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor é indulgente, é favorável.",
+      "texto": "Bendize, ó minha alma, ao Senhor, e todo o meu ser, seu santo nome! Bendize, ó minha alma, ao Senhor, não te esqueças de nenhum de seus favores!\nPois ele te perdoa toda culpa, e cura toda a tua enfermidade; da sepultura ele salva a tua vida e te cerca de carinho e compaixão.\nO Senhor é indulgente, é favorável, é paciente, é bondoso e compassivo. Não fica sempre repetindo as suas queixas, nem guarda eternamente o seu rancor.\nQuanto os céus por sobre a terra se elevam, tanto é grande o seu amor aos que o temem; quanto dista o nascente do poente, tanto afasta para longe nossos crimes.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/2hVTF0AICIk?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-14"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 118(119), 36a. 29b",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Inclinai meu coração às vossas advertências, e dai-me vossa lei como um presente vantajoso!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 5, 33-37",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, disse Jesus aos seus discípulos: 33“Vós ouvistes o que foi dito aos antigos: ‘Não jurarás falso’, mas ‘cumprirás os teus juramentos feitos ao Senhor’. 34Eu, porém, vos digo: Não jureis de modo algum: nem pelo céu, porque é o trono de Deus; 35nem pela terra, porque é o suporte onde apoia os seus pés; nem por Jerusalém, porque é a cidade do Grande Rei. 36Não jures tampouco pela tua cabeça, porque tu não podes tornar branco ou preto um só fio de cabelo. 37Seja o vosso ‘sim’: ‘sim’, e o vosso ‘não’: ‘não’. Tudo o que for além disso vem do Maligno”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-14"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-06-14",
+      "slot": "memoria",
+      "descricao": "Memória facultativa de Santa Maria no Sábado; o PT traz as antífonas/orações de extensão do 10º Domingo do TC (links .../10o-domingo-do-tempo-comum-*). Leituras ferais (2Cor 5, 14-21 / Sl 102 / Sl 118, 36a. 29b / Mt 5, 33-37)."
+    }
+  ]
+}

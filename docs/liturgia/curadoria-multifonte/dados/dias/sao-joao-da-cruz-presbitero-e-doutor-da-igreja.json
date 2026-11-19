@@ -1,0 +1,262 @@
+{
+  "slug": "sao-joao-da-cruz-presbitero-e-doutor-da-igreja",
+  "nome": "São João da Cruz, presbítero e doutor da Igreja",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Gl 6, 14",
+      "titulo": "Antífona de entrada (missal)",
+      "refrao": "",
+      "texto": "Quanto a mim, que eu me glorie somente da cruz do Senhor nosso, Jesus Cristo. Por ele, o mundo está crucificado para mim, como eu estou crucificado para o mundo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-12-14",
+        "2022-12-14",
+        "2023-12-14",
+        "2024-12-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 36, 30. 31 e 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "O justo tem nos lábios o que é sábio, sua língua tem palavras de justiça; traz a Aliança do seu Deus no coração, e seus passos não vacilam no caminho. Sl. Não te irrites com as obras dos malvados nem invejes as pessoas desonestas;",
+      "textoLatim": "Os iusti meditábitur sapiéntiam, et lingua eius loquétur iudícium: lex Dei eius in corde ipsíus. Ps. Noli aemulári in malignántibus: neque zeláveris faciéntes iniquitátem. (Ps. 36, 30. 31 et 1)",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-12-14",
+        "2022-12-14",
+        "2023-12-14",
+        "2024-12-14"
+      ],
+      "observacao": "",
+      "melodia": "https://gradualromano.com.br/a/sao-joao-da-cruz-presbitero-e-doutor-da-igreja-entrada-abc"
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, que destes ao presbítero São João da Cruz total desapego de si mesmo e ardente amor à cruz, concedei que, imitando sempre o seu exemplo, cheguemos à contemplação eterna da vossa glória. Por Nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-12-14",
+        "2022-12-14",
+        "2023-12-14",
+        "2024-12-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Eclo 48, 1-4. 9-11",
+      "titulo": "Leitura do Livro do Eclesiástico",
+      "refrao": "",
+      "texto": "Leitura do Livro do Eclesiástico\n\nNaqueles dias, 1o profeta Elias surgiu como um fogo, e sua palavra queimava como uma tocha. 2Fez vir a fome sobre eles e, no seu zelo, reduziu-os a pouca gente. 3Pela palavra do Senhor fechou o céu e de lá fez cair fogo por três vezes. 4Ó Elias, como te tornaste glorioso por teus prodígios! Quem poderia gloriar-se de ser semelhante a ti?\n\n9Tu foste arrebatado num turbilhão de fogo, num carro de cavalos também de fogo, 10tu, nas ameaças para os tempos futuros, foste designado para acalmar a ira do Senhor antes do furor, para reconduzir o coração do pai ao filho, e restabelecer as tribos de Jacó. 11Felizes os que te viram, e os que adormeceram na tua amizade!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-14"
+      ],
+      "observacao": "leituras aparentemente ferais (verificar roteamento)"
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 79(80), 2ac e 3b. 15-16. 18-19 (R. 4)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Convertei-nos, ó Senhor, resplandecei a vossa face e nós seremos salvos!",
+      "texto": "Ó Pastor de Israel, prestai ouvidos. Vós que sobre os querubins vos assentais. Despertai vosso poder, ó nosso Deus, e vinde logo nos trazer a salvação!\nVoltai-vos para nós, Deus do universo! Olhai dos altos céus e observai. Visitai a vossa vinha e protegei-a! Foi a vossa mão direita que a plantou; protegei-a e ao rebento que firmastes!\nPousai a mão por sobre o vosso Protegido, o filho do homem que escolhestes para vós! E nunca mais vos deixaremos, Senhor Deus! Dai-nos vida, e louvaremos vosso nome!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-14"
+      ],
+      "observacao": "leituras aparentemente ferais (verificar roteamento)",
+      "video": "https://www.youtube.com/embed/Txl8dZJ9T-E?rel=0"
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 3, 4. 6",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Preparai o caminho do Senhor, endireitai suas veredas! Toda carne há de ver a salvação que vem de Deus!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-14"
+      ],
+      "observacao": "leituras aparentemente ferais (verificar roteamento)"
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 17, 10-13",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nAo descerem do monte, 10os discípulos perguntaram a Jesus: “Por que os mestres da Lei dizem que Elias deve vir primeiro?” 11Jesus respondeu: “Elias vem e colocará tudo em ordem. 12Ora, eu vos digo: Elias já veio, mas eles não o reconheceram. Ao contrário, fizeram com ele tudo o que quiseram. Assim também o Filho do Homem será maltratado por eles”. 13Então os discípulos compreenderam que Jesus lhes falava de João Batista.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-14"
+      ],
+      "observacao": "leituras aparentemente ferais (verificar roteamento)"
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 88, 25",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Minha verdade e meu amor estarão sempre com ele, sua força e seu poder por meu nome crescerão.",
+      "textoLatim": "Veritas mea et misericórdia mea cum ipso: et in nómine meo exaltábitur cornu eius. (Ps. 88, 25)",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-12-14",
+        "2022-12-14",
+        "2023-12-14",
+        "2024-12-14"
+      ],
+      "observacao": "",
+      "melodia": "https://gradualromano.com.br/a/sao-joao-da-cruz-presbitero-e-doutor-da-igreja-ofertorio-abc"
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Deus todo-poderoso, voltai o vosso olhar para o sacrifício que vos oferecemos na comemoração de São João da Cruz e concedei-nos imitar em nossa vida os mistérios da paixão do Senhor que celebramos. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-12-14",
+        "2022-12-14",
+        "2023-12-14",
+        "2024-12-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 16, 24",
+      "titulo": "Antífona da Comunhão (missal)",
+      "refrao": "",
+      "texto": "Se alguém quer me seguir, renuncie a si mesmo, tome a sua cruz e me siga, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-12-14",
+        "2022-12-14",
+        "2023-12-14",
+        "2024-12-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 16, 24",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Se alguém quer me seguir, renuncie a si mesmo, tome a sua cruz e me siga, diz o Senhor.",
+      "textoLatim": "Qui vult veníre post me, ábneget semetípsum: et tollat crucem suam, et sequátur me. (Mt. 16, 24; ℣. Ps. 33, 2. 6. 7. 15. 16. 17. 18. 19. 20. 21)",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-12-14",
+        "2022-12-14",
+        "2023-12-14",
+        "2024-12-14"
+      ],
+      "observacao": "",
+      "melodia": "https://gradualromano.com.br/a/sao-joao-da-cruz-presbitero-e-doutor-da-igreja-comunhao-abc"
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Ó Deus, manifestastes de modo admirável o mistério da cruz na vida do presbítero São João; concedei-nos benigno que, fortalecidos por este sacrifício, permaneçamos fiéis a Cristo e trabalhemos na Igreja para a salvação de todos. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-12-14",
+        "2022-12-14",
+        "2023-12-14",
+        "2024-12-14"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2024-12-14",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras aparentemente ferais (do dia), não próprias do santo e variáveis por ano; registradas no slug do santo com ressalva para roteamento à féria."
+    }
+  ],
+  "categorias": [
+    "comum-pastores",
+    "comum-doutores"
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "slug": "tc-s14-sab",
+  "nome": "Sábado da 14ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Is 6, 1-8",
+      "titulo": "Leitura do Livro do Profeta Isaías",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Isaías\n\n1No ano da morte do rei Ozias, vi o Senhor sentado num trono de grande altura; o seu manto estendia-se pelo templo. 2Havia Serafins de pé a seu lado; cada um tinha seis asas, duas cobriam-lhes o rosto, duas, os pés e, com duas, eles podiam voar.\n\n3Eles exclamavam uns para os outros: “Santo, santo, santo é o Senhor dos exércitos; toda a terra está repleta de sua glória”. 4Ao clamor dessas vozes, começaram a tremer as portas em seus gonzos e o templo encheu-se de fumaça. 5Disse eu então: “Ai de mim, estou perdido! Sou apenas um homem de lábios impuros, mas eu vi com meus olhos o rei, o Senhor dos exércitos”.\n\n6Nisto, um dos serafins voou para mim, tendo na mão uma brasa, que retirara do altar com uma tenaz, 7e tocou minha boca, dizendo: “Assim que isto tocou teus lábios, desapareceu tua culpa, e teu pecado está perdoado”. 8Ouvi a voz do Senhor que dizia: “Quem enviarei? Quem irá por nós?” Eu respondi: “Aqui estou! Envia-me”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-11"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Gn 49, 29-32; 50, 15-26a",
+      "titulo": "Leitura do Livro do Gênesis",
+      "refrao": "",
+      "texto": "Leitura do Livro do Gênesis\n\nNaqueles dias, Jacó transmitiu as suas ordens a seus filhos, dizendo: 49, 29“Eu vou juntar-me ao meu povo; sepultai-me com meus pais na gruta de Macpela, que está no campo de Efron, o hitita, 30defronte de Mambré, no país de Canaã. É a gruta que Abraão comprou a Efron, o hitita, junto com o campo, como propriedade funerária. 31Lá foram sepultados Abraão e Sara, sua mulher, ali se sepultaram também Isaac e sua mulher Rebeca; e foi lá que sepultei Lia”.\n\n32Quando Jacó acabou de dar suas instruções aos filhos, recolheu os pés sobre a cama e morreu; e foi reunido aos seus. 50, 15Ao verem que seu pai tinha morrido, os irmãos de José disseram entre si: “Não aconteça que José se lembre da injúria que padeceu, e nos faça pagar todo o mal que lhe fizemos”.\n\n16E mandaram dizer-lhe: “Teu pai, antes de morrer, ordenou-nos 17que te disséssemos estas palavras: ‘Peço-te que esqueças o crime de teus irmãos, e o pecado e a maldade que usaram contra ti’. Nós pedimos, pois, que perdoes o crime dos servos do Deus de teu pai”. Ouvindo isto, José pôs-se a chorar. 18Vieram seus irmãos e prostraram-se diante dele, dizendo: “Somos teus servos”. 19Ele respondeu: “Não tenhais medo. Sou eu, porventura, Deus? 20Vós pensastes fazer mal contra mim. Deus, porém, converteu-o em bem, para dar vida a um povo numeroso, como vedes presentemente. 21Não temais: eu vos sustentarei e a vossos filhos”.\n\nE assim os consolou, falando-lhes com doçura e mansidão. 22E José ficou morando no Egito, com toda a família de seu pai, e viveu cento e dez anos. 23José viu os filhos de Efraim até a terceira geração, e os filhos de Maquir, filho de Manassés, que José também recebeu sobre seus joelhos. 24José disse aos seus irmãos: “Eu vou morrer. Deus vos visitará e vos fará subir deste país para a terra que ele jurou dar a Abraão, Isaac e Jacó”. 25Depois de tê-los feito jurar e de ter dito: “Quando Deus vos visitar, levai daqui os meus ossos convosco”, 26aJosé morreu, completando cento e dez anos de vida.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-12"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 92(93), 1ab. 1c-2. 5 (R. 1a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Reina o Senhor, revestiu-se de esplendor.",
+      "texto": "Deus é Rei e se vestiu de majestade, revestiu-se de poder e de esplendor!\nVós firmastes o universo inabalável, vós firmastes vosso trono desde a origem, desde sempre, ó Senhor, vós existis!\nVerdadeiros são os vossos testemunhos, refulge a santidade em vossa casa, pelos séculos dos séculos, Senhor!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-11"
+      ],
+      "observacao": "Ferial II. Variante I pendente.",
+      "video": "https://www.youtube.com/embed/nBem7jjqeA4?rel=0"
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 104(105), 1-2. 3-4. 6-7 (R. cf. Sl 68[69], 33)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Humildes, procurai o Senhor Deus, e o vosso coração reviverá.",
+      "texto": "Dai graças ao Senhor, gritai seu nome, anunciai entre as nações seus grandes feitos! Cantai, entoai salmos para ele, publicai todas as suas maravilhas!\nGloriai-vos em seu nome que é santo, exulte o coração que busca a Deus! Procurai o Senhor Deus e seu poder, buscai constantemente a sua face!\nDescendentes de Abraão, seu servidor, e filhos de Jacó, seu escolhido, ele mesmo, o Senhor, é nosso Deus, vigoram suas leis em toda a terra.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/AOSoggNJbmw?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-12"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "1Pd 4, 14",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Felizes sereis vós se fordes ultrajados por causa de Jesus, pois repousa sobre vós o Espírito de Deus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-11",
+        "2025-07-12"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 10, 24-33",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, disse Jesus aos seus discípulos: 24“O discípulo não está acima do mestre, nem o servo acima do seu senhor. 25Para o discípulo, basta ser como o seu mestre, e para o servo, ser como o seu senhor. Se ao dono da casa eles chamaram de Belzebu, quanto mais aos seus familiares!\n\n26Não tenhais medo deles, pois nada há de encoberto que não seja revelado, e nada há de escondido que não seja conhecido. 27O que vos digo na escuridão, dizei-o à luz do dia; o que escutais ao pé do ouvido, proclamai-o sobre os telhados! 28Não tenhais medo daqueles que matam o corpo, mas não podem matar a alma! Pelo contrário, temei aquele que pode destruir a alma e o corpo no inferno!\n\n29Não se vendem dois pardais por algumas moedas? No entanto, nenhum deles cai no chão sem o consentimento do vosso Pai. 30Quanto a vós, até os cabelos da cabeça estão todos contados. 31Não tenhais medo! Vós valeis mais do que muitos pardais.\n\n32Portanto, todo aquele que se declarar a meu favor diante dos homens, também eu me declararei em favor dele diante do meu Pai que está nos céus. 33Aquele, porém, que me negar diante dos homens, também eu o negarei diante do meu Pai que está nos céus”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-11",
+        "2025-07-12"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 10, 27",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "O que vos digo na escuridão, dizei-o à luz do dia; o que escutais ao pé do ouvido, proclamai-o sobre os telhados, diz o Senhor.",
+      "textoLatim": "Quod dico vobis in ténebris, dícite in lúmine, dicit Dóminus: et quod in aure audítis, praedicáte super tecta. (Mt. 10, 27; ℣. Ps 33)",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-11",
+        "2025-07-12"
+      ],
+      "observacao": "Antífona própria da féria (sábado), distinta da do domingo; link custom da fonte (conferido em 2025-07-12 e 2024-07-13).",
+      "melodia": "https://gradualromano.com.br/a/14o-domingo-do-tempo-comum-comunhao-sabbato-custom-2"
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-07-11",
+      "slot": "—",
+      "descricao": "Memória de São Bento com antífonas/orações próprias (em seu slug), mas leituras ferais (Is 6 / Sl 92 / 1Pd 4,14 / Mt 10,24-33), atribuídas a esta féria."
+    }
+  ]
+}

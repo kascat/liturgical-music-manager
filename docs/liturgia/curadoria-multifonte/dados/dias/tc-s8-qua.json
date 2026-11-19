@@ -1,0 +1,119 @@
+{
+  "slug": "tc-s8-qua",
+  "nome": "Quarta-feira da 8ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-09",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Pd 1, 18-25",
+      "titulo": "Leitura da Primeira Carta de São Pedro",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Pedro\n\nCaríssimos, 18sabeis que fostes resgatados da vida fútil herdada de vossos pais, não por meio de coisas perecíveis, como a prata ou o ouro, 19mas pelo precioso sangue de Cristo, como de um cordeiro sem mancha nem defeito. 20Antes da criação do mundo, ele foi destinado para isso, e neste final dos tempos, ele apareceu, por amor de vós. 21Por ele é que alcançastes a fé em Deus. Deus o ressuscitou dos mortos e lhe deu a glória, e assim, a vossa fé e esperança estão em Deus.\n\n22Pela obediência à verdade, purificastes as vossas almas, para praticar um amor fraterno sem fingimento. Amai-vos, pois, uns aos outros, de coração e com ardor. 23Nascestes de novo, não de uma semente corruptível, mas incorruptível, mediante a palavra de Deus, viva e permanente. 24Com efeito, “toda carne é como erva, e toda a sua glória como a flor da erva; secou-se a erva, cai a sua flor. 25Mas a palavra do Senhor permanece para sempre”. Ora, esta palavra é a que vos foi anunciada no Evangelho.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-27"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 147(147B), 12-13. 14-15. 19-20 (R. 12a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Glorifica o Senhor, Jerusalém!",
+      "texto": "Glorifica o Senhor, Jerusalém! Ó Sião, canta louvores ao teu Deus! Pois reforçou com segurança as tuas portas, e os teus filhos em teu seio abençoou;\na paz em teus limites garantiu e te dá como alimento a flor do trigo. Ele envia suas ordens para a terra, e a palavra que ele diz corre veloz.\nAnuncia a Jacó sua palavra, seus preceitos, suas leis a Israel. Nenhum povo recebeu tanto carinho, a nenhum outro revelou os seus preceitos.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/yiex5c2laz0?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-27"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 10, 45",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Veio o Filho do Homem, a fim de servir e dar sua vida em resgate por muitos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 10, 32-45",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 32os discípulos estavam a caminho, subindo para Jerusalém. Jesus ia na frente. Os discípulos estavam espantados, e aqueles que iam atrás estavam com medo. Jesus chamou de novo os Doze à parte e começou a dizer-lhes o que estava para acontecer com ele: 33“Eis que estamos subindo para Jerusalém, e o Filho do Homem vai ser entregue aos sumos sacerdotes e aos doutores da Lei. Eles o condenarão à morte e o entregarão aos pagãos. 34Vão zombar dele, cuspir nele, vão torturá-lo e matá-lo. E depois de três dias ele ressuscitará”.\n\n35Tiago e João, filhos de Zebedeu, foram a Jesus e lhe disseram: “Mestre, queremos que faças por nós o que vamos pedir”. 36Ele perguntou: “O que quereis que eu vos faça?” 37Eles responderam: “Deixa-nos sentar um à tua direita e outro à tua esquerda, quando estiveres na tua glória!” 38Jesus então lhes disse: “Vós não sabeis o que pedis. Por acaso podeis beber o cálice que eu vou beber? Podeis ser batizados com o batismo com que vou ser batizado?” 39Eles responderam: “Podemos”. E ele lhes disse: “Vós bebereis o cálice que eu devo beber, e sereis batizados com o batismo com que eu devo ser batizado. 40Mas não depende de mim conceder o lugar à minha direita ou à minha esquerda. É para aqueles a quem foi reservado”.\n\n41Quando os outros dez discípulos ouviram isso, indignaram-se com Tiago e João. 42Jesus os chamou e disse: “Vós sabeis que os chefes das nações as oprimem e os grandes as tiranizam. 43Mas, entre vós, não deve ser assim: quem quiser ser grande, seja vosso servo; 44e quem quiser ser o primeiro, seja o escravo de todos. 45Porque o Filho do Homem não veio para ser servido, mas para servir e dar a sua vida como resgate para muitos”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 6, 5",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Oh! voltai-vos a mim e poupai-me, e salvai-me por vossa bondade!",
+      "textoLatim": "Domine convértere, et éripe ánimam meam: salvum me fac propter misericórdiam tuam. (Ps. 6, 5)",
+      "melodia": "https://gradualromano.com.br/a/8o-domingo-do-tempo-comum-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-27"
+      ],
+      "observacao": "Extensão do 8º Domingo do TC (féria)."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Jo 12, 26",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Aquele que me serve, siga-me; e onde eu estiver, estará também o meu servidor, diz o Senhor.",
+      "textoLatim": "Qui mihi minístrat, me sequátur: et ubi ego sum, illic et miníster meus erit. (Io. 12, 26; ℣. Ps. 16, 1ab. 1cd. 2. 3. 5. 6. 7. 8-9a)",
+      "melodia": "https://gradualromano.com.br/a/8o-domingo-do-tempo-comum-comunhao-feria-4-custom-2",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-27"
+      ],
+      "observacao": "Gradual próprio da féria (4ª feira), distinto da antífona da comunhão do domingo."
+    }
+  ],
+  "divergencias": []
+}

@@ -1,0 +1,268 @@
+{
+  "slug": "natal-noite",
+  "nome": "Natal do Senhor (Missa da Noite)",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 2, 7",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Foi assim que me falou o Senhor Deus: “Tu és meu Filho, e eu hoje te gerei!”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-24"
+      ],
+      "observacao": "O PT rotula 'Noite:' para os itens desta Missa (a 'Dia:' é a féria adv-d24)."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 2, 1. 2. 8",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Foi assim que me falou o Senhor Deus: “Tu és meu Filho, e eu hoje te gerei!” Sl. 1. Por que os povos agitados se revoltam? Por que tramam as nações projetos vãos? 2. Por que os reis de toda a terra se reúnem, e conspiram os governos todos juntos contra o Deus onipotente e o seu Ungido? 3. Podes pedir-me, e em resposta eu te darei por tua herança os povos todos e as nações, e há de ser a terra inteira o teu domínio.",
+      "textoLatim": "Dominus díxit ad me: Fílius meus es tu, ego hódie génui te. Ps. 1. Quare fremuérunt gentes: et pópuli meditáti sunt inánia? 2. Astitérunt reges terrae, et príncipes convenérunt in unum advérsus Dóminum, et advérsus Christum eius. 3. Póstula a me, et dabo tibi gentes hereditátem tuam, et possessiónem tuam términos terrae. (Ps. 2, 7; ℣. 1. 2. 8)",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona de entrada (opção 2)",
+      "refrao": "",
+      "texto": "Alegremo-nos todos no Senhor, porque nosso Salvador nasceu no mundo. Hoje, para nós, desceu do céu a verdadeira paz.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-24"
+      ],
+      "observacao": "Alternativa 'Ou:' do PT.",
+      "opcao": 1
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, que fizestes resplandecer esta noite santíssima com a claridade da verdadeira luz, concedei que, tendo conhecido na terra este mistério, possamos também participar da sua glória no céu. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Is 9, 1-6",
+      "titulo": "Leitura do Livro do Profeta Isaías",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Isaías\n\nO povo, que andava na escuridão, viu uma grande luz; para os que habitavam nas sombras da morte, uma luz resplandeceu.\n\n2Fizeste crescer a alegria, e aumentaste a felicidade; todos se regozijam em tua presença como alegres ceifeiros na colheita, ou como exaltados guerreiros ao dividirem os despojos. 3Pois o jugo que oprimia o povo — a carga sobre os ombros, o orgulho dos fiscais — tu os abateste como na jornada de Madiã. 4Botas de tropa de assalto, trajes manchados de sangue, tudo será queimado e devorado pelas chamas.\n\n5Porque nasceu para nós um menino, foi-nos dado um filho; ele traz aos ombros a marca da realeza; o nome que lhe foi dado é: Conselheiro admirável, Deus forte, Pai dos tempos futuros, Príncipe da paz. 6Grande será o seu reino e a paz não há de ter fim sobre o trono de Davi e sobre o seu reinado, que ele irá consolidar e confirmar em justiça e santidade, a partir de agora e para todo o sempre. O amor zeloso do Senhor dos exércitos há de realizar estas coisas.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 95(96), 1-2a. 2b-3. 11-12. 13 (R. Lc 2, 11)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Hoje nasceu para nós o Salvador, que é Cristo, o Senhor.",
+      "texto": "Cantai ao Senhor Deus um canto novo, cantai ao Senhor Deus, ó terra inteira! Cantai e bendizei seu santo nome!\nDia após dia anunciai sua salvação, manifestai a sua glória entre as nações, e entre os povos do universo seus prodígios!\nO céu se rejubile e exulte a terra, aplauda o mar com o que vive em suas águas; os campos com seus frutos rejubilem e exultem as florestas e as matas\nna presença do Senhor, pois ele vem, porque vem para julgar a terra inteira. Governará o mundo todo com justiça, e os povos julgará com lealdade.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/8Dr15EECAl8?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Tt 2, 11-14",
+      "titulo": "Leitura da Carta de São Paulo a Tito",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo a Tito\n\nCaríssimo: 11A graça de Deus se manifestou trazendo salvação para todos os homens. 12Ela nos ensina a abandonar a impiedade e as paixões mundanas e a viver neste mundo, com equilíbrio, justiça e piedade, 13aguardando a feliz esperança e a manifestação da glória do nosso grande Deus e Salvador, Jesus Cristo.\n\n14Ele se entregou por nós, para nos resgatar de toda maldade e purificar para si um povo que lhe pertença e que se dedique a praticar o bem.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 2, 10-11",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Eu vos trago a boa nova de uma grande alegria: é que hoje vos nasceu o Salvador, Cristo, o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 2, 1-14",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nAconteceu que naqueles dias, César Augusto publicou um decreto, ordenando o recenseamento de toda a terra. 2Este primeiro recenseamento foi feito quando Quirino era governador da Síria.\n\n3Todos iam registrar-se cada um na sua cidade natal. 4Por ser da família e descendência de Davi, José subiu da cidade de Nazaré, na Galileia, até a cidade de Davi, chamada Belém, na Judeia, 5para registrar-se com Maria, sua esposa, que estava grávida.\n\n6Enquanto estavam em Belém, completaram-se os dias para o parto, 7e Maria deu à luz o seu filho primogênito. Ela o enfaixou e o colocou na manjedoura, pois não havia lugar para eles na hospedaria.\n\n8Naquela região havia pastores que passavam a noite nos campos, tomando conta do seu rebanho. 9Um anjo do Senhor apareceu aos pastores, a glória do Senhor os envolveu em luz, e eles ficaram com muito medo. 10O anjo, porém, disse aos pastores: “Não tenhais medo! Eu vos anuncio uma grande alegria, que o será para todo o povo: 11Hoje, na cidade de Davi, nasceu para vós um Salvador, que é o Cristo Senhor. 12Isto vos servirá de sinal: Encontrareis um recém-nascido envolvido em faixas e deitado numa manjedoura”.\n\n13E, de repente, juntou-se ao anjo uma multidão da corte celeste. Cantavam louvores a Deus, dizendo: 14“Glória a Deus no mais alto dos céus, e paz na terra aos homens por ele amados”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 95, 11",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "O céu se rejubile e exulte a terra, aplauda o mar com o que vive em suas águas.",
+      "textoLatim": "Laeténtur caeli, et exsúltet terra ante fáciem Dómini: quóniam venit. (Ps. 95, 11)",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, seja do vosso agrado a oferenda da festa de hoje e, por este admirável intercâmbio, dai-nos participar da divindade do vosso Filho que elevou à comunhão convosco a nossa humanidade. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Jo 1, 14",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "O Verbo se fez carne, e vimos a sua glória.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 109, 3bc",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Na glória e esplendor da santidade, como o orvalho, antes da aurora, eu te gerei!",
+      "textoLatim": "In splenóribus sanctórum, ex útero ante lucíferum génuite. (Ps. 109, 3; ℣. Ps. 109, 1a. 1b. 2. 3. 4. 5. 7)",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor nosso Deus, ao celebrarmos com alegria o Natal do nosso Redentor, dai-nos alcançar por uma vida santa seu eterno convívio. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-24"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-12-24",
+      "slot": "—",
+      "descricao": "A página do PT titula '4ª feira da 4ª Semana do Advento / Missa da Noite' e traz, no mesmo dia, a féria do Advento ('Dia:') e a Missa da Noite ('Noite:'). Conteúdo 'Dia:' atribuído a adv-d24; 'Noite:' a natal-noite. A Missa da Vigília (natal-vigilia) não consta na fonte."
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "slug": "tc-s18-qua",
+  "nome": "Quarta-feira da 18ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-09",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Jr 31, 1-7",
+      "titulo": "Leitura do Livro do Profeta Jeremias",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Jeremias\n\n1“Naquele tempo, diz o Senhor, serei Deus para todas as tribos de Israel, e elas serão meu povo”. 2Isto diz o Senhor: “Encontrou perdão no deserto o povo que escapara à espada; Israel encaminha-se para o seu descanso”.\n\n3O Senhor apareceu-me de longe: “Amei-te com amor eterno e te atraí com a misericórdia. 4De novo te edificarei, serás reedificada, ó jovem nação de Israel; de novo teus tambores ornarão as praças e sairás entre grupos de dançantes. 5Hás de plantar vinhas nos montes de Samaria; os cultivadores hão de plantar e também colher.\n\n6Virá o dia em que gritarão os guardas no monte Efraim: ‘Levantai-vos, vamos a Sião, vamos ao Senhor, nosso Deus’. 7Isto diz o Senhor: Exultai de alegria por Jacó, aclamai a primeira das nações; tocai, cantai e dizei: ‘Salva, Senhor, teu povo, o resto de Israel’”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-05"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Nm 13, 1-2. 25-14, 1. 26-30. 34-35",
+      "titulo": "Leitura do Livro dos Números",
+      "refrao": "",
+      "texto": "Leitura do Livro dos Números\n\nNaqueles dias, 13, 1o Senhor falou a Moisés, no deserto de Faran, dizendo: 2“Envia alguns homens para explorar a terra de Canaã, que vou dar aos filhos de Israel. Enviarás um homem de cada tribo, e que todos sejam chefes”. 25Ao fim de quarenta dias, eles voltaram do reconhecimento do país, 26e apresentaram-se a Moisés, a Aarão e a toda a comunidade dos filhos de Israel, em Cades, no deserto de Farã. E, falando a eles e a toda a comunidade, mostraram os frutos da terra 27e fizeram a sua narração, dizendo: “Entramos no país, ao qual nos enviastes, que de fato é uma terra onde corre leite e mel, como se pode reconhecer por estes frutos. 28Porém, os habitantes são fortíssimos, e as cidades grandes e fortificadas. Vimos lá descendentes de Enac; 29os amalecitas vivem no deserto do Negueb; os hititas, jebuseus e amorreus, nas montanhas; mas os cananeus, na costa marítima e ao longo do Jordão”. 30Entretanto Caleb, para acalmar o povo revoltado, que se levantava contra Moisés, disse: “Subamos e conquistemos a terra, pois somos capazes de fazê-lo”. 31Mas os homens que tinham ido com ele disseram: “Não podemos enfrentar esse povo, porque é mais forte do que nós”. 32E, diante dos filhos de Israel, começaram a difamar a terra que haviam explorado, dizendo: “A terra que fomos explorar é uma terra que devora os seus habitantes: o povo que aí vimos é de estatura extraordinária. 33Lá vimos gigantes, filhos de Enac, da raça dos gigantes; comparados com eles parecíamos gafanhotos”. 14, 1Então, toda a comunidade começou a gritar, e passou aquela noite chorando. 26O Senhor falou a Moisés e Aarão, e disse: 27“Até quando vai murmurar contra mim esta comunidade perversa? Eu ouvi as queixas dos filhos de Israel. 28Dize-lhes, pois: ‘Por minha vida, diz o Senhor, juro que vos farei assim como vos ouvi dizer! 29Neste deserto ficarão estendidos os vossos cadáveres. Todos vós que fostes recenseados, da idade de vinte anos para cima, e que murmurastes contra mim, 30não entrareis na terra na qual jurei, com mão levantada, fazer-vos habitar, exceto Caleb, filho de Jefoné, e Josué, filho de Num. 34Carregareis vossa culpa durante quarenta anos, que correspondem aos quarenta dias em que explorastes a terra, isto é, um ano para cada dia; e experimentareis a minha vingança. 35Eu, o Senhor, assim como disse, assim o farei com toda essa comunidade perversa, que se insurgiu contra mim: nesta solidão será consumida e morreráʼ”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-08-09"
+      ],
+      "observacao": "Ferial I. Confirmado em 2021-08-04 (ímpar)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Jr 31, 10. 11-12ab. 13 (R. cf. 10d)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor nos guardará qual pastor a seu rebanho.",
+      "texto": "Ouvi, nações, a palavra do Senhor e anunciai-a nas ilhas mais distantes: “Quem dispersou Israel, vai congregá-lo, e o guardará qual pastor a seu rebanho!”\nPois, na verdade, o Senhor remiu Jacó e o libertou do poder do prepotente. Voltarão para o monte de Sião, entre brados e cantos de alegria afluirão para as bênçãos do Senhor.\nEntão a virgem dançará alegremente, também o jovem e o velho exultarão; mudarei em alegria o seu luto, serei consolo e conforto após a guerra.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/XVyUfZxmpsE?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-05"
+      ],
+      "observacao": "Ferial II. Variante I pendente. Cântico de Jr 31 usado como salmo responsorial (PT rotula 'Salmo Responsorial')."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 105(106), 6-7a. 13-14. 21-22. 23 (R. 4a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Lembrai-vos de nós, ó Senhor, segundo o amor para com vosso povo!",
+      "texto": "Pecamos como outrora nossos pais, praticamos a maldade e fomos ímpios; no Egito nossos pais não se importaram com os vossos admiráveis grandes feitos.\nMas bem depressa esqueceram suas obras, não confiaram nos projetos do Senhor. No deserto deram largas à cobiça, na solidão eles tentaram o Senhor.\nEsqueceram-se do Deus que os salvara, que fizera maravilhas no Egito; no país de Cam fez tantas obras admiráveis, no mar Vermelho, tantas coisas assombrosas.\nAté pensava em acabar com sua raça, não se tivesse Moisés, o seu eleito, interposto, intercedendo junto a ele, para impedir que sua ira os destruísse.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/h6SGoJcsHXw?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-08-09"
+      ],
+      "observacao": "Ferial I. Confirmado em 2021-08-04 (ímpar)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 7, 16",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Um grande profeta surgiu entre nós e Deus visitou o seu povo, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 15, 21-28",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 21Jesus retirou-se para a região de Tiro e Sidônia. 22Eis que uma mulher cananeia, vindo daquela região, pôs-se a gritar: “Senhor, filho de Davi, tem piedade de mim: minha filha está cruelmente atormentada por um demônio!” 23Mas, Jesus não lhe respondeu palavra alguma. Então seus discípulos aproximaram-se e lhe pediram: “Manda embora essa mulher, pois ela vem gritando atrás de nós”.\n\n24Jesus respondeu: “Eu fui enviado somente às ovelhas perdidas da casa de Israel”. 25Mas, a mulher, aproximando-se, prostrou-se diante de Jesus, e começou a implorar: “Senhor, socorre-me!” 26Jesus lhe disse: “Não fica bem tirar o pão dos filhos para jogá-lo aos cachorrinhos”. 27A mulher insistiu: “É verdade, Senhor; mas os cachorrinhos também comem as migalhas que caem da mesa de seus donos!” 28Diante disso, Jesus lhe disse: “Mulher, grande é a tua fé! Seja feito como tu queres!” E desde aquele momento sua filha ficou curada.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-05"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

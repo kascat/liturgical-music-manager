@@ -1,0 +1,120 @@
+{
+  "slug": "tc-s23-qua",
+  "nome": "Quarta-feira da 23ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-09",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Cor 7, 25-31",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\nIrmãos, 25a respeito das pessoas solteiras, não tenho nenhum mandamento do Senhor. Mas, como alguém que, por misericórdia de Deus, merece confiança, dou uma opinião: 26Penso que, em razão das angústias presentes, é vantajoso não se casar, é bom cada qual estar assim.\n\n27Estás ligado a uma mulher? Não procures desligar-te. Não estás ligado a nenhuma mulher? Não procures ligar-te. 28Se, porém, casares, não pecas. E, se a virgem se casar, não peca. Mas as pessoas casadas terão as tribulações da vida matrimonial; e eu gostaria de poupar-vos isso. 29Eu digo, irmãos: o tempo está abreviado. Então, que, doravante, os que têm mulher vivam como se não tivessem mulher; 30e os que choram, como se não chorassem, e os que estão alegres, como se não estivessem alegres, e os que fazem compras, como se não possuíssem coisa alguma; 31e os que usam do mundo, como se dele não estivessem gozando. Pois a figura deste mundo passa.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-09"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Cl 3, 1-11",
+      "titulo": "Leitura da Carta de São Paulo aos Colossenses",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Colossenses\n\nIrmãos, 1se ressuscitastes com Cristo, esforçai-vos por alcançar as coisas do alto, onde está Cristo, sentado à direita de Deus; 2aspirai às coisas celestes e não às coisas terrestres. 3Pois vós morrestes, e a vossa vida está escondida, com Cristo, em Deus. 4Quando Cristo, nossa vida, aparecer em seu triunfo, então vós aparecereis também com ele, revestidos de glória. 5Portanto, fazei morrer o que em vós pertence à terra: imoralidade, impureza, paixão, maus desejos e a cobiça, que é idolatria. 6Tais coisas provocam a ira de Deus contra os que lhe resistem.\n\n7Antigamente vós estáveis enredados por estas coisas e vos deixastes dominar por elas. 8Agora, porém, abandonai tudo isso: ira, irritação, maldade, blasfêmia, palavras indecentes, que saem dos vossos lábios.\n\n9Não mintais uns aos outros. Já vos despojastes do homem velho e da sua maneira de agir 10e vos revestistes do homem novo, que se renova segundo a imagem do seu Criador, em ordem ao conhecimento. 11Aí não se faz distinção entre grego e judeu, circunciso e incircunciso, inculto, selvagem, escravo e livre, mas Cristo é tudo em todos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-10"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 44(45), 11-12. 14-15. 16-17 (R. 11a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Escutai, minha filha, olhai, ouvi isto!",
+      "texto": "Escutai, minha filha, olhai, ouvi isto: “Esquecei vosso povo e a casa paterna! Que o Rei se encante com vossa beleza! Prestai-lhe homenagem: é vosso Senhor!\nMajestosa, a princesa real vem chegando, vestida de ricos brocados de ouro. Em vestes vistosas ao Rei se dirige, e as virgens amigas lhe formam cortejo.\nEntre cantos de festa e com grande alegria, ingressam, então, no palácio real”. Deixareis vossos pais, mas tereis muitos filhos; fareis deles os reis soberanos da terra.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/B8HBuWl6hqc?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-09"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 144(145), 2-3. 10-11. 12-13ab (R. 9a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor é muito bom para com todos.",
+      "texto": "Todos os dias haverei de bendizer-vos, hei de louvar o vosso nome para sempre. Grande é o Senhor e muito digno de louvores, e ninguém pode medir sua grandeza.\nQue vossas obras, ó Senhor, vos glorifiquem, e os vossos santos com louvores vos bendigam! Narrem a glória e o esplendor do vosso reino e saibam proclamar vosso poder!\nPara espalhar vossos prodígios entre os homens e o fulgor de vosso reino esplendoroso. O vosso reino é um reino para sempre, vosso poder, de geração em geração.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/6fA_F4wCq2c?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-10"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 6, 23ab",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Meus discípulos, alegrai-vos, exultai de alegria, pois bem grande é a recompensa que nos céus tereis um dia!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-10",
+        "2026-09-09"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 6, 20-26",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 20Jesus, levantando os olhos para os seus discípulos, disse: “Bem-aventurados vós, os pobres, porque vosso é o Reino de Deus! 21Bem-aventurados vós, que agora tendes fome, porque sereis saciados! Bem-aventurados vós, que agora chorais, porque havereis de rir! 22Bem-aventurados sereis, quando os homens vos odiarem, vos expulsarem, vos insultarem e amaldiçoarem o vosso nome, por causa do Filho do Homem!\n\n23Alegrai-vos, nesse dia, e exultai pois será grande a vossa recompensa no céu; porque era assim que os antepassados deles tratavam os profetas. 24Mas, ai de vós, ricos, porque já tendes vossa consolação! 25Ai de vós, que agora tendes fartura, porque passareis fome! Ai de vós, que agora rides, porque tereis luto e lágrimas! 26Ai de vós quando todos vos elogiam! Era assim que os antepassados deles tratavam os falsos profetas”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-10",
+        "2026-09-09"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

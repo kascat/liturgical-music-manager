@@ -1,0 +1,516 @@
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap');
+
+:root {
+  --font-display: 'Crimson Pro', Georgia, serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-mono: 'Courier New', Courier, monospace;
+
+  --bg-primary: #ffffff;
+  --bg-secondary: #f8f7f4;
+  --bg-hover: #f0ede8;
+  --border-color: #e8e4de;
+
+  --text-primary: #1a1814;
+  --text-secondary: #5a5550;
+  --text-muted: #9a9590;
+
+  --color-primary: #7c4d2f;
+  --color-primary-soft: #f5ede6;
+  --color-primary-dark: #5a3520;
+
+  /* Tempos litúrgicos — cores litúrgicas oficiais */
+  --color-advento: #5b2d8e;
+  --color-advento-soft: #e8d5f5;
+  --color-natal: #888888;
+  --color-natal-soft: #f0f0f0;
+  --color-quaresma: #6b2d8e;
+  --color-quaresma-soft: #ead5f5;
+  --color-semana-santa: #8b1a1a;
+  --color-semana-santa-soft: #f5d0d0;
+  --color-pascal: #888888;
+  --color-pascal-soft: #f0f0f0;
+  --color-tempo-comum: #1a6b2d;
+  --color-tempo-comum-soft: #c8e8d0;
+  --color-destaque: #d4781a;
+  --color-destaque-soft: #fddcaa;
+  --color-destaque-num: #b8860b;
+
+  /* Cores litúrgicas do dia (override opcional do tempo) */
+  --cor-branco: #8a7a3f;
+  --cor-branco-soft: #f7f2e2;
+  /* Branco "de exibição" (bolinha e número do calendário), com borda para contraste.
+     `--cor-branco` (dourado escuro) é mantido para badges/textos sobre fundo claro. */
+  --cor-branco-ponto: #ffffff;
+  --cor-branco-borda: #b9b9b9;
+  --cor-vermelho: #8b1a1a;
+  --cor-vermelho-soft: #f5d0d0;
+  --cor-verde: #1a6b2d;
+  --cor-verde-soft: #c8e8d0;
+  --cor-roxo: #5b2d8e;
+  --cor-roxo-soft: #e8d5f5;
+  --cor-rosa: #b0417a;
+  --cor-rosa-soft: #f7d9e6;
+  --cor-preto: #222222;
+  --cor-preto-soft: #e2e2e2;
+  --cor-dourado: #8a6d1a;
+  --cor-dourado-soft: #f5e6b8;
+
+  --color-danger: #c0392b;
+  --color-danger-soft: #fdf0f0;
+  --color-danger-dark: #b91c1c;
+  --color-success: #27ae60;
+  --color-success-soft: #f0faf4;
+  --color-success-dark: #166534;
+  --color-warning: #f39c12;
+  --color-warning-soft: #fff4e0;
+  --color-warning-dark: #b45309;
+  --color-info: #2980b9;
+  --color-info-soft: #eff6ff;
+  --color-info-dark: #1d4ed8;
+  --color-tag-ano: #1a56db;
+  --color-tag-ano-soft: #e8f0fe;
+
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.1);
+  --shadow-lg: 0 8px 24px rgba(0,0,0,0.12);
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+
+  /* Altura da topbar do layout (para posicionar elementos sticky abaixo dela) */
+  --app-topbar-h: 65px;
+}
+
+/* ── Variantes de badge/status (semânticas) ── */
+.badge-ok, .badge-sugestao, .badge-pendente, .badge-publica, .badge-privada {
+  display: inline-block;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+.badge-ok, .badge-publica { background: var(--color-success-soft); color: var(--color-success-dark); }
+.badge-sugestao { background: var(--color-info-soft); color: var(--color-info-dark); }
+.badge-pendente { background: var(--color-warning-soft); color: var(--color-warning-dark); }
+.badge-privada { background: var(--bg-hover); color: var(--text-muted); }
+.badge-destaque { font-size: 0.7rem; color: var(--color-destaque); font-weight: 600; }
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { font-size: 16px; -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--text-primary);
+  background: var(--bg-secondary);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+
+  /*background-image: url('/assets/images/background.webp');*/
+  background:
+          linear-gradient(
+                  rgba(255,255,255,0.6),
+                  rgba(255,255,255,0.6)
+          ),
+          url('/assets/images/background.webp');
+  background-repeat: repeat;
+  background-position: top left;
+  background-size: 200px;
+  background-attachment: fixed;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+a { color: var(--color-primary); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.cifra {
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  line-height: 1.6;
+  white-space: pre;
+  overflow-x: auto;
+  background: var(--bg-secondary);
+  padding: 1.25rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+}
+
+.observacoes {
+  font-size: 0.875rem;
+  line-height: 1.6;
+  background: var(--bg-secondary);
+  padding: 1.25rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+}
+
+.cifra .cifra-acordes {
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.tempo-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.tempo-advento { background: var(--color-advento-soft); color: var(--color-advento); }
+.tempo-natal { background: var(--color-natal-soft); color: var(--color-natal); }
+.tempo-quaresma { background: var(--color-quaresma-soft); color: var(--color-quaresma); }
+.tempo-semana_santa { background: var(--color-semana-santa-soft); color: var(--color-semana-santa); }
+.tempo-pascal { background: var(--color-pascal-soft); color: var(--color-pascal); }
+.tempo-tempo_comum { background: var(--color-tempo-comum-soft); color: var(--color-tempo-comum); }
+.tempo-destaque { background: var(--color-destaque-soft); color: var(--color-destaque); }
+
+/* Cor litúrgica do dia (sobrepõe a cor do tempo quando cadastrada) */
+.cor-branco { background: var(--cor-branco-soft); color: var(--cor-branco); }
+.cor-vermelho { background: var(--cor-vermelho-soft); color: var(--cor-vermelho); }
+.cor-verde { background: var(--cor-verde-soft); color: var(--cor-verde); }
+.cor-roxo { background: var(--cor-roxo-soft); color: var(--cor-roxo); }
+.cor-rosa { background: var(--cor-rosa-soft); color: var(--cor-rosa); }
+.cor-preto { background: var(--cor-preto-soft); color: var(--cor-preto); }
+.cor-dourado { background: var(--cor-dourado-soft); color: var(--cor-dourado); }
+
+/* Bolinha de cor do dia (cor sólida; fallback para a cor do tempo).
+   Use `class="ponto-dia"` + `classeCorDia(cor, tempo)` de constants/liturgia.ts. */
+.ponto-dia {
+  display: inline-block;
+  width: 0.6em;
+  height: 0.6em;
+  border-radius: 50%;
+  flex-shrink: 0;
+  background: var(--text-muted);
+  vertical-align: middle;
+}
+.ponto-dia.cor-branco { background: var(--cor-branco-ponto); border: 1px solid var(--cor-branco-borda); }
+.ponto-dia.cor-vermelho { background: var(--cor-vermelho); }
+.ponto-dia.cor-verde { background: var(--cor-verde); }
+.ponto-dia.cor-roxo { background: var(--cor-roxo); }
+.ponto-dia.cor-rosa { background: var(--cor-rosa); }
+.ponto-dia.cor-preto { background: var(--cor-preto); }
+.ponto-dia.cor-dourado { background: var(--cor-dourado); }
+.ponto-dia.tempo-advento { background: var(--color-advento); }
+.ponto-dia.tempo-natal { background: var(--color-natal); }
+.ponto-dia.tempo-quaresma { background: var(--color-quaresma); }
+.ponto-dia.tempo-semana_santa { background: var(--color-semana-santa); }
+.ponto-dia.tempo-pascal { background: var(--color-pascal); }
+.ponto-dia.tempo-tempo_comum { background: var(--color-tempo-comum); }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s;
+  border: none;
+}
+
+.btn-primary { background: var(--color-primary); color: white; }
+.btn-primary:hover { background: var(--color-primary-dark); }
+.btn-secondary { background: var(--bg-hover); color: var(--text-secondary); }
+.btn-secondary:hover { background: var(--border-color); }
+.btn-danger { background: #fdf0f0; color: var(--color-danger); }
+.btn-danger:hover { background: #f9d6d4; }
+.btn-sm { padding: 0.3rem 0.7rem; font-size: 0.8rem; }
+
+/* Botões "ghost": transparentes, cor no ícone/texto, tint leve no hover */
+.btn-ghost {
+  background: transparent;
+  color: var(--text-secondary);
+  border: none;
+}
+.btn-ghost:hover { background: var(--bg-hover); color: var(--text-primary); }
+.btn-ghost-primary { color: var(--color-primary); }
+.btn-ghost-primary:hover { background: var(--color-primary-soft); color: var(--color-primary-dark); }
+.btn-ghost-info { color: var(--color-info-dark); }
+.btn-ghost-info:hover { background: var(--color-info-soft); }
+.btn-ghost-success { color: var(--color-success-dark); }
+.btn-ghost-success:hover { background: var(--color-success-soft); }
+.btn-ghost-warning { color: var(--color-warning-dark); }
+.btn-ghost-warning:hover { background: var(--color-warning-soft); color: var(--color-warning-dark); }
+.btn-ghost-danger { color: var(--color-danger); }
+.btn-ghost-danger:hover { background: var(--color-danger-soft); }
+.icon-btn {
+  width: 2.5rem;
+  height: 2.5rem;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  flex-shrink: 0;
+  font-size: 1.25rem;
+}
+.icon-btn-sm {
+  width: 2rem;
+  height: 2rem;
+  font-size: 1rem;
+}
+
+.card {
+  background: var(--bg-primary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.form-group { display: flex; flex-direction: column; gap: 0.4rem; margin-bottom: 1.25rem; }
+
+.form-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.form-input, .form-select, .form-textarea {
+  width: 100%;
+  padding: 0.6rem 0.875rem;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  color: var(--text-primary);
+  background: var(--bg-primary);
+  transition: border-color 0.15s;
+  outline: none;
+}
+
+.form-input:focus, .form-select:focus, .form-textarea:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px var(--color-primary-soft);
+}
+
+.form-textarea {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  resize: vertical;
+  min-height: 540px;
+  line-height: 1.6;
+}
+
+.topbar-item {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  text-decoration: none;
+}
+.topbar-item:hover {
+  text-decoration: none;
+  opacity: 0.85;
+}
+.topbar-item.router-link-active {
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.topbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.topbar-logo-img {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+}
+
+/*---*/
+
+.separador {
+  border-bottom: 1px solid var(--border-color);
+}
+
+/* ── Página ── */
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+.page-header h1 {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  margin: 0;
+}
+
+.loading-state, .empty-state {
+  text-align: center;
+  padding: 3rem;
+  color: var(--text-muted);
+  font-size: 0.875rem;
+}
+.empty-table {
+  text-align: center;
+  padding: 2rem;
+  color: var(--text-muted);
+  font-size: 0.875rem;
+}
+
+/* ── Botões de estado ── */
+.btn-icon {
+  background: none;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  width: 1.875rem;
+  height: 1.875rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 0.875rem;
+  transition: all 0.15s;
+  text-decoration: none;
+  color: inherit;
+}
+.btn-icon:hover { background: var(--bg-hover); }
+.btn-icon-danger:hover { background: var(--color-danger-soft); border-color: var(--color-danger); color: var(--color-danger); }
+a.btn-icon { color: var(--text-secondary); }
+a.btn-icon:hover { color: var(--color-primary); }
+
+/* ── Tabelas de dados (admin) ── */
+.data-table { padding: 0; overflow-x: auto; }
+.data-table table { width: 100%; border-collapse: collapse; }
+.data-table th {
+  text-align: left;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.68rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  border-bottom: 1px solid var(--border-color);
+  background: var(--bg-secondary);
+  white-space: nowrap;
+}
+.data-table td {
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid var(--border-color);
+  font-size: 0.85rem;
+  vertical-align: middle;
+}
+.data-table tr:last-child td { border-bottom: none; }
+.data-table tr:hover td { background: var(--bg-hover); }
+.data-table .td-nome { font-weight: 500; }
+.data-table .td-nome a { font-weight: 500; color: var(--text-primary); }
+.data-table .td-nome a:hover { color: var(--color-primary); }
+.data-table .td-info { font-size: 0.72rem; color: var(--text-muted); margin-top: 0.15rem; }
+.data-table .td-meta { color: var(--text-secondary); font-size: 0.8rem; }
+.data-table .td-acoes { display: flex; gap: 0.25rem; align-items: center; white-space: nowrap; }
+
+/* ── Modal genérico ── */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  z-index: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+.modal-box {
+  background: var(--bg-primary);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  max-width: 420px;
+  width: 100%;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--border-color);
+  max-height: 90vh;
+  overflow-y: auto;
+}
+.modal-box.large { max-width: 600px; }
+.modal-box.xlarge { max-width: 900px; }
+.modal-box h3 { margin: 0 0 1rem; font-family: var(--font-display); font-size: 1.2rem; }
+.modal-box p { font-size: 0.875rem; color: var(--text-secondary); margin: 0 0 1.5rem; }
+.modal-actions { display: flex; gap: 0.75rem; justify-content: flex-end; margin-top: 1.5rem; }
+
+/* ── Formulários ── */
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  cursor: pointer;
+  padding: 0.25rem 0;
+}
+
+.erro-banner, .erro-msg {
+  background: var(--color-danger-soft);
+  color: var(--color-danger);
+  padding: 0.6rem 0.875rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.8rem;
+  margin-bottom: 0.5rem;
+}
+
+/* ── Tags / chips ── */
+.tag {
+  padding: 0.1rem 0.4rem;
+  border-radius: 999px;
+  font-size: 0.65rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+}
+.tag-ano { background: var(--color-tag-ano-soft); color: var(--color-tag-ano); }
+.tag-momento { background: var(--color-primary-soft); color: var(--color-primary); }
+.tag-artista { background: var(--bg-hover); color: var(--text-secondary); }
+
+/* ── Cifra transposta ── */
+.transpose-controls { display: inline-flex; align-items: center; gap: 0.35rem; }
+.transpose-bar { display: flex; align-items: center; justify-content: flex-end; gap: 0.5rem; margin-bottom: 0.35rem; }
+.tp-btn, .acc-btn {
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 6px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-primary);
+  cursor: pointer;
+  line-height: 1;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.tp-btn:hover, .acc-btn:hover { background: var(--bg-hover); }
+.tp-btn { font-size: 1rem; }
+.tp-value { min-width: 2ch; text-align: center; font-weight: 600; font-size: 0.9rem; color: var(--text-secondary); }
+.tp-value.neutro { color: var(--text-muted); font-weight: 500; }
+.tp-reset { border: none; background: none; color: var(--text-muted); cursor: pointer; font-size: 0.95rem; padding: 0.25rem; display: inline-flex; align-items: center; }
+.tp-reset:hover { color: var(--text-secondary); }
+.acc-toggle { display: inline-flex; gap: 0.25rem; margin-left: 0.25rem; }
+.acc-btn.active { border-color: var(--color-primary); color: var(--color-primary); background: var(--color-primary-soft); font-weight: 700; }
+.acc-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* Impressão: ocultar elementos marcados (funciona também dentro de componentes) */
+@media print {
+  .no-print { display: none !important; }
+}

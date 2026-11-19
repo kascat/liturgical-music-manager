@@ -1,0 +1,139 @@
+import { defineEventHandler, readBody, sendStream, createError } from 'h3'
+import { spawn } from 'child_process'
+import fs from 'fs'
+import path from 'path'
+import os from 'os'
+
+function isValidUrl(url: string) {
+  try {
+    const u = new URL(url)
+    return ['http:', 'https:'].includes(u.protocol)
+  } catch {
+    return false
+  }
+}
+
+function isYouTubeUrl(url: string) {
+  try {
+    const u = new URL(url)
+    return u.hostname.includes('youtube.com') || u.hostname.includes('youtu.be')
+  } catch {
+    return false
+  }
+}
+
+function normalizeYouTubeUrl(url: string) {
+  if (url.includes('/shorts/')) {
+    return url.replace('/shorts/', '/watch?v=')
+  }
+  return url
+}
+
+function runYtDlp(args: string[]) {
+  return new Promise<void>((resolve, reject) => {
+    const proc = spawn('yt-dlp', args)
+
+    let stderr = ''
+    let stdout = ''
+
+    proc.stdout.on('data', (data) => {
+      const msg = data.toString()
+      stdout += msg
+      console.log('yt-dlp out:', msg)
+    })
+
+    proc.stderr.on('data', (data) => {
+      const msg = data.toString()
+      stderr += msg
+      console.error('yt-dlp err:', msg)
+    })
+
+    const timeout = setTimeout(() => {
+      proc.kill('SIGKILL')
+    }, 2 * 60 * 1000)
+
+    proc.on('close', (code) => {
+      clearTimeout(timeout)
+      if (code === 0) resolve()
+      else reject(new Error(stderr || stdout || `Erro no download (code ${code})`))
+    })
+  })
+}
+
+export default defineEventHandler(async (event) => {
+  const body = await readBody(event)
+  let url = body?.url
+
+  if (!url || !isValidUrl(url)) {
+    return { error: 'URL inválida' }
+  }
+
+  const useYouTube = isYouTubeUrl(url)
+  if (useYouTube) {
+    url = normalizeYouTubeUrl(url)
+  }
+
+  const tempDir = fs.mkdtempSync(path.join(os.tmpdir(), 'yt-'))
+
+  const isProd = process.env.NODE_ENV === 'production'
+
+  try {
+    // 👉 PROD usa fallback no título
+    const outputTemplate = path.join(
+      tempDir,
+      isProd ? '%(title,unknown)s.%(ext)s' : '%(title)s.%(ext)s'
+    )
+
+    const baseArgs: string[] = [
+      '--js-runtimes', 'node',
+      '-f', 'bestaudio/best',
+      '-x',
+      '--audio-format', 'mp3',
+      '--audio-quality', '128K',
+      '--max-filesize', '50M',
+      '--no-playlist',
+      '-o', outputTemplate,
+      url
+    ]
+
+    // -------- download --------
+    await runYtDlp(baseArgs)
+
+    // -------- localizar arquivo --------
+    const files = fs.readdirSync(tempDir)
+    const file = files.find(f => f.endsWith('.mp3'))
+
+    if (!file) {
+      throw new Error('Arquivo não gerado')
+    }
+
+    const filePath = path.join(tempDir, file)
+
+    // -------- headers --------
+    event.node.res.setHeader('Content-Type', 'audio/mpeg')
+    event.node.res.setHeader('Content-Disposition', `attachment; filename="${file}"`)
+
+    const stream = fs.createReadStream(filePath)
+
+    stream.on('close', () => {
+      try {
+        fs.unlinkSync(filePath)
+        fs.rmdirSync(tempDir)
+      } catch {}
+    })
+
+    return sendStream(event, stream)
+
+  } catch (err: any) {
+    console.error('ERRO DOWNLOAD:', err)
+
+    try {
+      fs.rmSync(tempDir, { recursive: true, force: true })
+    } catch {}
+
+    throw createError({
+      statusCode: 500,
+      statusMessage: err.message || 'Erro no download'
+    })
+  }
+})

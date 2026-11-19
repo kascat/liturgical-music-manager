@@ -1,0 +1,169 @@
+{
+  "slug": "sao-maximiliano-maria-kolbe-presbitero-e-martir",
+  "nome": "São Maximiliano Maria Kolbe, presbítero e mártir",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 25, 34. 40",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Vinde, benditos do meu Pai, diz o Senhor. Em verdade eu vos digo que todas as vezes que fizestes isso a um dos menores de meus irmãos, foi a mim que o fizestes.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-14",
+        "2025-08-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Dn 3, 84a. 87a. e 57",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Bendizei, sacerdotes do Senhor, ao Senhor; Bendizei, santos e humildes de coração, ao Senhor. Cant. Bendizei ao Senhor, todas as obras do Senhor; aclamai e superexaltai-o pelos séculos!",
+      "textoLatim": "Sacerdótes Dei, benedícite Dóminum; sancti et húmiles corde, laudáte Deum. Cant. Benedícite ómnia ópera Dómini Dómino: laudáte et superexaltáte eum in saécula. (Dan. 3, 84. 87 et 57)",
+      "melodia": "https://gradualromano.com.br/a/sao-maximiliano-maria-kolbe-presbitero-martir-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-14",
+        "2025-08-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, enriquecestes de grande zelo pastoral e dedicação ao próximo o presbítero e mártir São Maximiliano Maria Kolbe, inflamado de amor à Virgem Imaculada; concedei-nos benigno, por sua intercessão, que, trabalhando incansavelmente pela vossa glória no serviço ao próximo, possamos nos tornar semelhantes ao vosso Filho até a morte. Ele, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-14",
+        "2025-08-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 62, 2. 5",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Sois vós, ó Senhor, o meu Deus! Desde a aurora ansioso vos busco! Quero, pois, vos louvar pela vida, e elevar para vós minhas mãos!",
+      "textoLatim": "Deus, Deus meus, ad te de luce vígilo: et in nómine tuo levábo manus meas, allelúia. (Ps. 62, 2. 5)",
+      "melodia": "https://gradualromano.com.br/a/sao-maximiliano-maria-kolbe-presbitero-martir-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-14",
+        "2025-08-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, nós vos apresentamos as nossas oferendas e vos suplicamos que, a exemplo de São Maximiliano Maria Kolbe, aprendamos a vos oferecer a nossa vida. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-14",
+        "2025-08-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Jo 15, 13",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Ninguém tem maior amor do que aquele que dá a vida por seus amigos, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-14",
+        "2025-08-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Saltério: Sb 3, 4. 6",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Se aos olhos dos homens sofreram tormentos, sua esperança era plena de vida imortal. Como ouro os provou no calor da fornalha, como grande holocausto junto a si os acolheu: no dia da Vinda terão vida nova.",
+      "textoLatim": "Et si coram homínibus torménta passi sunt, Deus tentávit eos: tamquam aurum in fornáce probávit eos, et quasi holocáusta accépit eos. (Sap. 3, 4. 6; ℣. Cant. Sap. 3, 1. 2. 3. 5. 9ab. 9c)",
+      "melodia": "https://gradualromano.com.br/a/sao-maximiliano-maria-kolbe-presbitero-martir-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-14",
+        "2025-08-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Nós vos pedimos, Senhor, que, alimentados com o Corpo e o Sangue do vosso Filho, sejamos inflamados por aquele fogo da caridade que São Maximiliano Maria Kolbe recebeu deste banquete. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-14",
+        "2025-08-14"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-08-14",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras ferais do dia (Ez 16,1-15.60.63 / Is 12 / 1Ts 2,13 / Mt 19,3-12) atribuídas à féria tc-s19-sex; o santo tem apenas antífonas/orações próprias."
+    }
+  ]
+}

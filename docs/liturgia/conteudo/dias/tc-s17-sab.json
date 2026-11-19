@@ -1,0 +1,164 @@
+{
+  "slug": "tc-s17-sab",
+  "nome": "Sábado da 17ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-16",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Jr 26, 11-16. 24",
+      "titulo": "Leitura do Livro do Profeta Jeremias",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Jeremias\n\nNaqueles dias, 11os sacerdotes e profetas dirigiram-se aos chefes e a todo o povo, dizendo: “Este homem foi julgado réu de morte, porque profetizou contra esta cidade, como ouvistes com vossos ouvidos”.\n\n12Disse Jeremias aos dignitários e a todo o povo: “O Senhor incumbiu-me de profetizar para esta casa e para esta cidade através de todas as palavras que ouvistes. 13Agora, portanto, tratai de emendar a vossa vida e as obras, ouvi a voz do Senhor, vosso Deus, que ele voltará atrás da decisão que tomou contra vós. 14Eu estou aqui, em vossas mãos, fazei de mim o que vos parecer conveniente e justo, 15mas ficai sabendo que, se me derdes a morte, tereis derramado sangue inocente contra vós mesmos e contra esta cidade e seus habitantes, pois em verdade o Senhor enviou-me a vós para falar tudo isso a vossos ouvidos”.\n\n16Os chefes e o povo em geral disseram aos sacerdotes e profetas: “Este homem não merece ser condenado à morte; ele falou-nos em nome do Senhor, nosso Deus”. 24Jeremias passou a ter proteção de Aicam, filho de Safã, para não cair nas mãos do povo e evitar ser morto.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-01"
+      ],
+      "observacao": "Ferial II (memória de Santo Afonso assume o dia; leituras ferais). Confirmada igual em 2024-08-03 (féria pura)."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Lv 25, 1. 8-17",
+      "titulo": "Leitura do Livro do Levítico",
+      "refrao": "",
+      "texto": "Leitura do Livro do Levítico\n\n1O Senhor falou a Moisés no monte Sinai, dizendo: 8“Contarás sete semanas de anos, ou seja, sete vezes sete anos, o que dará quarenta e nove anos. 9Então farás soar a trombeta no décimo dia do sétimo mês. No dia da Expiação fareis soar a trombeta por todo o país. 10Declarareis santo o quinquagésimo ano e proclamareis a libertação para todos os habitantes do país: será para vós um jubileu. Cada um de vós poderá retornar à sua propriedade e voltar para a sua família. 11O quinquagésimo ano será para vós um ano de jubileu: não semeareis, nem colhereis o que a terra produzir espontaneamente, nem colhereis as uvas da vinha não podada; 12pois é um ano de jubileu, sagrado para vós, mas podereis comer o que produziram os campos não cultivados.\n\n13Nesse ano de jubileu cada um poderá retornar à sua propriedade. 14Se venderes ao teu conterrâneo, ou dele comprares alguma coisa, que ninguém explore o seu irmão; 15de acordo com o número de anos decorridos após o jubileu, o teu conterrâneo fixará para ti o preço de compra, e de acordo com os anos de colheita, ele fixará o preço de venda. 16Quanto maior o número de anos que restarem após o jubileu, tanto maior será o preço da terra; quanto menor o número de anos, tanto menor será o seu preço, pois ele te vende de acordo com o número de colheitas. 17Não vos leseis uns aos outros entre irmãos, mas temei o vosso Deus. Eu sou o Senhor, vosso Deus”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-02"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 68(69), 15-16. 30-31. 33-34 (R. cf. 14)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "No tempo favorável, escutai-me, ó Senhor!",
+      "texto": "Retirai-me deste lodo, pois me afundo! Libertai-me, ó Senhor, dos que me odeiam, e salvai-me destas águas tão profundas! Que as águas turbulentas não me arrastem, não me devorem violentos turbilhões, nem a cova feche a boca sobre mim!\nPobre de mim, sou infeliz e sofredor! Que vosso auxílio me levante, Senhor Deus! Cantando eu louvarei o vosso nome e agradecido exultarei de alegria!\nHumildes, vede isto e alegrai-vos: o vosso coração reviverá, se procurardes o Senhor continuamente! Pois nosso Deus atende à prece dos seus pobres, e não despreza o clamor de seus cativos.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/c3UmFm2ZSUU?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-01"
+      ],
+      "observacao": "Ferial II. Confirmada igual em 2024-08-03 (féria pura)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 66(67), 2-3. 5. 7-8 (R. 4)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Que as nações vos glorifiquem, ó Senhor, que todas as nações vos glorifiquem.",
+      "texto": "Que Deus nos dê a sua graça e sua bênção, e sua face resplandeça sobre nós! Que na terra se conheça o seu caminho e a sua salvação por entre os povos.\nExulte de alegria a terra inteira, pois julgais o universo com justiça; os povos governais com retidão, e guiais, em toda a terra, as nações.\nA terra produziu sua colheita: o Senhor e nosso Deus nos abençoa. Que o Senhor e nosso Deus nos abençoe, e o respeitem os confins de toda a terra.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/zxhnUk0F2aw?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-02"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 5, 10",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Felizes os que são perseguidos por causa da justiça do Senhor, porque o reino dos céus há de ser deles!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-02",
+        "2026-08-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 14, 1-12",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\n1Naquele tempo, a fama de Jesus chegou aos ouvidos do governador Herodes. 2Ele disse a seus servidores: “É João Batista, que ressuscitou dos mortos; e, por isso, os poderes miraculosos atuam nele”. 3De fato, Herodes tinha mandado prender João, amarrá-lo e colocá-lo na prisão, por causa de Herodíades, a mulher de seu irmão Filipe.\n\n4Pois João tinha dito a Herodes: “Não te é permitido tê-la como esposa”. 5Herodes queria matar João, mas tinha medo do povo, que o considerava como profeta. 6Por ocasião do aniversário de Herodes, a filha de Herodíades dançou diante de todos, e agradou tanto a Herodes 7que ele prometeu, com juramento, dar a ela tudo o que pedisse.\n\n8Instigada pela mãe, ela disse: “Dá-me aqui, num prato, a cabeça de João Batista”. 9O rei ficou triste, mas, por causa do juramento diante dos convidados, ordenou que atendessem o pedido dela. 10E mandou cortar a cabeça de João, no cárcere. 11Depois a cabeça foi trazida num prato, entregue à moça e esta a levou para a sua mãe. 12Os discípulos de João foram buscar o corpo e o enterraram. Depois foram contar tudo a Jesus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-02",
+        "2026-08-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 13, 45-46",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "O reino dos céus é como um negociante que procura pérolas preciosas; tendo encontrado uma de grande valor, vendeu todos os seus bens e a comprou.",
+      "textoLatim": "Simile est regnum caelórum hómini negotiatóri, quaerénti bonas margarítas: invénta una pretiósa margaríta, dedit ómnia sua, et comparávit eam. (Mt. 13, 45. 46; ℣. Ps. 33)",
+      "melodia": "https://gradualromano.com.br/a/17o-domingo-do-tempo-comum-comunhao-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-08-05"
+      ],
+      "observacao": "Gradual da comunhão no ciclo A (Mt 13, 45-46); forma do ciclo A (melodia \"comunhao-a\")."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Pr 3, 9. 10",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Honra ao Senhor com a tua riqueza e com as primícias de todos os teus frutos: e teus celeiros ficarão cheios de trigo e transbordarão de vinho os teus lagares.",
+      "textoLatim": "Honóra Dóminum de tua substántia, et de primítiis frugum tuárum: ut impleántur hórrea tua saturitáte, et vino torculária redundábunt. (Prov. 3, 9. 10; ℣. Ps. 111, 1. 2. 3. 4. 5-6a. 6b-7a. 7b-8. 9 vel Ps. 127, 1. 2. 3ab. 3cd. 4. 5. 6)",
+      "melodia": "https://gradualromano.com.br/a/17o-domingo-do-tempo-comum-comunhao-b",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-08-03"
+      ],
+      "observacao": "Gradual da comunhão no ciclo B (Pr 3, 9-10); forma do ciclo B (melodia \"comunhao-b\")."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-08-02",
+      "slot": "antifona_comunhao",
+      "descricao": "A antífona da comunhão (Gradual) do 17º Domingo varia por ciclo: no ciclo A é Mt 13, 45-46 ('comunhao-a'); no ciclo C é Lc 11, 9-10 ('comunhao-c'). Acrescentada a variante do ciclo C. Entrada e ofertório do Gradual são comuns aos ciclos ('entrada-abc'/'ofertorio-abc')."
+    }
+  ]
+}

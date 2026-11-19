@@ -1,0 +1,126 @@
+{
+  "slug": "tc-s29-sab",
+  "nome": "Sábado da 29ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Rm 8, 1-11",
+      "titulo": "Leitura da Carta de São Paulo aos Romanos",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Romanos\n\nIrmãos, 1não há mais condenação para aqueles que estão em Cristo Jesus. 2Pois a lei do Espírito que dá a vida em Jesus Cristo te libertou da lei do pecado e da morte.\n\n3Com efeito, aquilo que era impossível para a Lei, já que ela estava enfraquecida pela carne, Deus o realizou; tendo enviado seu próprio Filho numa condição semelhante àquela da humanidade pecadora, e por causa justamente do pecado, condenou o pecado em nossa condição humana, 4para que toda a justiça exigida pela Lei seja cumprida em nós que não procedemos segundo a carne, mas segundo o Espírito.\n\n5Os que vivem segundo a carne aspiram pelas coisas da carne; os que vivem segundo o Espírito, aspiram pelas coisas do Espírito.\n\n6Na verdade, as aspirações da carne levam à morte e as aspirações do Espírito levam à vida e à paz. 7Tudo isso, porque as tendências da carne são inimizade contra Deus: não se submetem – nem poderiam submeter-se – à Lei de Deus.\n\n8Os que vivem segundo a carne não podem agradar a Deus. 9Vós não viveis segundo a carne, mas segundo o Espírito, se realmente o Espírito de Deus mora em vós.\n\nSe alguém não tem o Espírito de Cristo, não pertence a Cristo. 10Se, porém, Cristo está em vós, embora vosso corpo esteja ferido de morte por causa do pecado, vosso espírito está cheio de vida, graças à justiça. 11E, se o Espírito daquele que ressuscitou Jesus dentre os mortos mora em vós, então aquele que ressuscitou Jesus Cristo dentre os mortos vivificará também vossos corpos mortais por meio do seu Espírito que mora em vós.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-25"
+      ],
+      "observacao": "Ferial I. Variante II pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 23(24), 1-2. 3-4ab. 5-6 (R. cf. 6)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "É assim a geração dos que buscam vossa face, ó Senhor, Deus de Israel.",
+      "texto": "Ao Senhor pertence a terra e o que ela encerra, o mundo inteiro com os seres que o povoam; porque ele a tornou firme sobre os mares, e sobre as águas a mantém inabalável.\n“Quem subirá até o monte do Senhor, quem ficará em sua santa habitação?” “Quem tem mãos puras e inocente coração, quem não dirige sua mente para o crime.\nSobre este desce a bênção do Senhor e a recompensa de seu Deus e Salvador”. “É assim a geração dos que o procuram, e do Deus de Israel buscam a face”.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/o7lfjNAyLhk?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-25"
+      ],
+      "observacao": "Ferial I. Variante II pendente."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Ez 33, 11",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Não quero a morte do pecador, diz o Senhor, mas que ele volte, se converta e tenha vida.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 13, 1-9",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\n1Naquele tempo, vieram algumas pessoas trazendo notícias a Jesus a respeito dos galileus que Pilatos tinha matado, misturando seu sangue com o dos sacrifícios que ofereciam. 2Jesus lhes respondeu: “Vós pensais que esses galileus eram mais pecadores do que todos os outros galileus, por terem sofrido tal coisa? 3Eu vos digo que não. Mas se vós não vos converterdes, ireis morrer todos do mesmo modo. 4E aqueles dezoito que morreram, quando a torre de Siloé caiu sobre eles? Pensais que eram mais culpados do que todos os outros moradores de Jerusalém? 5Eu vos digo que não. Mas, se não vos converterdes, ireis morrer todos do mesmo modo”. 6E Jesus contou esta parábola: “Certo homem tinha uma figueira plantada na sua vinha. Foi até ela procurar figos e não encontrou. 7Então disse ao vinhateiro: ‘Já faz três anos que venho procurando figos nesta figueira e nada encontro. Corta-a! Por que está ela inutilizando a terra?’\n\n8Ele, porém, respondeu: ‘Senhor, deixa a figueira ainda este ano. Vou cavar em volta dela e colocar adubo. 9Pode ser que venha a dar fruto. Se não der, então tu a cortarás’”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Ef 4, 7-16",
+      "titulo": "Leitura da Carta de São Paulo aos Efésios",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Efésios\n\nIrmãos, 7cada um de nós recebeu a graça na medida em que Cristo lha deu. 8Daí esta palavra: “Tendo subido às alturas, ele capturou prisioneiros, e distribuiu dons aos homens”. 9“Ele subiu!” Que significa isso, senão que ele desceu também às profundezas da terra? 10Aquele que desceu é o mesmo que subiu mais alto do que todos os céus, a fim de encher o universo. 11E foi ele quem instituiu alguns como apóstolos, outros como profetas, outros ainda como evangelistas, outros, enfim, como pastores e mestres. 12Assim, ele capacitou os santos para o ministério, para edificar o corpo de Cristo, 13até que cheguemos todos juntos à unidade da fé e do conhecimento do Filho de Deus, ao estado do homem perfeito e à estatura de Cristo em sua plenitude. 14Assim, não seremos mais crianças ao sabor das ondas, arrastados por todo vento de doutrina, ludibriados pelos homens e induzidos por sua astúcia ao erro. 15Motivados pelo amor, queremos ater-nos à verdade e crescer em tudo até atingirmos aquele que é a Cabeça, Cristo. 16Graças a ele, o corpo, coordenado e bem unido, por meio de todas as articulações que o servem, realiza o seu crescimento, segundo uma atividade à medida de cada membro, para a sua edificação no amor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-10-22",
+        "2024-10-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 121(122), 1-2. 3-4a. 4b-5 (R. cf. 1)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Que alegria, quando ouvi que me disseram: “Vamos à casa do Senhor!”",
+      "texto": "Que alegria, quando ouvi que me disseram: “Vamos à casa do Senhor!” E agora nossos pés já se detêm, Jerusalém, em tuas portas.\nJerusalém, cidade bem edificada num conjunto harmonioso; para lá sobem as tribos de Israel, as tribos do Senhor.\nPara louvar, segundo a lei de Israel, o nome do Senhor. A sede da justiça lá está e o trono de Davi.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/dgE0ilDmdWY?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-10-22",
+        "2024-10-26"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-10-25",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras ferais (Rm 8,1-11 / Sl 23(24) / Ez 33,11 / Lc 13,1-9) atribuídas à féria tc-s29-sab; a memória (Santo Antônio de Sant'Ana Galvão) tem apenas antífonas/orações próprias."
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "slug": "tc-s25-ter",
+  "nome": "Terça-feira da 25ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Pr 21, 1-6. 10-13",
+      "titulo": "Leitura do Livro dos Provérbios",
+      "refrao": "",
+      "texto": "Leitura do Livro dos Provérbios\n\n1O coração do rei nas mãos do Senhor é como água corrente; ele o dirige para onde quer. 2O homem pensa que o seu caminho é sempre reto, mas é o Senhor quem sonda os corações. 3Praticar a justiça e o direito é mais agradável ao Senhor do que os sacrifícios. 4Olhar arrogante e coração orgulhoso, a lâmpada dos malvados não é senão o pecado. 5Os projetos do homem aplicado produzem abundância, mas todos os apressados só alcançam indigência. 6Tesouros adquiridos com língua mentirosa são ilusão passageira dos que procuram a morte. 10A alma do malvado deseja o mal, ele olha sem piedade para o seu próximo. 11Quando se castiga o zombador, aprende o imbecil, e quando o sábio é instruído, ele adquire mais saber. 12O justo observa a casa do ímpio e leva os ímpios à desgraça. 13Quem tapa os ouvidos ao clamor do pobre, também há de clamar, mas não será ouvido.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-22"
+      ],
+      "observacao": "Ferial II. Ferial I: Esd 6, 7-8. 12b. 14-20."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Esd 6, 7-8. 12b. 14-20",
+      "titulo": "Leitura do Livro de Esdras",
+      "refrao": "",
+      "texto": "Leitura do Livro de Esdras\n\nNaqueles dias, 7o rei Dario escreveu ao governador do território da outra margem do rio Eufrates: “Deixa que prossigam os trabalhos no templo de Deus. Que o governador de Judá e os anciãos dos judeus edifiquem a casa de Deus no seu lugar. 8Também ordenei como se deve proceder com aqueles anciãos dos judeus que constroem aquela casa de Deus: com os bens do rei, deveis reembolsar religiosamente e sem interrupção aqueles homens por tudo o que gastarem. 12bEu, Dario, dei esta ordem. Que ela seja pontualmente executada!”\n\n14E os anciãos dos judeus continuaram a construir, com êxito, de acordo com a profecia de Ageu, o profeta, e de Zacarias, filho de Ado, e puderam terminar a construção conforme a ordem do Deus de Israel e as ordens de Ciro, de Dario e de Artaxerxes, reis da Pérsia. 15Esta casa de Deus foi concluída no terceiro dia do mês de Adar, no sexto ano do reinado de Dario. 16Os filhos de Israel, os sacerdotes, os levitas e o resto dos repatriados, celebraram com alegria a dedicação desta casa de Deus. 17Ofereceram, para a inauguração desta casa de Deus, cem touros, duzentos carneiros, quatrocentos cordeiros e, como sacrifício pelo pecado de todo o Israel, doze bodes, segundo o número das tribos de Israel.\n\n18Estabeleceram também os sacerdotes, segundo suas categorias, e os levitas, segundo suas classes, para o serviço de Deus, em Jerusalém, como está escrito no livro de Moisés. 19Os deportados celebraram a Páscoa no dia catorze do primeiro mês. 20Como todos os levitas se haviam purificado, juntamente com os sacerdotes, estavam puros; e, assim, imolaram a Páscoa para todos os filhos do cativeiro, para os sacerdotes seus irmãos e para eles próprios.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-23"
+      ],
+      "observacao": "Ferial I (ano ímpar)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 118(119), 1. 27. 30. 34. 35. 44 (R. 35a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Guiai-me, Senhor, no caminho de vossos preceitos!",
+      "texto": "Feliz o homem sem pecado em seu caminho, que na lei do Senhor Deus vai progredindo!\nFazei-me conhecer vossos caminhos, e então meditarei vossos prodígios!\nEscolhi seguir a trilha da verdade, diante de mim eu coloquei vossos preceitos.\nDai-me o saber, e cumprirei a vossa lei, e de todo o coração a guardarei.\nGuiai meus passos no caminho que traçastes, pois só nele encontrarei felicidade.\nCumprirei constantemente a vossa lei; para sempre, eternamente a cumprirei!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/AT6EiRZA4SA?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-22"
+      ],
+      "observacao": "Ferial II. Ferial I: Sl 121(122)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 121(122), 1-2. 3-4a. 4b-5 (R. cf. 1)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Que alegria, quando me disseram: “Vamos à casa do Senhor!”",
+      "texto": "Que alegria, quando ouvi que me disseram: “Vamos à casa do Senhor!” E agora nossos pés já se detêm, Jerusalém, em tuas portas.\nJerusalém, cidade bem edificada num conjunto harmonioso; para lá sobem as tribos de Israel, as tribos do Senhor.\nPara louvar, segundo a lei de Israel, o nome do Senhor. A sede da justiça lá está e o trono de Davi.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/y0xrdQ8yitA?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-23"
+      ],
+      "observacao": "Ferial I (ano ímpar)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 11, 28",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Feliz quem ouve e observa a palavra de Deus!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-23",
+        "2026-09-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 8, 19-21",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 19a mãe e os irmãos de Jesus aproximaram-se, mas não podiam chegar perto dele, por causa da multidão. 20Então anunciaram a Jesus: “Tua mãe e teus irmãos estão aí fora e querem te ver”. 21Jesus respondeu: “Minha mãe e meus irmãos são aqueles que ouvem a Palavra de Deus, e a põem em prática”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-23",
+        "2026-09-22"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

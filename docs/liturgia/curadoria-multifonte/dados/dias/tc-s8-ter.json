@@ -1,0 +1,180 @@
+{
+  "slug": "tc-s8-ter",
+  "nome": "Terça-feira da 8ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-09",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Pd 1, 10-16",
+      "titulo": "Leitura da Primeira Carta de São Pedro",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Pedro\n\nCaríssimos, 10esta salvação tem sido objeto das investigações e meditações dos profetas. Eles profetizaram a respeito da graça que vos estava destinada. 11Procuraram saber a que época e a que circunstâncias se referia o Espírito de Cristo, que estava neles, ao anunciar com antecedência os sofrimentos de Cristo e a glória consequente.\n\n12Foi-lhes revelado que, não para si mesmos, mas para vós, estavam ministrando estas coisas, que agora são anunciadas a vós por aqueles que vos pregam o evangelho em virtude do Espírito Santo, enviado do céu; revelações essas, que até os anjos desejam contemplar! 13Por isso, aprontai a vossa mente; sede sóbrios e colocai toda a vossa esperança na graça que vos será oferecida na revelação de Jesus Cristo. 14Como filhos obedientes, não modeleis a vossa vida de acordo com as paixões de antigamente, do tempo da vossa ignorância. 15Antes, como é santo aquele que vos chamou, tornai-vos santos, também vós, em todo o vosso proceder. 16Pois está na Escritura: “Sede santos, porque eu sou santo”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-03-01",
+        "2024-05-28",
+        "2025-03-04",
+        "2026-05-26"
+      ],
+      "observacao": "Ferial II (leitura ferial; a memória de São Filipe Néri não tem leitura própria). Variante I pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 97(98), 1. 2-3ab. 3c-4 (R. 2a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor fez conhecer seu poder salvador perante as nações.",
+      "texto": "Cantai ao Senhor Deus um canto novo, porque ele fez prodígios! Sua mão e o seu braço forte e santo alcançaram-lhe a vitória.\nO Senhor fez conhecer a salvação, e às nações, sua justiça; recordou o seu amor sempre fiel pela casa de Israel.\nOs confins do universo contemplaram a salvação do nosso Deus. Aclamai o Senhor Deus, ó terra inteira, alegrai-vos e exultai!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/u198PWMTXjs?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-03-01",
+        "2024-05-28",
+        "2025-03-04",
+        "2026-05-26"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Eclo 35, 1-15",
+      "titulo": "Leitura do Livro do Eclesiástico",
+      "refrao": "",
+      "texto": "Leitura do Livro do Eclesiástico\n\n1Aquele que guarda a lei faz muitas oferendas; 2aquele que cumpre os preceitos oferece um sacrifício salutar. (3)4Aquele que mostra agradecimento, oferece flor de farinha, e o que pratica a beneficência oferece um sacrifício de louvor.\n\n5O que agrada ao Senhor é afastar-se do mal, e o que o aplaca é deixar a injustiça. 6Não te apresentes na presença de Deus de mãos vazias, 7porque tudo isso se faz em virtude do preceito. 8O sacrifício do justo enriquece o altar, o seu perfume sobe ao Altíssimo. 9A oblação do justo é aceitável, e sua memória não cairá no esquecimento.\n\n10Honra ao Senhor com coração generoso e não regateies as primícias que apresentares. 11Faze todas as tuas oferendas com semblante sereno, e com alegria consagra o teu dízimo. 12Dá a Deus segundo a doação que ele te fez, e com generosidade, conforme as tuas posses; 13porque ele é um Deus retribuidor, e te recompensará sete vezes mais. 14Não tentes corrompê-lo com presentes: ele não os aceita; 15nem confies em sacrifício injusto, porque o Senhor é um juiz que não faz discriminação de pessoas.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 49(50), 5-6. 7-8. 14 e 23 (R. 23b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "A todos que procedem retamente, eu mostrarei a salvação que vem de Deus.",
+      "texto": "“Reuni à minha frente os meus eleitos, que selaram a Aliança em sacrifícios!” Testemunha o próprio céu seu julgamento, porque Deus mesmo é juiz e vai julgar.\n“Escuta, ó meu povo, eu vou falar; ouve, Israel, eu testemunho contra ti: Eu, o Senhor, somente eu, sou o teu Deus! Eu não venho censurar teus sacrifícios, pois sempre estão perante mim teus holocaustos.\nImola a Deus um sacrifício de louvor e cumpre os votos que fizeste ao Altíssimo. Quem me oferece um sacrifício de louvor, este sim é que me honra de verdade. A todo homem que procede retamente, eu mostrarei a salvação que vem de Deus.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/2MD8gNeIlW4?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-04"
+      ],
+      "observacao": "Variante ferial I (ano ímpar)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Mt 11, 25",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Graças te dou, ó Pai, Senhor do céu e da terra, pois revelaste os mistérios do teu Reino aos pequeninos, escondendo-os aos doutores!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-05-28",
+        "2025-03-04",
+        "2026-05-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 10, 28-31",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 28começou Pedro a dizer a Jesus: “Eis que nós deixamos tudo e te seguimos”.\n\n29Respondeu Jesus: “Em verdade vos digo, quem tiver deixado casa, irmãos, irmãs, mãe, pai, filhos, campos, por causa de mim e do Evangelho, 30receberá cem vezes mais agora, durante esta vida — casa, irmãos, irmãs, mães, filhos e campos, com perseguições — e, no mundo futuro, a vida eterna.\n\n31Muitos que agora são os primeiros serão os últimos. E muitos que agora são os últimos serão os primeiros”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-05-28",
+        "2025-03-04",
+        "2026-05-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 6, 5",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Oh! voltai-vos a mim e poupai-me, e salvai-me por vossa bondade!",
+      "textoLatim": "Domine convértere, et éripe ánimam meam: salvum me fac propter misericórdiam tuam. (Ps. 6, 5)",
+      "melodia": "https://gradualromano.com.br/a/8o-domingo-do-tempo-comum-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-03-01",
+        "2024-05-28",
+        "2025-03-04"
+      ],
+      "observacao": "Extensão do 8º Domingo do TC (féria)."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 19, 27-29",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Em verdade vos digo: vós que deixastes tudo e me seguistes recebereis cem vezes mais e tereis como herança a vida eterna, diz o Senhor.",
+      "textoLatim": "Amen dico vobis: quod vos, qui reliquístis ómnia, et secúti estis me, céntuplum accipiétis, et vitam aetérnam possidébitis. (Mt. 19, 28. 29; ℣. Ps. 20, 2. 3. 4. 5. 6. 7. 14)",
+      "melodia": "https://gradualromano.com.br/a/8o-domingo-do-tempo-comum-comunhao-feria-3-custom-2",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-05-28",
+        "2025-03-04"
+      ],
+      "observacao": "Gradual próprio da féria (3ª feira), distinto da antífona da comunhão do domingo."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-05-26",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Memória de São Filipe Néri assume o dia com antífonas/orações próprias (no slug do santo); as leituras (1Pd 1,10-16 / Sl 97 / Mt 11,25 / Mc 10,28-31) são ferais e foram atribuídas à féria tc-s8-ter (confirmado por 2024-05-28 e 2022-03-01, férias puras)."
+    },
+    {
+      "data": "2025-03-04",
+      "slot": "primeira_leitura",
+      "descricao": "Féria com variante I/II (2025 = ímpar = ferial I; o canônico tinha só II). Adicionados 1ª leitura (Eclo 35) e salmo (Sl 49). Nota: o PT-2025 tem typo na coleta (“Igreja voz” por “vos”). Memória facultativa São Casimiro sem textos próprios."
+    }
+  ]
+}

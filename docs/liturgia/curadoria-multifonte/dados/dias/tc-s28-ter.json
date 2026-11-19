@@ -1,0 +1,118 @@
+{
+  "slug": "tc-s28-ter",
+  "nome": "Terça-feira da 28ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Rm 1, 16-25",
+      "titulo": "Leitura da Carta de São Paulo aos Romanos",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Romanos\n\nIrmãos, 16eu não me envergonho do Evangelho, pois ele é uma força salvadora de Deus para todo aquele que crê, primeiro para o judeu, mas também para o grego. 17Nele, com efeito, a justiça de Deus se revela da fé para a fé, como está escrito: O justo viverá pela fé.\n\n18Por outro lado, a ira de Deus se revela, do alto do céu, contra toda a impiedade e iniquidade dos homens que em sua iniquidade oprimem a verdade. 19Pois o que de Deus se pode conhecer é manifesto aos homens: Deus mesmo lho manifestou.\n\n20Suas perfeições invisíveis, como o seu poder eterno e sua natureza divina, são claramente conhecidas através de suas obras, desde a criação do mundo. Assim, eles não têm desculpa 21por não ter dado glória e ação de graças a Deus como se deve, embora o tenham conhecido. Pelo contrário, enfatuaram-se em suas especulações, e seu coração insensato se obscureceu: 22alardeando sabedoria, tornaram-se ignorantes 23e trocaram a glória do Deus incorruptível por uma figura ou imagem de seres corruptíveis: homens, pássaros, quadrúpedes, répteis. 24Por isso, Deus os entregou com as paixões de seus corações a tal impureza, que eles mesmos desonram seus próprios corpos. 25Trocaram a verdade de Deus pela mentira, adorando e servindo a criatura em lugar do Criador, que é bendito para sempre. Amém.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-14"
+      ],
+      "observacao": "Ferial I. Variante II pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 18(19A), 2-3. 4-5 (R. 2a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Os céus proclamam a glória do Senhor!",
+      "texto": "Os céus proclamam a glória do Senhor, e o firmamento, a obra de suas mãos; o dia ao dia transmite esta mensagem, a noite à noite publica esta notícia.\nNão são discursos nem frases ou palavras, nem são vozes que possam ser ouvidas; seu som ressoa e se espalha em toda a terra, chega aos confins do universo a sua voz.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/Tcdv1QBfA94?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-14"
+      ],
+      "observacao": "Ferial I. Variante II pendente."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Hb 4, 12",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "A palavra do Senhor é viva e eficaz: ela julga os pensamentos e as intenções do coração.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 11, 37-41",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 37enquanto Jesus falava, um fariseu convidou-o para jantar com ele. Jesus entrou e pôs-se à mesa.38O fariseu ficou admirado ao ver que Jesus não tivesse lavado as mãos antes da refeição. 39O Senhor disse ao fariseu: “Vós fariseus, limpais o copo e o prato por fora, mas o vosso interior está cheio de roubos e maldades. 40Insensatos! Aquele que fez o exterior não fez também o interior? 41Antes, dai esmola do que vós possuís e tudo ficará puro para vós”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Gl 5, 1-6",
+      "titulo": "Leitura da Carta de São Paulo aos Gálatas",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Gálatas\n\nIrmãos, 1é para a liberdade que Cristo nos libertou. Ficai pois firmes e não vos deixeis amarrar de novo ao jugo da escravidão. 2Eis que eu, Paulo, vos digo que Cristo não será de nenhum proveito para vós, se vos deixardes circuncidar. 3Mais uma vez, atesto a todo homem circuncidado que ele está obrigado a observar toda a Lei. 4Vós que procurais a vossa justificação na Lei, rompestes com Cristo, decaístes da graça. 5Quanto a nós, que nos deixamos conduzir pelo Espírito, é da fé que aguardamos a justificação, objeto de nossa esperança. 6Com efeito, em Jesus Cristo, o que vale é a fé agindo pela caridade; observar ou não a circuncisão não tem valor algum.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-10-11"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 118(119), 41. 43. 44. 45. 47. 48 (R. 41a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Senhor, que desça sobre mim a vossa graça!",
+      "texto": "Senhor, que desça sobre mim a vossa graça e a vossa salvação que prometestes!\nNão retireis vossa verdade de meus lábios, pois eu confio em vossos justos julgamentos!\nCumprirei constantemente a vossa lei; para sempre, eternamente a cumprirei!\nÉ amplo e agradável meu caminho, porque busco e pesquiso as vossas ordens.\nMuito me alegro com os vossos mandamentos, que eu amo, amo tanto, mais que tudo!\nElevarei as minhas mãos para louvar-vos e com prazer meditarei vossa vontade.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/c2FPxHA0fEs?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-10-11"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

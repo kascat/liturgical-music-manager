@@ -1,0 +1,118 @@
+{
+  "slug": "tc-s21-sex",
+  "nome": "Sexta-feira da 21ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "1Ts 4, 1-8",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Tessalonicenses",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Tessalonicenses\n\n1Meus irmãos, eis o que vos pedimos e exortamos no Senhor Jesus: Aprendestes de nós como deveis viver para agradar a Deus, e já estais vivendo assim. Fazei progressos ainda maiores! 2Conheceis, de fato, as instruções que temos dado em nome do Senhor Jesus. 3Esta é a vontade de Deus: vivei na santidade, afastai-vos da impureza; 4cada um saiba tratar o seu parceiro conjugal com santidade e respeito, 5sem se deixar levar pelas paixões, como fazem os pagãos que não conhecem a Deus. 6Que ninguém, nessa matéria, prejudique ou engane seu irmão, porque o Senhor se vinga de tudo, como já vos dissemos e comprovamos. 7Deus não nos chamou à impureza, mas à santidade. 8Portanto, desprezar estes preceitos não é desprezar um homem e sim, a Deus, que nos deu o Espírito Santo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-09-01"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 96",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Ó justos, alegrai-vos no Senhor!",
+      "texto": "Deus é Rei! Exulte a terra de alegria, e as ilhas numerosas rejubilem! Treva e nuvem o rodeiam no seu trono, que se apoia na justiça e no direito.\nAs montanhas se derretem como cera ante a face do Senhor de toda a terra; e assim proclama o céu sua justiça, todos os povos podem ver a sua glória.\nO Senhor ama os que detestam a maldade, ele protege seus fiéis e suas vidas, e da mão dos pecadores os liberta.\nUma luz já se levanta para os justos, e a alegria, para os retos corações. Homens justos, alegrai-vos no Senhor, celebrai e bendizei seu santo nome!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/lBr9S6MdhIQ?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-09-01"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Cor 1, 17-25",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\nIrmãos, 17de fato, Cristo não me enviou para batizar, mas para pregar a Boa Nova da salvação, sem me valer dos recursos da oratória, para não privar a cruz de Cristo da sua força própria. 18A pregação a respeito da cruz é uma insensatez para os que se perdem, mas para os que se salvam, para nós, ela é poder de Deus.\n\n19Com efeito, está escrito: “Destruirei a sabedoria dos sábios e frustrarei a perspicácia dos inteligentes”. 20Onde está o sábio? Onde o mestre da Lei? Onde o questionador deste mundo? Acaso Deus não mostrou a insensatez da sabedoria do mundo? 21De fato, na manifestação da sabedoria de Deus, o mundo não chegou a conhecer Deus por meio da sabedoria; por isso, Deus houve por bem salvar os que creem por meio da insensatez da pregação.\n\n22Os judeus pedem sinais milagrosos, os gregos procuram sabedoria; 23nós, porém, pregamos Cristo crucificado, escândalo para os judeus e insensatez para os pagãos. 24Mas para os que são chamados, tanto judeus como gregos, esse Cristo é poder de Deus e sabedoria de Deus. 25Pois o que é dito insensatez de Deus é mais sábio do que os homens, e o que é dito fraqueza de Deus é mais forte do que os homens.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-28"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 32(33), 1-2. 4-5. 10ab e 11 (R. 5b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Transborda em toda a terra a bondade do Senhor!",
+      "texto": "Ó justos, alegrai-vos no Senhor! Aos retos fica bem glorificá-lo. Dai graças ao Senhor ao som da harpa, na lira de dez cordas celebrai-o!\nPois reta é a palavra do Senhor, e tudo o que ele faz merece fé. Deus ama o direito e a justiça, transborda em toda a terra a sua graça.\nO Senhor desfaz os planos das nações e os projetos que os povos se propõem. Mas os desígnios do Senhor são para sempre, e os pensamentos que ele traz no coração, de geração em geração, vão perdurar.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/lKJUa340UN0?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-28"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 21, 36",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Vigiai e orai para ficardes de pé ante o Filho do Homem!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 25, 1-13",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, disse Jesus aos seus discípulos esta parábola: 1“O Reino dos Céus é como a história das dez jovens que pegaram suas lâmpadas de óleo e saíram ao encontro do noivo. 2Cinco delas eram imprevidentes, e as outras cinco eram previdentes.\n\n3As imprevidentes pegaram as suas lâmpadas, mas não levaram óleo consigo. 4As previdentes, porém, levaram vasilhas com óleo junto com as lâmpadas. 5O noivo estava demorando e todas elas acabaram cochilando e dormindo. 6No meio da noite, ouviu-se um grito: ‘O noivo está chegando. Ide ao seu encontro!’ 7Então as dez jovens se levantaram e prepararam as lâmpadas. 8As imprevidentes disseram às previdentes: ‘Dai-nos um pouco de óleo, porque nossas lâmpadas estão se apagando’.\n\n9As previdentes responderam: ‘De modo nenhum, porque o óleo pode ser insuficiente para nós e para vós. É melhor irdes comprar aos vendedores’. 10Enquanto elas foram comprar óleo, o noivo chegou, e as que estavam preparadas entraram com ele para a festa de casamento. E a porta se fechou. 11Por fim, chegaram também as outras jovens e disseram: ‘Senhor! Senhor! Abre-nos a porta!’ 12Ele, porém, respondeu: ‘Em verdade eu vos digo: Não vos conheço!’ 13Portanto, ficai vigiando, pois não sabeis qual será o dia, nem a hora”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-28"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

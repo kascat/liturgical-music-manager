@@ -1,0 +1,140 @@
+{
+  "slug": "tc-s22-seg",
+  "nome": "Segunda-feira da 22ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-09",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Cor 2, 1-5",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\n1Irmãos, quando fui à vossa cidade anunciar-vos o mistério de Deus, não recorri a uma linguagem elevada ou ao prestígio da sabedoria humana. 2Pois, entre vós, não julguei saber coisa alguma, a não ser Jesus Cristo, e este, crucificado.\n\n3Aliás, eu estive junto de vós, com fraqueza e receio, e muito tremor. 4Também a minha palavra e a minha pregação não tinham nada dos discursos persuasivos da sabedoria, mas eram uma demonstração do poder do Espírito, 5para que a vossa fé se baseasse no poder de Deus e não na sabedoria dos homens.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-31"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "1Ts 4, 13-18",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Tessalonicenses",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Tessalonicenses\n\n13Irmãos, não queremos deixar-vos na incerteza a respeito dos mortos, para que não fiqueis tristes como os outros, que não têm esperança. 14Se Jesus morreu e ressuscitou — e esta é nossa fé —, de modo semelhante Deus trará de volta, com Cristo, os que através dele entraram no sono da morte. 15Isto vos declaramos, segundo a palavra do Senhor: nós que formos deixados com vida para a vinda do Senhor não levaremos vantagem em relação aos que morreram. 16Pois o Senhor mesmo, quando for dada a ordem, à voz do arcanjo e ao som da trombeta, descerá do céu e os que morreram em Cristo ressuscitarão primeiro. 17Em seguida, nós que formos deixados com vida seremos arrebatados com eles nas nuvens, para o encontro com o Senhor, nos ares. E assim estaremos sempre com o Senhor. 18Exortai-vos, pois, uns aos outros, com estas palavras.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-01"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 118(119), 97. 98. 99. 100. 101. 102 (R. 97a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Quanto eu amo, ó Senhor, a vossa lei!",
+      "texto": "Quanto eu amo, ó Senhor, a vossa lei! Permaneço o dia inteiro a meditá-la.\nVossa lei me faz mais sábio que os rivais, porque ela me acompanha eternamente.\nFiquei mais sábio do que todos os meus mestres, porque medito sem cessar vossa Aliança.\nSou mais prudente que os próprios anciãos, porque cumpro, ó Senhor, vossos preceitos.\nDe todo mau caminho afasto os passos, para que eu siga fielmente as vossas ordens.\nDe vossos julgamentos não me afasto, porque vós mesmo me ensinastes vossas leis.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/ebwMQ-7lC-8?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-31"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 95(96), 1 e 3. 4-5. 11-12. 13 (R. 13b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor vem julgar nossa terra.",
+      "texto": "Cantai ao Senhor Deus um canto novo, manifestai a sua glória entre as nações, e entre os povos do universo seus prodígios!\nPois Deus é grande e muito digno de louvor, é mais terrível e maior que os outros deuses; porque um nada são os deuses dos pagãos. Foi o Senhor e nosso Deus quem fez os céus.\nO céu se rejubile e exulte a terra, aplauda o mar com o que vive em suas águas; os campos com seus frutos rejubilem e exultem as florestas e as matas\nna presença do Senhor, pois ele vem, porque vem para julgar a terra inteira. Governará o mundo todo com justiça, e os povos julgará com lealdade.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/yX1-04bsUx0?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-01"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 4, 18",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "O Espírito do Senhor repousa sobre mim; e enviou-me a anunciar aos pobres o Evangelho.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-01",
+        "2026-08-31"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 4, 16-30",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 16veio Jesus à cidade de Nazaré, onde se tinha criado. Conforme seu costume, entrou na sinagoga no sábado, e levantou-se para fazer a leitura. 17Deram-lhe o livro do profeta Isaías. Abrindo o livro, Jesus achou a passagem em que está escrito: 18“O Espírito do Senhor está sobre mim, porque ele me consagrou com a unção para anunciar a Boa Nova aos pobres; enviou-me para proclamar a libertação aos cativos e aos cegos a recuperação da vista; para libertar os oprimidos 19e para proclamar um ano da graça do Senhor”.\n\n20Depois fechou o livro, entregou-o ao ajudante, e sentou-se. Todos os que estavam na sinagoga tinham os olhos fixos nele. 21Então começou a dizer-lhes: “Hoje se cumpriu esta passagem da Escritura que acabastes de ouvir”. 22Todos davam testemunho a seu respeito, admirados com as palavras cheias de encanto que saíam da sua boca. E diziam: “Não é este o filho de José?”\n\n23Jesus, porém, disse: “Sem dúvida, vós me repetireis o provérbio: Médico, cura-te a ti mesmo. Faze também aqui, em tua terra, tudo o que ouvimos dizer que fizeste em Cafarnaum”. 24E acrescentou: “Em verdade eu vos digo que nenhum profeta é bem recebido em sua pátria. 25De fato, eu vos digo: no tempo do profeta Elias, quando não choveu durante três anos e seis meses e houve grande fome em toda a região, havia muitas viúvas em Israel. 26No entanto, a nenhuma delas foi enviado Elias, senão a uma viúva que vivia em Sarepta, na Sidônia.\n\n27E no tempo do profeta Eliseu, havia muitos leprosos em Israel. Contudo, nenhum deles foi curado, mas sim Naamã, o sírio”. 28Quando ouviram estas palavras de Jesus, todos na sinagoga ficaram furiosos. 29Levantaram-se e o expulsaram da cidade. Levaram-no até ao alto do monte sobre o qual a cidade estava construída, com a intenção de lançá-lo no precipício. 30Jesus, porém, passando pelo meio deles, continuou o seu caminho.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-01",
+        "2026-08-31"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Lc 4, 22",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Todos lhe davam testemunho, admirando as palavras cheias de graça que saíam de sua boca.",
+      "textoLatim": "Mirabántur omnes de his quae procedébant de ore Dei. (Lc. 4, 22; ℣. Ps. 96, 1. 4. 5. 6. 7. 8. 9. 10. 12)",
+      "melodia": "https://gradualromano.com.br/a/22o-domingo-do-tempo-comum-comunhao-feria-2-custom-2",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-01",
+        "2026-08-31"
+      ],
+      "observacao": "Gradual próprio da féria (2ª feira), distinto da antífona da comunhão do domingo."
+    }
+  ],
+  "divergencias": []
+}

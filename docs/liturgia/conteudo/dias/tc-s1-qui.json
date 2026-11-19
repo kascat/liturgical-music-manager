@@ -1,0 +1,288 @@
+{
+  "slug": "tc-s1-qui",
+  "nome": "Quinta-feira da 1ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Dn 7, 9. 10. 13. 14; Is 6, 1-3",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Vi um homem sentado num trono excelso; a multidão dos Anjos o adora, cantando a uma só voz: Eis aquele cujo nome e império permanecem eternamente.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-15"
+      ],
+      "observacao": "Extensão do 1º Domingo do TC (féria)."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR; Cf. Dn 7, 9. 10. 13. 14; Is 6, 1-3",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Vi um homem sentado num trono excelso; a multidão dos Anjos o adora, cantando a uma só voz: Eis aquele cujo nome e império permanecem eternamente.",
+      "textoLatim": "In excélso throno vidi sedére virum, quem adórat multitúdo angelórum, psalléntes in unum: ecce cuius impérii nomen est in aetérnum. Ps. Iubiláte Deo omnis terra: servíte Dómino in laetítia. (Cf. Dan. 7, 9. 10. 13. 14. et Is. 6, 1-3; ℣. Ps. 99)",
+      "melodia": "https://gradualromano.com.br/a/1o-domingo-do-tempo-comum-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-15"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Senhor, atendei com bondade paterna as preces do vosso povo suplicante, dai-lhe luz para ver o que deve ser feito e coragem para realizar o que viu. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-15"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Hb 3, 7-14",
+      "titulo": "Leitura da Carta aos Hebreus",
+      "refrao": "",
+      "texto": "Leitura da Carta aos Hebreus\n\nIrmãos, 7escutai o que declara o Espírito Santo: “Hoje, se ouvirdes a sua voz, 8não endureçais os vossos corações, como aconteceu na provocação, no dia da tentação, no deserto, 9onde vossos pais me tentaram, colocando-me à prova, 10embora vissem as minhas obras, durante quarenta anos.\n\nPor isso me irritei com essa geração e afirmei: sempre se enganam no coração e desconhecem os meus caminhos. 11Assim jurei em minha ira: não entrarão no meu repouso”. 12Cuidai, irmãos, que não se ache em algum de vós um coração transviado pela incredulidade, levando-o a afastar-se do Deus vivo. 13Antes, animai-vos uns aos outros, dia após dia, enquanto ainda se disser “hoje”, para que nenhum de vós se endureça pela sedução do pecado 14pois tornamo-nos companheiros de Cristo, contanto que mantenhamos firme até ao fim a nossa confiança inicial.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-01-14",
+        "2023-01-12",
+        "2025-01-16"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 94(95), 6-7. 8-9. 10-11 (R. 8)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Oxalá ouvísseis hoje a sua voz: não fecheis os vossos corações.",
+      "texto": "Vinde adoremos e prostremo-nos por terra, e ajoelhemos ante o Deus que nos criou! Porque ele é o nosso Deus, nosso Pastor, e nós somos o seu povo e seu rebanho, as ovelhas que conduz com sua mão.\nOxalá ouvísseis hoje a sua voz: “Não fecheis os corações como em Meriba, como em Massa, no deserto, aquele dia, em que outrora vossos pais me provocaram, apesar de terem visto as minhas obras”.\nQuarenta anos desgostou-me aquela raça e eu disse: “Eis um povo transviado, seu coração não conheceu os meus caminhos!” E por isso lhes jurei na minha ira: “Não entrarão no meu repouso prometido!”",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/Nw-0mLYU240?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-01-14",
+        "2023-01-12",
+        "2025-01-16"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Sm 4, 1-11",
+      "titulo": "Leitura do Primeiro Livro de Samuel",
+      "refrao": "",
+      "texto": "Leitura do Primeiro Livro de Samuel\n\n1Naqueles dias, os filisteus reuniram-se para fazer guerra a Israel. Israel saiu ao encontro dos filisteus, acampando perto de Eben-Ezer, enquanto os filisteus, de sua parte, avançaram até Afec 2e puseram-se em linha de combate diante de Israel.\n\nTravada a batalha, Israel foi derrotado pelos filisteus. E morreram naquele combate, em campo aberto, cerca de quatro mil homens. 3O povo voltou ao acampamento e os anciãos de Israel disseram: “Por que fez o Senhor que hoje fôssemos vencidos pelos filisteus? Vamos a Silo buscar a arca da aliança do Senhor, para que ela esteja no meio de nós e nos salve das mãos dos nossos inimigos”.\n\n4Então o povo mandou trazer de Silo a arca da aliança do Senhor Todo-poderoso, que se senta sobre querubins. Os dois filhos de Eli, Hofni e Finéias, acompanhavam a arca. 5Quando a arca da aliança do Senhor chegou ao acampamento, todo Israel rompeu num grande clamor, que ressoou por toda a terra.\n\n6Os filisteus, ouvindo isso, diziam: “Que gritaria é essa tão grande no campo dos hebreus?” E souberam que a arca do Senhor tinha chegado ao acampamento.\n\n7Os filisteus tiveram medo e disseram: “Deus chegou ao acampamento!” E lamentavam-se: 8“Ai de nós! Porque os hebreus não estavam com essa alegria nem ontem nem anteontem. Ai de nós! Quem nos salvará da mão desses deuses tão poderosos? Foram eles que afligiram o Egito com toda espécie de pragas no deserto. 9Mas coragem, filisteus, portai-vos como homens, para que não vos torneis escravos dos hebreus como eles o foram de vós! Sede homens e combatei!\n\n10Então os filisteus lançaram-se à luta, Israel foi derrotado e cada um fugiu para a sua tenda. O massacre foi grande: do lado de Israel tombaram trinta mil homens. 11A arca de Deus foi capturada e morreram os dois filhos de Eli, Hofni e Finéias.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-15"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 43(44), 10-11. 14-15. 24-25 (R. 26d)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Libertai-nos, Senhor, pela vossa compaixão!",
+      "texto": "Porém, agora nos deixastes e humilhastes, já não saís com nossas tropas para a guerra! Vós nos fizestes recuar ante o inimigo, os adversários nos pilharam à vontade.\nDe nós fizestes o escárnio dos vizinhos, zombaria e gozação dos que nos cercam; para os pagãos somos motivo de anedotas, zombam de nós a sacudir sua cabeça.\nLevantai-vos, ó Senhor, por que dormis? Despertai! Não nos deixeis eternamente! Por que nos escondeis a vossa face e esqueceis nossa opressão, nossa miséria?",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/By0vdEYlqfs?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-15"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 4, 23",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Jesus pregava a Boa-Nova, o Reino anunciando, e curava toda espécie de doenças entre o povo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-15"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 1, 40-45",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 40um leproso chegou perto de Jesus, e de joelhos pediu: “Se queres, tens o poder de curar-me”. 41Jesus, cheio de compaixão, estendeu a mão, tocou nele, e disse: “Eu quero: fica curado!” 42No mesmo instante, a lepra desapareceu, e ele ficou curado. 43Então Jesus o mandou logo embora, 44falando com firmeza: “Não contes nada disso a ninguém! Vai, mostra-te ao sacerdote e oferece, pela tua purificação, o que Moisés ordenou, como prova para eles!”\n\n45Ele foi e começou a contar e a divulgar muito o fato. Por isso Jesus não podia mais entrar publicamente numa cidade: ficava fora, em lugares desertos. E de toda parte vinham procurá-lo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-15"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 99, 1. 2",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Aclamai o Senhor, ó terra inteira, servi ao Senhor com alegria, ide a ele cantando jubilosos!",
+      "textoLatim": "Iubiláte Deo omnis terra: iubiláte Deo omnis terra, servíte Dómino in laetítia: intráte in conspéctu eius in exsultatióne, quia Dóminus ipse est Deus. (Ps. 99, 1. 2)",
+      "melodia": "https://gradualromano.com.br/a/1o-domingo-do-tempo-comum-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-15"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Possa agradar-vos, Senhor, a oferenda do vosso povo; ela nos obtenha a santificação e o que confiantes vos pedimos. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-15"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 35, 10",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Junto de vós, Senhor, está a fonte da vida, e em vossa luz veremos a luz.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-15"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 10, 10",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Eu vim para que tenham vida e a tenham em abundância, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-15"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 15, 11",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Vós me ensinais vosso caminho para a vida; junto a vós, felicidade sem limites, delícia eterna e alegria ao vosso lado!",
+      "textoLatim": "Notas mihi fecísti vias vitae: adimplébis me laetítia cum vultu tuo, Dómine. (Ps. 15, 11; ℣. Ps. 15, 1. 2. 5. 6. 8. 9. 10)",
+      "melodia": "https://gradualromano.com.br/a/1o-domingo-do-tempo-comum-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-15"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Deus todo-poderoso, que refazeis nossas forças pelos vossos sacramentos, nós vos pedimos a graça de vos servir por uma vida que vos seja agradável. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-15"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

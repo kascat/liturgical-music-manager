@@ -1,0 +1,130 @@
+{
+  "slug": "tc-s16-sab",
+  "nome": "Sábado da 16ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Ex 24, 3-8",
+      "titulo": "Leitura do Livro do Êxodo",
+      "refrao": "",
+      "texto": "Leitura do Livro do Êxodo\n\nNaqueles dias, 3Moisés veio e transmitiu ao povo todas as palavras do Senhor e todos os decretos. O povo respondeu em coro: “Faremos tudo o que o Senhor nos disse”. 4Então Moisés escreveu todas as palavras do Senhor. Levantando-se na manhã seguinte, ergueu ao pé da montanha um altar e doze marcos de pedra pelas doze tribos de Israel. 5Em seguida, mandou alguns jovens israelitas oferecer holocaustos e imolar novilhos como sacrifícios pacíficos ao Senhor. 6Moisés tomou metade do sangue e o pôs em vasilhas, e derramou a outra metade sobre o altar. 7Tomou depois o livro da aliança e o leu em voz alta ao povo, que respondeu: “Faremos tudo o que o Senhor disse e lhe obedeceremos”. 8Moisés, então, com o sangue separado, aspergiu o povo, dizendo: “Este é o sangue da aliança, que o Senhor fez convosco, segundo todas estas palavras”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-07-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Jr 7, 1-11",
+      "titulo": "Leitura do Livro do Profeta Jeremias",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Jeremias\n\n1Palavra comunicada a Jeremias, da parte do Senhor: 2“Põe-te à porta da casa do Senhor e lá anuncia esta palavra, dizendo: Ouvi a palavra do Senhor, todos vós de Judá, que entrais por estas portas para adorar o Senhor. 3Isto diz o Senhor dos exércitos, Deus de Israel: Melhorai vossa conduta e vossas obras, que eu vos farei habitar neste lugar. 4Não ponhais vossa confiança em palavras mentirosas, dizendo: ‘É o templo do Senhor, o templo do Senhor, o templo do Senhor!’\n5Mas, se melhorardes vossa conduta e vossas obras, se fizerdes valer a justiça, uns com os outros, 6não cometerdes fraudes contra o estrangeiro, o órfão e a viúva, nem derramardes sangue inocente neste lugar, e não andardes atrás de deuses estrangeiros, para vosso próprio mal, 7então eu vos farei habitar neste lugar, na terra que dei a vossos pais, desde sempre e para sempre.\n8Eis que confiais em palavras mentirosas, que para nada servem. 9Como?! Roubar, matar, cometer adultério e perjúrio, queimar incenso a Baal, e andar atrás de deuses que nem sequer conheceis; 10e depois, vindes à minha presença, nesta casa em que meu nome é invocado, e dizeis: ‘Nenhum mal nos foi infligido’, tendo embora cometido todas essas abominações. 11Acaso, esta casa, em que meu nome é invocado, tornou-se a vossos olhos uma caverna de ladrões? Eis que também eu vi”, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-07-23",
+        "2024-07-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 49",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Imola a Deus um sacrifício de louvor.",
+      "texto": "Falou o Senhor Deus, chamou a terra, do sol nascente ao sol poente a convocou. De Sião, beleza plena, Deus refulge.\n“Reuni à minha frente os meus eleitos, que selaram a Aliança em sacrifícios!” Testemunha o próprio céu seu julgamento, porque Deus mesmo é juiz e vai julgar.\n“Imola a Deus um sacrifício de louvor e cumpre os votos que fizeste ao Altíssimo. Invoca-me no dia da angústia, e então te livrarei e hás de louvar-me.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/4F_PngIE8qQ?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-07-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 83",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Quão amável, ó Senhor, é vossa casa!",
+      "texto": "Minha alma desfalece de saudades e anseia pelos átrios do Senhor! Meu coração e minha carne rejubilam e exultam de alegria no Deus vivo!\nMesmo o pardal encontra abrigo em vossa casa, e a andorinha ali prepara o seu ninho, para nele seus filhotes colocar: vossos altares, ó Senhor Deus do universo! Vossos altares, ó meu Rei e meu Senhor!\nFelizes os que habitam vossa casa; para sempre haverão de vos louvar! Felizes os que em vós têm sua força, caminharão com um ardor sempre crescente.\nNa verdade, um só dia em vosso templo vale mais do que milhares fora dele! Prefiro estar no limiar de vossa casa, a hospedar-me na mansão dos pecadores!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/fwj6gqevYoE?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-07-23",
+        "2024-07-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Tg 1, 21bc",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Acolhei docilmente a Palavra semeada em vós, meus irmãos; ela pode salvar vossas vidas!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-07-24",
+        "2022-07-23",
+        "2024-07-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 13, 24-30",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 24Jesus contou outra parábola à multidão: “O Reino dos Céus é como um homem que semeou boa semente no seu campo. 25Enquanto todos dormiam, veio seu inimigo, semeou joio no meio do trigo, e foi embora. 26Quando o trigo cresceu e as espigas começaram a se formar, apareceu também o joio.\n27Os empregados foram procurar o dono e lhe disseram: ‘Senhor, não semeaste boa semente no teu campo? Donde veio então o joio?’ 28O dono respondeu: ‘Foi algum inimigo que fez isso’. Os empregados lhe perguntaram: ‘Queres que vamos arrancar o joio?’ 29O dono respondeu: ‘Não! Pode acontecer que, arrancando o joio, arranqueis também o trigo. 30Deixai crescer um e outro até a colheita! E, no tempo da colheita, direi aos que cortam o trigo: arrancai primeiro o joio e o amarrai em feixes para ser queimado! Recolhei, porém, o trigo no meu celeiro!’”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-07-24",
+        "2022-07-23",
+        "2024-07-27"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2022-07-23",
+      "slot": "antifona_comunhao",
+      "descricao": "Ciclo C trazia o Gradual da comunhão 'comunhao-c' (Lc 10, 42), diferente do ciclo B (Sl 50, 21). Registrado em observacao do item gradual; adotado B como texto principal."
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "slug": "natividade-de-sao-joao-batista-vigilia",
+  "nome": "Natividade de São João Batista (Missa da Vigília)",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jr 1, 4-10",
+      "titulo": "Leitura do Livro do Profeta Jeremias",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Jeremias\n\nNos dias de Josias, 4foi-me dirigida a palavra do Senhor, dizendo: 5“Antes de formar-te no ventre materno, eu te conheci; antes de saíres do seio de tua mãe, eu te consagrei e te fiz profeta das nações”. 6Disse eu: “Ah! Senhor Deus, eu não sei falar, sou muito novo”.\n\n7Disse-me o Senhor: “Não digas que és muito novo; a todos a quem eu te enviar, irás, e tudo que eu te mandar dizer, dirás. 8Não tenhas medo deles, pois estou contigo para defender-te”, diz o Senhor.\n\n9O Senhor estendeu a mão, tocou-me a boca e disse-me: “Eis que ponho minhas palavras em tua boca. 10Eu te constituí hoje sobre povos e reinos com poder para extirpar e destruir, devastar e derrubar, construir e plantar”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 70(71), 1-2. 3-4a. 5-6ab. 15ab e 17 (R. 6b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Desde o seio maternal, sois meu amparo.",
+      "texto": "Eu procuro meu refúgio em vós, Senhor: que eu não seja envergonhado para sempre! Porque sois justo, defendei-me e libertai-me! Escutai a minha voz, vinde salvar-me!\nSede uma rocha protetora para mim, um abrigo bem seguro que me salve! Porque sois a minha força e meu amparo, o meu refúgio, proteção e segurança! Libertai-me, ó meu Deus, das mãos do ímpio.\nPorque sois, ó Senhor Deus, minha esperança, em vós confio desde a minha juventude! Sois meu apoio desde antes que eu nascesse, desde o seio maternal, o meu amparo.\nMinha boca anunciará todos os dias vossa justiça e vossas graças incontáveis. Vós me ensinastes desde a minha juventude, e até hoje canto as vossas maravilhas.",
+      "textoLatim": "",
+      "video": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "1Pd 1, 8-12",
+      "titulo": "Leitura da Primeira Carta de São Pedro",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Pedro\n\nCaríssimos, 8sem ter visto o Senhor, vós o amais. Sem o ver ainda, nele acreditais. Isso será para vós fonte de alegria indizível e gloriosa, 9pois obtereis aquilo em que acreditais: a vossa salvação.\n\n10Esta salvação tem sido objeto das investigações e meditações dos profetas. Eles profetizaram a respeito da graça que vos estava destinada.\n\n11Procuraram saber a que época e a que circunstâncias se referia o Espírito de Cristo, que estava neles, ao anunciar com antecedência os sofrimentos de Cristo e a glória consequente. 12Foi-lhes revelado que, não para si mesmos, mas para vós, estavam ministrando estas coisas, que agora são anunciadas a vós por aqueles que vos pregam o evangelho em virtude do Espírito Santo, enviado do céu; revelações essas, que até os anjos desejam contemplar!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 1, 7; Lc 1, 17",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "João veio dar testemunho da Luz; a fim de preparar um povo bem disposto, para a vinda do Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 1, 5-17",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\n5Nos dias de Herodes, rei da Judeia, vivia um sacerdote chamado Zacarias, do grupo de Abia. Sua esposa era descendente de Aarão e chamava-se Isabel. 6Ambos eram justos diante de Deus e obedeciam fielmente a todos os mandamentos e ordens do Senhor. 7Não tinham filhos, porque Isabel era estéril, e os dois já eram de idade avançada.\n\n8Em certa ocasião, Zacarias estava exercendo as funções sacerdotais no Templo, pois era a vez do seu grupo. 9Conforme o costume dos sacerdotes, ele foi sorteado para entrar no Santuário, e fazer a oferta do incenso. 10Toda a assembleia do povo estava do lado de fora rezando, enquanto o incenso estava sendo oferecido. 11Então apareceu-lhe o anjo do Senhor, de pé, à direita do altar do incenso. 12Ao vê-lo, Zacarias ficou perturbado e o temor apoderou-se dele.\n\n13Mas o anjo disse: “Não tenhas medo, Zacarias, porque Deus ouviu tua súplica. Tua esposa, Isabel, vai ter um filho, e tu lhe darás o nome de João. 14Tu ficarás alegre e feliz, e muita gente se alegrará com o nascimento do menino, 15porque ele vai ser grande diante do Senhor. Não beberá vinho nem bebida fermentada e, desde o ventre materno, ficará repleto do Espírito Santo. 16Ele reconduzirá muitos do povo de Israel ao Senhor seu Deus.\n\n17E há de caminhar à frente deles, com o espírito e o poder de Elias, a fim de converter os corações dos pais aos filhos, e os rebeldes à sabedoria dos justos, preparando para o Senhor um povo bem disposto”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-23"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-06-23",
+      "slot": "dia",
+      "descricao": "Missa da Vigília da Natividade de São João Batista: o PT apresentou, na página de 2025-06-23, apenas as leituras (1ª leitura/salmo/2ª leitura/aclamação/evangelho) como opção \"Ou:\", sem antífonas, coleta, oferendas e depois-da-comunhão próprios. Registradas só as leituras; antífonas/orações da Vigília a completar."
+    }
+  ]
+}

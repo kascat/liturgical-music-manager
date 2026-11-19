@@ -1,0 +1,137 @@
+{
+  "slug": "tc-s27-sab",
+  "nome": "Sábado da 27ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Jl 4, 12-21",
+      "titulo": "Leitura da Profecia de Joel",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Joel\n\nAssim fala o Senhor: 12“Levantem-se e ponham-se em marcha os povos rumo ao Vale de Josafá; ali me sentarei como juiz para julgar todas as nações em redor. 13Tomai a foice, pois a colheita está madura; vinde calcar, que o lagar está cheio: as tinas transbordam, porque grande é a sua malícia. 14Povos e mais povos no Vale da Decisão: o dia do Senhor está próximo no Vale da Decisão.\n\n15Escureceram o sol e a lua e as estrelas perderam o brilho. 16Desde Sião rugirá o Senhor, fará ouvir sua voz desde Jerusalém; tremerão céus e terra, mas o Senhor será refúgio para o seu povo, será a fortaleza dos filhos de Israel. 17Sabereis, então, que eu sou o Senhor, vosso Deus, que habito em Sião, meu santo monte; Jerusalém será lugar sagrado, por onde não mais passarão estranhos.\n\n18Acontecerá naquele dia que os montes farão correr vinho, e as colinas manarão leite; aos regatos de Judá não há de faltar água, e da casa do Senhor brotará uma fonte, que irá alimentar a torrente de Setim.19O Egito será devastado, e a Idumeia, devastada e deserta, por causa de suas atrocidades contra os filhos de Judá, derramando sangue inocente em suas terras.\n\n20Judá será habitada para sempre, e Jerusalém, por todos os séculos. 21Vingarei meu sangue, não o deixarei sem castigo”. O Senhor está habitando em Sião.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-11"
+      ],
+      "observacao": "Ferial I. Variante II pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 96(97), 1-2. 5-6. 11-12 (R. 12a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Ó justos, alegrai-vos no Senhor!",
+      "texto": "Deus é Rei! Exulte a terra de alegria, e as ilhas numerosas rejubilem! Treva e nuvem o rodeiam no seu trono, que se apoia na justiça e no direito.\nAs montanhas se derretem como cera ante a face do Senhor de toda a terra; e assim proclama o céu sua justiça, todos os povos podem ver a sua glória.\nUma luz já se levanta para os justos, e a alegria, para os retos corações. Homens justos, alegrai-vos no Senhor, celebrai e bendizei seu santo nome!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/-xHLMzbPM9s?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-11"
+      ],
+      "observacao": "Ferial I. Variante II pendente."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 11, 28",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Feliz quem ouve e observa a palavra de Deus!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-11"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 11, 27-28",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 27enquanto Jesus falava, uma mulher levantou a voz no meio da multidão e lhe disse: “Feliz o ventre que te trouxe e os seios que te amamentaram”. 28Jesus respondeu: “Muito mais felizes são aqueles que ouvem a palavra de Deus e a põem em prática”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-11"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Lc 11, 27",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Feliz o ventre da Virgem Maria que trouxe o Filho do Pai eterno.",
+      "textoLatim": "Beáta víscera Maríae Vírginis, quae portavérunt aetérni Patris Fílium. (Lc. 11, 27; ℣. Ps. 44, 2ab. 11. 12. 13. 14. 15. 16)",
+      "melodia": "https://gradualromano.com.br/a/27o-domingo-do-tempo-comum-comunhao-sabbato-custom-2",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-11"
+      ],
+      "observacao": "Gradual próprio da féria (sábado), distinto da antífona da comunhão do domingo."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Gl 3, 22-29",
+      "titulo": "Leitura da Carta de São Paulo aos Gálatas",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Gálatas\n\nIrmãos, 22a Escritura pôs todos e tudo sob o jugo do pecado, a fim de que, pela fé em Jesus Cristo, se cumprisse a promessa em favor dos que creem. 23Antes que se inaugurasse o regime da fé, nós éramos guardados, como prisioneiros, sob o jugo da Lei. Éramos guardados para o regime da fé, que estava para ser revelado. 24Assim, a Lei foi como um pedagogo que nos conduziu até Cristo, para que fôssemos justificados pela fé. 25Mas, uma vez inaugurado o regime da fé, já não estamos na dependência desse pedagogo. 26Com efeito, vós todos sois filhos de Deus pela fé em Jesus Cristo. 27Vós todos que fostes batizados em Cristo vos revestistes de Cristo. 28O que vale não é mais ser judeu nem grego, nem escravo nem livre, nem homem nem mulher, pois todos vós sois um só, em Jesus Cristo. 29Sendo de Cristo, sois então descendência de Abraão, herdeiros segundo a promessa.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-10-08"
+      ],
+      "observacao": "Ferial II (ano par). O PT em 2024 (12/10, Nossa Senhora Aparecida) traz a solenidade; leitura ferial recuperada da ocorrência de 2022 (08/10)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 104",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor se lembra sempre da Aliança!",
+      "texto": "Cantai, entoai salmos para ele, publicai todas as suas maravilhas! Gloriai-vos em seu nome que é santo, exulte o coração que busca a Deus!\nProcurai o Senhor Deus e seu poder, buscai constantemente a sua face! Lembrai as maravilhas que ele fez, seus prodígios e as palavras de seus lábios!\nDescendentes de Abraão, seu servidor, e filhos de Jacó, seu escolhido, ele mesmo, o Senhor, é nosso Deus, vigoram suas leis em toda a terra.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/zCnCr-jtbsA?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-10-08"
+      ],
+      "observacao": "Ferial II (ano par). O PT (formato antigo) traz apenas “Sl 104” como referência."
+    }
+  ],
+  "divergencias": []
+}

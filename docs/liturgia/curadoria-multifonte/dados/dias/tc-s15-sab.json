@@ -1,0 +1,126 @@
+{
+  "slug": "tc-s15-sab",
+  "nome": "Sábado da 15ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Mq 2, 1-5",
+      "titulo": "Leitura da Profecia de Miquéias",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Miquéias\n\n1Ai dos que tramam a iniquidade e se ocupam de maldades ainda em seus leitos! Ao amanhecer do dia, executam tudo o que está em poder de suas mãos. 2Cobiçam campos, e tomam-nos com violência, cobiçam casas, e roubam-nas. Oprimem o dono e sua casa, o proprietário e seus bens. 3Isto diz o Senhor: “Eis que tenciono enviar sobre esta geração perversa uma desgraça de onde não livrareis vossos pescoços; não podereis andar de cabeça erguida, porque serão tempos desastrosos.\n\n4Naquele dia, sereis assunto de uma alegoria, de uma canção triste que diz: ʽFomos inteiramente devastados; a parte de meu povo que passou a outro por ninguém lhe será restituída; os nossos campos são repartidos entre infiéis’. 5Por isso, não terás na assembleia do Senhor quem meça com cordel as porções consignadas por sorte”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-18"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Ex 12, 37-42",
+      "titulo": "Leitura do Livro do Êxodo",
+      "refrao": "",
+      "texto": "Leitura do Livro do Êxodo\n\nNaqueles dias, 37os filhos de Israel partiram de Ramsés para Sucot. Eram cerca de seiscentos mil homens a pé, sem contar as crianças. 38Além disso, uma multidão numerosa subiu com eles, assim como rebanhos consideráveis de ovelhas e bois.\n\n39Com a massa trazida do Egito fizeram pães ázimos, já que a massa não pudera fermentar, pois foram expulsos do Egito, e não tinham podido esperar, nem preparar provisões para si.\n\n40A permanência dos filhos de Israel no Egito foi de quatrocentos e trinta anos. 41No mesmo dia em que se concluíam os quatrocentos e trinta anos, todos os exércitos do Senhor saíram da terra do Egito. 42Aquela foi uma noite de vigília para o Senhor, quando os fez sair da terra do Egito: essa noite em honra do Senhor deve ser observada por todos os filhos de Israel em todas as suas gerações.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-19"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 9B(10), 1-2. 3-5. 7-8. 14 (R. 12b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor não se esquece do clamor dos aflitos.",
+      "texto": "Ó Senhor, por que ficais assim tão longe, e, no tempo da aflição, vos escondeis, enquanto o pecador se ensoberbece, o pobre sofre e cai no laço do malvado?\nO ímpio se gloria em seus excessos, blasfema o avarento e vos despreza; em seu orgulho ele diz: “Não há castigo! Deus não existe!” É isto mesmo que ele pensa.\nSó há maldade e violência em sua boca, em sua língua, só mentira e falsidade. Arma emboscadas nas saídas das aldeias, mata inocentes em lugares escondidos.\nVós, porém, vedes a dor e o sofrimento, vós olhais e tomais tudo em vossas mãos! A vós o pobre se abandona confiante, sois dos órfãos vigilante protetor.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/4ayY8PCqwbc?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-18"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 135(136), 1 e 23-24. 10-12. 13-15",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Eterna é a sua misericórdia.",
+      "texto": "Demos graças ao Senhor, porque ele é bom: porque eterno é seu amor! De nós, seu povo, humilhado, recordou-se: porque eterno é seu amor! De nossos inimigos libertou-nos: porque eterno é seu amor!\nEle feriu os primogênitos do Egito porque eterno é seu amor! E tirou do meio deles Israel: porque eterno é seu amor! Com mão forte e com braço estendido: porque eterno é seu amor!\nEle cortou o mar Vermelho em duas partes: porque eterno é o seu amor! Fez passar no meio dele Israel: porque eterno é o seu amor! E afogou o Faraó com suas tropas: porque eterno é seu amor!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/XZEBPiP8O-c?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-19"
+      ],
+      "observacao": "Ferial I. O PT não traz a referência do refrão (R.)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "2Cor 5, 19",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Em Cristo, Deus reconciliou consigo mesmo a humanidade; e a nós ele entregou esta reconciliação.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-18",
+        "2025-07-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 12, 14-21",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 14os fariseus saíram e fizeram um plano para matar Jesus. 15Ao saber disso, Jesus retirou-se dali. Grandes multidões o seguiram, e ele curou a todos. 16E ordenou-lhes que não dissessem quem ele era, 17para se cumprir o que foi dito pelo profeta Isaías:\n\n18“Eis o meu servo, que escolhi; o meu amado, no qual ponho a minha afeição; porei sobre ele o meu Espírito, e ele anunciará às nações o direito. 19Ele não discutirá, nem gritará, e ninguém ouvirá a sua voz nas praças. 20Não quebrará o caniço rachado, nem apagará o pavio que ainda fumega, até que faça triunfar o direito. 21Em seu nome as nações depositarão a sua esperança”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-18",
+        "2025-07-19"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-07-19",
+      "slot": "memoria",
+      "descricao": "Memória facultativa de Santa Maria no Sábado comemorada sem texto próprio no PT; conteúdo todo na féria."
+    }
+  ]
+}

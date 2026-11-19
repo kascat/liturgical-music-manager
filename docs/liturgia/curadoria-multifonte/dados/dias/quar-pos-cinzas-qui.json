@@ -1,0 +1,246 @@
+{
+  "slug": "quar-pos-cinzas-qui",
+  "nome": "Quinta-feira após as Cinzas",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 54, 17-20. 23",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Quando clamei pelo Senhor, ele escutou minha voz diante daqueles que me atacam. Confia ao Senhor os teus cuidados e ele mesmo te sustentará.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-06",
+        "2026-02-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 54, 17-20. 23; Cf. LH: Sl 54, 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Quando clamei pelo Senhor, ele escutou minha voz diante daqueles que me atacam. Confia ao Senhor os teus cuidados e ele mesmo te sustentará. Sl. Ó meu Deus, escutai minha prece, não fujais desta minha oração!",
+      "textoLatim": "Dum clamárem ad Dóminum, exaudívit vocem meam, ab his qui appropínquant mihi: et humiliávit eos, qui est ante saécula, et manet in aetérnum: iacta cogitátum tuum in Dómino, et ipse te enútriet. Ps. Exáudi Deus oratiónem meam, et ne despéxeris deprecatiónem meam: inténde mihi, et exáudi me. (Ps. 54, 17. 18. 19. 20. 23 et 2)",
+      "melodia": "https://gradualromano.com.br/a/15o-domingo-do-tempo-comum-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-06",
+        "2026-02-19"
+      ],
+      "observacao": "A fonte indica a melodia do 15º Domingo do Tempo Comum (reuso de melodia própria da Quaresma)."
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Nós vos pedimos, Senhor, inspirai as nossas ações e ajudai-nos a realizá-las, para que em vós comece e termine tudo aquilo que fizermos. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-06",
+        "2026-02-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Dt 30, 15-20",
+      "titulo": "Leitura do Livro do Deuteronômio",
+      "refrao": "",
+      "texto": "Leitura do Livro do Deuteronômio\n\nMoisés falou ao povo dizendo: 15“Vê que eu hoje te proponho a vida e a felicidade, a morte e a desgraça. 16Se obedeceres aos preceitos do Senhor teu Deus, que eu hoje te ordeno, amando ao Senhor teu Deus, seguindo seus caminhos e guardando seus mandamentos, suas leis e seus decretos, viverás e te multiplicarás, e o Senhor teu Deus te abençoará na terra em que vais entrar, para possuí-la. 17Se, porém, o teu coração se desviar e não quiseres escutar, e se, deixando-te levar pelo erro, adorares deuses estranhos e os servires, 18eu vos anuncio hoje que certamente perecereis. Não vivereis muito tempo na terra onde ides entrar, depois de atravessar o Jordão, para ocupá-la.\n\n19Tomo hoje o céu e a terra como testemunhas contra vós, de que vos propus a vida e a morte, a bênção e a maldição. Escolhe, pois, a vida, para que vivas, tu e teus descendentes, 20amando ao Senhor teu Deus, obedecendo à sua voz e apegando-te a ele — pois ele é a tua vida e prolonga os teus dias —, a fim de que habites na terra que o Senhor jurou dar a teus pais, Abraão, Isaac e Jacó”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-06",
+        "2026-02-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 1, 1-2. 3. 4 e 6 (R. Sl 39, 5a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "É feliz quem a Deus se confia!",
+      "texto": "Feliz é todo aquele que não anda conforme os conselhos dos perversos; que não entra no caminho dos malvados, nem junto aos zombadores vai sentar-se; mas encontra seu prazer na lei de Deus e a medita, dia e noite, sem cessar.\nEis que ele é semelhante a uma árvore, que à beira da torrente está plantada; ela sempre dá seus frutos a seu tempo, e jamais as suas folhas vão murchar. Eis que tudo o que ele faz vai prosperar.\nMas bem outra é a sorte dos perversos. Ao contrário, são iguais à palha seca espalhada e dispersada pelo vento. Pois Deus vigia o caminho dos eleitos, mas a estrada dos malvados leva à morte.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/7c0ekNDGCZ8?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-06",
+        "2026-02-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 4, 17",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Glória a vós, Senhor Jesus, primogênito dentre os mortos!",
+      "texto": "Convertei-vos, nos diz o Senhor, está próximo o Reino de Deus!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-06",
+        "2026-02-19"
+      ],
+      "observacao": "Sem Aleluia (Quaresma)."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 9, 22-25",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, disse Jesus aos seus discípulos: 22“O Filho do Homem deve sofrer muito, ser rejeitado pelos anciãos, pelos sumos sacerdotes e doutores da Lei, deve ser morto e ressuscitar no terceiro dia”.\n\n23Depois Jesus disse a todos: “Se alguém me quer seguir, renuncie a si mesmo, tome sua cruz cada dia e siga-me. 24Pois quem quiser salvar a sua vida, vai perdê-la; e quem perder a sua vida por causa de mim, esse a salvará. 25Com efeito, de que adianta a um homem ganhar o mundo inteiro, se se perde e se destrói a si mesmo?”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-06",
+        "2026-02-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 24, 1-3",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "A vós, meu Deus, elevo a minha alma, e confio em vós. Que eu não seja envergonhado, nem se riam de mim os meus inimigos! Pois não será desiludido quem em vós espera.",
+      "textoLatim": "Ad te Dómine levávi ánimam meam: Deus meus, in te confído, non erubéscam: neque irrídeant me inimíci mei: étenim univérsi qui te exspéctant, non confundéntur. (Ps. 24, 1-3)",
+      "melodia": "https://gradualromano.com.br/a/15o-domingo-do-tempo-comum-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-06",
+        "2026-02-19"
+      ],
+      "observacao": "A fonte indica a melodia do 15º Domingo do Tempo Comum (reuso de melodia própria da Quaresma)."
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, olhai com bondade as oferendas que colocamos neste altar, para que, alcançando-nos vossa misericórdia, glorifiquem o vosso nome. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-06",
+        "2026-02-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 50, 12",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Criai em mim um coração que seja puro, dai-me de novo um espírito decidido.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-06",
+        "2026-02-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 16, 24",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Se alguém quer me seguir, renuncie a si mesmo, tome a sua cruz e me siga, diz o Senhor.",
+      "textoLatim": "Qui vult veníre post me, ábneget semetípsum: et tollat crucem suam, et sequátur me. (Mt. 16, 24; ℣. Ps. 25, 1. 3. 4. 5. 6. 7. 8. 12)",
+      "melodia": "https://gradualromano.com.br/a/22o-domingo-do-tempo-comum-comunhao-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-06",
+        "2026-02-19"
+      ],
+      "observacao": "A fonte indica a melodia do 22º Domingo do Tempo Comum (mesmo texto da antifona da comunhão)."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Ó Deus todo-poderoso, tendo recebido a bênção do dom celestial, nós vos suplicamos que ele seja sempre para nós fonte de perdão e salvação. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-06",
+        "2026-02-19"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-03-06",
+      "slot": "",
+      "descricao": "Textos conferem com 2026-02-19 (diferenças menores de pontuação e quebra de parágrafos na 1ª leitura e no Evangelho)."
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "slug": "pas-s6-seg",
+  "nome": "Segunda-feira da 6ª Semana da Páscoa",
+  "atualizadoEm": "2026-10-09",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Rm 6, 9",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Cristo, ressuscitado dos mortos, não morre mais; a morte já não tem poder sobre ele, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-11"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Is 48, 20; Cf. LH: Sl 65, 1-2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Anunciai com gritos de alegria, proclamai até os confins da terra: O Senhor libertou o seu povo, aleluia! Sl. Aclamai o Senhor Deus, ó terra inteira, cantai salmos a seu nome glorioso, dai a Deus a mais sublime louvação!",
+      "textoLatim": "Vocem iucunditátis annuntiáte, et audiátur, allelúia: nuntiáte usque ad extrémum terrae: liberávit Dóminus pópulum suum, allelúia, allelúia. Ps. Iubiláte Deo omnis terra: psalmum dícite nómini eius, date glóriam laudi eius. (Cf. Is. 48, 20; Ps. 65)",
+      "melodia": "https://gradualromano.com.br/a/6o-domingo-da-pascoa-entrada-segunda-feira-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-11"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Concedei-nos, Deus de misericórdia, que possamos saborear em toda a nossa vida os frutos do mistério que celebramos na Páscoa. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-11"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "At 16, 11-15",
+      "titulo": "Leitura dos Atos dos Apóstolos",
+      "refrao": "",
+      "texto": "Leitura dos Atos dos Apóstolos\n\n11Embarcamos em Trôade e navegamos diretamente para a ilha de Samotrácia. No dia seguinte, ancoramos em Neápolis, 12de onde passamos para Filipos, que é uma das principais cidades da Macedônia, e que tem direitos de colônia romana. Passamos alguns dias nessa cidade.\n\n13No sábado, saímos além da porta da cidade para um lugar junto ao rio, onde nos parecia haver oração. Sentados, começamos a falar com as mulheres que estavam aí reunidas. 14Uma delas chamava-se Lídia; era comerciante de púrpura, da cidade de Tiatira. Lídia acreditava em Deus e escutava com atenção. O Senhor abriu o seu coração para que aceitasse as palavras de Paulo.\n\n15Após ter sido batizada, assim como toda a sua família, ela convidou-nos: “Se vós me considerais uma fiel do Senhor, permanecei em minha casa”. E forçou-nos a aceitar.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-05-26",
+        "2026-05-11"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 149, 1-2. 3-4. 5-6a e 9b (R. 4a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor ama seu povo de verdade.",
+      "texto": "Cantai ao Senhor Deus um canto novo, e o seu louvor na assembleia dos fiéis! Alegre-se Israel em quem o fez, e Sião se rejubile no seu Rei!\nCom danças glorifiquem o seu nome, toquem harpa e tambor em sua honra! Porque, de fato, o Senhor ama seu povo e coroa com vitória os seus humildes.\nExultem os fiéis por sua glória, e cantando se levantem de seus leitos, com louvores do Senhor em sua boca. Eis a glória para todos os seus santos.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/hpZ2XU26GWU?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-05-26",
+        "2026-05-11"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 15, 26b. 27a",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "O Espírito Santo, a verdade, dará testemunho de mim; depois, também vós, neste mundo, de mim ireis testemunhar.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-05-26",
+        "2026-05-11"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 15, 26-16, 4a",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\nNaquele tempo, disse Jesus aos seus discípulos: 26“Quando vier o Defensor que eu vos mandarei da parte do Pai, o Espírito da Verdade, que procede do Pai, ele dará testemunho de mim.\n\n27E vós também dareis testemunho, porque estais comigo desde o começo. 16, 1Eu vos disse estas coisas para que a vossa fé não seja abalada. 2Expulsar-vos-ão das sinagogas, e virá a hora em que aquele que vos matar julgará estar prestando culto a Deus. 3Agirão assim, porque não conheceram o Pai, nem a mim. 4aEu vos digo isto, para que vos lembreis de que eu o disse, quando chegar a hora”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-05-26",
+        "2026-05-11"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 65, 8. 9. 20",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Nações, glorificai ao nosso Deus, anunciai em alta voz o seu louvor! É ele quem dá vida à nossa vida, e não permite que vacilem nossos pés. Bendito seja o Senhor Deus que me escutou, não rejeitou minha oração e meu clamor, nem afastou longe de mim o seu amor!",
+      "textoLatim": "Benedícite gentes Dóminum Deum nostrum, et obaudíte vocem laudis eius: qui pósuit ánimam meam ad vitam, et non dedit commovéri pedes meos: benedíctus Dóminus, qui non amóvit deprecatiónem meam, et misericórdiam suam a me, allelúia. (Ps. 65, 8. 9. 20)",
+      "melodia": "https://gradualromano.com.br/a/6o-domingo-da-pascoa-ofertorio-segunda-feira-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-11"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Aceitai, Senhor, os dons da vossa Igreja em festa e concedei o fruto da eterna alegria a quem destes motivo de tão grande júbilo. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-11"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 20, 19",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Jesus entrou e pondo-se no meio deles disse: A paz esteja convosco, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-11"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Jo 15, 26",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "O Espírito que procede do Pai me glorificará, diz o Senhor.",
+      "textoLatim": "Spíritus qui a Patre procédit, allelúia: ille me clarificábit, allelúia, allelúia. (Io. 15, 26; 16, 14; 17, 1. 5; ℣. Ps. 77, 1. 2. 3-4a. 4bcd. 6b-7a. 7bc. 23. 24. 25. 29)",
+      "melodia": "https://gradualromano.com.br/a/6o-domingo-da-pascoa-comunhao-segunda-feira-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-11"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor, olhai com bondade o vosso povo e fazei chegar à incorruptível ressurreição da carne aqueles que renovastes pelos sacramentos da vida eterna. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-11"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-05-26",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Em 2025-05-26 a memória de São Filipe Néri caiu na 2ª feira da 6ª Semana da Páscoa; as leituras ferais (At 16,11-15 / Sl 149 / Jo 15,26b.27a / Jo 15,26-16,4a) ficam na féria pas-s6-seg; antífonas/orações próprias no slug do santo."
+    }
+  ]
+}

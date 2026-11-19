@@ -1,0 +1,348 @@
+{
+  "slug": "pascoa",
+  "nome": "Domingo de Páscoa da Ressurreição do Senhor",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 138, 18. 5-6",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Ressuscitei, e sempre estou contigo, aleluia; pousaste tua mão sobre mim, aleluia; admirável é tua sabedoria, aleluia, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-20",
+        "2026-04-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 24, 34; cf. Ap 1, 6",
+      "titulo": "Antífona de entrada (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Realmente, o Senhor ressuscitou, aleluia. A ele a glória e o poder, pelos séculos dos séculos, aleluia, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-20",
+        "2026-04-05"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 138, 18. 5-6; Cf. LH: Sl 138, 1-2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Ressuscitei, e sempre estou contigo, aleluia; pousaste tua mão sobre mim, aleluia; admirável é tua sabedoria, aleluia, aleluia. Sl. Senhor, vós me sondais e conheceis, sabeis quando me sento ou me levanto; de longe penetrais meus pensamentos.",
+      "textoLatim": "Resurrexi, et adhuc tecum sum, allelúia: posuísti super me manum tuam, allelúia: mirábilis facta est sciéntia tua, allelúia, allelúia. Ps. Dómine probásti me, et cognovísti me: tu cognovísti sessiónem meam, et resurrectiónem meam. (Ps. 138, 18. 5. 6 et 1-2)",
+      "melodia": "https://gradualromano.com.br/a/domingo-da-pascoa-na-ressurreicao-do-senhor-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-20",
+        "2026-04-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, no dia de hoje, por vosso Filho, vencedor da morte, nos abristes as portas da vida eterna. Concedei que, celebrando a solenidade da sua ressurreição, renovados pelo vosso Espírito, ressuscitemos para a luz da vida. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-20",
+        "2026-04-05"
+      ],
+      "observacao": "O PT de 2026 trazia “Concede” (provável typo); 2025 e o Missal trazem “Concedei”."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "At 10, 34a. 37-43",
+      "titulo": "Leitura dos Atos dos Apóstolos",
+      "refrao": "",
+      "texto": "Leitura dos Atos dos Apóstolos\n\nNaqueles dias, 34aPedro tomou a palavra e disse: 37“Vós sabeis o que aconteceu em toda a Judeia, a começar pela Galileia, depois do batismo pregado por João: 38como Jesus de Nazaré foi ungido por Deus com o Espírito Santo e com poder. Ele andou por toda a parte, fazendo o bem e curando a todos os que estavam dominados pelo demônio; porque Deus estava com ele.\n\n39E nós somos testemunhas de tudo o que Jesus fez na terra dos judeus e em Jerusalém. Eles o mataram, pregando-o numa cruz.\n\n40Mas Deus o ressuscitou no terceiro dia, concedendo-lhe manifestar-se 41não a todo o povo, mas às testemunhas que Deus havia escolhido: a nós, que comemos e bebemos com Jesus, depois que ressuscitou dos mortos.\n\n42E Jesus nos mandou pregar ao povo e testemunhar que Deus o constituiu Juiz dos vivos e dos mortos. 43Todos os profetas dão testemunho dele: ‘Todo aquele que crê em Jesus recebe, em seu nome, o perdão dos pecados’”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-20",
+        "2026-04-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 117(118), 1-2. 16ab-17. 22-23 (R. 24)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Este é o dia que o Senhor fez para nós: alegremo-nos e nele exultemos!",
+      "texto": "Dai graças ao Senhor, porque ele é bom! “Eterna é a sua misericórdia!” A casa de Israel agora o diga: “Eterna é a sua misericórdia!”\nA mão direita do Senhor fez maravilhas, a mão direita do Senhor me levantou. Não morrerei, mas ao contrário, viverei para cantar as grandes obras do Senhor!\nA pedra que os pedreiros rejeitaram, tornou-se agora a pedra angular. Pelo Senhor é que foi feito tudo isso: Que maravilhas ele fez a nossos olhos!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/_z64zAic0HY?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-20",
+        "2026-04-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cl 3, 1-4",
+      "titulo": "Leitura da Carta de São Paulo aos Colossenses",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Colossenses\n\nIrmãos: 1Se ressuscitastes com Cristo, esforçai-vos por alcançar as coisas do alto, 2onde está Cristo, sentado à direita de Deus; aspirai às coisas celestes e não às coisas terrestres. 3Pois vós morrestes, e a vossa vida está escondida, com Cristo, em Deus. 4Quando Cristo, vossa vida, aparecer em seu triunfo, então vós aparecereis também com ele, revestidos de glória.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-20",
+        "2026-04-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "1Cor 5, 6b-8",
+      "titulo": "Segunda Leitura (opção 2)",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\nIrmãos: 6bAcaso ignorais que um pouco de fermento leveda a massa toda? 7Lançai fora o fermento velho, para que sejais uma massa nova, já que deveis ser sem fermento. Pois o nosso cordeiro pascal, Cristo, já está imolado. 8Assim, celebremos a festa, não com velho fermento, nem com fermento de maldade ou de perversidade, mas com os pães ázimos de pureza e de verdade.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-20",
+        "2026-04-05"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "sequencia",
+      "tipo": "sequencia",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sequência de Páscoa",
+      "refrao": "",
+      "texto": "1. Cantai, cristãos, afinal: / “Salve, ó vítima pascal!”\n\nCordeiro inocente, o Cristo / abriu-nos do Pai o aprisco.\n\n2. Por toda ovelha imolado, / do mundo lava o pecado.\n\nDuelam forte e mais forte: / é a vida que enfrenta a morte.\n\n3. O rei da vida, cativo, / é morto, mas reina vivo!\n\nResponde, pois, ó Maria: / no teu caminho o que havia?\n\n4. ”Vi Cristo ressuscitado, / o túmulo abandonado.\n\nOs anjos da cor do sol, / dobrado ao chão o lençol...\n\n5. O Cristo, que leva aos céus, / caminha à frente dos seus!”\n\nRessuscitou de verdade. / Ó Rei, ó Cristo, piedade!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-20",
+        "2026-04-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "1Cor 5, 7b-8a",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "O nosso cordeiro pascal, Jesus Cristo, já foi imolado. Celebremos, assim, esta festa, na sinceridade e verdade.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-20",
+        "2026-04-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 20, 1-9",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\nNo primeiro dia da semana, Maria Madalena foi ao túmulo de Jesus, bem de madrugada, quando ainda estava escuro, e viu que a pedra tinha sido retirada do túmulo. 2Então ela saiu correndo e foi encontrar Simão Pedro e o outro discípulo, aquele que Jesus amava, e lhes disse: “Tiraram o Senhor do túmulo, e não sabemos onde o colocaram”.\n\n3Saíram, então, Pedro e o outro discípulo e foram ao túmulo. 4Os dois corriam juntos, mas o outro discípulo correu mais depressa que Pedro e chegou primeiro ao túmulo. 5Olhando para dentro, viu as faixas de linho no chão, mas não entrou. 6Chegou também Simão Pedro, que vinha correndo atrás, e entrou no túmulo. Viu as faixas de linho deitadas no chão 7e o pano que tinha estado sobre a cabeça de Jesus, não posto com as faixas, mas enrolado num lugar à parte.\n\n8Então entrou também o outro discípulo, que tinha chegado primeiro ao túmulo. Ele viu, e acreditou. 9De fato, eles ainda não tinham compreendido a Escritura, segundo a qual ele devia ressuscitar dos mortos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-20",
+        "2026-04-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 24, 13-35",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas (opção 2)",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele mesmo dia, o primeiro da semana, dois dos discípulos de Jesus iam para um povoado, chamado Emaús, distante onze quilômetros de Jerusalém. 14Conversavam sobre todas as coisas que tinham acontecido.\n\n15Enquanto conversavam e discutiam, o próprio Jesus se aproximou e começou a caminhar com eles. 16Os discípulos, porém, estavam como que cegos, e não o reconheceram. 17Então Jesus perguntou: “O que ides conversando pelo caminho?” Eles pararam, com o rosto triste, 18e um deles, chamado Cléofas, lhe disse: “Tu és o único peregrino em Jerusalém que não sabe o que lá aconteceu nestes últimos dias?\n\n19Ele perguntou: “O que foi?” Os discípulos responderam: “O que aconteceu com Jesus, o Nazareno, que foi um profeta poderoso em obras e palavras, diante de Deus e diante de todo o povo. 20Nossos sumos sacerdotes e nossos chefes o entregaram para ser condenado à morte e o crucificaram. 21Nós esperávamos que ele fosse libertar Israel, mas, apesar de tudo isso, já faz três dias que todas essas coisas aconteceram! 22É verdade que algumas mulheres do nosso grupo nos deram um susto. Elas foram de madrugada ao túmulo 23e não encontraram o corpo dele. Então voltaram, dizendo que tinham visto anjos e que estes afirmaram que Jesus está vivo. 24Alguns dos nossos foram ao túmulo e encontraram as coisas como as mulheres tinham dito. A ele, porém, ninguém o viu”.\n\n25Então Jesus lhes disse: “Como sois sem inteligência e lentos para crer em tudo o que os profetas falaram! 26Será que o Cristo não devia sofrer tudo isso para entrar na sua glória?” 27E, começando por Moisés e passando pelos Profetas, explicava aos discípulos todas as passagens da Escritura que falavam a respeito dele.\n\n28Quando chegaram perto do povoado para onde iam, Jesus fez de conta que ia mais adiante. 29Eles, porém, insistiram com Jesus, dizendo: “Fica conosco, pois já é tarde e a noite vem chegando!” Jesus entrou para ficar com eles. 30Quando se sentou à mesa com eles, tomou o pão, abençoou-o, partiu-o e lhes distribuía.\n\n31Nisso os olhos dos discípulos se abriram e eles reconheceram Jesus. Jesus, porém, desapareceu da frente deles. 32Então um disse ao outro: “Não estava ardendo o nosso coração quando ele nos falava pelo caminho, e nos explicava as Escrituras?” 33Naquela mesma hora, eles se levantaram e voltaram para Jerusalém onde encontraram os Onze reunidos com os outros. 34E estes confirmaram: “Realmente, o Senhor ressuscitou e apareceu a Simão!” 35Então os dois contaram o que tinha acontecido no caminho, e como tinham reconhecido Jesus ao partir o pão.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-04-05"
+      ],
+      "observacao": "Evangelho alternativo (mesma opção oferecida nos demais anos analisados); a Missa da Páscoa usa Jo 20, 1-9.",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 75, 9b. 10a",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "A terra apavorou-se e emudeceu, quando Deus se levantou para julgar.",
+      "textoLatim": "Terra trémuit, et quiévit, dum resúrgeret in iudício Deus, allelúia. (Ps. 75, 9. 10)",
+      "melodia": "https://gradualromano.com.br/a/domingo-da-pascoa-na-ressurreicao-do-senhor-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-20",
+        "2026-04-05"
+      ],
+      "observacao": "A fonte também traz uma “Sugestão de melodia [LINK: https://datacifra.com/EIeOEk8r4Z]”."
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Exultando de alegria pascal, nós vos oferecemos, Senhor, o sacrifício pelo qual a vossa Igreja de modo maravilhoso renasce e se alimenta. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-20",
+        "2026-04-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "1Cor 5, 7-8",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Nosso cordeiro pascal, Cristo, já está imolado. Celebremos a festa, não com velho fermento, mas com pães ázimos de pureza e de verdade, aleluia!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-20",
+        "2026-04-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: 1Cor 5, 7-8",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Nosso cordeiro pascal, Cristo, já está imolado. Celebremos a festa, não com velho fermento, mas com pães ázimos de pureza e de verdade, aleluia!",
+      "textoLatim": "Pascha nostrum immolátus est Christus, allelúia: ítaque epulémur in ázymis sinceritátis et veritátis, allelúia, allelúia, allelúia. (1Cor. 5, 7. 8)",
+      "melodia": "https://gradualromano.com.br/a/domingo-da-pascoa-na-ressurreicao-do-senhor-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-20",
+        "2026-04-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Deus de bondade, que renovastes vossa Igreja pelos mistérios pascais, concedei-nos vossa constante proteção e conduzi-nos à glória da ressurreição. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-20",
+        "2026-04-05"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-04-05",
+      "slot": "segunda_leitura",
+      "descricao": "A fonte oferece duas segundas leituras (Cl 3, 1-4 e 1Cor 5, 6b-8) como opções, e dois evangelhos (Jo 20, 1-9 e Lc 24, 13-35); não são variações de ciclo (confirmado em 2023–2026), por isso armazenados como variantes."
+    },
+    {
+      "data": "2026-04-05",
+      "slot": "coleta",
+      "descricao": "PT 2026 com “Concede”; PT 2025 e Missal com “Concedei”. Corrigido para “Concedei”."
+    }
+  ]
+}

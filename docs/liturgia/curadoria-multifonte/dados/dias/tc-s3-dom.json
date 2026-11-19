@@ -1,0 +1,458 @@
+{
+  "slug": "tc-s3-dom",
+  "nome": "Domingo da 3ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 95, 1. 6",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Cantai ao Senhor um cântico novo, cantai ao Senhor, terra inteira. Glória e esplendor, em sua presença, santidade e beleza no seu santuário.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-25"
+      ],
+      "observacao": "Base da extensão das férias da 3ª semana."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 4, 18-19",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Às margens do mar da Galileia, o Senhor viu dois irmãos: Pedro e André, e os chamou, dizendo: Vinde e segui-me, farei de vós pescadores de homens.",
+      "textoLatim": "Dominus secus mare Galilaéae vidit duos fratres, Petrum et Andréam, et vocávit eos: veníte post me: fáciam vos fíeri piscatóres hóminum. Ps. Caeli enárrant glóriam Dei: et ópera mánuum eius annúntiat firmaméntum. (Mt. 4, 18. 19; Ps. 18)",
+      "melodia": "https://gradualromano.com.br/a/3o-domingo-do-tempo-comum-entrada-ab",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-25"
+      ],
+      "observacao": "Formulário do ciclo A/B; no ciclo C o gradual da entrada é outro (cf. 2025-01-29)."
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Deus eterno e todo-poderoso, dirigi nossas ações segundo a vossa vontade, para que, em nome do vosso dileto Filho, mereçamos frutificar em boas obras. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Is 8, 23b-9, 3",
+      "titulo": "Leitura do Livro do Profeta Isaías",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Isaías\n\nNo tempo passado o Senhor humilhou a terra de Zabulon e a terra de Neftali; mas recentemente cobriu de glória o caminho do mar, do além-Jordão e a Galileia das nações.\n\n9, 1O povo que andava na escuridão viu uma grande luz; para os que habitavam nas sombras da morte, uma luz resplandeceu.\n\n2Fizeste crescer a alegria, e aumentaste a felicidade; todos se regozijam em tua presença como alegres ceifeiros na colheita, ou como exaltados guerreiros ao dividirem os despojos. 3Pois o jugo que oprimia o povo, — a carga sobre os ombros, o orgulho dos fiscais — tu os abateste como na jornada de Madiã.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Sl 26(27), 1. 4. 13-14 (R. 1a. 1c)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor é minha luz e salvação. O Senhor é a proteção da minha vida.",
+      "texto": "O Senhor é minha luz e salvação; de quem eu terei medo? O Senhor é a proteção da minha vida; perante quem eu tremerei?\nAo Senhor eu peço apenas uma coisa, e é só isto que eu desejo: habitar no santuário do Senhor por toda a minha vida; saborear a suavidade do Senhor e contemplá-lo no seu templo.\nSei que a bondade do Senhor eu hei de ver na terra dos viventes. Espera no Senhor e tem coragem, espera no Senhor!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/AXGIf1Scctc?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "1Cor 1, 10-13. 17",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\nIrmãos, eu vos exorto, pelo nome do Senhor nosso, Jesus Cristo, a que sejais todos concordes uns com os outros e não admitais divisões entre vós. Pelo contrário, sede bem unidos e concordes no pensar e no falar. 11Com efeito, pessoas da família de Cloé informaram-me a vosso respeito, meus irmãos, que está havendo contendas entre vós.\n\n12Digo isso, porque cada um de vós afirma: “Eu sou de Paulo”; ou: “Eu sou de Apolo”; ou: “Eu sou de Cefas”; ou: “Eu sou de Cristo!”\n\n13Será que Cristo está dividido? Acaso Paulo é que foi crucificado por amor de vós? Ou é no nome de Paulo que fostes batizados?\n\n17De fato, Cristo não me enviou para batizar, mas para pregar a boa nova da salvação, sem me valer dos recursos da oratória, para não privar a cruz de Cristo da sua força própria.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "cf. Mt 4, 23",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Pois do Reino a Boa Nova Jesus Cristo anunciava, e as dores do seu povo, com poder, Jesus curava.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Mt 4, 12-23",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nAo saber que João tinha sido preso, Jesus voltou para a Galileia.13Deixou Nazaré e foi morar em Cafarnaum, que fica às margens do mar da Galileia,14no território de Zabulon e Neftali, para se cumprir o que foi dito pelo profeta Isaías: 15“Terra de Zabulon, terra de Neftali, caminho do mar, região do outro lado do rio Jordão, Galileia dos pagãos!16O povo que vivia nas trevas viu uma grande luz, e para os que viviam na região escura da morte brilhou uma luz”. 17Daí em diante Jesus começou a pregar dizendo: “Convertei-vos, porque o Reino dos Céus está próximo”.\n\n18Quando Jesus andava à beira do mar da Galileia, viu dois irmãos: Simão, chamado Pedro, e seu irmão André. Estavam lançando a rede ao mar, pois eram pescadores.19Jesus disse a eles: “Segui-me, e eu farei de vós pescadores de homens”. 20Eles imediatamente deixaram as redes e o seguiram. 21Caminhando um pouco mais, Jesus viu outros dois irmãos: Tiago, filho de Zebedeu, e seu irmão João. Estavam na barca com seu pai Zebedeu consertando as redes. Jesus os chamou.22Eles imediatamente deixaram a barca e o pai, e o seguiram. 23Jesus andava por toda a Galileia, ensinando em suas sinagogas, pregando o Evangelho do Reino e curando todo tipo de doença e enfermidade do povo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 117, 16bc. 17",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "A mão direita do Senhor me levantou, a mão direita do Senhor fez maravilhas! Não morrerei, mas, ao contrário, viverei para cantar as grandes obras do Senhor!",
+      "textoLatim": "Dextera Dómini fecit virtútem, déxtera Dómini exaltávit me: non móriar, sed vivam, et narrábo ópera Dómini. (Ps. 117, 16. 17)",
+      "melodia": "https://gradualromano.com.br/a/3o-domingo-do-tempo-comum-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Acolhei com bondade, Senhor, as nossas oferendas para que sejam santificadas e nos tragam a salvação. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 33, 6",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Aproximai-vos do Senhor e sereis iluminados e vosso rosto não se cubra de vergonha.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 8, 12",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Eu sou a luz do mundo, diz o Senhor. Quem me segue, não andará nas trevas, mas terá a luz da vida.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-25"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 4, 19; Cf. Bíblia CNBB: Mt 4, 20",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Vinde e segui-me, farei de vós pescadores de homens. Então, imediatamente, eles deixaram as redes e o seguiram.",
+      "textoLatim": "Veníte post me: fáciam vos piscatóres hóminum: at illi, relíctis rétibus et navi, secúti sunt Dóminum. (Mt. 4, 19. 20; ℣. Sl 118, 1. 20. 40. 48. 65. 103. 167. 174)",
+      "melodia": "https://gradualromano.com.br/a/3o-domingo-do-tempo-comum-comunhao-ab",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-25"
+      ],
+      "observacao": "Formulário do ciclo A/B; no ciclo C o gradual da comunhão é outro (cf. 2025-01-29)."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Concedei-nos, Deus todo-poderoso, que, tendo recebido a graça de participar da vossa vida, nos gloriemos sempre dos vossos dons. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Jn 3, 1-5. 10",
+      "titulo": "Leitura da Profecia de Jonas",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Jonas\n\nA palavra do Senhor foi dirigida a Jonas, pela segunda vez: 2“Levanta-te e põe-te a caminho da grande cidade de Nínive e anuncia-lhe a mensagem que eu te vou confiar”.\n\n3Jonas pôs-se a caminho de Nínive, conforme a ordem do Senhor. Ora, Nínive era uma cidade muito grande; eram necessários três dias para ser atravessada.\n\n4Jonas entrou na cidade, percorrendo o caminho de um dia; pregava ao povo, dizendo: “Ainda quarenta dias, e Nínive será destruída”.\n\n5Os ninivitas acreditaram em Deus; aceitaram fazer jejum, e vestiram sacos, desde o superior ao inferior.\n\n10Vendo Deus as suas obras de conversão e que os ninivitas se afastavam do mau caminho, compadeceu-se e suspendeu o mal que tinha ameaçado fazer-lhes, e não o fez.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-01-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Sl 24(25)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Mostrai-me, ó Senhor, vossos caminhos, vossa verdade me oriente e me conduza!",
+      "texto": "Mostrai-me, ó Senhor, vossos caminhos, e fazei-me conhecer a vossa estrada! Vossa verdade me oriente e me conduza, porque sois o Deus da minha salvação.\n\nRecordai, Senhor meu Deus, vossa ternura e a vossa compaixão que são eternas! De mim lembrai-vos, porque sois misericórdia e sois bondade sem limites, ó Senhor!\n\nO Senhor é piedade e retidão, e reconduz ao bom caminho os pecadores. Ele dirige os humildes na justiça, e aos pobres ele ensina o seu caminho.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/Kbllnq4WTXY?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-01-21"
+      ],
+      "observacao": "PT (HTML antigo) traz a referência abreviada 'Sl 24' (Vg = Sl 24(25))."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "1Cor 7, 29-31",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\nEu digo, irmãos: o tempo está abreviado. Então que, doravante, os que têm mulher vivam como se não tivessem mulher; 30e os que choram, como se não chorassem, e os que estão alegres, como se não estivessem alegres; e os que fazem compras, como se não possuíssem coisa alguma; 31e os que usam do mundo, como se dele não estivessem gozando. Pois a figura deste mundo passa.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-01-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Mc 1, 15",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "O Reino do Céu está perto! Convertei-vos, irmãos, é preciso! Crede todos no Evangelho!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-01-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Mc 1, 14-20",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nDepois que João Batista foi preso, Jesus foi para a Galileia, pregando o Evangelho de Deus e dizendo: 15“O tempo já se completou e o Reino de Deus está próximo. Convertei-vos e crede no Evangelho!”\n\n16E, passando à beira do mar da Galileia, Jesus viu Simão e André, seu irmão, que lançavam a rede ao mar, pois eram pescadores.\n\n17Jesus lhes disse: “Segui-me e eu farei de vós pescadores de homens”.\n\n18E eles, deixando imediatamente as redes, seguiram a Jesus.\n\n19Caminhando mais um pouco, viu também Tiago e João, filhos de Zebedeu. Estavam na barca, consertando as redes; 20e logo os chamou. Eles deixaram seu pai Zebedeu na barca com os empregados, e partiram, seguindo Jesus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-01-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Ne 8, 2-4a. 5-6. 8-10",
+      "titulo": "Leitura do Livro de Neemias",
+      "refrao": "",
+      "texto": "Leitura do Livro de Neemias\n\nNaqueles dias, 2o sacerdote Esdras apresentou a Lei diante da assembleia de homens, de mulheres e de todos os que eram capazes de compreender. Era o primeiro dia do sétimo mês.\n\n3Assim, na praça que fica defronte da porta das Águas, Esdras fez a leitura do livro, desde o amanhecer até ao meio-dia, na presença dos homens, das mulheres e de todos os que eram capazes de compreender. E todo o povo escutava com atenção a leitura do livro da Lei.\n\n4aEsdras, o escriba, estava de pé sobre um estrado de madeira, erguido para esse fim.\n\n5Estando num lugar mais alto, ele abriu o livro à vista de todo o povo. E, quando o abriu, todo o povo ficou de pé. 6Esdras bendisse o Senhor, o grande Deus, e todo o povo respondeu, levantando as mãos: “Amém! Amém!”\n\nDepois inclinaram-se e prostraram-se diante do Senhor, com o rosto em terra. 8E leram clara e distintamente o livro da Lei de Deus e explicaram seu sentido, de maneira que se pudesse compreender a leitura.\n\n9O governador Neemias e Esdras, sacerdote e escriba, e os levitas que instruíam o povo, disseram a todos: “Este é um dia consagrado ao Senhor, vosso Deus! Não fiqueis tristes nem choreis”, pois todo o povo chorava ao ouvir as palavras da Lei.\n\n10E Neemias disse-lhes: “Ide para vossas casas e comei carnes gordas, tomai bebidas doces e reparti com aqueles que nada prepararam, pois este dia é santo para o nosso Senhor. Não fiqueis tristes, porque a alegria do Senhor será a vossa força”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Sl 18B(19), 8. 9. 10. 15 (R. Jo 6, 63c)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Vossas palavras, Senhor, são espírito e vida!",
+      "texto": "A lei do Senhor Deus é perfeita, conforto para a alma! O testemunho do Senhor é fiel, sabedoria dos humildes.\n\nOs preceitos do Senhor são precisos, alegria ao coração. O mandamento do Senhor é brilhante, para os olhos é uma luz.\n\nÉ puro o temor do Senhor, imutável para sempre. Os julgamentos do Senhor são corretos e justos igualmente.\n\nQue vos agrade o cantar dos meus lábios e a voz da minha alma; que ela chegue até vós, ó Senhor, meu Rochedo e Redentor!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/z8hoUmc0fv4?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "1Cor 12, 12-30",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\nIrmãos: 12Como o corpo é um, embora tenha muitos membros, e como todos os membros do corpo, embora sejam muitos, formam um só corpo, assim também acontece com Cristo.\n13De fato, todos nós, judeus ou gregos, escravos ou livres, fomos batizados num único Espírito, para formarmos um único corpo, e todos nós bebemos de um único Espírito.\n14Com efeito, o corpo não é feito de um membro apenas, mas de muitos membros.\n[15Se o pé disser: “Eu não sou mão, portanto não pertenço ao corpo”, nem por isso deixa de pertencer ao corpo.\n16E se o ouvido disser: “Eu não sou olho, portanto não pertenço ao corpo”, nem por isso deixa de pertencer ao corpo.\n17Se o corpo todo fosse olho, onde estaria o ouvido? Se o corpo todo fosse ouvido, onde estaria o olfato?\n18De fato, Deus dispôs os membros e cada um deles no corpo, como quis.\n19Se houvesse apenas um membro, onde estaria o corpo?\n20Há muitos membros, e, no entanto, um só corpo.\n21O olho não pode, pois, dizer à mão: “Não preciso de ti”. Nem a cabeça pode dizer aos pés: “Não preciso de vós”.\n22Antes pelo contrário, os membros do corpo que parecem ser mais fracos são muito mais necessários do que se pensa.\n23Também os membros que consideramos menos honrosos, a estes nós cercamos com mais honra, e os que temos por menos decentes, nós os tratamos com mais decência.\n24Os que nós consideramos decentes não precisam de cuidado especial. Mas Deus, quando formou o corpo, deu maior atenção e cuidado ao que nele é tido como menos honroso,\n25para que não haja divisão no corpo e, assim, os membros zelem igualmente uns pelos outros.\n26Se um membro sofre, todos os membros sofrem com ele; se é honrado, todos os membros se regozijam com ele.]\n27Vós, todos juntos, sois o corpo de Cristo e, individualmente, sois membros desse corpo.\n[28E, na Igreja, Deus colocou, em primeiro lugar, os apóstolos; em segundo lugar, os profetas; em terceiro lugar, os que têm o dom e a missão de ensinar; depois, outras pessoas com dons diversos, a saber: dom de milagres, dom de curas, dom para obras de misericórdia, dom de governo e direção, dom de línguas.\n29Acaso todos são apóstolos? Todos são profetas? Todos ensinam? Todos realizam milagres?\n30Todos têm o dom das curas? Todos falam em línguas? Todos as interpretam?]",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Lc 4, 18",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Foi o Senhor quem me mandou boas notícias anunciar; ao pobre, a quem está no cativeiro, libertação eu vou proclamar!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Lc 1, 1-4; 4, 14-21",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nMuitas pessoas já tentaram escrever a história dos acontecimentos que se realizaram entre nós, 2como nos foram transmitidos por aqueles que, desde o princípio, foram testemunhas oculares e ministros da palavra.\n\n3Assim sendo, após fazer um estudo cuidadoso de tudo o que aconteceu desde o princípio, também eu decidi escrever de modo ordenado para ti, excelentíssimo Teófilo. 4Deste modo, poderás verificar a solidez dos ensinamentos que recebeste.\n\nNaquele tempo, 4, 14Jesus voltou para a Galileia, com a força do Espírito, e sua fama espalhou-se por toda a redondeza.\n\n15Ele ensinava nas suas sinagogas e todos o elogiavam. 16E veio à cidade de Nazaré, onde se tinha criado. Conforme seu costume, entrou na sinagoga no sábado, e levantou-se para fazer a leitura.\n\n17Deram-lhe o livro do profeta Isaías. Abrindo o livro, Jesus achou a passagem em que está escrito: 18“O Espírito do Senhor está sobre mim, porque ele me consagrou com a unção para anunciar a Boa-nova aos pobres; enviou-me para proclamar a libertação aos cativos e aos cegos a recuperação da vista; para libertar os oprimidos 19e para proclamar um ano da graça do Senhor”.\n\n20Depois fechou o livro, entregou-o ao ajudante e sentou-se. Todos os que estavam na sinagoga tinham os olhos fixos nele. 21Então começou a dizer-lhes: “Hoje se cumpriu esta passagem da Escritura que acabastes de ouvir”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-26"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-01-25",
+      "slot": "antifona_entrada/antifona_comunhao",
+      "descricao": "Os graduais (entrada/comunhão) variam por ciclo: em A/B usam os formulários '...entrada-ab'/'...comunhao-ab'; no ciclo C o gradual da entrada é outro (cf. 2025-01-29, melodia '...entrada-c'). Registrado o formulário do ciclo A (2026)."
+    },
+    {
+      "data": "2026-01-25",
+      "slot": "calendario",
+      "descricao": "Conversão de São Paulo (festa, ordemDestaque 45) é suprimida neste ano porque o dia 25/01 cai no 3º Domingo do Tempo Comum (ordemDestaque 60); o PT traz apenas a liturgia dominical."
+    }
+  ]
+}

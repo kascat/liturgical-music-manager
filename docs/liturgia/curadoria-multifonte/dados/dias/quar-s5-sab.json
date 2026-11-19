@@ -1,0 +1,246 @@
+{
+  "slug": "quar-s5-sab",
+  "nome": "Sábado da 5ª Semana da Quaresma",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 21, 20. 7",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Senhor, não afasteis de mim o vosso auxílio; olhai para mim em minha defesa, pois sou um verme e não um homem, vergonha dos homens e desprezo do povo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-12",
+        "2026-03-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 21, 20. 22 e 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Vós, porém, ó meu Senhor, não fiqueis longe, ó minha força, vinde logo em meu socorro! Arrancai-me da goela do leão, e a mim tão pobre, desses touros que me atacam! Sl. Meu Deus, meu Deus, por que me abandonastes? E ficais longe de meu grito e minha prece?",
+      "textoLatim": "Domine, ne longe fácias auxílium tuum a me, ad defensiónem meam áspice: líbera me de ore leónis, et a córnibus unicornuórum humilitátem meam. Ps. Deus, Deus meus, réspice in me, quare me dereliquísti? longe a salúte mea verba delictórum meórum. (Ps. 21, 20. 22 et 2)",
+      "melodia": "https://gradualromano.com.br/a/sabado-da-5a-semana-da-quaresma-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-12",
+        "2026-03-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Deus, que fizestes de todos os renascidos em Cristo uma nação santa e um sacerdócio régio, concedei-nos a vontade e a força de fazer o que ordenais, para que o povo chamado à eternidade seja concorde na fé e justo nas ações. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-12",
+        "2026-03-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Ez 37, 21-28",
+      "titulo": "Leitura da Profecia de Ezequiel",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Ezequiel\n\n21Assim diz o Senhor Deus: “Eu mesmo vou tomar os israelitas do meio das nações para onde foram, vou recolhê-los de toda parte e reconduzi-los para a sua terra.\n\n22Farei deles uma nação única no país, nos montes de Israel, e apenas um rei reinará sobre todos eles. Nunca mais formarão duas nações, nem tornarão a dividir-se em dois reinos. 23Não se mancharão mais com os seus ídolos e nunca mais cometerão infames abominações. Eu os libertarei de todo o pecado que cometeram em sua infidelidade, e os purificarei. Eles serão o meu povo e eu serei o seu Deus.\n\n24Meu servo Davi reinará sobre eles, e haverá para todos eles um único pastor. Viverão segundo meus preceitos e guardarão minhas leis, pondo-as em prática. 25Habitarão no país que dei a meu servo Jacó, onde moraram vossos pais; ali habitarão para sempre, também eles, com seus filhos e netos, e o meu servo Davi será o seu príncipe para sempre.\n\n26Farei com eles uma aliança de paz, será uma aliança eterna. Eu os estabelecerei e multiplicarei, e no meio deles porei meu santuário para sempre. 27Minha morada estará junto deles. Eu serei o seu Deus e eles serão o meu povo. 28Assim as nações saberão que eu, o Senhor, santifico Israel, por estar o meu santuário no meio deles para sempre”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-12",
+        "2026-03-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jr 31, 10. 11-12ab. 13 (R. cf. 10d)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor nos guardará qual pastor a seu rebanho.",
+      "texto": "Ouvi, nações, a palavra do Senhor e anunciai-a nas ilhas mais distantes: “Quem dispersou Israel, vai congregá-lo, e o guardará qual pastor a seu rebanho!”\nPois, na verdade, o Senhor remiu Jacó e o libertou do poder do prepotente. Voltarão para o monte de Sião, entre brados e cantos de alegria afluirão para as bênçãos do Senhor:\nEntão a virgem dançará alegremente, também o jovem e o velho exultarão; mudarei em alegria o seu luto, serei consolo e conforto após a guerra.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/A85wlUXdS5c?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-12",
+        "2026-03-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Ez 18, 31",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Salve, ó Cristo, Imagem do Pai, a plena verdade nos comunicai!",
+      "texto": "Lançai para bem longe toda a vossa iniquidade! Criai em vós um novo espírito e um novo coração!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-12",
+        "2026-03-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 11, 45-56",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\nNaquele tempo, 45muitos dos judeus que tinham ido à casa de Maria e viram o que Jesus fizera, creram nele. 46Alguns, porém, foram ter com os fariseus e contaram o que Jesus tinha feito. 47Então os sumos sacerdotes e os fariseus reuniram o Conselho e disseram: “O que faremos? Este homem realiza muitos sinais. 48Se deixamos que ele continue assim, todos vão acreditar nele, e virão os romanos e destruirão o nosso Lugar Santo e a nossa nação”.\n\n49Um deles, chamado Caifás, sumo sacerdote em função naquele ano, disse: “Vós não entendeis nada. 50Não percebeis que é melhor um só morrer pelo povo do que perecer a nação inteira?” 51Caifás não falou isso por si mesmo. Sendo sumo sacerdote em função naquele ano, profetizou que Jesus iria morrer pela nação. 52E não só pela nação, mas também para reunir os filhos de Deus dispersos. 53A partir desse dia, as autoridades judaicas tomaram a decisão de matar Jesus.\n\n54Por isso, Jesus não andava mais em público no meio dos judeus. Retirou-se para uma região perto do deserto, para a cidade chamada Efraim. Ali permaneceu com os seus discípulos. 55A Páscoa dos judeus estava próxima. Muita gente do campo tinha subido a Jerusalém para se purificar antes da Páscoa. 56Procuravam Jesus e, ao reunirem-se no Templo, comentavam entre si: “O que vos parece? Será que ele não vem para a festa?”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-12",
+        "2026-03-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MRQ: Sl 118, 154. 125",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Senhor, vivificai-me, segundo a vossa palavra e conhecereis teus ensinamentos.",
+      "textoLatim": "Domine, vivífica me secúndum elóquium tuum: ut sciam testimónia tua. (Ps. 118, 154. 125)",
+      "melodia": "https://gradualromano.com.br/a/sabado-da-5a-semana-da-quaresma-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-12",
+        "2026-03-28"
+      ],
+      "observacao": "Sigla da fonte “MRQ” preservada como veio."
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Acolhei, Senhor, nós vos pedimos, as oferendas do nosso jejum; elas nos tornem dignos da graça do vosso perdão e nos conduzam às promessas eternas. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-12",
+        "2026-03-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Jo 11, 52",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "O Cristo foi entregue para congregar na unidade os filhos de Deus, que estavam dispersos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-12",
+        "2026-03-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 118, 22. 24",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Livrai-me do insulto e do desprezo, pois eu guardo as vossas ordens, ó Senhor. Minha alegria é a vossa Aliança, meus conselheiros são os vossos mandamentos.",
+      "textoLatim": "Aufer a me oppróbrium et contémptum, quia mandáta tua exquisívi, Dómine: nam et testimónia tua meditátio mea est. (Ps. 118, 22. 24; ℣. Ps. 118, 1. 2. 39. 45. 77. 99. 100. 143)",
+      "melodia": "https://gradualromano.com.br/a/sabado-da-5a-semana-da-quaresma-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-12",
+        "2026-03-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor, nós vos pedimos humildemente: assim como nos alimentais com o sacramento do Corpo e Sangue de Cristo, dai-nos participar da natureza divina. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-12",
+        "2026-03-28"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-04-12",
+      "slot": "primeira_leitura",
+      "descricao": "Redação divergente entre 2025 ('colocarei', 'ao meu servo Jacó') e 2026 ('porei', 'a meu servo Jacó'); mantida a de 2026 (PT revisou o Missal ~2024). Evidência 2025 confirmada por 2025-04-12."
+    }
+  ]
+}

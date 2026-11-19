@@ -1,0 +1,234 @@
+{
+  "slug": "catedra-de-sao-pedro-apostolo",
+  "nome": "Cátedra de São Pedro, apóstolo",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 22, 32",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "O Senhor disse a Simão Pedro: Eu rezei por ti, para que tua fé não apague. E tu, uma vez convertido, fortalece os teus irmãos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-22"
+      ],
+      "observacao": "Fonte traz “para que tua fé não apague” (redação da fonte)."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Eclo 45, 30; Cf. LH: Sl 131, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "O Senhor firmou com ele uma aliança de paz e o colocou à frente do seu povo a fim de ser sacerdote para sempre. Sl. Recordai-vos, ó Senhor, do rei Davi e de quanto vos foi ele dedicado.",
+      "textoLatim": "Státuit ei Dóminus testaméntum pacis, et príncipem fecit eum: ut sit illi sacerdótii dígnitas in aetérnum. Ps. Meménto Dómine David: et omnis mansuetúdinis eius. (Sir. 45, 30; Ps. 131)",
+      "melodia": "https://gradualromano.com.br/a/catedra-de-sao-pedro-apostolo-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Concedei, ó Deus onipotente, que não sejam abalados por nenhuma perturbação aqueles que edificastes sobre a pedra da apostólica confissão de fé. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "1Pd 5, 1-4",
+      "titulo": "Leitura da Primeira Carta de São Pedro",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Pedro\n\nCaríssimos, 1exorto aos presbíteros que estão entre vós, eu, presbítero como eles, testemunha dos sofrimentos de Cristo e participante da glória que será revelada: 2Sede pastores do rebanho de Deus, confiado a vós; cuidai dele, não por coação, mas de coração generoso; não por torpe ganância, mas livremente; 3não como dominadores daqueles que vos foram confiados, mas antes, como modelos do rebanho. 4Assim, quando aparecer o pastor supremo, recebereis a coroa permanente da glória.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 22(23), 1-3a. 3b-4. 5. 6 (R. 1)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor é o pastor que me conduz, não me falta coisa alguma.",
+      "texto": "O Senhor é o pastor que me conduz; não me falta coisa alguma. Pelos prados e campinas verdejantes ele me leva a descansar. Para as águas repousantes me encaminha, e restaura as minhas forças.\nEle me guia no caminho mais seguro, pela honra do seu nome. Mesmo que eu passe pelo vale tenebroso, nenhum mal eu temerei. Estais comigo com bastão e com cajado, eles me dão a segurança!\nPreparais à minha frente uma mesa, bem à vista do inimigo; com óleo vós ungis minha cabeça, e o meu cálice transborda.\nFelicidade e todo bem hão de seguir-me, por toda a minha vida; e, na casa do Senhor, habitarei pelos tempos infinitos.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/7UGmVCZAsLA?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 16, 18",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Tu és Pedro e sobre esta pedra eu irei construir minha Igreja, e as portas do inferno não irão derrotá-la.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 16, 13-19",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 13Jesus foi à região de Cesareia de Filipe e ali perguntou aos seus discípulos: “Quem dizem os homens ser o Filho do Homem?” 14Eles responderam: “Alguns dizem que é João Batista; outros que é Elias; outros ainda, que é Jeremias ou algum dos profetas”. 15Então Jesus lhes perguntou: “E vós, quem dizeis que eu sou?” 16Simão Pedro respondeu: “Tu és o Messias, o Filho do Deus vivo”. 17Respondendo, Jesus lhe disse: “Feliz és tu, Simão, filho de Jonas, porque não foi um ser humano que te revelou isso, mas o meu Pai que está no céu. 18Por isso eu te digo que tu és Pedro, e sobre esta pedra construirei a minha Igreja, e o poder do inferno nunca poderá vencê-la. 19Eu te darei as chaves do Reino dos céus: tudo o que tu ligares na terra será ligado nos céus; tudo o que tu desligares na terra será desligado nos céus”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-22"
+      ],
+      "observacao": "PT omitiu o Creio (não incluído)."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 18, 5",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Seu som ressoa e se espalha em toda a terra, chega aos confins do universo a sua voz.",
+      "textoLatim": "In omnem terram exívit sonus eórum: et in fines orbis terrae verba eórum. (Ps. 18, 5)",
+      "melodia": "https://gradualromano.com.br/a/catedra-de-sao-pedro-apostolo-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, acolhei com bondade as oferendas e orações da vossa Igreja, para que, tendo Pedro como pastor, alcance a herança eterna, pois seu magistério nos garante a integridade da fé. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Mt 16, 16. 18",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Simão Pedro disse a Jesus: Tu és o Cristo, o Filho do Deus vivo. Jesus então declarou: Tu és Pedro, e sobre esta pedra construirei a minha Igreja.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 16, 18",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Tu és Pedro, e sobre esta pedra construirei a minha Igreja.",
+      "textoLatim": "Tu es Petrus, et super hanc petram aedificábo Ecclésiam meam. (Mt. 16, 18; ℣. Ps. 79, 2ab. 9. 10. 11. 12. 15. 16. 18. 19)",
+      "melodia": "https://gradualromano.com.br/a/catedra-de-sao-pedro-apostolo-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Ó Deus, ao celebrarmos a festa do apóstolo Pedro, nos fortalecestes pela comunhão do Corpo e do Sangue de Cristo; fazei que este convívio redentor seja para nós sacramento de unidade e de paz. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-22"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-02-22",
+      "slot": "",
+      "descricao": "Canônico criado do zero (em 2026 o dia 22/02 caiu no 1º Domingo da Quaresma, que suprimiu a Festa). Festa da Cátedra de São Pedro assume o dia e suprime a féria tc-s6-sab em 2025. H1 do PT = “Cátedra de São Pedro, Apóstolo, Festa”."
+    }
+  ]
+}

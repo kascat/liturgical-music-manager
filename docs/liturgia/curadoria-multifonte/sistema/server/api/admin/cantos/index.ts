@@ -1,0 +1,53 @@
+import { prisma } from '~/server/utils/prisma'
+import { requireAuth } from '~/server/utils/auth'
+import { parseDiasPayload } from '~/server/utils/canto-dias'
+import { sanitizarCifra } from '~/server/utils/cifra-html'
+
+export default defineEventHandler(async (event) => {
+  const method = event.method
+
+  if (method === 'POST') {
+    await requireAuth(event)
+    const body = await readBody(event)
+
+    const canto = await prisma.canto.create({
+      data: {
+        nome: body.nome,
+        artistas: JSON.stringify(body.artistas || []),
+        cifra: sanitizarCifra(body.cifra),
+        fonteBiblica: body.fonteBiblica || null,
+        rascunho: body.rascunho ?? false,
+        sugestao: body.sugestao ?? false,
+        tempos: JSON.stringify(body.tempos || []),
+        momentos: JSON.stringify(body.momentos || []),
+        genericoTempos: JSON.stringify(body.genericoTempos || []),
+        semanas: JSON.stringify(body.semanas || []),
+        ritmo: body.ritmo || null,
+        observacoes: body.observacoes || null,
+      },
+    })
+
+    const dias = parseDiasPayload(body)
+    if (dias.length) {
+      await prisma.cantoDia.createMany({
+        data: dias.map((d) => ({ cantoId: canto.id, diaId: d.diaId, anos: JSON.stringify(d.anos) })),
+      })
+    }
+    if (body.links?.length) {
+      await prisma.link.createMany({
+        data: body.links.map((l: any) => ({
+          cantoId: canto.id, url: l.url, tipo: l.tipo, descricao: l.descricao || null,
+          exibirVisualizacao: l.exibirVisualizacao ?? false,
+          exibirPartitura: l.exibirPartitura ?? false,
+        })),
+      })
+    }
+
+    return prisma.canto.findUnique({
+      where: { id: canto.id },
+      include: { links: true, dias: { include: { dia: true } } },
+    })
+  }
+
+  throw createError({ statusCode: 405, statusMessage: 'Método não permitido' })
+})

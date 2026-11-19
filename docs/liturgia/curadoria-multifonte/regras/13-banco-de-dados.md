@@ -1,0 +1,182 @@
+# Banco de Dados
+
+Provedor: **SQLite** via Prisma 5. Arquivo `../banco do projeto (não incluído)` (fora do git, volume Docker).
+
+- `DATABASE_URL="file:./../banco do projeto (não incluído)"` em dev; `file:/app/../banco do projeto (não incluído)` no container.
+- Migrations versionadas em `sistema/prisma/migrations/`. **Nunca** edite o `.db` na mão.
+
+## Modelos
+
+### User
+| Campo | Tipo | Obs |
+|---|---|---|
+| id | Int PK | autoincrement |
+| name | String | |
+| email | String | `@unique` |
+| password | String | hash bcrypt (12 rounds) |
+| createdAt / updatedAt | DateTime | |
+
+Relações: `listas → ListaCantos[]`. Sem CRUD de usuário (criação via CLI).
+
+### Semanas litúrgicas (constantes — sem tabela)
+As semanas **não são uma tabela**: são constantes em `sistema/constants/liturgia.ts`
+(`SEMANAS`), com identificador estável (slug) e nome derivado. O conjunto é canônico e
+finito:
+
+| Tempo | Slugs | Nome |
+|---|---|---|
+| advento | `advento-1` … `advento-4` | `Nª Semana do Advento` |
+| natal | `natal-antes-epifania`, `natal-depois-epifania` | `Tempo do Natal antes/depois da Epifania` |
+| quaresma | `quaresma-1` … `quaresma-6` | `Nª Semana da Quaresma` (a 6ª = Semana Santa) |
+| pascal | `pascal-1` … `pascal-8` | `Nª Semana do Tempo Pascal` (`pascal-1` = Oitava da Páscoa) |
+| tempo_comum | `tempo-comum-1` … `tempo-comum-34` | `Nª Semana do Tempo Comum` |
+
+Helpers: `semanaSlug(tempo, numero)`, `semanaLabel(slug)` e `semanaTempo(slug)`.
+Vínculos: `DiasLiturgicos.semanaSlug` (string) e `Canto.semanas` (JSON-string de slugs).
+
+### DiasLiturgicos
+| Campo | Tipo | Obs |
+|---|---|---|
+| id | Int PK | |
+| slug | String `@unique` | chave estável do dia **e** código de resolução das datas móveis (ex.: `pascoa`, `tc-s25-qua`, `sao-jose`). Nunca renomeie sem migrar vínculos |
+| tipo | String? | `fixo` \| `movel` \| `estrutural` (como o dia é localizado) |
+| nome | String | ex.: "Domingo de Ramos e da Paixão do Senhor" (sem sufixo de grau) |
+| semanaSlug | String? | slug da semana (constantes). `null` = dia avulso |
+| diaSemana | Int? | 0=Dom … 6=Sáb |
+| tempo | String? | usado quando `semanaSlug` é null; nos santos fica `null` (tempo derivado pelo motor) |
+| dataFixa | String? | formato `MM-DD` |
+| regra | String? | documentação da regra (data-fixa, pascoa-46, ...); não consumida em runtime |
+| ordemDestaque | Int | prioridade litúrgica (0 = nenhuma; ver constantes) |
+| grau | String? | grau do dia (`Solenidade`, `Festa`, `Memória`, `Memória facultativa`); `null` = sem grau (férias, oitavas, Semana Santa, Cinzas). Alimenta a regra de Glória/Creio |
+| cor | String? | cor própria da celebração (`branco`, `vermelho`, ...); `null` = usar a cor do tempo. O override de estação é aplicado na exibição (`corEfetiva`) |
+| imagemUrl | String? | imagem do dia (home/dia) |
+
+Relações: `cantos → CantoDia[]`, `calendario → Calendario[]`.
+Índice: `slug` único.
+
+### Canto
+| Campo | Tipo | Obs |
+|---|---|---|
+| id | Int PK | |
+| nome | String | |
+| artistas | String | JSON-string `string[]` (default `"[]"`) |
+| cifra | String? | linhas de acordes/letra; pode conter `<strong>` (negrito do usuário) — formato canônico "texto puro + `<strong>`" (`utils/cifra-html.ts`) |
+| fonteBiblica | String? | |
+| rascunho | Boolean | pendente de revisão (filtro admin) |
+| sugestao | Boolean | canto "sugestão" (sem cifra; não vai para impressão) |
+| ritmo | String? | |
+| tempos | String | JSON-string `string[]` |
+| momentos | String | JSON-string `string[]` (momentos da missa) |
+| genericoTempos | String | JSON-string `string[]` — aparece em todos os dias do tempo |
+| semanas | String | JSON-string `string[]` de **slugs** de semanas (`sistema/constants/liturgia.ts`); aparece em todos os dias da semana. Substitui a antiga `CantoSemana` |
+| observacoes | String? | |
+| createdAt / updatedAt | DateTime | |
+
+> O antigo `Canto.anos` foi **removido** (não era usado). Os anos litúrgicos agora ficam
+> no vínculo canto×dia (`CantoDia.anos`).
+
+Relações: `links`, `dias → CantoDia[]`.
+
+### Link
+| Campo | Tipo | Obs |
+|---|---|---|
+| id | Int PK | |
+| cantoId | Int | FK cascade |
+| url | String | |
+| tipo | String | `Cifra | Partitura | Audio | Video` |
+| descricao | String? | |
+| exibirVisualizacao | Boolean | default false — player embed na página do canto (máx. 1 Video/Audio) |
+| exibirPartitura | Boolean | default false — partitura exibida no modo Partitura (pode haver **várias** por canto) |
+
+### CantoDia (N:N — Canto ⇄ DiasLiturgicos)
+`@@id([cantoId, diaId])`, cascade nas duas FKs.
+
+| Campo | Tipo | Obs |
+|---|---|---|
+| cantoId | Int | PK composta |
+| diaId | Int | PK composta |
+| anos | String | JSON-string `string[]` (`A`/`B`/`C`); **vazio = todos os anos** |
+
+### Calendario (associação data → dia litúrgico)
+| Campo | Tipo | Obs |
+|---|---|---|
+| id | Int PK | |
+| data | String | `YYYY-MM-DD` |
+| ano | Int | |
+| diaLiturgicoId | Int | FK → DiasLiturgicos |
+
+- `@@unique([data, diaLiturgicoId])`, índices em `ano` e `data`.
+- **Gerada pelo algoritmo (lazy)**: na primeira consulta de um ano, o gerador popula
+  o ano inteiro (`sistema/server/api/dia/cantos.get.ts`).
+- Para regenerar: reset do ano em `/admin/calendario`.
+
+### ListaCantos
+| Campo | Tipo | Obs |
+|---|---|---|
+| id | Int PK | |
+| nome | String | |
+| cantos | String | IDs de cantos separados por vírgula (ex.: `"1,2,3"`) |
+| publica | Boolean | default false |
+| userId | Int | FK → User |
+| createdAt / updatedAt | DateTime | |
+
+Índices: `userId`, `publica`.
+
+## Migrations
+
+| Migration | Conteúdo |
+|---|---|
+| `0001_init` | Schema inicial (todas as tabelas, exceto campos posteriores) |
+| `0002_add_fields` | `DiasLiturgicos.imagemUrl`; `Link.exibirVisualizacao` |
+| `0003_add_sugestao` | `Canto.sugestao` |
+| `0004_add_ritmo` | `Canto.ritmo` |
+| `0005_add_listas` | Tabela `ListaCantos` |
+| `20260616221123_auto` | `DiasLiturgicos.identificador` (TEXT) + índice — **removido** na normalização |
+| `20260915220339_add_exibir_partitura` | `Link.exibirPartitura` |
+| `20260917100410_anos_por_dia_remove_canto_anos` | `CantoDia.anos`; remove `Canto.anos` |
+| `20260918003747_add_grau_cor_dias` | `DiasLiturgicos.grau` e `DiasLiturgicos.cor` (TEXT) |
+| `20260925233000_dias_slug_tipo_regra` | `DiasLiturgicos.slug`/`tipo`/`regra` (slug único, backfill) |
+| `20260925234500_dias_slug_unico_remove_identificador` | `slug` NOT NULL/único; remove `identificador` |
+
+> A migration `20260616221123_auto` acompanha o trabalho v2 do gerador. Quando a v2
+> for concluída, ela é aplicada via `prisma migrate deploy`.
+
+## Dataset canônico e scripts de dias
+
+O **dataset canônico** é `dados/referencia/dias-liturgicos.csv` (fixos + móveis +
+estruturais, com `slug`/`tipo`/`regra`). `sistema/prisma/referencia-dias-liturgicos.ts` é
+**gerado** dele (`sistema/scripts/gerar-dados-dias-liturgicos.ts`) e consumido pelo
+`seed`/`db:sync`.
+
+- `npm run db:sync` — upsert **por slug** (não-destrutivo): atualiza
+  nome/tipo/grau/cor/tempo/dataFixa/semana/diaSemana/ordemDestaque/regra e cria faltantes.
+  **Não apaga** dias que saíram do dataset (para preservar `CantoDia`). Se um dia for
+  **removido/renomeado** no dataset, o registro antigo **permanece** — para removê-lo,
+  apague antes as linhas de `Calendario` que o referenciam e depois o dia (o `CantoDia`
+  cai em cascade). Ex.: `pascoa-vigilia` foi descartado e precisou de remoção manual.
+- `npm run db:seed` — idempotente; cria semanas e aplica o dataset (banco vazio ou existente).
+- `npm run db:inferir-grau` — preenche `DiasLiturgicos.grau` a partir do sufixo do nome
+  (legado; o dataset já traz o grau explícito).
+- `npm run db:generico-gloria-creio` — marca `Canto.genericoTempos` com todos os tempos
+  para cantos de Glória/Creio (a regra do dia filtra a exibição).
+- `sistema/scripts/normalizar-dias-liturgicos.ts` — reconciliação de bancos legados: casa por
+  `dataFixa`/`identificador`/`semana+diaSemana`/nome, preenche `slug`, remapeia `CantoDia`
+  e gera `(artefato histórico, não incluído)`.
+- `sistema/scripts/validar-calendario.ts` — regenera 2024–2030 e confere cada dia canônico na data
+  esperada.
+
+## Seed (`sistema/prisma/seed.ts`)
+
+**Idempotente.** Chama `upsertDiasReferencia`, que a partir do dataset:
+cria/atualiza as **54 semanas litúrgicas** necessárias e todos os dias
+(fixos, móveis e estruturais). Não deleta registros (preserva `CantoDia`).
+
+> Para aplicar num banco existente: `prisma migrate deploy` → `npm run db:sync`
+> → reset dos anos em `/admin/calendario` (repopula `Calendario`). Para bancos
+> legados (com `identificador`), rodar a reconciliação descrita acima.
+
+## Convenções de Consulta
+
+- Arrays em JSON-string: `contains: '"valor"'`.
+- Listagens: `select` mínimo.
+- JSON.parse tolerante: `try { JSON.parse(x) } catch { fallback }`.

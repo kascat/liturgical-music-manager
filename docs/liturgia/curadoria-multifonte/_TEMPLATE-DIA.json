@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "curadoria-multifonte-1",
+  "slug": "__PREENCHER_SLUG__",
+  "nome": "__PREENCHER_NOME__",
+  "tipo": "",
+  "grau": "",
+  "cor": "",
+  "tempo": "",
+  "semanaSlug": "",
+  "categorias": [],
+  "nomeLiturgicoCurto": "",
+  "atualizadoEm": "AAAA-MM-DD",
+  "cobertura": {
+    "status": "nao-iniciado",
+    "dimensoesEsperadas": [],
+    "dimensoesPreenchidas": [],
+    "slotsEsperados": [],
+    "observacao": ""
+  },
+  "itens": [
+    {
+      "id": "__PREENCHER_SLUG__:antifona_entrada:*:*:missal:0:0",
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "opcao": 0,
+      "variante": "missal",
+      "uso": "",
+      "forma": "",
+      "contexto": {
+        "tempo": "",
+        "nota": ""
+      },
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona de Entrada",
+      "refrao": "",
+      "texto": "",
+      "textoLatim": "",
+      "video": "",
+      "melodia": "",
+      "partitura": "",
+      "fonte": "",
+      "fontes": [],
+      "evidencias": [],
+      "status": "revisar",
+      "observacao": ""
+    }
+  ],
+  "faltantes": [],
+  "divergencias": [],
+  "historico": []
+}

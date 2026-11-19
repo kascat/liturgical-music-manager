@@ -1,0 +1,386 @@
+{
+  "slug": "domingo-de-ramos",
+  "nome": "Domingo de Ramos e da Paixão do Senhor",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Mt 21, 9",
+      "titulo": "Antífona de entrada (Procissão ou Entrada solene)",
+      "refrao": "",
+      "texto": "Hosana ao Filho de Davi! Bendito o que vem em nome do Senhor! Rei de Israel, hosana nas alturas!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-13",
+        "2026-03-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Jo 12, 1. 12-13; Sl 23, 9-10",
+      "titulo": "Antífona de entrada (Entrada simples)",
+      "refrao": "",
+      "texto": "Seis dias antes da festa da Páscoa, quando o Senhor veio à cidade de Jerusalém, correram ao seu encontro os pequeninos. Traziam nas mãos ramos de palmeira e clamavam em alta voz: * Hosana nas alturas! Bendito és tu que vens em tua imensa misericórdia. Ó portas, levantai vossos frontões! † Elevai-vos bem mais alto, antigas portas, * a fim de que o Rei da glória possa entrar!\" Dizei-nos: Quem é este Rei da glória? † O Rei da glória é o Senhor onipotente, * o Rei da glória é o Senhor Deus do universo! * Hosana nas alturas! Bendito és tu que vens em tua imensa misericórdia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-13",
+        "2026-03-29"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR Mt 21, 9",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Enquanto o celebrante se aproxima, canta-se:\nHosana ao Filho de Davi! Bendito o que vem em nome do Senhor! Rei de Israel, hosana nas alturas! (Cf. MR Mt 21, 9)\n\nAo entrar na procissão na igreja, canta-se:\nEntrando o Senhor na cidade santa, os filhos dos Hebreus anunciavam a ressurreição da vida. *Com ramos de palmeiras, clamavam dizendo: ℟. Hosana, hosana nas alturas! ℣. Ouvindo o povo que Jesus viria a Jerusalém, saiu ao seu encontro. *Com ramos de palmeiras, clamavam dizendo: ℟. Hosana, hosana nas alturas!",
+      "textoLatim": "Dum celebrans accedit, cantatur:\nHosanna fílio David: benedíctus qui venit in nómine Dómini. Rex Israel: Hosánna in excélsis.\n\nIntrante processione in ecclesiam, cantatur:\nIngrediénte Dómino in sanctam civitátem, Hebraeórum púeri resurrectiónem vitae pronuntiántes, *Cum ramis palmárum: “Hosánna, clamabant, in excélsis.” ℣. Cumque audísset pópulus, quod Iesus veníret Ierosólymam, exiérunt óbviam ei. *Cum ramis.",
+      "melodia": "https://gradualromano.com.br/a/domingo-de-ramos-da-paixao-do-senhor-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-13",
+        "2026-03-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Deus eterno e todo-poderoso, para dar ao gênero humano um exemplo de humildade, quisestes que o nosso Salvador assumisse a condição humana e morresse na cruz. Concedei-nos aprender os ensinamentos de sua paixão e participar de sua ressurreição. Ele, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-13",
+        "2026-03-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho_procissao",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Mt 21, 1-11",
+      "titulo": "Evangelho antes da Procissão de Ramos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 1Jesus e seus discípulos aproximaram-se de Jerusalém e chegaram a Betfagé, no monte das Oliveiras. Então Jesus enviou dois discípulos, 2dizendo-lhes: “Ide até o povoado que está ali na frente, e logo encontrareis uma jumenta amarrada, e com ela um jumentinho. Desamarrai-a e trazei-os a mim! 3Se alguém vos disser alguma coisa, direis: ‘O Senhor precisa deles, mas logo os devolverá’”. 4Isso aconteceu para se cumprir o que foi dito pelo profeta: 5“Dizei à filha de Sião: Eis que o teu rei vem a ti, manso e montado num jumento, num jumentinho, num potro de jumenta”.\n\n6Então os discípulos foram e fizeram como Jesus lhes havia mandado. 7Trouxeram a jumenta e o jumentinho e puseram sobre eles suas vestes, e Jesus montou. 8A numerosa multidão estendeu suas vestes pelo caminho, enquanto outros cortavam ramos das árvores, e os espalhavam pelo caminho. 9As multidões que iam na frente de Jesus e os que o seguiam, gritavam: “Hosana ao Filho de Davi! Bendito o que vem em nome do Senhor! Hosana no mais alto dos céus!”\n\n10Quando Jesus entrou em Jerusalém a cidade inteira se agitou, e diziam: “Quem é este homem?” 11E as multidões respondiam: “Este é o profeta Jesus, de Nazaré da Galileia”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-03-29"
+      ],
+      "observacao": "Evangelho da procissão de ramos; varia por ciclo (A: Mt; B: Mc; C: Lc). Slot novo (evangelho_procissao) para não colidir com o Evangelho (Paixão)."
+    },
+    {
+      "slot": "evangelho_procissao",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Lc 19, 28-40",
+      "titulo": "Evangelho antes da Procissão de Ramos",
+      "refrao": "",
+      "texto": "Evangelho antes da Procissão de Ramos — Lc 19, 28-40\n\nProclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 28Jesus caminhava à frente dos discípulos, subindo para Jerusalém.29Quando se aproximou de Betfagé e Betânia, perto do monte chamado das Oliveiras, enviou dois de seus discípulos, dizendo:30“Ide ao povoado ali na frente. Logo na entrada encontrareis um jumentinho amarrado, que nunca foi montado. Desamarrai-o e trazei-o aqui. 31Se alguém, por acaso, vos perguntar: ‘Por que desamarrais o jumentinho?’, respondereis assim: ‘O Senhor precisa dele’”.32Os enviados partiram e encontraram tudo exatamente como Jesus lhes havia dito.33Quando desamarravam o jumentinho, os donos perguntaram: “Por que estais desamarrando o jumentinho?”34Eles responderam: “O Senhor precisa dele”.35E levaram o jumentinho a Jesus. Então puseram seus mantos sobre o animal e ajudaram Jesus a montar.36E enquanto Jesus passava, o povo ia estendendo suas roupas no caminho.37Quando chegou perto da descida do monte das Oliveiras, a multidão dos discípulos, aos gritos e cheia de alegria, começou a louvar a Deus por todos os milagres que tinha visto.38Todos gritavam: “Bendito o Rei, que vem em nome do Senhor! Paz no céu e glória nas alturas!”39Do meio da multidão, alguns dos fariseus disseram a Jesus: “Mestre, repreende teus discípulos!”40Jesus, porém, respondeu: “Eu vos declaro: se eles se calarem, as pedras gritarão”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-13"
+      ],
+      "observacao": "Evangelho da Procissão (ciclo C)."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Is 50, 4-7",
+      "titulo": "Leitura do Livro do Profeta Isaías",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Isaías\n\nO Senhor Deus deu-me língua adestrada, para que eu saiba dizer palavras de conforto à pessoa abatida; ele me desperta cada manhã e me excita o ouvido, para prestar atenção como um discípulo. 5O Senhor abriu-me os ouvidos; não lhe resisti nem voltei atrás. 6Ofereci as costas para me baterem e as faces para me arrancarem a barba; não desviei o rosto de bofetões e cusparadas. 7Mas o Senhor Deus é meu Auxiliador, por isso não me deixei abater o ânimo, conservei o rosto impassível como pedra, porque sei que não sairei humilhado.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-13",
+        "2026-03-29"
+      ],
+      "observacao": "Fonte omite o numeral “4” no início do texto (Is 50, 4); preservado como veio. Em 2025 o título vinha com “profeta” minúsculo."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 21(22), 8-9. 17-18a. 19-20. 23-24 (R. 2a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Meu Deus, meu Deus, por que me abandonastes?",
+      "texto": "Riem de mim todos aqueles que me veem, torcem os lábios e sacodem a cabeça: “Ao Senhor se confiou, ele o liberte. E agora o salve, se é verdade que ele o ama!”\nCães numerosos me rodeiam furiosos, e por um bando de malvados fui cercado. Transpassaram minhas mãos e os meus pés e eu posso contar todos os meus ossos.\nEles repartem entre si as minhas vestes e sorteiam entre si a minha túnica. Vós, porém, ó meu Senhor, não fiqueis longe, ó minha força, vinde logo em meu socorro!\nAnunciarei o vosso nome a meus irmãos e no meio da assembleia hei de louvar-vos! Vós que temeis ao Senhor Deus, dai-lhe louvores, glorificai-o, descendentes de Jacó, e respeitai-o, toda a raça de Israel!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/b8ELuhsWHak?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-13",
+        "2026-03-29"
+      ],
+      "observacao": "Refrão idêntico em 2025-04-13; 1ª estrofe com pequena variação de pontuação na fonte (2025: “ele o liberte e agora o salve...”)."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Fl 2, 6-11",
+      "titulo": "Leitura da Carta de São Paulo aos Filipenses",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Filipenses\n\nJesus Cristo, existindo em condição divina, não fez do ser igual a Deus uma usurpação, 7mas ele esvaziou-se a si mesmo, assumindo a condição de escravo e tornando-se igual aos homens. Encontrado com aspecto humano, 8humilhou-se a si mesmo, fazendo-se obediente até a morte, e morte de cruz. 9Por isso, Deus o exaltou acima de tudo e lhe deu o Nome que está acima de todo nome. 10Assim, ao nome de Jesus, todo joelho se dobre no céu, na terra e abaixo da terra, 11e toda língua proclame: “Jesus Cristo é o Senhor”, para a glória de Deus Pai.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-13",
+        "2026-03-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Fl 2, 8-9",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Glória e louvor a vós, ó Cristo.",
+      "texto": "Jesus Cristo se tornou obediente, obediente até a morte numa cruz. Pelo que o Senhor Deus o exaltou, e deu-lhe um nome muito acima de outro nome.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-13",
+        "2026-03-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "breve",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Mt 27, 11-54",
+      "titulo": "Paixão de Nosso Senhor Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Paixão de Nosso Senhor Jesus Cristo segundo Mateus\n\nNarrador 1 - Naquele tempo, 11Jesus foi posto diante de Pôncio Pilatos, e este o interrogou:\n\nNarrador 2 - “Tu és o rei dos judeus?”\n\nNarrador 1 - Jesus declarou:\n\n† - “É como dizes”,\n\nNarrador 1 - 12e nada respondeu, quando foi acusado pelos sumos sacerdotes e anciãos. 13Então Pilatos perguntou:\n\nNarrador 2 - “Não estás ouvindo de quanta coisa eles te acusam?”\n\nNarrador 1 - 14Mas Jesus não respondeu uma só palavra, e o governador ficou muito impressionado. 15Na festa da Páscoa, o governador costumava soltar o prisioneiro que a multidão quisesse. 16Naquela ocasião, tinham um prisioneiro famoso, chamado Barrabás. 17Então Pilatos perguntou à multidão reunida:\n\nNarrador 2 - “Quem vós quereis que eu solte: Barrabás, ou Jesus, a quem chamam de Cristo?”\n\nNarrador 1 - 18Pilatos bem sabia que eles haviam entregado Jesus por inveja. 19Enquanto Pilatos estava sentado no tribunal, sua mulher mandou dizer a ele:\n\nNarrador 2 - “Não te envolvas com esse justo, porque esta noite, em sonho, sofri muito por causa dele”.\n\nNarrador 1 - 20Porém, os sumos sacerdotes e os anciãos convenceram as multidões para que pedissem Barrabás e que fizessem Jesus morrer. 21O governador tornou a perguntar:\n\nNarrador 2 - “Qual dos dois quereis que eu solte?”\n\nNarrador 1 - Eles gritaram:\n\nTodos - “Barrabás”.\n\nNarrador 1 - 22Pilatos perguntou:\n\nNarrador 2 - “Que farei com Jesus, que chamam de Cristo?”\nNarrador 1 - Todos gritaram:\n\nTodos - “Seja crucificado!”\n\nNarrador 1 - 23Pilatos falou:\n\nNarrador 2 - “Mas, que mal ele fez?”\n\nNarrador 1 - Eles, porém, gritaram com mais força:\n\nTodos - “Seja crucificado!”\n\nNarrador 1 - 24Pilatos viu que nada conseguia e que poderia haver uma revolta. Então mandou trazer água, lavou as mãos diante da multidão, e disse:\n\nNarrador 2 - “Eu não sou responsável pelo sangue deste homem. Este é um problema vosso!”\n\nNarrador 1 - 25O povo todo respondeu:\n\nTodos - “Que o sangue dele caia sobre nós e sobre os nossos filhos”.\n\nNarrador 1 - 26Então Pilatos soltou Barrabás, mandou flagelar Jesus, e entregou-o para ser crucificado. 27Em seguida, os soldados de Pilatos levaram Jesus ao palácio do governador, e reuniram toda a tropa em volta dele. 28Tiraram sua roupa e o vestiram com um manto vermelho; 29depois teceram uma coroa de espinhos, puseram a coroa em sua cabeça, e uma vara em sua mão direita. Então se ajoelharam diante de Jesus e zombaram, dizendo:\n\nTodos - “Salve, rei dos judeus!”\n\nNarrador 1 - 30Cuspiram nele e, pegando uma vara, bateram na sua cabeça. 31Depois de zombar dele, tiraram-lhe o manto vermelho e, de novo, o vestiram com suas próprias roupas. Daí o levaram para crucificar. 32Quando saíam, encontraram um homem chamado Simão, da cidade de Cirene, e o obrigaram a carregar a cruz de Jesus. 33E chegaram a um lugar chamado Gólgota, que quer dizer “lugar da caveira”. 34Ali deram vinho misturado com fel para Jesus beber. Ele provou, mas não quis beber. 35Depois de o crucificarem, fizeram um sorteio, repartindo entre si as suas vestes. 36E ficaram ali sentados, montando guarda. 37Acima da cabeça de Jesus puseram o motivo da sua condenação: “Este é Jesus, o Rei dos Judeus”. 38Com ele também crucificaram dois ladrões, um à direita e outro à esquerda de Jesus. 39As pessoas que passavam por ali o insultavam, balançando a cabeça e dizendo:\n\nNarrador 2 - 40“Tu, que ias destruir o Templo e construí-lo de novo em três dias, salva-te a ti mesmo! Se és o Filho de Deus, desce da cruz!”\n\nNarrador 1 - 41Do mesmo modo, os sumos sacerdotes, junto com os mestres da Lei e os anciãos, também zombavam de Jesus:\n\nNarrador 2 - 42“A outros salvou... a si mesmo não pode salvar! É Rei de Israel... Desça agora da cruz! E acreditaremos nele. 43Confiou em Deus; que o livre agora, se é que Deus o ama! Já que ele disse: Eu sou o Filho de Deus”.\n\nNarrador 1 - 44Do mesmo modo, também os dois ladrões que foram crucificados com Jesus, o insultavam. 45Desde o meio-dia até as três horas da tarde, houve escuridão sobre toda a terra. 46Pelas três horas da tarde, Jesus deu um forte grito:\n\n† - “Eli, Eli, lamá sabactâni?”,\n\nNarrador 1 - que quer dizer: “Meu Deus, meu Deus, por que me abandonaste?” 47Alguns dos que ali estavam, ouvindo-o, disseram:\n\nNarrador 2 - “Ele está chamando Elias!”\n\nNarrador 1 - 48E logo um deles, correndo, pegou uma esponja, ensopou-a em vinagre, colocou-a na ponta de uma vara, e lhe deu para beber. 49Outros, porém, disseram:\n\nNarrador 2 - “Deixa, vamos ver se Elias vem salvá-lo!”\n\nNarrador 1 - 50Então Jesus deu outra vez um forte grito e entregou o espírito.\n\n(Todos se ajoelham um instante)\nNarrador 1 - 51E eis que a cortina do santuário rasgou-se de alto a baixo, em duas partes, a terra tremeu e as pedras se partiram. 52Os túmulos se abriram e muito corpos dos santos falecidos ressuscitaram! 53Saindo dos túmulos, depois da ressurreição de Jesus, apareceram na Cidade Santa e foram vistos por muitas pessoas. 54O oficial e os soldados que estavam com ele guardando Jesus, ao notarem o terremoto e tudo que havia acontecido, ficaram com muito medo e disseram:\n\nTodos - “Ele era mesmo Filho de Deus!”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-03-29"
+      ],
+      "observacao": "PT traz a Paixão na Forma breve (Mt 27, 11-54). A forma longa (Mt 26, 14–27, 66) não consta na fonte. Varia por ciclo (A: Mt; B: Mc; C: Lc). Rubrica “(Todos se ajoelham um instante)” preservada; fonte tem “muito corpos” (sic) em 27, 52."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "breve",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Lc 23, 1-49",
+      "titulo": "Paixão de Nosso Senhor Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Paixão de Nosso Senhor Jesus Cristo segundo Lucas (forma breve)\n\nNarrador 1: Naquele tempo, 1toda a multidão se levantou e levou Jesus a Pilatos. 2Começaram então a acusá-lo, dizendo:\n— “Achamos este homem fazendo subversão entre o nosso povo, proibindo pagar impostos a César e afirmando ser ele mesmo Cristo, o Rei”.\nNarrador 1: 3Pilatos o interrogou:\nNarrador 2: “Tu és o rei dos judeus?”\nNarrador 1: Jesus respondeu, declarando:\n† “Tu o dizes”.\nNarrador 1: 4Então Pilatos disse aos sumos sacerdotes e à multidão:\nNarrador 2: “Não encontro neste homem nenhum crime”.\nNarrador 1: 5Eles, porém, insistiam:\n— “Ele agita o povo, ensinando por toda a Judeia, desde a Galileia, onde começou, até aqui”.\nNarrador 1: 6Quando ouviu isto, Pilatos perguntou:\nNarrador 2: “Este homem é galileu?”\nNarrador 1: 7Ao saber que Jesus estava sob a autoridade de Herodes, Pilatos enviou-o a este, pois também Herodes estava em Jerusalém naqueles dias. 8Herodes ficou muito contente ao ver Jesus, pois havia muito tempo desejava vê-lo. Já ouvira falar a seu respeito e esperava vê-lo fazer algum milagre. 9Ele interrogou-o com muitas perguntas. Jesus, porém, nada lhe respondeu.\n\n10Os sumos sacerdotes e os mestres da Lei estavam presentes e o acusavam com insistência. 11Herodes, com seus soldados, tratou Jesus com desprezo, zombou dele, vestiu-o com uma roupa vistosa e mandou-o de volta a Pilatos. 12Naquele dia Herodes e Pilatos ficaram amigos um do outro, pois antes eram inimigos.\n\n13Então Pilatos convocou os sumos sacerdotes, os chefes e o povo, e lhes disse:\nNarrador 2: 14“Vós me trouxestes este homem como se fosse um agitador do povo. Pois bem! Já o interroguei diante de vós e não encontrei nele nenhum dos crimes de que o acusais; 15nem Herodes, pois o mandou de volta para nós. Como podeis ver, ele nada fez para merecer a morte. 16Portanto, vou castigá-lo e o soltarei”.\nNarrador 1: 18Toda a multidão começou a gritar:\n— “Fora com ele! Solta-nos Barrabás!”\nNarrador 1: 19Barrabás tinha sido preso por causa de uma revolta na cidade e por homicídio. 20Pilatos falou outra vez à multidão, pois queria libertar Jesus. 21Mas eles gritavam:\n— “Crucifica-o! Crucifica-o!”\nNarrador 1: 22E Pilatos falou pela terceira vez:\nNarrador 2: “Que mal fez este homem? Não encontrei nele nenhum crime que mereça a morte. Portanto, vou castigá-lo e o soltarei”.\nNarrador 1: 23Eles, porém, continuaram a gritar com toda a força, pedindo que fosse crucificado. E a gritaria deles aumentava sempre mais. 24Então Pilatos decidiu que fosse feito o que eles pediam. 25Soltou o homem que eles queriam — aquele que fora preso por revolta e homicídio — e entregou Jesus à vontade deles.\n\n26Enquanto levavam Jesus, pegaram um certo Simão, de Cirene, que voltava do campo, e impuseram-lhe a cruz para carregá-la atrás de Jesus. 27Seguia-o uma grande multidão do povo e de mulheres que batiam no peito e choravam por ele. 28Jesus, porém, voltou-se e disse:\n† “Filhas de Jerusalém, não choreis por mim! Chorai por vós mesmas e por vossos filhos!29Porque dias virão em que se dirá: ‘Felizes as mulheres que nunca tiveram filhos, os ventres que nunca deram à luz e os seios que nunca amamentaram’. 30Então começarão a pedir às montanhas: ‘Caí sobre nós! e às colinas: ‘Escondei-nos!’ 31Porque, se fazem assim com a árvore verde, o que não farão com a árvore seca?”\n\nNarrador 1: 32Levavam também outros dois malfeitores para serem mortos junto com Jesus. 33Quando chegaram ao lugar chamado “Calvário”, ali crucificaram Jesus e os malfeitores: um à sua direita e outro à sua esquerda. 34Jesus dizia:\n† “Pai, perdoa-lhes! Eles não sabem o que fazem!”\nNarrador 1: Depois fizeram um sorteio, repartindo entre si as roupas de Jesus. 35O povo permanecia lá, olhando. E até os chefes zombavam, dizendo:\n— “A outros ele salvou. Salve-se a si mesmo, se, de fato, é o Cristo de Deus, o Escolhido!”\nNarrador 1: 36Os soldados também caçoavam dele; aproximavam-se, ofereciam-lhe vinagre,37e diziam:\n— “Se és o rei dos judeus, salva-te a ti mesmo!”\nNarrador 1: 38Acima dele havia um letreiro:\nNarrador 3: “Este é o Rei dos Judeus”.\nNarrador 1: 39Um dos malfeitores crucificados o insultava, dizendo:\nNarrador 3: “Tu não és o Cristo? Salva-te a ti mesmo e a nós!”\nNarrador 1: 40Mas o outro o repreendeu, dizendo:\nNarrador 2: “Nem sequer temes a Deus, tu que sofres a mesma condenação? 41Para nós, é justo, porque estamos recebendo o que merecemos; mas ele não fez nada de mal”.\nNarrador 1: 42E acrescentou:\nNarrador 2: “Jesus, lembra-te de mim, quando entrares no teu reinado”.\nNarrador 1: 43Jesus lhe respondeu:\n† “Em verdade eu te digo: ainda hoje estarás comigo no Paraíso”.\nNarrador 1: 44Já era mais ou menos meio-dia e uma escuridão cobriu toda a terra até as três horas da tarde, 45pois o sol parou de brilhar. A cortina do santuário rasgou-se pelo meio, 46e Jesus deu um forte grito:\n† “Pai, em tuas mãos entrego o meu espírito”.\nNarrador 1: Dizendo isso, expirou.\n(Todos se ajoelham um instante)\nNarrador 1: 47O oficial do exército romano viu o que acontecera e glorificou a Deus, dizendo:\nNarrador 2: “De fato! Este homem era justo!”\nNarrador 1: 48E as multidões, que tinham acorrido para assistir, viram o que havia acontecido e voltaram para casa, batendo no peito. 49Todos os conhecidos de Jesus, bem como as mulheres que o acompanhavam desde a Galileia, ficaram a distância, olhando essas coisas.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-13"
+      ],
+      "observacao": "Paixão (forma breve) do ciclo C; papéis (Narrador 1/2/3, Todos, †) preservados da fonte."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 68, 21. 22",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "O insulto me partiu o coração; não suportei, desfaleci de tanta dor! Eu esperei que alguém de mim tivesse pena, mas foi em vão, pois a ninguém pude encontrar; procurei quem me aliviasse e não achei! Deram-me fel como se fosse um alimento, em minha sede ofereceram-me vinagre!",
+      "textoLatim": "Impropérium exspectávit cor meum, et misériam: et sustínui qui simul contristarétur, et non fuit: consolántem me quaesívi, et non invéni: et dedérunt in escam meam fel, et in siti mea potavérunt me acéto. (Ps. 68, 21. 22)",
+      "melodia": "https://gradualromano.com.br/a/domingo-de-ramos-da-paixao-do-senhor-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-13",
+        "2026-03-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Pela paixão de vosso Filho Unigênito, apressai, Senhor, a hora da nossa reconciliação; concedei-nos, por este único e admirável sacrifício, a misericórdia que não merecemos por nossas obras. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-13",
+        "2026-03-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 26, 42",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Meu Pai, se este cálice não pode passar sem que eu o beba, seja feita a tua vontade!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-13",
+        "2026-03-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 26, 42",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Meu Pai, se este cálice não pode passar sem que eu o beba, seja feita a tua vontade!",
+      "textoLatim": "Pater, si non potest hic calix transíre, nisi bibam illum: fiat volúntas tua. (Mt. 26, 42; ℣. Ps. 21, 2. 3. 5. 7. 15cd. 17ab. 17c-18. 22. 23. 24. 28. 30c-31a. 31b-32 vel Ps. 115, 10. 11. 12. 13. 14. 15. 16ab. 16c-17. 18. 19)",
+      "melodia": "https://gradualromano.com.br/a/domingo-de-ramos-da-paixao-do-senhor-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-13",
+        "2026-03-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Saciados pelo vosso sacramento, nós vos pedimos, Senhor: como pela morte de vosso Filho nos destes esperar o que cremos, dai-nos, pela sua ressurreição, alcançar o que buscamos. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-13",
+        "2026-03-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho_procissao",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Mc 11, 1-10",
+      "titulo": "Evangelho antes da Procissão de Ramos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nQuando se aproximaram de Jerusalém,\nna altura de Betfagé e de Betânia,\njunto ao monte das Oliveiras,\nJesus enviou dois discípulos,\n2dizendo: “Ide até o povoado que está em frente,\ne logo que ali entrardes,\nencontrareis amarrado um jumentinho\nque nunca foi montado.\nDesamarrai-o e trazei-o aqui!\n3Se alguém disser: ʽPor que fazeis isso?ʼ\ndizei: ʽO Senhor precisa dele,\nmas logo o mandará de volta.ʼ”\n4Eles foram e encontraram um jumentinho amarrado\njunto de uma porta, do lado de fora, na rua,\ne o desamarraram.\n5Alguns dos que estavam ali disseram:\n“O que estais fazendo,\ndesamarrando esse jumentinho?”\n6Os discípulos responderam como Jesus havia dito,\ne eles permitiram.\n7Levaram então o jumentinho a Jesus,\ncolocaram sobre ele seus mantos, e Jesus montou.\n8Muitos estenderam seus mantos pelo caminho,\noutros espalharam ramos que haviam apanhado nos campos.\n9Os que iam na frente e os que vinham atrás gritavam:\n“Hosana! Bendito o que vem em nome do Senhor!\n10Bendito seja o reino que vem,\no reino de nosso pai Davi!\nHosana no mais alto dos céus!”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-03-28",
+        "2024-03-24"
+      ],
+      "observacao": "Evangelho da Procissão de Ramos (ciclo B)."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "breve",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Mc 15, 1-39",
+      "titulo": "Paixão de Nosso Senhor Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Paixão de Nosso Senhor Jesus Cristo segundo Marcos\n\nNarrador 1:\nLogo pela manhã, os sumos sacerdotes, com os anciãos, os mestres da Lei e todo o Sinédrio, reuniram-se e tomaram uma decisão. Levaram Jesus amarrado e o entregaram a Pilatos. 2E Pilatos o interrogou:\n\nLeitor 1: “Tu és o rei dos judeus?”\n\nNarrador 1: Jesus respondeu:\n\n† — “Tu o dizes”.\n\nNarrador 1: 3E os sumos sacerdotes faziam muitas acusações contra Jesus. 4Pilatos o interrogou novamente:\n\nLeitor 1: “Nada tens a responder? Vê de quanta coisa te acusam!”\n\nNarrador 1: 5Mas Jesus não respondeu mais nada, de modo que Pilatos ficou admirado. 6Por ocasião da Páscoa, Pilatos soltava o prisioneiro que eles pedissem. 7Havia então um preso, chamado Barrabás, entre os bandidos, que, numa revolta, tinha cometido um assassinato. 8A multidão subiu a Pilatos e começou a pedir que ele fizesse como era costume. 9Pilatos perguntou:\n\nLeitor 1: “Vós quereis que eu solte o rei dos judeus?”\n\nNarrador 2: 10Ele bem sabia que os sumos sacerdotes haviam entregado Jesus por inveja. 11Porém, os sumos sacerdotes instigaram a multidão para que Pilatos lhes soltasse Barrabás. 12Pilatos perguntou de novo:\n\nLeitor 1: “Que quereis então que eu faça com o rei dos judeus?”\n\nNarrador 2: 13Mas eles tornaram a gritar:\n\nTodos: — “Crucifica-o!”\n\nNarrador 2: 14Pilatos perguntou:\n\nLeitor 1: “Mas, que mal ele fez?”\n\nNarrador 2: Eles, porém, gritaram com mais força:\n\nTodos: — “Crucifica-o!”\n\nNarrador 2: 15Pilatos, querendo satisfazer a multidão, soltou Barrabás, mandou flagelar Jesus e o entregou para ser crucificado. 16Então os soldados o levaram para dentro do palácio, isto é, o pretório, e convocaram toda a tropa. 17Vestiram Jesus com um manto vermelho, teceram uma coroa de espinhos e a puseram em sua cabeça. 18E começaram a saudá-lo:\n\nTodos: — “Salve, rei dos judeus!”\n\nNarrador 1: 19Batiam-lhe na cabeça com uma vara. Cuspiam nele e, dobrando os joelhos, prostravam-se diante dele. 20Depois de zombarem de Jesus, tiraram-lhe o manto vermelho, vestiram-no de novo com suas próprias roupas e o levaram para fora, a fim de crucificá-lo.\n\nNarrador 2: 21Os soldados obrigaram um certo Simão de Cirene, pai de Alexandre e de Rufo, que voltava do campo, a carregar a cruz. 22Levaram Jesus para o lugar chamado Gólgota, que quer dizer “Calvário”. 23Deram-lhe vinho misturado com mirra, mas ele não o tomou. 24Então o crucificaram e repartiram as suas roupas, tirando a sorte, para ver que parte caberia a cada um.\n\nNarrador 1: 25Eram nove horas da manhã quando o crucificaram. 26E ali estava uma inscrição com o motivo de sua condenação: “O Rei dos Judeus”. 27Com Jesus foram crucificados dois ladrões, um à direita e outro à esquerda.(28) 29Os que por ali passavam o insultavam, balançando a cabeça e dizendo:\n\nTodos: — “Ah! Tu que destróis o Templo e o reconstróis em três dias, 30salva-te a ti mesmo, descendo da cruz!”\n\nNarrador 1: 31Do mesmo modo, os sumos sacerdotes, com os mestres da Lei, zombavam entre si, dizendo:\n\nTodos: — “A outros salvou, a si mesmo não pode salvar!” 32O Messias, o rei de Israel... que desça agora da cruz, para que vejamos e acreditemos!”\n\nNarrador 2: Os que foram crucificados com ele também o insultavam. 33Quando chegou o meio-dia, houve escuridão sobre toda a terra, até as três horas da tarde. 34Pelas três da tarde, Jesus gritou com voz forte:\n\n† — “Eloi, Eloi, lamá sabactâni?”\n\nNarrador 2: Que quer dizer:\n\n† — “Meu Deus, meu Deus, por que me abandonaste?”\n\nNarrador 2: 35Alguns dos que estavam ali perto, ouvindo-o, disseram:\n\nTodos: — “Vejam, ele está chamando Elias!”\n\nNarrador 2: 36Alguém correu e embebeu uma esponja em vinagre, colocou-a na ponta de uma vara e lhe deu de beber, dizendo:\n\nTodos: — “Deixai! Vamos ver se Elias vem tirá-lo da cruz”.\n\nNarrador 1: 37Então Jesus deu um forte grito e expirou. (Todos se ajoelham um instante) 38Nesse momento, a cortina do santuário rasgou-se de alto a baixo, em duas partes. 39Quando o oficial do exército, que estava bem em frente dele, viu como Jesus havia expirado, disse:\n\nTodos: — “Na verdade, este homem era Filho de Deus!”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-03-28",
+        "2024-03-24"
+      ],
+      "observacao": "Paixão (forma breve) do ciclo B; papéis (Narrador 1/2, Leitor 1, Todos, †) preservados da fonte."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-03-29",
+      "slot": "",
+      "descricao": "H1 do PT = “Domingo de Ramos da Paixão do Senhor” (dia-título do sistema = “Domingo de Ramos e da Paixão do Senhor”)."
+    },
+    {
+      "data": "2026-03-29",
+      "slot": "evangelho_procissao/evangelho",
+      "descricao": "PT traz dois evangelhos: o da Procissão de Ramos (Mt 21, 1-11) e a Paixão (Mt 27, 11-54, forma breve). Ambos variam por ciclo (A/B/C)."
+    },
+    {
+      "data": "2025-04-13",
+      "slot": "evangelho_procissao/evangelho",
+      "descricao": "Domingo de Ramos (ciclo C): procissão Lc 19,28-40; Paixão Lc 23,1-49 (forma breve)."
+    }
+  ]
+}

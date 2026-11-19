@@ -1,0 +1,124 @@
+{
+  "slug": "tc-s2-qua",
+  "nome": "Quarta-feira da 2ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Sm 17, 32-33. 37. 40-51",
+      "titulo": "Leitura do Primeiro Livro de Samuel",
+      "refrao": "",
+      "texto": "Leitura do Primeiro Livro de Samuel\n\nNaqueles dias, 32Davi foi conduzido a Saul e lhe disse: “Ninguém desanime por causa desse filisteu! Eu, teu servo, lutarei contra ele”. 33Mas Saul ponderou: “Não poderás enfrentar esse filisteu, pois tu és só ainda um jovem, e ele é um homem de guerra desde a sua mocidade”. 37Davi respondeu: “O Senhor me livrou das garras do leão e das garras do urso. Ele me salvará também das mãos deste filisteu”. Então Saul disse a Davi: “Vai, e que o Senhor esteja contigo”. 40Em seguida, tomou o seu cajado, escolheu no regato cinco pedras bem lisas e colocou-as no seu alforje de pastor, que lhe servia de bolsa para guardar pedras. Depois, com a sua funda na mão, avançou contra o filisteu.\n\n41Este, que se vinha aproximando mais e mais, precedido do seu escudeiro, 42quando pôde ver bem Davi desprezou-o, porque era muito jovem, ruivo e de bela aparência. 43E lhe disse: “Sou por acaso um cão, para vires a mim com um cajado?” E o filisteu amaldiçoou Davi em nome de seus deuses. 44E acrescentou: “Vem, e eu darei a tua carne às aves do céu e aos animais da terra!” 45Davi respondeu: “Tu vens a mim com espada, lança e escudo; eu, porém, vou a ti em nome do Senhor Todo-poderoso, o Deus dos exércitos de Israel que tu insultaste! 46Hoje mesmo, o Senhor te entregará em minhas mãos, e te abaterei e te cortarei a cabeça, e darei o teu cadáver e os cadáveres do exército dos filisteus às aves do céu e aos animais da terra, para que toda a terra saiba que há um Deus em Israel. 47E toda esta multidão de homens conhecerá que não é pela espada nem pela lança que o Senhor concede a vitória; porque o Senhor é o árbitro da guerra, e ele vos entregará em nossas mãos”. 48Logo que o filisteu avançou e marchou em direção a Davi, este saiu das linhas de formação e correu ao encontro do filisteu. 49Davi meteu, então, a mão no alforje, apanhou uma pedra e arremessou-a com a funda, atingindo o filisteu na fronte com tanta força, que a pedra se encravou na sua testa e o gigante tombou com o rosto em terra.\n\n50E assim Davi venceu o filisteu, ferindo-o de morte com uma funda e uma pedra. 51E, como não tinha espada na mão, correu para o filisteu, chegou junto dele, arrancou-lhe a espada da bainha e acabou de matá-lo, cortando-lhe a cabeça. Vendo morto o seu guerreiro mais valente, os filisteus fugiram.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-21"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Hb 7, 1-3. 15-17",
+      "titulo": "Leitura da Carta aos Hebreus",
+      "refrao": "",
+      "texto": "Leitura da Carta aos Hebreus\n\nIrmãos, 1Melquisedec, rei de Salém, sacerdote de Deus Altíssimo, saiu ao encontro de Abraão, quando esse regressava do combate contra os reis, e o abençoou. 2Foi a ele que Abraão entregou o dízimo de tudo. E o seu nome significa, em primeiro lugar, “Rei de Justiça”; e, depois: “Rei de Salém”, o que quer dizer, “Rei da Paz”.\n\n3Sem pai, sem mãe, sem genealogia, sem início de dias, nem fim de vida! É assim que ele se assemelha ao Filho de Deus e permanece sacerdote para sempre. 15Isto se torna ainda mais evidente, quando surge um outro sacerdote, semelhante a Melquisedec, 16não em virtude de uma prescrição de ordem carnal, mas segundo a força de uma vida imperecível. 17Pois diz o testemunho: “Tu és sacerdote para sempre na ordem de Melquisedec”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-22"
+      ],
+      "observacao": "Ferial I. Confirmado em 2023-01-18 e 2021-01-20 (ímpares)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 143(144), 1. 2. 9-10 (R. 1a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Bendito seja o Senhor, meu rochedo!",
+      "texto": "Bendito seja o Senhor, meu rochedo, que adestrou minhas mãos para a luta, e os meus dedos treinou para a guerra!\nEle é meu amor, meu refúgio, libertador, fortaleza e abrigo; é meu escudo: é nele que espero, ele submete as nações a meus pés.\nUm canto novo, meu Deus, vou cantar-vos, nas dez cordas da harpa louvar-vos, a vós que dais a vitória aos reis e salvais vosso servo Davi.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/mKFszHwhXYs?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 109(110), 1. 2. 3. 4 (R. 4bc)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Tu és sacerdote eternamente segundo a ordem do rei Melquisedec!",
+      "texto": "Palavra do Senhor ao meu Senhor: “Assenta-te ao lado meu direito até que eu ponha os inimigos teus como escabelo por debaixo de teus pés!”\nO Senhor estenderá desde Sião vosso cetro de poder, pois Ele diz: “Domina com vigor teus inimigos;\ntu és príncipe desde o dia em que nasceste; na glória e esplendor da santidade, como o orvalho, antes da aurora, eu te gerei!”\nJurou o Senhor e manterá sua palavra: “Tu és sacerdote eternamente, segundo a ordem do rei Melquisedec!”",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/8mfO-PUAArc?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-22"
+      ],
+      "observacao": "Ferial I. Confirmado em 2023-01-18 e 2021-01-20 (ímpares)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Mt 4, 23",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Jesus pregava a Boa-nova, o Reino anunciando, e curava toda espécie de doenças entre o povo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 3, 1-6",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 1Jesus entrou de novo na sinagoga. Havia ali um homem com a mão seca. 2Alguns o observavam para ver se haveria de curar em dia de sábado, para poderem acusá-lo. 3Jesus disse ao homem da mão seca: “Levanta-te e fica aqui no meio!” 4E perguntou-lhes: “É permitido no sábado fazer o bem ou fazer o mal? Salvar uma vida ou deixá-la morrer?” Mas eles nada disseram. 5Jesus, então, olhou ao seu redor, cheio de ira e tristeza, porque eram duros de coração; e disse ao homem: “Estende a mão”. Ele a estendeu e a mão ficou curada. 6Ao saírem, os fariseus com os partidários de Herodes, imediatamente tramaram, contra Jesus, a maneira como haveriam de matá-lo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-21"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-01-21",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras ferais atribuídas à féria; Santa Inês (memória, ordemDestaque 40) tem antífonas/orações próprias. As antífonas/gradual da féria são a extensão do 2º Domingo (não visíveis no HTML de 2026, pois a memória as substituiu)."
+    }
+  ]
+}

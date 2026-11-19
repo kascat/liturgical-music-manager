@@ -1,0 +1,263 @@
+{
+  "slug": "santo-ireneu-bispo-martir-e-doutor-da-igreja",
+  "nome": "Santo Ireneu, bispo, mártir e doutor da Igreja",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Ml 2, 6",
+      "titulo": "Antífona de entrada (missal)",
+      "refrao": "",
+      "texto": "A lei da verdade estava em sua boca, e maldade não se achava em seus lábios. Na paz e na justiça caminhou comigo, e a muitos ele afastou da iniquidade.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-06-28",
+        "2022-06-28",
+        "2023-06-28",
+        "2024-06-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 84, 9 e 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Quero ouvir o que o Senhor irá falar: é a paz que ele vai anunciar; a paz para seu povo e seus amigos, para os que voltam ao Senhor seu coração. Sl. Favorecestes, ó Senhor, a vossa terra, libertastes os cativos de Jacó.",
+      "textoLatim": "Loquétur Dóminus pacem in plebem suam: et super sanctos suos, et in eos qui convertúntur ad ipsum. Ps. Benedixísti, Dómine, terram tuam: avertísti captivitátem Iacob. (Ps. 84, 9 et 2)",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-06-28",
+        "2022-06-28",
+        "2023-06-28",
+        "2024-06-28"
+      ],
+      "observacao": "",
+      "melodia": "https://gradualromano.com.br/a/santo-irineu-bispo-e-martir-entrada-abc"
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, concedestes ao bispo Santo Irineu firmar de modo feliz a verdadeira doutrina e a paz da Igreja; concedei, por sua intercessão, que, renovados pela fé e pela caridade,nos apliquemos sempre em promover a unidade e a concórdia.Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-06-28",
+        "2022-06-28",
+        "2023-06-28",
+        "2024-06-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "2Rs 25, 1-12",
+      "titulo": "Leitura do Segundo Livro dos Reis",
+      "refrao": "",
+      "texto": "Leitura do Segundo Livro dos Reis\n\n1No nono ano do reinado de Sedecias, no dia dez do décimo mês, Nabucodonosor, rei da Babilônia, veio atacar Jerusalém com todo o seu exército. Puseram-lhe um cerco e construíram torres de assalto ao seu redor. 2A cidade ficou sitiada e rodeada de valas até ao décimo primeiro ano do reinado de Sedecias. 3No dia nove do quarto mês, quando a fome se agravava na cidade e a população não tinha mais o que comer, 4abriram uma brecha na muralha da cidade. Então o rei fugiu de noite, com todos os guerreiros, pela porta entre os dois muros, perto do jardim real, se bem que os caldeus cercavam a cidade, e seguiram pela estrada que conduz à Araba.\n\n5Mas o exército dos caldeus perseguiu o rei e alcançou-o na planície de Jericó, enquanto todo o seu exército se dispersou e o abandonou. 6Os caldeus prenderam o rei e levaram-no a Rebla, à presença do rei da Babilônia, que pronunciou sentença contra ele. 7Matou os filhos de Sedecias, na sua presença, vazou-lhe os olhos e, preso com uma corrente de bronze, levou-o para a Babilônia. 8No dia sete do quinto mês, data que corresponde ao ano dezenove do reinado de Nabucodonosor, rei da Babilônia, Nabuzardã, comandante da guarda e oficial do rei da Babilônia, fez a sua entrada em Jerusalém.\n\n9Ele incendiou o templo do Senhor e o palácio do rei e entregou às chamas todas as casas e os edifícios de Jerusalém. 10Todo o exército dos caldeus, que acompanhava o comandante da guarda, destruiu as muralhas que rodeavam Jerusalém. 11Nabuzardã, comandante da guarda, exilou o resto da população que tinha ficado na cidade, os desertores que se tinham passado ao rei da Babilônia e o resto do povo. 12E, dos pobres do país, o comandante da guarda deixou uma parte, como vinhateiros e agricultores.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-06-28"
+      ],
+      "observacao": "leituras aparentemente ferais (verificar roteamento)"
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 136",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Que se prenda a minha língua ao céu da boca, se de ti Jerusalém, eu me esquecer!",
+      "texto": "Junto aos rios da Babilônia nos sentávamos chorando, com saudades de Sião. Nos salgueiros por ali penduramos nossas harpas.\nPois foi lá que os opressores nos pediram nossos cânticos; nossos guardas exigiam alegria na tristeza: “Cantai hoje para nós algum canto de Sião!”\nComo havemos de cantar os cantares do Senhor numa terra estrangeira? Se de ti, Jerusalém, algum dia eu me esquecer, que resseque a minha mão!\nQue se cole a minha língua e se prenda ao céu da boca, se de ti não me lembrar! Se não for Jerusalém minha grande alegria!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-06-28"
+      ],
+      "observacao": "leituras aparentemente ferais (verificar roteamento)",
+      "video": "https://www.youtube.com/embed/ylXl6qEZ8pM?rel=0"
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 8, 17",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "O Cristo tomou sobre si nossas dores, carregou em seu corpo as nossas fraquezas.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-06-28"
+      ],
+      "observacao": "leituras aparentemente ferais (verificar roteamento)"
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 8, 1-4",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\n1Tendo Jesus descido do monte, numerosas multidões o seguiam. 2Eis que um leproso se aproximou e se ajoelhou diante dele, dizendo: “Senhor, se queres, tu tens o poder de me purificar”. 3Jesus estendeu a mão, tocou nele e disse: “Eu quero, fica limpo”. No mesmo instante, o homem ficou curado da lepra. 4Então Jesus lhe disse: “Olha, não digas nada a ninguém, mas vai mostrar-te ao sacerdote, e faze a oferta que Moisés ordenou, para servir de testemunho para eles”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-06-28"
+      ],
+      "observacao": "leituras aparentemente ferais (verificar roteamento)"
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 15, 7. 8",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Eu bendigo o Senhor, que me aconselha, e até de noite me adverte o coração. Tenho sempre o Senhor ante meus olhos, pois se o tenho a meu lado não vacilo.",
+      "textoLatim": "Benedícam Dóminum, qui mihi tríbuit intelléctum: providébam Deum in conspéctu meo semper: quóniam a dextris est mihi, ne commóvear. (Ps. 15, 7. 8)",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-06-28",
+        "2022-06-28",
+        "2023-06-28",
+        "2024-06-28"
+      ],
+      "observacao": "",
+      "melodia": "https://gradualromano.com.br/a/santo-irineu-bispo-e-martir-ofertorio-abc"
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, este sacrifício que vos oferecemos com alegria, na comemoração do martírio de Santo Irineu, vos glorifique e nos leve a amar a verdade para guardarmos íntegra a fé da Igreja e inabalável a sua unidade. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-06-28",
+        "2022-06-28",
+        "2023-06-28",
+        "2024-06-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Jo 15, 4-5",
+      "titulo": "Antífona da Comunhão (missal)",
+      "refrao": "",
+      "texto": "Permanecei em mim e eu permanecerei em vós, diz o Senhor. Aquele que permanece em mim e eu nele, esse dá muito fruto.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-06-28",
+        "2022-06-28",
+        "2023-06-28",
+        "2024-06-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 10, 27",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "O que vos digo no escuro, dizei-o à luz do dia; o que vos é sussurrado ao ouvido, proclamai-o sobre os telhados, diz o Senhor.",
+      "textoLatim": "Quod dico vobis in ténebris, dícite in lúmine, dicit Dóminus: et quod in aure audítis, praedicáte super tecta. (Mt. 10, 27; ℣. Ps. 125, 1. 2ab. 2cd. 3. 4. 5. 6ab. 6cd)",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-06-28",
+        "2022-06-28",
+        "2023-06-28",
+        "2024-06-28"
+      ],
+      "observacao": "",
+      "melodia": "https://gradualromano.com.br/a/santo-irineu-bispo-e-martir-comunhao-abc"
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor misericordioso, por estes santos mistérios, aumentai em nós aquela fé que, mantida até à morte, coroou de glória o bispo Santo Irineu; e concedei-nos também que sejamos justificados, vivendo fielmente a mesma fé. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-06-28",
+        "2022-06-28",
+        "2023-06-28",
+        "2024-06-28"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2024-06-28",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras aparentemente ferais (do dia), não próprias do santo e variáveis por ano; registradas no slug do santo com ressalva para roteamento à féria."
+    }
+  ],
+  "categorias": [
+    "comum-martires",
+    "comum-pastores",
+    "comum-doutores"
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "slug": "nossa-senhora-da-conceicao-aparecida",
+  "nome": "Nossa Senhora da Conceição Aparecida",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Is 61, 10",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Exulto de alegria no Senhor e minha alma regozija-se em meu Deus; ele me vestiu com as vestes da salvação, envolveu-me com o manto da justiça e adornou-me como uma noiva com suas joias.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-10-12",
+        "2025-10-12"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Is 61, 10; Cf. LH: Sl 29, 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Exulto de alegria no Senhor e minha alma regozija-se em meu Deus; ele me vestiu com as vestes da salvação, envolveu-me com o manto da justiça e adornou-me como uma noiva com suas joias. Sl. Eu vos exalto, ó Senhor, pois me livrastes, e não deixastes rir de mim meus inimigos!",
+      "textoLatim": "Gaudens gaudébo in Dómino et exsultábit ánima mea in Deo meo: quia índuit me vestiméntis salútis, et induménto iustítiae circúmdedit me, quasi sponsam ornátam monílibus suis. Ps. Exaltábo te, Dómine, quóniam suscepísti me: nec delectásti inimícos meos super me. (Is. 61, 10; Ps. 29)",
+      "melodia": "https://gradualromano.com.br/a/nossa-senhora-da-conceicao-aparecida-padroeira-do-brasil-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-10-12",
+        "2025-10-12"
+      ],
+      "observacao": "Em 2024 o link de melodia apontava para `imaculada-conceicao-de-nossa-senhora-entrada-abc` (slug antigo do Gradual Romano); texto igual."
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus todo-poderoso, ao rendermos culto à Imaculada Conceição de Maria, Mãe de Deus e Senhora nossa, concedei que o povo brasileiro, vivendo na paz e na justiça, possa chegar um dia à pátria definitiva. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-10-12",
+        "2025-10-12"
+      ],
+      "observacao": "Em 2021 a coleta trazia “fiel à sua vocação e” (redação antiga)."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Est 5, 1b-2; 7, 2b-3",
+      "titulo": "Leitura do Livro de Ester",
+      "refrao": "",
+      "texto": "Leitura do Livro de Ester\n\nEster revestiu-se com vestes de rainha e foi colocar-se no vestíbulo interno do palácio real, frente à residência do rei. O rei estava sentado no trono real, na sala do trono, frente à entrada. 2Ao ver a rainha Ester parada no vestíbulo, olhou para ela com agrado e estendeu-lhe o cetro de ouro que tinha na mão, e Ester aproximou-se para tocar a ponta do cetro.\n\n7, 2bEntão, o rei lhe disse: “O que me pedes, Ester; o que queres que eu faça? Ainda que me pedisses a metade do meu reino, ela te seria concedida”. 3Ester respondeu-lhe: “Se ganhei as tuas boas graças, ó rei, e se for de teu agrado, concede-me a vida — eis o meu pedido! — e a vida do meu povo — eis o meu desejo!”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-12",
+        "2024-10-12",
+        "2025-10-12"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 44(45), 11-12a. 12b-13. 14-15a. 15b-16 (R. 11. 12a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Escutai, minha filha, olhai, ouvi isto: que o Rei se encante com vossa beleza!",
+      "texto": "Escutai, minha filha, olhai, ouvi isto: “Esquecei vosso povo e a casa paterna! Que o Rei se encante com vossa beleza! Prestai-lhe homenagem: é vosso Senhor!\nO povo de Tiro vos traz seus presentes, os grandes do povo vos pedem favores. Majestosa, a princesa real vem chegando, vestida de ricos brocados de ouro.\nEm vestes vistosas ao Rei se dirige, e as virgens amigas lhe formam cortejo; entre cantos de festa e com grande alegria, ingressam, então, no palácio real”.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/Z40L3q-TASA?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-12",
+        "2024-10-12",
+        "2025-10-12"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Ap 12, 1. 5. 13a. 15-16a",
+      "titulo": "Leitura do Livro do Apocalipse de São João",
+      "refrao": "",
+      "texto": "Leitura do Livro do Apocalipse de São João\n\nApareceu no céu um grande sinal: uma mulher vestida do sol, tendo a lua debaixo dos pés e sobre a cabeça uma coroa de doze estrelas. 5E ela deu à luz um filho homem, que veio para governar todas as nações com cetro de ferro. Mas o filho foi levado para junto de Deus e do seu trono. 13aQuando viu que tinha sido expulso para a terra, o dragão começou a perseguir a mulher que tinha dado à luz o menino.\n\n15A serpente, então, vomitou como um rio de água atrás da mulher, a fim de a submergir. 16aA terra, porém, veio em socorro da mulher.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-12",
+        "2024-10-12",
+        "2025-10-12"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 2, 5b",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Disse a Mãe de Jesus aos serventes: “fazei tudo o que Ele disser!”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-12",
+        "2024-10-12",
+        "2025-10-12"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 2, 1-11",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\nNaquele tempo, 1houve um casamento em Caná da Galileia. A mãe de Jesus estava presente. 2Também Jesus e seus discípulos tinham sido convidados para o casamento. 3Como o vinho veio a faltar, a mãe de Jesus lhe disse: “Eles não têm mais vinho”.\n\n4Jesus respondeu-lhe: “Mulher, por que dizes isto a mim? Minha hora ainda não chegou”. 5Sua mãe disse aos que estavam servindo: “Fazei o que ele vos disser”. 6Estavam seis talhas de pedra colocadas aí para a purificação que os judeus costumam fazer. Em cada uma delas cabiam mais ou menos cem litros.\n\n7Jesus disse aos que estavam servindo: “Enchei as talhas de água”. Encheram-nas até a boca. 8Jesus disse: “Agora tirai e levai ao mestre-sala”. E eles levaram. 9O mestre-sala experimentou a água, que se tinha transformado em vinho. Ele não sabia de onde vinha, mas os que estavam servindo sabiam, pois eram eles que tinham tirado a água.\n\n10O mestre-sala chamou então o noivo e lhe disse: “Todo mundo serve primeiro o vinho melhor e, quando os convidados já estão embriagados, serve o vinho menos bom. Mas tu guardaste o vinho melhor até agora!” 11Este foi o início dos sinais de Jesus. Ele o realizou em Caná da Galileia e manifestou a sua glória, e seus discípulos creram nele.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-12",
+        "2024-10-12",
+        "2025-10-12"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Oração Ave-Maria",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Ave Maria cheia de graça, o Senhor é convosco, bendita sois vós entre as mulheres, aleluia.",
+      "textoLatim": "Ave María, grátia plena: Dóminus tecum: benedícta tu in muliéribus, allelúia. (Luc. 1, 28)",
+      "melodia": "https://gradualromano.com.br/a/nossa-senhora-da-conceicao-aparecida-padroeira-do-brasil-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-10-12",
+        "2025-10-12"
+      ],
+      "observacao": "Em 2024 o link de melodia vinha no formato `antifona?celebracao=...&tipo=ofertorio...` (slug antigo do Gradual Romano); texto igual."
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Acolhei, ó Deus, as preces e oferendas apresentadas na festa da Virgem Maria, Mãe de Jesus Cristo, vosso Filho; concedei que elas vos sejam agradáveis e nos tragam a graça da vossa proteção. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-10-12",
+        "2025-10-12"
+      ],
+      "observacao": "Em 2021 dizia “apresentadas em honra de Maria” (redação antiga)."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Pr 31, 28. 15",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Seus filhos se erguem, para proclamá-la Bem-aventurada. Ela se levanta antes da aurora para dar o alimento a cada um.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-10-12",
+        "2025-10-12"
+      ],
+      "observacao": "A fonte traz “Bem-aventurada.Ela” (sem espaço); normalizado."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 86, 3; Lc 1, 49",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Coisas gloriosas dizem de vós, ó Virgem Maria, porque o Poderoso fez em vós maravilhas.",
+      "textoLatim": "Gloriósa dicta sunt de te, María: quia fecit tibi magna qui potens est. (Ps. 86, 3; Luc. 1, 49; ℣. Cant. Magníficat, Lc. 1, 46-47. 48. 50. 51. 52. 53. 54. 55)",
+      "melodia": "https://gradualromano.com.br/a/nossa-senhora-da-conceicao-aparecida-padroeira-do-brasil-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-10-12",
+        "2025-10-12"
+      ],
+      "observacao": "Em 2024 o link de melodia apontava para `imaculada-conceicao-de-nossa-senhora-comunhao-abc`; texto igual."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Alimentados com o Corpo e o Sangue do vosso Filho, nós vos suplicamos, ó Deus: dai ao vosso povo, sob o olhar de Nossa Senhora da Conceição Aparecida, empenhar-se nas tarefas de cada dia para a propagação do vosso reino. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-10-12",
+        "2025-10-12"
+      ],
+      "observacao": "Em 2021 dizia “irmanar-se ... para a construção do vosso reino” (redação antiga)."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2021-10-12",
+      "slot": "geral",
+      "descricao": "Redação mais antiga (entrada “Com grande alegria rejubilo-me…”; coleta com “fiel à sua vocação”; sobre as oferendas “em honra de Maria”; depois da comunhão “construção”). Mantida a redação recente (2024/2025)."
+    },
+    {
+      "data": "2024-10-12",
+      "slot": "melodia",
+      "descricao": "O Gradual Romano usava o slug `imaculada-conceicao-de-nossa-senhora-*` em 2024; a partir de 2025 passa a `nossa-senhora-da-conceicao-aparecida-padroeira-do-brasil-*`. Guardado o link de 2025."
+    }
+  ],
+  "categorias": [
+    "comum-nossa-senhora"
+  ]
+}

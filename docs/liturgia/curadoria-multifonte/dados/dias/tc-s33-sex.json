@@ -1,0 +1,228 @@
+{
+  "slug": "tc-s33-sex",
+  "nome": "Sexta-feira da 33ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Jr 29, 11. 12. 14",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Meus pensamentos são de paz e não de aflição, diz o Senhor. Vós me invocareis, e hei de escutar-vos, e vos trarei de vosso cativeiro, de onde estiverdes.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-11-18"
+      ],
+      "observacao": "Extensão do 33º Domingo do Tempo Comum (féria); havia memória facultativa da Dedicação das Basílicas de São Pedro e São Paulo. Melodia aponta para o 33º Domingo do TC."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Jr 29, 11. 12. 14; Cf. LH: Sl 84, 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Meus pensamentos são de paz e não de aflição, diz o Senhor. Vós me invocareis, e hei de escutar-vos, e vos trarei de vosso cativeiro, de onde estiverdes. Sl. Favorecestes, ó Senhor, a vossa terra, libertastes os cativos de Jacó.",
+      "textoLatim": "Dicit Dóminus: ego cógito cogitatiónes pacis, et non afflictiónis: invocábitis me, et ego exáudiam vos: et redúcam captivitátem vestram de cunctis locis. Ps. Benedixísti Dómine terram tuam: avertísti captivitátem Iacob. (Ier. 29, 11. 12. 14; Ps. 84)",
+      "melodia": "https://gradualromano.com.br/a/33o-domingo-do-tempo-comum-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-11-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Senhor nosso Deus, fazei que a nossa alegria consista em vos servir de todo o coração, pois só teremos felicidade completa servindo a vós, o criador de todas as coisas. Por nosso Senhor Jesus Cristo, vosso Filho, na unidade do Espírito Santo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-11-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Ap 10, 8-11",
+      "titulo": "Leitura do Livro do Apocalipse de São João",
+      "refrao": "",
+      "texto": "Leitura do Livro do Apocalipse de São João\n\n8Aquela mesma voz do céu, que eu, João, já tinha ouvido, tornou a falar comigo: “Vai. Pega o livrinho aberto da mão do anjo que está de pé sobre o mar e a terra”. 9Eu fui até ao anjo e pedi que me entregasse o livrinho. Ele me falou: “Pega e come. Será amargo no estômago, mas na tua boca, será doce como mel”. 10Peguei da mão do anjo o livrinho e comi-o. Na boca era doce como mel, mas quando o engoli, meu estômago tornou-se amargo. 11Então ele me disse: “Deves profetizar ainda contra outros povos e nações, línguas e reis”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-11-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 118",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Como é doce ao paladar vossa palavra, ó Senhor!",
+      "texto": "Seguindo vossa lei me rejubilo muito mais do que em todas as riquezas.\nMinha alegria é a vossa Aliança, meus conselheiros são os vossos mandamentos.\nA lei de vossa boca, para mim, vale mais do que milhões em ouro e prata.\nComo é doce ao paladar vossa palavra, muito mais doce do que o mel na minha boca!\nVossa palavra é minha herança para sempre, porque ela é que me alegra o coração!\nAbro a boca e aspiro largamente, pois estou ávido de vossos mandamentos.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/g4vfUilP7Es?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-11-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 10, 27",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Minhas ovelhas escutam minha voz, eu as conheço e elas me seguem.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-11-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 19, 45-48",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 45Jesus entrou no Templo e começou a expulsar os vendedores. 46E disse: “Está escrito: ‘Minha casa será casa de oração’. No entanto, vós fizestes dela um antro de ladrões”. 47Jesus ensinava todos os dias no Templo. Os sumos sacerdotes, os mestres da Lei e os notáveis do povo procuravam modo de matá-lo. 48Mas não sabiam o que fazer, porque o povo todo ficava fascinado quando ouvia Jesus falar.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-11-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Concedei, Senhor nosso Deus, que a oferenda colocada sob o vosso olhar nos alcance a graça de vos servir e a recompensa de uma eternidade feliz. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-11-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 72, 28",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Para mim só há um bem: é estar com Deus, é colocar o meu refúgio no Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-11-18"
+      ],
+      "observacao": "O Missal traz 2 opções para a comunhão ferial."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 11, 23. 24",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Em verdade eu vos digo: o que pedirdes em oração, crede que o recebereis, e vos será concedido, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-11-18"
+      ],
+      "observacao": "Segunda opção da antífona da comunhão.",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Mt 21, 13a; 7, 8",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "E disse-lhes: “Está escrito: ‘Minha casa será chamada casa de oração’. Todo aquele que pede, recebe; quem procura, encontra; e para quem bate, a porta será aberta.",
+      "textoLatim": "Domus mea, domus oratiónis vocábitur, dicit Dóminus: in ea omnis, qui petit, áccipit: et qui quaerit, ínvenit, et pulsánti aperiétur. (Mt. 21, 13; ℣. Ps. 83, 2-3a. 3b. 4. 5. 9. 10. 11)",
+      "melodia": "https://gradualromano.com.br/a/33o-domingo-do-tempo-comum-comunhao-feria-6-custom-2",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-11-18"
+      ],
+      "observacao": "Gradual da comunhão próprio da féria (sexta-feira), ligado ao Evangelho (Lc 19, 46)."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Tendo recebido em comunhão o Corpo e o Sangue do vosso Filho, concedei, ó Deus, possa esta Eucaristia, que ele mandou celebrar em sua memória, fazer-nos crescer em caridade. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-11-18"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

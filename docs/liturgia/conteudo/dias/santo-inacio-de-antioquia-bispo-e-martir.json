@@ -1,0 +1,161 @@
+{
+  "slug": "santo-inacio-de-antioquia-bispo-e-martir",
+  "nome": "Santo Inácio de Antioquia, bispo e mártir",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Gl 2, 19-20",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Com Cristo estou pregado na cruz; eu vivo, mas já não sou eu: é Cristo que vive em mim; vivo na fé no Filho de Deus, que me amou e se entregou por mim.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Gl 6, 14; Cf. LH: Sl 131, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Nós, porém, devemos gloriar-nos na cruz de nosso Senhor Jesus Cristo; nele está a salvação, nossa vida e ressurreição; por ele somos salvos e libertos. Sl. Recordai-vos, ó Senhor, do rei Davi e de quanto vos foi ele dedicado.",
+      "textoLatim": "Nos autem gloriári opórtet, in cruce Dómini nostri Iesu Christi: in quo est salus, vita, et resurréctio nostra: per quem salváti, et liberáti sumus. Ps. Meménto, Dómine, David, et omnis mansuetúdinis eius. (Cf. Gal. 6, 14; Ps. 131)",
+      "melodia": "https://gradualromano.com.br/a/santo-inacio-de-antioquia-bispo-e-martir-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus eterno e todo-poderoso, ornais o sagrado corpo da vossa Igreja com o testemunho dos santos mártires; fazei que o glorioso martírio de Santo Inácio de Antioquia, que hoje celebramos, assim como mereceu para ele o esplendor eterno, alcance para nós vossa constante proteção. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 8, 6. 7",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Pouco abaixo de Deus o fizestes, coroando-o de glória e esplendor; vós lhe destes poder sobre tudo, vossas obras aos pés lhe pusestes.",
+      "textoLatim": "Glória et honóre coronásti eum: et constituísti eum super ópera mánuum tuárum, Dómine. (Ps. 8, 6. 7)",
+      "melodia": "https://gradualromano.com.br/a/santo-inacio-de-antioquia-bispo-e-martir-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, recebei com agrado o sacrifício de nossa devoção, assim como acolhestes Santo Inácio de Antioquia, trigo de Cristo, que, triturado pelos tormentos do martírio, se tornou pão sem mistura. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Eu sou trigo de Cristo, serei moído pelos dentes das feras, para tornar-me um pão sem mistura.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Graduale Romanum",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Eu sou trigo de Cristo, serei moído pelos dentes das feras, para tornar-me um pão sem mistura.",
+      "textoLatim": "Fruméntum Christi sum, déntibus bestiárum molar, ut panis mundus invéniar. (Cf. Graduale Romanum: ℣. Ps. 33, 2. 6. 16. 18. 19. 20. 21. 23)",
+      "melodia": "https://gradualromano.com.br/a/santo-inacio-de-antioquia-bispo-e-martir-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-17"
+      ],
+      "observacao": "Missal e Gradual com texto vernáculo idêntico."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor, sejamos revigorados pelo pão celeste que recebemos na celebração do martírio de Santo Inácio de Antioquia, para que não tenhamos apenas o nome de cristãos, mas o sejamos de fato pelas nossas obras. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-17"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-10-17",
+      "slot": "primeira_leitura",
+      "descricao": "Memória com antífonas/orações próprias; leituras ferais (Rm 4, 1-8 / Sl 31 / Lc 12, 1-7) gravadas na féria tc-s28-sex."
+    }
+  ]
+}

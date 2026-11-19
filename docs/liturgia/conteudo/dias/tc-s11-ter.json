@@ -1,0 +1,120 @@
+{
+  "slug": "tc-s11-ter",
+  "nome": "Terça-feira da 11ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Rs 21, 17-29",
+      "titulo": "Leitura do Primeiro Livro dos Reis",
+      "refrao": "",
+      "texto": "Leitura do Primeiro Livro dos Reis\n\nApós a morte de Nabot, 17a palavra do Senhor foi dirigida a Elias, o tesbita, nestes termos: 18“Levanta-te e desce ao encontro de Acab, rei de Israel, que reina em Samaria. Ele está na vinha de Nabot, aonde desceu para dela tomar posse. 19Isto lhe dirás: ‘Assim fala o Senhor: Tu mataste e ainda por cima roubas!’ E acrescentarás: ‘Assim fala o Senhor: No mesmo lugar em que os cães lamberam o sangue de Nabot, lamberão também o teu’”.\n\n20Acab disse a Elias: “Afinal encontraste-me, ó meu inimigo?” Elias respondeu: “Sim, eu te encontrei. Porque te vendeste para fazer o que desagrada ao Senhor, 21farei cair sobre ti a desgraça: varrerei a tua descendência, exterminando todos os homens da casa de Acab, escravos ou livres em Israel. 22Farei com a tua família como fiz com as famílias de Jeroboão, filho de Nabat, e de Baasa, filho de Aías, porque provocaste a minha ira e fizeste Israel pecar.\n\n23Também a respeito de Jezabel o Senhor pronunciou uma sentença: ‘Os cães devorarão Jezabel no campo de Jezrael. 24Os da família de Acab, que morrerem na cidade, serão devorados pelos cães, e os que morrerem no campo, serão comidos pelas aves do céu’”. 25Não houve ninguém que se tenha vendido como Acab, para fazer o que desagrada ao Senhor, porque a isto o incitava sua mulher Jezabel. 26Portou-se de modo abominável, seguindo os ídolos dos amorreus que o Senhor tinha expulsado diante dos filhos de Israel.\n\n27Quando Acab ouviu estas palavras, rasgou as vestes, pôs um cilício sobre a pele e jejuou. Dormia envolto num pano de penitência e andava abatido. 28Então a palavra do Senhor foi dirigida a Elias, o tesbita, nestes termos: 29“Viste como Acab se humilhou diante de mim? Já que ele assim procedeu, não o castigarei durante a sua vida, mas nos dias de seu filho enviarei a desgraça sobre a sua família”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-16"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 50(51), 3-4. 5-6a. 11 e 16 (R. cf. 3a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Misericórdia, ó Senhor, porque pecamos!",
+      "texto": "Tende piedade, ó meu Deus, misericórdia! Na imensidão de vosso amor, purificai-me! Lavai-me todo inteiro do pecado, e apagai completamente a minha culpa!\nEu reconheço toda a minha iniquidade, o meu pecado está sempre à minha frente. Foi contra vós, só contra vós, que eu pequei, e pratiquei o que é mau aos vossos olhos!\nDesviai o vosso olhar dos meus pecados e apagai todas as minhas transgressões! Da morte como pena, libertai-me, e minha língua exaltará vossa justiça!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/gFPZ5giECaQ?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-16"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 13, 34",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Eu vos dou novo preceito: que uns aos outros vos ameis, como eu vos tenho amado.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-17",
+        "2026-06-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 5, 43-48",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, disse Jesus aos seus discípulos: 43“Vós ouvistes o que foi dito: ‘Amarás o teu próximo e odiarás o teu inimigo!’ 44Eu, porém, vos digo: ‘Amai os vossos inimigos e rezai por aqueles que vos perseguem!’ 45Assim, vos tornareis filhos do vosso Pai que está nos céus, porque ele faz nascer o sol sobre maus e bons, e faz cair a chuva sobre justos e injustos. 46Porque, se amais somente aqueles que vos amam, que recompensa tereis? Os cobradores de impostos não fazem a mesma coisa? 47E se saudais somente os vossos irmãos, o que fazeis de extraordinário? Os pagãos não fazem a mesma coisa? 48Portanto, sede perfeitos como o vosso Pai celeste é perfeito”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-17",
+        "2026-06-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "2Cor 8, 1-9",
+      "titulo": "Leitura da Segunda Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Segunda Carta de São Paulo aos Coríntios\n\n1Irmãos, queremos levar ao vosso conhecimento a graça de Deus que foi concedida às Igrejas da Macedônia. 2Com efeito, em meio a grandes tribulações que as provaram, a sua extraordinária alegria e extrema pobreza transbordaram em tesouros de liberalidade.\n\n3Eu sou testemunha de que esses irmãos, segundo os seus recursos e mesmo além dos seus recursos, por sua própria iniciativa 4e com muita insistência, nos pediram a graça de participar da coleta em favor dos santos de Jerusalém. 5E, indo além de nossas expectativas, colocaram-se logo à disposição do Senhor e também à nossa, pela vontade de Deus.\n\n6Por isso solicitamos a Tito que, assim como a iniciou, ele leve a bom termo entre vós essa obra de generosidade. 7E como tendes tudo em abundância – fé, eloquência, ciência, zelo para tudo, e a caridade de que vos demos o exemplo – assim também procurai ser abundantes nesta obra de generosidade.\n\n8Não é uma ordem que estou dando; mas é para testar a sinceridade da vossa caridade que eu lembro a boa vontade de outros. 9Na verdade, conheceis a generosidade de nosso Senhor Jesus Cristo: de rico que era, tornou-se pobre por causa de vós, para que vos torneis ricos, por sua pobreza.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-17"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 145(146), 2. 5-6. 7. 8-9a (R. 2a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Bendize, ó minha alma, ao Senhor!",
+      "texto": "Bendirei ao Senhor toda a vida, cantarei ao meu Deus sem cessar!\nÉ feliz todo homem que busca seu auxílio no Deus de Jacó, e que põe no Senhor a esperança. O Senhor fez o céu e a terra, fez o mar e o que neles existe. O Senhor é fiel para sempre.\nFaz justiça aos que são oprimidos; ele dá alimento aos famintos, é o Senhor quem liberta os cativos.\nO Senhor abre os olhos aos cegos, o Senhor faz erguer-se o caído, o Senhor ama aquele que é justo. É o Senhor quem protege o estrangeiro.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/fVd42s5rH54?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-17"
+      ],
+      "observacao": "Ferial I."
+    }
+  ],
+  "divergencias": []
+}

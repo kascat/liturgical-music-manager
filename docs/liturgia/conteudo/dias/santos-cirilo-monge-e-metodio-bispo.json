@@ -1,0 +1,174 @@
+{
+  "slug": "santos-cirilo-monge-e-metodio-bispo",
+  "nome": "Santos Cirilo, monge, e Metódio, bispo",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Estes são homens santos, que se tornaram amigos de Deus, gloriosos arautos da verdade divina.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-14",
+        "2026-02-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 131, 9. 10 e 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Que se vistam de alegria os vossos santos, e os vossos sacerdotes, de justiça! Por causa de Davi, o vosso servo, não afasteis do vosso Ungido a vossa face! Sl. Recordai-vos, ó Senhor, do rei Davi e de quanto vos foi ele dedicado.",
+      "textoLatim": "Sacerdótes tui, Dómine, índuant iustítiam, et sancti tui exsúltent: propter David servum tuum, non avértas fáciem Christi tui. Ps. Meménto Dómine David: et omnis mansuetúdinis eius. (Ps. 131, 9. 10 et 1)",
+      "melodia": "https://gradualromano.com.br/a/sao-cirilo-monge-e-sao-metodio-bispo-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-14",
+        "2026-02-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, pelos Santos irmãos Cirilo e Metódio, concedestes a luz da verdade aos povos eslavos; dai-nos acolher em nossos corações as palavras da vossa doutrina, e fazei de nós um povo unido na verdadeira fé e no fiel testemunho do Evangelho. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-14",
+        "2026-02-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 17, 28. 32",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Pois salvais, ó Senhor Deus, o povo humilde, mas os olhos dos soberbos humilhais. Quem é deus além de Deus nosso Senhor?",
+      "textoLatim": "Populum húmilem salvum fácies, Dómine, et óculos superbórum humiliábis: quóniam quis Deus praeter te, Dómine? (Ps. 17, 28. 32)",
+      "melodia": "https://gradualromano.com.br/a/sao-cirilo-monge-e-sao-metodio-bispo-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-14",
+        "2026-02-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Acolhei, Senhor, os dons que vos apresentamos na comemoração dos Santos Cirilo e Metódio; concedei que se tornem sinais de uma nova humanidade, reconciliada convosco na caridade e no amor. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-14",
+        "2026-02-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Mc 16, 20",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Os discípulos partiram para pregar o Evangelho. O Senhor os ajudava e confirmava a sua palavra pelos sinais que a acompanhavam.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-14",
+        "2026-02-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 10, 27",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "O que vos digo na escuridão, dizei-o à luz do dia; o que escutais ao pé do ouvido, proclamai-o sobre os telhados, diz o Senhor.",
+      "textoLatim": "Quod dico vobis in ténebris, dícite in lúmine, dicit Dóminus: et quod in aure audítis, praedicáte super tecta. (Mt. 10, 27; ℣. Ps. 125, 1. 2ab. 2cd. 3. 4. 5. 6ab. 6cd)",
+      "melodia": "https://gradualromano.com.br/a/sao-cirilo-monge-e-sao-metodio-bispo-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-14",
+        "2026-02-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Ó Deus, Pai de todas as nações, que nos fizestes herdeiros do eterno banquete e participantes de um único pão e um só Espírito, concedei-nos benigno, na comemoração dos Santos Cirilo e são Metódio, que a multidão de vossos filhos, perseverando na mesma fé, edifique um único reino de justiça e de paz. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-14",
+        "2026-02-14"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-02-14",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras ferais do dia (1Rs 12, 26-32; 13, 33-34 / Sl 105 / Mt 4, 4b / Mc 8, 1-10) atribuídas à féria tc-s5-sab (confirmado por 2022-02-12, féria pura). Santos Cirilo e Metódio têm apenas antífonas/orações próprias."
+    },
+    {
+      "data": "2025-02-14",
+      "slot": "",
+      "descricao": "Memória celebrada também em 2025 (ferial I); antífonas/orações próprias conferem. Leituras são FERAIS (Gn 3 / Mc 7,31-37) → féria tc-s5-sex."
+    }
+  ]
+}

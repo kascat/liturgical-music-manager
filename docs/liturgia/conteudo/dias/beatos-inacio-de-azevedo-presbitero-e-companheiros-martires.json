@@ -1,0 +1,169 @@
+{
+  "slug": "beatos-inacio-de-azevedo-presbitero-e-companheiros-martires",
+  "nome": "Beatos Inácio de Azevedo, presbítero, e companheiros, mártires",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Fl 2, 10-11",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Ao nome de Jesus, todo joelho se dobre no céu, na terra e abaixo da terra, e toda língua proclame: Jesus Cristo é o Senhor, para a glória de Deus Pai.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-17",
+        "2025-07-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Fl 2, 10-11",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Ao nome de Jesus, todo joelho se dobre no céu, na terra e abaixo da terra, e toda língua proclame: Jesus Cristo é o Senhor, para a glória de Deus Pai.",
+      "textoLatim": "In nómine Iesu omne genu flectátur, caeléstium, terréstrium et infernórum: et omnis lingua confiteátur, quia Dóminus Iesus Christus in glória est Dei Patris. Ps. Dómine Dóminus noster: quam admirábile est nomen tuum in univérsa terra. (Phil. 2, 10. 11; Ps. 8)",
+      "melodia": "https://gradualromano.com.br/a/bem-aventurado-inacio-de-azevedo-presb-e-comps-mts-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-17",
+        "2025-07-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, que escolhestes Inácio de Azevedo e seus companheiros para regarem com seu sangue as primeiras sementes do Evangelho lançadas na Terra de Santa Cruz, concedei-nos, para vossa maior glória, professar constantemente a fé que recebemos de nossos antepassados. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-17",
+        "2025-07-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 88, 25",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Minha verdade e meu amor estarão sempre com ele, sua força e seu poder por meu nome crescerão.",
+      "textoLatim": "Veritas mea et misericórdia mea cum ipso: et in nómine meo exaltábitur cornu eius. (Ps. 88, 25)",
+      "melodia": "https://gradualromano.com.br/a/bem-aventurado-inacio-de-azevedo-presb-e-comps-mts-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-17",
+        "2025-07-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Aceitai, ó Deus, as nossas oferendas e fazei que sejamos fortalecidos pelo mesmo sacrifício que sustentou no martírio o Bem-aventurado Inácio de Azevedo e seus companheiros. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-17",
+        "2025-07-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 12, 24",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Se o grão de trigo que cai na terra não morre, fica só; mas, se morre, produz muito fruto.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-17",
+        "2025-07-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 20, 4",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Com bênção generosa o preparastes; de ouro puro coroastes sua fronte.",
+      "textoLatim": "Posuísti Dómine in cápite eius corónam de lápide pretióso. (Ps. 20, 4; ℣. Ps. 20, 2. 3. 5. 6. 7. 8. 14)",
+      "melodia": "https://gradualromano.com.br/a/bem-aventurado-inacio-de-azevedo-presb-e-comps-mts-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-17",
+        "2025-07-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Ó Deus, tendo participado, do mistério pascal à mesa da Eucaristia, fazei-nos fiéis ao vosso serviço, a exemplo dos quarenta mártires que deram a sua vida por vós. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-17",
+        "2025-07-17"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-07-17",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras ferais do dia (Is 38,1-6.21-22.7-8 / Is 38 / Jo 10,27 / Mt 12,1-8) atribuídas à féria tc-s15-sex; a memória tem só antífonas/orações próprias."
+    }
+  ]
+}

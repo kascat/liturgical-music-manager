@@ -1,0 +1,321 @@
+{
+  "slug": "dedicacao-da-basilica-de-latrao",
+  "nome": "Dedicação da Basílica de Latrão",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Ap 21, 2",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Eu vi a cidade santa, a nova Jerusalém, descendo do céu, de junto de Deus, preparada como esposa adornada para seu esposo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-09"
+      ],
+      "observacao": "Redação de 2021 divergente (\"ornada como a noiva que se preparou para o seu noivo\"); mantida a de 2025."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Ap 21, 3",
+      "titulo": "Antífona de entrada (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Eis a morada de Deus com os homens! Ele habitará junto deles; eles serão o seu povo, e o próprio Deus, com eles, será o seu Deus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-09"
+      ],
+      "observacao": "Presente só na fonte de 2025.",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 67, 6. 7. 36; Cf. LH: Sl 67, 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Deus habita em seu santuário, reúne os fiéis em sua casa; ele mesmo dá vigor e força a seu povo. Sl. Eis que Deus se põe de pé, e os inimigos se dispersam! Fogem longe de sua face os que odeiam o Senhor!",
+      "textoLatim": "Deus in loco sancto suo: Deus, qui inhabitáre facit unánimes in domo: ipse dabit virtútem et fortitúdinem plebi suae. Ps. Exsúrgat Deus, et dissipéntur inimíci eius: et fúgiant, qui odérunt eum, a fácie eius. (Ps. 67, 6. 7. 36 et 2)",
+      "melodia": "https://gradualromano.com.br/a/dedicacao-da-basilica-do-latrao-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-09"
+      ],
+      "observacao": "Ausente na fonte de 2021."
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, com pedras vivas e escolhidas preparais um templo eterno para a vossa glória; aumentai na vossa Igreja os dons do Espírito que lhe destes, para que vosso povo fiel cresça sempre mais, edificando a Jerusalém celeste. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-09"
+      ],
+      "observacao": "Redação de 2021 divergente (\"Ó Deus, que edificais o vosso templo eterno com pedras vivas e escolhidas...\"); mantida a de 2025."
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta (opção 2)",
+      "refrao": "",
+      "texto": "Ó Deus, que chamastes esposa a vossa Igreja, concedei aos que estão a serviço do vosso nome temer-vos, amar-vos e seguir-vos até alcançar, guiados por vós, as promessas eternas. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-09"
+      ],
+      "observacao": "Redação de 2021 divergente (\"que chamastes Igreja o vosso povo\"); mantida a de 2025.",
+      "opcao": 1
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Ez 47, 1-2. 8-9. 12",
+      "titulo": "Leitura da Profecia de Ezequiel",
+      "refrao": "",
+      "texto": "Naqueles dias, 1o homem fez-me voltar até a entrada do Templo e eis que saía água da sua parte subterrânea na direção leste, porque o Templo estava voltado para o oriente; a água corria do lado direito do Templo, a sul do altar. 2Ele fez-me sair pela porta que dá para o norte, e fez-me dar uma volta por fora, até à porta que dá para o leste, onde eu vi a água jorrando do lado direito. 8Então ele me disse: “Estas águas correm para a região oriental, descem para o vale do Jordão, desembocam nas águas salgadas do mar, e elas se tornarão saudáveis. 9Onde o rio chegar, todos os animais que ali se movem poderão viver. Haverá peixes em quantidade, pois ali desembocam as águas que trazem saúde; e haverá vida onde chegar o rio. 12Nas margens junto ao rio, de ambos os lados, crescerá toda espécie de árvores frutíferas; suas folhas não murcharão e seus frutos jamais se acabarão: cada mês darão novos frutos, pois as águas que banham as árvores saem do santuário. Seus frutos servirão de alimento e suas folhas serão remédio”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-09",
+        "2021-11-09"
+      ],
+      "observacao": "Opção 1 da 1ª leitura (a outra é 1Cor 3).",
+      "opcao": 0
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "1Cor 3, 9c-11. 16-17",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Irmãos, 9cvós sois lavoura de Deus, construção de Deus. 10Segundo a graça que Deus me deu, eu coloquei — como experiente mestre de obra — o alicerce, sobre o qual outros se põem a construir. Mas cada qual veja bem como está construindo. 11De fato, ninguém pode colocar outro alicerce diferente do que está aí, já colocado: Jesus Cristo. 16Acaso não sabeis que sois santuário de Deus e que o Espírito de Deus mora em vós? 17Se alguém destruir o santuário de Deus, Deus o destruirá, pois o santuário de Deus é santo, e vós sois esse santuário.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-09",
+        "2021-11-09"
+      ],
+      "observacao": "No PT 2025 apareceu rotulada como \"Segunda Leitura\"; no Missal é a opção 2 da 1ª leitura. Redação de 2021 começa só em \"construção de Deus\".",
+      "opcao": 1
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 45(46), 2-3. 5-6. 8-9 (R. 5)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Os braços de um rio vêm trazer alegria à Cidade de Deus, à morada do Altíssimo.",
+      "texto": "O Senhor para nós é refúgio e vigor, sempre pronto, mostrou-se um socorro na angústia; assim não tememos, se a terra estremece, se os montes desabam, caindo nos mares.\nOs braços de um rio vêm trazer alegria à Cidade de Deus, à morada do Altíssimo. Quem a pode abalar? Deus está no seu meio! Já bem antes da aurora, ele vem ajudá-la.\nConosco está o Senhor do universo! O nosso refúgio é o Deus de Jacó. Vinde ver, contemplai os prodígios de Deus e a obra estupenda que fez no universo: reprime as guerras na face da terra.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/W1DcCpTPCVM?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-09",
+        "2021-11-09"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "2Cr 7, 16",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Esta casa eu escolhi e santifiquei, para nela estar meu nome para sempre.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-09",
+        "2021-11-09"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 2, 13-22",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\n13Estava próxima a Páscoa dos judeus e Jesus subiu a Jerusalém. 14No Templo, encontrou os vendedores de bois, ovelhas e pombas e os cambistas que estavam aí sentados. 15Fez então um chicote de cordas e expulsou todos do Templo, junto com as ovelhas e os bois; espalhou as moedas e derrubou as mesas dos cambistas. 16E disse aos que vendiam pombas: “Tirai isto daqui! Não façais da casa de meu Pai uma casa de comércio!” 17Seus discípulos lembraram-se, mais tarde, que a Escritura diz: “O zelo por tua casa me consumirá”. 18Então os judeus perguntaram a Jesus: “Que sinal nos mostras para agir assim?” 19Ele respondeu: “Destruí este Templo, e em três dias o levantarei”. 20Os judeus disseram: “Quarenta e seis anos foram precisos para a construção deste santuário e tu o levantarás em três dias?” 21Mas Jesus estava falando do Templo do seu corpo. 22Quando Jesus ressuscitou, os discípulos lembraram-se do que ele tinha dito e acreditaram na Escritura e na palavra dele.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-09",
+        "2021-11-09"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: 1Cr 29, 17. 18",
+      "titulo": "Antífona do Ofertório (Gradual Romano)",
+      "refrao": "",
+      "texto": "Foi de coração sincero que, livremente, te ofereci todas estas coisas e agora vejo o povo aqui reunido com imensa alegria oferecer-te este dom voluntário. Ó Senhor, conserva sempre esta generosa disposição de coração no teu povo.",
+      "textoLatim": "Domine Deus, in simplicitáte cordis mei laetus óbtuli univérsa: et pópulum tuum, qui repértus est, vidi cum ingénti gáudio: Deus Israel, custódi hanc voluntátem, Dómine Deus. (1 Chron. 29, 17. 18)",
+      "melodia": "https://gradualromano.com.br/a/dedicacao-da-basilica-do-latrao-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-09"
+      ],
+      "observacao": "Ausente na fonte de 2021."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 7, 25",
+      "titulo": "Antífona do Ofertório (Gradual Simples)",
+      "refrao": "",
+      "texto": "Bem fundada está a casa do Senhor sobre a firme rocha.",
+      "textoLatim": "Bene fundata est domus Domini supra firmam petram. (Mt 7,25)",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-09"
+      ],
+      "observacao": "Tradução direta fornecida pelo PT (\"Gradual Simples\").",
+      "opcao": 1
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Aceitai, Senhor, as nossas oferendas, e concedei aos que vos suplicam obter a força dos sacramentos e o fruto de suas preces. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-09"
+      ],
+      "observacao": "Redação de 2021 divergente (\"Aceitai, Ó Deus, as nossas oferendas e concedei-nos receber nesta igreja os frutos dos sacramentos e das preces\"); mantida a de 2025."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. 1Pd 2, 5",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Como pedras vivas, formai um edifício espiritual, um sacerdócio santo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-09"
+      ],
+      "observacao": "2021: \"formai um templo espiritual\"; mantida a de 2025."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 121, 3. 4",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Jerusalém, cidade bem edificada num conjunto harmonioso; para lá sobem as tribos de Israel, as tribos do Senhor.",
+      "textoLatim": "Ierúsalem, quae aedificátur ut cívitas, cuius participátio eius in idípsum: illuc enim ascendérunt tribus, tribus Dómini, ad confiténdum nómini tuo, Dómine. (Ps. 121, 3. 4; ℣. Ps. 121, 1. 2. 5. 6. 7. 8. 9)",
+      "melodia": "https://gradualromano.com.br/a/dedicacao-da-basilica-do-latrao-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-09"
+      ],
+      "observacao": "Ausente na fonte de 2021."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Ó Deus, que nos destes a Igreja neste mundo como imagem da Jerusalém celeste, concedei-nos, pela participação neste sacramento, ser templos da vossa graça e chegar onde habita a vossa glória. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-09"
+      ],
+      "observacao": "Redação de 2021 divergente; mantida a de 2025."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-11-09",
+      "slot": "primeira_leitura/segunda_leitura",
+      "descricao": "O PT de 2025 traz Ez 47 (1ª leitura) e 1Cor 3 rotulada como \"Segunda Leitura\"; no Missal, 1Cor 3 é a opção 2 da 1ª leitura (confirmado pela fonte de 2021, que as apresenta como alternativas). 1Cor 3 preservada como opção 2."
+    },
+    {
+      "data": "2021-11-09",
+      "slot": "coleta/sobre_oferendas/antifona_comunhao/apos_comunhao",
+      "descricao": "Fonte de 2021 com redação mais antiga das orações; sem antífona gradual de entrada/ofertório/comunhão. Mantida a redação de 2025."
+    }
+  ]
+}

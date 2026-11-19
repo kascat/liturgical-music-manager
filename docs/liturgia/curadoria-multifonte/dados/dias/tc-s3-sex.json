@@ -1,0 +1,128 @@
+{
+  "slug": "tc-s3-sex",
+  "nome": "Sexta-feira da 3ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "2Sm 11, 1-4a. 5-10a. 13-17",
+      "titulo": "Leitura do Segundo Livro de Samuel",
+      "refrao": "",
+      "texto": "Leitura do Segundo Livro de Samuel\n\n1No ano seguinte, na época em que os reis costumavam partir para a guerra, Davi enviou Joab com os seus oficiais e todo o Israel, e eles devastaram o país dos amonitas e sitiaram Rabá. Mas Davi ficou em Jerusalém.\n\n2Ora, um dia, ao entardecer, levantando-se Davi de sua cama, pôs-se a passear pelo terraço de sua casa e avistou dali uma mulher que se banhava. Era uma mulher muito bonita.\n\n3Davi procurou saber quem era essa mulher e disseram-lhe que era Betsabéia, filha de Eliam, mulher do hitita Urias. 4aEntão Davi enviou mensageiros para que a trouxessem. Ela veio e ele deitou-se com ela. 5Em seguida, Betsabéia voltou para casa. Como ela concebesse, mandou dizer a Davi: “Estou grávida”.\n\n6Davi mandou esta ordem a Joab: “Manda-me Urias, o hitita”. E ele mandou Urias a Davi. 7Quando Urias chegou, Davi pediu-lhe notícias de Joab, do exército e da guerra. 8E depois disse-lhe: “Desce à tua casa e lava os pés”.\n\nUrias saiu do palácio do rei e, em seguida, este enviou-lhe um presente real. 9Mas Urias dormiu à porta do palácio com os outros servos do seu amo, e não foi para casa. 10aE contaram a Davi, dizendo-lhe: “Urias não foi para sua casa”.\n\n13Davi convidou-o para comer e beber à sua mesa e o embriagou. Mas, ao entardecer, ele retirou-se e foi-se deitar no seu leito, em companhia dos servos do seu senhor, e não desceu para a sua casa. 14Na manhã seguinte, Davi escreveu uma carta a Joab e mandou-a pelas mãos de Urias. 15Dizia nela: “Colocai Urias na frente, onde o combate for mais violento, e abandonai-o para que seja ferido e morra”.\n\n16Joab, que sitiava a cidade, colocou Urias no lugar onde ele sabia estarem os guerreiros mais valentes. 17Os que defendiam a cidade, saíram para atacar Joab, e morreram alguns do exército, da guarda de Davi. E morreu também Urias, o hitita.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-31",
+        "2026-01-30"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 50(51), 3-4. 5-6a. 6bc-7. 10-11 (R. cf. 3a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Misericórdia, ó Senhor, porque pecamos!",
+      "texto": "Tende piedade, ó meu Deus, misericórdia! Na imensidão de vosso amor, purificai-me! Lavai-me todo inteiro do pecado, e apagai completamente a minha culpa!\nEu reconheço toda a minha iniquidade, o meu pecado está sempre à minha frente. Foi contra vós, só contra vós, que eu pequei, e pratiquei o que é mau aos vossos olhos!\nMostrais assim quanto sois justo na sentença, e quanto é reto o julgamento que fazeis. Vede, Senhor, que eu nasci na iniquidade e pecador já minha mãe me concebeu.\nFazei-me ouvir cantos de festa e de alegria, e exultarão estes meus ossos que esmagastes. Desviai o vosso olhar dos meus pecados e apagai todas as minhas transgressões!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/SNnsN2MQNII?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-31",
+        "2026-01-30"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Hb 10, 32-39",
+      "titulo": "Leitura da Carta aos Hebreus",
+      "refrao": "",
+      "texto": "Leitura da Carta aos Hebreus\n\nIrmãos, 32lembrai-vos dos primeiros dias, quando, apenas iluminados, suportastes longas e dolorosas lutas. 33Às vezes, éreis apresentados como espetáculo, debaixo de injúrias e tribulações; outras vezes, vos tornáveis solidários dos que assim eram tratados.\n\n34Com efeito, participastes dos sofrimentos dos prisioneiros e aceitastes com alegria o confisco dos vossos bens, na certeza de possuir uma riqueza melhor e mais durável. 35Não abandoneis, pois, a vossa coragem, que merece grande recompensa.\n\n36De fato, precisais de perseverança para cumprir a vontade de Deus e alcançar o que ele prometeu. 37Porque ainda “bem pouco tempo, e aquele que deve vir, virá e não tardará. 38O meu justo viverá por causa de sua fidelidade, mas, se esmorecer, não encontrarei mais satisfação nele”. 39Nós não somos desertores, para a perdição. Somos homens da fé, para a salvação da alma.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-31"
+      ],
+      "observacao": "Variante ferial I (ano ímpar)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 36(37), 3-4. 5-6. 23-24. 39-40 (R. 39a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "A salvação de quem é justo vem de Deus!",
+      "texto": "Confia no Senhor e faze o bem, e sobre a terra habitarás em segurança. Coloca no Senhor tua alegria, e ele dará o que pedir teu coração.\nDeixa aos cuidados do Senhor o teu destino; confia nele, e com certeza ele agirá. Fará brilhar tua inocência como a luz, e o teu direito, como o sol do meio-dia.\nÉ o Senhor quem firma os passos dos mortais e dirige o caminhar dos que lhe agradam; mesmo se caem, não irão ficar prostrados, pois é o Senhor quem os sustenta pela mão.\nA salvação dos piedosos vem de Deus; ele os protege nos momentos de aflição. O Senhor lhes dá ajuda e os liberta, defende-os e protege-os contra os ímpios, e os guarda porque nele confiaram.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/unZoYUolgw4?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-31"
+      ],
+      "observacao": "Variante ferial I (ano ímpar)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Mt 11, 25",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Graças te dou, ó Pai, Senhor do céu e da terra, pois revelaste os mistérios do teu Reino aos pequeninos, escondendo-os aos doutores!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-31",
+        "2026-01-30"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 4, 26-34",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 26Jesus disse à multidão: “O Reino de Deus é como quando alguém espalha a semente na terra. 27Ele vai dormir e acorda, noite e dia, e a semente vai germinando e crescendo, mas ele não sabe como isso acontece.\n\n28A terra, por si mesma, produz o fruto: primeiro aparecem as folhas, depois vem a espiga e, por fim, os grãos que enchem a espiga. 29Quando as espigas estão maduras, o homem mete logo a foice, porque o tempo da colheita chegou”.\n\n30E Jesus continuou: “Com que mais poderemos comparar o Reino de Deus? Que parábola usaremos para representá-lo? 31O Reino de Deus é como um grão de mostarda que, ao ser semeado na terra, é a menor de todas as sementes da terra. 32Quando é semeado, cresce e se torna maior do que todas as hortaliças, e estende ramos tão grandes, que os pássaros do céu podem abrigar-se à sua sombra”.\n\n33Jesus anunciava a Palavra usando muitas parábolas como estas, conforme eles podiam compreender. 34E só lhes falava por meio de parábolas, mas, quando estava sozinho com os discípulos, explicava tudo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-31",
+        "2026-01-30"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-01-31",
+      "slot": "",
+      "descricao": "Memória de São João Bosco: antífonas/orações próprias no slug do santo; leituras FERAIS (Hb 10,32-39 / Sl 36 / Mc 4,26-34) → cá. Adicionada variante ferial I. Bloco “Abstinência de carne” ignorado."
+    }
+  ]
+}

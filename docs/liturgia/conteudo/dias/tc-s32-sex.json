@@ -1,0 +1,137 @@
+{
+  "slug": "tc-s32-sex",
+  "nome": "Sexta-feira da 32ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sb 13, 1-9",
+      "titulo": "Leitura do Livro da Sabedoria",
+      "refrao": "",
+      "texto": "Leitura do Livro da Sabedoria\n\n1São insensatos por natureza todos os homens que ignoram a Deus, os que, partindo dos bens visíveis, não foram capazes de conhecer aquele que é; nem tampouco, pela consideração das obras, chegaram a reconhecer o Artífice. 2Tomaram por deuses, por governadores do mundo, o fogo e o vento, o ar fugidio, o giro das estrelas, a água impetuosa, os luzeiros do dia. 3Se, encantados por sua beleza, tomaram estas criaturas por deuses, reconheçam quanto o seu Senhor está acima delas: pois foi o autor da beleza quem as criou. 4Se ficaram maravilhados com o seu poder e a sua atividade, concluam daí quanto mais poderoso é aquele que as formou: 5de fato, partindo da grandeza e da beleza das criaturas, pode-se chegar a ver, por analogia, aquele que as criou. 6Contudo, estes merecem menor repreensão: talvez se tenham extraviado procurando a Deus e querendo encontrá-lo. 7Com efeito, vivendo entre as obras dele, põem-se a procurá-lo, mas deixam-se seduzir pela aparência, pois é belo aquilo que se vê! 8Mesmo assim, nem a estes se pode perdoar: 9porque, se chegaram a tão vasta ciência, a ponto de investigarem o universo, como é que não encontraram mais facilmente o seu Senhor?",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-14"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 18A(19), 2-3. 4-5 (R. 2a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Os céus proclamam a glória do Senhor!",
+      "texto": "Os céus proclamam a glória do Senhor, e o firmamento, a obra de suas mãos; o dia ao dia transmite esta mensagem, a noite à noite publica esta notícia.\nNão são discursos nem frases ou palavras, nem são vozes que possam ser ouvidas; seu som ressoa e se espalha em toda a terra, chega aos confins do universo a sua voz.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/gmumrmj4grk?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-14"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "2Jo 1, 4-9",
+      "titulo": "Leitura da Segunda Carta de São João",
+      "refrao": "",
+      "texto": "Leitura da Segunda Carta de São João\n\n4Muito me alegrei, Senhora,por ter encontrado alguns dos teus filhosque caminham conforme a verdade,segundo o mandamento que recebemos do Pai.5E agora, Senhora, eu te peço– não que te esteja escrevendoa respeito de um novo mandamento,pois trata-se daquele que temos desde o princípio – :amemo-nos uns aos outros.6E amar consiste no seguinte:em viver conforme os seus mandamentos.Este é o mandamento que ouvistes desde o iníciopara guiar o vosso proceder.7Acontece que se espalharam pelo mundo muitos sedutores,que não confessam a Jesus Cristo encarnado.Está aí o Sedutor, o Anticristo.8Tomai cuidado,se não quereis perder o fruto do vosso trabalho,mas sim, receber a plena recompensa.9Todo o que não permanece na doutrina de Cristo,mas passa além,não possui a Deus.Aquele que permanece na doutrinaé o que possui o Pai e o Filho.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-15"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 118(119), 1. 2. 10. 11. 17. 18 (R. 1b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Feliz é quem na lei do Senhor Deus vai progredindo!",
+      "texto": "Feliz o homem sem pecado em seu caminho, que na lei do Senhor Deus vai progredindo!\nFeliz o homem que observa seus preceitos, e de todo o coração procura a Deus!\nDe todo o coração eu vos procuro, não deixeis que eu abandone a vossa lei!\nConservei no coração vossas palavras, a fim de que eu não peque contra vós.\nSede bom com vosso servo, e viverei, e guardarei vossa palavra, ó Senhor.\nAbri meus olhos, e então contemplarei as maravilhas que encerra a vossa lei!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/0lYjteGTmos?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-15"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 21, 28",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Levantai vossa cabeça e olhai, pois a vossa redenção se aproxima!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 17, 26-37",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, disse Jesus aos seus discípulos: 26“Como aconteceu nos dias de Noé, assim também acontecerá nos dias do Filho do Homem. 27Eles comiam, bebiam, casavam-se e se davam em casamento, até ao dia em que Noé entrou na arca. Então chegou o dilúvio e fez morrer todos eles. 28Acontecerá como nos dias de Ló: comiam e bebiam, compravam e vendiam, plantavam e construíam. 29Mas no dia em que Ló saiu de Sodoma, Deus fez chover fogo e enxofre do céu e fez morrer todos. 30O mesmo acontecerá no dia em que o Filho do Homem for revelado. 31Nesse dia, quem estiver no terraço, não desça para apanhar os bens que estão em sua casa. E quem estiver nos campos não volte para trás. 32Lembrai-vos da mulher de Ló. 33Quem procura ganhar a sua vida vai perdê-la; e quem a perde vai conservá-la. 34Eu vos digo: nessa noite, dois estarão numa cama; um será tomado e o outro será deixado. 35Duas mulheres estarão moendo juntas; uma será tomada e a outra será deixada. 36Dois homens estarão no campo; um será levado e o outro será deixado”. 37Os discípulos perguntaram: “Senhor, onde acontecerá isso?” Jesus respondeu: “Onde estiver o cadáver, aí se reunirão os abutres”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 22, 1-2",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "O Senhor é o pastor que me conduz; não me falta coisa alguma. Pelos prados e campinas verdejantes ele me leva a descansar. Para as águas repousantes me encaminha.",
+      "textoLatim": "Dominus regit me, et nihil mihi déerit: in loco páscuae ibi me collocávit: super aquam refectiónis educávit me. (Ps. 22, 1. 2; ℣. Ps. 22, 3b. 4ab. 4cd. 5ab. 5cd. 6ab. 6cd)",
+      "melodia": "https://gradualromano.com.br/a/32o-domingo-do-tempo-comum-comunhao-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-14"
+      ],
+      "observacao": "Corresponde à opção 1."
+    }
+  ],
+  "divergencias": []
+}

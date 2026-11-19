@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "curadoria-multifonte-1",
+  "id": "__ID_DA_FONTE__",
+  "nome": "__NOME_DA_FONTE__",
+  "urlBase": "__URL_BASE__",
+  "tipo": "site",
+  "idioma": "pt-BR",
+  "confiabilidade": "media",
+  "prioridade": 0,
+  "licenca": "",
+  "cobertura": {
+    "anos": [],
+    "ciclos": [],
+    "ferial": [],
+    "formularios": [],
+    "dias": "",
+    "observacao": ""
+  },
+  "acesso": {
+    "metodo": "http",
+    "autenticacao": "",
+    "rateLimit": "",
+    "observacao": ""
+  },
+  "rotas": [
+    {
+      "nome": "liturgia-por-data",
+      "url": "__URL_COM_PLACEHOLDERS__",
+      "parametros": ["dia", "mes", "ano"],
+      "retorno": "html",
+      "exemplo": "",
+      "observacao": ""
+    }
+  ],
+  "estrutura": {
+    "formato": "html",
+    "blocos": [
+      {
+        "nome": "titulo",
+        "seletor": "__SELETOR__",
+        "significado": "Celebração/dia-título (H1).",
+        "observacao": ""
+      },
+      {
+        "nome": "antifona_entrada",
+        "seletor": "__SELETOR__",
+        "significado": "Antífona de entrada (Missal/Gradual).",
+        "observacao": ""
+      }
+    ],
+    "observacao": ""
+  },
+  "limitacoes": [],
+  "amostras": [
+    {
+      "data": "AAAA-MM-DD",
+      "url": "",
+      "arquivo": "dados/fontes/__ID_DA_FONTE__/amostras/AAAA-MM-DD.html",
+      "observacao": ""
+    }
+  ],
+  "observacao": ""
+}

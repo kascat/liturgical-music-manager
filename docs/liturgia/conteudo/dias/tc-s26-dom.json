@@ -1,0 +1,408 @@
+{
+  "slug": "tc-s26-dom",
+  "nome": "Domingo da 26ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Dn 3, 31. 29. 30. 43. 42",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Tudo quanto nos fizestes, Senhor, com verdadeira justiça o fizestes, porque pecamos contra vós e não obedecemos a vossos mandamentos; mas dai glória ao vosso nome e tratai-nos conforme a grandeza da vossa misericórdia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-28",
+        "2026-09-27"
+      ],
+      "observacao": "Mesma antífona (Missal) da féria `tc-s26-seg` (regra da extensão)."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Cf. MR: Fl 2, 10. 8. 11; Cf. LH: Sl 101, 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Ao nome de Jesus todo joelho se dobre no céu, na terra e abaixo da terra, pois o Senhor se fez obediente até a morte e morte de cruz. E por isso Jesus Cristo é Senhor para a glória de Deus Pai. Sl. Ouvi, Senhor, e escutai minha oração, e chegue até vós o meu clamor!",
+      "textoLatim": "In nómine Dómini omne genu flectátur, caeléstium, terréstrium et infernórum: quia Dóminus factus obédiens usque ad mortem, mortem autem crucis: ídeo Dóminus Iesus Christus in glória est Dei Patris. Ps. Dómine exáudi oratiónem meam: et clamor meus ad te véniat. (Phil. 2, 10. 8. 11; Ps. 101, 2)",
+      "melodia": "https://gradualromano.com.br/a/26o-domingo-do-tempo-comum-entrada-a-2",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Cf. MR: Dn 3, 31. 29. 30. 43. 42; Cf. LH: Sl 118, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Tudo quanto nos fizestes, Senhor, com verdadeira justiça o fizestes, porque pecamos contra vós e não obedecemos a vossos mandamentos; mas dai glória ao vosso nome e tratai-nos conforme a grandeza da vossa misericórdia. Sl. Feliz o homem sem pecado em seu caminho, que na lei do Senhor Deus vai progredindo!",
+      "textoLatim": "Omnia quae fecísti nobis, Dómine, in vero iudício fecísti, quia peccávimus tibi, et mandátis tuis non obedívimus: sed da glóriam nómini tuo, et fac nobíscum secúndum multitúdinem misericórdiae tuae. Ps. Beáti immaculáti in via: qui ámbulant in lege Dómini. (Dan. 3, 31. 29. 30. 43. 42; Ps. 118)",
+      "melodia": "https://gradualromano.com.br/a/26o-domingo-do-tempo-comum-entrada-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-09-29"
+      ],
+      "observacao": "Gradual Romano dos ciclos B/C (no ciclo A o PT traz \"In nómine Dómini\", Fl 2)."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Cf. MR: Dn 3, 31. 29. 30. 43. 42; Cf. LH: Sl 118, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Tudo quanto nos fizestes, Senhor, com verdadeira justiça o fizestes, porque pecamos contra vós e não obedecemos a vossos mandamentos; mas dai glória ao vosso nome e tratai-nos conforme a grandeza da vossa misericórdia. Sl. Feliz o homem sem pecado em seu caminho, que na lei do Senhor Deus vai progredindo!",
+      "textoLatim": "Omnia quae fecísti nobis, Dómine, in vero iudício fecísti, quia peccávimus tibi, et mandátis tuis non obedívimus: sed da glóriam nómini tuo, et fac nobíscum secúndum multitúdinem misericórdiae tuae. Ps. Beáti immaculáti in via: qui ámbulant in lege Dómini. (Dan. 3, 31. 29. 30. 43. 42; Ps. 118)",
+      "melodia": "https://gradualromano.com.br/a/26o-domingo-do-tempo-comum-entrada-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-28"
+      ],
+      "observacao": "Gradual Romano dos ciclos B/C (no ciclo A o PT traz \"In nómine Dómini\", Fl 2)."
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, que mostrais vosso poder sobretudo no perdão e na misericórdia, derramai em nós a vossa graça, para que, correndo ao encontro das vossas promessas, mereçamos participar dos bens celestes. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-28",
+        "2026-09-27"
+      ],
+      "observacao": "Mesma coleta usada pela féria `tc-s26-seg` (extensão)."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Ez 18, 25-28",
+      "titulo": "Leitura da Profecia de Ezequiel",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Ezequiel\n\nAssim diz o Senhor: 25Vós andais dizendo: “A conduta do Senhor não é correta”. Ouvi, vós da casa de Israel: É a minha conduta que não é correta, ou antes é a vossa conduta que não é correta?\n\n26Quando um justo se desvia da justiça, pratica o mal e morre, é por causa do mal praticado que ele morre. 27Quando um ímpio se arrepende da maldade que praticou e observa o direito e a justiça, conserva a própria vida. 28Arrependendo-se de todos os seus pecados, com certeza viverá; não morrerá”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Am 6, 1a. 4-7",
+      "titulo": "Leitura da Profecia de Amós",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Amós\n\nAssim diz o Senhor todo-poderoso: 1aAi dos que vivem despreocupadamente em Sião, os que se sentem seguros nas alturas de Samaria! 4Os que dormem em camas de marfim, deitam-se em almofadas, comendo cordeiros do rebanho e novilhos do seu gado; 5os que cantam ao som das harpas, ou, como Davi, dedilham instrumentos musicais; 6os que bebem vinho em taças, e se perfumam com os mais finos unguentos e não se preocupam com a ruína de José.\n\n7Por isso, eles irão agora para o desterro, na primeira fila, e o bando dos gozadores será desfeito.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Sl 24, 4bc-5. 6-7. 8-9 (R. 6a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Recordai, Senhor meu Deus, vossa ternura e compaixão!",
+      "texto": "Mostrai-me, ó Senhor, vossos caminhos, e fazei-me conhecer a vossa estrada! Vossa verdade me oriente e me conduza, porque sois o Deus da minha salvação; em vós espero, ó Senhor, todos os dias!\nRecordai, Senhor meu Deus, vossa ternura e a vossa compaixão que são eternas! Não recordeis os meus pecados quando jovem, nem vos lembreis de minhas faltas e delitos! De mim lembrai-vos, porque sois misericórdia e sois bondade sem limites, ó Senhor!\nO Senhor é piedade e retidão, e reconduz ao bom caminho os pecadores. Ele dirige os humildes na justiça, e aos pobres ele ensina o seu caminho.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/q1Mgm3qaHzQ?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Sl 145(146), 7. 8-9a. 9bc-10 (R. 1)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Bendize, minha alma, e louva ao Senhor!",
+      "texto": "O Senhor é fiel para sempre, faz justiça aos que são oprimidos; ele dá alimento aos famintos, é o Senhor quem liberta os cativos.\nO Senhor abre os olhos aos cegos, o Senhor faz erguer-se o caído; o Senhor ama aquele que é justo. É o Senhor quem protege o estrangeiro.\nEle ampara a viúva e o órfão, mas confunde os caminhos dos maus. O Senhor reinará para sempre! Ó Sião, o teu Deus reinará para sempre e por todos os séculos!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/jnDBTUcuW7k?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Fl 2, 1-11",
+      "titulo": "Leitura da Carta de São Paulo aos Filipenses",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Filipenses\n\nIrmãos: [1Se existe consolação na vida em Cristo, se existe alento no mútuo amor, se existe comunhão no Espírito, se existe ternura e compaixão, 2tornai então completa a minha alegria: aspirai à mesma coisa, unidos no mesmo amor; vivei em harmonia, procurando a unidade.  3Nada façais por competição ou vanglória, mas, com humildade, cada um julgue que o outro é mais importante, 4e não cuide somente do que é seu, mas também do que é do outro. 5Tende entre vós o mesmo sentimento que existe em Cristo Jesus.]\n\n6Jesus Cristo, existindo em condição divina, não fez do ser igual a Deus uma usurpação, 7mas esvaziou-se a si mesmo, assumindo a condição de escravo e tornando-se igual aos homens. Encontrado com aspecto humano, 8humilhou-se a si mesmo, fazendo-se obediente até à morte, e morte de cruz. 9Por isso, Deus o exaltou acima de tudo e lhe deu o Nome que está acima de todo nome.\n\n10Assim, ao nome de Jesus, todo joelho se dobre no céu, na terra e abaixo da terra, 11e toda língua proclame: “Jesus Cristo é o Senhor!” — para a glória de Deus Pai.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-27"
+      ],
+      "observacao": "Forma breve (Fl 2, 1-5) omite o trecho entre colchetes."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "1Tm 6, 11-16",
+      "titulo": "Leitura da Primeira Carta de São Paulo a Timóteo",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo a Timóteo\n\nTu, que és um homem de Deus, foge das coisas perversas, procura a justiça, a piedade, a fé, o amor, a firmeza, a mansidão. 12Combate o bom combate da fé, conquista a vida eterna, para a qual foste chamado e pela qual fizeste tua nobre profissão de fé diante de muitas testemunhas.\n\n13Diante de Deus, que dá a vida a todas as coisas, e de Cristo Jesus, que deu o bom testemunho da verdade perante Pôncio Pilatos, eu te ordeno: 14guarda o teu mandato íntegro e sem mancha até a manifestação gloriosa de nosso Senhor Jesus Cristo.\n\n15Esta manifestação será feita no tempo oportuno pelo bendito e único Soberano, o Rei dos reis e Senhor dos senhores, 16o único que possui a imortalidade e que habita numa luz inacessível, que nenhum homem viu, nem pode ver. A ele, honra e poder eterno. Amém.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Jo 10, 27",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Minhas ovelhas escutam a minha voz, minha voz estão elas a escutar; eu conheço, então, minhas ovelhas, que me seguem, comigo a caminhar!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "2Cor 8, 9",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Jesus Cristo, sendo rico, se fez pobre, por amor; para que sua pobreza nos, assim, enriquecesse.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Mt 21, 28-32",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, Jesus disse aos sacerdotes e anciãos do povo: 28“Que vos parece? Um homem tinha dois filhos. Dirigindo-se ao primeiro, ele disse: ‘Filho, vai trabalhar hoje na vinha!’ 29O filho respondeu: ‘Não quero’. Mas depois mudou de opinião e foi. 30O pai dirigiu-se ao outro filho e disse a mesma coisa. Este respondeu: ‘Sim, senhor, eu vou’. Mas não foi. 31Qual dos dois fez a vontade do pai?”\n\nOs sumos sacerdotes e os anciãos do povo responderam: “O primeiro”.\n\nEntão Jesus lhes disse: “Em verdade vos digo que os cobradores de impostos e as prostitutas vos precedem no Reino de Deus. 32Porque João veio até vós, num caminho de justiça, e vós não acreditastes nele. Ao contrário, os cobradores de impostos e as prostitutas creram nele. Vós, porém, mesmo vendo isso, não vos arrependestes para crer nele”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Lc 16, 19-31",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, Jesus disse aos fariseus: 19“Havia um homem rico, que se vestia com roupas finas e elegantes e fazia festas esplêndidas todos os dias.\n\n20Um pobre, chamado Lázaro, cheio de feridas, estava no chão, à porta do rico. 21Ele queria matar a fome com as sobras que caíam da mesa do rico. E, além disso, vinham os cachorros lamber suas feridas.\n\n22Quando o pobre morreu, os anjos levaram-no para junto de Abraão. Morreu também o rico e foi enterrado.\n\n23Na região dos mortos, no meio dos tormentos, o rico levantou os olhos e viu de longe a Abraão, com Lázaro ao seu lado.\n\n24Então gritou: ‘Pai Abraão, tem piedade de mim! Manda Lázaro molhar a ponta do dedo para me refrescar a língua, porque sofro muito nestas chamas’.\n\n25Mas Abraão respondeu: ‘Filho, lembra-te que tu recebeste teus bens durante a vida e Lázaro, por sua vez, os males. Agora, porém, ele encontra aqui consolo e tu és atormentado. 26E, além disso, há um grande abismo entre nós: por mais que alguém desejasse, não poderia passar daqui para junto de vós, e nem os daí poderiam atravessar até nós’.\n\n27O rico insistiu: ‘Pai, eu te suplico, manda Lázaro à casa do meu pai, 28porque eu tenho cinco irmãos. Manda preveni-los, para que não venham também eles para este lugar de tormento’.\n\n29Mas Abraão respondeu: ‘Eles têm Moisés e os Profetas, que os escutem!’\n\n30O rico insistiu: ‘Não, Pai Abraão, mas se um dos mortos for até eles, certamente vão se converter’.\n\n31Mas Abraão lhe disse: ‘Se não escutam a Moisés, nem aos Profetas, eles não acreditarão, mesmo que alguém ressuscite dos mortos’”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 136, 1",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Junto aos rios da Babilônia nos sentávamos chorando, com saudades de Sião.",
+      "textoLatim": "Super flúmina Babylónis, illic sédimus, et flévimus, dum recordarémur tui, Sion. (Ps. 136, 1)",
+      "melodia": "https://gradualromano.com.br/a/26o-domingo-do-tempo-comum-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-28",
+        "2026-09-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Concedei-nos, Deus de misericórdia, que vos agrade esta nossa oblação e que ela nos abra a fonte de toda bênção. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-28",
+        "2026-09-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 118, 49-50",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Lembrai-vos, Senhor, da vossa palavra a vosso servo, pela qual me destes esperança; ela me consolou em minha aflição.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-28",
+        "2026-09-27"
+      ],
+      "observacao": "O Missal traz 2 opções."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "1Jo 3, 16",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Nisto conhecemos o amor: Jesus deu a vida por nós. Portanto, também nós devemos dar a vida pelos irmãos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-28",
+        "2026-09-27"
+      ],
+      "observacao": "Segunda opção da antífona da comunhão.",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 118, 49-50",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Lembrai-vos, Senhor, da vossa palavra a vosso servo, pela qual me destes esperança; ela me consolou em minha aflição.",
+      "textoLatim": "Meménto verbi tui servo tuo, Dómine in quo mihi spem dedísti: haec me consoláta est in humilitáte mea. (Ps. 118, 49. 50; ℣. Ps. 118, 1. 2. 25. 28. 41. 74. 76. 81. 82. 114)",
+      "melodia": "https://gradualromano.com.br/a/26o-domingo-do-tempo-comum-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-28",
+        "2026-09-27"
+      ],
+      "observacao": "Corresponde à opção 1."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Fazei, Senhor, que este sacramento celeste renove inteiramente a nossa vida, para que, anunciando a morte de Cristo, possamos participar de sua herança gloriosa. Ele, que vive e reina pelos séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-28",
+        "2026-09-27"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-09-28",
+      "slot": "antifona_entrada/gradual",
+      "descricao": "A antífona de entrada (Gradual) do 26º Domingo varia por ciclo: ciclo A = \"In nómine Dómini\" (Fl 2, melodia entrada-a-2); ciclos B/C = \"Omnia quae fecísti\" (Dn 3, melodia entrada-a). A antífona do Missal e o ofertório/comunhão são iguais nos três ciclos. Confirmado em 2024-09-29 (B), 2025-09-28 (C) e 2026-09-27 (A)."
+    }
+  ]
+}

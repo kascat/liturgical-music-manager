@@ -1,0 +1,169 @@
+{
+  "slug": "tc-s22-sex",
+  "nome": "Sexta-feira da 22ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-09",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Cor 4, 1-5",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\nIrmãos, 1que todo o mundo nos considere como servidores de Cristo e administradores dos mistérios de Deus. 2A este respeito, o que se exige dos administradores é que sejam fiéis. 3Quanto a mim, pouco me importa ser julgado por vós ou por algum tribunal humano. Nem eu me julgo a mim mesmo. 4É verdade que a minha consciência não me acusa de nada. Mas não é por isso que eu posso ser considerado justo. 5Quem me julga é o Senhor. Portanto, não queirais julgar antes do tempo. Aguardai que o Senhor venha. Ele iluminará o que estiver escondido nas trevas e manifestará os projetos dos corações. Então, cada um receberá de Deus o louvor que tiver merecido.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-04"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Cl 1, 15-20",
+      "titulo": "Leitura da Carta de São Paulo aos Colossenses",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Colossenses\n\n15Cristo Jesus é a imagem do Deus invisível, o primogênito de toda a criação, 16pois por causa dele foram criadas todas as coisas no céu e na terra, as visíveis e as invisíveis, tronos e dominações, soberanias e poderes. Tudo foi criado por meio dele e para ele. 17Ele existe antes de todas as coisas e todas têm nele a sua consistência. 18Ele é a Cabeça do corpo, isto é, da Igreja. Ele é o Princípio, o Primogênito dentre os mortos; de sorte que em tudo ele tem a primazia, 19porque Deus quis habitar nele com toda a sua plenitude 20e por ele reconciliar consigo todos os seres, os que estão na terra e no céu, realizando a paz pelo sangue da sua cruz.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-05"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 36(37), 3-4. 5-6. 27-28. 39-40 (R. 39a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "A salvação de quem é justo vem de Deus.",
+      "texto": "Confia no Senhor e faze o bem, e sobre a terra habitarás em segurança. Coloca no Senhor tua alegria, e ele dará o que pedir teu coração.\nDeixa aos cuidados do Senhor o teu destino; confia nele, e com certeza ele agirá. Fará brilhar tua inocência como a luz, e o teu direito, como o sol do meio-dia.\nAfasta-te do mal e faze o bem, e terás tua morada para sempre. Porque o Senhor Deus ama a justiça, e jamais ele abandona os seus amigos.\nA salvação dos piedosos vem de Deus; ele os protege nos momentos de aflição. O Senhor lhes dá ajuda e os liberta, defende-os e protege-os contra os ímpios, e os guarda porque nele confiaram.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/TlgtflceVJg?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-04"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 99(100), 2. 3. 4. 5 (R. 2c)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Com canto apresentai-vos diante do Senhor!",
+      "texto": "Aclamai o Senhor, ó terra inteira, servi ao Senhor com alegria, ide a ele cantando jubilosos!\nSabei que o Senhor, só ele, é Deus, Ele mesmo nos fez, e somos seus, nós somos seu povo e seu rebanho.\nEntrai por suas portas dando graças, e em seus átrios com hinos de louvor; dai-lhe graças, seu nome bendizei!\nSim, é bom o Senhor e nosso Deus, sua bondade perdura para sempre, seu amor é fiel eternamente!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/8hZMYhWIdWk?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-05"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 8, 12",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Eu sou a luz do mundo; aquele que me segue não caminha entre as trevas, mas terá a luz da vida.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-05",
+        "2026-09-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 5, 33-39",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 33os fariseus e os mestres da Lei disseram a Jesus: “Os discípulos de João, e também os discípulos dos fariseus, jejuam com frequência e fazem orações. Mas os teus discípulos comem e bebem”. 34Jesus, porém, lhes disse: “Os convidados de um casamento podem fazer jejum enquanto o noivo está com eles? 35Mas dias virão em que o noivo será tirado do meio deles. Então, naqueles dias, eles jejuarão”.\n\n36Jesus contou-lhes ainda uma parábola: “Ninguém tira retalho de roupa nova para fazer remendo em roupa velha; senão vai rasgar a roupa nova, e o retalho novo não combinará com a roupa velha. 37Ninguém coloca vinho novo em odres velhos; porque, senão, o vinho novo arrebenta os odres velhos e se derrama; e os odres se perdem. 38Vinho novo deve ser colocado em odres novos. 39E ninguém, depois de beber vinho velho, deseja vinho novo; porque diz: o velho é melhor”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-05",
+        "2026-09-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 16, 24",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Se alguém quer me seguir, renuncie a si mesmo, tome a sua cruz e me siga, diz o Senhor.",
+      "textoLatim": "Qui vult veníre post me, ábneget semetípsum: et tollat crucem suam, et sequátur me. (Mt. 16, 24; ℣. Ps. 33)",
+      "melodia": "https://gradualromano.com.br/a/22o-domingo-do-tempo-comum-comunhao-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-04"
+      ],
+      "observacao": "Gradual do domingo-base (22º Domingo do TC) no ciclo A (melodia \"comunhao-a\")."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 70, 16. 17. 18",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Cantarei vossos portentos, ó Senhor, lembrarei vossa justiça sem igual! Vós me ensinastes desde a minha juventude, e até hoje canto as vossas maravilhas. E na velhice, com os meus cabelos brancos, eu vos suplico, ó Senhor, não me deixeis!",
+      "textoLatim": "Domine, memorábor iustítiae tuae sólius: Deus, docuísti me a iuventúte mea, et usque in senéctam et sénium, Deus, ne derelínquas me. (Ps. 70, 16. 17. 18; ℣. Ps. 70, 1. 2. 3ab. 3c. 5. 6. 9. 12. 14. 23)",
+      "melodia": "https://gradualromano.com.br/a/22o-domingo-do-tempo-comum-comunhao-bc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-09-06"
+      ],
+      "observacao": "Gradual do domingo-base (22º Domingo do TC) nos ciclos B/C (melodia \"comunhao-bc\"); adicionada variante de ciclo B."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-09-05",
+      "slot": "antifona_comunhao",
+      "descricao": "Gradual da comunhão da féria = gradual do domingo-base (22º Domingo do TC) no ciclo C (\".../comunhao-bc\", Sl 70); distinto do ciclo A gravado em 2026 (\".../comunhao-a\", Mt 16, 24). Adicionada variante com ciclo \"C\"."
+    },
+    {
+      "data": "2026-09-04",
+      "slot": "antifona_comunhao",
+      "descricao": "Adicionadas as variantes explícitas de ciclo A (\"comunhao-a\", Mt 16,24) e B (\"comunhao-bc\", Sl 70) do gradual da comunhão; a variante C já existia."
+    }
+  ]
+}

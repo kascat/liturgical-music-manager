@@ -1,0 +1,277 @@
+{
+  "slug": "sao-lourenco-diacono-e-martir",
+  "nome": "São Lourenço, diácono e mártir",
+  "atualizadoEm": "2026-10-09",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Este é São Lourenço que se entregou pelos pobres; por isso, mereceu sofrer o martírio e subir com alegria para junto do Senhor Jesus Cristo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 95, 6 e 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Diante dele vão a glória e a majestade, e o seu templo, que beleza e esplendor! Sl. Cantai ao Senhor Deus um canto novo, cantai ao Senhor Deus, ó terra inteira!",
+      "textoLatim": "Conféssio et pulchritúdo in conspéctu eius: sánctitas et magnificéntia in sanctificatióne eius. Ps. Cantáte Dómino cánticum novum: cantáte Dómino omnis terra. (Ps. 95, 6 et 1)",
+      "melodia": "https://gradualromano.com.br/a/sao-lourenco-diacono-e-martir-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 111, 9 e 1",
+      "titulo": "Antífona de entrada (Gradual, ad libitum)",
+      "refrao": "",
+      "texto": "Ele reparte com os pobres os seus bens, permanece para sempre o bem que fez, e crescerão a sua glória e seu poder. Sl. Feliz o homem que respeita o Senhor, e que ama com carinho a sua lei!",
+      "textoLatim": "Dispérsit, dedit paupéribus: iustítia eius manet in saéculum saéculi: cornu eius exaltábitur in glória. Ps. Beátus vir qui timet Dóminum: in mandátis eius volet nimis. (Ps. 111, 9 et 1)",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-10"
+      ],
+      "observacao": "Formulário ad libitum do PT.",
+      "opcao": 1
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, o diácono São Lourenço, inflamado de amor por vós, brilhou pela fidelidade no vosso serviço e pela glória do martírio; concedei-nos amar o que ele amou e praticar o que ele ensinou. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "2Cor 9, 6-10",
+      "titulo": "Leitura da Segunda Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Segunda Carta de São Paulo aos Coríntios\n\nIrmãos, 6“Quem semeia pouco colherá também pouco e quem semeia com largueza colherá também com largueza”. 7Dê cada um conforme tiver decidido em seu coração, sem pesar nem constrangimento; pois Deus “ama quem dá com alegria”.\n\n8Deus é poderoso para vos cumular de toda sorte de graças, para que, em tudo, tenhais sempre o necessário e ainda tenhais de sobra para toda obra boa, 9como está escrito: “Distribuiu generosamente, deu aos pobres; a sua justiça permanece para sempre”.\n\n10Aquele que dá a semente ao semeador e lhe dará o pão como alimento, ele mesmo multiplicará as vossas sementes e aumentará os frutos da vossa justiça.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 111(112), 1-2. 5-6. 7-8. 9 (R. 5a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Feliz o homem caridoso e prestativo.",
+      "texto": "Feliz o homem que respeita o Senhor e que ama com carinho a sua lei! Sua descendência será forte sobre a terra, abençoada a geração dos homens retos!\nFeliz o homem caridoso e prestativo, que resolve seus negócios com justiça. Porque jamais vacilará o homem reto, sua lembrança permanece eternamente!\nEle não teme receber notícias más: confiando em Deus, seu coração está seguro. Seu coração está tranquilo e nada teme, e confusos há de ver seus inimigos.\nEle reparte com os pobres os seus bens, permanece para sempre o bem que fez, e crescerão a sua glória e seu poder.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/M6WbC-acCow?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 8, 12bc",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Aquele que me segue não caminha entre as trevas, mas terá a luz da vida.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 12, 24-26",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\nNaquele tempo, disse Jesus a seus discípulos: 24“Em verdade, em verdade vos digo: Se o grão de trigo que cai na terra não morre, ele continua só um grão de trigo; mas se morre, então produz muito fruto.\n\n25Quem se apega à sua vida, perde-a; mas quem faz pouca conta de sua vida neste mundo conservá-la-á para a vida eterna. 26Se alguém me quer servir, siga-me, e onde eu estou estará também o meu servo. Se alguém me serve, meu Pai o honrará”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 95, 6",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Diante dele vão a glória e a majestade, e o seu templo, que beleza e esplendor!",
+      "textoLatim": "Conféssio et pulchritúdo in conspéctu eius: sánctitas et magnificéntia in sanctificatióne eius. (Ps. 95, 6)",
+      "melodia": "https://gradualromano.com.br/a/sao-lourenco-diacono-e-martir-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MRQ: Jo 16, 20",
+      "titulo": "Antífona do Ofertório (ad libitum)",
+      "refrao": "",
+      "texto": "Minha oração é pura; por isso, peço que a minha súplica seja atendida no céu, porque lá está o meu juiz que me conhece intimamente: ele está nas alturas. Eleve-se, pois, até o Senhor a minha oração.",
+      "textoLatim": "Orátio mea munda est: et ídeo peto, ut detur locus voci meae in caelo: quia ibi est iudex meus, et cónscius meus in excélsis: ascéndat ad Dóminum deprecátio mea. (Cf. Iob. 16, 18-21)",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-10"
+      ],
+      "observacao": "PT traz referência vernácula 'Cf. MRQ: Jo 16, 20', mas o texto latino cita Iob 16, 18-21 (registrado na divergência).",
+      "opcao": 1
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, acolhei com bondade as oferendas que vos apresentamos com alegria na festa de São Lourenço, e concedei que elas contribuam para a nossa salvação. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Jo 12, 26",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Aquele que me serve, siga-me; e onde eu estiver, estará também o meu servidor, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Jo 12, 26",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Aquele que me serve, siga-me; e onde eu estiver, estará também o meu servidor, diz o Senhor.",
+      "textoLatim": "Qui mihi minístrat, me sequátur: et ubi ego sum, illic et miníster meus erit. (Io. 12, 26; ℣. Ps. 16, 1ab. 1cd. 2. 3. 5. 6. 7. 8-9a)",
+      "melodia": "https://gradualromano.com.br/a/sao-lourenco-diacono-e-martir-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor, alimentados com vossos dons sagrados, nós vos pedimos humildemente que, ao prestar-vos o devido culto na festa de São Lourenço, sintamos crescer em nós os frutos da vossa salvação. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-10"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-08-10",
+      "slot": "antifona_ofertorio",
+      "descricao": "A antífona do ofertório ad libitum traz referência vernácula 'Cf. MRQ: Jo 16, 20' mas texto latino de Iob 16, 18-21 — possível inconsistência da fonte (preservados ambos)."
+    },
+    {
+      "data": "2026-08-10",
+      "slot": "festa",
+      "descricao": "Festa (ordemDestaque 45) assume o dia; a féria tc-s19-seg (segunda da 19ª semana) fica sem conteúdo neste ano."
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "slug": "santa-rosa-de-lima-virgem",
+  "nome": "Santa Rosa de Lima, virgem",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Alegremo-nos todos no Senhor, celebrando este dia festivo em honra da virgem Santa Rosa de Lima; os Anjos se alegram conosco e dão glória ao Filho de Deus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-23"
+      ],
+      "observacao": "A fonte não exibiu referência para a antífona do Missal."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 44, 8 e 2ab",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Vós amais a justiça e odiais a maldade. É por isso que Deus vos ungiu com seu óleo, deu-vos mais alegria que aos vossos amigos. Sl. Transborda um poema do meu coração; vou cantar-vos, ó Rei, esta minha canção.",
+      "textoLatim": "Dilexísti iustítiam, et odísti iniquitátem: proptérea unxit te Deus, Deus tuus, óleo laetítiae prae consórtibus tuis. Ps. Eructávit cor meum verbum bonum: dico ego ópera mea regi. (Ps. 44, 8 et 2)",
+      "melodia": "https://gradualromano.com.br/a/santa-rosa-de-lima-virgem-padroeira-da-america-latina-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, inspirastes Santa Rosa de Lima, inflamada por vosso amor, a deixar as coisas do mundo e dedicar-se inteiramente a vós, em austera penitência; concedei-nos, por sua intercessão, seguir na terra os vossos caminhos e saborear no céu as alegrias eternas. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "2Cor 10, 17–11, 2",
+      "titulo": "Leitura da Segunda Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Segunda Carta de São Paulo aos Coríntios\n\nIrmãos, 17quem se gloria, glorie-se no Senhor. 18Pois é aprovado só aquele que o Senhor recomenda e não aquele que se recomenda a si mesmo. 11, 1Oxalá pudésseis suportar um pouco de insensatez, da minha parte. Na verdade, vós me suportais. 2Sinto por vós um amor ciumento semelhante ao amor que Deus vos tem. Fui eu que vos desposei a um único esposo, apresentando-vos a Cristo como virgem pura.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-23"
+      ],
+      "observacao": "Própria da Festa."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 148, 1-2. 11-13a. 13c-14 (R. cf. 12a. 13a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Vós jovens, vós moças e rapazes, louvai todos o nome do Senhor!",
+      "texto": "Louvai o Senhor Deus nos altos céus, louvai-o no excelso firmamento! Louvai-o, anjos seus, todos louvai-o, louvai-o, legiões celestiais!\nReis da terra, povos todos, bendizei-o, e vós, príncipes e todos os juízes; e vós, jovens, e vós, moças e rapazes, anciãos e criancinhas, bendizei-o! Louvem o nome do Senhor, louvem-no todos.\nA majestade e esplendor de sua glória ultrapassam em grandeza o céu e a terra. Ele exaltou seu povo eleito em poderio, ele é o motivo de louvor para os seus Santos. É um hino para os filhos de Israel, este povo que ele ama e lhe pertence.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/fQtV39clzHs?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-23"
+      ],
+      "observacao": "Próprio da Festa."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 15, 9b. 5b",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Ficai em meu amor, assim fala o Senhor; quem em mim permanece e no qual permaneço, esse dá muito fruto!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 13, 44-46",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, disse Jesus à multidão: 44“O Reino dos Céus é como um tesouro escondido no campo. Um homem o encontra e o mantém escondido. Cheio de alegria, ele vai, vende todos os seus bens e compra aquele campo. 45O Reino dos Céus também é como um comprador que procura pérolas preciosas. 46Quando encontra uma pérola de grande valor, ele vai, vende todos os seus bens e compra aquela pérola”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-23"
+      ],
+      "observacao": "Próprio da Festa."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 44, 10",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "As filhas de reis vêm ao vosso encontro, e à vossa direita se encontra a rainha com veste esplendente de ouro de Ofir.",
+      "textoLatim": "Filiae regum in honóre tuo, ástitit regína a dextris tuis in vestítu deauráto, circúmdata varietáte. (Ps. 44, 10)",
+      "melodia": "https://gradualromano.com.br/a/santa-rosa-de-lima-virgem-padroeira-da-america-latina-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Aceitai, Senhor, a nossa humilde homenagem que vos apresentamos na festa da virgem Santa Rosa de Lima e concedei-nos, por esta oblação puríssima, manter viva, em vossa presença, a chama do amor. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Fl 3, 8-9",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Considero tudo como perda diante da vantagem suprema que consiste em conhecer a Cristo Jesus, meu Senhor. Por causa dele eu perdi tudo. Considero tudo como lixo, para ganhar Cristo e ser encontrado unido a ele.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 25, 4. 6",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "As cinco virgens prudentes, ao tomarem suas lâmpadas, levaram óleo consigo. No meio da noite ouviu-se um grito: Eis, o Noivo está chegando: ide ao encontro do Cristo Senhor.",
+      "textoLatim": "Quinque prudéntes vírgines accepérunt óleum in vasis suis cum lampádibus: média autem nocte clamor factus est: ecce sponsus venit: exíte óbviam Christo Dómino. (Mt. 25, 4. 6; ℣. Ps. 44, 2ab. 11. 12. 13. 14. 15. 16)",
+      "melodia": "https://gradualromano.com.br/a/santa-rosa-de-lima-virgem-padroeira-da-america-latina-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor nosso Deus, a participação no Corpo e no Sangue do vosso Filho nos afaste da sedução das coisas passageiras para que, a exemplo de Santa Rosa de Lima, cresçamos no amor para convosco e gozemos no céu a visão da vossa face. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-23"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

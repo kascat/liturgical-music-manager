@@ -1,0 +1,120 @@
+{
+  "slug": "tc-s25-sex",
+  "nome": "Sexta-feira da 25ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Ecl 3, 1-11",
+      "titulo": "Leitura do Livro do Eclesiastes",
+      "refrao": "",
+      "texto": "Leitura do Livro do Eclesiastes\n\n1Tudo tem seu tempo. Há um momento oportuno para tudo que acontece debaixo do céu. 2Tempo de nascer e tempo de morrer; tempo de plantar e tempo de colher a planta. 3Tempo de matar e tempo de salvar; tempo de destruir e tempo de construir. 4Tempo de chorar e tempo de rir; tempo de lamentar e tempo de dançar. 5Tempo de atirar pedras e tempo de as amontoar; tempo de abraçar e tempo de se separar. 6Tempo de buscar e tempo de perder; tempo de guardar e tempo de esbanjar. 7Tempo de rasgar e tempo de costurar; tempo de calar e tempo de falar. 8Tempo de amar e tempo de odiar; tempo de guerra e tempo de paz.\n\n9Que proveito tira o trabalhador de seu esforço? 10Observei a tarefa que Deus impôs aos homens, para que nela se ocupassem. 11As coisas que ele fez são todas boas no tempo oportuno. Além disso, ele dispôs que fossem permanentes; no entanto o homem jamais chega a conhecer o princípio e o fim da ação que Deus realiza.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-25"
+      ],
+      "observacao": "Ferial II (ano par). Ferial I (ano ímpar, ex.: 2025-09-26) = Ag 1, 15b–2, 9 — preenchida."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Ag 1, 15b–2, 9",
+      "titulo": "Leitura da Profecia de Ageu",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Ageu\n\n1, 15bNo segundo ano do reinado de Dario, 2, 1no dia vinte e um do sétimo mês, fez-se ouvir a palavra do Senhor, mediante o profeta Ageu: 2“Vai dizer a Zorobabel, filho de Salatiel, governador de Judá, e a Josué, filho de Josedec, sumo sacerdote, e ao resto do povo: 3Há dentre vós algum sobrevivente que tenha visto esta casa em seu primitivo esplendor? E como a vedes agora? Não parece aos vossos olhos uma sombra do que era?\n\n4Mas agora, toma coragem, Zorobabel, diz o Senhor, coragem, Josué, filho de Josedec, sumo sacerdote; coragem, povo todo desta terra, diz o Senhor dos exércitos; ponde mãos à obra, pois eu estou convosco, diz o Senhor dos exércitos.\n\n5Eu assumi um compromisso convosco, quando saístes do Egito, e meu espírito permaneceu no meio de vós: não temais. 6Isto diz o Senhor dos exércitos: Ainda um momento, e eu hei de mover o céu e a terra, o mar e a terra firme. 7Sacudirei todos os povos, e começarão a chegar tesouros de todas as nações, hei de encher de esplendor esta casa, diz o Senhor dos exércitos.\n\n8Pertence-me a prata, pertence-me o ouro, diz o Senhor dos exércitos. 9O esplendor desta nova casa será maior que o da primeira, diz o Senhor dos exércitos; e, neste lugar, estabelecerei a paz, diz o Senhor dos exércitos”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-26"
+      ],
+      "observacao": "Ferial I (ano ímpar)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 143(144), 1a e 2abc. 3-4 (R. 1a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Bendito seja o Senhor, meu rochedo!",
+      "texto": "Bendito seja o Senhor, meu rochedo. Ele é meu amor, meu refúgio, libertador, fortaleza e abrigo. É meu escudo: é nele que espero.\nQue é o homem, Senhor, para vós? Por que dele cuidais tanto assim, e no filho do homem pensais? Como o sopro de vento é o homem, os seus dias são sombra que passa.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/CZT1fEHuUek?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-25"
+      ],
+      "observacao": "Ferial II. Ferial I (2025-09-26) = Sl 42(43) — preenchida."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 42(43), 1. 2. 3. 4. (R. cf. 5bc)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Espera em Deus! Louvarei novamente o meu Deus Salvador.",
+      "texto": "Fazei justiça, meu Deus, e defendei-me contra a gente impiedosa; do homem perverso e mentiroso libertai-me, ó Senhor!\nSois vós o meu Deus e meu refúgio: por que me afastais? Por que ando tão triste e abatido pela opressão do inimigo?\nEnviai vossa luz, vossa verdade: elas serão o meu guia; que me levem ao vosso Monte santo, até a vossa morada!\nEntão irei aos altares do Senhor, Deus da minha alegria. Vosso louvor cantarei, ao som da harpa, meu Senhor e meu Deus!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/O8OwWthk0Hc?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-26"
+      ],
+      "observacao": "Ferial I (ano ímpar)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 10, 45",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Veio o Filho do Homem, a fim de servir e dar sua vida em resgate por muitos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-26",
+        "2026-09-25"
+      ],
+      "observacao": "Mesmo versículo (Mc 10, 45) apareceu na féria tc-s26-seg — conferir se é coincidência do lecionário ferial."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 9, 18-22",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nAconteceu que Jesus 18estava rezando num lugar retirado, e os discípulos estavam com ele. Então Jesus perguntou-lhes: “Quem diz o povo que eu sou?” 19Eles responderam: “Uns dizem que és João Batista; outros, que és Elias; mas outros acham que és algum dos antigos profetas que ressuscitou”.\n\n20Mas Jesus perguntou: “E vós, quem dizeis que eu sou?” Pedro respondeu: “O Cristo de Deus”. 21Mas Jesus proibiu-lhes severamente que contassem isso a alguém.\n\n22E acrescentou: “O Filho do Homem deve sofrer muito, ser rejeitado pelos anciãos, pelos sumos sacerdotes e doutores da Lei, deve ser morto e ressuscitar no terceiro dia”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-26",
+        "2026-09-25"
+      ],
+      "observacao": "Evangelho ferial fixo (não varia por ano) — confirmado igual em 2025-09-26."
+    }
+  ],
+  "divergencias": []
+}

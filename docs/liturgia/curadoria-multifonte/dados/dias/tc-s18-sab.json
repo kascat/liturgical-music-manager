@@ -1,0 +1,206 @@
+{
+  "slug": "tc-s18-sab",
+  "nome": "Sábado da 18ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-16",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Hab 1, 12-2, 4",
+      "titulo": "Leitura da Profecia de Habacuc",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Habacuc\n\n12Acaso não existes desde o princípio, Senhor, meu Deus, meu Santo, que não haverás de morrer?Senhor, puseste essa gente como instrumento de tua justiça; criaste-a, ó meu rochedo, para exercer punição.13Teus olhos são puros para não veres o mal; não podes aceitar a visão da iniquidade. Por que, então, olhando para os malvados, e vendo-os devorar o justo, ficas calado?14Tratas os homens como os peixes do mar, como os répteis, que não têm dono.15O pescador pega tudo com o anzol, puxa os peixes com a rede varredoura e recolhe-os na outra rede; com isso, alegra-se e faz a festa.16Faz imolação por causa da sua malha, oferece incenso por causa da sua rede, porque com elas cresceu a captura de peixes e sua comida aumentou.17Será por isso que ele sempre desembainhará a espada, para matar os povos, sem dó nem piedade?2,1Vou ocupar meu posto de guarda e estarei de atalaia, atento ao que me será dito e ao que será respondido à minha denúncia.2Respondeu-me o Senhor, dizendo: “Escreve esta visão, estende seus dizeres sobre tábuas, para que possa ser lida com facilidade.3A visão refere-se a um prazo definido, mas tende para um desfecho, e não falhará; se demorar, espera, pois ela virá com certeza, e não tardará.4Quem não é correto, vai morrer, mas o justo viverá por sua fé”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-08"
+      ],
+      "observacao": "Ferial II. No PT este dia traz a memória de São Domingos (antífonas/orações próprias); as leituras são ferais."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Dt 6, 4-13",
+      "titulo": "Leitura do Livro do Deuteronômio",
+      "refrao": "",
+      "texto": "Leitura do Livro do Deuteronômio\n\nMoisés falou ao povo, dizendo: 4“Ouve, Israel, o Senhor, nosso Deus, é o único Senhor. 5Amarás o Senhor teu Deus com todo o teu coração, com toda a tua alma e com todas as tuas forças. 6E trarás gravadas em teu coração todas estas palavras que hoje te ordeno. 7Tu as repetirás com insistência aos teus filhos e delas falarás quando estiveres sentado em tua casa, ou andando pelos caminhos, quando te deitares, ou te levantares.\n\n8Tu as prenderás como sinal em tua mão e as colocarás como um sinal entre os teus olhos; 9tu as escreverás nas entradas da tua casa e nas portas da tua cidade.\n\n10Quando o Senhor te introduzir na terra que prometeu com juramento a teus pais, Abraão, Isaac e Jacó, que te daria, com cidades grandes e belas que não edificaste, 11casas cheias de toda espécie de bens que não acumulaste, cisternas já escavadas que não cavaste, vinhas e oliveiras que não plantaste; e quando comeres e te fartares, 12então, cuida bem de não esqueceres o Senhor que te tirou do Egito, da casa da escravidão. 13Temerás o Senhor teu Deus, a ele servirás e só pelo seu nome jurarás”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-08-07",
+        "2025-08-09"
+      ],
+      "observacao": "Ferial I — confirmada por 2021-08-07 (féria pura em ciclo B)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 9A(9), 8-9. 10-11. 12-13 (R. 11b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Vós nunca abandonais quem vos procura, ó Senhor.",
+      "texto": "Deus sentou-se para sempre no seu trono, preparou o tribunal do julgamento; julgará o mundo inteiro com justiça, e as nações há de julgar com equidade.\nO Senhor é o refúgio do oprimido, seu abrigo nos momentos de aflição. Quem conhece o vosso nome, em vós espera, porque nunca abandonais quem vos procura.\nCantai hinos ao Senhor Deus de Sião, celebrai seus grandes feitos entre os povos! Pois não esquece o clamor dos infelizes, deles se lembra e pede conta do seu sangue.",
+      "textoLatim": "",
+      "video": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-08"
+      ],
+      "observacao": "Ferial II. O PT não traz vídeo do salmo neste dia."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 17(18), 2-3a. 3bc-4. 47 e 51ab (R. 2)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Eu vos amo, ó Senhor, sois minha força e salvação.",
+      "texto": "Eu vos amo, ó Senhor! Sois minha força, minha rocha, meu refúgio e Salvador! Ó meu Deus, sois o rochedo que me abriga, minha força e poderosa salvação.\nÓ meu Deus, sois o rochedo que me abriga, sois meu escudo e proteção: em vós espero! Invocarei o meu Senhor: a ele a glória! E dos meus perseguidores serei salvo!\nViva o Senhor! Bendito seja o meu Rochedo! E louvado seja Deus, meu Salvador! Concedeis ao vosso rei grandes vitórias e mostrais misericórdia ao vosso Ungido.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/xOJksrQiMyA?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-08-07",
+        "2025-08-09"
+      ],
+      "observacao": "Ferial I. Vídeo conforme 2025-08-09 (em 2021 o vídeo era outro)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "2Tm 1, 10",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Jesus Cristo Salvador destruiu o mal e a morte; fez brilhar pelo Evangelho a luz e a vida imperecíveis.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-08-07",
+        "2025-08-09",
+        "2026-08-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 17, 14-20",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 14chegando Jesus e seus discípulos junto à multidão, um homem aproximou-se de Jesus, ajoelhou-se e disse: 15“Senhor, tem piedade do meu filho. Ele é epilético, e sofre ataques tão fortes que muitas vezes cai no fogo ou na água. 16Levei-o aos teus discípulos, mas eles não conseguiram curá-lo!”\n\n17Jesus respondeu: “Ó gente sem fé e perversa! Até quando deverei ficar convosco? Até quando vos suportarei? Trazei aqui o menino”. 18Então Jesus o ameaçou e o demônio saiu dele. Na mesma hora, o menino ficou curado. 19Então, os discípulos aproximaram-se de Jesus e lhe perguntaram em particular: “Por que nós não conseguimos expulsar o demônio?”\n\n20Jesus respondeu: “Porque a vossa fé é demasiado pequena. Em verdade vos digo, se vós tiverdes fé do tamanho de uma semente de mostarda, direis a esta montanha: ‘Vai daqui para lá’ e ela irá. E nada vos será impossível”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-08-07",
+        "2025-08-09",
+        "2026-08-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Cf. MR: Is 55, 1; Cf. LH: Sl 77, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Todos os que estais com sede vinde buscar água, diz o Senhor; quem não tem dinheiro venha também e beba com alegria. Sl. Escuta, ó meu povo, a minha Lei, ouve atento as palavras que eu te digo.",
+      "textoLatim": "Sitiéntes veníte ad aquas, dicit Dóminus: et qui non habétis prétium, veníte, et bíbite cum laetítia. Ps. Atténdite pópule meus legem meam: inclináte aurem vestram in verba oris mei. (Cf. Is. 55, 1; Ps. 77)",
+      "melodia": "https://gradualromano.com.br/a/18o-domingo-do-tempo-comum-entrada-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-08-12"
+      ],
+      "observacao": "Forma do ciclo A (melodia \"entrada-a\"). 2023-08-12 (A)."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 69, 2. 3. 4; Cf. LH: Sl 65, 2. 3ab. e 3cd",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Vinde, ó Deus, em meu auxílio, sem demora, apressai-vos, ó Senhor, em socorrer-me! Que sejam confundidos e humilhados os que procuram acabar com minha vida! Sl. Que voltem para trás envergonhados os que se alegram com os males que eu padeço!",
+      "textoLatim": "Deus in adiutórium meum intende: Dómine ad adiuvándum me festína: confundántur et revereántur inimíci mei, qui quaerunt ánimam meam. Ps. Avertántur retrórsum et erubéscant, qui volunt mihi mala. (Ps. 69, 2. 3. 4)",
+      "melodia": "https://gradualromano.com.br/a/18o-domingo-do-tempo-comum-entrada-bc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-08-07"
+      ],
+      "observacao": "Forma dos ciclos B/C (melodia \"entrada-bc\"); o PT de 2021 não exibe o latim. 2021-08-07 (B)."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Ex. 32, 11. 12. 13",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Moisés, porém, suplicou ao Senhor, seu Deus, dizendo: Por que se inflama, ó Senhor, tua ira contra teu povo? Desiste do ardor de tua ira, e abandona a ameaça contra teu povo. Lembra-te de Abraão, Isaac e Israel, teus servos, aos quais juraste por ti mesmo toda esta terra. E o Senhor desistiu do mal que prometeu fazer a seu povo.",
+      "textoLatim": "Precátus est Móyses in conspéctu Dómini Dei sui, et dixit. Precátus est Móyses in conspéctu Dómini Dei sui, et dixit: quare, Dómine, irásceris in pópulo tuo? Parce irae ánimae tuae: meménto Abraham, Isaac et Iacob, quibus iurásti dare terram fluéntem lac et mel. Et placátus factus est Dóminus de malignitáte, quam dixit fácere pópulo suo. (Cf. Ex. 32, 11. 12. 13. 14)",
+      "melodia": "https://gradualromano.com.br/a/18o-domingo-do-tempo-comum-ofertorio-ab",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-08-12"
+      ],
+      "observacao": "Forma dos ciclos A/B (melodia \"ofertorio-ab\"). 2023-08-12 (A)."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Ex. 32, 11. 12. 13",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Moisés, porém, suplicou ao Senhor, seu Deus, dizendo: Por que se inflama, ó Senhor, tua ira contra teu povo? Desiste do ardor de tua ira, e abandona a ameaça contra teu povo. Lembra-te de Abraão, Isaac e Israel, teus servos, aos quais juraste por ti mesmo toda esta terra. E o Senhor desistiu do mal que prometeu fazer a seu povo.",
+      "textoLatim": "Precátus est Móyses in conspéctu Dómini Dei sui, et dixit. Precátus est Móyses in conspéctu Dómini Dei sui, et dixit: quare, Dómine, irásceris in pópulo tuo? Parce irae ánimae tuae: meménto Abraham, Isaac et Iacob, quibus iurásti dare terram fluéntem lac et mel. Et placátus factus est Dóminus de malignitáte, quam dixit fácere pópulo suo. (Cf. Ex. 32, 11. 12. 13. 14)",
+      "melodia": "https://gradualromano.com.br/a/18o-domingo-do-tempo-comum-ofertorio-ab",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-08-07"
+      ],
+      "observacao": "Forma dos ciclos A/B (melodia \"ofertorio-ab\"). 2021-08-07 (B)."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-08-09",
+      "slot": "antifona_entrada/antifona_ofertorio",
+      "descricao": "A extensão do 18º Domingo varia por ciclo no Gradual: entrada 'entrada-a' (Is 55, 1) é do ciclo A; em 2025-08-09 (ciclo C) o PT traz a forma 'entrada-bc' (Sl 69/65). Idem o ofertório: 'ofertorio-ab' (Ex 32, 11-14) nos ciclos A/B e 'ofertorio-c' (Ex 24, 4-5) no ciclo C. Acrescentadas as variantes do ciclo C. Memória facultativa de Santa Teresa Benedita da Cruz não tem liturgia própria no PT."
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "slug": "tc-s14-qua",
+  "nome": "Quarta-feira da 14ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Os 10, 1-3. 7-8. 12",
+      "titulo": "Leitura da Profecia de Oseias",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Oseias\n\n1Israel era uma vinha exuberante e dava frutos para seu consumo; na medida de sua produção, erguia os numerosos altares; na medida da fertilidade da terra, embelezava seus ídolos. 2Com o coração dividido, deve agora receber castigo; o Senhor mesmo derrubará seus altares, destruirá os seus simulacros. 3Decerto, dirão agora: “Não temos rei; não temos medo do Senhor. Que poderia o rei fazer por nós?” 7Samaria está liquidada, seu rei vai flutuando como palha em cima da água. 8Será desmantelada a idolatria dos lugares altos, pecado de Israel; ali crescerão espinhos e abrolhos sobre seus altares; então se dirá aos montes: “Cobri-nos!” e às colinas: “Caí sobre nós!” 12Semeai justiça entre vós, e colhereis amor; desbravai uma roça nova. É tempo de procurar o Senhor, até que ele venha e derrame a justiça em vós.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-08"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Gn 41, 55-57; 42, 5-7a. 17-24a",
+      "titulo": "Leitura do Livro do Gênesis",
+      "refrao": "",
+      "texto": "Leitura do Livro do Gênesis\n\nNaqueles dias, 55todo o Egito começou a sentir fome, e o povo clamou ao Faraó, pedindo alimento. E ele respondeu-lhe: “Dirigi-vos a José e fazei o que ele vos disser”.\n\n56Quando a fome se estendeu a todo o país, José abriu os celeiros e vendeu trigo aos egípcios, porque a fome também os oprimia. 57De todas as nações vinham ao Egito comprar alimento, pois a fome era dura em toda a terra.\n\n42, 5Os filhos de Israel entraram na terra do Egito com outros que também iam comprar trigo, pois havia fome em Canaã. 6José era governador na terra do Egito e, conforme a sua vontade, se vendia trigo à população.\n\nChegando os irmãos de José, prostraram-se diante dele com o rosto em terra. 7aAo ver seus irmãos, José os reconheceu. 17E mandou metê-los na prisão durante três dias. 18E, no terceiro dia, disse-lhes: “Fazei o que já vos disse e vivereis, pois eu temo a Deus. 19Se sois sinceros, fique um dos irmãos preso aqui no cárcere, e vós outros ide levar para vossas casas o trigo que comprastes. 20Mas trazei-me o vosso irmão mais novo, para que eu possa provar a verdade de vossas palavras, e não morrerdes”.\n\nEles fizeram como José lhes tinha dito. 21E diziam uns aos outros: “Sofremos justamente estas coisas, porque pecamos contra o nosso irmão: vimos a sua angústia, quando nos pedia compaixão, e não o atendemos. É por isso que nos veio esta tribulação”.\n\n22Rúben disse-lhes: “Não vos adverti dizendo: ‘Não pequeis contra o menino?’ E vós não me escutastes. E agora nos pedem conta do seu sangue”. 23Ora, eles não sabiam que José os entendia, pois lhes falava por meio de intérprete. 24aEntão, José afastou-se deles e chorou.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-09"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 104(105), 2-3. 4-5. 6-7 (R. 4b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Buscai constantemente a face do Senhor!",
+      "texto": "Cantai, entoai salmos para ele, publicai todas as suas maravilhas! Gloriai-vos em seu nome que é santo, exulte o coração que busca a Deus!\nProcurai o Senhor Deus e seu poder, buscai constantemente a sua face! Lembrai as maravilhas que ele fez, seus prodígios e as palavras de seus lábios!\nDescendentes de Abraão, seu servidor, e filhos de Jacó, seu escolhido, ele mesmo, o Senhor, é nosso Deus, vigoram suas leis em toda a terra.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-08"
+      ],
+      "observacao": "Ferial II. Variante I pendente.",
+      "video": "https://www.youtube.com/embed/bRXsv2bbs2g?rel=0"
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 32(33), 2-3. 10-11. 18-19 (R. 22)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Sobre nós venha, Senhor, a vossa graça, da mesma forma que em vós nós esperamos!",
+      "texto": "Dai graças ao Senhor ao som da harpa, na lira de dez cordas celebrai-o! Cantai para o Senhor um canto novo, com arte sustentai a louvação!\nO Senhor desfaz os planos das nações e os projetos que os povos se propõem. Mas os desígnios do Senhor são para sempre, e os pensamentos que ele traz no coração, de geração em geração, vão perdurar.\nMas o Senhor pousa o olhar sobre os que o temem, e que confiam esperando em seu amor, para da morte libertar as suas vidas e alimentá-los quando é tempo de penúria.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/TgYlaMApRvI?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-09"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 1, 15",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Convertei-vos e crede no Evangelho, pois o Reino de Deus está chegando!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-08",
+        "2025-07-09"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 10, 1-7",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 1Jesus chamou os doze discípulos e deu-lhes poder para expulsarem os espíritos maus e para curarem todo tipo de doença e enfermidade. 2Estes são os nomes dos doze apóstolos: primeiro, Simão, chamado Pedro, e André, seu irmão; Tiago, filho de Zebedeu, e seu irmão João; 3Filipe e Bartolomeu; Tomé e Mateus, o cobrador de impostos; Tiago, filho de Alfeu, e Tadeu; 4Simão, o Zelota, e Judas Iscariotes, que foi o traidor de Jesus. 5Jesus enviou estes Doze, com as seguintes recomendações: “Não deveis ir aonde moram os pagãos, nem entrar nas cidades dos samaritanos! 6Ide, antes, às ovelhas perdidas da casa de Israel! 7Em vosso caminho, anunciai: ‘O Reino dos Céus está próximo’”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-08",
+        "2025-07-09"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-07-08",
+      "slot": "—",
+      "descricao": "Memória facultativa de Santo Agostinho Zhao Rong e companheiros mártires apenas mencionada pela fonte, sem textos próprios; prevalece a liturgia ferial."
+    },
+    {
+      "data": "2025-07-09",
+      "slot": "—",
+      "descricao": "Memória de Santa Paulina do Coração Agonizante de Jesus com antífonas/orações próprias (em seu slug), mas leituras ferais (Gn 41 / Sl 32 / Mc 1,15 / Mt 10,1-7), atribuídas a esta féria."
+    }
+  ]
+}

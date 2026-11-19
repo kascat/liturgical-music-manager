@@ -1,0 +1,362 @@
+{
+  "slug": "tc-s7-dom",
+  "nome": "Domingo da 7ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 12, 6",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Confiei no vosso amor, Senhor. Meu coração por vosso auxílio rejubile, e que eu vos cante pelo bem que me fizestes!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-23"
+      ],
+      "observacao": "Antífonas/orações da féria = extensão do 7º Domingo do TC (melodia aponta para o domingo)."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 12, 6; Cf. LH: Sl 12, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Confiei no vosso amor, Senhor. Meu coração por vosso auxílio rejubile, e que eu vos cante pelo bem que me fizestes! Sl. Até quando, ó Senhor, me esquecereis? Até quando escondereis a vossa face?",
+      "textoLatim": "Domine, in tua misericórdia sperávi: exsultávit cor meum in salutári tuo: cantábo Dómino, qui bona tríbuit mihi. Ps. Usquequo Dómine obliviscéris me in finem? Úsquequo avértis fáciem tuam a me? (Ps. 12, 6 et 1)",
+      "melodia": "https://gradualromano.com.br/a/7o-domingo-do-tempo-comum-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Concedei-nos, Deus todo-poderoso, meditar sempre as realidades espirituais, e praticar em palavras e ações o que vos agrada. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Lv 19, 1-2. 17-18",
+      "titulo": "Leitura do Livro do Levítico",
+      "refrao": "",
+      "texto": "Leitura do Livro do Levítico\n\nO Senhor falou a Moisés, dizendo: 2“Fala a toda a comunidade dos filhos de Israel e dize-lhes: ‘Sede santos, porque eu, o Senhor vosso Deus, sou santo.\n\n17Não tenhas no coração ódio contra teu irmão. Repreende o teu próximo, para não te tornares culpado de pecado por causa dele. 18Não procures vingança, nem guardes rancor dos teus compatriotas. Amarás o teu próximo como a ti mesmo. Eu sou o Senhor!’”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-02-19"
+      ],
+      "observacao": "Ciclo A."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Sl 102(103), 1-2. 3-4. 8-10. 12-13 (R. 8a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Bendize, ó minh'alma, ao Senhor, pois ele é bondoso e compassivo!",
+      "texto": "Bendize, ó minha alma, ao Senhor, e todo o meu ser, seu santo nome! Bendize, ó minha alma, ao Senhor, não te esqueças de nenhum de seus favores!\nPois ele te perdoa toda culpa, e cura toda a tua enfermidade; da sepultura ele salva a tua vida e te cerca de carinho e compaixão.\nO Senhor é indulgente, é favorável, é paciente, é bondoso e compassivo. Não nos trata como exigem nossas faltas, nem nos pune em proporção às nossas culpas.\nQuanto dista o nascente do poente, tanto afasta para longe nossos crimes. Como um pai se compadece de seus filhos, o Senhor tem compaixão dos que o temem.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/vY1SS2xYRB8?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-02-19"
+      ],
+      "observacao": "Ciclo A."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "1Cor 3, 16-23",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\nIrmãos: 16Acaso não sabeis que sois santuário de Deus e que o Espírito de Deus mora em vós?\n\n17Se alguém destruir o santuário de Deus, Deus o destruirá, pois o santuário de Deus é santo, e vós sois esse santuário. 18Ninguém se iluda: Se algum de vós pensa que é sábio nas coisas deste mundo, reconheça sua insensatez, para se tornar sábio de verdade; 19pois a sabedoria deste mundo é insensatez diante de Deus. Com efeito, está escrito: “Aquele que apanha os sábios em sua própria astúcia”, 20e ainda: “O Senhor conhece os pensamentos dos sábios; sabe que são vãos”.\n\n21Portanto, que ninguém ponha sua glória em homem algum. Com efeito, tudo vos pertence: 22Paulo, Apolo, Cefas, o mundo, a vida, a morte, o presente, o futuro; tudo é vosso, 23mas vós sois de Cristo, e Cristo é de Deus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-02-19"
+      ],
+      "observacao": "Ciclo A."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "1Jo 2, 5",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "É perfeito o amor de Deus em quem guarda sua palavra.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-02-19"
+      ],
+      "observacao": "Ciclo A."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Mt 5, 38-48",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, disse Jesus a seus discípulos: 38“Vós ouvistes o que foi dito: ‘Olho por olho e dente por dente!’ 39Eu, porém, vos digo: Não enfrenteis quem é malvado! Pelo contrário, se alguém te dá um tapa na face direita, oferece-lhe também a esquerda!\n\n40Se alguém quiser abrir um processo para tomar a tua túnica, dá-lhe também o manto!\n\n41Se alguém te forçar a andar um quilômetro, caminha dois com ele!\n\n42Dá a quem te pedir e não vires as costas a quem te pede emprestado.\n\n43Vós ouvistes o que foi dito: ‘Amarás o teu próximo e odiarás o teu inimigo!’\n\n44Eu, porém, vos digo: Amai os vossos inimigos e rezai por aqueles que vos perseguem! 45Assim, vos tornareis filhos do vosso Pai que está nos céus, porque ele faz nascer o sol sobre maus e bons, e faz cair a chuva sobre justos e injustos.\n\n46Porque, se amais somente aqueles que vos amam, que recompensa tereis? Os cobradores de impostos não fazem a mesma coisa?\n\n47E se saudais somente os vossos irmãos, o que fazeis de extraordinário? Os pagãos não fazem a mesma coisa? 48Portanto, sede perfeitos como o vosso Pai celeste é perfeito!”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-02-19"
+      ],
+      "observacao": "Ciclo A. PT não inclui o Creio."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "1Sm 26, 2. 7-9. 12-13. 22-23",
+      "titulo": "Leitura do Primeiro Livro de Samuel",
+      "refrao": "",
+      "texto": "Leitura do Primeiro Livro de Samuel\n\nNaqueles dias, 2Saul pôs-se em marcha e desceu ao deserto de Zif. Vinha acompanhado de três mil homens, escolhidos de Israel, para procurar Davi no deserto de Zif.\n\n7Davi e Abisai dirigiram-se de noite até ao acampamento, e encontraram Saul deitado e dormindo no meio das barricadas, com a sua lança à cabeceira, fincada no chão. Abner e seus soldados dormiam ao redor dele.\n\n8Abisai disse a Davi: “Deus entregou hoje em tuas mãos o teu inimigo. Vou cravá-lo em terra com uma lançada, e não será preciso repetir o golpe”.\n\n9Mas Davi respondeu: “Não o mates! Pois quem poderia estender a mão contra o ungido do Senhor, e ficar impune?”\n\n12Então Davi apanhou a lança e a bilha de água, que estavam junto da cabeceira de Saul, e foram-se embora. Ninguém os viu, ninguém se deu conta de nada, ninguém despertou, pois todos dormiam um profundo sono que o Senhor lhes tinha enviado.\n\n13Davi atravessou para o outro lado, parou no alto do monte, ao longe, deixando um grande espaço entre eles.\n\n22E Davi disse: “Aqui está a lança do rei. Venha cá um dos teus servos buscá-la! 23O Senhor retribuirá a cada um conforme a sua justiça e a sua fidelidade. Pois ele te havia entregue hoje em meu poder, mas eu não quis estender a minha mão contra o ungido do Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-23"
+      ],
+      "observacao": "Variante ferial I (ano ímpar). Ferial II pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Sl 102(103), 1-2. 3-4. 8. 10. 12-13 (R. 8a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor é bondoso e compassivo.",
+      "texto": "Bendize, ó minha alma, ao Senhor, e todo o meu ser, seu santo nome! Bendize, ó minha alma, ao Senhor, não te esqueças de nenhum de seus favores!\nPois ele te perdoa toda culpa, e cura toda a tua enfermidade; da sepultura ele salva a tua vida e te cerca de carinho e compaixão.\nO Senhor é indulgente, é favorável, é paciente, é bondoso e compassivo. Não nos trata como exigem nossas faltas, nem nos pune em proporção às nossas culpas.\nQuanto dista o nascente do poente, tanto afasta para longe nossos crimes. Como um pai se compadece de seus filhos, o Senhor tem compaixão dos que o temem.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/l7uZF4q9heY?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-23"
+      ],
+      "observacao": "Variante ferial I (ano ímpar). Ferial II pendente."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "salmo",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "1Cor 15, 45-49",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\nIrmãos: 45O primeiro homem, Adão, “foi um ser vivo”. O segundo Adão é um espírito vivificante.\n\n46Veio primeiro não o homem espiritual, mas o homem natural; depois é que veio o homem espiritual.\n\n47O primeiro homem, tirado da terra, é terrestre; o segundo homem vem do céu.\n\n48Como foi o homem terrestre, assim também são as pessoas terrestres; e como é o homem celeste, assim também vão ser as pessoas celestes.\n\n49E como já refletimos a imagem do homem terrestre, assim também refletiremos a imagem do homem celeste.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-23"
+      ],
+      "observacao": "Variante ferial I (ano ímpar). Ferial II pendente."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Jo 13, 34",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Eu vos dou este novo mandamento, nova ordem, agora, vos dou; que, também vos ameis uns aos outros, como eu vos amei, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Lc 6, 27-38",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, disse Jesus a seus discípulos: 27“A vós, que me escutais, eu digo: Amai os vossos inimigos e fazei o bem aos que vos odeiam, 28bendizei os que vos amaldiçoam, e rezai por aqueles que vos caluniam.\n\n29Se alguém te der uma bofetada numa face, oferece também a outra. Se alguém te tomar o manto, deixa-o levar também a túnica.\n\n30Dá a quem te pedir e, se alguém tirar o que é teu, não peças que o devolva. 31O que vós desejais que os outros vos façam, fazei-o também vós a eles.\n\n32Se amais somente aqueles que vos amam, que recompensa tereis? Até os pecadores amam aqueles que os amam.\n\n33E se fazeis o bem somente aos que vos fazem o bem, que recompensa tereis? Até os pecadores fazem assim.\n\n34E se emprestais somente àqueles de quem esperais receber, que recompensa tereis? Até os pecadores emprestam aos pecadores, para receber de volta a mesma quantia.\n\n35Ao contrário, amai os vossos inimigos, fazei o bem e emprestai sem esperar coisa alguma em troca. Então, a vossa recompensa será grande, e sereis filhos do Altíssimo, porque Deus é bondoso também para com os ingratos e os maus. 36Sede misericordiosos, como também o vosso Pai é misericordioso.\n\n37Não julgueis e não sereis julgados; não condeneis e não sereis condenados; perdoai, e sereis perdoados. 38Dai e vos será dado. Uma boa medida, calcada, sacudida, transbordante será colocada no vosso colo; porque, com a mesma medida com que medirdes os outros, vós também sereis medidos”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 5, 3. 4a",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Ficai atento ao clamor da minha prece, ó meu Rei e meu Senhor! É a vós que eu dirijo a minha prece.",
+      "textoLatim": "Inténde voci oratiónis meae, Rex meus, et Deus meus: quóniam ad te orábo, Dómine. (Ps. 5, 3. 4)",
+      "melodia": "https://gradualromano.com.br/a/7o-domingo-do-tempo-comum-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, ao celebrarmos com reverência vossos mistérios, nós vos suplicamos, que o sacrifício oferecido em vossa honra nos seja útil para a salvação. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 9, 2-3",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Senhor, de coração vos darei graças, as vossas maravilhas cantarei! Em vós exultarei de alegria, cantarei ao vosso nome, Deus Altíssimo!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 11, 27",
+      "titulo": "Antífona da Comunhão (opção 2)",
+      "refrao": "",
+      "texto": "Senhor, eu creio que tu és o Messias, o Filho de Deus, que devia vir ao mundo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-23"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 9, 2-3",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Senhor, de coração vos darei graças, as vossas maravilhas cantarei! Em vós exultarei de alegria, cantarei ao vosso nome, Deus Altíssimo!",
+      "textoLatim": "Narrábo ómnia mirabília tua: laetábor, et exsultábo in te: psallam nómini tuo, Altíssime. (Ps. 9, 2. 3; ℣. Ps. 9, 8. 9. 10. 11. 12. 13)",
+      "melodia": "https://gradualromano.com.br/a/7o-domingo-do-tempo-comum-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Deus todo-poderoso, concedei-nos em plenitude a salvação eterna, cujo penhor recebemos neste sacramento. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-23"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-02-23",
+      "slot": "",
+      "descricao": "Canônico criado do zero (em 2026 a 7ª semana do TC foi suprimida pela Quaresma). Ciclo C (2025): 1Sm 26 / Sl 102 / 1Cor 15 / Lc 6. Ciclo A adicionado em 2026-10-15 (2023-02-19): Lv 19 / Sl 102 / 1Cor 3 / Mt 5,38-48. O ciclo B não ocorre em 2021–2026 (o 7º Domingo do TC é suprimido pela Quaresma em 2021 e 2024). Memória de São Policarpo (sem textos próprios). H1 do PT = “7º Domingo do Tempo Comum”."
+    }
+  ]
+}

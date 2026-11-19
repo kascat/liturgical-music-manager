@@ -1,0 +1,200 @@
+{
+  "slug": "tc-s3-seg",
+  "nome": "Segunda-feira da 3ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-16",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 4, 18-19",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Às margens do mar da Galileia, o Senhor viu dois irmãos: Pedro e André, e os chamou, dizendo: Vinde e segui-me, farei de vós pescadores de homens.",
+      "textoLatim": "Dominus secus mare Galilaéae vidit duos fratres, Petrum et Andréam, et vocávit eos: veníte post me: fáciam vos fíeri piscatóres hóminum. Ps. Caeli enárrant glóriam Dei: et ópera mánuum eius annúntiat firmaméntum. (Mt. 4, 18. 19; Ps. 18)",
+      "melodia": "https://gradualromano.com.br/a/3o-domingo-do-tempo-comum-entrada-ab",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-27"
+      ],
+      "observacao": "Ciclo A."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 12, 50",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Todo aquele que faz a vontade do meu Pai, que está nos céus, esse é meu irmão, minha irmã e minha mãe, diz o Senhor.",
+      "textoLatim": "Quicúmque fécerit voluntátem Patris mei, qui in caelis est: ipse meus frater, soror, et mater est, dicit Dóminus. (Mt. 12, 50; ℣. Ps. 33)",
+      "melodia": "https://gradualromano.com.br/a/3o-domingo-do-tempo-comum-comunhao-feria-3-custom-2",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-27"
+      ],
+      "observacao": "Gradual próprio da féria (3ª feira), distinto da antífona da comunhão do domingo."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Cf. MRQ: Sl 96, 7. 8 e 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Anjos de Deus, adorai todos o Senhor: Sião ouviu isto, e alegrou-se; e as filhas de Judá estremeceram de alegria. Sl. O Senhor é o rei. Que a Terra rejubile, e todas as ilhas do mar se alegrem.",
+      "textoLatim": "Adoráte Deum omnes ángeli eius: audívit, et laetáta est Sion: et exsultavérunt fíliae Iudae. Ps. Dóminus regnávit, exsúltet terra: laeténtur ínsulae multae. (Ps. 96, 7. 8 et 1)",
+      "melodia": "https://gradualromano.com.br/a/3o-domingo-do-tempo-comum-entrada-c",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-27"
+      ],
+      "observacao": "Ciclo C: gradual de entrada varia por ciclo."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 4, 18-19",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Às margens do mar da Galileia, o Senhor viu dois irmãos: Pedro e André, e os chamou, dizendo: Vinde e segui-me, farei de vós pescadores de homens.",
+      "textoLatim": "Dominus secus mare Galilaéae vidit duos fratres, Petrum et Andréam, et vocávit eos: veníte post me: fáciam vos fíeri piscatóres hóminum. Ps. Caeli enárrant glóriam Dei: et ópera mánuum eius annúntiat firmaméntum. (Mt. 4, 18. 19; Ps. 18)",
+      "melodia": "https://gradualromano.com.br/a/3o-domingo-do-tempo-comum-entrada-ab",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-01-22"
+      ],
+      "observacao": "Ciclo B: A/B compartilham o gradual de entrada Mt 4,18-19 (só C diverge: Sl 96,7.8)."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Hb 9, 15. 24-28",
+      "titulo": "Leitura da Carta aos Hebreus",
+      "refrao": "",
+      "texto": "Leitura da Carta aos Hebreus\n\nIrmãos, 15Cristo é mediador de uma nova aliança. Pela sua morte, ele reparou as transgressões cometidas no decorrer da primeira aliança. E, assim, aqueles que são chamados recebem a promessa da herança eterna. 24Jesus não entrou num santuário feito por mão humana, imagem do verdadeiro, mas no próprio céu, a fim de comparecer, agora, na presença de Deus, em nosso favor. 25E não foi para se oferecer a si muitas vezes, como o sumo sacerdote que, cada ano, entra no Santuário com sangue alheio. 26Porque, se assim fosse, deveria ter sofrido muitas vezes, desde a fundação do mundo.\n\nMas foi agora, na plenitude dos tempos, que, uma vez por todas, ele se manifestou para destruir o pecado pelo sacrifício de si mesmo. 27O destino de todo homem é morrer uma só vez, e depois vem o julgamento. 28Do mesmo modo, também Cristo, oferecido uma vez por todas, para tirar os pecados da multidão, aparecerá uma segunda vez, fora do pecado, para salvar aqueles que o esperam.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-27"
+      ],
+      "observacao": "Variante ferial I (ano ímpar)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 97(98), 1. 2-3ab. 3cd-4. 5-6 (R. 1a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Cantai ao Senhor Deus um canto novo, porque ele fez prodígios!",
+      "texto": "Cantai ao Senhor Deus um canto novo, porque ele fez prodígios! Sua mão e o seu braço forte e santo alcançaram-lhe a vitória.\nO Senhor fez conhecer a salvação, e às nações, sua justiça; recordou o seu amor sempre fiel pela casa de Israel.\nOs confins do universo contemplaram a salvação do nosso Deus. Aclamai o Senhor Deus, ó terra inteira, alegrai-vos e exultai!\nCantai salmos ao Senhor ao som da harpa e da cítara suave! Aclamai, com os clarins e as trombetas, ao Senhor, o nosso Rei!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/YBGhtb8yxwE?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-27"
+      ],
+      "observacao": "Variante ferial I (ano ímpar)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. 2Tm 1, 10",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Jesus Cristo Salvador destruiu o mal e a morte; fez brilhar pelo Evangelho a luz e a vida imperecíveis.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 3, 22-30",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 22os mestres da Lei, que tinham vindo de Jerusalém, diziam que ele estava possuído por Beelzebul, e que pelo príncipe dos demônios ele expulsava os demônios. 23Então Jesus os chamou e falou-lhes em parábolas: “Como é que Satanás pode expulsar a Satanás? 24Se um reino se divide contra si mesmo, ele não poderá manter-se. 25Se uma família se divide contra si mesma, ela não poderá manter-se. 26Assim, se Satanás se levanta contra si mesmo e se divide, não poderá sobreviver, mas será destruído. 27Ninguém pode entrar na casa de um homem forte para roubar seus bens, sem antes o amarrar. Só depois poderá saquear sua casa.\n\n28Em verdade vos digo: tudo será perdoado aos homens, tanto os pecados, como qualquer blasfêmia que tiverem dito. 29Mas quem blasfemar contra o Espírito Santo, nunca será perdoado, mas será culpado de um pecado eterno”. 30Jesus falou isso, porque diziam: “Ele está possuído por um espírito mau”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "2Sm 5, 1-7. 10",
+      "titulo": "Leitura do Segundo Livro de Samuel",
+      "refrao": "",
+      "texto": "Leitura do Segundo Livro de Samuel\n\nNaqueles dias, 1todas as tribos de Israel vieram encontrar-se com Davi em Hebron e disseram-lhe: “Aqui estamos. Somos teus ossos e tua carne. 2Tempos atrás, quando Saul era nosso rei, eras tu que dirigias os negócios de Israel. E o Senhor te disse: ʽTu apascentarás o meu povo Israel e serás o seu chefeʼ”.\n\n3Vieram, pois, todos os anciãos de Israel até ao rei em Hebron. O rei Davi fez com eles uma aliança em Hebron, na presença do Senhor, e eles o ungiram rei de Israel. 4Davi tinha trinta anos quando começou a reinar, e reinou quarenta anos: 5sete anos e seis meses sobre Judá, em Hebron, e trinta e três anos em Jerusalém, sobre todo o Israel e Judá. 6Davi marchou então com seus homens para Jerusalém, contra os jebuseus que habitavam aquela terra. Estes disseram a Davi: “Não entrarás aqui, pois serás repelido por cegos e coxos”. Com isso queriam dizer que Davi não conseguiria entrar lá.\n\n7Davi, porém, tomou a fortaleza de Sião, que é a cidade de Davi. 10Davi ia crescendo em poder, e o Senhor, Deus todo-poderoso, estava com ele.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-01-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 88(89), 20. 21-22. 25-26 (R. 25a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Minha verdade e meu amor estarão sempre com ele.",
+      "texto": "Outrora vós falastes em visões a vossos santos: “Coloquei uma coroa na cabeça de um herói e do meio deste povo escolhi o meu Eleito.\nEncontrei e escolhi a Davi, meu servidor, e o ungi, para ser rei, com meu óleo consagrado. Estará sempre com ele minha mão onipotente, e meu braço poderoso há de ser a sua força.\nMinha verdade e meu amor estarão sempre com ele, sua força e seu poder por meu nome crescerão. Eu farei que ele estenda sua mão por sobre os mares, e a sua mão direita estenderei por sobre os rios.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/1Bqb6BSJJg0?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-01-22"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-01-27",
+      "slot": "",
+      "descricao": "Canônico criado do zero. Féria ferial I: Hb 9,15.24-28 / Sl 97 / Mc 3,22-30. Gradual da entrada varia por ciclo (A/B: Mt 4,18-19; C: Sl 96). H1 do PT = “2ª feira da 3ª Semana do Tempo Comum”."
+    }
+  ]
+}

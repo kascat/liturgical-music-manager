@@ -1,0 +1,105 @@
+{
+  "slug": "tc-s26-sex",
+  "nome": "Sexta-feira da 26ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Dn 3, 31. 29. 30. 43. 42; Cf. LH: Sl 118, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Tudo quanto nos fizestes, Senhor, com verdadeira justiça o fizestes, porque pecamos contra vós e não obedecemos a vossos mandamentos; mas dai glória ao vosso nome e tratai-nos conforme a grandeza da vossa misericórdia. Sl. Feliz o homem sem pecado em seu caminho, que na lei do Senhor Deus vai progredindo!",
+      "textoLatim": "Omnia quae fecísti nobis, Dómine, in vero iudício fecísti, quia peccávimus tibi, et mandátis tuis non obedívimus: sed da glóriam nómini tuo, et fac nobíscum secúndum multitúdinem misericórdiae tuae. Ps. Beáti immaculáti in via: qui ámbulant in lege Dómini. (Dan. 3, 31. 29. 30. 43. 42; Ps. 118)",
+      "melodia": "https://gradualromano.com.br/a/26o-domingo-do-tempo-comum-entrada-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-03",
+        "2026-09-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Br 1, 15-22",
+      "titulo": "Leitura do Livro de Baruc",
+      "refrao": "",
+      "texto": "Leitura do Livro de Baruc\n\n15Ao Senhor nosso Deus, cabe justiça; enquanto a nós, resta-nos corar de vergonha, como acontece no dia de hoje aos homens de Judá e aos habitantes de Jerusalém, 16aos nossos reis, nossos príncipes e sacerdotes, aos nossos profetas e nossos antepassados: 17pois pecamos diante do Senhor e lhe desobedecemos 18e não ouvimos a voz do Senhor, nosso Deus, que nos exortava a viver de acordo com os mandamentos que ele pôs sob os nossos olhos. 19Desde o dia em que o Senhor tirou nossos pais do Egito, até hoje, temos sido desobedientes ao Senhor nosso Deus, procedemos inconsideradamente, deixando de ouvir sua voz; 20por isso perseguem-nos as calamidades e a maldição, que o Senhor nos lançou por meio de Moisés, seu servo, no dia em que tirou nossos pais do Egito, para nos dar uma terra que mana leite e mel, como de fato é hoje. 21Mas não escutamos a voz do Senhor, nosso Deus, como vem nas palavras dos profetas que ele nos enviou, 22e entregamo-nos, cada qual, às inclinações do perverso coração, para servir a outros deuses e praticar o mal aos olhos do Senhor, nosso Deus!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-10-06",
+        "2025-10-03"
+      ],
+      "observacao": "Ferial I. Variante II pendente. Memória dos Protomártires do Brasil assume o dia com antífonas/orações próprias; as leituras são ferais."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 78(79), 1-2. 3-5. 8. 9 (R. 9b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Por vosso nome e vossa glória, libertai-nos, ó Senhor!",
+      "texto": "Invadiram vossa herança os infiéis, profanaram, ó Senhor, o vosso templo, Jerusalém foi reduzida a ruínas! Lançaram aos abutres como pasto os cadáveres dos vossos servidores; e às feras da floresta entregaram os corpos dos fiéis, vossos eleitos.\nDerramaram o seu sangue como água em torno das muralhas de Sião, e não houve quem lhes desse sepultura! Nós nos tornamos o opróbrio dos vizinhos, um objeto de desprezo e zombaria para os povos e àqueles que nos cercam. Mas até quando, ó Senhor, veremos isto? Conservareis eternamente a vossa ira? Como fogo arderá a vossa cólera?\nNão lembreis as nossas culpas do passado, mas venha logo sobre nós vossa bondade, pois estamos humilhados em extremo.\nAjudai-nos, nosso Deus e Salvador! Por vosso nome e vossa glória, libertai-nos! Por vosso nome, perdoai nossos pecados!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/ZS7fvJQTWQo?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-10-06",
+        "2025-10-03"
+      ],
+      "observacao": "Ferial I. Variante II pendente."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 94, 8ab",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Oxalá ouvísseis hoje a sua voz: Não fecheis os corações como em Meriba!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-10-06",
+        "2025-10-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 10, 13-16",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, disse Jesus: 13“Ai de ti, Corazim! Ai de ti, Betsaida! Porque se em Tiro e Sidônia tivessem sido realizados os milagres que foram feitos no vosso meio, há muito tempo teriam feito penitência, vestindo-se de cilício e sentando-se sobre cinzas. 14Pois bem: no dia do julgamento, Tiro e Sidônia terão uma sentença menos dura do que vós. 15Ai de ti, Cafarnaum! Serás elevada até o céu? Não, tu serás atirada no inferno. 16Quem vos escuta, a mim escuta; e quem vos rejeita, a mim despreza; mas quem me rejeita, rejeita aquele que me enviou”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-10-06",
+        "2025-10-03"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

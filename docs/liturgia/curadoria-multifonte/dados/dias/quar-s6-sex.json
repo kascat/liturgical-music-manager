@@ -1,0 +1,263 @@
+{
+  "slug": "quar-s6-sex",
+  "nome": "Sexta-feira Santa — Paixão do Senhor",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona de entrada",
+      "refrao": "",
+      "texto": "Não há Antífona de Entrada. O Presidente da Celebração faz a reverência diante do altar e prostra-se por alguns instantes em silêncio. Em seguida, levanta-se e reza a oração seguinte.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-18",
+        "2026-04-03"
+      ],
+      "observacao": "Não há Antífona de Entrada. O Presidente faz a reverência diante do altar e prostra-se por alguns instantes em silêncio."
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Lembrai-vos de vossas misericórdias, Senhor, e santificai com vossa eterna proteção vossos fiéis, pelos quais o Cristo, vosso Filho, instituiu, por seu sangue, o mistério pascal. Ele, que vive e reina pelos séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-18",
+        "2026-04-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta (opção 2)",
+      "refrao": "",
+      "texto": "Ó Deus, pela paixão de nosso Senhor Jesus Cristo destruístes a morte que o primeiro pecado transmitiu a todo o gênero humano. Concedei que nos tornemos semelhantes ao vosso Filho e, assim como trouxemos pela natureza a imagem do homem terrestre, possamos manter pela graça a imagem do homem celeste. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-18",
+        "2026-04-03"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Is 52, 13-53, 12",
+      "titulo": "Leitura do Livro do Profeta Isaías",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Isaías\n\nEi-lo, o meu Servo será bem-sucedido; sua ascensão será ao mais alto grau. 14Assim como muitos ficaram pasmados ao vê-lo — tão desfigurado ele estava que não parecia ser um homem ou ter aspecto humano —, 15do mesmo modo ele espalhará sua fama entre os povos. Diante dele os reis se manterão em silêncio, vendo algo que nunca lhes foi narrado e conhecendo coisas que jamais ouviram.\n\n53, 1Quem de nós deu crédito ao que ouvimos? E a quem foi dado reconhecer a força do Senhor? 2Diante do Senhor ele cresceu como renovo de planta ou como raiz em terra seca. Não tinha beleza nem atrativo para o olharmos, não tinha aparência que nos agradasse. 3Era desprezado como o último dos mortais, homem coberto de dores, cheio de sofrimentos; passando por ele, tapávamos o rosto; tão desprezível era, não fazíamos caso dele. 4A verdade é que ele tomava sobre si nossas enfermidades e sofria, ele mesmo, nossas dores; e nós pensávamos fosse um chagado, golpeado por Deus e humilhado!\n\n5Mas ele foi ferido por causa de nossos pecados, esmagado por causa de nossos crimes; a punição a ele imposta era o preço da nossa paz, e suas feridas, o preço da nossa cura. 6Todos nós vagávamos como ovelhas desgarradas, cada qual seguindo seu caminho; e o Senhor fez recair sobre ele o pecado de todos nós.\n\n7Foi maltratado, e submeteu-se, não abriu a boca; como cordeiro levado ao matadouro ou como ovelha diante dos que a tosquiam, ele não abriu a boca. 8Foi atormentado pela angústia e foi condenado. Quem se preocuparia com sua história de origem? Ele foi eliminado do mundo dos vivos; e por causa do pecado do meu povo foi golpeado até morrer. 9Deram-lhe sepultura entre ímpios, um túmulo entre os ricos, porque ele não praticou o mal, nem se encontrou falsidade em suas palavras. 10O Senhor quis macerá-lo com sofrimentos. Oferecendo sua vida em expiação, ele terá descendência duradoura, e fará cumprir com êxito a vontade do Senhor.\n\n11Por esta vida de sofrimento, alcançará luz e uma ciência perfeita. Meu Servo, o Justo, fará justos inúmeros homens, carregando sobre si suas culpas. 12Por isso, compartilharei com ele multidões e ele repartirá suas riquezas com os valentes seguidores, pois entregou o corpo à morte, sendo contado como um malfeitor; ele, na verdade, resgatava o pecado de todos e intercedia em favor dos pecadores.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-18",
+        "2026-04-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 30(31), 2. 6. 12-13. 15-16. 17. 25 (R. Lc 23, 46)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Ó Pai, em tuas mãos eu entrego o meu espírito.",
+      "texto": "Senhor, eu ponho em vós minha esperança; que eu não fique envergonhado eternamente! Em vossas mãos, Senhor, entrego o meu espírito, porque vós me salvareis, ó Deus fiel!\nTornei-me o opróbrio do inimigo, o desprezo e zombaria dos vizinhos, e objeto de pavor para os amigos; fogem de mim os que me veem pela rua. Os corações me esqueceram como um morto, e tornei-me como um vaso espedaçado.\nA vós, porém, ó meu Senhor, eu me confio, e afirmo que só vós sois o meu Deus! Eu entrego em vossas mãos o meu destino; libertai-me do inimigo e do opressor!\nMostrai serena a vossa face ao vosso servo, e salvai-me pela vossa compaixão! Fortalecei os corações, tende coragem, todos vós que ao Senhor vos confiais!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/ZE3hp8BLMwQ?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-18",
+        "2026-04-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Hb 4, 14-16; 5, 7-9",
+      "titulo": "Leitura da Carta aos Hebreus",
+      "refrao": "",
+      "texto": "Leitura da Carta aos Hebreus\n\nIrmãos: 14Temos um sumo sacerdote eminente, que entrou no céu, Jesus, o Filho de Deus. Por isso, permaneçamos firmes na fé que professamos. 15Com efeito, temos um sumo sacerdote capaz de se compadecer de nossas fraquezas, pois ele mesmo foi provado em tudo como nós, com exceção do pecado. 16Aproximemo-nos então, com toda a confiança, do trono da graça, para conseguirmos misericórdia e alcançarmos a graça de um auxílio no momento oportuno.\n\n5, 7Cristo, nos dias de sua vida terrestre, dirigiu preces e súplicas, com forte clamor e lágrimas, àquele que era capaz de salvá-lo da morte. E foi atendido, por causa de sua entrega a Deus. 8Mesmo sendo Filho, aprendeu o que significa a obediência a Deus, por aquilo que ele sofreu. 9Mas, na consumação de sua vida, tornou-se causa de salvação eterna para todos os que lhe obedecem.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-18",
+        "2026-04-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Fl 2, 8-9",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Louvor e honra a vós, Senhor Jesus.",
+      "texto": "Jesus Cristo se tornou obediente, obediente até a morte numa cruz; pelo que o Senhor Deus o exaltou e deu-lhe um nome muito acima de outro nome.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-18",
+        "2026-04-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 18, 1–19, 42",
+      "titulo": "Paixão de Nosso Senhor Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Paixão de Nosso Senhor Jesus Cristo segundo João\n\nNarrador 1: Naquele tempo, 1Jesus saiu com os discípulos para o outro lado da torrente do Cedron. Havia aí um jardim, onde ele entrou com os discípulos. 2Também Judas, o traidor, conhecia o lugar, porque Jesus costumava reunir-se aí com os seus discípulos. 3Judas levou consigo um destacamento de soldados e alguns guardas dos sumos sacerdotes e fariseus, e chegou ali com lanternas, tochas e armas. 4Então Jesus, consciente de tudo o que ia acontecer, saiu ao encontro deles e disse:\n† - “A quem procurais?”\nNarrador 1 - 5Responderam:\nTodos - “A Jesus, o Nazareno”.\nNarrador 1 - Ele disse:\n† - “Sou eu”.\nNarrador 1 - Judas, o traidor, estava junto com eles. 6Quando Jesus disse: “Sou eu”, eles recuaram e caíram por terra. 7De novo lhes perguntou:\n† - “A quem procurais?”\nNarrador 1 - Eles responderam:\nTodos - “A Jesus, o Nazareno”.\nNarrador 1 - 8Jesus respondeu:\n† - “Já vos disse que sou eu. Se é a mim que procurais, então deixai que estes se retirem”.\nNarrador 1 - 9Assim se realizava a palavra que Jesus tinha dito:\n† - ʽNão perdi nenhum daqueles que me confiasteʼ.\nNarrador 2 - 10Simão Pedro, que trazia uma espada consigo, puxou dela e feriu o servo do sumo sacerdote, cortando-lhe a orelha direita. O nome do servo era Malco. 11Então Jesus disse a Pedro:\n† - “Guarda a tua espada na bainha. Não vou beber o cálice que o Pai me deu?”\nNarrador 1 - 12Então, os soldados, o comandante e os guardas dos judeus prenderam Jesus e o amarraram. 13Conduziram-no primeiro a Anás, que era o sogro de Caifás, o Sumo Sacerdote naquele ano. 14Foi Caifás que deu aos judeus o conselho:\nLeitor 1 - “É preferível que um só morra pelo povo”.\nNarrador 2 - 15Simão Pedro e um outro discípulo seguiam Jesus. Esse discípulo era conhecido do Sumo Sacerdote e entrou com Jesus no pátio do Sumo Sacerdote. 16Pedro ficou fora, perto da porta. Então o outro discípulo, que era conhecido do Sumo Sacerdote, saiu, conversou com a encarregada da porta e levou Pedro para dentro. 17A criada que guardava a porta disse a Pedro:\nTodos - “Não pertences também tu aos discípulos desse homem?”\nNarrador 2 - Ele respondeu:\nLeitor 2 - “Não!”\nNarrador 2 - 18Os empregados e os guardas fizeram uma fogueira e estavam se aquecendo, pois fazia frio. Pedro ficou com eles, aquecendo-se. 19Entretanto, o Sumo Sacerdote interrogou Jesus a respeito de seus discípulos e de seu ensinamento. 20Jesus lhe respondeu:\n† - “Eu falei às claras ao mundo. Ensinei sempre na sinagoga e no Templo, onde todos os judeus se reúnem. Nada falei às escondidas. 21Por que me interrogas? Pergunta aos que ouviram o que falei; eles sabem o que eu disse”.\nNarrador 2 - 22Quando Jesus falou isso, um dos guardas que ali estava deu-lhe uma bofetada, dizendo:\nLeitor 1 - “É assim que respondes ao Sumo Sacerdote?”\nNarrador 2 - 23Respondeu-lhe Jesus:\n† - “Se respondi mal, mostra em quê; mas, se falei bem, por que me bates?”\nNarrador 1 - 24Então, Anás enviou Jesus amarrado para Caifás, o Sumo Sacerdote. 25Simão Pedro continuava lá, em pé, aquecendo-se. Disseram-lhe:\nLeitor 2 - “Não és tu, também, um dos discípulos dele?”\nNarrador 1 - Pedro negou:\nLeitor 1 - “Não!”\nNarrador 1 - 26Então um dos empregados do Sumo Sacerdote, parente daquele a quem Pedro tinha cortado a orelha, disse:\nLeitor 2 - “Será que não te vi no jardim com ele?”\nNarrador 2 - 27Novamente Pedro negou. E na mesma hora, o galo cantou. 28De Caifás, levaram Jesus ao palácio do governador. Era de manhã cedo. Eles mesmos não entraram no palácio, para não ficarem impuros e poderem comer a páscoa. 29Então Pilatos saiu ao encontro deles e disse:\nLeitor 1 - “Que acusação apresentais contra este homem?”\nNarrador 2 - 30Eles responderam:\nTodos - “Se não fosse malfeitor, não o teríamos entregue a ti!”\nNarrador 2 - 31Pilatos disse:\nLeitor 2 - “Tomai-o vós mesmos e julgai-o de acordo com a vossa lei”.\nNarrador 2 - Os judeus lhe responderam:\nTodos - “Nós não podemos condenar ninguém à morte”.\nNarrador 1 - 32Assim se realizava o que Jesus tinha dito, significando de que morte havia de morrer. 33Então Pilatos entrou de novo no palácio, chamou Jesus e perguntou-lhe:\nLeitor 1 - “Tu és o rei dos judeus?”\nNarrador 1 - 34Jesus respondeu:\n† - “Estás dizendo isso por ti mesmo, ou outros te disseram isso de mim?”\nNarrador 1 - 35Pilatos falou:\nLeitor 2 - “Por acaso, sou judeu? O teu povo e os sumos sacerdotes te entregaram a mim. Que fizeste?”\nNarrador 1 - 36Jesus respondeu:\n† - “O meu reino não é deste mundo. Se o meu reino fosse deste mundo, os meus guardas teriam lutado para que eu não fosse entregue aos judeus. Mas o meu reino não é daqui”.\nNarrador 1 - 37Pilatos disse a Jesus:\nLeitor 1 - “Então, tu és rei?”\nNarrador 1 - Jesus respondeu:\n† - “Tu o dizes: eu sou rei. Eu nasci e vim ao mundo para isto: para dar testemunho da verdade. Todo aquele que é da verdade escuta a minha voz”.\nNarrador 1 - 38Pilatos disse a Jesus:\nLeitor 2 - “O que é a verdade?”\nNarrador 2 - Ao dizer isso, Pilatos saiu ao encontro dos judeus, e disse-lhes:\nLeitor 1 - “Eu não encontro nenhuma culpa nele. 39Mas existe entre vós um costume, que pela Páscoa eu vos solte um preso. Quereis que vos solte o rei dos Judeus?”\nNarrador 2 - 40Então, começaram a gritar de novo:\nTodos - “Este não, mas Barrabás!”\nNarrador 2 - Barrabás era um bandido.\n19, 1Então Pilatos mandou flagelar Jesus. 2Os soldados teceram uma coroa de espinhos e a colocaram na cabeça de Jesus. Vestiram-no com um manto vermelho, 3aproximavam-se dele e diziam:\nTodos - “Viva o rei dos judeus!”\nNarrador 2 - E davam-lhe bofetadas. 4Pilatos saiu de novo e disse aos judeus:\nLeitor 1 - “Olhai, eu o trago aqui fora, diante de vós, para que saibais que não encontro nele crime algum”.\nNarrador 1 - 5Então Jesus veio para fora, trazendo a coroa de espinhos e o manto vermelho. Pilatos disse-lhes:\nTodos - “Eis o homem!”\nNarrador 1 - 6Quando viram Jesus, os sumos sacerdotes e os guardas começaram a gritar:\nTodos - “Crucifica-o! Crucifica-o!”\nNarrador 1 - Pilatos respondeu:\nLeitor 1 - “Levai-o vós mesmos para o crucificar, pois eu não encontro nele crime algum”.\nNarrador 1 - 7Os judeus responderam:\nTodos - “Nós temos uma Lei, e, segundo essa Lei, ele deve morrer, porque se fez Filho de Deus”.\nNarrador 2 - 8Ao ouvir essas palavras, Pilatos ficou com mais medo ainda. 9Entrou outra vez no palácio e perguntou a Jesus:\nLeitor 1 - “De onde és tu?”\nNarrador 2 - Jesus ficou calado. 10Então Pilatos disse:\nLeitor 1 - “Não me respondes? Não sabes que tenho autoridade para te soltar e autoridade para te crucificar?”\nNarrador 2 - 11Jesus respondeu:\n† - “Tu não terias autoridade alguma sobre mim, se ela não te fosse dada do alto. Quem me entregou a ti, portanto, tem culpa maior”.\nNarrador 2 - 12Por causa disso, Pilatos procurava soltar Jesus. Mas os judeus gritavam:\nTodos - “Se soltas este homem, não és amigo de César. Todo aquele que se faz rei, declara-se contra César”.\nNarrador 1 - 13Ouvindo essas palavras, Pilatos levou Jesus para fora e sentou-se no tribunal, no lugar chamado “Pavimento”, em hebraico “Gábata”. 14Era o dia da preparação da Páscoa, por volta do meio-dia. Pilatos disse aos judeus:\nLeitor 2 - “Eis o vosso rei!”\nNarrador 1 - 15Eles, porém, gritavam:\nTodos - “Fora! Fora! Crucifica-o!”\nNarrador 1 - Pilatos disse:\nLeitor 1 - “Hei de crucificar o vosso rei?”\nNarrador 1 - Os sumos sacerdotes responderam:\nTodos - “Não temos outro rei senão César”.\nNarrador 2 - 16Então Pilatos entregou Jesus para ser crucificado, e eles o levaram. 17Jesus tomou a cruz sobre si e saiu para o lugar chamado “Calvário”, em hebraico “Gólgota”. 18Ali o crucificaram, com outros dois: um de cada lado, e Jesus no meio. 19Pilatos mandou ainda escrever um letreiro e colocá-lo na cruz; nele estava escrito:\nTodos - “Jesus Nazareno, o Rei dos Judeus”.\nNarrador 2 - 20Muitos judeus puderam ver o letreiro, porque o lugar em que Jesus foi crucificado ficava perto da cidade. O letreiro estava escrito em hebraico, latim e grego. 21Então os sumos sacerdotes dos judeus disseram a Pilatos:\nTodos - “Não escrevas ‘O Rei dos Judeus’, mas sim o que ele disse: ‘Eu sou o Rei dos judeus’”.\nNarrador 2 - 22Pilatos respondeu:\nTodos - “O que escrevi, está escrito”.\nNarrador 2 - 23Depois que crucificaram Jesus, os soldados repartiram a sua roupa em quatro partes, uma parte para cada soldado. Quanto à túnica, esta era tecida sem costura, em peça única de alto a baixo. 24Disseram então entre si:\nTodos - “Não vamos dividir a túnica. Tiremos a sorte para ver de quem será”.\nNarrador 2 - Assim se cumpria a Escritura que diz:\nTodos - “Repartiram entre si as minhas vestes e lançaram sorte sobre a minha túnica”.\nNarrador 1 - Assim procederam os soldados. 25Perto da cruz de Jesus, estavam de pé a sua mãe, a irmã da sua mãe, Maria de Cléofas, e Maria Madalena. 26Jesus, ao ver sua mãe e, ao lado dela, o discípulo que ele amava, disse à mãe:\n† - “Mulher, este é o teu filho”.\nNarrador 1: 27Depois disse ao discípulo:\n† - “Esta é a tua mãe”.\nNarrador 1 - Dessa hora em diante, o discípulo a acolheu consigo. 28Depois disso, Jesus, sabendo que tudo estava consumado, e para que a Escritura se cumprisse até o fim, disse:\n† - “Tenho sede”.\nNarrador 1: 29Havia ali uma jarra cheia de vinagre. Amarraram numa vara uma esponja embebida de vinagre e levaram-na à boca de Jesus. 30Ele tomou o vinagre e disse:\n† - “Tudo está consumado”.\nNarrador 1 - E, inclinando a cabeça, entregou o espírito.\nNarrador 2 - 31Era o dia da preparação para a Páscoa. Os judeus queriam evitar que os corpos ficassem na cruz durante o sábado, porque aquele sábado era dia de festa solene. Então pediram a Pilatos que mandasse quebrar as pernas aos crucificados e os tirasse da cruz. 32Os soldados foram e quebraram as pernas de um e, depois, do outro que foram crucificados com Jesus. 33Ao se aproximarem de Jesus, e vendo que já estava morto, não lhe quebraram as pernas; 34mas um soldado abriu-lhe o lado com uma lança, e logo saiu sangue e água. Aquele que viu, dá testemunho, e seu testemunho é verdadeiro; e ele sabe que fala a verdade, para que vós também acrediteis. Isso aconteceu para que se cumprisse a Escritura, que diz: “Não quebrarão nenhum dos seus ossos”. E outra Escritura ainda diz: “Olharão para aquele que transpassaram”.\nNarrador 1 - 38Depois disso, José de Arimatéia, que era discípulo de Jesus — mas às escondidas, por medo dos judeus —, pediu a Pilatos para tirar o corpo de Jesus. Pilatos consentiu. Então José veio tirar o corpo de Jesus. 39Chegou também Nicodemos, o mesmo que antes tinha ido de noite encontrar-se com Jesus. Levou uns trinta quilos de perfume feito de mirra e aloés. 40Então tomaram o corpo de Jesus e envolveram-no, com os aromas, em faixas de linho, como os judeus costumam sepultar.\nNarrador 2 - 41No lugar onde Jesus foi crucificado, havia um jardim e, no jardim, um túmulo novo, onde ainda ninguém tinha sido sepultado. 42Por causa da preparação da Páscoa, e como o túmulo estava perto, foi ali que colocaram Jesus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-18",
+        "2026-04-03"
+      ],
+      "observacao": "Paixão narrada com papéis (Narrador 1/2, Leitor 1/2, Todos, †) preservados da fonte."
+    },
+    {
+      "slot": "extra_adoracao_da_cruz",
+      "tipo": "extra",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Adoração da Cruz",
+      "refrao": "",
+      "texto": "Terminada a oração universal, faz-se a solene adoração da Cruz.\n℣. Eis o lenho da Cruz, do qual pendeu a salvação do mundo.\n℟. Vinde, adoremos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-18",
+        "2026-04-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "extra_oracao_universal",
+      "tipo": "extra",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Oração Universal",
+      "refrao": "",
+      "texto": "I. Pela Santa Igreja\n— Oremos, irmãos e irmãs caríssimos, pela santa Igreja de Deus: que o Senhor e nosso Deus lhe dê a paz e a unidade, que ele a proteja por toda a terra e nos conceda uma vida calma e tranquila, para sua própria glória.\nReza-se em silêncio. Depois o sacerdote diz:\n— Deus eterno e todo-poderoso, que em Cristo revelastes a vossa glória a todos os povos, velai sobre a obra do vosso amor, para que vossa Igreja, presente no mundo inteiro, persevere inabalável na fé e proclame sempre o vosso nome. Por Cristo, nosso Senhor.\n℟. Amém.\n\nII. Pelo Papa\n— Oremos pelo nosso Santo Padre, o Papa N., para que Deus nosso Senhor, que o escolheu para o episcopado, o conserve são e salvo à frente da sua Igreja, para governar o povo santo de Deus.\nReza-se em silêncio. Depois o sacerdote diz:\n— Deus eterno e todo-poderoso, em cuja sabedoria tudo tem seu fundamento, dignai-vos escutar nossos pedidos e protegei com amor o Pontífice que escolhestes, para que o povo cristão, que governais por meio dele, possa crescer em sua fé. Por Cristo, nosso Senhor.\n℟. Amém.\n\nIII. Por todos os membros da Igreja\n— Oremos pelo nosso Bispo N., por todos os bispos, presbíteros e diáconos da Igreja e por todo o povo fiel.\nReza-se em silêncio. Depois o sacerdote diz:\n— Deus eterno e todo-poderoso, que santificais e governais pelo vosso Espírito todo o corpo da Igreja, escutai as súplicas que vos dirigimos pelos vossos ministros, e fazei que todos, pelo dom da vossa graça, vos sirvam com fidelidade. Por Cristo, nosso Senhor.\n℟. Amém.\n\nIV. Pelos catecúmenos\n— Oremos pelos (nossos) catecúmenos: que o Senhor e nosso Deus abra os ouvidos dos seus corações e a porta da misericórdia, para que, tendo recebido nas águas do batismo o perdão de todos os seus pecados, sejam incorporados no Cristo Jesus, nosso Senhor.\nReza-se em silêncio. Depois o sacerdote diz:\n— Deus eterno e todo-poderoso, que por novos filhos e filhas tornais fecunda a vossa Igreja, aumentai a fé e o entendimento dos (nossos) catecúmenos, para que, renascidos na fonte do batismo, sejam contados entre os vossos filhos adotivos. Por Cristo, nosso Senhor.\n℟. Amém.\n\nV. Pela unidade dos cristãos\n— Oremos por todos os nossos irmãos e irmãs que creem no Cristo, para que nosso Deus e Senhor se digne reunir e conservar na unidade da sua Igreja todos os que vivem segundo a verdade.\nReza-se em silêncio. Depois o sacerdote diz:\n— Deus eterno e todo-poderoso, que reunis o que está disperso e conservais o que está unido, velai sobre o rebanho do vosso Filho. Que a integridade da fé e os laços da caridade unam os que foram consagrados por um só Batismo. Por Cristo, nosso Senhor.\n℟. Amém.\n\nVI. Pelos Judeus\nOremos pelos Judeus, aos quais o Senhor nosso Deus falou em primeiro lugar, para que lhes conceda crescer na fidelidade de sua aliança e no amor do seu nome.\nReza-se em silêncio. Depois o sacerdote diz:\n— Deus eterno e todo-poderoso, que fizestes vossas promessas a Abraão e seus descendentes, escutai benigno as preces da vossa Igreja. Que o povo da primeira aliança chegue à plenitude da redenção. Por Cristo, nosso Senhor.\n℟. Amém.\n\nVII. Pelos que não creem em Cristo\nOremos pelos que não creem em Cristo, para que, iluminados pelo Espírito Santo, possam também eles ingressar no caminho da salvação.\nReza-se em silêncio. Depois o sacerdote diz:\n— Deus eterno e todo-poderoso, dai aos que não creem em Cristo, que, caminhando sob o vosso olhar com sinceridade de coração, encontrem a verdade. E nós, amando-nos melhor uns aos outros, participando com maior solicitude do mistério da vossa vida, sejamos no mundo testemunhas mais fiéis da vossa bondade. Por Cristo, nosso Senhor.\n℟. Amém.\n\nVIII. Pelos que não creem em Deus\nOremos pelos que não reconhecem a Deus, para que, buscando de coração sincero o que é reto, mereçam chegar ao Deus verdadeiro.\nReza-se em silêncio. Depois o sacerdote diz:\n— Deus eterno e todo-poderoso, vós criastes todos os seres humanos e pusestes em seu coração o desejo de procurar-vos para que, tendo-vos encontrado, só em vós achassem repouso. Concedei que, entre as dificuldades deste mundo, discernindo os sinais da vossa bondade e vendo o testemunho das boas obras daqueles que creem em vós, tenham a alegria de proclamar que sois o único Deus verdadeiro e Pai de todos os seres humanos. Por Cristo, nosso Senhor.\n℟. Amém.\n\nIX. Pelos governantes\nOremos por todos os governantes: que Deus nosso Senhor, segundo sua vontade, lhes dirija o espírito e o coração, para a verdadeira paz e liberdade de todos.\nReza-se em silêncio. Depois o sacerdote diz:\n— Deus eterno e todo-poderoso, que tendes na mão os corações dos seres humanos e os direitos dos povos, olhai com bondade aqueles que nos governam. Que por vossa graça se consolidem por toda a terra a prosperidade das nações, a segurança da paz, e a liberdade religiosa. Por Cristo, nosso Senhor.\n℟. Amém.\n\nX. Por todos os que sofrem\nOremos, amados irmãos e irmãs, a Deus Pai todo-poderoso, que livre o mundo de todo erro, expulse as doenças e afugente a fome, abra as prisões e liberte os cativos, vele pela segurança dos viajantes, repatrie os exilados, dê a saúde aos doentes e a salvação aos que agonizam.\nReza-se em silêncio. Depois o sacerdote diz:\n— Deus eterno e todo-poderoso, sois a consolação dos aflitos e a força dos que labutam. Cheguem até vós as preces dos que clamam em sua aflição, sejam quais forem os seus sofrimentos, para que em suas provações se alegrem com o socorro da vossa misericórdia. Por Cristo, nosso Senhor.\n℟. Amém.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-18",
+        "2026-04-03"
+      ],
+      "observacao": "As dez intenções da Oração Universal da Sexta-feira Santa."
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Após ser preparado o altar e trazidas as hóstias consagradas, o presidente convida a rezar o Pai-Nosso e segue-se o rito até a comunhão.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-18",
+        "2026-04-03"
+      ],
+      "observacao": "Não há Oração sobre as Oferendas. Rubrica da fonte: “Após ser preparado o altar e trazidas as hóstias consagradas, o presidente convida a rezar o Pai-Nosso e segue-se o rito até a comunhão”."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona da Comunhão",
+      "refrao": "",
+      "texto": "Após ser preparado o altar e trazidas as hóstias consagradas, o presidente convida a rezar o Pai-Nosso e segue-se o rito até a comunhão.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-18",
+        "2026-04-03"
+      ],
+      "observacao": "Não há Antífona da Comunhão. Rubrica da fonte: “Após ser preparado o altar e trazidas as hóstias consagradas, o presidente convida a rezar o Pai-Nosso e segue-se o rito até a comunhão”."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Ó Deus eterno e todo-poderoso, que nos renovastes pela santa morte e ressurreição do vosso Cristo, conservai em nós a obra de vossa misericórdia, para que, pela participação neste mistério, vos consagremos sempre a nossa vida. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-18",
+        "2026-04-03"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-04-03",
+      "slot": "",
+      "descricao": "H1 do PT = “6ª feira da Paixão do Senhor” (dia-título do sistema = “Sexta-feira Santa — Paixão do Senhor”). Celebração sem Missa (Paixão): sem antífona de entrada, sem ofertório próprio e sem antífona da comunhão."
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "slug": "santa-ines-virgem-e-martir",
+  "nome": "Santa Inês, virgem e mártir",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona de entrada (Missal, opção 1)",
+      "refrao": "",
+      "texto": "A virgem forte, oferta de pureza, oblação de castidade, agora segue o Cordeiro por nós crucificado.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-21"
+      ],
+      "observacao": "Antífona do Comum das Virgens."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona de entrada (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Feliz a virgem que, renunciando a si mesma e tomando sua cruz, imitou o Senhor, o esposo das virgens e príncipe dos mártires.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-21"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 118, 95. 96 e 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Espreitam-me os maus para perder-me, mas continuo sempre atento à vossa lei. Vi que toda a perfeição tem seu limite, e só a vossa Aliança é infinita. Sl. Feliz o homem sem pecado em seu caminho, que na lei do Senhor Deus vai progredindo!",
+      "textoLatim": "Me exspectavérunt peccatóres, ut pérderent me: testimónia tua, Dómine, intelléxi: omnis consummatiónis vidi finem: latum mandátum tuum nimis. Ps. Beáti immaculáti in via: qui ámbulant in lege Dómini. (Ps. 118, 95. 96 et 1)",
+      "melodia": "https://gradualromano.com.br/a/santa-ines-virgem-e-martir-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Deus eterno e onipotente, que escolheis o que é fraco no mundo para confundir o que é forte, concedei benigno a nós, que celebramos o martírio de Santa Inês, a graça de imitar sua constância na fé. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 44, 15. 16",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Em vestes vistosas ao Rei se dirige, e as virgens amigas lhe formam cortejo; entre cantos de festa e com grande alegria, ingressam, então, no palácio real.",
+      "textoLatim": "Afferéntur regi vírgines: próximae eius afferéntur tibi in laetítia et exsultatióne: adducéntur in templum regi Dómino. (Ps. 44, 15. 16)",
+      "melodia": "https://gradualromano.com.br/a/santa-ines-virgem-e-martir-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, os dons que vos apresentamos na celebração de Santa Inês sejam do vosso agrado, como vos foi precioso o combate do vosso martírio. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Ap 7, 17",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "O Cordeiro, que está no meio do trono, os conduzirá às fontes da água da vida.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 25, 4. 6",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "As cinco virgens prudentes, ao tomarem suas lâmpadas, levaram óleo consigo. No meio da noite ouviu-se um grito: Eis, o Noivo está chegando: ide ao encontro do Cristo Senhor.",
+      "textoLatim": "Quinque prudéntes vírgines accepérunt óleum in vasis suis cum lampádibus: média autem nocte clamor factus est: Ecce sponsus venit: exíte óbviam Christo Dómino. (Mt. 25, 4. 6; ℣. Ps. 44, 2ab. 11. 12. 13. 14. 15. 16)",
+      "melodia": "https://gradualromano.com.br/a/santa-ines-virgem-e-martir-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Ó Deus, que coroastes Santa Inês entre os santos pela dupla vitória da virgindade e do martírio, concedei-nos, pela força deste sacramento, superar com firmeza todo mal e alcançar a glória celeste. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-21"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-01-21",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras ferais (1Sm 17,32-33.37.40-51 / Sl 143 / Mc 3,1-6) atribuídas à féria tc-s2-qua; a memória tem só antífonas/orações próprias."
+    }
+  ]
+}

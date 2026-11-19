@@ -1,0 +1,260 @@
+{
+  "slug": "pas-s1-seg",
+  "nome": "Segunda-feira da 1ª Semana da Páscoa",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Ex 13, 5. 9",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "O Senhor vos introduziu na terra onde corre leite e mel; a lei do Senhor esteja sempre em vossa boca, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-21",
+        "2026-04-06"
+      ],
+      "observacao": "H1 do PT: \"2ª feira na Oitava da Páscoa\"."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona de entrada (Missal, opção 2)",
+      "refrao": "",
+      "texto": "O Senhor ressuscitou dos mortos, como havia anunciado; exultemos e alegremo-nos todos, porque ele reina eternamente, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-21",
+        "2026-04-06"
+      ],
+      "observacao": "Segunda opção do Missal, introduzida por \"Ou:\".",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Ex 13, 5. 9; Cf. LH: Sl 104, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "O Senhor vos introduziu na terra onde corre leite e mel; a lei do Senhor esteja sempre em vossa boca, aleluia. Sl. Dai graças ao Senhor, gritai seu nome, anunciai entre as nações seus grandes feitos!",
+      "textoLatim": "Introdúxit vos Dóminus in terram fluéntem lac et mel, allelúia: et ut lex Dómini semper sit in ore vestro, allelúia, allelúia. Ps. Confitémini Dómino, et invocáte nomen eius: annuntiáte inter gentes ópera eius. (Ex. 13, 5. 9 et Ps. 104)",
+      "melodia": "https://gradualromano.com.br/a/2a-feira-na-oitava-da-pascoa-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-21",
+        "2026-04-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, que fazeis crescer vossa Igreja, dando-lhe sempre novos filhos, concedei a vossos fiéis perseverarem na vivência do sacramento que receberam na fé. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-21",
+        "2026-04-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "At 2, 14. 22-32",
+      "titulo": "Leitura dos Atos dos Apóstolos",
+      "refrao": "",
+      "texto": "Leitura dos Atos dos Apóstolos\n\nNo dia de Pentecostes, 14Pedro de pé, junto com os onze apóstolos, levantou a voz e falou à multidão:\n\n22“Homens de Israel, escutai estas palavras: Jesus de Nazaré foi um homem aprovado por Deus, junto de vós, pelos milagres, prodígios e sinais que Deus realizou, por meio dele, entre vós. Tudo isto vós bem o sabeis. 23Deus, em seu desígnio e previsão, determinou que Jesus fosse entregue pelas mãos dos ímpios, e vós o matastes, pregando-o numa cruz. 24Mas Deus ressuscitou a Jesus, libertando-o das angústias da morte, porque não era possível que ela o dominasse.\n\n25Pois Davi dele diz: ‘Eu via sempre o Senhor diante de mim, pois está à minha direita para eu não vacilar. 26Alegrou-se por isso meu coração e exultou minha língua e até minha carne repousará na esperança. 27Porque não deixarás minha alma na região dos mortos nem permitirás que teu Santo experimente corrupção. 28Deste-me a conhecer os caminhos da vida e a tua presença me encherá de alegria’.\n\n29Irmãos, seja-me permitido dizer com franqueza que o patriarca Davi morreu e foi sepultado e seu sepulcro está entre nós até hoje. 30Mas, sendo profeta, sabia que Deus lhe jurara solenemente que um de seus descendentes ocuparia o trono. 31É, portanto, a ressurreição de Cristo que previu e anunciou com as palavras: ‘Ele não foi abandonado na região dos mortos e sua carne não conheceu a corrupção’. 32Com efeito, Deus ressuscitou este mesmo Jesus e disto todos nós somos testemunhas”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-21",
+        "2026-04-06"
+      ],
+      "observacao": "Leitura própria da Oitava da Páscoa (fixa por dia)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 15(16), 1-2a e 5. 7-8. 9-10. 11 (R. 1)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Guardai-me, ó Deus, porque em vós me refugio!",
+      "texto": "Guardai-me, ó Deus, porque em vós me refugio! Digo ao Senhor: “Somente vós sois meu Senhor; Ó Senhor, sois minha herança e minha taça, meu destino está seguro em vossas mãos!”\nEu bendigo o Senhor, que me aconselha, e até de noite me adverte o coração. Tenho sempre o Senhor ante meus olhos, pois se o tenho a meu lado não vacilo.\nEis por que meu coração está em festa, minha alma rejubila de alegria, e até meu corpo no repouso está tranquilo; pois não haveis de me deixar entregue à morte, nem vosso amigo conhecer a corrupção.\nVós me ensinais vosso caminho para a vida; junto a vós, felicidade sem limites, delícia eterna e alegria ao vosso lado!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/r2J6m0LHJG4?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-21",
+        "2026-04-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 117, 24",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Este é o dia que o Senhor fez para nós, alegremo-nos e nele exultemos!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-21",
+        "2026-04-06"
+      ],
+      "observacao": "Versículo comum a todos os dias da Oitava da Páscoa."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 28, 8-15",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 8as mulheres partiram depressa do sepulcro. Estavam com medo, mas correram com grande alegria, para dar a notícia aos discípulos. 9De repente, Jesus foi ao encontro delas, e disse: “Alegrai-vos!” As mulheres aproximaram-se, e prostraram-se diante de Jesus, abraçando seus pés.\n\n10Então Jesus disse a elas: “Não tenhais medo. Ide anunciar aos meus irmãos que se dirijam para a Galileia. Lá eles me verão”. 11Quando as mulheres partiram, alguns guardas do túmulo foram à cidade, e comunicaram aos sumos sacerdotes tudo o que havia acontecido. 12Os sumos sacerdotes reuniram-se com os anciãos, e deram uma grande soma de dinheiro aos soldados, 13dizendo-lhes: “Dizei que os discípulos dele foram durante a noite e roubaram o corpo, enquanto vós dormíeis. 14Se o governador ficar sabendo disso, nós o convenceremos. Não vos preocupeis”.\n\n15Os soldados pegaram o dinheiro, e agiram de acordo com as instruções recebidas. E assim, o boato espalhou-se entre os judeus, até ao dia de hoje.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-21",
+        "2026-04-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Mt 28, 2. 5. 6",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Um anjo do Senhor desceu do céu. Então o anjo falou às mulheres: Ele não está aqui! Ressuscitou, como havia dito!",
+      "textoLatim": "Angelus Dómini descéndit de caelo, et dixit muliéribus: quem quaéritis, surréxit, sicut dixit, allelúia. (Mt. 28, 2. 5. 6)",
+      "melodia": "https://gradualromano.com.br/a/2a-feira-na-oitava-da-pascoa-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-21",
+        "2026-04-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, nós vos pedimos: aceitai com bondade, as oferendas do vosso povo, para que, renovado pela confissão do vosso nome e pelo Batismo, alcance a felicidade eterna. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-21",
+        "2026-04-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Rm 6, 9",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Cristo, ressuscitado dos mortos, não morre mais; a morte já não tem poder sobre ele, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-21",
+        "2026-04-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Lc 24, 34",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Realmente, o Senhor ressuscitou e apareceu a Simão, aleluia!",
+      "textoLatim": "Surréxit Dóminus, et appáruit Petro, allelúia. (Lc. 24, 34; ℣. Ps. 117, 1. 2. 5. 8. 10. 11. 13. 14. 15. 16. 17. 21. 22. 23. 24. 25. 26. 28. 29)",
+      "melodia": "https://gradualromano.com.br/a/2a-feira-na-oitava-da-pascoa-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-21",
+        "2026-04-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Transborde em nossos corações, Senhor, a graça do sacramento pascal e tornai dignos dos vossos dons aqueles que fizestes entrar no caminho da salvação eterna. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-21",
+        "2026-04-06"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

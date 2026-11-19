@@ -1,0 +1,398 @@
+{
+  "slug": "quar-s5-seg",
+  "nome": "Segunda-feira da 5ª Semana da Quaresma",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 55, 2",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Tende pena e compaixão de mim, ó Deus, pois há tantos que me calcam sob os pés, e agressores me oprimem todo o dia!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-03-22",
+        "2022-04-04",
+        "2023-03-27",
+        "2024-03-18",
+        "2025-04-07",
+        "2026-03-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 55, 2; Cf. LH: Sl 55, 3",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Tende pena e compaixão de mim, ó Deus, pois há tantos que me calcam sob os pés, e agressores me oprimem todo o dia! Sl. Meus inimigos de contínuo me espezinham, são numerosos os que lutam contra mim!",
+      "textoLatim": "Miserére mihi Dómine, quóniam conculcávit me homo: tota die bellans tribulávit me. Ps. Conculcavérunt me inimíci mei tota die: quóniam multi bellántes advérsum me. (Ps. 55, 2. 3)",
+      "melodia": "https://gradualromano.com.br/a/2a-feira-da-5a-semana-da-quaresma-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-07",
+        "2026-03-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, que pela vossa graça inefável nos enriqueceis de todos os bens, concedei-nos passar da antiga à nova vida, a fim de que estejamos preparados para a glória do vosso reino. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-07",
+        "2026-03-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "longa",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Dn 13, 1-9. 15-17. 19-30. 33-62",
+      "titulo": "Leitura da Profecia de Daniel",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Daniel\n\nNaqueles dias, 1na Babilônia vivia um homem chamado Joaquim. 2Estava casado com uma mulher chamada Susana, filha de Helcias, que era muito bonita e temente a Deus. 3Também os pais dela eram pessoas justas e tinham educado a filha de acordo com a lei de Moisés. 4Joaquim era muito rico e possuía um pomar junto à sua casa. Muitos judeus costumavam visitá-lo, pois era o mais respeitado de todos.\n\n5Ora, naquele ano, tinham sido nomeados juízes dois anciãos do povo, a respeito dos quais o Senhor havia dito: “Da Babilônia brotou a maldade de anciãos-juízes, que passavam por condutores do povo”. 6Eles frequentavam a casa de Joaquim, e todos os que tinham alguma questão se dirigiam a eles. 7Ora, pelo meio-dia, quando o povo se dispersava, Susana costumava entrar e passear no pomar de seu marido. 8Os dois anciãos viam-na todos os dias entrar e passear, e acabaram por se apaixonar por ela. 9Ficaram desnorteados, a ponto de desviarem os olhos para não olharem para o céu, e se esqueceram dos seus justos julgamentos.\n\n15Assim, enquanto os dois estavam à espera de uma ocasião favorável, certo dia, Susana entrou no pomar como de costume, acompanhada apenas por duas empregadas. E sentiu vontade de tomar banho, por causa do calor. 16Não havia ali ninguém, exceto os dois velhos que estavam escondidos, e a espreitavam. 17Então ela disse às empregadas: “Por favor, ide buscar-me óleo e perfumes e trancai as portas do pomar, para que eu possa tomar banho”.\n\n19Apenas as empregadas tinham saído, os dois velhos levantaram-se e correram para Susana, dizendo: 20“Olha, as portas do pomar estão trancadas e ninguém nos está vendo. Estamos apaixonados por ti: concorda conosco e entrega-te a nós! 21Caso contrário, deporemos contra ti, que um moço esteve aqui, e que foi por isso que mandaste embora as empregadas”.\n\n22Gemeu Susana, dizendo: “Estou cercada de todos os lados! Se eu fizer isto, espera-me a morte; e, se não o fizer, também não escaparei das vossas mãos; 23mas é melhor para mim, não o fazendo, cair nas vossas mãos do que pecar diante do Senhor!” 24Então ela pôs-se a gritar em alta voz, mas também os dois velhos gritaram contra ela. 25Um deles correu para as portas do pomar e as abriu.\n\n26As pessoas da casa ouviram a gritaria no pomar e precipitaram-se pela porta do fundo, para ver o que estava acontecendo. 27Quando os velhos apresentaram sua versão dos fatos, os empregados ficaram muito constrangidos, porque jamais se dissera coisa semelhante a respeito de Susana.\n\n28No dia seguinte, o povo veio reunir-se em casa de Joaquim, seu marido. Os dois anciãos vieram também, com a intenção criminosa de conseguir sua condenação à morte. Por isso, assim falaram ao povo reunido: 29“Mandai chamar Susana, filha de Helcias, mulher de Joaquim!” E foram chamá-la. 30Ela compareceu em companhia dos pais, dos filhos e de todos os seus parentes. 33Os que estavam com ela e todos os que a viam, choravam.\n\n34Os dois velhos levantaram-se no meio do povo e puseram as mãos sobre a cabeça de Susana. 35Ela, entre lágrimas, olhou para o céu, pois seu coração tinha confiança no Senhor. 36Entretanto, os dois anciãos deram este depoimento: “Enquanto estávamos passeando a sós no pomar, esta mulher entrou com duas empregadas. Depois, fechou as portas do pomar e mandou as servas embora. 37Então, veio ter com ela um moço que estava escondido, e com ela se deitou. 38Nós, que estávamos num canto do pomar, vimos esta infâmia. Corremos para eles e os surpreendemos juntos. 39Quanto ao jovem, não conseguimos agarrá-lo, porque era mais forte do que nós e, abrindo as portas, fugiu. 40A ela, porém, agarramos, e perguntamos quem era aquele moço. Ela, porém, não quis dizer. Disto nós somos testemunhas”.\n\n41A assembleia acreditou neles, pois eram anciãos do povo e juízes. E condenaram Susana à morte. 42Susana, porém, chorando, disse em voz alta: “Ó Deus eterno, que conheces as coisas escondidas e sabes tudo de antemão, antes que aconteça! 43Tu sabes que é falso o testemunho que levantaram contra mim! Estou condenada a morrer, quando nada fiz do que estes maldosamente inventaram a meu respeito!”\n\n44O Senhor escutou sua voz. 45Enquanto a levavam para a execução, Deus excitou o santo espírito de um adolescente, de nome Daniel. 46E ele clamou em alta voz: “Sou inocente do sangue desta mulher!” 47Todo o povo então voltou-se para ele e perguntou: “Que palavra é esta, que acabas de dizer?” 48De pé, no meio deles, Daniel respondeu: “Sois tão insensatos, filhos de Israel? Sem julgamento e sem conhecimento da causa verdadeira, vós condenais uma filha de Israel? 49Voltai a repetir o julgamento, pois é falso o testemunho que levantaram contra ela!”\n\n50Todo o povo voltou apressadamente, e outros anciãos disseram ao jovem: “Senta-te no meio de nós e dá-nos o teu parecer, pois Deus te deu a honra da velhice”. 51Falou então Daniel: “Mantende os dois separados, longe um do outro, e eu os julgarei”. 52Tendo sido separados, Daniel chamou um deles e lhe disse: “Velho encarquilhado no mal! Agora aparecem os pecados que estavas habituado a praticar. 53Fazias julgamentos injustos, condenando inocentes e absolvendo culpados, quando o Senhor ordena: ‘Tu não farás morrer o inocente e o justo!’ 54Pois bem, se é que viste, dize-me à sombra de que árvore os viste abraçados?” Ele respondeu: “À sombra de uma aroeira”. 55Daniel replicou: “Mentiste com perfeição, contra a tua própria cabeça. Por isso o anjo de Deus, tendo recebido já a sentença divina, vai rachar-te pelo meio!”\n\n56Mandando sair este, ordenou que trouxessem o outro: “Raça de Canaã, e não de Judá, a beleza fascinou-te e a paixão perverteu o teu coração. 57Era assim que procedíeis com as filhas de Israel, e elas por medo sujeitavam-se a vós. Mas uma filha de Judá não se submeteu a essa iniquidade. 58Agora, pois, dize-me debaixo de que árvore os surpreendeste juntos?” Ele respondeu: “Debaixo de uma azinheira”. 59Daniel retrucou: “Também tu mentiste com perfeição, contra a tua própria cabeça. Por isso o anjo de Deus já está à espera, com a espada na mão, para cortar-te ao meio e para te exterminar!”\n\n60Toda a assistência pôs-se a gritar com força, bendizendo a Deus, que salva os que nele esperam. 61E voltaram-se contra os dois velhos, pois Daniel os tinha convencido, por suas próprias palavras, de que eram falsas testemunhas. E, agindo segundo a lei de Moisés, fizeram com eles aquilo que haviam tramado perversamente contra o próximo. 62E assim os mataram, enquanto, naquele dia, era salva uma vida inocente.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-03-18",
+        "2025-04-07",
+        "2026-03-23"
+      ],
+      "observacao": "PT fraciona o texto em versos/linhas; reunido em parágrafos conforme os agrupamentos da referência. Numeração de versículos preservada. 2025 e 2023 trazem a forma longa como “Ou:” após a breve."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "breve",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Dn 13, 41c-62",
+      "titulo": "Leitura da Profecia de Daniel",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Daniel\n\nNaqueles dias, 41ca assembleia condenou Susana à morte. 42Susana, porém, chorando, disse em voz alta: “Ó Deus eterno, que conheces as coisas escondidas e sabes tudo de antemão, antes que aconteça! 43Tu sabes que é falso o testemunho que levantaram contra mim! Estou condenada a morrer, quando nada fiz do que estes maldosamente inventaram a meu respeito!\n\n44O Senhor escutou sua voz. 45Enquanto a levavam para a execução, Deus excitou o santo espírito de um adolescente, de nome Daniel. 46E ele clamou em alta voz: “Sou inocente do sangue desta mulher!”\n\n47Todo o povo então voltou-se para ele e perguntou: “Que palavra é esta, que acabas de dizer?” 48De pé, no meio deles, Daniel respondeu: “Sois tão insensatos, filhos de Israel? Sem julgamento e sem conhecimento da causa verdadeira, vós condenais uma filha de Israel? 49Voltai a repetir o julgamento, pois é falso o testemunho que levantaram contra ela!”\n\n50Todo o povo voltou apressadamente, e outros anciãos disseram ao jovem: “Senta-te no meio de nós e dá-nos o teu parecer, pois Deus te deu a honra da velhice”. 51Falou então Daniel: “Mantende os dois separados, longe um do outro, e eu os julgarei”. 52Tendo sido separados, Daniel chamou um deles e lhe disse: “Velho encarquilhado no mal! Agora aparecem os pecados que estavas habituado a praticar. 53Fazias julgamentos injustos, condenando inocentes e absolvendo culpados, quando o Senhor ordena: ‘Tu não farás morrer o inocente e o justo!’ 54Pois bem, se é que viste, dize-me à sombra de que árvore os viste abraçados?” Ele respondeu: “À sombra de uma aroeira”.\n\n55Daniel replicou: “Mentiste com perfeição, contra a tua própria cabeça. Por isso o anjo de Deus, tendo recebido já a sentença divina, vai rachar-te pelo meio!” 56Mandando sair este, ordenou que trouxessem o outro: “Raça de Canaã, e não de Judá, a beleza fascinou-te e a paixão perverteu o teu coração. 57Era assim que procedíeis com as filhas de Israel, e elas por medo sujeitavam-se a vós. Mas uma filha de Judá não se submeteu a essa iniquidade. 58Agora, pois, dize-me debaixo de que árvore os surpreendeste juntos?” Ele respondeu: “Debaixo de uma azinheira”. 59Daniel retrucou: “Também tu mentiste com perfeição, contra a tua própria cabeça. Por isso o anjo de Deus já está à espera, com a espada na mão, para cortar-te ao meio e para te exterminar!”\n\n60Toda a assistência pôs-se a gritar com força, bendizendo a Deus, que salva os que nele esperam. 61E voltaram-se contra os dois velhos, pois Daniel os tinha convencido, por suas próprias palavras, de que eram falsas testemunhas. E, agindo segundo a lei de Moisés, fizeram com eles aquilo que haviam tramado perversamente contra o próximo. 62E assim os mataram, enquanto, naquele dia, era salva uma vida inocente.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-03-22",
+        "2022-04-04",
+        "2023-03-27",
+        "2025-04-07"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 22(23), 1-3a. 3b-4. 5. 6 (R. 4a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Mesmo que eu passe pelo vale tenebroso, nenhum mal eu temerei, estais comigo.",
+      "texto": "O Senhor é o pastor que me conduz; não me falta coisa alguma. Pelos prados e campinas verdejantes ele me leva a descansar. Para as águas repousantes me encaminha, e restaura as minhas forças.\nEle me guia no caminho mais seguro, pela honra do seu nome. Mesmo que eu passe pelo vale tenebroso, nenhum mal eu temerei. Estais comigo com bastão e com cajado, eles me dão a segurança!\nPreparais à minha frente uma mesa, bem à vista do inimigo; com óleo vós ungis minha cabeça, e o meu cálice transborda.\nFelicidade e todo bem hão de seguir-me, por toda a minha vida; e, na casa do Senhor, habitarei pelos tempos infinitos.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/vL21OcaWow0?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-07",
+        "2026-03-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Ez 33, 11",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Glória a vós, Senhor Jesus, Primogênito dentre os mortos!",
+      "texto": "Não quero a morte do pecador, diz o Senhor, mas que ele volte, se converta e tenha vida.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-07",
+        "2026-03-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Jo 8, 1-11",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\nNaquele tempo, 1Jesus foi para o monte das Oliveiras. 2De madrugada, voltou de novo ao Templo. Todo o povo se reuniu em volta dele. Sentando-se, começou a ensiná-los.\n\n3Entretanto, os mestres da Lei e os fariseus trouxeram uma mulher surpreendida em adultério. Colocando-a no meio deles, 4disseram a Jesus: “Mestre, esta mulher foi surpreendida em flagrante adultério. 5Moisés, na Lei, mandou apedrejar tais mulheres. Que dizes tu?” 6Perguntavam isso para experimentar Jesus e para terem motivo de o acusar. Mas Jesus, inclinando-se, começou a escrever com o dedo no chão. 7Como persistissem em interrogá-lo, Jesus ergueu-se e disse: “Quem dentre vós não tiver pecado, seja o primeiro a atirar-lhe uma pedra”. 8E tornando a inclinar-se, continuou a escrever no chão.\n\n9E eles, ouvindo o que Jesus falou, foram saindo um a um, a começar pelos mais velhos; e Jesus ficou sozinho, com a mulher que estava lá, no meio, em pé. 10Então Jesus se levantou e disse: “Mulher, onde estão eles? Ninguém te condenou?” 11Ela respondeu: “Ninguém, Senhor”. Então Jesus lhe disse: “Eu, também, não te condeno. Podes ir, e de agora em diante não peques mais”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-03-27",
+        "2026-03-23"
+      ],
+      "observacao": "Ano A lê a mulher adúltera (Jo 8,1-11); o mesmo em B (ver variante) — ver divergência sobre 2024."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Jo 8, 1-11",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\nNaquele tempo, 1Jesus foi para o monte das Oliveiras. 2De madrugada, voltou de novo ao Templo. Todo o povo se reuniu em volta dele. Sentando-se, começou a ensiná-los.\n\n3Entretanto, os mestres da Lei e os fariseus trouxeram uma mulher surpreendida em adultério. Colocando-a no meio deles, 4disseram a Jesus: “Mestre, esta mulher foi surpreendida em flagrante adultério. 5Moisés, na Lei, mandou apedrejar tais mulheres. Que dizes tu?” 6Perguntavam isso para experimentar Jesus e para terem motivo de o acusar. Mas Jesus, inclinando-se, começou a escrever com o dedo no chão. 7Como persistissem em interrogá-lo, Jesus ergueu-se e disse: “Quem dentre vós não tiver pecado, seja o primeiro a atirar-lhe uma pedra”. 8E tornando a inclinar-se, continuou a escrever no chão.\n\n9E eles, ouvindo o que Jesus falou, foram saindo um a um, a começar pelos mais velhos; e Jesus ficou sozinho, com a mulher que estava lá, no meio, em pé. 10Então Jesus se levantou e disse: “Mulher, onde estão eles? Ninguém te condenou?” 11Ela respondeu: “Ninguém, Senhor”. Então Jesus lhe disse: “Eu, também, não te condeno. Podes ir, e de agora em diante não peques mais”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-03-22",
+        "2024-03-18"
+      ],
+      "observacao": "Ano B lê a mulher adúltera (Jo 8,1-11), como o Ano A."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Jo 8, 12-20",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\nNaquele tempo, 12disse Jesus aos fariseus: “Eu sou a luz do mundo. Quem me segue, não andará nas trevas, mas terá a luz da vida”.13Então os fariseus disseram: “O teu testemunho não vale, porque estás dando testemunho de ti mesmo”. 14Jesus respondeu: “Ainda que eu dê testemunho de mim mesmo, o meu testemunho é válido, porque sei de onde venho e para onde vou. Mas vós não sabeis donde venho, nem para onde vou. 15Vós julgais segundo a carne, eu não julgo ninguém, 16e se eu julgo, o meu julgamento é verdadeiro, porque não estou só, mas comigo está o Pai, que me enviou. 17Na vossa Lei está escrito que o testemunho de duas pessoas é verdadeiro. 18Ora, eu dou testemunho de mim mesmo e também o Pai, que me enviou, dá testemunho de mim”.\n\n19Perguntaram então: “Onde está o teu Pai?” Jesus respondeu: “Vós não conheceis nem a mim, nem o meu Pai. Se me conhecêsseis, conheceríeis também o meu Pai”.\n\n20Jesus disse estas coisas, enquanto estava ensinando no Templo, perto da sala do tesouro. E ninguém o prendeu, porque a hora dele ainda não havia chegado.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-04-04",
+        "2025-04-07"
+      ],
+      "observacao": "Ano C desloca o Evangelho para Jo 8,12-20 (o Domingo C já usa a mulher adúltera)."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 118, 133",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Conforme a vossa lei firmai meus passos, para que não domine em mim a iniquidade!",
+      "textoLatim": "Gressus meos dírige Dómine secúndum elóquium tuum: ut non dominétur omnis iniustítia, Dómine. (Ps. 118, 133)",
+      "melodia": "https://gradualromano.com.br/a/2a-feira-da-5a-semana-da-quaresma-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-07",
+        "2026-03-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Concedei-nos, Senhor, que, ao celebrarmos os santos mistérios, apresentemos como fruto da penitência corporal a alegria e a pureza do espírito. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-07",
+        "2026-03-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Jo 8, 10-11",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Mulher, ninguém te condenou? Ninguém, Senhor. Eu também não te condeno. Podes ir, e de agora em diante não peques mais.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-03-27",
+        "2026-03-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Jo 8, 10-11",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Mulher, ninguém te condenou? Ninguém, Senhor. Eu também não te condeno. Podes ir, e de agora em diante não peques mais.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-03-22"
+      ],
+      "observacao": "Em 2024 o PT trouxe a antífona do “aliud evangelium” (ver divergência)."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Jo 8, 12",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Eu sou a luz do mundo, diz o Senhor. Quem me segue não andará nas trevas, mas terá a luz da vida.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-04-04",
+        "2024-03-18",
+        "2025-04-07"
+      ],
+      "observacao": "2024 (ano B) trouxe esta antífona mesmo com o Evangelho da mulher adúltera (Jo 8,1-11) — inconsistência do PT; registrada em divergencias."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Cf. MR: Jo 8, 10-11",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Mulher, ninguém te condenou? Ninguém, Senhor. Eu também não te condeno. Podes ir, e de agora em diante não peques mais.",
+      "textoLatim": "Nemo te condemnávit, múlier? Nemo, Dómine. Nec ego te condemnábo: iam ámplius noli peccáre. (Io. 8, 10. 11; ℣. Ps. 31)",
+      "melodia": "https://gradualromano.com.br/a/2a-feira-da-5a-semana-da-quaresma-comunhao-quando-legitur-evangelium-de-muliere",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-03-27",
+        "2026-03-23"
+      ],
+      "observacao": "Melodia própria quando se lê o Evangelho da mulher adúltera."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Cf. MR: Jo 8, 10-11",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Mulher, ninguém te condenou? Ninguém, Senhor. Eu também não te condeno. Podes ir, e de agora em diante não peques mais.",
+      "textoLatim": "Nemo te condemnávit, múlier? Nemo, Dómine. Nec ego te condemnábo: iam ámplius noli peccáre. (Io. 8, 10. 11; ℣. Ps. 31)",
+      "melodia": "https://gradualromano.com.br/a/2a-feira-da-5a-semana-da-quaresma-comunhao-quando-legitur-evangelium-de-muliere",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-03-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Cf. MR: Jo 6, 52",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "O pão que eu darei é a minha carne para a vida do mundo, diz o Senhor.",
+      "textoLatim": "Panis, quem ego dédero, caro mea est pro saéculi vita. (Io. 6, 52; ℣. Ps. 110, 1. 2. 3. 4. 5. 6-7a. 7b-8. 9ab. 9c-10a. 10bc)",
+      "melodia": "https://gradualromano.com.br/a/2a-feira-da-5a-semana-da-quaresma-comunhao-quando-legitur-aliud-evangelium",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-04-04",
+        "2024-03-18",
+        "2025-04-07"
+      ],
+      "observacao": "Melodia própria quando se lê o “aliud Evangelium” (Jo 8,12-20)."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Revigorados, Senhor, pelos benefícios deste sacramento, nós vos pedimos que ele nos purifique sempre dos vícios, para que, seguindo a Cristo, corramos ao vosso encontro. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-07",
+        "2026-03-23"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-03-23",
+      "slot": "",
+      "descricao": "H1 do PT = “2ª feira da 5ª Semana da Quaresma” (dia-título do sistema = “Segunda-feira da 5ª Semana da Quaresma”)."
+    },
+    {
+      "data": "2025-04-07",
+      "slot": "evangelho",
+      "descricao": "Esta feria VARIA por ciclo: ano A e B leem Jo 8,1-11 (mulher adúltera); ano C lê Jo 8,12-20 (o Domingo C já usa Jo 8,1-11). Variantes A/B/C criadas; a 1ª leitura (Dn 13) tem forma breve e longa em qualquer ciclo."
+    },
+    {
+      "data": "2024-03-18",
+      "slot": "antifona_comunhao",
+      "descricao": "Inconsistência do PT no ano B: exibiu o Evangelho da mulher adúltera (Jo 8,1-11) e a antífona/gradual de comunhão do “aliud Evangelium” (“Eu sou a luz do mundo” / “Panis quem ego dedero”). Mantido o padrão litúrgico (ano B = mulher adúltera, antífona “Nemo te condemnávit”)."
+    }
+  ]
+}

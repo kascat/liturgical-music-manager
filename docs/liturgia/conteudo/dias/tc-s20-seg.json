@@ -1,0 +1,343 @@
+{
+  "slug": "tc-s20-seg",
+  "nome": "Segunda-feira da 20ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 83, 10-11",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Olhai, ó Deus, que sois a nossa proteção, vede a face do eleito, vosso Ungido! Na verdade, um só dia em vosso templo vale mais do que milhares fora dele!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-17",
+        "2025-08-18"
+      ],
+      "observacao": "Extensão do 20º Domingo do TC (féria)."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 83, 10-11; Cf. LH: Sl 83, 2. 3ab",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Olhai, ó Deus, que sois a nossa proteção, vede a face do eleito, vosso Ungido! Na verdade, um só dia em vosso templo vale mais do que milhares fora dele! Sl. Quão amável, ó Senhor, é vossa casa, quanto a amo, Senhor Deus do universo! Minha alma desfalece de saudades e anseia pelos átrios do Senhor!",
+      "textoLatim": "Protéctor noster áspice, Deus, et réspice in fáciem Christi tui: quia mélior est dies una in átriis tuis super míllia. Ps. Quam dilécta tabernácula tua, Dómine virtútum! Concupíscit, et déficit ánima mea in átria Dómini. (Ps. 83, 10. 11 et 2. 3)",
+      "melodia": "https://gradualromano.com.br/a/20o-domingo-do-tempo-comum-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-17",
+        "2025-08-18"
+      ],
+      "observacao": "Extensão do 20º Domingo do TC (féria)."
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, preparastes para quem vos ama bens que nossos olhos não podem ver; acendei em nossos corações a chama da caridade para que, amando-vos em tudo e acima de tudo, corramos ao encontro das vossas promessas que superam todo desejo. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-17",
+        "2025-08-18"
+      ],
+      "observacao": "Extensão do 20º Domingo do TC (féria)."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Ez 24, 15-24",
+      "titulo": "Leitura da Profecia de Ezequiel",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Ezequiel\n\n15A palavra do Senhor foi-me dirigida nestes termos: 16“Filho do homem, vou tirar de ti, por um mal súbito, o encanto de teus olhos. Mas não deverás lamentar-te nem chorar ou derramar lágrimas. 17Geme em silêncio, sem fazer o luto dos mortos. Põe o turbante na cabeça, calça as sandálias nos pés, sem encobrir a barba, nem comer o pão dos enlutados”.\n\n18Eu tinha falado ao povo pela manhã, e à tarde minha esposa morreu. Na manhã seguinte, fiz como me foi ordenado. 19Então o povo perguntou-me: “Não nos vais explicar o que têm a ver conosco as coisas que tu fazes?” 20Eu respondi-lhes: “A palavra do Senhor foi-me dirigida nestes termos: 21Fala à casa de Israel: Assim diz o Senhor Deus: Vou profanar o meu santuário, o objeto do vosso orgulho, o encanto de vossos olhos, o alento de vossas vidas. Os filhos e as filhas que lá deixastes, tombarão pela espada.\n\n22E fareis assim como eu fiz: Não cobrireis a barba, nem comereis o pão dos enlutados, 23levareis o turbante na cabeça, as sandálias nos pés, sem vos lamentar nem chorar. Definhareis por causa de vossas próprias culpas, gemendo uns para os outros. 24Ezequiel servirá para vós como sinal: Fareis exatamente o que ele fez; quando isso acontecer, sabereis que eu sou o Senhor Deus”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-17"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Jz 2, 11-19",
+      "titulo": "Leitura do Livro dos Juízes",
+      "refrao": "",
+      "texto": "Naqueles dias, 11os filhos de Israel fizeram o que desagrada ao Senhor, servindo a deuses cananeus. 12Abandonaram o Senhor, o Deus de seus pais, que os havia tirado do Egito, e seguiram outros deuses dos povos que em torno deles habitavam, e os adoraram, provocando assim a ira do Senhor. 13Afastaram-se do Senhor, para servir a Baal e a Astarte. 14Por isso acendeu-se contra Israel a ira do Senhor, que os entregou nas mãos dos salteadores que os saqueavam, e os vendeu aos inimigos que habitavam nas redondezas. E eles não puderam resistir aos seus adversários. 15Em tudo o que desejassem empreender, a mão do Senhor estava contra eles para sua desgraça, como lhes havia dito e jurado. A sua aflição era extrema.\n\n16Então o Senhor mandou-lhes juízes, que os livrassem das mãos dos saqueadores. 17Eles, porém, nem aos seus juízes quiseram ouvir, e continuavam a prostituir-se com outros deuses, adorando-os. Depressa se afastaram do caminho seguido por seus pais, que haviam obedecido aos mandamentos do Senhor; não procederam como eles.\n\n18Sempre que o Senhor lhes mandava juízes, o Senhor estava com o juiz, e os livrava das mãos dos inimigos enquanto o juiz vivia, porque o Senhor se deixava comover pelos gemidos dos aflitos. 19Mas, quando o juiz morria, voltavam a cair e portavam-se pior que seus pais, seguindo outros deuses, servindo-os e adorando-os. Não desistiram de suas obras perversas nem da sua conduta obstinada.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-18"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Dt 32, 18-19. 20. 21 (R. cf. 18a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Esqueceram o Deus que os gerou.",
+      "texto": "Da Rocha que te deu à luz, te esqueceste, do Deus que te gerou, não te lembraste. Vendo isto, o Senhor os desprezou, aborrecido com seus filhos e suas filhas.\nE disse: “Esconderei deles meu rosto e verei, então, o fim que eles terão, pois, tornaram-se um povo pervertido, são filhos que não têm fidelidade.\nCom deuses falsos provocaram minha ira, com ídolos vazios me irritaram; vou provocá-los por aqueles que nem são um povo, através de gente louca hei de irritá-los.”",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/6-vojde_5n8?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-17"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 105(106), 34-35. 36-37. 39-40. 43ab e 44 (R. 4a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Lembrai-vos de nós ó Senhor, segundo o amor para com vosso povo!",
+      "texto": "Não quiseram suprimir aqueles povos, que o Senhor tinha mandado exterminar; misturaram-se, então, com os pagãos, e aprenderam seus costumes depravados.\nAos ídolos pagãos prestaram culto, que se tornaram armadilha para eles; pois imolaram até mesmo os próprios filhos, sacrificaram suas filhas aos demônios.\nContaminaram-se com suas próprias obras, prostituíram-se em crimes incontáveis. Acendeu-se a ira de Deus contra o seu povo, e o Senhor abominou a sua herança.\nQuantas vezes o Senhor os libertou! Eles, porém, por malvadez o provocavam. Mas o Senhor tinha piedade do seu povo, quando ouvia o seu grito na aflição.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/NWAjhfhX0fo?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-18"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 5, 3",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Felizes os humildes de espírito, porque deles é o Reino dos Céus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-17",
+        "2025-08-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 19, 16-22",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 16alguém aproximou-se de Jesus e disse: “Mestre, o que devo fazer de bom para possuir a vida eterna?” 17Jesus respondeu: “Por que me perguntas sobre o que é bom? Um só é o Bom. Se tu queres entrar na vida, observa os mandamentos”. 18O homem perguntou: “Quais mandamentos?” Jesus respondeu: “Não matarás, não cometerás adultério, não roubarás, não levantarás falso testemunho, 19honra teu pai e tua mãe, e ama teu próximo como a ti mesmo”.\n\n20O jovem disse a Jesus: “Tenho observado todas essas coisas. O que ainda me falta?” 21Jesus respondeu: “Se tu queres ser perfeito, vai, vende tudo o que tens, dá o dinheiro aos pobres e terás um tesouro no céu. Depois, vem e segue-me”. 22Quando ouviu isso, o jovem foi embora cheio de tristeza, porque era muito rico.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-17",
+        "2025-08-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Ó Deus, nós vos apresentamos as nossas oferendas e trocamos convosco os nossos dons: oferecendo-vos o que nos destes, esperamos receber-vos em nós. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-17",
+        "2025-08-18"
+      ],
+      "observacao": "Extensão do 20º Domingo do TC (féria)."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 129, 7",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "No Senhor se encontra toda graça e copiosa redenção.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-17",
+        "2025-08-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 6, 51",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Eu sou o pão vivo descido do céu, diz o Senhor. Quem comer deste pão viverá eternamente.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-17",
+        "2025-08-18"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 21, 13",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Minha casa será chamada casa de oração, diz o Senhor; nela todo aquele que pede, recebe; quem procura, encontra e a quem bate, a porta será aberta.",
+      "textoLatim": "Domus mea, domus oratiónis vocábitur, dicit Dóminus: in ea omnis, qui petit, áccipit: et qui quaerit, ínvenit, et pulsánti aperiétur. (Mt. 21, 13; ℣. Ps. 83, 2-3a. 3b. 4. 5. 9. 10. 11)",
+      "melodia": "https://gradualromano.com.br/a/20o-domingo-do-tempo-comum-comunhao-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-17",
+        "2025-08-18"
+      ],
+      "observacao": "Extensão do 20º Domingo do TC (féria)."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 6, 33",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Buscai em primeiro lugar o reino de Deus, e todas as coisas vos serão dadas por acréscimo, diz o Senhor.",
+      "textoLatim": "Primum quaérite regnum Dei, et ómnia adiciéntur vobis, dicit Dóminus. (Mt. 6, 33; ℣. Ps. 36, 1. 3. 16. 18. 19. 23. 27. 28ab. 28cd. 29. 34ab)",
+      "melodia": "https://gradualromano.com.br/a/20o-domingo-do-tempo-comum-comunhao-c",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-18"
+      ],
+      "observacao": "Gradual do domingo-base (20º Domingo do TC) no ciclo C (2025); o item de ciclo * registra a forma do ciclo A."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Unidos a Cristo por este sacramento, humildemente imploramos vossa clemência, Senhor, para que, a ele configurados na terra, mereçamos participar de sua glória no céu. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-17",
+        "2025-08-18"
+      ],
+      "observacao": "Extensão do 20º Domingo do TC (féria)."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 21, 13",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Minha casa será chamada casa de oração, diz o Senhor; nela todo aquele que pede, recebe; quem procura, encontra e a quem bate, a porta será aberta.",
+      "textoLatim": "Domus mea, domus oratiónis vocábitur, dicit Dóminus: in ea omnis, qui petit, áccipit: et qui quaerit, ínvenit, et pulsánti aperiétur. (Mt. 21, 13; ℣. Ps. 83, 2-3a. 3b. 4. 5. 9. 10. 11)",
+      "melodia": "https://gradualromano.com.br/a/20o-domingo-do-tempo-comum-comunhao-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-17"
+      ],
+      "observacao": "Gradual do domingo-base (20º Domingo do TC) no ciclo A (melodia \"comunhao-a\")."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Cf. MR: Jo 6, 56",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Quem come a minha carne e bebe o meu sangue, permanece em mim e eu nele, diz o Senhor.",
+      "textoLatim": "Qui mandúcat carnem meam, et bibit sánguinem meum, in me manet, et ego in eo, dicit Dóminus. (Io. 6, 57; ℣. Ps. 118, 1. 2. 11. 49. 50. 72. 103. 105. 162 vel Ps. 22, 1-2a. 2b-3a. 3b. 4ab. 4cd. 5ab. 5cd. 6ab)",
+      "melodia": "https://gradualromano.com.br/a/20o-domingo-do-tempo-comum-comunhao-b",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-08-19"
+      ],
+      "observacao": "Gradual do domingo-base (20º Domingo do TC) no ciclo B (melodia \"comunhao-b\"), distinto dos ciclos A e C."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-08-18",
+      "slot": "antifona_comunhao",
+      "descricao": "Gradual da comunhão da féria (extensão do 20º Domingo) no ciclo C = \".../comunhao-c\" (Mt 6, 33, Primum quaérite); distinto do ciclo A gravado em 2026 (\".../comunhao-a\", Mt 21, 13). Adicionada variante com ciclo \"C\"."
+    },
+    {
+      "data": "2024-08-19",
+      "slot": "antifona_comunhao",
+      "descricao": "Adicionadas as variantes explícitas de ciclo A (\"comunhao-a\", Mt 21,13) e B (\"comunhao-b\", Jo 6,56) do gradual da comunhão. A 20ª semana do TC tem as três formas (A/B/C); a C já existia."
+    }
+  ]
+}

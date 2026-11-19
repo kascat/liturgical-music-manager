@@ -1,0 +1,169 @@
+{
+  "slug": "tc-s22-sab",
+  "nome": "Sábado da 22ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-09",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Cor 4, 6b-15",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\n6bIrmãos, apliquei essa doutrina a mim e a Apolo, por causa de vós, para que o nosso exemplo vos ensine a não vos inchar de orgulho, tomando o partido de um contra outro, e a “não ir além daquilo que está escrito”. 7Com efeito, quem é que te faz melhor que os outros? O que tens que não tenhas recebido? Mas, se recebeste tudo que tens, por que, então, te glorias, como se não o tivesses recebido?\n\n8Vós já estais saciados! Já vos enriquecestes! Sem nós, já começastes a reinar! Oxalá estivésseis mesmo reinando, para nós também reinarmos convosco! 9Na verdade, parece-me que Deus nos apresentou, a nós apóstolos, em último lugar, como pessoas condenadas à morte. Tornamo-nos um espetáculo para o mundo, para os anjos e os homens. 10Nós somos os tolos por causa de Cristo, vós, porém, os sábios nas coisas de Cristo. Nós somos os fracos; vós, os fortes. Vós sois tratados com toda a estima e atenção, e nós, com todo o desprezo.\n\n11Até a presente hora, padecemos fome, sede e nudez; somos esbofeteados e vivemos errantes; 12fadigamo-nos, trabalhando com as nossas mãos; somos injuriados, e abençoamos; somos perseguidos, e suportamos; 13somos caluniados, e exortamos. Tornamo-nos como que o lixo do mundo, a escória do universo, até ao presente.\n\n14Escrevo-vos tudo isto, não com a intenção de vos envergonhar, mas para vos admoestar como meus filhos queridos. 15De fato, mesmo que tivésseis dez mil educadores na vida em Cristo, não tendes muitos pais. Pois fui eu que, pelo anúncio do Evangelho, vos gerei em Jesus Cristo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-05"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Cl 1, 21-23",
+      "titulo": "Leitura da Carta de São Paulo aos Colossenses",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Colossenses\n\nIrmãos, 21vós, que outrora éreis estrangeiros e inimigos pelas manifestas más obras, 22eis que agora Cristo vos reconciliou pela morte que sofreu no seu corpo mortal, para vos apresentar como santos, imaculados, irrepreensíveis diante de si. 23Mas é necessário que permaneçais inabaláveis e firmes na fé, sem vos afastardes da esperança que vos dá o evangelho, que ouvistes, que foi anunciado a toda criatura debaixo do céu e do qual eu, Paulo, me tornei ministro.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-06"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 144(145), 17-18. 19-20. 21 (R. 18a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor está perto de quem o invoca!",
+      "texto": "É justo o Senhor em seus caminhos, é santo em toda obra que ele faz. Ele está perto da pessoa que o invoca, de todo aquele que o invoca lealmente.\nO Senhor cumpre os desejos dos que o temem, ele escuta os seus clamores e os salva. O Senhor guarda todo aquele que o ama, mas dispersa e extermina os que são ímpios.\nQue a minha boca cante a glória do Senhor e que bendiga todo ser seu nome santo desde agora, para sempre e pelos séculos.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/Pt1e-nb0ObM?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-05"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 53(54), 3-4. 6 e 8 (R. 6a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Quem me protege e me ampara é meu Deus.",
+      "texto": "Por vosso nome, salvai-me, Senhor; e dai-me a vossa justiça! Ó meu Deus, atendei minha prece e escutai as palavras que eu digo!\nQuem me protege e me ampara é meu Deus; é o Senhor quem sustenta minha vida! Quero ofertar-vos o meu sacrifício de coração e com muita alegria; quero louvar, ó Senhor, vosso nome, quero cantar vosso nome que é bom!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/hfQf7Vhq_C4?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-06"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 14, 6",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Sou o Caminho, a Verdade e a Vida: ninguém vem ao Pai, senão por mim.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-06",
+        "2026-09-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 6, 1-5",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNum sábado, Jesus estava passando através de plantações de trigo. Seus discípulos arrancavam e comiam as espigas, debulhando-as com as mãos. 2Então alguns fariseus disseram: “Por que fazeis o que não é permitido em dia de sábado?”\n\n3Jesus respondeu-lhes: “Acaso vós não lestes o que Davi e seus companheiros fizeram, quando estavam sentindo fome? 4Davi entrou na casa de Deus, pegou dos pães oferecidos a Deus e os comeu, e ainda por cima os deu a seus companheiros. No entanto, só os sacerdotes podem comer desses pães”. 5E Jesus acrescentou: “O Filho do Homem é senhor também do sábado”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-06",
+        "2026-09-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 16, 24",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Se alguém quer me seguir, renuncie a si mesmo, tome a sua cruz e me siga, diz o Senhor.",
+      "textoLatim": "Qui vult veníre post me, ábneget semetípsum: et tollat crucem suam, et sequátur me. (Mt. 16, 24; ℣. Ps. 33)",
+      "melodia": "https://gradualromano.com.br/a/22o-domingo-do-tempo-comum-comunhao-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-09-09"
+      ],
+      "observacao": "Gradual do domingo-base (22º Domingo do TC) no ciclo A (melodia \"comunhao-a\")."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 70, 16. 17. 18",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Cantarei vossos portentos, ó Senhor, lembrarei vossa justiça sem igual! Vós me ensinastes desde a minha juventude, e até hoje canto as vossas maravilhas. E na velhice, com os meus cabelos brancos, eu vos suplico, ó Senhor, não me deixeis!",
+      "textoLatim": "Domine, memorábor iustítiae tuae sólius: Deus, docuísti me a iuventúte mea, et usque in senéctam et sénium, Deus, ne derelínquas me. (Ps. 70, 16. 17. 18; ℣. Ps. 70, 1. 2. 3ab. 3c. 5. 6. 9. 12. 14. 23)",
+      "melodia": "https://gradualromano.com.br/a/22o-domingo-do-tempo-comum-comunhao-bc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-09-07"
+      ],
+      "observacao": "Gradual do domingo-base (22º Domingo do TC) nos ciclos B/C (melodia \"comunhao-bc\"); adicionada variante de ciclo B."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-09-06",
+      "slot": "antifona_comunhao",
+      "descricao": "Gradual da comunhão da féria = gradual do domingo-base (22º Domingo do TC) no ciclo C (\".../comunhao-bc\", Sl 70); distinto do ciclo A gravado em 2026 (\".../comunhao-a\", Mt 16, 24). Adicionada variante com ciclo \"C\"."
+    },
+    {
+      "data": "2023-09-09",
+      "slot": "antifona_comunhao",
+      "descricao": "Adicionadas as variantes explícitas de ciclo A (\"comunhao-a\", Mt 16,24) e B (\"comunhao-bc\", Sl 70) do gradual da comunhão; a variante C já existia."
+    }
+  ]
+}

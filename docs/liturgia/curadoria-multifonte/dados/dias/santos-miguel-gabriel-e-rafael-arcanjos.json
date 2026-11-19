@@ -1,0 +1,261 @@
+{
+  "slug": "santos-miguel-gabriel-e-rafael-arcanjos",
+  "nome": "Santos Miguel, Gabriel e Rafael, Arcanjos",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 102, 20",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Bendizei ao Senhor, todos os seus Anjos, poderosos executores de suas ordens, sempre prontos para ouvir a sua voz.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-29",
+        "2026-09-29"
+      ],
+      "observacao": "A fonte traz 'Cf. SI 102, 20' (grafia do PT)."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 102, 20; Cf. LH: Sl 102, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Bendizei ao Senhor, todos os seus Anjos, poderosos executores de suas ordens, sempre prontos para ouvir a sua voz. Sl. Bendize, ó minha alma, ao Senhor, e todo o meu ser, seu santo nome!",
+      "textoLatim": "Benedicite Dóminum omnes ángeli eius: poténtes virtúte, qui fácitis verbum eius, ad audiéndam vocem sermónum eius. Ps. Bénedic ánima mea Dómino: et ómnia quae intra me sunt, nómini sancto eius. (Sl. 102, 20)",
+      "melodia": "https://gradualromano.com.br/a/sao-miguel-sao-gabriel-e-sao-rafael-arcanjos-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-29",
+        "2026-09-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, que organizais de modo admirável o ministério dos anjos e dos homens, concedei-nos, benigno, que sejamos protegidos na terra por aqueles que, no céu, estão sempre junto de vós para vos servir. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-29",
+        "2026-09-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Dn 7, 9-10. 13-14",
+      "titulo": "Leitura da Profecia de Daniel",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Daniel\n\n9Eu continuava olhando até que foram colocados uns tronos, e um Ancião de muitos dias aí tomou lugar. Sua veste era branca como neve e os cabelos da cabeça, como lã pura; seu trono eram chamas de fogo, e as rodas do trono, como fogo em brasa. 10Derramava-se aí um rio de fogo que nascia diante dele; serviam-no milhares de milhares, e milhões de milhões assistiam-no ao trono; foi instalado o tribunal e os livros foram abertos. 13Continuei insistindo na visão noturna, e eis que, entre as nuvens do céu, vinha um como filho de homem, aproximando-se do Ancião de muitos dias, e foi conduzido à sua presença. 14Foram-lhe dados poder, glória e realeza, e todos os povos, nações e línguas o serviam: seu poder é um poder eterno que não lhe será tirado, e seu reino, um reino que não se dissolverá.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-29",
+        "2026-09-29"
+      ],
+      "observacao": "Opção de 1ª leitura da Festa (a outra é Ap 12).",
+      "opcao": 0
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Ap 12, 7-12a",
+      "titulo": "Leitura do Apocalipse de São João",
+      "refrao": "",
+      "texto": "Leitura do Apocalipse de São João\n\n7Houve uma batalha no céu: Miguel e seus anjos guerrearam contra o Dragão. O Dragão lutou juntamente com os seus anjos, 8mas foi derrotado, e não se encontrou mais o seu lugar no céu. 9E foi expulso o grande Dragão, a antiga Serpente, que é chamado Diabo e Satanás, o sedutor do mundo inteiro. Ele foi expulso para a terra, e os seus anjos foram expulsos com ele. 10Ouvi então uma voz forte no céu, proclamando: “Agora realizou-se a salvação, a força e a realeza do nosso Deus, e o poder do seu Cristo. Porque foi expulso o acusador dos nossos irmãos, aquele que os acusava dia e noite diante do nosso Deus. 11Eles venceram o Dragão pelo sangue do Cordeiro e pela palavra do seu próprio testemunho, pois não se apegaram à vida, mesmo diante da morte. 12aPor isso, alegra-te, ó céu, e todos os que viveis nele”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-29",
+        "2026-09-29"
+      ],
+      "observacao": "Opção de 1ª leitura da Festa (a outra é Dn 7).",
+      "opcao": 1
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 137(138), 1-2a. 2bc-3. 4-5 (R. 1c)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Perante os vossos anjos vou cantar-vos, ó Senhor!",
+      "texto": "Ó Senhor, de coração eu vos dou graças, porque ouvistes as palavras dos meus lábios! Perante os vossos anjos vou cantar-vos e ante o vosso templo vou prostrar-me.\nEu agradeço vosso amor, vossa verdade, porque fizestes muito mais que prometestes; naquele dia em que gritei, vós me escutastes e aumentastes o vigor da minha alma.\nOs reis de toda a terra hão de louvar-vos, quando ouvirem, ó Senhor, vossa promessa. Hão de cantar vossos caminhos e dirão: “como a glória do Senhor é grandiosa!”",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/nKYwiqx6e40?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-29",
+        "2026-09-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 102, 21",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Bendizei ao Senhor Deus, os seus poderes, seus ministros que fazeis sua vontade!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-29",
+        "2026-09-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 1, 47-51",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\nNaquele tempo, 47Jesus viu Natanael que vinha para ele e comentou: “Aí vem um israelita de verdade, um homem sem falsidade”. 48Natanael perguntou: “De onde me conheces?” Jesus respondeu: “Antes que Filipe te chamasse, enquanto estavas debaixo da figueira, eu te vi”. 49Natanael respondeu: “Rabi, tu és o Filho de Deus, tu és o Rei de Israel”. 50Jesus disse: “Tu crês porque te disse: “Eu te vi debaixo da figueira? Coisas maiores que esta verás!” 51E Jesus continuou: “Em verdade, em verdade, eu vos digo: Vereis o céu aberto e os anjos de Deus subindo e descendo sobre o Filho do Homem”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-29",
+        "2026-09-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Ap 8, 3. 4",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Veio outro anjo, que se colocou perto do altar, com um turíbulo de ouro. Foi-lhe dado muito incenso, e da mão do anjo subia até Deus a fumaça.",
+      "textoLatim": "Stetit ángelus iuxta aram templi, habens thuríbulum áureum in manu sua: et data sunt ei incénsa multa: et ascéndit fumus arómatum in conspéctu Dei, allelúia. (Apoc. 8, 3. 4)",
+      "melodia": "https://gradualromano.com.br/a/sao-miguel-sao-gabriel-e-sao-rafael-arcanjos-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-29",
+        "2026-09-29"
+      ],
+      "observacao": "A fonte marca 'Cf. Bíblia CNBB: Ap 8, 3. 4'."
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, nós vos apresentamos, com nossas humildes preces, estas oferendas de louvor; fazei que, levadas pelo ministério dos anjos à vossa presença, sejam recebidas com agrado e obtenham para nós a salvação. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-29",
+        "2026-09-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 137, 1",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Ó Senhor, de coração eu vos dou graças, perante os vossos Anjos vou cantar-vos, ó meu Deus!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-29",
+        "2026-09-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Dn 3, 58",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Anjos do Senhor, bendizei ao Senhor; louvai-o e exaltai-o pelos séculos sem fim!",
+      "textoLatim": "Benedícite omnes ángeli Dómini Dóminum: hymnum dícite, et superexaltáte eum in saécula. (Dan. 3, 58; ℣. Cant. Danielis 3, 57. 60a-61a. 62a-63a. 64a-65a. 83. 84a-85a. 86a-87a)",
+      "melodia": "https://gradualromano.com.br/a/sao-miguel-sao-gabriel-e-sao-rafael-arcanjos-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-29",
+        "2026-09-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Alimentados pelo pão celeste, nós vos pedimos, Senhor, que, fortificados com seu vigor, sigamos com firmeza no caminho da salvação sob a fiel custódia dos anjos. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-29",
+        "2026-09-29"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

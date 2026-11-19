@@ -6,6 +6,366 @@ ao finalizar tarefas relevantes. Para o funcionamento em si, ver `docs/frontend.
 
 ## Entregue recentemente
 
+- **Curadoria multifonte — fonte de cantos (Hinário Católico) — 2026-11-09**:
+  - Analisado o **Hinário Católico** (`indice-biblico.html`): ~1.537 itens (antífonas de entrada,
+    cantos, arranjos, salmos, ordinário, coro), com partituras PDF, estudo por naipe, celebração e
+    referências; mapeamento em `fontes/hinario-catolico.md`.
+  - Criado o módulo **`cantos/`**: modelo do canto/associação, processo de curadoria por dia,
+    mapeamento para `Canto`/`Link`/`CantoDia`, templates, fontes e prompt (`PROMPT-CANTOS.md`).
+  - A associação canto × dia é **decidida pela IA** por referência bíblica/celebração/momento, nunca
+    por script fixo. Licença pendente (#30): metadados/links por padrão; conteúdo integral só com
+    autorização.
+
+- **Curadoria multifonte — Fase 1: fontes analisadas — 2026-10-30**:
+  - Analisadas 5 fontes + GCatholic em `docs/liturgia/curadoria-multifonte/fontes/`:
+    Pocket Terço (base), CDML/Música Litúrgica (antífonas/orações/Comuns, PT+LA),
+    Gradual Romano (antífonas do Gradual/melodias), Paulus (leituras/evangelho/formulários de Natal),
+    Hoje é dia de Liturgia (texto completo/secundária) e GCatholic (calendário/precedência).
+  - **Nenhuma descartada**; papéis e matriz fonte × slot em `fontes/README.md` §2. Criada a regra
+    `regras/15-comuns-regras-missal.md` (combinação de Comuns, singular/plural, dois santos).
+  - **PT ampliado**: +50 dias (2026-09-30 → 2026-11-18), total **2.148 HTMLs**; worklist em
+    `dados/inventario/worklist-novos-pt.csv`.
+  - Criados `PROCESSO-CORRECAO.md` (auditoria item a item/movimentações) e `MAPA-IMPORTACAO.md`
+    (contrato de arquivos/chaves → banco, com colunas novas propostas).
+  - Criados o ponto de entrada `COMECE-AQUI.md`, o `PROMPT-INICIAL.md` e o comando
+    `/iniciar-importacao-liturgia`: a IA externa já pode começar; regra explícita de que **a IA
+    decide cada item** e scripts são só apoio mecânico.
+  - Pendências #19–#25 em `curadoria-multifonte/PENDENCIAS.md`; prioridade definida (PT base).
+
+- **Curadoria multifonte do conteúdo litúrgico — preparação — 2026-10-29**:
+  - Criada a staging independente [`liturgia/curadoria-multifonte/`](liturgia/curadoria-multifonte/README.md)
+    para recurar o conteúdo **por `slug`** a partir de várias fontes, antes do import.
+  - Contém: plano/fases, runbook da IA, modelo JSON v3 (proveniência/evidências/lacunas/conflitos),
+    plano de importação/colunas, controle de qualidade, templates, mapeamento do PT, cópias das
+    regras e dos relatórios do processo antigo, snapshot do canônico (498 dias + 7 Comuns),
+    dataset de referência, **HTML do PT em cópia física**, inventário de ocorrências 2018–2030 e
+    snapshot do código do sistema (`sistema/`). A pasta é autossuficiente e não usa symlinks.
+  - **Nada foi importado/alterado no sistema**; o canônico vigente continua em
+    `docs/liturgia/conteudo/`. Próximo passo: o dono indicar os sites/fontes (Fase 1).
+  - Ledger: [`liturgia/curadoria-multifonte/ESTADO.md`](liturgia/curadoria-multifonte/ESTADO.md).
+
+- **Exibição da liturgia do dia: itens ocultos e ordem corrigidos — 2026-10-15**:
+  - **Bug:** `GET /api/dia/conteudo` deduplicava por `tipo|ordem|variante`, colapsando todos os
+    itens `extra_*` em um só (ex.: Sexta-feira Santa mostrava só a Adoração da Cruz; a Oração
+    Universal sumia; na Vigília, Bênção do Fogo/Exulte/Introdução). Corrigido para dedup por
+    **`slot|variante`** (segue colapsando as variantes A/B/C do mesmo `slot`).
+  - **Ordem:** `extra` ia sempre ao fim. Agora o `rank` usa **ordem canônica por `slot`**
+    (`ORDEM_SLOT`), com os extras na posição da celebração (Sexta-feira Santa: Oração Universal
+    antes da Adoração da Cruz; Vigília: Bênção do Fogo/Exulte antes das leituras). Desempate por
+    `variante`. Rótulo de `extra` na tela = o próprio `titulo`.
+  - Arquivos: `server/api/dia/conteudo.get.ts`, `pages/dia/[data].vue`. Detalhes: `HANDOFF-GAPFILL.md` §10.1.
+
+- **Fechamento de sessão — objetivo e continuidade — 2026-10-17**:
+  - **Correção (#24)**: `quar-s6-sab` antifona_comunhao "Aleluia, aleluia, aleluia." (Sl 33) era
+    `missal` → **`gradual`** (opção 2, `opcao=1`) — é a alternativa "Ou:" do PT com link do Gradual.
+    Identificados **16 suspeitos** análogos (missal com melodia do Gradual) → `PENDENCIAS.md` #24.
+  - **Estado:** BD **5.726 itens / 505 dias**; validador **0 erros**; repositório **limpo** (v1 e
+    scripts/datasets antigos removidos; só a nota "não usar o import antigo" citada em
+    `liturgia-faltantes.ts`).
+  - **Objetivo final + como continuar** em [`liturgia/conteudo/PROCESSO-NORMALIZACAO.md`](liturgia/conteudo/PROCESSO-NORMALIZACAO.md)
+    §8; pendências #19–#24 em `conteudo/PENDENCIAS.md`. A próxima sessão começa pelo **§0** da
+    arquitetura → PROCESSO → HANDOFF → PENDENCIAS.
+
+- **Processo de normalização registrado + cross-check — 2026-10-17**:
+  - Novo [`docs/liturgia/conteudo/PROCESSO-NORMALIZACAO.md`](liturgia/conteudo/PROCESSO-NORMALIZACAO.md):
+    como o modelo, as **regras** (variante=fonte, `opcao`, `ordem`, `uso`, contexto), os **scripts**,
+    os **relatórios** e as **regras aprendidas** foram aplicados.
+  - **#19 (Vigília)**: `canto` (cânticos) agora entram no **roteiro lateral**; ordem auditada contra
+    o PT (a `coleta` é a coleta da Missa, após as leituras — correto).
+  - **Cross-check** (`scripts/cross-check-ferias.ts` → `CROSS-CHECK-FERIAS.md`): para cada
+    divergência da féria, onde mais o texto aparece (Comuns/outros dias) — **267/306** com candidato
+    (ex.: `tc-s27-ter` ad libitum → `natividade-de-sao-joao-batista`). Detecção; decisão é do dono (#22).
+
+- **Relatórios de curadoria litúrgica (pendencias #22/#23) — 2026-10-17**:
+  - **Divergências féria×domingo** (#23): [`conteudo/DIVERGENCIAS-FERIAS.md`](liturgia/conteudo/DIVERGENCIAS-FERIAS.md)
+    (`scripts/relatorio-divergencias-ferias.ts`) — **306** antífonas/orações de férias que divergem
+    do domingo, para analisar (variação legítima × item deslocado de outro dia/Comum).
+  - **Comuns/ad libitum fora do lugar** (#22): vincular Comuns/ad libitum aos dias (via `categorias`),
+    comparando textos **tolerando diferenças de tradução**; e **remover de férias/domingos** o que for
+    de Comum. Ex.: `tc-s27-ter` tem `antifona_entrada` ad libitum de São João Batista (Is 49) — que
+    em **2026-10-06** convive com São Bruno e Santa Faustina.
+  - Ambos **pendentes** (decisão do dono). Ver `PENDENCIAS.md` #22/#23.
+
+- **Herança féria→domingo efetivada (dedup das férias) — 2026-10-17**:
+  - `scripts/remover-duplicados-ferias.ts`: **1.500 itens** de antífonas/orações das férias do TC
+    (iguais ao Domingo) **removidos** (189 arquivos); passam a ser **herdados em runtime**.
+  - **Regra I agora é por `slot|variante`** (permite o **gradual próprio** da féria + o **missal
+    herdado** do domingo). Verificado em `2026-10-08`: missal/coleta/ofertório/após-comunhão
+    `origem=domingo`; gradual da comunhão `origem=proprio`; leituras ferais intactas.
+  - **8 casos mistos** (féria com 2 antífonas do missal, uma = domingo e outra não) ficaram
+    **anotados** em `docs/liturgia/conteudo/DUPLICADOS-FERIAS.md` — decisão do dono (PENDENCIAS #20).
+  - Reimportado: **5.726 itens / 505 dias**. Backup `*.bak-pre-dedup2-*`.
+
+- **Finalização da sessão + limpeza — 2026-10-17**:
+  - **Swap concluído:** o staging `dias-v2` (validado) virou o canônico
+    `docs/liturgia/conteudo/dias/`; o **v1 foi removido** (backup em `/tmp/opencode/dias-v1-backup-*`).
+    Os scripts já usam o default `LITURGIA_CANON_DIR=docs/liturgia/conteudo/dias`.
+  - **Removidos (obsoletos):** scripts `coletar-liturgia-api`, `normalizar-conteudo`,
+    `extrair-pocketterco`, `normalizar-pocketterco`, `sync-dia-conteudo`; datasets
+    `docs/liturgia/dias-conteudo.csv`, `dias-conteudo-textos.json`, `mapeamento-conteudo.json`,
+    `conteudo-faltantes.csv`. `package.json` limpo (novos: `liturgia:validar`,
+    `db:normalizar-variantes`). Mantido `coletar-pocketterco.ts` (coleta de dias novos).
+  - **Pendências abertas para a próxima sessão:** #19 (ordem/exibição da **Vigília Pascal** —
+    revalidar contra o PT; `canto` fora do roteiro lateral), 2ª fonte dos 23 `nao-ocorre-no-ciclo`
+    + 6 formulários, 13 contextuais/25 `longa`-`breve`, Fase 4 (biblioteca) e Fase 5 (Graduale Simplex).
+  - **Retomada:** ver `docs/liturgia/conteudo/HANDOFF-GAPFILL.md` e o §0 de
+    `docs/liturgia/arquitetura-conteudo-liturgico.md`.
+
+- **Normalização do `variante` + barra lateral + Salmo da Vigília — 2026-10-17**:
+  - **`variante` normalizado (campo `opcao` novo):** `scripts/normalizar-variantes.ts` converteu
+    **406** itens `"opção N"` em **fonte** (`missal`/`gradual`/``) + **`opcao`** (índice da opção;
+    `ordem` preservada como ordinal litúrgico) — sem mais `opção N`. Migration
+    `20261017120000_add_opcao_dia_conteudo` (chave passa a `(diaSlug,ciclo,ferial,slot,variante,ordem,opcao)`).
+    Restam 13 contextuais (`(Tempo Pascal)`/`(Comum)`) e 25 `longa`/`breve` (forma) — curadoria.
+    Reimportado. **Corrige a ordem da Vigília** (orações/salmos entre leituras) e a **coleta** da
+    Vigília (agora após as leituras).
+  - **Barra lateral "Liturgia do dia"** = roteiro: texto **completo só** em antífonas/aclamação;
+    leituras/evangelho só referência; salmo referência + refrão; extras/sequência só **título**;
+    orações fora (como antes). `rotuloConteudo` deriva o nº da leitura do **`slot`**.
+  - **Sábado Santo:** o antigo item `aclamacao` (que era, na verdade, o **Salmo Responsorial**
+    Sl 117 com Aleluia, após a Epístola) virou **`salmo_8`** (tipo `salmo`). A Vigília não tem
+    aclamação própria. Ver `conteudo/PENDENCIAS.md` #17.
+
+- **Cobertura por ciclo A/B/C (gap-fill) — 2026-10-17**:
+  - Descoberta: a API filtra por ciclo; dias **sem o ciclo do ano** tinham itens **descartados** (ex.:
+    `quar-s6-sab` evangelho só A/C → sumia em ano B; `pentecostes`, `cristo-rei`, `sagrada-familia`
+    etc.). O worklist só checava domingos estruturais e férias do TC.
+  - Worklist (`liturgia-faltantes.ts`) estendido p/ checar ciclos de **todos** os dias → **42
+    gap-real** preenchidos via subagentes (aditivo): **8 com leituras/evangelho** + 34 antífonas.
+  - Reimportado ao BD: **7.226 itens / 505 dias**. Backup `*.bak-pre-ciclos-*`. Validador 0 erros.
+  - Restam **23 `nao-ocorre-no-ciclo`** (sem data-título no PT 2021–2026 → 2ª fonte). Ver
+    `conteudo/PENDENCIAS.md` #18.
+
+- **Módulo de Liturgia — Fase 3 (UI) executada — 2026-10-17**:
+  - `GET /api/dia/conteudo` aceita **`?dia=<slug>`** (liturgia de um dia específico, com
+    heranças) e `?usarComum=<slug>`.
+  - `/dia/[data]` (aba Liturgia): **seletor de celebração** (dias da data), **seletor de Comum**
+    (quando há `categorias`), **filtro de fonte** (Missal/Gradual/Simples), **badge de
+    proveniência** por item (Comum / Do Domingo / Ad libitum) e seção **“Opções alternativas”**.
+  - Validado em SSR. Detalhes: `arquitetura-conteudo-liturgico.md` §10.
+
+- **Módulo de Liturgia — Fase 2 (motor) executada — 2026-10-17**:
+  - Novo `server/utils/liturgia-motor.ts` (puro): `comumPadrao` (hierarquia), `SLOTS_FALLBACK`,
+    `slotKey`, `rank`/`comparar`, `nomeCurto`/`substituirNome`, `parseArr`.
+  - `GET /api/dia/conteudo` refeito: **Regra I** (féria do TC herda antífonas/orações do Domingo da
+    semana — `origem:"domingo"`), **Regra II** (santo usa o Comum padrão via `categorias` +
+    hierarquia — `origem:"comum"`), **Regra III** (leituras permanecem ferais), `(Nome)`→nome curto,
+    `usarComum=<slug>` (query) e `alternativas` (ad libitum + outros Comuns). Itens do `mesclado`
+    ganharam `origem`/`fonte_reaproveitada_slug`. Validado (herança, Comum e `usarComum`).
+  - **Deferido:** **Regra V** (santos coincidentes/plural — precisa de variantes de plural nos
+    Comuns) e eventual campo de “nome litúrgico curto”. Detalhes: `arquitetura-...md` §10.
+
+- **Módulo de Liturgia — Fase 1 (modelo/Comuns) executada — 2026-10-16**:
+  - **Migration** `20261016120000_add_uso_categorias_unique_ordem`: `DiaConteudo.uso`;
+    `DiasLiturgicos.categorias`; chave única → `(diaSlug, ciclo, ferial, slot, variante, ordem)`.
+  - **7 Comuns** como arquivos canônicos em `docs/liturgia/conteudo/comuns/<slug>.json`
+    (43 itens), extraídos do doc-fonte; `comum-geral-tempo-comum` marca `uso: "ad_libitum"`.
+  - **Dias sintéticos** (`DiasLiturgicos.tipo='comum'`, fora do `Calendario`). **Import** lê
+    `dias-v2` + `comuns/` → BD: **7.113 itens / 505 dias**. `categorias` populado em **14
+    santos-exemplo**. Ajustes no admin, na API (`dedup slot|variante|ordem`, `uso`) e no validador.
+  - **Fases 2+** (motor/UI/lib) e pendências (normalizar `"opção N"`; `categorias` de todos os
+    santos; dedup por herança) — ver `docs/liturgia/arquitetura-conteudo-liturgico.md` §10.
+
+- **Arquitetura do Módulo de Liturgia (especificação consolidada) — 2026-10-16**:
+  - Criado [`docs/liturgia/arquitetura-conteudo-liturgico.md`](liturgia/arquitetura-conteudo-liturgico.md):
+    **fonte de verdade** da modelagem do conteúdo (dias + Missal/Gradual/Leccionário + **Comuns**) e
+    do motor. Consolida os rascunhos `conteudo/motor de conteudo e arquitetura.md`,
+    `conteudo/infos atifonas comum e ad libitum.md`, `conteudo/hierarquia comuns.md` e
+    `conteudo/mais de um comum em dias juntos.md`.
+  - **Decisões travadas:** `variante` = **fonte** (`missal|gradual|gradual_simplex|''`, sem
+    `ad_libitum`); `ad_libitum` vira marcação **`uso`**; `tipo` continua **classe** (`coleta`/
+    `sobre_oferendas`/`apos_comunhao`); chave única passa a incluir **`ordem`**
+    (`diaSlug,ciclo,ferial,slot,variante,ordem`); **Comuns = dias sintéticos**
+    (`DiasLiturgicos.tipo='comum'`) na mesma tabela; **`categorias`** (array) na raiz do dia +
+    **hierarquia** (N. Sra > Mártires > Pastores > Doutores > Virgens > Santos/Santas), padrão
+    calculado em runtime; herança **próprio > comum > féria/domingo**; **Regras I–V** (V = santos
+    coincidentes/plural, no **montador de saída**); Missal **não** tem ofertório (→
+    `gradual`/`gradual_simplex`); **cantos desacoplados** com badge de proveniência; **biblioteca
+    headless** com adapters (arquivo/BD).
+  - **Formato de saída** (`opcoes_alternativas`) é responsabilidade do **montador de saída**
+    (estrutura inicial provisória). Ver §0 do doc para retomada e nuances (custo de IA etc.).
+  - **Próximo:** Fase 1 (chave com `ordem`, `uso`, `categorias`, dias sintéticos dos Comuns +
+    popular Módulos 1–7). Os rascunhos de origem podem ser arquivados **só depois** de migrar os
+    textos dos Comuns.
+
+- **Import do canônico → `DiaConteudo` (BD) — 2026-10-15**:
+  - Substituído o conteúdo antigo (import por script) pelo **canônico por `slug`** (staging
+    `dias-v2`). Novo `scripts/importar-dia-conteudo.ts` (`npm run db:import-conteudo`, `--dry`/
+    `--commit`); backup antes: `data/liturgy.db.bak-pre-import-diac-conteudo-*`.
+  - **Migration** `20261015210000_dia_conteudo_unique_slot`: chave única passou de
+    `(diaSlug,ciclo,ferial,tipo,ordem,variante)` para **`(diaSlug,ciclo,ferial,slot,variante)`**
+    (a antiga não distinguia múltiplos `extra` da Vigília) e **esvazia** o `DiaConteudo`.
+  - Resultado: **7.070 linhas / 498 dias** (antes 6.837/494). `video`/`melodia` (sem coluna) vão
+    para `observacao` (`video=…`/`melodia=…`). Verificado na API `GET /api/dia/conteudo`
+    (necessário `prisma generate` + restart do dev — client antigo omitia `slot`).
+  - `sync-dia-conteudo.ts` (lê o CSV antigo) **obsoleto**. Detalhes: `HANDOFF-GAPFILL.md` §10.
+
+- **Handoff do gap-fill + decisão sobre `variante` — 2026-10-15**:
+  - Registro completo da sessão em
+    [`docs/liturgia/conteudo/HANDOFF-GAPFILL.md`](liturgia/conteudo/HANDOFF-GAPFILL.md): estratégia
+    (3 camadas), staging `dias-v2`, artefatos, números, pendências e próximos passos.
+  - **Custo:** carregar o canônico inteiro na IA **não é viável** (7.070 itens, 6,66 MB ≈
+    1,7–2,2M tokens ≈ 10× a janela). Caminho: **inventário determinístico + IA só no recorte
+    ambíguo**.
+  - **Decisão do dono sobre `variante`:** **não** usar `opção 1|2|3` — se houver **duas** entradas
+    `missal` (ou `gradual`), elas **são** as opções. O campo hoje sobrecarrega fonte + opção +
+    contexto (380 `opção 2` ambíguos); normalização pendente (PENDENCIAS #17) — cuidado com a
+    **chave única** (`slot|ciclo|ferial|variante`), que exigirá eixo de ordem (ex.: `fonte`+`indice`).
+
+- **Correção do worklist + 35 canônicos ausentes criados (staging `dias-v2`) — 2026-10-15**:
+  - **Bug achado:** o `liturgia-faltantes.ts` só calculava datas candidatas para dias que **já
+    tinham** canônico. Dias **sem arquivo** que *são* dia-título com HTML (mas ficaram mascarados)
+    apareciam como "sem data candidata". Corrigido: para dias sem canônico, `faltando = "canônico
+    ausente"` e candidatas = ocorrências em que o dia é **título + HTML**.
+  - **Resultado:** havia **35 dias litúrgicos sem canônico** (26 estruturais + 9 fixos — exatamente
+    os que o plano original já listava). Todos criados do zero em `dias-v2` por subagentes:
+    - **Domingos (6):** `tc-s9-dom`, `tc-s13-dom`, `tc-s20-dom`, `tc-s28-dom`, `tc-s31-dom`,
+      `tc-s32-dom`.
+    - **Férias do TC (11):** `tc-s6-sab`, `tc-s9-qui`, `tc-s16-sab`, `tc-s20-sab`, `tc-s24-seg`,
+      `tc-s26-qui`, `tc-s27-ter`, `tc-s28-sab`, `tc-s30-ter`, `tc-s30-sab`, `tc-s33-sex`.
+    - **Advento/Natal (9):** `adv-s2-seg`, `adv-s2-sex`, `adv-s3-qua`, `adv-s3-qui`, `adv-s3-sex`,
+      `adv-d21`, `nat-antes-epif-ter/qua/qui`.
+    - **Fixos (9):** `conversao-de-sao-paulo-apostolo`, `santo-andre-apostolo`,
+      `santo-ambrosio-...`, `sao-joao-da-cruz-...`, `santos-inocentes-martires`,
+      `sao-policarpo-...`, `santo-ireneu-...`, `santo-estanislau-...`,
+      `sao-joao-batista-de-la-salle-presbitero`.
+  - **Exemplo do `tc-s26-qui`:** ocorre nos 6 anos, mas só em **2023-10-05** é dia-título (nos
+    outros é suprimido por memória/festa de maior prioridade) → extraído dessa data (ferial I).
+  - **Staging agora:** 498 canônicos, **0 gap-real**, validador **0 erros**. Pendências novas
+    registradas em `conteudo/PENDENCIAS.md` (#12–#16): prioridade de memória na Quaresma,
+    antífonas do Advento 17–24/12 por dia da semana, férias "antes da Epifania" por data,
+    roteamento de leituras ferais de memórias e variante de ciclo do `tc-s13-dom`.
+
+- **Fases 1–2 do gap-fill em STAGING (`dias-v2`) — 2026-10-15**:
+  - **Safeguard:** o canônico original `docs/liturgia/conteudo/dias/` **não foi tocado** (última
+    alteração 2026-10-10). O trabalho foi feito no **clone** `docs/liturgia/conteudo/dias-v2/`,
+    com markers em `_progresso-slugs/`. Scripts `liturgia-info`/`liturgia-faltantes` passaram a
+    respeitar `LITURGIA_CANON_DIR`; `liturgia-assemble-feria.mjs` idem.
+  - **Fase 1 (Modo A, 14 lotes de ~10 slugs):** preenchidos os **131 gaps** de dimensão (ciclo
+    A/B/C em domingos estruturais; ferial I/II em férias do TC), de forma **aditiva**. Verificação
+    estrita: **+413 itens, 0 itens removidos, 0 campos de conteúdo alterados** de itens
+    pré-existentes (só 20 `observacao` tiveram o marcador obsoleto "Variante II pendente"
+    removido). Em 3 casos a dimensão não ocorre no PT 2021–2026 (suprimida por solenidade):
+    `tc-s7-dom` ciclo B, `tc-s10-dom` ciclo C, `tc-s11-dom` ciclo C → `nao-ocorre-no-ciclo`.
+  - **Fase 2 (validador):** `scripts/liturgia-validar-conteudo.ts` (checa chaves, `null`,
+    `evidencias`, `slot|ciclo|ferial|variante` única, **Creio fora do evangelho**, aclamação com
+    refrão/versículo, referência com cara de livro, resíduo de UI). Resultado em `dias-v2`:
+    **0 erros**, 43 avisos (41 ref. de aclamação ausente — a fonte omite — e 2 variante vazia,
+    ambos pré-existentes). Bug de falso positivo calibrado (`Rt`/`credor`).
+  - **Worklist residual:** `FALTANTES-dias-v2.md` → **0 gap-real** (era 131). Restam só
+    `formulario-ausente` (6, dependem de 2ª fonte), `nao-ocorre-no-ciclo` (47) e
+    `sem-conteudo-proprio` (142).
+  - **Pendente (com o dono):** (a) decidir o **swap** `dias-v2` → `dias` (só após revisão);
+    (b) 2ª fonte para os 6 formulários; (c) variantes de ciclo dos graduais (PENDENCIAS #10/#11);
+    (d) import ao BD (`DiaConteudo`) por `slug`. Nada importado ao BD ainda.
+
+- **Fase 0 do gap-fill (worklist determinística) — 2026-10-15**:
+  - Novo `scripts/liturgia-faltantes.ts` (`npm run liturgia:faltantes`; roda no container por usar
+    Prisma): compara os canônicos `dias/<slug>.json` com a cobertura esperada — **ciclo A/B/C** nos
+    **domingos estruturais** (`*-dom`) e **ferial I/II** nas **férias do Tempo Comum** (2ª–sáb) — e
+    aponta **datas candidatas** (ano com a dimensão correta, `html=sim` **e o slug sendo dia-título**
+    = maior `ordemDestaque`). Fontes: canônicos + calendário (DB) + HTML; **não** lê `DiaConteudo`.
+  - Gera `docs/liturgia/conteudo/FALTANTES.md` + `FALTANTES.csv` (**não editar à mão**). Diagnóstico
+    medido: 646 dias no DB, 463 canônicos → **131 gap-real** (acionável), 6 formulário-ausente, 44
+    nao-ocorre-no-ciclo, 142 sem-conteudo-proprio, 323 completo.
+  - **Limitação anotada:** dias `movel` (ex.: `pascoa`, `pentecostes`, `domingo-de-ramos`) e `fixo`
+    não entram na exigência de dimensão (evita falso positivo) — checagem fina fica para o validador
+    (Fase 2). Candidato é **pista**; a Fase 1 confirma o `<h1>` antes de gravar.
+  - Próximo: revisar a worklist → Fase 1 (Modo A) → Fase 2 (validador + reconciliação).
+
+- **Extração da liturgia: modo por FALTANTES (gap-fill por dia litúrgico) — 2026-10-10**:
+  - **Decisão:** o **sweep cronológico dia-a-dia fica PAUSADO** (reservado para **QA**). O modo
+    primário passa a ser **preencher só o que falta**: detectar canônico/ciclo A-B-C/ferial I-II
+    ausentes e buscar **apenas isso** na fonte, nas datas daquele dia em outros anos, conferindo
+    o **dia-título**. Plano: **[`docs/plans/conteudo-liturgico-faltantes.md`](plans/conteudo-liturgico-faltantes.md)**;
+    operacional: **[`INSTRUCOES.md` §16](liturgia/conteudo/INSTRUCOES.md)**.
+  - **Reorganização:** os JSONs de dia foram para **`docs/liturgia/conteudo/dias/<slug>.json`**;
+    no topo de `docs/liturgia/conteudo/` ficam só os arquivos de organização
+    (`INSTRUCOES.md`, `PROGRESSO.md`, `PENDENCIAS.md`, `CHAVES.md`, `RUNBOOK-*.md`,
+    `_TEMPLATE.json`, `_progresso/`). Scripts `liturgia-info.ts` e `liturgia-assemble-feria.mjs`
+    ajustados.
+  - **Fontes (não confundir):** cobertura/faltantes medem-se pelos **arquivos** `dias/*.json`;
+    o DB (`DiasLiturgicos`+`Calendario`) serve só de **calendário**; o texto vem do HTML do PT;
+    **nunca** usar `DiaConteudo`/`dias-conteudo.csv` (import antigo por script) como fonte.
+  - **Retomada:** comando **`/faltantes`** (novo). A skill `extrair-liturgia-pt` e os comandos
+    `/continuar-liturgia`/`/liturgia` ficam como **legado (sweep/QA)**.
+  - **Diagnóstico medido:** 646 dias no DB, 463 canônicos; ~176 gaps acionáveis (26 estrut., 9
+    fixos, 34 domingos sem A/B/C, 107 férias sem I/II); 123 memórias facultativas e 19 artefatos
+    = "sem conteúdo próprio"; 6 formulários ausentes no PT (pendência). Sweep restante ~1.486
+    datas ⇒ gap-fill ~10–20× mais barato.
+  - **A executar:** Fase 0 (`scripts/liturgia-faltantes.ts` + `FALTANTES.md`) → Fase 1 (Modo A)
+    → Fase 2 (validador + reconciliação) → Fase 3 (ledger/docs).
+
+- **Nova abordagem de extração da liturgia do Pocket Terço (100% IA, por dia)**:
+  - Motivo: a extração por script tinha erros (Evangelho do **`tc-s27-dom` ano A** com o
+    **Creio colado**; 2ª leitura com a **aclamação colada**; **referência final da antífona
+    gradual** perdida; **Vigília Pascal** com só **3 de 7 leituras** e 1 de 7 salmos).
+  - Processo novo, **autossuficiente para retomar em outra sessão**, em
+    **[`docs/liturgia/conteudo/INSTRUCOES.md`](liturgia/conteudo/INSTRUCOES.md)**: extração
+    direta do HTML, **um JSON canônico por dia litúrgico**
+    (`docs/liturgia/conteudo/dias/<slug>.json`), direção **2026-09-29 → 2021-01-01**, **10 dias por
+    etapa**, com **[ledger](liturgia/conteudo/PROGRESSO.md)** (`proxima_data`) e template.
+  - **Schema:** `DiaConteudo` ganhou **`slot`** (identificador semântico: `primeira_leitura`,
+    `segunda_leitura`, `salmo_1`, `oracao_1`, `epistola`…) e os tipos **`canto`** e **`oracao`**
+    (cânticos Ex 15/Is 12/Dn 3 e orações pós-leitura da Vigília). Migration
+    `20261009120000_add_slot_dia_conteudo` (aditiva). A mesclagem de `GET /api/dia/conteudo`
+    passou a casar por **`slot`** (fallback `tipo|ordem`) e a ordenação inclui `canto`/`oracao`.
+  - **Helper:** `npx tsx scripts/liturgia-info.ts --data AAAA-MM-DD --texto` (ou npm
+    `liturgia:info`) lista os dias candidatos da data, as dimensões (ciclo/ferial) e o estado
+    dos arquivos — para a IA associar sem SQL.
+  - **Vigília Pascal:** mantida no `slug` `quar-s6-sab` (a única missa do Sábado Santo no
+    motor); os **slots especiais** dão o identificador das 7 leituras/salmos/cânticos/orações.
+    A decisão de não criar `vigilia-pascal` evita mexer no cálculo do calendário.
+  - Scripts antigos (`liturgia:coletar/normalizar`, `extrair/normalizar-pocketterco`,
+    `db:sync-conteudo`) ficam como **histórico**.
+  - **Pendente:** iniciar a extração (ledger em `proxima_data: 2026-09-29`) e depois implementar
+    validador + import (`slot`) e a comparação com a 2ª API.
+
+- **Evangelho com duas opções (ex.: Santos Marta, Maria e Lázaro) + mesclagem por `tipo|ordem`**:
+  - O extrator (`scripts/extrair-pocketterco.ts`) passou a capturar **mais de uma seção de
+    Evangelho** quando a fonte oferece opções (separadas por "Ou:" / "Ou (escolhe-se…)").
+    Descarta Evangelho de **outra celebração** (Vigília/Noite/Missa/Aurora/Manhã/Procissão) e
+    falsos positivos de reflexão; não cria opção indevida em dias de **forma breve/longa**.
+    O marcador "Ou:" é removido do texto (corrige o texto terminando em "Ou").
+  - O normalizador só mantém múltiplas opções quando o dia tem **`>=2` opções em todos os anos**
+    (evita confundir ciclo/outra celebração). Resultado: **3 celebrações** — Santos Marta, Maria
+    e Lázaro (29/07), Nossa Senhora das Dores (15/09) e São José (19/03) — com `opção 1`/`opção 2`
+    (BD: 6 inseridos, 6831 atualizados, 3 removidos).
+  - `GET /api/dia/conteudo`: a mesclagem por prioridade agora é por **`tipo|ordem`** (vence o dia de
+    maior `ordemDestaque` e traz **todas as variantes** dele), então o Evangelho do santo (opções)
+    não é misturado com o Evangelho da féria.
+  - Backup do banco: `data/liturgy.db.bak-pre-opcoes-evangelho-*`.
+
+- **Correção da dimensão férial (`ferial` I/II × `ciclo` A/B/C) no conteúdo litúrgico**:
+  - Bug: férias do **Tempo Comum** tinham leituras/salmo/antífonas gravados com **`ciclo` A/B/C**
+    (dimensão errada) em vez de **`ferial` I/II**; a API filtrava pelo ciclo dominical e exibia a
+    leitura errada (ex.: **2023‑07‑31** mostrava Jr 13/Dt 32 no lugar de **Ex 32/Sl 105**).
+  - `scripts/normalizar-pocketterco.ts`: em `consolidar()`, férias estruturais de 2ª–sáb do
+    **Tempo Comum** agora usam **sempre `ferial`** (nunca `ciclo`). Fora do TC (Natal varia por
+    data, não por féria) mantém-se a heurística.
+  - Canônico regenerado (2098 dias) e BD re-sincronizado (`db:sync-conteudo --prune`):
+    **211 inseridos, 6623 atualizados, 303 removidos**, afetando **58 dias** de férias do TC
+    (nenhum fora do TC). `tc-s17-seg` agora: `ferial I` = Ex 32/Sl 105 · `ferial II` = Jr 13/Dt 32.
+  - Backup do banco antes: `data/liturgy.db.bak-pre-ferial-dim-*`.
+  - **Pendência (fase de validação/cruzamento)**: a dimensão está certa, mas a **associação
+    feria×próprio** ainda falha em alguns dias em que a féria é substituída por memória/festa
+    (ex.: `tc-s18-qui` só tem a leitura do ano I — falta a do ano II). Ver
+    `docs/plans/conteudo-liturgico-handoff.md` §7 (prova cruzada).
+
+- **Tela do dia — liturgia mesclada por prioridade + abas Cantos/Liturgia**:
+  - `GET /api/dia/conteudo` passou a devolver **`mesclado`**: para cada *slot*
+    (`tipo|ordem|variante`) vence o **dia de maior `ordemDestaque` que tiver o item**; assim as
+    antífonas/orações vêm do dia-título e **leituras/salmo/aclamação caem para a féria** (ou
+    outro dia) quando o título não tem conteúdo (ex.: `2023-07-31` — Santo Inácio de Loyola ×
+    Segunda-feira da 17ª Semana do TC). Cada item leva `diaId`/`diaNome`/`diaOrdemDestaque`.
+    `dias` agora traz só metadados (sem `conteudos`).
+  - `/dia/[data]`: bloco lateral **"Liturgia do dia" mesclado** — antífonas com texto, salmo
+    (referência + refrão), aclamação com texto expandido, leituras/evangelho **só com a
+    referência**; **orações não aparecem** nesse bloco. Removido o seletor de celebração.
+  - Conteúdo principal em **abas "Cantos" | "Liturgia"** (a aba Liturgia só aparece se houver
+    conteúdo; sem cantos, abre direto nela) — a aba Liturgia mostra o conteúdo **completo, sem
+    expansores**. Plano-mestre `docs/plans/conteudo-liturgico-por-dia.md` (§9.1).
+
 - **Calendário: visual por cor do tempo/prioridade + lista lateral + form de dias completo**:
   - `GET /api/calendario/mes` devolve **a lista de dias** de cada data
     (`dias: [{ nome, cor, grau, ordemDestaque }]`, ordenada por prioridade) + `tempo`/
@@ -179,12 +539,51 @@ ao finalizar tarefas relevantes. Para o funcionamento em si, ver `docs/frontend.
 
 Ver `docs/plans/roadmap.md` e os planos ativos em `docs/plans/`. Destaques:
 
+- **Limpeza pós-extração do conteúdo litúrgico** (⬜ **bloqueado**): só após a extração por IA
+  terminar + validar + importar, **e com confirmação do dono**. Remover scripts/JSONs/datasets
+  intermediários, deixar só o canônico final e migrar as regras/armadilhas para os docs
+  permanentes. Plano: `docs/plans/limpeza-conteudo-liturgico.md`.
 - Conteúdo litúrgico por dia (leituras **A/B/C** e ferial **par/ímpar**, salmos,
-  antífonas, orações) — tabela aditiva `DiaConteudo`. Inclui **Comum dos santos**
-  (Mártires/Pastores/Virgens — `Comum`/`DiaComum`), **vínculo do canto ao Comum**
-  (`CantoComum`), **vínculo por ano par/ímpar** (`CantoDia.paridade`) e novo momento
-  **`Preces`/`Resposta das preces`**. **Próxima etapa**: ver
-  `docs/plans/conteudo-liturgico-por-dia.md` (design na §15 do plano de normalização).
+  antífonas, aclamação, orações) — plano **consolidado** em
+  `docs/plans/conteudo-liturgico-por-dia.md` (decisões travadas + fonte pesquisada em
+  29/09/2026). Design: tabela aditiva **`DiaConteudo`** com **`diaId` (leitura/GET) +
+  `diaSlug` (sync/paridade)**; chave única por sentinelas `'*'`/`''` (SQLite). **Fonte
+  primária: API `liturgia-diaria` v3** (JSON; cobre 2024–2026 = ciclos A/B/C completos) +
+  **Pocket Terço** para aclamação e antífona do ofertório. **Textos © CNBB ficam no volume
+  `data/` (fora do git)**; o `.db` é o artefato. Ferial I/II confirmado = paridade do ano
+  civil. Inclui (fase 2) **Comum dos santos** (`Comum`/`DiaComum`/`CantoComum`), **vínculo
+  por par/ímpar** (`CantoDia.paridade`) e novo momento **`Preces`**.
+  - **Iniciado (29/09):** migration `20260929223204_add_dia_conteudo`; script
+    `npm run liturgia:coletar` (API v3); `scripts/normalizar-conteudo.ts` que gera
+    `docs/liturgia/dias-conteudo.csv` (estrutura, sem texto) + `data/liturgia/conteudo/textos.json`
+    + `relatorio.md`. Regra-chave: em dia de semana, **leituras ferais** vão para a féria
+    estrutural e **próprias** ficam na celebração (decidido por variação entre anos).
+  - **Visual + sync (29/09):** `npm run db:sync-conteudo` grava `DiaConteudo` a partir do CSV
+    + `textos.json` (upsert por chave; `--prune` opcional). **API pública
+    `GET /api/dia/conteudo`** (filtra ciclo A/B/C e ferial I/II, ordena e devolve os dias com
+    conteúdo) e **`GET/PUT /api/admin/dia-conteudo`** (bulk por dia). **UI:** `/dia/[data]`
+    mostra a "Liturgia do dia" com **seletor de celebração** (alterna entre os dias da data,
+    em ordem de prioridade) e seções colapsáveis; `/admin/dias` ganhou a seção **"Conteúdo
+    litúrgico"** no modal, com **abas Único/A·B·C/I·II**. Amostra out–dez 2024–2026
+    importada (1.350 linhas).
+  - **Coleta completa (29/09):** API v3 2024–2026 normalizada e sincronizada (**5.248 itens**
+    de conteúdo; 607 dias). **Pocket Terço**: novo coletor `scripts/coletar-pocketterco.ts`
+    salva **só o `<main>`** de **2021→hoje** (2.095 dias, ~104 MB) em
+    `data/liturgia/conteudo/pocketterco-html/` para a **análise assistida dia a dia** (o PT é
+    fonte primária e mais completa: antífonas **Missal + Gradual**, latim, vídeo do salmo,
+    regra da extensão). **Decisão (29/09):** comitar o conteúdo (inclusive textos) para
+    popular PROD.     **Pocket Terço é a fonte do canônico (29/09):** `scripts/extrair-pocketterco.ts` gera
+    JSON rico dos **2.098 dias** (antífonas **Missal + Gradual** com latim, leituras,
+    salmo+refrão+estrofes+vídeo, aclamação), e `scripts/normalizar-pocketterco.ts` consolida
+    em **`docs/liturgia/dias-conteudo.csv` + `dias-conteudo-textos.json` (versionados)**,
+    associando ao dia-título e derivando A/B/C e I/II. **`db:sync-conteudo`** importou
+    (**6.945 linhas**). **`docs/liturgia/conteudo-faltantes.csv`** lista **151 dias** sem
+    liturgia (vigílias/formulários, férias estruturais duplicadas, memórias facultativas) —
+    decidir fonte depois.     Fila de revisão: 110 conflitos de leitura + 40 mismatches
+    (`data/liturgia/conteudo/pt/relatorio.md`). **Anotado** o futuro cadastro de cantos de
+    **Salmo** e **Aclamação** vinculados ao dia.
+    → **Handoff detalhado** (como a extração foi pensada, armadilhas já corrigidas, prova
+    cruzada por ciclo e o que falta): `docs/plans/conteudo-liturgico-handoff.md`.
 - **Antífonas (entrada/comunhão) — regras de variação** em
   `docs/calendario-liturgico-brasil.md` §8 (A/B/C só em domingos/solenidades; férias
   estáticas; Advento em duas partes). Implementados os **dias fixos do Advento

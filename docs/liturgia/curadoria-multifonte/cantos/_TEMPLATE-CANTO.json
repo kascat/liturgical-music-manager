@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "curadoria-cantos-1",
+  "id": "__FONTE__:__FONTE_ID__",
+  "nome": "__PREENCHER__",
+  "tipo": "canto",
+  "artistas": [],
+  "compositores": [],
+  "letristas": [],
+  "arranjadores": [],
+  "fonte": "__FONTE__",
+  "fonteId": "__FONTE_ID__",
+  "url": "",
+  "urlFonte": "",
+  "momento": "",
+  "tempos": [],
+  "celebracaoSugerida": "",
+  "referenciasBiblicas": [],
+  "tune": "",
+  "ritmo": "",
+  "refrao": "",
+  "letra": "",
+  "cifra": "",
+  "links": [],
+  "fontesConsultadas": [
+    {
+      "id": "__FONTE__",
+      "url": "",
+      "data": "AAAA-MM-DD",
+      "resultado": "principal",
+      "confianca": "alta"
+    }
+  ],
+  "status": "revisar",
+  "observacao": ""
+}

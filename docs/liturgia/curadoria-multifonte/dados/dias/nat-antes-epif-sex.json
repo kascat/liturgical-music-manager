@@ -1,0 +1,87 @@
+{
+  "slug": "nat-antes-epif-sex",
+  "nome": "Sexta-feira do Tempo do Natal antes da Epifania",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "1Jo 2, 22-28",
+      "titulo": "Leitura da Primeira Carta de São João",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São João\n\nCaríssimos, 22quem é mentiroso, senão aquele que nega que Jesus é o Cristo? O Anticristo é aquele que nega o Pai e o Filho. 23Todo aquele que nega o Filho, também não possui o Pai. Quem confessa o Filho, possui também o Pai. 24Permaneça dentro de vós aquilo que ouvistes desde o princípio. Se o que ouvistes desde o princípio permanecer em vós, permanecereis com o Filho e com o Pai. 25E esta é a promessa que ele nos fez: a vida eterna. 26Escrevo isto a respeito dos que procuram desencaminhar-vos. 27Quanto a vós mesmos, a unção que recebestes da parte de Jesus permanece convosco, e não tendes necessidade de que alguém vos ensine. A sua unção vos ensina tudo, e ela é verdadeira e não mentirosa. Por isso, conforme a unção de Jesus vos ensinou, permanecei nele.\n\n28Então, agora, filhinhos, permanecei nele. Assim poderemos ter plena confiança, quando ele se manifestar, e não seremos vergonhosamente afastados dele, quando da sua vinda.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-02"
+      ],
+      "observacao": "Leitura ferial/própria da DATA (2 de janeiro). O PT, neste dia, apresenta este dia sob a memória dos Santos Basílio e Gregório; as leituras são as da data, não variando por féria."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 97(98), 1. 2-3ab. 3cd-4 (R. 3a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Os confins do universo contemplaram a salvação do nosso Deus.",
+      "texto": "Cantai ao Senhor Deus um canto novo, porque ele fez prodígios! Sua mão e o seu braço forte e santo alcançaram-lhe a vitória.\nO Senhor fez conhecer a salvação, e às nações, sua justiça; recordou o seu amor sempre fiel pela casa de Israel.\nOs confins do universo contemplaram a salvação do nosso Deus. Aclamai o Senhor Deus, ó terra inteira, alegrai-vos e exultai!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/DxYkEkTnEjg?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-02"
+      ],
+      "observacao": "Salmo da data (2 de janeiro); não varia por féria."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Hb 1, 1-2",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Depois de ter falado, no passado, aos nossos pais, pelos profetas, muitas vezes, em nossos dias Deus falou-nos por seu Filho.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 1, 19-28",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\n19Este foi o testemunho de João, quando os judeus enviaram de Jerusalém sacerdotes e levitas para perguntar: “Quem és tu?” 20João confessou e não negou. Confessou: “Eu não sou o Messias”. 21Eles perguntaram: “Quem és, então? És tu Elias?” João respondeu: “Não sou”. Eles perguntaram: “És o Profeta?” Ele respondeu: “Não”. 22Perguntaram então: “Quem és, afinal? Temos de levar uma resposta para aqueles que nos enviaram. O que dizes de ti mesmo?” 23João declarou: “Eu sou a voz que grita no deserto: ‘Aplainai o caminho do Senhor’ — conforme disse o profeta Isaías”. 24Ora, os que tinham sido enviados pertenciam aos fariseus 25e perguntaram: “Por que então andas batizando, se não és o Messias, nem Elias, nem o Profeta?” 26João respondeu: “Eu batizo com água; mas no meio de vós está aquele que vós não conheceis, 27e que vem depois de mim. Eu não mereço desamarrar a correia de suas sandálias”. 28Isso aconteceu em Betânia além do Jordão, onde João estava batizando.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-02"
+      ],
+      "observacao": "Evangelho da data (2 de janeiro); não varia por féria."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-01-02",
+      "slot": "primeira_leitura/salmo/aclamacao/evangelho",
+      "descricao": "As leituras das férias \"antes da Epifania\" são regidas pela DATA (não pelo dia da semana): no slug nat-antes-epif-sex, cada ano traz leituras diferentes. 2026-01-02 (data 2/1): 1Jo 2,22-28 / Sl 97 / Jo 1,19-28. Outras ocorrências: 2025-01-03 (3/1): 1Jo 2,29–3,6 / Sl 97 / Jo 1,29-34; 2024-01-05 (5/1): 1Jo 3,11-21 / Sl 99 / Jo 1,43-51; 2023-01-06 (6/1): 1Jo 5,5-13 / Sl 147 / Mc 1,7-11. Por isso o canônico por slug é ambíguo para esse período — armazenada a ocorrência de 2026."
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "slug": "tc-s26-qua",
+  "nome": "Quarta-feira da 26ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Dn 3, 31. 29. 30. 43. 42; Cf. LH: Sl 118, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Tudo quanto nos fizestes, Senhor, com verdadeira justiça o fizestes, porque pecamos contra vós e não obedecemos a vossos mandamentos; mas dai glória ao vosso nome e tratai-nos conforme a grandeza da vossa misericórdia. Sl. Feliz o homem sem pecado em seu caminho, que na lei do Senhor Deus vai progredindo!",
+      "textoLatim": "Omnia quae fecísti nobis, Dómine, in vero iudício fecísti, quia peccávimus tibi, et mandátis tuis non obedívimus: sed da glóriam nómini tuo, et fac nobíscum secúndum multitúdinem misericórdiae tuae. Ps. Beáti immaculáti in via: qui ámbulant in lege Dómini. (Dan. 3, 31. 29. 30. 43. 42; Ps. 1182)",
+      "melodia": "https://gradualromano.com.br/a/26o-domingo-do-tempo-comum-entrada-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-01"
+      ],
+      "observacao": "Extensão do 26º Domingo do TC (féria)."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Ne 2, 1-8",
+      "titulo": "Leitura do Livro de Neemias",
+      "refrao": "",
+      "texto": "Leitura do Livro de Neemias\n\n1Era o mês de Nisã,no vigésimo ano do rei Artaxerxes.Como o vinho estivesse diante do rei,eu peguei no vinho e ofereci-o ao rei.Como em sua presença eu nunca podia estar triste, 2o rei disse-me:“Por que estás com a fisionomia triste?Não estás doente. Isso só pode ser tristeza do coração”.Fiquei muito apreensivo e disse ao rei: 3“Que o rei viva para sempre!Como o meu rosto poderia não estar triste,quando está em ruínas a cidadeonde estão os túmulos de meus paise suas portas foram consumidas pelo fogo?” 4E o rei disse-me: “O que desejas?”Então, fazendo uma oração ao Deus do céu, 5eu disse ao rei:“Se for do agrado do reie se o teu servo achar graça diante de ti,deixa-me ir para a Judeia,à cidade onde se encontram os túmulos de meus pais,a fim de que possa reconstruí-la”. 6O rei, junto de quem a rainha se sentara,perguntou-me:“Quanto tempo vai durar a tua viageme quando estarás de volta?”Eu indiquei-lhe a data do regressoe ele autorizou-me a partir. 7Eu disse ainda ao rei:“Se parecer bem ao rei,sejam-me dadas cartas para os governadores de além do rio,para que me deixem passar, até que chegue à Judeia. 8E também outra carta para Asaf,guarda da floresta do rei,para que me forneça madeira de construçãopara as portas da cidadela do templo,para as muralhas da cidade,e para a casa em que vou morar”.E o rei concedeu-me tudo,pois a bondosa mão de Deus me protegia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-01"
+      ],
+      "observacao": "Ferial I (ano ímpar)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 136(137), 1-2. 3. 4-5. 6 (R. 6a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Que se prenda a minha língua ao céu da boca, se de ti Jerusalém, eu me esquecer!",
+      "texto": "Junto aos rios da Babilônia nos sentávamos chorando, com saudades de Sião. Nos salgueiros por ali penduramos nossas harpas.\nPois foi lá que os opressores nos pediram nossos cânticos; nossos guardas exigiam alegria na tristeza: “Cantai hoje para nós algum canto de Sião!”\nComo havemos de cantar os cantares do Senhor numa terra estrangeira? Se de ti, Jerusalém, algum dia eu me esquecer, que resseque a minha mão!\nQue se cole a minha língua e se prenda ao céu da boca, se de ti não me lembrar! Se não for Jerusalém minha grande alegria!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/h10NpXMpqrI?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-01"
+      ],
+      "observacao": "Ferial I (ano ímpar)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Fl 3, 8-9",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Eu tudo considero como perda e como lixo, a fim de eu ganhar Cristo e ser achado nele!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 9, 57-62",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 57enquanto Jesus e seus discípulos caminhavam, alguém na estrada disse a Jesus: “Eu te seguirei para onde quer que fores”.\n\n58Jesus lhe respondeu: “As raposas têm tocas e os pássaros têm ninhos; mas o Filho do Homem não tem onde repousar a cabeça”. 59Jesus disse a outro: “Segue-me”. Este respondeu: “Deixa-me primeiro ir enterrar meu pai”. 60Jesus respondeu: “Deixa que os mortos enterrem os seus mortos; mas tu, vai anunciar o Reino de Deus”. 61Um outro ainda lhe disse: “Eu te seguirei, Senhor, mas deixa-me primeiro despedir-me dos meus familiares”. 62Jesus, porém, respondeu-lhe: “Quem põe a mão no arado e olha para trás, não está apto para o Reino de Deus”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Jó 9, 1-12. 14-16",
+      "titulo": "Leitura do Livro de Jó",
+      "refrao": "",
+      "texto": "Leitura do Livro de Jó\n\n1Jó respondeu a seus amigos e disse: 2“Sei muito bem que é assim: como poderia o homem ser justo diante de Deus? 3Se quisesse disputar com ele, entre mil razões não haverá uma para rebatê-lo. 4Ele é sábio de coração e poderoso em força; quem poderia enfrentá-lo e ficar ileso? 5Ele desloca as montanhas, sem que elas percebam e as derruba em sua cólera. 6Ele abala a terra em suas bases e suas colunas vacilam. 7Ele manda ao sol que não brilhe e guarda escondidas as estrelas. 8Sozinho desdobra os céus, e caminha sobre as ondas do mar. 9Criou a Ursa e o Êrion, as Plêiades e as constelações do Sul. 10Faz prodígios insondáveis, maravilhas sem conta. 11Se passa junto de mim, não o vejo, e quando se afasta, não o percebo. 12Se ele apanha uma presa, quem ousa impedi-lo? Quem pode dizer-lhe: — ‘Que está fazendo?’ 14Quem sou eu para replicar-lhe, e contra ele escolher meus argumentos? 15Ainda que eu tivesse razão, não poderia replicar, e deveria pedir misericórdia ao meu juiz. 16Se eu clamasse e ele me respondesse, não creio que daria atenção à minha voz”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-09-28"
+      ],
+      "observacao": "Ferial II (ano par). O PT em 2024 (02/10, Santos Anjos da Guarda) traz leituras próprias da memória; leitura ferial recuperada da ocorrência de 2022 (28/09)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 87",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Chegue a minha oração até a vossa presença!",
+      "texto": "Clamo a vós, ó Senhor sem cessar, todo o dia, minhas mãos para vós se levantam em prece. Para os mortos, acaso, faríeis milagres? Poderiam as sombras erguer-se e louvar-vos?\nNo sepulcro haverá quem vos cante o amor e proclame entre os mortos a vossa verdade? Vossas obras serão conhecidas nas trevas, vossa graça, no reino onde tudo se esquece?\nQuanto a mim, ó Senhor, clamo a vós na aflição, minha prece se eleva até vós desde a aurora. Por que vós, ó Senhor, rejeitais a minh’alma? E por que escondeis vossa face de mim?",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/d5W8xwr3iXM?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-09-28"
+      ],
+      "observacao": "Ferial II (ano par). O PT (formato antigo) traz apenas “Sl 87” como referência."
+    }
+  ],
+  "divergencias": []
+}

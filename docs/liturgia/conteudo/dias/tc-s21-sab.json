@@ -1,0 +1,137 @@
+{
+  "slug": "tc-s21-sab",
+  "nome": "Sábado da 21ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "1Ts 4, 9-11",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Tessalonicenses",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Tessalonicenses\n\nIrmãos, 9não é preciso escrever-vos a respeito do amor fraterno, pois já aprendestes de Deus mesmo a amar-vos uns aos outros. 10É o que já estais fazendo com todos os irmãos, em toda a Macedônia. Só podemos exortar-vos, irmãos, a progredirdes sempre mais. 11Procurai viver com tranquilidade, dedicando-vos aos vossos afazeres e trabalhando com as próprias mãos, como recomendamos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-30"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 97(98), 1. 7-8. 9 (R. 9)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor julgará as nações com justiça.",
+      "texto": "Cantai ao Senhor Deus um canto novo, porque ele fez prodígios! Sua mão e o seu braço forte e santo alcançaram-lhe a vitória.\nAplauda o mar com todo ser que nele vive, o mundo inteiro e toda gente! As montanhas e os rios batam palmas e exultem de alegria,\nna presença do Senhor, pois ele vem, vem julgar a terra inteira. Julgará o universo com justiça e as nações com equidade.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/INDZqeoCRYw?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-30"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Cor 1, 26-31",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\n26Irmãos, considerai vós mesmos como fostes chamados por Deus. Pois entre vós não há muitos sábios de sabedoria humana nem muitos poderosos nem muitos nobres. 27Na verdade, Deus escolheu o que o mundo considera como estúpido, para assim confundir os sábios; Deus escolheu o que o mundo considera como fraco, para assim confundir o que é forte.\n\n28Deus escolheu o que para o mundo é sem importância e desprezado, o que não tem nenhuma serventia, para assim mostrar a inutilidade do que é considerado importante, 29para que ninguém possa gloriar-se diante dele. 30É graças a ele que vós estais em Cristo Jesus, o qual se tornou para nós, da parte de Deus: sabedoria, justiça, santificação e libertação, 31para que, como está escrito, “quem se gloria, glorie-se no Senhor”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-08-31"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 32",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Feliz o povo que o Senhor escolheu por sua herança!",
+      "texto": "Feliz o povo cujo Deus é o Senhor, e a nação que escolheu por sua herança! Dos altos céus o Senhor olha e observa; ele se inclina para olhar todos os homens.\nMas o Senhor pousa o olhar sobre os que o temem, e que confiam esperando em seu amor, para da morte libertar as suas vidas e alimentá-los quando é tempo de penúria.\nNo Senhor nós esperamos confiantes, porque ele é nosso auxílio e proteção! Por isso o nosso coração se alegra nele, seu santo nome é nossa única esperança.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/8chKu0KmHb8?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-08-31"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 13, 34",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Eu vos dou novo preceito: que uns aos outros vos ameis, como eu vos tenho amado.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-30"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 25, 14-30",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, disse Jesus aos seus discípulos esta parábola: 14“Um homem ia viajar para o estrangeiro. Chamou seus empregados e lhes entregou seus bens. 15A um deu cinco talentos, a outro deu dois e ao terceiro, um; a cada qual de acordo com a sua capacidade. Em seguida viajou. 16O empregado que havia recebido cinco talentos saiu logo, trabalhou com eles, e lucrou outros cinco. 17Do mesmo modo, o que havia recebido dois lucrou outros dois. 18Mas aquele que havia recebido um só, saiu, cavou um buraco na terra, e escondeu o dinheiro do seu patrão. 19Depois de muito tempo, o patrão voltou e foi acertar contas com os empregados. 20O empregado que havia recebido cinco talentos entregou-lhe mais cinco, dizendo: ‘Senhor, tu me entregaste cinco talentos. Aqui estão mais cinco que lucrei’. 21O patrão lhe disse: ‘Muito bem, servo bom e fiel! Como foste fiel na administração de tão pouco, eu te confiarei muito mais. Vem participar da minha alegria!’ 22Chegou também o que havia recebido dois talentos, e disse: ‘Senhor, tu me entregaste dois talentos. Aqui estão mais dois que lucrei’. 23O patrão lhe disse: ‘Muito bem, servo bom e fiel! Como foste fiel na administração de tão pouco, eu te confiarei muito mais. Vem participar da minha alegria!’ 24Por fim, chegou aquele que havia recebido um talento, e disse: ‘Senhor, sei que és um homem severo, pois colhes onde não plantaste e ceifas onde não semeaste. 25Por isso fiquei com medo e escondi o teu talento no chão. Aqui tens o que te pertence’. 26O patrão lhe respondeu: ‘Servo mau e preguiçoso! Tu sabias que eu colho onde não plantei e que ceifo onde não semeei? 27Então devias ter depositado meu dinheiro no banco, para que, ao voltar, eu recebesse com juros o que me pertence’. 28Em seguida, o patrão ordenou: ‘Tirai dele o talento e dai-o àquele que tem dez! 29Porque a todo aquele que tem será dado mais, e terá em abundância, mas daquele que não tem, até o que tem lhe será tirado. 30Quanto a este servo inútil, jogai-o lá fora, na escuridão. Ali haverá choro e ranger de dentes!’”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-30"
+      ],
+      "observacao": "Férial; memória facultativa Santa Maria no Sábado sem texto próprio no PT."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Mt 25, 20. 21",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Senhor, tu me entregaste cinco talentos. Aqui estão mais cinco que lucrei. Parabéns, servo bom e fiel! Como te mostraste fiel na administração de tão pouco, eu te confiarei muito mais. Vem participar da alegria do teu senhor!",
+      "textoLatim": "Domine, quinque talénta tradidísti mihi: ecce ália quinque superlucrátus sum. Euge serve fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui. (Mt. 25, 20. 21; ℣. Ps. 118, 1. 2. 14. 24. 30. 48. 99. 100. 129. 130)",
+      "melodia": "https://gradualromano.com.br/a/21o-domingo-do-tempo-comum-comunhao-sabbato-custom-2",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-30"
+      ],
+      "observacao": "Gradual próprio da féria (sábado), distinto da antífona da comunhão do domingo."
+    }
+  ],
+  "divergencias": []
+}

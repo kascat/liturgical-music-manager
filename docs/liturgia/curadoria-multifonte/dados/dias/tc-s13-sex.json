@@ -1,0 +1,291 @@
+{
+  "slug": "tc-s13-sex",
+  "nome": "Sexta-feira da 13ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-16",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 46, 2",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Povos todos do universo, batei palmas, gritai a Deus aclamações de alegria.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-04"
+      ],
+      "observacao": "Extensão do 13º Domingo do TC (féria)."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 46, 2; Cf. LH: Sl 46, 3",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Povos todos do universo, batei palmas, gritai a Deus aclamações de alegria. Sl. Porque sublime é o Senhor, o Deus Altíssimo, o soberano que domina toda a terra.",
+      "textoLatim": "Omnes gentes pláudite mánibus: iubiláte Deo in voce exsultatiónis. Ps. Quóniam Dóminus excélsus, terríbilis: Rex magnus super omnem terram. (Ps. 46, 2. 3)",
+      "melodia": "https://gradualromano.com.br/a/13o-domingo-do-tempo-comum-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, pela graça da adoção nos tornastes filhos da luz; concedei que não sejamos envolvidos pelas trevas do erro, mas permaneçamos sempre no esplendor da verdade. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Gn 23, 1-4. 19; 24, 1-8. 62-67",
+      "titulo": "Leitura do Livro do Gênesis",
+      "refrao": "",
+      "texto": "Leitura do Livro do Gênesis\n\n23, 1Sara viveu cento e vinte e sete anos, 2e morreu em Cariat Arbe, que é Hebron, em Canaã. Abraão veio fazer luto por Sara e chorá-la. 3Depois levantou-se de junto da morta e falou aos hititas: 4“Sou um estrangeiro e hóspede no vosso meio. Cedei-me como propriedade entre vós um lugar de sepultura, onde possa sepultar minha esposa que morreu”.\n\n19Assim, Abraão sepultou Sara, sua mulher, na caverna do campo de Macpela, em frente de Mambré, que é Hebron, na terra de Canaã. 24, 1Abraão já era velho, de idade avançada, e o Senhor o havia abençoado em tudo. 2Abraão disse ao servo mais antigo da sua casa, administrador de todos os seus bens: “Põe a mão debaixo da minha coxa 3e jura-me pelo Senhor, Deus do céu e da terra, que não escolherás para meu filho uma mulher entre as filhas dos cananeus, no meio dos quais eu moro; 4mas tu irás à minha terra natal, buscar entre os meus parentes uma mulher para o meu filho Isaac”.\n\n5E o servo respondeu: “E se a mulher não quiser vir comigo para esta terra, deverei levar teu filho para a terra de onde saíste?” 6Abraão respondeu: “Guarda-te de levar meu filho de volta para lá. 7O Senhor, Deus do céu, que me tirou da casa do meu pai e da minha terra natal, e que me falou e jurou, dizendo: ‘À tua descendência darei esta terra’, ele mesmo enviará seu anjo diante de ti e trarás de lá uma mulher para meu filho. 8Porém, se a mulher não quiser vir contigo, ficarás livre deste juramento; mas de maneira alguma levarás meu filho de volta para lá”.\n\n62Isaac tinha voltado da região do poço de Laai-Rói e morava na terra do Negueb. 63Ao cair da tarde, Isaac saiu para o campo a passear. Levantando os olhos, viu camelos que chegavam. 64Rebeca também, erguendo os olhos, viu Isaac. Desceu do camelo, 65e perguntou ao servo: “Quem é aquele homem que vem pelo campo, ao nosso encontro?”\n\nO servo respondeu: “É o meu Senhor”. Ela puxou o véu e cobriu o rosto. 66Então o servo contou a Isaac tudo o que tinha feito. 67Ele introduziu Rebeca na tenda de Sara, sua mãe, e recebeu-a por esposa. Isaac amou-a, consolando-se assim da morte da mãe.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-04"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 105(106), 1-2. 3-4a. 4b-5 (R. 1a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Dai graças ao Senhor, porque ele é bom.",
+      "texto": "Dai graças ao Senhor, porque ele é bom, porque eterna é a sua misericórdia! Quem contará os grandes feitos do Senhor? Quem cantará todo o louvor que ele merece?\nFelizes os que guardam seus preceitos e praticam a justiça em todo o tempo! Lembrai-vos, ó Senhor, de mim, lembrai-vos, pelo amor que demonstrais ao vosso povo!\nVisitai-me com a vossa salvação, para que eu veja o bem-estar do vosso povo, e exulte na alegria dos eleitos, e me glorie com os que são vossa herança.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/PxPMdLs9HZc?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-04"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Am 8, 4-6. 9-12",
+      "titulo": "Leitura da Profecia de Amós",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Amós\n\n4Ouvi isto, vós, que maltratais os humildes e causais a prostração dos pobres da terra; 5vós que andais dizendo: “Quando passará a lua nova, para vendermos bem a mercadoria? E o sábado, para darmos pronta saída ao trigo, para diminuir medidas, aumentar pesos, e adulterar balanças, 6dominar os pobres com dinheiro e os humildes com um par de sandálias, e para pôr à venda o refugo do trigo?”\n\n9“Acontecerá que naquele dia, diz o Senhor Deus, farei que o sol se ponha ao meio-dia e em pleno dia escureça a terra; 10mudarei em luto vossas festas e em pranto todos os vossos cânticos; farei vestir saco a todas as cinturas e tornarei calvas todas as cabeças, o país porá luto, como por um filho único, e o final desse dia terminará em amargura. 11Eis que virão dias, diz o Senhor, em que enviarei fome sobre a terra; não fome de pão, nem sede de água, mas de ouvir a palavra do Senhor”. 12Os homens vaguearão de um mar a outro mar, circulando do norte para o oriente, em busca da palavra do Senhor, mas não a encontrarão.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-07-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 118(119), 2. 10. 20. 30. 40. 131 (R. cf. Dt 8, 3)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O homem não vive somente de pão, mas de toda palavra da boca de Deus.",
+      "texto": "Feliz o homem que observa seus preceitos, e de todo o coração procura a Deus!\nDe todo o coração eu vos procuro, não deixeis que eu abandone a vossa lei!\nMinha alma se consome o tempo todo em desejar as vossas justas decisões.\nEscolhi seguir a trilha da verdade, diante de mim eu coloquei vossos preceitos.\nComo anseio pelos vossos mandamentos! Dai-me a vida, ó Senhor, porque sois justo!\nAbro a boca e aspiro largamente, pois estou ávido de vossos mandamentos.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/udNqIYovNV8?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-07-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 11, 28",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Vinde a mim, todos vós que estais cansados, e descanso eu vos darei, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 9, 9-13",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 9Jesus viu um homem chamado Mateus, sentado na coletoria de impostos, e disse-lhe: “Segue-me!” Ele se levantou e seguiu a Jesus. 10Enquanto Jesus estava à mesa, em casa de Mateus, vieram muitos cobradores de impostos e pecadores e sentaram-se à mesa com Jesus e seus discípulos.\n\n11Alguns fariseus viram isso e perguntaram aos discípulos: “Por que vosso mestre come com os cobradores de impostos e pecadores?” 12Jesus ouviu a pergunta e respondeu: “Aqueles que têm saúde não precisam de médico, mas sim os doentes. 13Aprendei, pois, o que significa: ‘Quero misericórdia e não sacrifício’. De fato, eu não vim para chamar os justos, mas os pecadores”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Dn 3, 40",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Como em holocausto de carneiros e de touros, como milhares de gordos cordeiros. Seja este o sacrifício na tua presença, hoje, e leva à perfeição os que te seguem, pois para os que confiam em ti não há desilusão.",
+      "textoLatim": "Sicut in holocáusto aríetum et taurórum, et sicut in míllibus agnórum pínguium: sic fiat sacrifícium nostrum in conspéctu tuo hódie, ut pláceat tibi: quia non est confúsio confidéntibus in te Dómine. (Dan. 3, 40)",
+      "melodia": "https://gradualromano.com.br/a/13o-domingo-do-tempo-comum-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Ó Deus, que nos assegurais os frutos dos vossos mistérios, fazei que nosso serviço corresponda à santidade dos vossos dons. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 102, 1",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Bendize, ó minha alma, ao Senhor, não te esqueças de nenhum de seus favores!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Jo 17, 20-21",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Pai, rogo por eles, para que sejam um em nós, a fim de que o mundo creia que tu me enviaste, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-04"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Rm 6, 9",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Sabemos que Cristo, ressuscitado dos mortos, não morre mais. A morte não tem mais poder sobre ele.",
+      "textoLatim": "Christus resúrgens ex mórtuis, iam non móritur, allelúia: mors illi ultra non dominábitur, allelúia, allelúia. (Rom. 6, 9; ℣. Ps. 95, 1. 2. 3. 4. 7-8a. 8b-9a)",
+      "melodia": "https://gradualromano.com.br/a/13o-domingo-do-tempo-comum-comunhao-a-2",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-07-07"
+      ],
+      "observacao": "Gradual da comunhão no ciclo A (Rm 6, 9); extensão do 13º Domingo do TC (féria). 2023-07-07 (A)."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 30, 3ab",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Inclinai o vosso ouvido para mim; apressai-vos, ó Senhor, em socorrer-me!",
+      "textoLatim": "Inclína aurem tuam, accélera, ut éruas nos. (Ps. 30, 3ab; ℣. Ps. 30, 2. 3cd. 6. 7. 8ab. 8c-9. 20ab. 20cd. 21ab. 21cd. 24. 25)",
+      "melodia": "https://gradualromano.com.br/a/13o-domingo-do-tempo-comum-comunhao-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-07-05"
+      ],
+      "observacao": "Gradual da comunhão no ciclo B (Sl 30, 3ab); forma igual à do ciclo C. 2024-07-05 (B)."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-07-04",
+      "slot": "—",
+      "descricao": "Férial criada a partir de 2025 (ano I); antífonas/orações = extensão do 13º Domingo do TC. Em 2025 o 13º Domingo (29/06) foi suprimido pela Solenidade de São Pedro e São Paulo; a féria repete as antífonas próprias do 13º Domingo. Gradual da comunhão no ciclo C (Sl 30, 3ab; link .../comunhao-a)."
+    }
+  ]
+}

@@ -1,0 +1,458 @@
+{
+  "slug": "tc-s29-dom",
+  "nome": "Domingo da 29ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 16, 6. 8",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Eu vos chamo, ó meu Deus, porque me ouvis, inclinai o vosso ouvido e escutai-me! Protegei-me qual dos olhos a pupila e abrigai-me à sombra de vossas asas.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-19"
+      ],
+      "observacao": "Extensão do 29º Domingo do TC (féria)."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 16, 6. 8; Cf. LH: Sl 16, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Eu vos chamo, ó meu Deus, porque me ouvis, inclinai o vosso ouvido e escutai-me! Protegei-me qual dos olhos a pupila e abrigai-me à sombra de vossas asas. Sl. Ó Senhor, ouvi a minha justa causa, escutai-me e atendei o meu clamor!",
+      "textoLatim": "Ego clamávi, quóniam exaudísti me, Deus: inclína aurem tuam, et exáudi verba mea: custódi me, Dómine, ut pupíllam óculi: sub umbra alárum tuárum prótege me. Ps. Exáudi Dómine iustítiam meam: inténde deprecatiónem meam. (Ps. 16, 6. 8 et 1)",
+      "melodia": "https://gradualromano.com.br/a/29o-domingo-do-tempo-comum-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-19"
+      ],
+      "observacao": "Extensão do 29º Domingo do TC (féria)."
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Deus eterno e todo-poderoso, tornai-nos dispostos a obedecer sempre à vossa vontade e a vos servir de coração sincero. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-19"
+      ],
+      "observacao": "Extensão do 29º Domingo do TC (féria)."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Ex 17, 8-13",
+      "titulo": "Leitura do Livro do Êxodo",
+      "refrao": "",
+      "texto": "Leitura do Livro do Êxodo\n\nNaqueles dias, 8os amalecitas vieram atacar Israel em Rafidim. 9Moisés disse a Josué: “Escolhe alguns homens e vai combater contra os amalecitas. Amanhã estarei, de pé, no alto da colina, com a vara de Deus na mão”.\n\n10Josué fez o que Moisés lhe tinha mandado e combateu os amalecitas. Moisés, Aarão e Ur subiram ao topo da colina. 11E, enquanto Moisés conservava a mão levantada, Israel vencia; quando abaixava a mão, vencia Amalec. 12Ora, as mãos de Moisés tornaram-se pesadas. Pegando então uma pedra, colocaram-na debaixo dele para que se sentasse, e Aarão e Ur, um de cada lado, sustentavam as mãos de Moisés. Assim, suas mãos não se fatigaram até ao pôr-do-sol, 13e Josué derrotou Amalec e sua gente a fio de espada.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Sl 120(121), 1-2. 3-4. 5-6. 7-8 (R. cf. 2)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Do Senhor é que me vem o meu socorro, do Senhor que fez o céu e fez a terra.",
+      "texto": "Eu levanto os meus olhos para os montes: de onde pode vir o meu socorro? “Do Senhor é que me vem o meu socorro, do Senhor que fez o céu e fez a terra!”\nEle não deixa tropeçarem os meus pés, e não dorme quem te guarda e te vigia. Oh! Não! Ele não dorme nem cochila, aquele que é o guarda de Israel!\nO Senhor é o teu guarda, o teu vigia, é uma sombra protetora à tua direita. Não vai ferir-te o sol durante o dia, nem a lua através de toda a noite.\nO Senhor te guardará de todo o mal, ele mesmo vai cuidar da tua vida! Deus te guarda na partida e na chegada. Ele te guarda desde agora e para sempre!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/Yj1u3-SSm3U?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "2Tm 3, 14-4, 2",
+      "titulo": "Leitura da Segunda Carta de São Paulo a Timóteo",
+      "refrao": "",
+      "texto": "Leitura da Segunda Carta de São Paulo a Timóteo\n\nCaríssimo: 14Permanece firme naquilo que aprendeste e aceitaste como verdade; tu sabes de quem o aprendeste. 15Desde a infância conheces as Sagradas Escrituras: elas têm o poder de te comunicar a sabedoria que conduz à salvação pela fé em Cristo Jesus. 16Toda a Escritura é inspirada por Deus e útil para ensinar, para argumentar, para corrigir e para educar na justiça, 17a fim de que o homem de Deus seja perfeito e qualificado para toda boa obra.\n\n4, 1Diante de Deus e de Cristo Jesus, que há de vir a julgar os vivos e os mortos, e em virtude da sua manifestação gloriosa e do seu Reino, eu te peço com insistência: 2proclama a palavra, insiste oportuna ou importunamente, argumenta, repreende, aconselha, com toda a paciência e doutrina.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Hb 4, 12",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "A palavra de Deus é viva e eficaz em suas ações; penetrando os sentimentos, vai ao íntimo dos corações.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Lc 18, 1-8",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 1Jesus contou aos discípulos uma parábola, para mostrar-lhes a necessidade de rezar sempre, e nunca desistir, dizendo:\n\n2“Numa cidade havia um juiz que não temia a Deus, e não respeitava homem algum. 3Na mesma cidade havia uma viúva, que vinha à procura do juiz, pedindo: ‘Faze-me justiça contra o meu adversário!’\n\n4Durante muito tempo, o juiz se recusou. Por fim, ele pensou: ‘Eu não temo a Deus, e não respeito homem algum. 5Mas esta viúva já me está aborrecendo. Vou fazer-lhe justiça, para que ela não venha a agredir-me!’”\n\n6E o Senhor acrescentou: “Escutai o que diz este juiz injusto. 7E Deus, não fará justiça aos seus escolhidos, que dia e noite gritam por ele? Será que vai fazê-los esperar?\n\n8Eu vos digo que Deus lhes fará justiça bem depressa. Mas o Filho do homem, quando vier, será que ainda vai encontrar fé sobre a terra?”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 118, 47. 48",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Muito me alegro com os vossos mandamentos, que eu amo, amo tanto, mais que tudo! Elevarei as minhas mãos para louvar-vos e com prazer meditarei vossa vontade.",
+      "textoLatim": "Meditábor in mandátis tuis, quae diléxi valde: et levábo manus meas ad mandáta tua, quae diléxi. (Ps. 118, 47. 48)",
+      "melodia": "https://gradualromano.com.br/a/29o-domingo-do-tempo-comum-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-19"
+      ],
+      "observacao": "Extensão do 29º Domingo do TC (féria)."
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Concedei-nos, Senhor, nós vos pedimos, que possamos, com liberdade de coração, servir ao vosso altar para que vossa graça nos purifique e nos renovem estes mistérios que celebramos em vossa honra. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-19"
+      ],
+      "observacao": "Extensão do 29º Domingo do TC (féria)."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 32, 18-19",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "O Senhor pousa o olhar sobre os que o temem e que confiam esperando em seu amor, para da morte libertar as suas vidas e alimentá-los quando é tempo de penúria.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-19"
+      ],
+      "observacao": "Extensão do 29º Domingo do TC (féria)."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 10, 45",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "O Filho do homem veio para dar a sua vida como resgate para muitos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-19"
+      ],
+      "observacao": "Extensão do 29º Domingo do TC (féria).",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 8, 2ab",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Ó Senhor nosso Deus, como é grande vosso nome por todo o universo!",
+      "textoLatim": "Domine Dóminus noster, quam admirábile est nomen tuum in univérsa terra! (Ps. 8, 2ab; ℣. Ps. 8, 2c. 3. 4. 5. 6-7a. 7b-8. 9)",
+      "melodia": "https://gradualromano.com.br/a/29o-domingo-do-tempo-comum-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-19"
+      ],
+      "observacao": "Extensão do 29º Domingo do TC (féria)."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Concedei-nos, Senhor, colher os frutos da participação da Eucaristia, para que, auxiliados pelos bens temporais, possamos conhecer as riquezas do vosso Reino. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-19"
+      ],
+      "observacao": "Extensão do 29º Domingo do TC (féria)."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Is 45, 1. 4-6",
+      "titulo": "Leitura do Livro do Profeta Isaías",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Isaías\n\nIsto diz o Senhor sobre Ciro, seu Ungido: “Tomei-o pela mão para submeter os povos ao seu domínio, dobrar o orgulho dos reis, abrir todas as portas à sua marcha, e para não deixar trancar os portões.\n\n4Por causa de meu servo Jacó, e de meu eleito Israel, chamei-te pelo nome; reservei-te, e não me reconheceste. 5Eu sou o Senhor, não existe outro: fora de mim não há deus. Armei-te guerreiro, sem me reconheceres, 6para que todos saibam, do oriente ao ocidente, que fora de mim outro não existe. Eu sou o Senhor, não há outro”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-10-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Sl 95(96)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Ó família das nações, dai ao Senhor poder e glória!",
+      "texto": "Cantai ao Senhor Deus um canto novo, cantai ao Senhor Deus, ó terra inteira! Manifestai a sua glória entre as nações, e entre os povos do universo seus prodígios!\n\nPois Deus é grande e muito digno de louvor, é mais terrível e maior que os outros deuses, porque um nada são os deuses dos pagãos. Foi o Senhor e nosso Deus quem fez os céus.\n\nÓ família das nações, dai ao Senhor, ó nações, dai ao Senhor poder e glória, dai-lhe a glória que é devida ao seu nome! Oferecei um sacrifício nos seus átrios.\n\nAdorai-o no esplendor da santidade, terra inteira, estremecei diante dele! Publicai entre as nações: “Reina o Senhor!”, pois os povos ele julga com justiça.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/AIJpaicaU4o?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-10-22"
+      ],
+      "observacao": "PT (HTML antigo) traz a referência abreviada 'Sl 95' (Vg = Sl 95(96))."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "1Ts 1, 1-5b",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Tessalonicenses",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Tessalonicenses\n\nPaulo, Silvano e Timóteo, à Igreja dos tessalonicenses, reunida em Deus Pai e no Senhor Jesus Cristo: a vós, graça e paz! 2Damos graças a Deus por todos vós, lembrando-vos sempre em nossas orações. 3Diante de Deus, nosso Pai, recordamos sem cessar a atuação da vossa fé, o esforço da vossa caridade e a firmeza da vossa esperança em nosso Senhor Jesus Cristo.\n\n4Sabemos, irmãos amados por Deus, que sois do número dos escolhidos. 5bPorque o nosso Evangelho não chegou até vós somente por meio de palavras, mas também mediante a força que é o Espírito Santo; e isso, com toda a abundância.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-10-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Fl 2, 15d. 16a",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Como astros no mundo vós resplandeçais, mensagem de vida ao mundo anunciando, da vida Palavra, com fé, proclameis, quais astros luzentes no mundo brilheis.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-10-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Mt 22, 15-21",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 15os fariseus fizeram um plano para apanhar Jesus em alguma palavra. 16Então mandaram os seus discípulos, junto com alguns do partido de Herodes, para dizerem a Jesus: “Mestre, sabemos que és verdadeiro e que, de fato, ensinas o caminho de Deus. Não te deixas influenciar pela opinião dos outros, pois não julgas um homem pelas aparências. 17Dize-nos, pois, o que pensas: É lícito ou não pagar imposto a César?”\n\n18Jesus percebeu a maldade deles e disse: “Hipócritas! Por que me preparais uma armadilha? 19Mostrai-me a moeda do imposto!” Levaram-lhe então a moeda.\n\n20E Jesus disse: “De quem é a figura e a inscrição desta moeda?” 21Eles responderam: “De César”. Jesus então lhes disse: “Dai pois a César o que é de César, e a Deus o que é de Deus”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-10-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Is 53, 10-11",
+      "titulo": "Leitura do Livro do Profeta Isaías",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Isaías\n\nO Senhor quis macerá-lo com sofrimentos. Oferecendo sua vida em expiação, ele terá descendência duradoura, e fará cumprir com êxito a vontade do Senhor.\n\n11Por esta vida de sofrimento, alcançará luz e uma ciência perfeita. Meu Servo, o justo, fará justos inúmeros homens, carregando sobre si suas culpas.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-10-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Sl 32(33)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Sobre nós venha, Senhor, a vossa graça, pois, em vós, nós esperamos!",
+      "texto": "Pois reta é a palavra do Senhor, e tudo o que ele faz merece fé. Deus ama o direito e a justiça, transborda em toda a terra a sua graça.\n\nMas o Senhor pousa o olhar sobre os que o temem, e que confiam esperando em seu amor, para da morte libertar as suas vidas e alimentá-los quando é tempo de penúria.\n\nNo Senhor nós esperamos confiantes, porque ele é nosso auxílio e proteção! Sobre nós venha, Senhor, a vossa graça, da mesma forma que em vós nós esperamos!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/5uP1cddgY_8?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-10-20"
+      ],
+      "observacao": "PT (HTML antigo) traz a referência abreviada 'Sl 32' (Vg = Sl 32(33))."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Hb 4, 14-16",
+      "titulo": "Leitura da Carta aos Hebreus",
+      "refrao": "",
+      "texto": "Leitura da Carta aos Hebreus\n\nIrmãos: 14Temos um sumo-sacerdote eminente, que entrou no céu, Jesus, o Filho de Deus. Por isso, permaneçamos firmes na fé que professamos.\n\n15Com efeito, temos um sumo-sacerdote capaz de se compadecer de nossas fraquezas, pois ele mesmo foi provado em tudo como nós, com exceção do pecado.\n\n16Aproximemo-nos então, com toda a confiança, do trono da graça, para conseguirmos misericórdia e alcançarmos a graça de um auxílio no momento oportuno.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-10-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Mc 10, 45",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Jesus Cristo veio servir, Cristo veio dar sua vida. Jesus Cristo veio salvar, viva Cristo, Cristo viva!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-10-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "longa",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Mc 10, 35-45",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 35Tiago e João, filhos de Zebedeu, foram a Jesus e lhe disseram: “Mestre, queremos que faças por nós o que vamos pedir”. 36Ele perguntou: “O que quereis que eu vos faça?”\n\n37Eles responderam: “Deixa-nos sentar um à tua direita e outro à tua esquerda, quando estiveres na tua glória!” 38Jesus então lhes disse: “Vós não sabeis o que pedis. Por acaso podeis beber o cálice que eu vou beber? Podeis ser batizados com o batismo com que vou ser batizado?” 39Eles responderam: “Podemos”. E ele lhes disse: “Vós bebereis o cálice que eu devo beber, e sereis batizados com o batismo com que eu devo ser batizado. 40Mas não depende de mim conceder o lugar à minha direita ou à minha esquerda. É para aqueles a quem foi reservado”.\n\n41Quando os outros dez discípulos ouviram isso, indignaram-se com Tiago e João. [42Jesus os chamou e disse: “Vós sabeis que os chefes das nações as oprimem e os grandes as tiranizam. 43Mas, entre vós, não deve ser assim; quem quiser ser grande, seja vosso servo; 44e quem quiser ser o primeiro, seja o escravo de todos. 45Porque o Filho do Homem não veio para ser servido, mas para servir e dar a sua vida como resgate para muitos”.]",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-10-20"
+      ],
+      "observacao": "Forma breve: Mc 10, 42-45 (trecho entre colchetes, Mc 10, 35-41, omitido na breve)."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-10-19",
+      "slot": "primeira_leitura",
+      "descricao": "Ciclos A/B (leituras próprias) ainda pendentes; registrado apenas o ciclo C (2025)."
+    },
+    {
+      "data": "2026-10-15",
+      "slot": "primeira_leitura/salmo_1/segunda_leitura/aclamacao/evangelho",
+      "descricao": "Ciclos A (2023-10-22) e B (2024-10-20) preenchidos nesta rodada de gap-fill."
+    }
+  ]
+}

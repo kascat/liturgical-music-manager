@@ -1,0 +1,128 @@
+{
+  "slug": "tc-s3-qui",
+  "nome": "Quinta-feira da 3ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "2Sm 7, 18-19. 24-29",
+      "titulo": "Leitura do Segundo Livro de Samuel",
+      "refrao": "",
+      "texto": "Leitura do Segundo Livro de Samuel\n\nDepois que Natan falara a Davi, o rei entrou no tabernáculo, 18foi assentar-se diante do Senhor, e disse: “Quem sou eu, Senhor Deus, e o que é a minha família, para que me tenhas conduzido até aqui? 19Mas, como isto te parecia pouco, Senhor Deus, ainda fizeste promessas à casa do teu servo para um futuro distante. Porque esta é a lei do homem, Senhor Deus!\n\n24Estabeleceste o teu povo, Israel, para que ele seja para sempre o teu povo; e tu, Senhor, te tornaste o seu Deus. 25Agora, Senhor Deus, cumpre para sempre a promessa que fizeste ao teu servo e à sua casa, e faze como disseste! 26Então o teu nome será exaltado para sempre, e dirão: ‘O Senhor Todo-poderoso é o Deus de Israel’. E a casa do teu servo Davi permanecerá estável na tua presença. 27Pois tu, Senhor Todo-poderoso, Deus de Israel, fizeste esta revelação ao teu servo: ‘Eu te construirei uma casa’. Por isso o teu servo se animou a dirigir-te esta oração. 28Agora, Senhor Deus, tu és Deus e tuas palavras são verdadeiras. Pois que fizeste esta bela promessa ao teu servo, 29abençoa, então, a casa do teu servo, para que ela permaneça para sempre na tua presença. Porque és tu, Senhor Deus, que falaste, e é graças à tua bênção que a casa do teu servo será abençoada para sempre”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-30",
+        "2026-01-29"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 131(132), 1-2. 3-5. 11. 12. 13-14 (R. Lc 1, 32b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor vai dar-lhe o trono de seu pai, o rei Davi.",
+      "texto": "Recordai-vos, ó Senhor, do rei Davi e de quanto vos foi ele dedicado; do juramento que ao Senhor havia feito e de seu voto ao Poderoso de Jacó:\n“Não entrarei na minha tenda, minha casa, nem subirei à minha cama em que repouso, não deixarei adormecerem os meus olhos, nem cochilarem em descanso minhas pálpebras, até que eu ache um lugar para o Senhor, uma casa para o Forte de Jacó!”\nO Senhor fez a Davi um juramento, uma promessa que jamais renegará: “Um herdeiro que é fruto do teu ventre colocarei sobre o trono em teu lugar!\nSe teus filhos conservarem minha Aliança e os preceitos que lhes dei a conhecer, os filhos deles igualmente hão de sentar-se eternamente sobre o trono que te dei!”\nPois o Senhor quis para si Jerusalém e a desejou para que fosse sua morada: “Eis o lugar do meu repouso para sempre, eu fico aqui: este é o lugar que preferi!”",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/FlSn4Ze258g?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-30",
+        "2026-01-29"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Hb 10, 19-25",
+      "titulo": "Leitura da Carta aos Hebreus",
+      "refrao": "",
+      "texto": "Leitura da Carta aos Hebreus\n\n19Sendo assim, irmãos, temos plena liberdade para entrar no Santuário, pelo sangue de Jesus. 20Ele nos abriu um caminho novo e vivo, através da cortina, quer dizer, através da sua humanidade. 21Temos um grande sacerdote constituído sobre a casa de Deus. 22Aproximemo-nos, portanto, de coração sincero e cheio de fé, com coração purificado de toda a má consciência e o corpo lavado com água pura.\n\n23Sem desânimo, continuemos a afirmar a nossa esperança, porque é fiel quem fez a promessa. 24Sejamos atentos uns aos outros, para nos incentivar à caridade e às boas obras. 25Não abandonemos as nossas assembleias, como alguns costumam fazer. Antes, procuremos animar-nos mutuamente, e tanto mais quanto vedes o dia aproximar-se.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-30"
+      ],
+      "observacao": "Variante ferial I (ano ímpar)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 23(24), 1-2. 3-4ab. 5-6 (R. cf. 6)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "É assim a geração dos que buscam vossa face, ó Senhor, Deus de Israel.",
+      "texto": "Ao Senhor pertence a terra e o que ela encerra, o mundo inteiro com os seres que o povoam; porque ele a tornou firme sobre os mares, e sobre as águas a mantém inabalável.\n“Quem subirá até o monte do Senhor, quem ficará em sua santa habitação?” “Quem tem mãos puras e inocente coração, quem não dirige sua mente para o crime.\nSobre este desce a bênção do Senhor e a recompensa de seu Deus e Salvador”. “É assim a geração dos que o procuram, e do Deus de Israel buscam a face.”",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/w1hklS69_vo?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-30"
+      ],
+      "observacao": "Variante ferial I (ano ímpar)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 118, 105",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Vossa palavra é uma luz para os meus passos, e uma lâmpada luzente em meu caminho.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-30",
+        "2026-01-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 4, 21-25",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, Jesus disse à multidão: 21“Quem é que traz uma lâmpada para colocá-la debaixo de um caixote, ou debaixo da cama? Ao contrário, não a coloca num candeeiro? 22Assim, tudo o que está escondido deverá tornar-se manifesto, e tudo o que está em segredo deverá ser descoberto. 23Se alguém tem ouvidos para ouvir, ouça”. 24Jesus dizia ainda: “Prestai atenção no que ouvis: com a mesma medida com que medirdes, também vós sereis medidos; e vos será dado ainda mais. 25Ao que tem alguma coisa, será dado ainda mais; do que não tem, será tirado até mesmo o que ele tem”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-30",
+        "2026-01-29"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-01-30",
+      "slot": "",
+      "descricao": "Adicionada a variante ferial I (Hb 10, 19-25 / Sl 23)."
+    }
+  ]
+}

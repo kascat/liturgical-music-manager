@@ -1,0 +1,280 @@
+{
+  "slug": "santa-maria-madalena",
+  "nome": "Santa Maria Madalena",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Jo 20, 17",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Disse o Senhor a Maria Madalena: Vai a meus irmãos e anuncia-lhes: Subo para junto do meu Pai e vosso Pai, meu Deus e vosso Deus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-22",
+        "2024-07-22",
+        "2025-07-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 26, 8-9; Cf. LH: Sl 26, 1a",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Meu coração vos disse: Busquei a vossa face, é vossa face, Senhor, que eu procuro. Não desvieis de mim o vosso rosto! Sl. O Senhor é minha luz e salvação; de quem eu terei medo?",
+      "textoLatim": "Tibi dixit cor meum, quaesívi vultum tuum, vultum tuum Dómine requíram: ne avértas fáciem tuam a me. Ps. Dóminus illuminátio mea, et salus mea: quem timébo? (Sl. 26, 8. 9 et 1)",
+      "melodia": "https://gradualromano.com.br/a/santa-maria-madalena-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-22",
+        "2024-07-22",
+        "2025-07-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, o vosso Filho Unigênito confiou a Maria Madalena a missão de ser a primeira a anunciar a alegria pascal; concedei, nós vos pedimos, por sua intercessão e exemplo, proclamar que Cristo ressuscitou e contemplá-lo no seu Reino glorioso. Ele, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-22",
+        "2024-07-22",
+        "2025-07-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Ct 3, 1-4a",
+      "titulo": "Leitura do Livro do Cântico dos Cânticos",
+      "refrao": "",
+      "texto": "Leitura do Livro do Cântico dos Cânticos\n\nEis o que diz a noiva: 1“Em meu leito, durante a noite, busquei o amor de minha vida: procurei-o, e não o encontrei. 2Vou levantar-me e percorrer a cidade, procurando pelas ruas e praças, o amor de minha vida: procurei-o, e não o encontrei. 3Encontraram-me os guardas que faziam a ronda pela cidade. ʽVistes porventura o amor de minha vida?ʼ 4aE logo que passei por eles, encontrei o amor de minha vida”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-22",
+        "2024-07-22",
+        "2025-07-22"
+      ],
+      "observacao": "Primeira das duas opções de 1ª leitura trazidas pelo PT.",
+      "opcao": 0
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "2Cor 5, 14-17",
+      "titulo": "Leitura da Segunda Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Segunda Carta de São Paulo aos Coríntios\n\nIrmãos, 14o amor de Cristo nos pressiona, pois julgamos que um só morreu por todos, e que, logo, todos morreram. 15De fato, Cristo morreu por todos, para que os vivos não vivam mais para si mesmos, mas para aquele que por eles morreu e ressuscitou. 16Assim, doravante, não conhecemos ninguém conforme a natureza humana. E, se uma vez conhecemos Cristo segundo a carne, agora já não o conhecemos assim. 17Portanto, se alguém está em Cristo, é uma criatura nova. O mundo velho desapareceu. Tudo agora é novo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-22",
+        "2024-07-22",
+        "2025-07-22"
+      ],
+      "observacao": "Segunda das duas opções de 1ª leitura trazidas pelo PT.",
+      "opcao": 1
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 62(63), 2. 3-4. 5-6. 8-9 (R. 2b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "A minh’alma tem sede de vós, Senhor!",
+      "texto": "Sois vós, ó Senhor, o meu Deus! Desde a aurora ansioso vos busco! A minh’alma tem sede de vós, minha carne também vos deseja, como terra sedenta e sem água!\nVenho, assim, contemplar-vos no templo, para ver vossa glória e poder. Vosso amor vale mais do que a vida: e por isso meus lábios vos louvam.\nQuero, pois, vos louvar pela vida, e elevar para vós minhas mãos! A minh’alma será saciada, como em grande banquete de festa; cantará a alegria em meus lábios, ao cantar para vós meu louvor!\nPara mim fostes sempre um socorro; de vossas asas à sombra eu exulto! Minha alma se agarra em vós; com poder vossa mão me sustenta.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/DQuYkCHzpcA?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-22",
+        "2024-07-22",
+        "2025-07-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Responde-nos, ó Maria, no teu caminho o que havia? Vi Cristo ressuscitado, o túmulo abandonado!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-22",
+        "2024-07-22",
+        "2025-07-22"
+      ],
+      "observacao": "O PT não traz referência bíblica para o versículo."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 20, 1-2. 11-18",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\n1No primeiro dia da semana, Maria Madalena foi ao túmulo de Jesus, bem de madrugada, quando ainda estava escuro, e viu que a pedra tinha sido retirada do túmulo. 2Então ela saiu correndo e foi encontrar Simão Pedro e o outro discípulo, aquele que Jesus amava, e lhes disse: “Tiraram o Senhor do túmulo, e não sabemos onde o colocaram”. 11Maria estava do lado de fora do túmulo, chorando. Enquanto chorava, inclinou-se e olhou para dentro do túmulo. 12Viu, então, dois anjos vestidos de branco, sentados onde tinha sido posto o corpo de Jesus, um à cabeceira e outro aos pés. 13Os anjos perguntaram: “Mulher, por que choras?” Ela respondeu: “Levaram o meu Senhor e não sei onde o colocaram”. 14Tendo dito isto, Maria voltou-se para trás e viu Jesus, de pé. Mas não sabia que era Jesus. 15Jesus perguntou-lhe: “Mulher, por que choras? A quem procuras?” Pensando que era o jardineiro, Maria disse: “Senhor, se foste tu que o levaste dize-me onde o colocaste, e eu o irei buscar”. 16Então Jesus disse: “Maria!” Ela voltou-se e exclamou, em hebraico: “Rabunni” (que quer dizer: Mestre). 17Jesus disse: “Não me segures. Ainda não subi para junto do Pai. Mas vai dizer aos meus irmãos: subo para junto do meu Pai e vosso Pai, meu Deus e vosso Deus”. 18Então Maria Madalena foi anunciar aos discípulos: “Eu vi o Senhor”, e contou o que Jesus lhe tinha dito.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-22",
+        "2024-07-22",
+        "2025-07-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 62, 2. 5",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Sois vós, ó Senhor, o meu Deus! Desde a aurora ansioso vos busco! Quero, pois, vos louvar pela vida, e elevar para vós minhas mãos!",
+      "textoLatim": "Deus, Deus meus, ad te de luce vígilo: et in nómine tuo levábo manus meas, allelúia. (Ps. 62, 2. 5)",
+      "melodia": "https://gradualromano.com.br/a/santa-maria-madalena-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-22",
+        "2024-07-22",
+        "2025-07-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Recebei, Senhor, os dons que vos apresentamos na festa de Santa Maria Madalena, cuja demonstração de amor vosso Filho acolheu com misericordiosa bondade. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-22",
+        "2024-07-22",
+        "2025-07-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "2Cor 5, 14-15",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "O amor de Cristo nos pressiona, para que os vivos não vivam para si mesmos, mas para aquele que por eles morreu e ressuscitou.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-22",
+        "2024-07-22",
+        "2025-07-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 15, 11",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Vós me ensinais vosso caminho para a vida, junto a vós, Senhor, felicidade sem limites.",
+      "textoLatim": "Notas mihi fecísti vias vitae: adimplébis me laetítia cum vultu tuo, Dómine. (Ps. 15, 11; ℣. Ps. 15, 1. 2. 3. 5. 6. 7. 8. 9. 10)",
+      "melodia": "https://gradualromano.com.br/a/1o-domingo-do-tempo-comum-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-22",
+        "2024-07-22",
+        "2025-07-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor, a sagrada comunhão nos vossos mistérios infunda em nós aquele amor perseverante que levou Santa Maria Madalena a jamais separar-se do Cristo, seu Mestre. Que vive e reina pelos séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-22",
+        "2024-07-22",
+        "2025-07-22"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-07-22",
+      "slot": "feria",
+      "descricao": "Festa (ordemDestaque 45) assume o dia; a féria estrutural tc-s16-qua (ordem 10) fica suprimida neste ano (sem conteúdo)."
+    }
+  ]
+}

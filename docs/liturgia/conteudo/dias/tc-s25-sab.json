@@ -1,0 +1,120 @@
+{
+  "slug": "tc-s25-sab",
+  "nome": "Sábado da 25ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Ecl 11, 9-12, 8",
+      "titulo": "Leitura do Livro do Eclesiastes",
+      "refrao": "",
+      "texto": "Leitura do Livro do Eclesiastes\n\n11, 9Alegra-te, jovem, na tua adolescência, e que o teu coração repouse no bem nos dias da tua juventude; segue as aspirações do teu coração e os desejos dos teus olhos; fica sabendo, porém, que de tudo isso Deus te pedirá contas. 10Tira a tristeza do teu coração, e afasta a malícia do teu corpo, pois a adolescência e a juventude são vaidade.12, 1Lembra-te do teu Criador nos dias da juventude, antes que venham os dias da desgraça e cheguem os anos dos quais dirás: “Não sinto prazer neles”; 2 — antes que se obscureçam o sol, a luz, a lua e as estrelas, e voltem as nuvens depois da chuva; 3quando os guardas da casa começarem a tremer, e se curvarem os homens robustos; quando as poucas mulheres cessarem de moer, e ficarem turvas as vistas das que olham pelas janelas 4e se fecharem as portas que dão para a rua; quando enfraquecer o ruído do moinho, e os homens se levantarem ao canto dos pássaros, e silenciarem as vozes das canções, 5e houver medo das alturas e sobressaltos no caminho, enquanto a amendoeira floresce, o gafanhoto se arrasta e a alcaparra perde o seu gosto, porque o homem se encaminha para a morada eterna, e os que choram já rondam pelas ruas; 6— antes que se rompa o cordão de prata e se despedace a taça de ouro, a jarra se parta na fonte, a roldana se arrebente no poço, 7— antes que volte o pó à terra, de onde veio, e o sopro de vida volte a Deus que o concedeu. 8Vaidade das vaidades, diz o Eclesiastes, tudo é vaidade.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-26"
+      ],
+      "observacao": "Ferial II. Ferial I (2025-09-27): Zc 2, 5-9. 14-15a."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Zc 2, 5-9. 14-15a",
+      "titulo": "Leitura da Profecia de Zacarias",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Zacarias\n\n5Levantei os olhos e eis que vi um homem com um cordel de medir na mão. 6Perguntei-lhe: “Aonde vais?” Respondeu-me: “Vou medir Jerusalém, para ver qual é a sua largura e o seu comprimento”.\n\n7Eis que apareceu o anjo que falava em mim, enquanto lhe vinha ao encontro um outro anjo, 8que lhe disse: “Corre a falar com esse moço, dizendo: A população de Jerusalém precisa ficar sem muralha, em vista da multidão de homens e animais que vivem no seu interior. 9Eu serei para ela, diz o Senhor, muralha de fogo ao seu redor, e mostrarei minha glória no meio dela. 14Rejubila, alegra-te, cidade de Sião, eis que venho para habitar no meio de ti, diz o Senhor. 15aMuitas nações se aproximarão do Senhor, naquele dia, e serão o seu povo. Habitarei no meio de ti”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-27"
+      ],
+      "observacao": "Ferial I (ano ímpar)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 89(90), 3-4. 5-6. 12-13. 14 e 17 (R. 1)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Ó Senhor, vós fostes sempre um refúgio para nós.",
+      "texto": "Vós fazeis voltar ao pó todo mortal, quando dizeis: “Voltai ao pó, filhos de Adão!” Pois mil anos para vós são como ontem, qual vigília de uma noite que passou.\nEles passam como o sono da manhã, são iguais à erva verde pelos campos: de manhã ela floresce vicejante, mas à tarde é cortada e logo seca.\nEnsinai-nos a contar os nossos dias, e dai ao nosso coração sabedoria! Senhor, voltai-vos! Até quando tardareis? Tende piedade e compaixão de vossos servos!\nSaciai-nos de manhã com vosso amor, e exultaremos de alegria todo o dia! Que a bondade do Senhor e nosso Deus repouse sobre nós e nos conduza! Tornai fecundo, ó Senhor, nosso trabalho.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/sWE8naD4470?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-26"
+      ],
+      "observacao": "Ferial II. Ferial I (2025-09-27): Jr 31, 10. 11-12ab. 13."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Jr 31, 10. 11-12ab. 13 (R. 10d)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor nos guardará qual pastor a seu rebanho.",
+      "texto": "Ouvi, nações, a palavra do Senhor e anunciai-a nas ilhas mais distantes: “Quem dispersou Israel, vai congregá-lo, e o guardará qual pastor a seu rebanho!”\nPois, na verdade, o Senhor remiu Jacó e o libertou do poder do prepotente. Voltarão para o monte de Sião, entre brados e cantos de alegria afluirão para as bênçãos do Senhor:\nEntão a virgem dançará alegremente, também o jovem e o velho exultarão; mudarei em alegria o seu luto, serei consolo e conforto após a guerra.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/Krgaas9nCuk?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-27"
+      ],
+      "observacao": "Ferial I (ano ímpar)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "2Tm 1, 10",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Jesus Cristo Salvador destruiu o mal e a morte; fez brilhar, pelo Evangelho, a luz e a vida imperecíveis.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-27",
+        "2026-09-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 9, 43b-45",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 43btodos estavam admirados com todas as coisas que Jesus fazia. Então Jesus disse a seus discípulos: 44“Prestai bem atenção às palavras que vou dizer: O Filho do Homem vai ser entregue nas mãos dos homens”. 45Mas os discípulos não compreendiam o que Jesus dizia. O sentido lhes ficava escondido, de modo que não podiam entender; e eles tinham medo de fazer perguntas sobre o assunto.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-27",
+        "2026-09-26"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

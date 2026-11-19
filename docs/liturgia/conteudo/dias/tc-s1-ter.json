@@ -1,0 +1,288 @@
+{
+  "slug": "tc-s1-ter",
+  "nome": "Terça-feira da 1ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Dn 7, 9. 10. 13. 14; Is 6, 1-3",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Vi um homem sentado num trono excelso; a multidão dos Anjos o adora, cantando a uma só voz: Eis aquele cujo nome e império permanecem eternamente.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-13"
+      ],
+      "observacao": "Extensão do 1º Domingo do TC (féria)."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR; Cf. Dn 7, 9. 10. 13. 14; Is 6, 1-3",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Vi um homem sentado num trono excelso; a multidão dos Anjos o adora, cantando a uma só voz: Eis aquele cujo nome e império permanecem eternamente.",
+      "textoLatim": "In excélso throno vidi sedére virum, quem adórat multitúdo angelórum, psalléntes in unum: ecce cuius impérii nomen est in aetérnum. Ps. Iubiláte Deo omnis terra: servíte Dómino in laetítia. (Cf. Dan. 7, 9. 10. 13. 14. et Is. 6, 1-3; ℣. Ps. 99)",
+      "melodia": "https://gradualromano.com.br/a/1o-domingo-do-tempo-comum-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Senhor, atendei com bondade paterna as preces do vosso povo suplicante, dai-lhe luz para ver o que deve ser feito e coragem para realizar o que viu. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Hb 2, 5-12",
+      "titulo": "Leitura da Carta aos Hebreus",
+      "refrao": "",
+      "texto": "Leitura da Carta aos Hebreus\n\n5Não foi aos anjos que Deus submeteu o mundo futuro, do qual estamos falando. 6A este respeito, porém, houve quem afirmasse: “O que é o homem, para dele te lembrares, ou o filho do homem, para com ele te ocupares?\n\n7Tu o fizeste um pouco menor que os anjos, de glória e honra o coroaste, 8e todas as coisas puseste debaixo de seus pés”. Se Deus lhe submeteu todas as coisas, nada deixou que não lhe fosse submisso. Atualmente, porém, ainda não vemos que tudo lhe esteja submisso. 9Jesus, a quem Deus fez pouco menor do que os anjos, nós o vemos coroado de glória e honra, por ter sofrido a morte. Sim, pela graça de Deus em favor de todos, ele provou a morte.\n\n10Convinha de fato que aquele, por quem e para quem todas as coisas existem, e que desejou conduzir muitos filhos à glória, levasse o iniciador da salvação deles à consumação, por meio de sofrimentos. 11Pois tanto Jesus, o Santificador, quanto os santificados, são descendentes do mesmo ancestral; por esta razão, ele não se envergonha de os chamar irmãos, 12dizendo: “Anunciarei o teu nome a meus irmãos; e no meio da assembleia te louvarei”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-01-12",
+        "2023-01-10",
+        "2025-01-14"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 8, 2a e 5. 6-7. 8-9 (R. cf. 7)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Destes domínio ao vosso Filho sobre tudo o que criastes.",
+      "texto": "Ó Senhor, nosso Deus, como é grande vosso nome por todo o universo! Perguntamos: “Senhor, que é o homem, para dele assim vos lembrardes e o tratardes com tanto carinho?”\nPouco abaixo de Deus o fizestes, coroando-o de glória e esplendor; vós lhe destes poder sobre tudo, vossas obras aos pés lhe pusestes:\nas ovelhas, os bois, os rebanhos, todo o gado e as feras da mata; passarinhos e peixes dos mares, todo ser que se move nas águas.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/H2akScQ2RYU?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-01-12",
+        "2023-01-10",
+        "2025-01-14"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Sm 1, 9-20",
+      "titulo": "Leitura do Primeiro Livro de Samuel",
+      "refrao": "",
+      "texto": "Leitura do Primeiro Livro de Samuel\n\nNaqueles dias, 9Ana levantou-se, depois de ter comido e bebido em Silo. Ora, o sacerdote Eli estava sentado em sua cadeira à porta do templo do Senhor. 10Ana, com o coração cheio de amargura, orou ao Senhor, derramando copiosas lágrimas. 11E fez a seguinte promessa, dizendo: “Senhor Todo-poderoso, se olhares para a aflição de tua serva e te lembrares de mim, se não te esqueceres da tua escrava e lhe deres um filho homem, eu o oferecerei a ti por todos os dias de sua vida, e não passará navalha sobre a sua cabeça”.\n\n12Como ela demorasse nas preces diante do Senhor, Eli observava o movimento de seus lábios. 13Ana, porém, apenas murmurava; os seus lábios se moviam, mas não se podia ouvir palavra alguma. Eli julgou que ela estivesse embriagada; 14por isso lhe disse: “Até quando estarás bêbada? Vai tirar essa bebedeira!”\n\n15Ana, porém, respondeu: “Não é isso, meu senhor! Sou apenas uma mulher muito infeliz; não bebi vinho, nem outra coisa que possa embebedar, mas desafoguei a minha alma na presença do Senhor. 16Não julgues a tua serva como uma mulher perdida, pois foi pelo excesso da minha dor e da minha aflição que falei até agora”.\n\n17Eli então lhe disse: “Vai em paz, e que o Deus de Israel te conceda o que lhe pediste”. 18Ela respondeu: “Que tua serva encontre graça diante dos teus olhos”. E a mulher foi embora, comeu e o seu semblante não era mais o mesmo. 19Na manhã seguinte, ela e seu marido levantaram-se muito cedo e, depois de terem adorado o Senhor, voltaram para sua casa em Ramá. Elcana uniu-se a Ana, sua mulher, e o Senhor lembrou-se dela. 20Ana concebeu e, no devido tempo, deu à luz um filho e chamou-o Samuel, porque – disse ela – “eu o pedi ao Senhor”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-13"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Sm 2, 1. 4-5. 6-7. 8abcd (R. 1a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Meu coração se alegrou em Deus, meu Salvador.",
+      "texto": "Exulta no Senhor meu coração, e se eleva a minha fronte no meu Deus; minha boca desafia os meus rivais porque me alegro com a vossa salvação.\nO arco dos fortes foi dobrado, foi quebrado, mas os fracos se vestiram de vigor. Os saciados se empregaram por um pão, mas os pobres e os famintos se fartaram. Muitas vezes deu à luz a que era estéril, mas a mãe de muitos filhos definhou.\nÉ o Senhor quem dá a morte e dá a vida, faz descer à sepultura e faz voltar; é o Senhor quem faz o pobre e faz o rico, é o Senhor quem nos humilha e nos exalta.\nO Senhor ergue do pó o homem fraco, e do lixo ele retira o indigente, para fazê-lo assentar-se com os nobres num lugar de muita honra e distinção.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/Tnk3wQ84b1c?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-13"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "1Ts 2, 13",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Acolhei a palavra de Deus não como palavra humana, mas como mensagem de Deus, o que ela é, em verdade!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 1, 21b-28",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\n21bEstando com seus discípulos em Cafarnaum, Jesus, num dia de sábado, entrou na sinagoga e começou a ensinar. 22Todos ficavam admirados com o seu ensinamento, pois ensinava como quem tem autoridade, não como os mestres da Lei.\n\n23Estava então na sinagoga um homem possuído por um espírito mau. Ele gritou: 24“Que queres de nós, Jesus Nazareno? Vieste para nos destruir? Eu sei quem tu és: tu és o Santo de Deus”. 25Jesus o intimou: “Cala-te e sai dele!”\n\n26Então o espírito mau sacudiu o homem com violência, deu um grande grito e saiu. 27E todos ficaram muito espantados e perguntavam uns aos outros: “O que é isto? Um ensinamento novo dado com autoridade: Ele manda até nos espíritos maus, e eles obedecem!” 28E a fama de Jesus logo se espalhou por toda parte, em toda a região da Galileia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 99, 1. 2",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Aclamai o Senhor, ó terra inteira, servi ao Senhor com alegria, ide a ele cantando jubilosos!",
+      "textoLatim": "Iubiláte Deo omnis terra: iubiláte Deo omnis terra, servíte Dómino in laetítia: intráte in conspéctu eius in exsultatióne, quia Dóminus ipse est Deus. (Ps. 99, 1. 2)",
+      "melodia": "https://gradualromano.com.br/a/1o-domingo-do-tempo-comum-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Possa agradar-vos, Senhor, a oferenda do vosso povo; ela nos obtenha a santificação e o que confiantes vos pedimos. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 35, 10",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Junto de vós, Senhor, está a fonte da vida, e em vossa luz veremos a luz.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 10, 10",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Eu vim para que tenham vida e a tenham em abundância, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-13"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 15, 11",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Vós me ensinais vosso caminho para a vida; junto a vós, felicidade sem limites, delícia eterna e alegria ao vosso lado!",
+      "textoLatim": "Notas mihi fecísti vias vitae: adimplébis me laetítia cum vultu tuo, Dómine. (Ps. 15, 11; ℣. Ps. 15, 1. 2. 5. 6. 8. 9. 10)",
+      "melodia": "https://gradualromano.com.br/a/1o-domingo-do-tempo-comum-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Deus todo-poderoso, que refazeis nossas forças pelos vossos sacramentos, nós vos pedimos a graça de vos servir por uma vida que vos seja agradável. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-13"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

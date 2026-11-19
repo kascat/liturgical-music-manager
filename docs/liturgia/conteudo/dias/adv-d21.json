@@ -1,0 +1,291 @@
+{
+  "slug": "adv-d21",
+  "nome": "Féria do Advento (21 de dezembro)",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Is 7, 14; 8, 10",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Eis que chega o Senhor dos senhores; e ele será chamado Emanuel, Deus conosco.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-21",
+        "2023-12-21",
+        "2022-12-21",
+        "2021-12-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 105, 4. 5. 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Lembrai-vos, ó Senhor, de mim, lembrai-vos, pelo amor que demonstrais ao vosso povo! Visitai-me com a vossa salvação, para que eu veja o bem-estar do vosso povo, e exulte na alegria dos eleitos, e me glorie com os que são vossa herança. Sl. Dai graças ao Senhor, porque ele é bom, porque eterna é a sua misericórdia! (Cf. LH: Sl 105, 4. 5. 1)",
+      "textoLatim": "Meménto nostri, Dómine, in beneplácito pópuli tui: vísita nos in salutári tuo, ad vidéndum in bonitáte electórum tuórum in laetítia gentis tuae, ut laudéris cum hereditáte tua. Ps. Confitémini Dómino quóniam bonus: quóniam in saéculum misericórdia eius. (Ps. 105, 4. 5. 1)",
+      "melodia": "https://gradualromano.com.br/a/4o-domingo-do-advento-entrada-sabado-abc-entre-17-e-24-de-dezembro",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-21",
+        "2022-12-21"
+      ],
+      "observacao": "Antífonas do Gradual de 17–24/12 variam conforme o DIA DA SEMANA do ano (o PT/gradualromano traz uma por dia da semana). Adotada a versão de 21/12/2022 e 2024 (Meménto nostri). Ver divergencias."
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ouvi com bondade, ó Senhor, as preces do vosso povo, para que, alegrando-nos hoje com a vinda do vosso Filho Unigênito em nossa carne, alcancemos o prêmio da vida eterna, quando ele vier em sua glória. Ele, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-21",
+        "2023-12-21",
+        "2022-12-21",
+        "2021-12-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Ct 2, 8-14",
+      "titulo": "Leitura do Livro do Cântico dos Cânticos",
+      "refrao": "",
+      "texto": "Leitura do Livro do Cântico dos Cânticos\n\n8É a voz do meu amado! Eis que ele vem saltando pelos montes, pulando sobre as colinas. 9O meu amado parece uma gazela, ou um cervo ainda novo. Eis que ele está de pé atrás de nossa parede, espiando pelas janelas, observando através das grades. 10O meu amado me fala dizendo: “Levanta-te, minha amada, minha rola, formosa minha, e vem! 11O inverno já passou, as chuvas pararam e já se foram. 12No campo aparecem as flores, chegou o tempo das canções, a rola já faz ouvir seu canto em nossa terra. 13Da figueira brotam os primeiros frutos, soltam perfume as vinhas em flor. Levanta-te, minha amada, formosa minha, e vem! 14Minha rola, que moras nas fendas da rocha, no esconderijo escarpado, mostra-me teu rosto, deixa-me ouvir tua voz! Pois a tua voz é tão doce, e gracioso o teu semblante”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-21",
+        "2023-12-21",
+        "2022-12-21",
+        "2021-12-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sf 3, 14-18a",
+      "titulo": "Leitura da Profecia de Sofonias (opção 2)",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Sofonias\n\n14Canta de alegria, cidade de Sião; rejubila, povo de Israel! Alegra-te e exulta de todo o coração, cidade de Jerusalém! 15O Senhor revogou a sentença contra ti, afastou teus inimigos; o rei de Israel é o Senhor, ele está no meio de ti, nunca mais temerás o mal. 16Naquele dia, se dirá a Jerusalém: “Não temas, Sião, não te deixes levar pelo desânimo! 17O Senhor, teu Deus, está no meio de ti, o valente guerreiro que te salva; ele exultará de alegria por ti, movido por amor; exultará por ti, entre louvores 18acomo nos dias de festa”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-21",
+        "2023-12-21",
+        "2022-12-21",
+        "2021-12-21"
+      ],
+      "observacao": "O PT apresenta a 1ª leitura de Ct 2,8-14 seguida da alternativa (\"Ou:\") Sf 3,14-18a.",
+      "opcao": 1
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 32(33), 2-3. 11-12. 20-21 (R. 1a e 3a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Ó justos, alegrai-vos no Senhor! Cantai para o Senhor um canto novo!",
+      "texto": "Dai graças ao Senhor ao som da harpa, na lira de dez cordas celebrai-o! Cantai para o Senhor um canto novo, com arte sustentai a louvação!\nMas os desígnios do Senhor são para sempre, e os pensamentos que ele traz no coração, de geração em geração, vão perdurar. Feliz o povo cujo Deus é o Senhor, e a nação que escolheu por sua herança!\nNo Senhor nós esperamos confiantes, porque ele é nosso auxílio e proteção! Por isso o nosso coração se alegra nele, seu santo nome é nossa única esperança.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/gHvFdgCuUTs?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-21",
+        "2023-12-21",
+        "2022-12-21",
+        "2021-12-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Ó Emanuel, sois nosso Rei e Orientador: vinde salvar-nos, ó Senhor e nosso Deus!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-21",
+        "2023-12-21",
+        "2022-12-21",
+        "2021-12-21"
+      ],
+      "observacao": "O PT não traz referência."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 1, 39-45",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "39Naqueles dias, Maria partiu para a região montanhosa, dirigindo-se, apressadamente, a uma cidade da Judeia. 40Entrou na casa de Zacarias e cumprimentou Isabel. 41Quando Isabel ouviu a saudação de Maria, a criança pulou no seu ventre e Isabel ficou cheia do Espírito Santo. 42Com um grande grito, exclamou: “Bendita és tu entre as mulheres e bendito é o fruto do teu ventre!” 43Como posso merecer que a mãe do meu Senhor me venha visitar? 44Logo que a tua saudação chegou aos meus ouvidos, a criança pulou de alegria no meu ventre. 45“Bem-aventurada aquela que acreditou, porque será cumprido o que o Senhor lhe prometeu”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-21",
+        "2023-12-21",
+        "2022-12-21",
+        "2021-12-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Ouve, Israel: Eis que eu, o Senhor, venho e absolvo os pecados do teu povo. (Tradução Direta)",
+      "textoLatim": "Audi, Israel: Ecce vénio, ego Dóminus, et absólvo peccáta plebis tuae.",
+      "melodia": "https://gradualromano.com.br/a/4o-domingo-do-advento-ofertorio-sabado-abc-entre-17-e-24-de-dezembro",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-21",
+        "2022-12-21"
+      ],
+      "observacao": "Ofertório do Gradual de 17–24/12 — varia por dia da semana. Adotada a versão de 2022/2024 (Audi, Israel). Ver divergencias."
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Acolhei com bondade, Senhor misericordioso, estes dons que destes à vossa Igreja para que vos fossem oferecidos; o vosso poder os transforme em sacramento da nossa salvação. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-21",
+        "2023-12-21",
+        "2022-12-21",
+        "2021-12-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Lc 1, 45",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Feliz és tu que acreditaste, porque se cumprirá o que te foi dito da parte do Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-21",
+        "2023-12-21",
+        "2022-12-21",
+        "2021-12-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Hab 3, 3; Sl 84",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Vinde, Senhor, e não tardeis: perdoai os pecados do Vosso povo. (Tradução Direta)",
+      "textoLatim": "Veni, Dómine, et noli tardáre: reláxa facínora plebis tuae. (Cf. Hab. 3, 3; ℣. Ps. 84, 2. 3. 4. 5. 7. 8. 10. 11. 12. 14)",
+      "melodia": "https://gradualromano.com.br/a/4o-domingo-do-advento-comunhao-sabado-abc-entre-17-e-24-de-dezembro",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-21",
+        "2022-12-21"
+      ],
+      "observacao": "Comunhão do Gradual de 17–24/12 — varia por dia da semana. Adotada a versão de 2022/2024 (Veni, Dómine). Ver divergencias."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Ó Senhor, que a participação nestes divinos mistérios fortaleça sempre o vosso povo para que, dedicando-se ao vosso serviço, receba a plenitude da salvação. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-21",
+        "2023-12-21",
+        "2022-12-21",
+        "2021-12-21"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2021-12-21/2022-12-21/2023-12-21/2024-12-21",
+      "slot": "antifona_entrada(gradual)/antifona_ofertorio/antifona_comunhao(gradual)",
+      "descricao": "As antífonas do Gradual dos dias 17–24/12 são atribuídas por DIA DA SEMANA (o gradualromano traz uma por dia, na semana «entre 17 e 24 de dezembro»), mas o slug é por DATA. Assim, 21/12 muda conforme o ano: entrada gradual — 2021 (terça) Veni et ostende/Sl 79; 2022 (quarta) e 2024 (sábado) Meménto nostri/Sl 105; 2023 (quinta) Prope es tu/Sl 118. Ofertório — 2021 Exsúlta satis/Zc 9,9; 2022/2024 Audi, Israel; 2023 Confortámini/Is 35,4. Comunhão — 2021 Exsultávit ut gigas/Sl 18; 2022/2024 Veni, Dómine/Hab 3,3; 2023 Ecce Dóminus véniet/Zc 14,5.7. Adotada a versão majoritária (2022/2024)."
+    },
+    {
+      "data": "2021-12-21",
+      "slot": "coleta/sobre_oferendas/apos_comunhao",
+      "descricao": "Redações mais antigas (2021/2022); adotada a redação vigente do Missal (2023/2024)."
+    }
+  ]
+}

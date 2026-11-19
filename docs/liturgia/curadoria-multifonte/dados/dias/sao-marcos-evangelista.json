@@ -1,0 +1,298 @@
+{
+  "slug": "sao-marcos-evangelista",
+  "nome": "São Marcos, evangelista",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 16, 15",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Ide pelo mundo inteiro e anunciai o Evangelho a toda criatura, aleluia!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-25",
+        "2026-04-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: 4Esd 2, 36-37; Cf. LH: Sl 77, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Acolhei a alegria da vossa glória dando graças a Deus, que vos chamou ao seu reino celestial, aleluia. (Cf. MR: 4Esd 2, 36-37) Sl. Escuta, ó meu povo, a minha Lei, ouve atento as palavras que eu te digo. (Cf. LH: Sl. 77, 1)",
+      "textoLatim": "Accípite iucunditátem glóriae vestrae, allelúia: grátias agéntes Deo, allelúia: qui vos ad caeléstia regna vocávit, allelúia, allelúia, allelúia. Ps. Atténdite pópule meus legem meam: inclináte aurem vestram in verba oris mei. (4 Esdr. 2, 36. 37; Ps. 77)",
+      "melodia": "https://gradualromano.com.br/a/sao-marcos-evangelista-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-25",
+        "2026-04-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, que glorificastes São Marcos, vosso evangelista, com a graça de pregar o Evangelho, concedei-nos progredir de tal modo em seus ensinamentos que sigamos fielmente os passos de Cristo. Ele, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-25",
+        "2026-04-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "1Pd 5, 5b-14",
+      "titulo": "Leitura da Primeira Carta de São Pedro",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Pedro\n\nCaríssimos, 5brevesti-vos todos de humildade no relacionamento mútuo, porque Deus resiste aos soberbos, mas dá a sua graça aos humildes. 6Rebaixai-vos, pois, humildemente, sob a poderosa mão de Deus, para que, na hora oportuna, ele vos exalte. 7Lançai sobre ele toda a vossa preocupação, pois é ele quem cuida de vós. 8Sede sóbrios e vigilantes. O vosso adversário, o diabo, rodeia como um leão a rugir, procurando a quem devorar. 9Resisti-lhe, firmes na fé, certos de que iguais sofrimentos atingem também os vossos irmãos pelo mundo afora. 10Depois de terdes sofrido um pouco, o Deus de toda a graça, que vos chamou para a sua glória eterna, em Cristo, vos restabelecerá e vos tornará firmes, fortes e seguros.\n\n11A ele pertence o poder, pelos séculos dos séculos. Amém. 12Por meio de Silvano, que considero um irmão fiel junto de vós, envio-vos esta breve carta, para vos exortar e para atestar que esta é a verdadeira graça de Deus, na qual estais firmes. 13A Igreja que está em Babilônia, eleita como vós, vos saúda, como também, Marcos, o meu filho. 14Saudai-vos uns aos outros com o abraço do amor fraterno. A paz esteja com todos vós que estais em Cristo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-25",
+        "2026-04-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 88(89), 2-3. 6-7. 16-17 (R. cf. 2a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Ó Senhor, eu cantarei eternamente o vosso amor.",
+      "texto": "Ó Senhor, eu cantarei eternamente o vosso amor, de geração em geração eu cantarei vossa verdade! Porque dissestes: “O amor é garantido para sempre!” E a vossa lealdade é tão firme como os céus.\nAnuncia o firmamento vossas grandes maravilhas, e o vosso amor fiel, a assembleia dos eleitos, pois, quem pode, lá nas nuvens ao Senhor se comparar e quem pode, entre seus anjos, ser a ele semelhante?\nQuão feliz é aquele povo que conhece a alegria; seguirá pelo caminho, sempre à luz de vossa face! Exultará de alegria em vosso nome dia a dia, e com grande entusiasmo exaltará vossa justiça.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/MxiA8DIpXf4?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-25",
+        "2026-04-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "1Cor 1, 23a. 24b",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "É Cristo que anunciamos, Jesus Cristo, o Crucificado, poder e sabedoria de Deus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-25",
+        "2026-04-25"
+      ],
+      "observacao": "O PT traz '1Cor 23a. 24b' (sem capítulo); normalizado para 1Cor 1, 23a. 24b."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 16, 15-20",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, Jesus se manifestou aos onze discípulos, 15e disse-lhes: “Ide pelo mundo inteiro e anunciai o Evangelho a toda criatura! 16Quem crer e for batizado será salvo. Quem não crer será condenado. 17Os sinais que acompanharão aqueles que crerem serão estes: expulsarão demônios em meu nome, falarão novas línguas; 18se pegarem em serpentes ou beberem algum veneno mortal não lhes fará mal algum; quando impuserem as mãos sobre os doentes, eles ficarão curados”.\n\n19Depois de falar com os discípulos, o Senhor Jesus foi levado ao céu, e sentou-se à direita de Deus. 20Os discípulos então saíram e pregaram por toda parte. O Senhor os ajudava e confirmava sua palavra por meio dos sinais que a acompanhavam.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-25",
+        "2026-04-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 88, 6",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Anuncia o firmamento vossas grandes maravilhas, e o vosso amor fiel, a assembleia dos eleitos, aleluia, aleluia.",
+      "textoLatim": "Confitebúntur caeli mirabília tua Dómine, et veritátem tuam in ecclésia sanctórum, allelúia, allelúia. (Ps. 88, 6)",
+      "melodia": "https://gradualromano.com.br/a/sao-marcos-evangelista-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-25",
+        "2026-04-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 18, 5",
+      "titulo": "Antífona do Ofertório (opção 2)",
+      "refrao": "",
+      "texto": "Seu som ressoa e se espalha em toda a terra, chega aos confins do universo a sua voz.",
+      "textoLatim": "In omnem terram exívit sonus eórum: et in fines orbis terrae verba eórum. Allelúia. (Ps. 18, 5)",
+      "melodia": "https://gradualromano.com.br/a/sao-marcos-evangelista-ofertorio-abc-2",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-25",
+        "2026-04-25"
+      ],
+      "observacao": "Segunda opção do Gradual, introduzida por 'Ou:'.",
+      "opcao": 1
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Ao celebrarmos a glória de São Marcos, nós vos oferecemos, Senhor, este sacrifício de louvor e vos suplicamos humildemente que a pregação do Evangelho sempre floresça em vossa Igreja. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-25",
+        "2026-04-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 28, 20",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Eis que estarei convosco todos os dias, até o fim do mundo, diz o Senhor, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-25",
+        "2026-04-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Mc 16, 17. 18",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Eis os sinais que acompanharão aqueles que crerem: expulsarão demônios em meu nome; e quando impuserem as mãos sobre os doentes, estes ficarão curados.",
+      "textoLatim": "Signa eos qui in me credunt, haec sequéntur: daemónia eícient: super aegros manus impónent, et bene habébunt. Allelúia. (Mc. 16, 17. 18; ℣. Ps. 88)",
+      "melodia": "https://gradualromano.com.br/a/sao-marcos-evangelista-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-25",
+        "2026-04-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Mt 28, 18. 19",
+      "titulo": "Antífona da Comunhão (Gradual, opção 2)",
+      "refrao": "",
+      "texto": "Foi-me dada toda a autoridade no céu e na terra, aleluia. Ide, pois, e fazei discípulos todos os povos, batizando-os em nome do Pai, do Filho e do Espírito Santo, aleluia, aleluia.",
+      "textoLatim": "Data est mihi omnis potéstas in caelo et in terra, allelúia: eúntes, docéte omnes gentes, baptizántes eos in nómine Patris, et Fílii, et Spíritus Sancti, allelúia, allelúia. (Mt. 28, 18. 19; ℣. Ps. 77, 1. 3-4a. 23. 24. 25. 27)",
+      "melodia": "https://gradualromano.com.br/a/sao-marcos-evangelista-comunhao-abc-2",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-25",
+        "2026-04-25"
+      ],
+      "observacao": "Segunda opção do Gradual, introduzida por 'Ou:'.",
+      "opcao": 1
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Deus todo-poderoso, o dom recebido do vosso altar nos santifique e nos torne firmes na fidelidade ao Evangelho que São Marcos pregou. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-25",
+        "2026-04-25"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-04-25",
+      "slot": "aclamacao",
+      "descricao": "O PT traz a referência '1Cor 23a. 24b' (sem o capítulo); normalizada para '1Cor 1, 23a. 24b'."
+    },
+    {
+      "data": "2026-04-25",
+      "slot": "dia",
+      "descricao": "Festa de São Marcos (mensagem/festa) que assume o dia: a féria pas-s3-sab (Sábado da 3ª Semana da Páscoa) fica suprimida em 2026 e não recebe conteúdo neste ano."
+    },
+    {
+      "data": "2025-04-25",
+      "slot": "dia",
+      "descricao": "Em 2025 a Festa de São Marcos foi suprimida: 25/04 caiu na Oitava da Páscoa (6ª feira na Oitava, grau Solenidade), que assume o dia. Nenhum texto próprio do santo neste ano."
+    }
+  ]
+}

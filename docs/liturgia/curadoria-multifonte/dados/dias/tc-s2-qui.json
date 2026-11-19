@@ -1,0 +1,143 @@
+{
+  "slug": "tc-s2-qui",
+  "nome": "Quinta-feira da 2ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Sm 18, 6-9; 19, 1-7",
+      "titulo": "Leitura do Primeiro Livro de Samuel",
+      "refrao": "",
+      "texto": "Leitura do Primeiro Livro de Samuel\n\n18, 6Naqueles dias, quando Davi voltou, depois de ter matado o filisteu, as mulheres de todas as cidades de Israel saíram ao encontro do rei Saul, dançando e cantando alegremente ao som de tamborins e címbalos. 7E, enquanto dançavam, diziam em coro: “Saul matou mil, mas Davi matou dez mil”. 8Saul ficou muito encolerizado com isto e não gostou nada da canção, dizendo: “A Davi deram dez mil, e a mim somente mil. Que lhe falta ainda, senão a realeza?” 9E, a partir daquele dia, não olhou mais para Davi com bons olhos.\n\n19, 1Saul falou a Jônatas, seu filho, e a todos os seus servos sobre sua intenção de matar Davi. Mas Jônatas, filho de Saul, amava profundamente Davi, 2e preveniu-o a respeito disso, dizendo: “Saul, meu pai, procura matar-te; portanto, toma cuidado amanhã de manhã, e fica oculto em um esconderijo. 3Eu mesmo sairei em companhia de meu pai, no campo, onde estiveres, e lhe falarei de ti, para ver o que ele diz, e depois te avisarei de tudo o que eu souber”.\n\n4Então Jônatas falou bem de Davi a Saul, seu pai, e acrescentou: “Não faças mal algum ao teu servo Davi, porque ele nunca te ofendeu. Ao contrário, o que ele tem feito foi muito proveitoso para ti. 5Arriscou a sua vida, matando o filisteu, e o Senhor deu uma grande vitória a todo o Israel. Tu mesmo foste testemunha e te alegraste. Por que, então, pecarias, derramando sangue inocente e mandando matar Davi sem motivo?”\n\n6Saul, ouvindo isto, e aplacado com as razões de Jônatas, jurou: “Pela vida do Senhor, ele não será morto!” 7Então Jônatas chamou Davi e contou-lhe tudo isto. Levou-o em seguida a Saul, para que ele retomasse o seu lugar, como antes.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-22"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Hb 7, 25-8, 6",
+      "titulo": "Leitura da Carta aos Hebreus",
+      "refrao": "",
+      "texto": "Leitura da Carta aos Hebreus\n\nIrmãos, 25Jesus é capaz de salvar para sempre aqueles que, por seu intermédio, se aproximam de Deus. Ele está sempre vivo para interceder por eles. 26Tal é precisamente o sumo sacerdote que nos convinha: santo, inocente, sem mancha, separado dos pecadores e elevado acima dos céus. 27Ele não precisa, como os sumos sacerdotes, oferecer sacrifícios em cada dia, primeiro por seus próprios pecados e depois pelos do povo. Ele já o fez uma vez por todas, oferecendo-se a si mesmo.\n\n28A Lei, com efeito, constituiu sumos sacerdotes sujeitos à fraqueza, enquanto a palavra do juramento, que veio depois da Lei, constituiu alguém que é Filho, perfeito para sempre. 8, 1O tema mais importante da nossa exposição é este: temos um sumo sacerdote tão grande, que se assentou à direita do trono da majestade, nos céus. 2Ele é ministro do Santuário e da Tenda verdadeira, armada pelo Senhor, e não por mão humana.\n\n3Todo sumo sacerdote, com efeito, é constituído para oferecer dádivas e sacrifícios; portanto, é necessário que tenha algo a oferecer. 4Na verdade, se Cristo estivesse na terra, não seria nem mesmo sacerdote, pois já existem os que oferecem dádivas de acordo com a Lei. 5Estes celebram um culto que é cópia e sombra das realidades celestes, como foi dito a Moisés, quando estava para executar a construção da Tenda: “Vê, faze tudo segundo o modelo que te foi mostrado sobre a montanha”.\n\n6Agora, porém, Cristo possui um ministério superior. Pois ele é o mediador de uma aliança bem melhor, baseada em promessas melhores.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-01-19"
+      ],
+      "observacao": "Ferial I. Confirmado em 2025-01-23 (ímpar)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 55(56), 2-3. 9-10. 11-13 (R. 5bc)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "É no Senhor que eu confio e nada temo!",
+      "texto": "Tende pena e compaixão de mim, ó Deus, pois há tantos que me calcam sob os pés, e agressores me oprimem todo dia! Meus inimigos de contínuo me espezinham, são numerosos os que lutam contra mim!\nDo meu exílio registrastes cada passo, em vosso odre recolhestes cada lágrima, e anotastes tudo isso em vosso livro. Meus inimigos haverão de recuar em qualquer dia em que eu vos invocar; tenho certeza: o Senhor está comigo!\nConfio em Deus e louvarei sua promessa. É no Senhor que eu confio e nada temo: que poderia contra mim um ser mortal? Devo cumprir, ó Deus, os votos que vos fiz, e vos oferto um sacrifício de louvor.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/-jKX6X-DckQ?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 39(40), 7-8a. 8b-9. 10. 17 (R. cf. 8a. 9a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Eis que venho fazer, com prazer, a vossa vontade, Senhor!",
+      "texto": "Sacrifício e oblação não quisestes, mas abristes, Senhor, meus ouvidos; não pedistes ofertas nem vítimas, holocaustos por nossos pecados, e então eu vos disse: “Eis que venho!”\nSobre mim está escrito no livro: “Com prazer faço a vossa vontade, guardo em meu coração vossa lei!”\nBoas novas de vossa justiça anunciei numa grande assembleia; vós sabeis: não fechei os meus lábios!\nMas se alegre e em vós rejubile todo ser que vos busca, Senhor! Digam sempre: “É grande o Senhor!” os que buscam em vós seu auxílio.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/pD9ypio5bvc?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-01-19"
+      ],
+      "observacao": "Ferial I. Confirmado em 2025-01-23 (ímpar)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. 2Tm 1, 10",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Jesus Cristo Salvador destruiu o mal e a morte; fez brilhar pelo Evangelho a luz e a vida imperecíveis.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 3, 7-12",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 7Jesus se retirou para a beira do mar, junto com seus discípulos. Muita gente da Galileia o seguia. 8E também muita gente da Judeia, de Jerusalém, da Idumeia, do outro lado do Jordão, dos territórios de Tiro e Sidônia, foi até Jesus, porque tinham ouvido falar de tudo o que ele fazia. 9Então Jesus pediu aos discípulos que lhe providenciassem uma barca, por causa da multidão, para que não o comprimisse. 10Com efeito, Jesus tinha curado muitas pessoas, e todos os que sofriam de algum mal jogavam-se sobre ele para tocá-lo. 11Vendo Jesus, os espíritos maus caíam a seus pés, gritando: “Tu és o Filho de Deus!” 12Mas Jesus ordenava severamente para não dizerem quem ele era.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Lc 6, 17b. 18. 19",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Muitos dos seus discípulos e uma grande multidão do povo vieram para ouvi-lo e serem curados de suas doenças. Também os atormentados por espíritos impuros eram curados. E toda a multidão tentava tocar nele, porque dele saía uma força que curava a todos.",
+      "textoLatim": "Multitúdo languéntium, et qui vexabántur a spirítibus immúndis, veniébant ad eum: quia virtus de illo exíbat, et sanábat omnes. (Lc 6, 17. 18.19; ℣. Ps. 33, 2. 6. 16. 18. 19. 20. 21. 23)",
+      "melodia": "https://gradualromano.com.br/a/2o-domingo-do-tempo-comum-comunhao-feria-5-custom-2",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-22"
+      ],
+      "observacao": "Gradual próprio da féria (5ª feira), distinto da antífona da comunhão do domingo."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-01-22",
+      "slot": "memoria",
+      "descricao": "São Vicente, diácono e mártir (memória facultativa) foi comemorado sem texto próprio no PT; a féria tc-s2-qui é que tem a liturgia do dia."
+    }
+  ]
+}

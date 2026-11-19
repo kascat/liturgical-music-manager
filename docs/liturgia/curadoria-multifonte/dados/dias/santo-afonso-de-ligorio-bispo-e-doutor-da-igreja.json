@@ -1,0 +1,218 @@
+{
+  "slug": "santo-afonso-de-ligorio-bispo-e-doutor-da-igreja",
+  "nome": "Santo Afonso de Ligório, bispo e doutor da Igreja",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Ez 34, 11. 23-24",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Visitarei minhas ovelhas, diz o Senhor, e suscitarei um pastor que as apascentará; eu, o Senhor, serei o seu Deus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-01",
+        "2026-08-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Lc 12, 42",
+      "titulo": "Antífona de entrada (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Servo fiel e prudente, a quem o Senhor confiou a sua família para dar-lhes na hora certa a sua porção de trigo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-01",
+        "2026-08-01"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MRQ; Cf. LH: Sl 18, 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "A lei do Senhor é irrepreensível e fortalece as almas: O testemunho do Senhor é seguro, e dá sabedoria aos simples. Ps. Os céus proclamam a glória do Senhor, e o firmamento, a obra de suas mãos.",
+      "textoLatim": "Lex Dómini irreprehensíbilis, convértens ánimas: testimónium Dei fidéle, sapiéntiam praestans párvulis. Ps. Caeli enárrant glóriam Dei: et ópera mánuum eius annúntiat firmaméntum. (Ps. 18, 8 et 2)",
+      "melodia": "https://gradualromano.com.br/a/santo-afonso-maria-de-ligorio-bispo-e-doutor-da-igreja-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-01",
+        "2026-08-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, que despertais continuamente em vossa Igreja novos exemplos de virtude, dai-nos seguir de tal modo os passos do bispo Santo Afonso Maria de Ligório, em seu zelo pela salvação de todos, que alcancemos com ele o prêmio no céu. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-01",
+        "2026-08-01"
+      ],
+      "observacao": "A fonte traz 'céu.Por' (sem espaço); normalizado."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 88, 21. 22",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Encontrei e escolhi a Davi, meu servidor, e o ungi, para ser rei, com meu óleo consagrado. Estará sempre com ele minha mão onipotente, e meu braço poderoso há de ser a sua força.",
+      "textoLatim": "Invéni David servum meum, óleo sancto unxi eum: manus enim mea auxiliábitur ei, et bráchium meum confortábit eum. (Ps. 88, 21. 22)",
+      "melodia": "https://gradualromano.com.br/a/santo-afonso-maria-de-ligorio-bispo-e-doutor-da-igreja-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-01",
+        "2026-08-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, acendei com bondade em nossos corações o fogo do Espírito Santo, que concedestes a Santo Afonso Maria de Ligório ao celebrar estes mistérios e oferecer-se a si mesmo como oferenda santa. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-01",
+        "2026-08-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 15, 16",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Não fostes vós que me escolhestes, diz o Senhor, fui eu que vos escolhi e vos designei para irdes e produzirdes fruto e para que o vosso fruto permaneça.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-01",
+        "2026-08-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Lc 12, 36-37",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Feliz o servo que o Senhor, ao chegar e bater à porta, encontrar acordado.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-01",
+        "2026-08-01"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 10, 7",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Porque justo é nosso Deus, o Senhor ama a justiça. Quem tem reto coração há de ver a sua face.",
+      "textoLatim": "Iustus Dóminus, et iustítias diléxit: aequitátem vidit vultus eius. (Ps. 10, 7; ℣. Ps. 10, 1. 2. 3. 4ab. 4cd. 5)",
+      "melodia": "https://gradualromano.com.br/a/santo-afonso-maria-de-ligorio-bispo-e-doutor-da-igreja-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-01",
+        "2026-08-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Ó Deus, que nos destes Santo Afonso Maria de Ligório como fiel ministro e pregador de tão grande sacramento, concedei que os vossos fiéis recebam com frequência a santa Eucaristia e, recebendo-a, vos louvem para sempre. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-01",
+        "2026-08-01"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-08-01",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras ferais do dia (Jr 26, 11-16. 24 / Sl 68 / Mt 5, 10 / Mt 14, 1-12) atribuídas à féria tc-s17-sab; a memória tem apenas antífonas e orações próprias."
+    },
+    {
+      "data": "2025-08-01",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras ferais do dia (Lv 23, 1. 4-11. 15-16. 27. 34b-37 / Sl 80 / 1Pd 1, 25 / Mt 13, 54-58) atribuídas à féria tc-s17-sex; a memória tem apenas antífonas e orações próprias."
+    }
+  ],
+  "categorias": [
+    "comum-pastores",
+    "comum-doutores"
+  ]
+}

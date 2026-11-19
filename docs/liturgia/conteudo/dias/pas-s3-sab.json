@@ -1,0 +1,275 @@
+{
+  "slug": "pas-s3-sab",
+  "nome": "Sábado da 3ª Semana da Páscoa",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cl 2, 12",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Com Cristo fostes sepultados no Batismo; com ele também fostes ressuscitados, por meio da fé no poder de Deus, que ressuscitou a Cristo dentre os mortos, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-20",
+        "2025-05-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 65, 1-2; Cf. LH: Sl 65, 3",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Aclamai a Deus, terra inteira, cantai salmos a seu nome, glorificai-o com louvores, aleluia. (Cf. MR: Sl 65, 1-2) Sl. Dizei a Deus: Como são grandes vossas obras! Pela grandeza e o poder de vossa força, vossos próprios inimigos vos bajulam. (Cf. LH: Sl 65, 3)",
+      "textoLatim": "Iubiláte Deo omnis terra, allelúia: psalmum dícite nómini eius, allelúia: date glóriam laudi eius, allelúia, allelúia, allelúia. Ps. Dícite Deo, quam terribília sunt ópera tua, Dómine! In multitúdine virtútis tuae mentiéntur tibi inimíci tui. (Ps. 65, 1. 2. 3)",
+      "melodia": "https://gradualromano.com.br/a/3o-domingo-da-pascoa-entrada-sabado-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-20",
+        "2025-05-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, que renovastes na fonte do Batismo os que creem em vós, protegei os que renasceram em Cristo para que, vencidos os ataques do erro, permaneçam fiéis à graça da vossa bênção. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-20",
+        "2025-05-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "At 9, 31-42",
+      "titulo": "Leitura dos Atos dos Apóstolos",
+      "refrao": "",
+      "texto": "Leitura dos Atos dos Apóstolos\n\nNaqueles dias, 31a Igreja vivia em paz em toda a Judeia, Galileia e Samaria. Ela consolidava-se e progredia no temor do Senhor e crescia em número com a ajuda do Espírito Santo.\n\n32Pedro percorria todos os lugares; e visitou também os fiéis que moravam em Lida. 33Encontrou aí um homem chamado Enéias, que estava paralítico e, há oito anos, jazia numa cama. 34Pedro disse-lhe: “Enéias, Jesus Cristo te cura! Levanta-te e arruma a tua cama!” Imediatamente Enéias se levantou. 35Todos os habitantes de Lida e da região do Saron viram isso e se converteram ao Senhor.\n\n36Em Jope, havia uma discípula chamada Tabita, nome que quer dizer Gazela. Eram muitas as boas obras que fazia e as esmolas que dava. 37Naqueles dias ela ficou doente e morreu. Então lavaram seu corpo e o colocaram no andar superior da casa. 38Como Lida ficava perto de Jope, e ouvindo dizer que Pedro estava lá, os discípulos mandaram dois homens com um recado: “Vem depressa até nós!”\n\n39Pedro partiu imediatamente com eles. Assim que chegou, levaram-no ao andar superior, onde todas as viúvas foram ao seu encontro. Chorando, elas mostravam a Pedro as túnicas e mantos que Tabita havia feito, quando vivia com elas. 40Pedro mandou que todos saíssem. Em seguida, pôs-se de joelhos e rezou. Depois, voltou-se para o corpo e disse: “Tabita, levanta-te!” Ela então abriu os olhos, viu Pedro e sentou-se. 41Pedro deu-lhe a mão e ajudou-a a levantar-se. Depois chamou os fiéis e as viúvas e apresentou-lhes Tabita viva. 42O fato ficou conhecido em toda a cidade de Jope e muitos acreditaram no Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-20",
+        "2025-05-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 115(116B), 12-13. 14-15. 16-17 (R. 12)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Que poderei retribuir ao Senhor Deus, por tudo aquilo que ele fez em meu favor?",
+      "texto": "Que poderei retribuir ao Senhor Deus, por tudo aquilo que ele fez em meu favor? Elevo o cálice da minha salvação, invocando o nome santo do Senhor.\nVou cumprir minhas promessas ao Senhor na presença de seu povo reunido. É sentida por demais pelo Senhor a morte de seus santos, seus amigos.\nEis que sou o vosso servo, ó Senhor, vosso servo que nasceu de vossa serva; mas me quebrastes os grilhões da escravidão! Por isso oferto um sacrifício de louvor, invocando o nome santo do Senhor.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/JKdTAez0baE?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-20",
+        "2025-05-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 6, 63c. 68c",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Senhor, tuas palavras são espírito, são vida; só tu tens palavras de vida eterna!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-20",
+        "2025-05-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 6, 60-69",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\nNaquele tempo, 60muitos dos discípulos de Jesus, que o escutaram, disseram: “Esta palavra é dura. Quem consegue escutá-la?” 61Sabendo que seus discípulos estavam murmurando por causa disso mesmo, Jesus perguntou: “Isto vos escandaliza? 62E quando virdes o Filho do Homem subindo para onde estava antes? 63O Espírito é que dá vida, a carne não adianta nada. As palavras que vos falei são espírito e vida. 64Mas entre vós há alguns que não creem”. Jesus sabia, desde o início, quem eram os que não tinham fé e quem havia de entregá-lo.\n\n65E acrescentou: “É por isso que vos disse: ninguém pode vir a mim a não ser que lhe seja concedido pelo Pai”. 66A partir daquele momento, muitos discípulos voltaram atrás e não andavam mais com ele. 67Então, Jesus disse aos doze: “Vós também quereis ir embora?” 68Simão Pedro respondeu: “A quem iremos, Senhor? Tu tens palavras de vida eterna. 69Nós cremos firmemente e reconhecemos que tu és o Santo de Deus”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-20",
+        "2025-05-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 145, 1-2",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Bendize, minh’alma, ao Senhor! Bendirei ao Senhor toda a vida, cantarei ao meu Deus sem cessar!",
+      "textoLatim": "Lauda ánima mea Dóminum: laudábo Dóminum in vita mea: psallam Deo meo, quámdiu ero, allelúia. (Ps. 145, 2)",
+      "melodia": "https://gradualromano.com.br/a/3o-domingo-da-pascoa-ofertorio-sabado-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-20",
+        "2025-05-10"
+      ],
+      "observacao": "Em 2025 o PT acrescentou ', aleluia!' ao final do vernáculo (mantida a forma 2024)."
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, aceitai compassivo as oferendas da vossa família e concedei que, sob o auxílio de vossa proteção, não percamos os dons que nos destes e alcancemos os bens eternos. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-20",
+        "2025-05-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Jo 17, 20-21",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Pai, rogo por eles, para que sejam um em nós, a fim de que o mundo creia que tu me enviaste, diz o Senhor, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-20",
+        "2025-05-10"
+      ],
+      "observacao": "Redação anterior do PT (2021/2022): 'Pai, eu te rogo por eles...'."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Cf. MR: Jo 21, 15. 17",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Simão, filho de João, tu me amas mais do que estes? Senhor, tu sabes tudo; tu sabes que eu te amo.",
+      "textoLatim": "Simon Ioánnis, díligis me plus his? Dómine, tu ómnia nosti: tu scis, Dómine, quia amo te. Allelúia. (Io. 21, 15. 17; ℣. Ps. 33)",
+      "melodia": "https://gradualromano.com.br/a/3o-domingo-da-pascoa-comunhao-sabado-a-2-2",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-05-10",
+        "2022-05-07"
+      ],
+      "observacao": "Gradual próprio do ciclo C (como nas demais férias da 3ª semana); no ciclo B o PT trouxe 'Cantáte Dómino (Sl 95, 2)' (2024-04-20). Em 2023-04-29 (A) a memória de Santa Catarina de Sena trouxe o próprio gradual."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 95, 2",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Cantai ao Senhor Deus, aleluia. Cantai ao Senhor Deus, ó terra inteira! Cantai e bendizei seu santo nome! Dia após dia anunciai sua salvação, aleluia, aleluia.",
+      "textoLatim": "Cantáte Dómino, allelúia: cantáte Dómino, benedícite nomen eius: bene nuntiáte de die in diem salutáre eius, allelúia, allelúia. (Ps. 95, 2; ℣. Ps. 95, 1. 3. 4. 7-8a. 8b-9a. 11-12a)",
+      "melodia": "https://gradualromano.com.br/a/3o-domingo-da-pascoa-comunhao-b",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-20"
+      ],
+      "observacao": "Ciclo B: 'Cantáte Dómino' (Sl 95, 2). Em 2021-04-24 (B) o PT não trazia o gradual."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Nós vos pedimos, Senhor: guardai em vosso constante amor os que salvastes, para que, redimidos pela paixão do vosso Filho, se alegrem com a sua ressurreição. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-20",
+        "2025-05-10"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-05-10",
+      "slot": "memoria",
+      "descricao": "O PT indicou 'Memória Facultativa' de São João de Ávila, presbítero e doutor da Igreja, mas apresentou toda a liturgia da féria (antífonas, orações e leituras próprias da feria pascal). Nenhum conteúdo próprio do santo foi trazido."
+    },
+    {
+      "data": "2024-04-20",
+      "slot": "antifona_comunhao:gradual",
+      "descricao": "O Gradual da comunhão da féria varia por ciclo: 2024 (B) 'Cantáte Dómino (Sl 95, 2)'; 2025 (C) e 2022 (C) 'Simon Ioánnis (Jo 21, 15. 17)'."
+    },
+    {
+      "data": "2026-04-25",
+      "slot": "antifona_comunhao:gradual",
+      "descricao": "Ciclo A do gradual da comunhão sem data candidata no PT: 2023-04-29 suprimido pela memória de Santa Catarina de Sena (que trouxe próprio gradual) e 2026-04-25 pela Festa de São Marcos. Não adicionado."
+    }
+  ]
+}

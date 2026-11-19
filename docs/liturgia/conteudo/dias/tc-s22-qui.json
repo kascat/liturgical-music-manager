@@ -1,0 +1,169 @@
+{
+  "slug": "tc-s22-qui",
+  "nome": "Quinta-feira da 22ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-09",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Cor 3, 18-23",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\nIrmãos, 18ninguém se iluda: se algum de vós pensa que é sábio nas coisas deste mundo, reconheça sua insensatez, para se tornar sábio de verdade; 19pois a sabedoria deste mundo é insensatez diante de Deus. Com efeito, está escrito: “Ele apanha os sábios em sua própria astúcia”, 20e ainda: “O Senhor conhece os pensamentos dos sábios; sabe que são vãos”.\n\n21Portanto, que ninguém ponha a sua glória em homem algum. Com efeito, tudo vos pertence: 22Paulo, Apolo, Cefas, o mundo, a vida, a morte, o presente, o futuro, tudo é vosso, 23mas vós sois de Cristo, e Cristo é de Deus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-03"
+      ],
+      "observacao": "Ferial II — confirmada no lecionário (mesma sequência da semana)."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Cl 1, 9-14",
+      "titulo": "Leitura da Carta de São Paulo aos Colossenses",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Colossenses\n\nIrmãos, 9desde que recebemos essas notícias, não deixamos de rezar insistentemente por vós, para que chegueis a conhecer plenamente a vontade de Deus, com toda a sabedoria e com o discernimento da luz do Espírito. 10Pois deveis levar uma vida digna do Senhor, para lhe serdes agradáveis em tudo. Deveis produzir frutos em toda boa obra e crescer no conhecimento de Deus, 11animados de muita força, pelo poder de sua glória, de muita paciência e constância.\n\n12Com alegria, dai graças ao Pai, que vos tornou capazes de participar da luz, que é a herança dos santos. 13Ele nos libertou do poder das trevas e nos recebeu no reino de seu Filho amado, 14por quem temos a redenção, o perdão dos pecados.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-04"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 23(24), 1-2. 3-4ab. 5-6 (R. 1)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Ao Senhor pertence a terra e o que ela encerra.",
+      "texto": "Ao Senhor pertence a terra e o que ela encerra, o mundo inteiro com os seres que o povoam; porque ele a tornou firme sobre os mares, e sobre as águas a mantém inabalável.\n“Quem subirá até o monte do Senhor, quem ficará em sua santa habitação?” “Quem tem mãos puras e inocente coração, quem não dirige sua mente para o crime.\nSobre este desce a bênção do Senhor e a recompensa de seu Deus e Salvador.” “É assim a geração dos que o procuram, e do Deus de Israel buscam a face.”",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/ErzA03Z9_hU?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-03"
+      ],
+      "observacao": "Ferial II — confirmada no lecionário (mesma sequência da semana)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 97(98), 2-3ab. 3cd-4. 5-6 (R. 2a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor fez conhecer seu poder salvador, perante as nações.",
+      "texto": "O Senhor fez conhecer a salvação, e às nações, sua justiça; recordou o seu amor sempre fiel pela casa de Israel.\nOs confins do universo contemplaram a salvação do nosso Deus. Aclamai o Senhor Deus, ó terra inteira, alegrai-vos e exultai!\nCantai salmos ao Senhor ao som da harpa e da cítara suave! Aclamai, com os clarins e as trombetas, ao Senhor, o nosso Rei!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/uwEW0E6K-r4?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-04"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 4, 19",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Vinde após mim, disse o Senhor, e eu ensinarei a pescar gente.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-04",
+        "2026-09-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 5, 1-11",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 1Jesus estava na margem do lago de Genesaré, e a multidão apertava-se ao seu redor para ouvir a palavra de Deus. 2Jesus viu duas barcas paradas na margem do lago. Os pescadores haviam desembarcado e lavavam as redes. 3Subindo numa das barcas, que era de Simão, pediu que se afastasse um pouco da margem. Depois sentou-se e, da barca, ensinava as multidões.\n\n4Quando acabou de falar, disse a Simão: “Avança para águas mais profundas, e lançai vossas redes para a pesca”. 5Simão respondeu: “Mestre, nós trabalhamos a noite inteira e nada pescamos. Mas, em atenção à tua palavra, vou lançar as redes”. 6Assim fizeram, e apanharam tamanha quantidade de peixes que as redes se rompiam. 7Então fizeram sinal aos companheiros da outra barca, para que viessem ajudá-los. Eles vieram, e encheram as duas barcas, a ponto de quase afundarem.\n\n8Ao ver aquilo, Simão Pedro atirou-se aos pés de Jesus, dizendo: “Senhor, afasta-te de mim, porque sou um pecador!” 9É que o espanto se apoderara de Simão e de todos os seus companheiros, por causa da pesca que acabavam de fazer. 10Tiago e João, filhos de Zebedeu, que eram sócios de Simão, também ficaram espantados. Jesus, porém, disse a Simão: “Não tenhas medo! De hoje em diante tu serás pescador de homens”. 11Então levaram as barcas para a margem, deixaram tudo e seguiram a Jesus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-04",
+        "2026-09-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 16, 24",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Se alguém quer me seguir, renuncie a si mesmo, tome a sua cruz e me siga, diz o Senhor.",
+      "textoLatim": "Qui vult veníre post me, ábneget semetípsum: et tollat crucem suam, et sequátur me. (Mt. 16, 24; ℣. Ps. 33)",
+      "melodia": "https://gradualromano.com.br/a/22o-domingo-do-tempo-comum-comunhao-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-09-07"
+      ],
+      "observacao": "Gradual do domingo-base (22º Domingo do TC) no ciclo A (melodia \"comunhao-a\")."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 70, 16. 17. 18",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Cantarei vossos portentos, ó Senhor, lembrarei vossa justiça sem igual! Vós me ensinastes desde a minha juventude, e até hoje canto as vossas maravilhas. E na velhice, com os meus cabelos brancos, eu vos suplico, ó Senhor, não me deixeis!",
+      "textoLatim": "Domine, memorábor iustítiae tuae sólius: Deus, docuísti me a iuventúte mea, et usque in senéctam et sénium, Deus, ne derelínquas me. (Ps. 70, 16. 17. 18; ℣. Ps. 70, 1. 2. 3ab. 3c. 5. 6. 9. 12. 14. 23)",
+      "melodia": "https://gradualromano.com.br/a/22o-domingo-do-tempo-comum-comunhao-bc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-09-05"
+      ],
+      "observacao": "Gradual do domingo-base (22º Domingo do TC) nos ciclos B/C (melodia \"comunhao-bc\"); adicionada variante de ciclo B."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-09-04",
+      "slot": "antifona_comunhao",
+      "descricao": "Gradual da comunhão da féria = gradual do domingo-base (22º Domingo do TC) no ciclo C (\".../comunhao-bc\", Sl 70); distinto do ciclo A gravado em 2026 (\".../comunhao-a\", Mt 16, 24). Adicionada variante com ciclo \"C\"."
+    },
+    {
+      "data": "2023-09-07",
+      "slot": "antifona_comunhao",
+      "descricao": "Adicionadas as variantes explícitas de ciclo A (\"comunhao-a\", Mt 16,24) e B (\"comunhao-bc\", Sl 70) do gradual da comunhão; a variante C já existia."
+    }
+  ]
+}

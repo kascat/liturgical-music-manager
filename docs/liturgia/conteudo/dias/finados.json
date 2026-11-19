@@ -1,0 +1,443 @@
+{
+  "slug": "finados",
+  "nome": "Comemoração de Todos os Fiéis Defuntos",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "1Ts 4, 14; 1Cor 15, 22",
+      "titulo": "Antífona de entrada (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Se Jesus morreu e ressuscitou de modo semelhante Deus trará de volta, com Cristo, os que através dele entraram no sono da morte. Como em Adão todos morrem, assim também em Cristo todos reviverão.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. 4 Esd 2, 34. 35",
+      "titulo": "Antífona de entrada (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Dai-lhes, Senhor, o descanso eterno e brilhe para eles a vossa luz.",
+      "textoLatim": "",
+      "melodia": "https://youtu.be/Df3fFLqAJak",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-02"
+      ],
+      "observacao": "Melodia sugerida pelo PT via YouTube (não é o Gradual).",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Rm 8, 11",
+      "titulo": "Antífona de entrada (Missal, opção 3)",
+      "refrao": "",
+      "texto": "Deus, que ressuscitou Jesus dentre os mortos, dará vida também aos nossos corpos mortais, pelo seu Espírito que habita em nós.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-02"
+      ],
+      "observacao": "",
+      "opcao": 2
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: 4 Esd 2, 34. 35; Cf. LH: Sl 64, 2. 3a",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Dai-lhes, Senhor, o descanso eterno e brilhe para eles a vossa luz. Sl. 1. Ó Senhor, convém cantar vosso louvor com um hino em Sião! E cumprir os nossos votos e promessas. 2. Toda carne há de voltar para o Senhor, por causa dos pecados. 3. E por mais que nossas culpas nos oprimam, perdoais as nossas faltas. 4. É feliz quem escolheis e convidais para morar em vossos átrios! 5. Saciamo-nos dos bens de vossa casa e do vosso templo santo.",
+      "textoLatim": "Requiem aetérnam dona eis, Dómine: et lux perpétua lúceat eis. Ps. 1. Te decet hymnus, Deus, in Sion: et tibi reddétur votum in Ierúsalem. 2. Qui audis oratiónem, ad te omnis caro véniet propter iniquitátem. 3. Etsi praevaluérunt super nos impietátes nostrae, tu propitiáberis eis. 4. Beátus quem elegísti et assumpsísti, inhabitábit in átriis tuis. 5. Replébimur bonis domus tuae, sanctitáte templi tui. (IV Esdr. 2, 34. 35; Ps. 64, 2. 3. 4. 5)",
+      "melodia": "https://gradualromano.com.br/a/comemoracao-de-todos-os-fieis-defuntos-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Senhor, escutai benigno as nossas preces, para que, ao reafirmar nossa fé no vosso Filho ressuscitado dos mortos, também se fortaleça a nossa esperança na futura ressurreição de vossos servos e servas. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta (opção 2)",
+      "refrao": "",
+      "texto": "Ó Deus, glória dos fiéis e vida dos justos, que nos remistes pela morte e ressurreição do vosso Filho, concedei benigno aos nossos irmãos e irmãs defuntos que, tendo acreditado no mistério da nossa ressurreição, mereçam alcançar as alegrias da bem-aventurança eterna. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-02"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta (opção 3)",
+      "refrao": "",
+      "texto": "Ó Deus, pela vitória sobre a morte, fizestes vosso Filho unigênito subir ao céu, concedei aos vossos fiéis defuntos que, libertos desta vida mortal, possam contemplar-vos para sempre como seu criador e redentor. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-02"
+      ],
+      "observacao": "",
+      "opcao": 2
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jó 19, 1. 23-27a",
+      "titulo": "Leitura do Livro de Jó",
+      "refrao": "",
+      "texto": "Leitura do Livro de Jó\n\nJó tomou a palavra e disse:23“Gostaria que minhas palavras fossem escritas e gravadas numa inscrição 24com ponteiro de ferro e com chumbo, cravadas na rocha para sempre! 25Eu sei que o meu redentor está vivo e que, por último, se levantará sobre o pó; 26e depois que tiverem destruído esta minha pele, na minha carne, verei a Deus. 27aEu mesmo o verei, meus olhos o contemplarão, e não os olhos de outros”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-02"
+      ],
+      "observacao": "O PT lista 7 opções de 1ª leitura mas apresenta só este texto."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 22(23), 1-3. 4. 5. 6 (R. 1 ou 4a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor é o pastor que me conduz, não me falta coisa alguma.",
+      "texto": "O Senhor é o pastor que me conduz; não me falta coisa alguma. Pelos prados e campinas verdejantes ele me leva a descansar.\nPara as águas repousantes me encaminha, e restaura as minhas forças. Ele me guia no caminho mais seguro, pela honra do seu nome.\nMesmo que eu passe pelo vale tenebroso, nenhum mal eu temerei. Estais comigo com bastão e com cajado, eles me dão a segurança!\nPreparais à minha frente uma mesa, bem à vista do inimigo; com óleo vós ungis minha cabeça, e o meu cálice transborda.\nFelicidade e todo bem hão de seguir-me, por toda a minha vida; e, na casa do Senhor, habitarei pelos tempos infinitos.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/MVwnG-ttE-4?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-02"
+      ],
+      "observacao": "Refrão alternativo: \"Mesmo que eu passe pelo vale tenebroso, nenhum mal eu temerei\" (R. 4a)."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "1Cor 15, 20-24a. 25-28",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\nIrmãos: Cristo ressuscitou dos mortos como primícias dos que morreram. Com efeito, por um homem veio a morte e é também por um homem que vem a ressurreição dos mortos. Como em Adão todos morrem, assim também em Cristo todos reviverão. Porém, cada qual segundo uma ordem determinada: em primeiro lugar, Cristo, como primícias; depois, os que pertencem a Cristo, por ocasião da sua vinda. A seguir, será o fim, quando ele entregar a realeza a Deus-Pai.\nPois é preciso que ele reine até que todos os seus inimigos estejam debaixo de seus pés. O último inimigo a ser destruído é a morte. Com efeito, “Deus pôs tudo debaixo de seus pés”. Mas, quando ele disser: “Tudo está submetido”, é claro que estará excluído dessa submissão aquele que submeteu tudo a Cristo. E, quando todas as coisas estiverem submetidas a ele, então o próprio Filho se submeterá àquele que lhe submeteu todas as coisas, para que Deus seja tudo em todos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-02"
+      ],
+      "observacao": "O PT lista 15 opções de 2ª leitura mas apresenta só este texto."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 6, 39",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "É esta a vontade de quem me enviou: que eu não perca nenhum dos que ele me deu, mas que eu os ressuscite no último dia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 12, 35-40",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, disse Jesus a seus discípulos: Que vossos rins estejam cingidos e as lâmpadas acesas. Sede como homens que estão esperando seu senhor voltar de uma festa de casamento, para lhe abrir, imediatamente, a porta, logo que ele chegar e bater. Felizes os empregados que o senhor encontrar acordados quando chegar. Em verdade eu vos digo: Ele mesmo vai cingir-se, fazê-los sentar-se à mesa e, passando, os servirá. E caso ele chegue à meia-noite ou às três da madrugada, felizes serão, se assim os encontrar! Mas ficai certos: se o dono da casa soubesse a hora em que o ladrão iria chegar, não deixaria que arrombasse a sua casa. Vós também, ficai preparados! Porque o Filho do Homem vai chegar na hora em que menos o esperardes”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-02"
+      ],
+      "observacao": "O PT lista 19 opções de Evangelho mas apresenta só este texto. A aclamação indicada para este evangelho (conforme a lista) é Ap 14, 13, mas a fonte exibiu Jo 6, 39."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MRQ",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Senhor Jesus Cristo, Rei da glória, livrai as almas de todos os fiéis defuntos das penas do inferno e do abismo profundo:livrai-as da boca do leão, não as absorva o tártaro, nem caiam nas trevas. Mas que o vosso porta-bandeira, São Miguel,as leve à santa luz: * Que outrora prometestes a Abraão e à sua posteridade. ℣. Nós Vos oferecemos, Senhor, vítimas e preces de louvor; tomai-as por essas almas que hoje fazemos memória: fazei-as, Senhor, passar da morte à vida, que outrora prometestes à Abraão e à sua posteridade. * Que outrora.",
+      "textoLatim": "Domine Iesu Christe, Rex glóriae, líbera ánimas ómnium fidélium defunctórum de poenis inférni, et de profúndo lacu: líbera eas de ore leónis, ne absórbeat eas tártarus, ne cadant in obscúrum: sed sígnifer sanctus Míchael repraeséntet eas in lucem sanctam: * Quam olim Abrahae promisísti, et sémini eius. ℣. Hóstias et preces tibi, Dómine, laudis offérimus: tu súscipe pro animábus illis, quarum hódie memóriam fácimus: fac eas, Dómine, de morte transíre ad vitam. * Quam olim. (Gradual Romano)",
+      "melodia": "https://gradualromano.com.br/a/comemoracao-de-todos-os-fieis-defuntos-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-02"
+      ],
+      "observacao": "Gradual Romano (ofertório de defuntos)."
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, acolhei com bondade as nossas oferendas para que vossos fiéis defuntos sejam recebidos na glória com vosso Filho, a quem nos unimos neste grande sacramento do amor.Ele, que vive e reina pelos séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas (opção 2)",
+      "refrao": "",
+      "texto": "Ó Deus onipotente e misericordioso, por este sacrifício, lavai no sangue de Cristo os pecados dos vossos filhos; e não cesseis de purificar, com a indulgência do vosso amor, aqueles que banhastes nas águas batismais. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-02"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas (opção 3)",
+      "refrao": "",
+      "texto": "Senhor, aceitai, benigno, a oblação que vos oferecemos em favor de todos os vossos filhos e filhas que adormeceram em Cristo, para que, libertos dos laços da morte, por este incomparável sacrifício, mereçam a vida eterna. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-02"
+      ],
+      "observacao": "",
+      "opcao": 2
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 11, 25-26",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Eu sou a ressurreição e a vida, diz o Senhor. Quem crê em mim, mesmo que morra, viverá. E todo aquele que vive e crê em mim, não morrerá jamais.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. 4 Esd 2, 35. 34",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "A luz eterna brilhe para eles, no convívio dos vossos santos, porque sois bom, ó Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-02"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Fl 3, 20-21",
+      "titulo": "Antífona da Comunhão (Missal, opção 3)",
+      "refrao": "",
+      "texto": "Aguardamos como salvador o Senhor Jesus Cristo. Ele transformará o nosso corpo, humilhado, tornando-o semelhante ao seu corpo glorioso.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-02"
+      ],
+      "observacao": "",
+      "opcao": 2
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: 4 Esd 2, 35. 34",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "A luz eterna brilhe para eles, no convívio dos vossos santos, porque sois bom, ó Senhor.",
+      "textoLatim": "Lux aetérna lúceat eis, Dómine, cum sanctis tuis in aetérnum, quia pius es. (IV Esdr. 2, 35; ℣. Ps. 129, 1-2a. 2bc. 3. 4. 5-6a. 6b-7a. 7bc. 8. vel Ps. 120, 1. 2. 3. 4. 5. 6. 7. 8 vel Ps. 22, 1-2a. 2b-3a. 3b. 4ab. 4cd. 5ab. 5cd. 6ab)",
+      "melodia": "https://gradualromano.com.br/a/comemoracao-de-todos-os-fieis-defuntos-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-02"
+      ],
+      "observacao": "Corresponde à opção 2."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Concedei, Senhor, nós vos pedimos, que os vossos fiéis defuntos, pelos quais celebramos este sacramento pascal, cheguem à vossa morada de luz e de paz. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão (opção 2)",
+      "refrao": "",
+      "texto": "Alimentados pelo sacramento do vosso Filho, que por nós foi imolado e ressuscitou glorioso, suplicantes vos pedimos, Senhor, em favor dos vossos fiéis defuntos, a fim de que, purificados pelos mistérios pascais, alcancem a glória da ressurreição futura. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-02"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão (opção 3)",
+      "refrao": "",
+      "texto": "Senhor, que acolhestes o sacrifício que celebramos, derramai a abundância da vossa misericórdia sobre os vossos fiéis defuntos, e concedei a plenitude da alegria eterna aos que agraciastes com o dom do Batismo. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-02"
+      ],
+      "observacao": "",
+      "opcao": 2
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-11-02",
+      "slot": "primeira_leitura/segunda_leitura/evangelho",
+      "descricao": "Finados 2025 caiu no domingo, suprimindo o 31º Domingo do TC (tc-s31-dom) neste ano. O PT lista 7 opções de 1ª leitura (+salmo), 15 de 2ª leitura e 19 de Evangelho, mas apresenta apenas um conjunto concreto (Jó 19 / Sl 22 / 1Cor 15 / Lc 12) e 3 opções de antífonas/orações."
+    }
+  ]
+}

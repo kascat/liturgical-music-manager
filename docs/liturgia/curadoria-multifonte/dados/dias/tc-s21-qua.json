@@ -1,0 +1,124 @@
+{
+  "slug": "tc-s21-qua",
+  "nome": "Quarta-feira da 21ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "2Ts 3, 6-10. 16-18",
+      "titulo": "Leitura da Segunda Carta de São Paulo aos Tessalonicenses",
+      "refrao": "",
+      "texto": "Leitura da Segunda Carta de São Paulo aos Tessalonicenses\n\n6Nós vos ordenamos, irmãos, em nome de nosso Senhor Jesus Cristo, que vos afasteis de todo irmão que se comporta de maneira desordenada e contrária à tradição que de nós receberam. 7Bem sabeis como deveis seguir o nosso exemplo, pois não temos vivido entre vós na ociosidade.\n\n8De ninguém recebemos de graça o pão que comemos. Pelo contrário, trabalhamos com esforço e cansaço, de dia e de noite, para não sermos pesados a ninguém. 9Não que não tivéssemos o direito de fazê-lo, mas queríamos apresentar-nos como exemplo a ser imitado. 10Com efeito, quando estávamos entre vós, demos esta regra: “Quem não quer trabalhar, também não deve comer”.\n\n16Que o Senhor da paz, ele próprio, vos dê a paz, sempre e em toda a parte. O Senhor esteja com todos vós. 17Esta saudação é de meu próprio punho, de Paulo. Assim é que assino todas as minhas cartas; é a minha letra. 18A graça de nosso Senhor Jesus Cristo esteja com todos vós.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-26"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "1Ts 2, 9-13",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Tessalonicenses",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Tessalonicenses\n\n9Irmãos, certamente ainda vos lembrais dos nossos trabalhos e fadigas. Trabalhamos dia e noite, para não sermos pesados a nenhum de vós. Foi assim que anunciamos o evangelho de Deus. 10Vós sois testemunhas, e Deus também, de quão santo, justo, irrepreensível foi o nosso proceder para convosco, os fiéis.\n\n11Bem sabeis que, como um pai a seus filhos, 12nós exortamos a cada um de vós e encorajamos e insistimos, para que vos comporteis de modo digno de Deus, que vos chama ao seu reino e à sua glória. 13Por isso, agradecemos a Deus sem cessar por vós terdes acolhido a pregação da palavra de Deus, não como palavra humana, mas como aquilo que de fato é: Palavra de Deus, que está produzindo efeito em vós que abraçastes a fé.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-08-25",
+        "2023-08-30",
+        "2025-08-27"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 127(128), 1-2. 4-5 (R. 1a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Felizes todos que respeitam o Senhor!",
+      "texto": "Feliz és tu se temes o Senhor e trilhas seus caminhos! Do trabalho de tuas mãos hás de viver, serás feliz, tudo irá bem!\nSerá assim abençoado todo homem que teme o Senhor. O Senhor te abençoe de Sião, cada dia de tua vida.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/Gm1n4t5FWvY?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-26"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 138(139), 7-8. 9-10. 11-12ab (R. 1a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Senhor, vós me sondais e me conheceis!",
+      "texto": "Em que lugar me ocultarei de vosso espírito? E para onde fugirei de vossa face? Se eu subir até os céus, ali estais; se eu descer até o abismo, estais presente.\nSe a aurora me emprestar as suas asas, para eu voar e habitar no fim dos mares; mesmo lá vai me guiar a vossa mão e segurar-me com firmeza a vossa destra.\nSe eu pensasse: “A escuridão venha esconder-me e que a luz ao meu redor se faça noite!” Mesmo as trevas para vós não são escuras, a própria noite resplandece como o dia.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/dIU9eumUJYQ?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-08-25",
+        "2023-08-30",
+        "2025-08-27"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "1Jo 2, 5",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "O amor de Deus se realiza em todo aquele que guarda sua palavra fielmente.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-26",
+        "2025-08-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 23, 27-32",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, disse Jesus: 27“Ai de vós, mestres da Lei e fariseus hipócritas! Vós sois como sepulcros caiados: por fora parecem belos, mas por dentro estão cheios de ossos de mortos e de toda podridão! 28Assim também vós: por fora, pareceis justos diante dos outros, mas por dentro estais cheios de hipocrisia e injustiça.\n\n29Ai de vós, mestres da Lei e fariseus hipócritas! Vós construís sepulcros para os profetas e enfeitais os túmulos dos justos, 30e dizeis: ‘Se tivéssemos vivido no tempo de nossos pais, não teríamos sido cúmplices da morte dos profetas’. 31Com isso, confessais que sois filhos daqueles que mataram os profetas. 32Completai, pois, a medida de vossos pais!”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-26",
+        "2025-08-27"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

@@ -1,0 +1,93 @@
+data,ciclo,ferial,diaSlug,nome,grau,tempo,semanaSlug,ordemDestaque,isTitulo,arquivo_existe
+2026-09-30,A,II,sao-jeronimo-presbitero-e-doutor-da-igreja,"São Jerônimo, presbítero e doutor da Igreja",Memória,,,40,sim,sim
+2026-09-30,A,II,tc-s26-qua,Quarta-feira da 26ª Semana do Tempo Comum,,tempo_comum,tempo-comum-26,10,nao,sim
+2026-10-01,A,II,santa-teresinha-do-menino-jesus-virgem-e-doutora-da-igreja,"Santa Teresinha do Menino Jesus, virgem e doutora da Igreja",Memória,,,40,sim,sim
+2026-10-01,A,II,tc-s26-qui,Quinta-feira da 26ª Semana do Tempo Comum,,tempo_comum,tempo-comum-26,10,nao,sim
+2026-10-02,A,II,santos-anjos-da-guarda,Santos Anjos da Guarda,Memória,,,40,sim,sim
+2026-10-02,A,II,tc-s26-sex,Sexta-feira da 26ª Semana do Tempo Comum,,tempo_comum,tempo-comum-26,10,nao,sim
+2026-10-03,A,II,santos-andre-de-soveral-ambrosio-francisco-ferro-presbiteros-e-companheiros-martires,"Santos André de Soveral, Ambrósio Francisco Ferro, presbíteros, e Companheiros, mártires",Memória,,,40,sim,sim
+2026-10-03,A,II,tc-s26-sab,Sábado da 26ª Semana do Tempo Comum,,tempo_comum,tempo-comum-26,10,nao,sim
+2026-10-04,A,II,tc-s27-dom,Domingo da 27ª Semana do Tempo Comum,,tempo_comum,tempo-comum-27,60,sim,sim
+2026-10-04,A,II,sao-francisco-de-assis-religioso,"São Francisco de Assis, religioso",Memória,,,40,nao,sim
+2026-10-05,A,II,tc-s27-seg,Segunda-feira da 27ª Semana do Tempo Comum,,tempo_comum,tempo-comum-27,10,sim,sim
+2026-10-05,A,II,sao-benedito-religioso,"São Benedito, religioso",Memória facultativa,,,8,nao,nao
+2026-10-06,A,II,tc-s27-ter,Terça-feira da 27ª Semana do Tempo Comum,,tempo_comum,tempo-comum-27,10,sim,sim
+2026-10-06,A,II,sao-bruno-presbitero,"São Bruno, presbítero",Memória facultativa,,,8,nao,nao
+2026-10-06,A,II,santa-faustina-kowalska-virgem,"Santa Faustina Kowalska, virgem",Memória facultativa,,,8,nao,nao
+2026-10-07,A,II,nossa-senhora-do-rosario,Nossa Senhora do Rosário,Memória,,,40,sim,sim
+2026-10-07,A,II,tc-s27-qua,Quarta-feira da 27ª Semana do Tempo Comum,,tempo_comum,tempo-comum-27,10,nao,sim
+2026-10-08,A,II,tc-s27-qui,Quinta-feira da 27ª Semana do Tempo Comum,,tempo_comum,tempo-comum-27,10,sim,sim
+2026-10-09,A,II,tc-s27-sex,Sexta-feira da 27ª Semana do Tempo Comum,,tempo_comum,tempo-comum-27,10,sim,sim
+2026-10-09,A,II,santos-dionisio-bispo-e-companheiros-martires,"Santos Dionísio, bispo, e Companheiros, mártires",Memória facultativa,,,8,nao,nao
+2026-10-09,A,II,sao-joao-henrique-newman-presbitero-e-doutor-da-igreja,"São João Henrique Newman, presbítero e doutor da Igreja",Memória facultativa,,,8,nao,nao
+2026-10-09,A,II,sao-joao-leonardo-presbitero,"São João Leonardo, presbítero",Memória facultativa,,,8,nao,nao
+2026-10-10,A,II,tc-s27-sab,Sábado da 27ª Semana do Tempo Comum,,tempo_comum,tempo-comum-27,10,sim,sim
+2026-10-11,A,II,tc-s28-dom,Domingo da 28ª Semana do Tempo Comum,,tempo_comum,tempo-comum-28,60,sim,sim
+2026-10-11,A,II,sao-joao-xxiii-papa,"São João XXIII, papa",Memória facultativa,,,8,nao,nao
+2026-10-12,A,II,nossa-senhora-da-conceicao-aparecida,Nossa Senhora da Conceição Aparecida,Solenidade,,,70,sim,sim
+2026-10-12,A,II,tc-s28-seg,Segunda-feira da 28ª Semana do Tempo Comum,,tempo_comum,tempo-comum-28,10,nao,sim
+2026-10-13,A,II,tc-s28-ter,Terça-feira da 28ª Semana do Tempo Comum,,tempo_comum,tempo-comum-28,10,sim,sim
+2026-10-14,A,II,tc-s28-qua,Quarta-feira da 28ª Semana do Tempo Comum,,tempo_comum,tempo-comum-28,10,sim,sim
+2026-10-14,A,II,sao-calisto-i-papa-e-martir,"São Calisto I, papa e mártir",Memória facultativa,,,8,nao,nao
+2026-10-15,A,II,santa-teresa-de-jesus-virgem-e-doutora-da-igreja,"Santa Teresa de Jesus, virgem e doutora da Igreja",Memória,,,40,sim,sim
+2026-10-15,A,II,tc-s28-qui,Quinta-feira da 28ª Semana do Tempo Comum,,tempo_comum,tempo-comum-28,10,nao,sim
+2026-10-16,A,II,tc-s28-sex,Sexta-feira da 28ª Semana do Tempo Comum,,tempo_comum,tempo-comum-28,10,sim,sim
+2026-10-16,A,II,santa-edwiges-religiosa,"Santa Edwiges, religiosa",Memória facultativa,,,8,nao,nao
+2026-10-16,A,II,santa-margarida-maria-alacoque-virgem,"Santa Margarida Maria Alacoque, virgem",Memória facultativa,,,8,nao,nao
+2026-10-17,A,II,santo-inacio-de-antioquia-bispo-e-martir,"Santo Inácio de Antioquia, bispo e mártir",Memória,,,40,sim,sim
+2026-10-17,A,II,tc-s28-sab,Sábado da 28ª Semana do Tempo Comum,,tempo_comum,tempo-comum-28,10,nao,sim
+2026-10-18,A,II,tc-s29-dom,Domingo da 29ª Semana do Tempo Comum,,tempo_comum,tempo-comum-29,60,sim,sim
+2026-10-18,A,II,sao-lucas-evangelista,"São Lucas, evangelista",Festa,,,45,nao,sim
+2026-10-19,A,II,tc-s29-seg,Segunda-feira da 29ª Semana do Tempo Comum,,tempo_comum,tempo-comum-29,10,sim,sim
+2026-10-19,A,II,santos-joao-de-brebeuf-isaac-jogues-presbiteros-e-companheiros-martires,"Santos João de Brébeuf, Isaac Jogues, presbíteros, e Companheiros, mártires",Memória facultativa,,,8,nao,nao
+2026-10-19,A,II,sao-paulo-da-cruz-presbitero,"São Paulo da Cruz, presbítero",Memória facultativa,,,8,nao,nao
+2026-10-19,A,II,sao-pedro-de-alcantara-presbitero,"São Pedro de Alcântara, presbítero",Memória facultativa,,,8,nao,nao
+2026-10-20,A,II,tc-s29-ter,Terça-feira da 29ª Semana do Tempo Comum,,tempo_comum,tempo-comum-29,10,sim,sim
+2026-10-21,A,II,tc-s29-qua,Quarta-feira da 29ª Semana do Tempo Comum,,tempo_comum,tempo-comum-29,10,sim,sim
+2026-10-22,A,II,tc-s29-qui,Quinta-feira da 29ª Semana do Tempo Comum,,tempo_comum,tempo-comum-29,10,sim,sim
+2026-10-22,A,II,sao-joao-paulo-ii-papa,"São João Paulo II, papa",Memória facultativa,,,8,nao,nao
+2026-10-23,A,II,tc-s29-sex,Sexta-feira da 29ª Semana do Tempo Comum,,tempo_comum,tempo-comum-29,10,sim,sim
+2026-10-23,A,II,sao-joao-de-capistrano-presbitero,"São João de Capistrano, presbítero",Memória facultativa,,,8,nao,nao
+2026-10-24,A,II,tc-s29-sab,Sábado da 29ª Semana do Tempo Comum,,tempo_comum,tempo-comum-29,10,sim,sim
+2026-10-24,A,II,santo-antonio-maria-claret-bispo,"Santo Antônio Maria Claret, bispo",Memória facultativa,,,8,nao,nao
+2026-10-25,A,II,tc-s30-dom,Domingo da 30ª Semana do Tempo Comum,,tempo_comum,tempo-comum-30,60,sim,sim
+2026-10-25,A,II,santo-antonio-de-sant-ana-galvao-presbitero,"Santo Antônio de Sant’Ana Galvão, presbítero",Memória,,,40,nao,sim
+2026-10-26,A,II,tc-s30-seg,Segunda-feira da 30ª Semana do Tempo Comum,,tempo_comum,tempo-comum-30,10,sim,sim
+2026-10-27,A,II,tc-s30-ter,Terça-feira da 30ª Semana do Tempo Comum,,tempo_comum,tempo-comum-30,10,sim,sim
+2026-10-28,A,II,santos-simao-e-judas-tadeu-apostolos,"Santos Simão e Judas Tadeu, apóstolos",Festa,,,45,sim,sim
+2026-10-28,A,II,tc-s30-qua,Quarta-feira da 30ª Semana do Tempo Comum,,tempo_comum,tempo-comum-30,10,nao,sim
+2026-10-29,A,II,tc-s30-qui,Quinta-feira da 30ª Semana do Tempo Comum,,tempo_comum,tempo-comum-30,10,sim,sim
+2026-10-30,A,II,tc-s30-sex,Sexta-feira da 30ª Semana do Tempo Comum,,tempo_comum,tempo-comum-30,10,sim,sim
+2026-10-31,A,II,tc-s30-sab,Sábado da 30ª Semana do Tempo Comum,,tempo_comum,tempo-comum-30,10,sim,sim
+2026-11-01,A,II,todos-os-santos,Todos os Santos,Solenidade,,,70,sim,sim
+2026-11-01,A,II,tc-s31-dom,Domingo da 31ª Semana do Tempo Comum,,tempo_comum,tempo-comum-31,60,nao,sim
+2026-11-01,A,II,todos-os-santos-vigilia,Todos os Santos (Missa da Vigília),Solenidade,,,60,nao,nao
+2026-11-02,A,II,finados,Comemoração de Todos os Fiéis Defuntos,Solenidade,,,70,sim,sim
+2026-11-02,A,II,tc-s31-seg,Segunda-feira da 31ª Semana do Tempo Comum,,tempo_comum,tempo-comum-31,10,nao,sim
+2026-11-03,A,II,tc-s31-ter,Terça-feira da 31ª Semana do Tempo Comum,,tempo_comum,tempo-comum-31,10,sim,sim
+2026-11-03,A,II,sao-martinho-de-porres-religioso,"São Martinho de Porres, religioso",Memória facultativa,,,8,nao,nao
+2026-11-04,A,II,sao-carlos-borromeu-bispo,"São Carlos Borromeu, bispo",Memória,,,40,sim,sim
+2026-11-04,A,II,tc-s31-qua,Quarta-feira da 31ª Semana do Tempo Comum,,tempo_comum,tempo-comum-31,10,nao,sim
+2026-11-05,A,II,tc-s31-qui,Quinta-feira da 31ª Semana do Tempo Comum,,tempo_comum,tempo-comum-31,10,sim,sim
+2026-11-06,A,II,tc-s31-sex,Sexta-feira da 31ª Semana do Tempo Comum,,tempo_comum,tempo-comum-31,10,sim,sim
+2026-11-07,A,II,tc-s31-sab,Sábado da 31ª Semana do Tempo Comum,,tempo_comum,tempo-comum-31,10,sim,sim
+2026-11-08,A,II,tc-s32-dom,Domingo da 32ª Semana do Tempo Comum,,tempo_comum,tempo-comum-32,60,sim,sim
+2026-11-09,A,II,dedicacao-da-basilica-de-latrao,Dedicação da Basílica de Latrão,Festa,,,65,sim,sim
+2026-11-09,A,II,tc-s32-seg,Segunda-feira da 32ª Semana do Tempo Comum,,tempo_comum,tempo-comum-32,10,nao,sim
+2026-11-10,A,II,sao-leao-magno-papa-e-doutor-da-igreja,"São Leão Magno, papa e doutor da Igreja",Memória,,,40,sim,sim
+2026-11-10,A,II,tc-s32-ter,Terça-feira da 32ª Semana do Tempo Comum,,tempo_comum,tempo-comum-32,10,nao,sim
+2026-11-11,A,II,sao-martinho-de-tours-bispo,"São Martinho de Tours, bispo",Memória,,,40,sim,sim
+2026-11-11,A,II,tc-s32-qua,Quarta-feira da 32ª Semana do Tempo Comum,,tempo_comum,tempo-comum-32,10,nao,sim
+2026-11-12,A,II,sao-josafa-bispo-e-martir,"São Josafá, bispo e mártir",Memória,,,40,sim,sim
+2026-11-12,A,II,tc-s32-qui,Quinta-feira da 32ª Semana do Tempo Comum,,tempo_comum,tempo-comum-32,10,nao,sim
+2026-11-13,A,II,tc-s32-sex,Sexta-feira da 32ª Semana do Tempo Comum,,tempo_comum,tempo-comum-32,10,sim,sim
+2026-11-14,A,II,tc-s32-sab,Sábado da 32ª Semana do Tempo Comum,,tempo_comum,tempo-comum-32,10,sim,sim
+2026-11-15,A,II,tc-s33-dom,Domingo da 33ª Semana do Tempo Comum,,tempo_comum,tempo-comum-33,60,sim,sim
+2026-11-15,A,II,santo-alberto-magno-bispo-e-doutor-da-igreja,"Santo Alberto Magno, bispo e doutor da Igreja",Memória facultativa,,,8,nao,nao
+2026-11-16,A,II,tc-s33-seg,Segunda-feira da 33ª Semana do Tempo Comum,,tempo_comum,tempo-comum-33,10,sim,sim
+2026-11-16,A,II,santa-gertrudes-virgem,"Santa Gertrudes, virgem",Memória facultativa,,,8,nao,nao
+2026-11-16,A,II,santa-margarida-da-escocia,Santa Margarida da Escócia,Memória facultativa,,,8,nao,nao
+2026-11-17,A,II,santa-isabel-da-hungria-religiosa,"Santa Isabel da Hungria, religiosa",Memória,,,40,sim,sim
+2026-11-17,A,II,tc-s33-ter,Terça-feira da 33ª Semana do Tempo Comum,,tempo_comum,tempo-comum-33,10,nao,sim
+2026-11-18,A,II,tc-s33-qua,Quarta-feira da 33ª Semana do Tempo Comum,,tempo_comum,tempo-comum-33,10,sim,sim
+2026-11-18,A,II,dedicacao-das-basilicas-dos-santos-pedro-e-paulo-apostolos,"Dedicação das Basílicas dos Santos Pedro e Paulo, apóstolos",Memória facultativa,,,8,nao,nao

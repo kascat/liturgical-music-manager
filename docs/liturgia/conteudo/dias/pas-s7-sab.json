@@ -1,0 +1,239 @@
+{
+  "slug": "pas-s7-sab",
+  "nome": "Sábado da 7ª Semana da Páscoa",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "At 1, 14",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Os discípulos perseveraram na oração em comum, junto com algumas mulheres entre as quais Maria, mãe de Jesus, e com os irmãos de Jesus, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-07",
+        "2026-05-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 70, 8. 23; Cf. LH: Sl 70, 1-2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Vosso louvor é transbordante em minha boca, a alegria cantará sobre meus lábios, aleluia. Sl. Eu procuro meu refúgio em vós, Senhor: que eu não seja envergonhado para sempre! Porque sois justo, defendei-me e libertai-me! Escutai a minha voz, vinde salvar-me!",
+      "textoLatim": "Repleátur os meum laude tua, allelúia: ut possim cantáre, allelúia: gaudébunt lábia mea, dum cantávero tibi, allelúia. Ps. In te Dómine sperávi, non confúndar in aetérnum: in iustítia tua líbera me, et éripe me. (Ps. 70, 8. 23 et 1-2)",
+      "melodia": "https://gradualromano.com.br/a/7o-domingo-da-pascoa-entrada-sabado-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-07",
+        "2026-05-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Deus todo-poderoso, nós vos pedimos que, com vossa ajuda generosa, conservemos, em nossa vida e em nossos costumes, o que celebramos nas festas pascais que estamos para encerrar. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-07",
+        "2026-05-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "At 28, 16-20. 30-31",
+      "titulo": "Leitura dos Atos dos Apóstolos",
+      "refrao": "",
+      "texto": "Leitura dos Atos dos Apóstolos\n\n16Quando entramos em Roma, Paulo recebeu permissão para morar em casa particular, com um soldado que o vigiava. 17Três dias depois, Paulo convocou os líderes dos judeus. Quando estavam reunidos, falou-lhes: “Irmãos, eu não fiz nada contra o nosso povo, nem contra as tradições de nossos antepassados. No entanto, vim de Jerusalém como prisioneiro e, assim, fui entregue às mãos dos romanos.\n\n18Interrogado por eles no tribunal e não havendo nada em mim que merecesse a morte, eles queriam me soltar. 19Mas os judeus se opuseram e eu fui obrigado a apelar para César, sem nenhuma intenção de acusar minha nação. 20É, por isso, que eu pedi para ver-vos e falar-vos, pois estou carregando estas algemas exatamente por causa da esperança de Israel”.\n\n30Paulo morou dois anos numa casa alugada. Ele recebia todos os que o procuravam, 31pregando o Reino de Deus. Com toda a coragem e sem obstáculos, ele ensinava as coisas que se referiam ao Senhor Jesus Cristo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-07",
+        "2026-05-23"
+      ],
+      "observacao": "O PT apresenta, logo após, a alternativa da Vigília de Pentecostes (Gn 11, 1-9), registrada em pentecostes-vigilia."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 10(11), 4. 5 e 7 (R. cf. 7b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Ó Senhor, quem tem reto coração há de ver a vossa face.",
+      "texto": "Deus está no templo santo, e no céu tem o seu trono; volta os olhos para o mundo, seu olhar penetra os homens.\nExamina o justo e o ímpio, e detesta o que ama o mal. Porque justo é nosso Deus, o Senhor ama a justiça. Quem tem reto coração há de ver a sua face.",
+      "textoLatim": "",
+      "video": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-07",
+        "2026-05-23"
+      ],
+      "observacao": "Sem vídeo próprio no PT: o único vídeo da página acompanha o salmo da Vigília de Pentecostes (Sl 103), registrado em pentecostes-vigilia."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 16, 7. 13",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Eu hei de enviar-vos o Espírito da verdade; ele vos conduzirá a toda a verdade.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-07",
+        "2026-05-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 21, 20-25",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\nNaquele tempo, 20Pedro virou-se e viu atrás de si aquele outro discípulo que Jesus amava, o mesmo que se reclinara sobre o peito de Jesus durante a ceia e lhe perguntara: “Senhor, quem é que te vai entregar?” 21Quando Pedro viu aquele discípulo, perguntou a Jesus: “Senhor, o que vai ser deste?”\n\n22Jesus respondeu: “Se eu quero que ele permaneça até que eu venha, o que te importa isso? Tu, segue-me!” 23Então, correu entre os discípulos a notícia de que aquele discípulo não morreria. Jesus não disse que ele não morreria, mas apenas: “Se eu quero que ele permaneça até que eu venha, que te importa?”\n\n24Este é o discípulo que dá testemunho dessas coisas e que as escreveu; e sabemos que o seu testemunho é verdadeiro. 25Jesus fez ainda muitas outras coisas, mas, se fossem escritas todas, penso que não caberiam no mundo os livros que deveriam ser escritos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-07",
+        "2026-05-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 46, 6",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Por entre aclamações Deus se elevou, o Senhor subiu ao toque da trombeta, aleluia.",
+      "textoLatim": "Ascéndit Deus in iubilatióne, Dóminus in voce tubae, allelúia. (Ps. 46, 6)",
+      "melodia": "https://gradualromano.com.br/a/7o-domingo-da-pascoa-ofertorio-sabado-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-07",
+        "2026-05-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, nós vos pedimos: o Espírito Santo, que vem, prepare nossos corações para os divinos sacramentos, pois ele mesmo é a remissão de todos os pecados. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-07",
+        "2026-05-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 16, 14",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "O Espírito Santo me glorificará, porque receberá do que é meu e vo-lo anunciará, diz o Senhor, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-07",
+        "2026-05-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Jo 3, 8",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "O vento sopra aonde quer e ouves a sua voz, mas não sabes de onde vem, nem para onde vai.",
+      "textoLatim": "Spíritus ubi vult spirat: et vocem eius audis, allelúia: et nescis unde véniat, aut quo vadat, allelúia, allelúia, allelúia. (Io. 3, 8; ℣. Ps. 77, 1. 2. 3-4a. 4bcd. 6b-7a. 7bc. 23. 24. 25. 29)",
+      "melodia": "https://gradualromano.com.br/a/7o-domingo-da-pascoa-comunhao-sabado-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-23"
+      ],
+      "observacao": "Em 2025-06-07 o vernáculo encerrava com “Aleluia, aleluia, aleluia.”; em 2026-05-23 o PT omite esse refrão final. Preservado o texto de 2026."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor, atendei compassivo as nossas preces e, como nos conduzistes da antiga à nova aliança, sejamos renovados pela santificação dos nossos corações, passando da condição de pecado a uma vida nova. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-07",
+        "2026-05-23"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

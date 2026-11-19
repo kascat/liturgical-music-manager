@@ -1,0 +1,228 @@
+{
+  "slug": "adv-d20",
+  "nome": "Féria do Advento (20 de dezembro)",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Is 11, 1; 40, 5; Lc 3, 6",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Um ramo brotará da raiz de Jessé; a glória do Senhor encherá a terra inteira, e toda criatura verá a salvação de Deus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 105, 4. 5. 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Lembrai-vos, ó Senhor, de mim, lembrai-vos, pelo amor que demonstrais ao vosso povo! Visitai-me com a vossa salvação, para que eu veja o bem-estar do vosso povo, e exulte na alegria dos eleitos, e me glorie com os que são vossa herança. Sl. Dai graças ao Senhor, porque ele é bom, porque eterna é a sua misericórdia!",
+      "textoLatim": "Meménto nostri, Dómine, in beneplácito pópuli tui: vísita nos in salutári tuo, ad vidéndum in bonitáte electórum tuórum in laetítia gentis tuae, ut laudéris cum hereditáte tua. Ps. Confitémini Dómino quóniam bonus: quóniam in saéculum misericórdia eius. (Ps. 105, 4. 5. 1)",
+      "melodia": "https://gradualromano.com.br/a/4o-domingo-do-advento-entrada-sabado-abc-entre-17-e-24-de-dezembro",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Deus eterno e todo-poderoso, pela anunciação do anjo, a Virgem imaculada acolheu vosso Verbo inefável e, como habitação da divindade, ficou repleta da luz do Espírito Santo. Concedei que, a seu exemplo, abracemos humildemente a vossa vontade. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Is 7, 10-14",
+      "titulo": "Leitura do Livro do Profeta Isaías",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Isaías\n\nNaqueles dias, 10o Senhor falou com Acaz, dizendo: 11“Pede ao Senhor teu Deus que te faça ver um sinal, quer provenha da profundeza da terra, quer venha das alturas do céu”. 12Mas Acaz respondeu: “Não pedirei nem tentarei o Senhor”. 13Disse o profeta: “Ouvi então, vós, casa de Davi; será que achais pouco incomodar os homens e passais a incomodar até o meu Deus? 14Pois bem, o próprio Senhor vos dará um sinal. Eis que uma virgem conceberá e dará à luz um filho, e lhe porá o nome de Emanuel”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 23(24), 1-2. 3-4ab. 5-6 (R. 7c. 10b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor vai entrar, é o Rei glorioso!",
+      "texto": "Ao Senhor pertence a terra e o que ela encerra, o mundo inteiro com os seres que o povoam; porque ele a tornou firme sobre os mares, e sobre as águas a mantém inabalável.\n“Quem subirá até o monte do Senhor, quem ficará em sua santa habitação?“ “Quem tem mãos puras e inocente coração, quem não dirige sua mente para o crime.\nSobre este desce a bênção do Senhor e a recompensa de seu Deus e Salvador”. “É assim a geração dos que o procuram, e do Deus de Israel buscam a face.”",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/Jm3MEmwUKXw?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Ó Chave de Davi, que abre as portas do Reino eterno: oh, vinde e livrai do cárcere o preso, sentado nas trevas!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 1, 26-38",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\n26No sexto mês, o anjo Gabriel foi enviado por Deus a uma cidade da Galileia, chamada Nazaré, 27a uma virgem, prometida em casamento a um homem chamado José. Ele era descendente de Davi e o nome da Virgem era Maria. 28O anjo entrou onde ela estava e disse: “Alegra-te, cheia de graça, o Senhor está contigo!”\n\n29Maria ficou perturbada com estas palavras e começou a pensar qual seria o significado da saudação. 30O anjo, então, disse-lhe: “Não tenhas medo, Maria, porque encontraste graça diante de Deus. 31Eis que conceberás e darás à luz um filho, a quem porás o nome de Jesus. 32Ele será grande, será chamado Filho do Altíssimo, e o Senhor Deus lhe dará o trono de seu pai Davi. 33Ele reinará para sempre sobre os descendentes de Jacó, e o seu reino não terá fim”.\n\n34Maria perguntou ao anjo: “Como acontecerá isso, se eu não conheço homem algum?” 35O anjo respondeu: “O Espírito virá sobre ti, e o poder do Altíssimo te cobrirá com sua sombra. Por isso, o menino que vai nascer será chamado Santo, Filho de Deus. 36Também Isabel, tua parenta, concebeu um filho na velhice. Este já é o sexto mês daquela que era considerada estéril, 37porque para Deus nada é impossível”. 38Maria, então, disse: “Eis aqui a serva do Senhor, faça-se em mim segundo a tua palavra!” E o anjo retirou-se.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Ouve, Israel: Eis que eu, o Senhor, venho e absolvo os pecados do teu povo.",
+      "textoLatim": "Audi, Israel: Ecce vénio, ego Dóminus, et absólvo peccáta plebis tuae.",
+      "melodia": "https://gradualromano.com.br/a/4o-domingo-do-advento-ofertorio-sabado-abc-entre-17-e-24-de-dezembro",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Aceitai, Senhor, nós vos pedimos, este admirável sacrifício que vos oferecemos para que, pela participação neste sacramento, recebamos os bens desejados que a fé nos faz esperar. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 1, 31",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "O Anjo disse à Maria: Eis que conceberás e darás à luz um filho, a quem porás o nome de Jesus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Vinde, Senhor, e não tardeis: perdoai os pecados do Vosso povo.",
+      "textoLatim": "Veni, Dómine, et noli tardáre: reláxa facínora plebis tuae. (Cf. Hab. 3, 3; ℣. Ps. 84, 2. 3. 4. 5. 7. 8. 10. 11. 12. 14)",
+      "melodia": "https://gradualromano.com.br/a/4o-domingo-do-advento-comunhao-sabado-abc-entre-17-e-24-de-dezembro",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Guardai, ó Senhor, sob a vossa proteção, aqueles que alimentastes com o pão celestial, para que encontrem em vossos mistérios a alegria da verdadeira paz. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-20"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

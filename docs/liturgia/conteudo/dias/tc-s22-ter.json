@@ -1,0 +1,169 @@
+{
+  "slug": "tc-s22-ter",
+  "nome": "Terça-feira da 22ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-09",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Cor 2, 10b-16",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\nIrmãos, 10bo Espírito esquadrinha tudo, mesmo as profundezas de Deus. 11Quem dentre os homens conhece o que se passa no homem senão o espírito do homem que está nele? Assim também, ninguém conhece o que existe em Deus, a não ser o Espírito de Deus. 12Nós não recebemos o espírito do mundo, mas recebemos o Espírito que vem de Deus, para que conheçamos os dons da graça que Deus nos concedeu. 13Desses dons também falamos, não com palavras ensinadas pela sabedoria humana, mas com a sabedoria aprendida do Espírito: assim, ajustamos uma linguagem espiritual às realidades espirituais.\n\n14O homem psíquico – o que fica no nível de suas capacidades naturais – não aceita o que é do Espírito de Deus: pois isso lhe parece uma insensatez. Ele não é capaz de conhecer o que vem do Espírito, porque tudo isso só pode ser julgado com a ajuda do mesmo Espírito. 15Ao contrário, o homem espiritual – enriquecido com o dom do Espírito – julga tudo, mas ele mesmo não é julgado por ninguém. 16Com efeito, quem conheceu o pensamento do Senhor, de maneira a poder aconselhá-lo? Nós, porém, temos o pensamento de Cristo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-01"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "1Ts 5, 1-6. 9-11",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Tessalonicenses",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Tessalonicenses\n\n1Quanto ao tempo e à hora, meus irmãos, não há por que vos escrever. 2Vós mesmos sabeis perfeitamente que o dia do Senhor virá como ladrão, de noite. 3Quando as pessoas disserem: “Paz e segurança!”, então de repente sobrevirá a destruição, como as dores de parto sobre a mulher grávida. E não poderão escapar.\n\n4Mas vós, meus irmãos, não estais nas trevas, de modo que esse dia vos surpreenda como um ladrão. 5Todos vós sois filhos da luz e filhos do dia. Não somos da noite, nem das trevas. 6Portanto, não durmamos, como os outros, mas sejamos vigilantes e sóbrios.\n\n9Deus não nos destinou para a ira, mas para alcançarmos a salvação, por meio de nosso Senhor Jesus Cristo. 10Ele morreu por nós, para que, quer vigiando nesta vida, quer adormecidos na morte, alcancemos a vida junto dele. 11Por isso, exortai-vos e edificai-vos uns aos outros como já costumais fazer.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-02"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 144(145), 8-9. 10-11. 12-13ab. 13cd-14 (R. 17a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "É justo o Senhor em seus caminhos.",
+      "texto": "Misericórdia e piedade é o Senhor, ele é amor, é paciência, é compaixão. O Senhor é muito bom para com todos, sua ternura abraça toda criatura.\nQue vossas obras, ó Senhor, vos glorifiquem, e os vossos santos com louvores vos bendigam! Narrem a glória e o esplendor do vosso reino e saibam proclamar vosso poder!\nPara espalhar vossos prodígios entre os homens e o fulgor de vosso reino esplendoroso. O vosso reino é um reino para sempre, vosso poder, de geração em geração.\nO Senhor é amor fiel em sua palavra, é santidade em toda obra que ele faz. Ele sustenta todo aquele que vacila e levanta todo aquele que tombou.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/LV7AlV9Xkdw?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-01"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 26(27), 1. 4. 13-14 (R. 13)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Sei que a bondade do Senhor eu hei de ver, na terra dos viventes.",
+      "texto": "O Senhor é minha luz e salvação; de quem eu terei medo? O Senhor é a proteção da minha vida; perante quem eu tremerei?\nAo Senhor eu peço apenas uma coisa, e é só isto que eu desejo: habitar no santuário do Senhor por toda a minha vida; saborear a suavidade do Senhor e contemplá-lo no seu templo.\nSei que a bondade do Senhor eu hei de ver, na terra dos viventes. Espera no Senhor e tem coragem, espera no Senhor!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/ErP9c1Cl3IA?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-02"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 7, 16",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Um grande profeta surgiu entre nós e Deus visitou o seu povo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-02",
+        "2026-09-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 4, 31-37",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 31Jesus desceu a Cafarnaum, cidade da Galileia, e aí ensinava-os aos sábados. 32As pessoas ficavam admiradas com o seu ensinamento, porque Jesus falava com autoridade. 33Na sinagoga, havia um homem possuído pelo espírito de um demônio impuro, que gritou em alta voz: 34“O que queres de nós, Jesus Nazareno? Vieste para nos destruir? Eu sei quem tu és: tu és o Santo de Deus!”\n\n35Jesus o ameaçou, dizendo: “Cala-te, e sai dele!” Então o demônio lançou o homem no chão, saiu dele, e não lhe fez mal nenhum. 36O espanto se apossou de todos e eles comentavam entre si: “Que palavra é essa? Ele manda nos espíritos impuros, com autoridade e poder, e eles saem”. 37E a fama de Jesus se espalhava em todos os lugares da redondeza.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-02",
+        "2026-09-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 16, 24",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Se alguém quer me seguir, renuncie a si mesmo, tome a sua cruz e me siga, diz o Senhor.",
+      "textoLatim": "Qui vult veníre post me, ábneget semetípsum: et tollat crucem suam, et sequátur me. (Mt. 16, 24; ℣. Ps. 33)",
+      "melodia": "https://gradualromano.com.br/a/22o-domingo-do-tempo-comum-comunhao-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-09-05"
+      ],
+      "observacao": "Gradual do domingo-base (22º Domingo do TC) no ciclo A (melodia \"comunhao-a\")."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 70, 16. 17. 18",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Cantarei vossos portentos, ó Senhor, lembrarei vossa justiça sem igual! Vós me ensinastes desde a minha juventude, e até hoje canto as vossas maravilhas. E na velhice, com os meus cabelos brancos, eu vos suplico, ó Senhor, não me deixeis!",
+      "textoLatim": "Domine, memorábor iustítiae tuae sólius: Deus, docuísti me a iuventúte mea, et usque in senéctam et sénium, Deus, ne derelínquas me. (Ps. 70, 16. 17. 18; ℣. Ps. 70, 1. 2. 3ab. 3c. 5. 6. 9. 12. 14. 23)",
+      "melodia": "https://gradualromano.com.br/a/22o-domingo-do-tempo-comum-comunhao-bc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-08-31"
+      ],
+      "observacao": "Gradual do domingo-base (22º Domingo do TC) nos ciclos B/C (melodia \"comunhao-bc\"); adicionada variante de ciclo B."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-09-02",
+      "slot": "antifona_comunhao",
+      "descricao": "Gradual da comunhão da féria = gradual do domingo-base (22º Domingo do TC) no ciclo C (\".../comunhao-bc\", Sl 70); distinto do ciclo A gravado em 2026 (\".../comunhao-a\", Mt 16, 24). Adicionada variante com ciclo \"C\"."
+    },
+    {
+      "data": "2023-09-05",
+      "slot": "antifona_comunhao",
+      "descricao": "Adicionadas as variantes explícitas de ciclo A (\"comunhao-a\", Mt 16,24) e B (\"comunhao-bc\", Sl 70) do gradual da comunhão; a variante C já existia."
+    }
+  ]
+}

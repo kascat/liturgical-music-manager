@@ -1,0 +1,47 @@
+{
+  "name": "liturgical-music-manager",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "db:migrate": "prisma migrate deploy",
+    "db:seed": "tsx prisma/seed.ts",
+    "db:sync": "tsx scripts/sync-dias-liturgicos.ts",
+    "db:normalizar": "tsx scripts/normalizar-dias-liturgicos.ts",
+    "db:normalizar-semanas": "tsx scripts/normalizar-semanas.ts",
+    "db:inferir-grau": "tsx scripts/inferir-grau-dias.ts",
+    "db:generico-gloria-creio": "tsx scripts/marcar-generico-gloria-creio.ts",
+    "db:marcar-partituras": "tsx scripts/marcar-partituras-drive.ts",
+    "liturgia:info": "tsx scripts/liturgia-info.ts",
+    "liturgia:view": "tsx scripts/liturgia-view.ts",
+    "liturgia:faltantes": "tsx scripts/liturgia-faltantes.ts",
+    "liturgia:validar": "tsx scripts/liturgia-validar-conteudo.ts",
+    "db:import-conteudo": "tsx scripts/importar-dia-conteudo.ts",
+    "db:normalizar-variantes": "tsx scripts/normalizar-variantes.ts",
+    "db:studio": "prisma studio",
+    "test:liturgical": "tsx --tsconfig .nuxt/tsconfig.json scripts/test-liturgical-calendar.ts",
+    "test:regras-cantos": "tsx scripts/test-regras-cantos-dia.ts",
+    "create-user": "tsx scripts/create-user.ts"
+  },
+  "dependencies": {
+    "@nuxt/ui": "^2.18.0",
+    "@prisma/client": "^5.15.0",
+    "bcryptjs": "^2.4.3",
+    "jose": "^5.4.0",
+    "nuxt": "^3.12.0",
+    "vue": "^3.4.0",
+    "vue-router": "latest",
+    "vuedraggable": "^4.1.0",
+    "docx": "^9.0.0"
+  },
+  "devDependencies": {
+    "@nuxtjs/tailwindcss": "^6.12.0",
+    "prisma": "^5.15.0",
+    "tsx": "^4.15.0",
+    "typescript": "^5.4.0"
+  }
+}

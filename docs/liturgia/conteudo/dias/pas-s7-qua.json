@@ -1,0 +1,239 @@
+{
+  "slug": "pas-s7-qua",
+  "nome": "Quarta-feira da 7ª Semana da Páscoa",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 46, 2",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Povos todos do universo, batei palmas, gritai a Deus aclamações de alegria, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-04",
+        "2026-05-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 70, 8. 23; Cf. LH: Sl 70, 1-2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Vosso louvor é transbordante em minha boca, a alegria cantará sobre meus lábios, aleluia. Sl. Eu procuro meu refúgio em vós, Senhor: que eu não seja envergonhado para sempre! Porque sois justo, defendei-me e libertai-me! Escutai a minha voz, vinde salvar-me!",
+      "textoLatim": "Repleátur os meum laude tua, allelúia: ut possim cantáre, allelúia: gaudébunt lábia mea, dum cantávero tibi, allelúia. Ps. In te Dómine sperávi, non confúndar in aetérnum: in iustítia tua líbera me, et éripe me. (Ps. 70, 8. 23 et 1-2)",
+      "melodia": "https://gradualromano.com.br/a/7o-domingo-da-pascoa-entrada-quarta-feira-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-04",
+        "2026-05-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Deus de misericórdia, concedei benigno à vossa Igreja, congregada no Espírito Santo, servir-vos de todo coração, unida em sincero amor. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-04",
+        "2026-05-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "At 20, 28-38",
+      "titulo": "Leitura dos Atos dos Apóstolos",
+      "refrao": "",
+      "texto": "Leitura dos Atos dos Apóstolos\n\nNaqueles dias, Paulo disse aos anciãos da Igreja de Éfeso: 28“Cuidai de vós mesmos e de todo o rebanho, sobre o qual o Espírito Santo vos colocou como guardas, para pastorear a Igreja de Deus, que ele adquiriu com o sangue do seu próprio Filho.\n\n29Eu sei, depois que eu for embora, aparecerão entre vós lobos ferozes, que não pouparão rebanho. 30Além disso, do vosso próprio meio aparecerão homens com doutrinas perversas que arrastarão discípulos atrás de si. 31Por isso, estai sempre atentos: lembrai-vos que, durante três anos, dia e noite, com lágrimas, não parei de exortar a cada um em particular. 32Agora entrego-vos a Deus e à mensagem de sua graça, que tem poder para edificar e dar a herança a todos os que foram santificados. 33Não cobicei prata, ouro ou vestes de ninguém. 34Vós bem sabeis que estas minhas mãos providenciaram o que era necessário para mim e para os que estavam comigo. 35Em tudo vos mostrei que, trabalhando deste modo, se deve ajudar os fracos, recordando as palavras do Senhor Jesus, que disse: ‘Há mais alegria em dar do que em receber’”.\n\n36Tendo dito isto, Paulo ajoelhou-se e rezou com todos eles. 37Todos, depois, prorromperam em grande pranto, e lançando-se ao pescoço de Paulo, o beijavam, 38aflitos, sobretudo por lhes haver ele dito que não tornariam a ver-lhe o rosto. E o acompanharam até o navio.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-04",
+        "2026-05-20"
+      ],
+      "observacao": "Tempo Pascal: conteúdo fixo (sem variação I/II)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 67(68), 29-30. 33-34. 35-36 (R. 33a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Reinos da terra cantai ao Senhor.",
+      "texto": "Suscitai, ó Senhor Deus, suscitai vosso poder, confirmai este poder que por nós manifestastes, a partir de vosso templo, que está em Jerusalém, para vós venham os reis e vos ofertem seus presentes!\nReinos da terra, celebrai o nosso Deus, cantai-lhe salmos! Ele viaja no seu carro sobre os céus dos céus eternos. Eis que eleva e faz ouvir a sua voz, voz poderosa.\nDai glória a Deus e exaltai o seu poder por sobre as nuvens. Sobre Israel, eis sua glória e sua grande majestade! Em seu templo ele é admirável e a seu povo dá poder. Bendito seja o Senhor Deus, agora e sempre. Amém, amém!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/nNN9xeYuLIc?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-04",
+        "2026-05-20"
+      ],
+      "observacao": "Tempo Pascal: conteúdo fixo (sem variação I/II)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 17, 17ba",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Vossa palavra é a verdade; santificai-nos na verdade!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-04",
+        "2026-05-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 17, 11b-19",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\nNaquele tempo, Jesus ergueu os olhos para o céu e rezou, dizendo: 11b“Pai santo, guarda-os em teu nome, o nome que me deste, para que eles sejam um assim como nós somos um. 12Quando eu estava com eles, guardava-os em teu nome, o nome que me deste. Eu guardei-os e nenhum deles se perdeu, a não ser o filho da perdição, para se cumprir a Escritura. 13Agora, eu vou para junto de ti, e digo estas coisas, estando ainda no mundo, para que eles tenham em si a minha alegria plenamente realizada. 14Eu lhes dei a tua palavra, mas o mundo os rejeitou, porque não são do mundo, como eu não sou do mundo. 15Não te peço que os tires do mundo, mas que os guardes do Maligno. 16Eles não são do mundo, como eu não sou do mundo. 17Consagra-os na verdade; a tua palavra é verdade. 18Como tu me enviaste ao mundo, assim também eu os enviei ao mundo. 19Eu me consagro por eles, a fim de que eles também sejam consagrados na verdade”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-04",
+        "2026-05-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 46, 6",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Por entre aclamações Deus se elevou, o Senhor subiu ao toque da trombeta, aleluia.",
+      "textoLatim": "Ascéndit Deus in iubilatióne, Dóminus in voce tubae, allelúia. (Ps. 46, 6)",
+      "melodia": "https://gradualromano.com.br/a/7o-domingo-da-pascoa-ofertorio-quarta-feira-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-04",
+        "2026-05-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Acolhei, Senhor, nós vos pedimos, o sacrifício que instituístes; e, pelos sagrados mistérios que celebramos em vossa honra, dignai-vos completar a santificação daqueles que salvastes. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-04",
+        "2026-05-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 15, 26-27",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Quando vier o Defensor que eu vos mandarei, o Espírito da Verdade, que procede do Pai, ele dará testemunho de mim. E vós dareis testemunho, diz o Senhor, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-04",
+        "2026-05-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Jo 17, 12. 13. 15",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Quando estava com eles, eu os guardava em teu nome, que me deste, aleluia. Agora, porém, eu vou para junto de ti. Não rogo que os tires do mundo, mas que os guardes do Maligno.",
+      "textoLatim": "Pater, cum essem cum eis, ego servábam eos, quos dedísti mihi, allelúia: nunc autem ad te vénio: non rogo ut tollas eos de mundo, sed ut serves eos a malo, allelúia, allelúia. (Io. 17, 12. 13. 15; ℣. Ps. 121, 1. 2. 3. 4. 5. 6. 7. 8. 9)",
+      "melodia": "https://gradualromano.com.br/a/7o-domingo-da-pascoa-comunhao-quarta-feira-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-20"
+      ],
+      "observacao": "Em 2025-06-04 o vernáculo encerrava com “Aleluia, aleluia.”; em 2026-05-20 o PT omite esse refrão final. Preservado o texto de 2026."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor, a participação no divino sacramento aumente sempre em nós a vossa graça, e, purificando-nos pela sua força, nos torne cada vez mais dignos de tão grande dom. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-04",
+        "2026-05-20"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

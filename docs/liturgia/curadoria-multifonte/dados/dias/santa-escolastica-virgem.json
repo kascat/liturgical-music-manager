@@ -1,0 +1,214 @@
+{
+  "slug": "santa-escolastica-virgem",
+  "nome": "Santa Escolástica, virgem",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Esta é uma das virgens sábias e prudentes, que foi ao encontro de Cristo com sua lâmpada acesa.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-10",
+        "2026-02-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona de entrada (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Como és bela, ó virgem de Cristo, foste digna de receber a coroa do Senhor, a coroa da eterna virgindade.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-10",
+        "2026-02-10"
+      ],
+      "observacao": "Segunda opção do PT (comum das virgens).",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 44, 8 e 2ab",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Vós amais a justiça e odiais a maldade. É por isso que Deus vos ungiu com seu óleo, deu-vos mais alegria que aos vossos amigos. Sl. Transborda um poema do meu coração; vou cantar-vos, ó Rei, esta minha canção.",
+      "textoLatim": "Dilexísti iustítiam, et odísti iniquitátem: proptérea unxit te Deus, Deus tuus, óleo laetítiae prae consórtibus tuis. Ps. Eructávit cor meum verbum bonum: dico ego ópera mea regi. (Ps. 44, 8 et 2)",
+      "melodia": "https://gradualromano.com.br/a/santa-escolastica-virgem-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-10",
+        "2026-02-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Celebrando a memória da virgem Santa Escolástica, nós vos pedimos, Senhor, a graça de imitá-la, para que, a seu exemplo, vos sirvamos com sincera caridade e, alegres, obtenhamos os frutos do vosso amor. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-10",
+        "2026-02-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 44, 10",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "As filhas de reis vêm ao vosso encontro, e à vossa direita se encontra a rainha, com veste esplendente de ouro de Ofir.",
+      "textoLatim": "Filiae regum in honóre tuo, ástitit regína a dextris tuis in vestítu deauráto, circúmdata varietáte. (Ps. 44, 10)",
+      "melodia": "https://gradualromano.com.br/a/santa-escolastica-virgem-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-10",
+        "2026-02-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, proclamando-vos admirável na santa virgem Escolástica, humildemente vos pedimos: como vos foram agradáveis os méritos da sua vida, assim vos agrade o serviço do nosso culto. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-10",
+        "2026-02-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Mt 25, 6",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Eis, o Noivo está chegando: ide ao encontro do Cristo Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-10",
+        "2026-02-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 26, 4",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Ao Senhor eu peço apenas uma coisa, e é só isto que eu desejo: habitar no santuário do Senhor por toda a minha vida.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-10",
+        "2026-02-10"
+      ],
+      "observacao": "Segunda opção do PT (comum das virgens).",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 25, 4. 6",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "As cinco virgens prudentes, ao tomarem suas lâmpadas, levaram óleo consigo. No meio da noite ouviu-se um grito: Eis, o Noivo está chegando: ide ao encontro do Cristo Senhor.",
+      "textoLatim": "Quinque prudéntes vírgines accepérunt óleum in vasis suis cum lampádibus: média autem nocte clamor factus est: ecce sponsus venit: exíte óbviam Christo Dómino. (Mt. 25, 4. 6; ℣. Ps. 44, 2ab. 11. 12. 13. 14. 15. 16)",
+      "melodia": "https://gradualromano.com.br/a/santa-escolastica-virgem-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-10",
+        "2026-02-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor nosso Deus, saciados pela participação nos divinos mistérios, fazei que, a exemplo de santa Escolástica, nos esforcemos por servir unicamente a vós, trazendo em nosso corpo os sinais dos sofrimentos de Jesus. Que vive e reina pelos séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-10",
+        "2026-02-10"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-02-10",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras ferais do dia (1Rs 8, 22-23. 27-30 / Sl 83 / Sl 118, 36 / Mc 7, 1-13) atribuídas à féria tc-s5-ter (confirmado por 2022-02-08, féria pura). Santa Escolástica tem apenas antífonas/orações próprias."
+    },
+    {
+      "data": "2025-02-10",
+      "slot": "",
+      "descricao": "Memória celebrada também em 2025 (ferial I); antífonas/orações próprias conferem. Leituras são FERAIS (Gn 1 / Mc 6,53-56) → féria tc-s5-seg."
+    }
+  ]
+}

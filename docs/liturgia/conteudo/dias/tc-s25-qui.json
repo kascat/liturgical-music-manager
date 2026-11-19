@@ -1,0 +1,120 @@
+{
+  "slug": "tc-s25-qui",
+  "nome": "Quinta-feira da 25ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Ecl 1, 2-11",
+      "titulo": "Leitura do Livro do Eclesiastes",
+      "refrao": "",
+      "texto": "Leitura do Livro do Eclesiastes\n\n2“Vaidade das vaidades, diz o Eclesiastes, vaidade das vaidades! Tudo é vaidade”. 3Que proveito tira o homem de todo o trabalho com o qual se afadiga debaixo do sol? 4Uma geração passa, outra lhe sucede, enquanto a terra permanece sempre a mesma. 5O sol se levanta, o sol se deita, apressando-se para voltar ao seu lugar, donde novamente torna a levantar-se. 6Dirigindo-se para o sul e voltando para o norte, ora para cá, ora para lá, vai soprando o vento, para retomar novamente o seu curso. 7Todos os rios correm para o mar, e contudo o mar não transborda; voltam ao lugar de onde saíram para tornarem a correr. 8Tudo é penoso, difícil para o homem explicar. A vista não se cansa de ver, nem o ouvido se farta de ouvir. 9O que foi, será; o que aconteceu, acontecerá: 10não há nada de novo debaixo do sol. Uma coisa da qual se diz: “Eis aqui algo de novo”, também esta já existiu nos séculos que nos precederam. 11Não há memória do que aconteceu no passado, nem também haverá lembrança do que acontecer, entre aqueles que viverão depois.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-24"
+      ],
+      "observacao": "Ferial II. Ferial I: Ag 1, 1-8."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Ag 1, 1-8",
+      "titulo": "Início da profecia de Ageu",
+      "refrao": "",
+      "texto": "Início da profecia de Ageu\n\n1No segundo ano do reinado de Dario, no sexto mês, no primeiro dia, foi dirigida a palavra do Senhor, mediante o profeta Ageu, a Zorobabel, filho de Salatiel, governador de Judá, e a Josué, filho de Josedec, sumo sacerdote: 2“Isto diz o Senhor dos exércitos: Este povo diz: ʽAinda não chegou o momento de edificar a casa do Senhorʼ”. 3A palavra do Senhor foi assim dirigida, por intermédio do profeta Ageu: 4“Acaso para vós é tempo de morardes em casas revestidas de lambris, enquanto esta casa está em ruínas?\n\n5Isto diz, agora, o Senhor dos exércitos: Considerai, com todo o coração, a conjuntura que estais passando: 6tendes semeado muito, e colhido pouco; tende-vos alimentado, e não vos sentis satisfeitos, bebeis e não vos embriagais; estais vestidos e não vos aqueceis; quem trabalha por salário, guarda-o em saco roto. 7Isto diz o Senhor dos exércitos: Considerai, com todo o coração, a difícil conjuntura que estais passando: 8mas subi ao monte, trazei madeira e edificai a casa; ela me será aceitável, nela me glorificarei, diz o Senhor”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-25"
+      ],
+      "observacao": "Ferial I (ano ímpar)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 89(90), 3-4. 5-6. 12-13. 14 e 17 (R. 1)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Ó Senhor, vós fostes sempre um refúgio para nós.",
+      "texto": "Vós fazeis voltar ao pó todo mortal, quando dizeis: “Voltai ao pó, filhos de Adão!” Pois mil anos para vós são como ontem, qual vigília de uma noite que passou.\nEles passam como o sono da manhã, são iguais à erva verde pelos campos: De manhã ela floresce vicejante, mas à tarde é cortada e logo seca.\nEnsinai-nos a contar os nossos dias, e dai ao nosso coração sabedoria! Senhor, voltai-vos! Até quando tardareis? Tende piedade e compaixão de vossos servos!\nSaciai-nos de manhã com vosso amor, e exultaremos de alegria todo o dia! Que a bondade do Senhor e nosso Deus repouse sobre nós e nos conduza! Tornai fecundo, ó Senhor, nosso trabalho.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/PlhE_puqWBU?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-24"
+      ],
+      "observacao": "Ferial II. Ferial I: Sl 149."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 149, 1-2. 3-4. 5-6a e 9b (R. 4a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor ama seu povo de verdade.",
+      "texto": "Cantai ao Senhor Deus um canto novo, e o seu louvor na assembleia dos fiéis! Alegre-se Israel em quem o fez, e Sião se rejubile no seu Rei!\nCom danças glorifiquem o seu nome, toquem harpa e tambor em sua honra! Porque, de fato, o Senhor ama seu povo e coroa com vitória os seus humildes.\nExultem os fiéis por sua glória, e cantando se levantem de seus leitos; com louvores do Senhor em sua boca; eis a glória para todos os seus santos.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/lWFaV-jFoLg?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-25"
+      ],
+      "observacao": "Ferial I (ano ímpar)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 14, 6",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Sou o Caminho, a Verdade e a Vida; ninguém vem ao Pai senão por mim.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-25",
+        "2026-09-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 9, 7-9",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 7o tetrarca Herodes ouviu falar de tudo o que estava acontecendo, e ficou perplexo, porque alguns diziam que João Batista tinha ressuscitado dos mortos. 8Outros diziam que Elias tinha aparecido; outros ainda, que um dos antigos profetas tinha ressuscitado. 9Então Herodes disse: “Eu mandei degolar João. Quem é esse homem, sobre quem ouço falar essas coisas?” E procurava ver Jesus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-25",
+        "2026-09-24"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

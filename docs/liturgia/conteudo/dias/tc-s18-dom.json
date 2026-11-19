@@ -1,0 +1,503 @@
+{
+  "slug": "tc-s18-dom",
+  "nome": "Domingo da 18ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 69, 2. 6",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Vinde ó Deus em meu auxílio, apressai-vos, ó Senhor, em socorrer-me. Sois meu Deus libertador e meu auxílio. Não tardeis em socorrer-me, ó Senhor!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-03",
+        "2026-08-02"
+      ],
+      "observacao": "Base da extensão das férias da 18ª semana."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Is 55, 1; Cf. LH: Sl 77, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Todos os que estais com sede vinde buscar água, diz o Senhor; quem não tem dinheiro venha também e beba com alegria. Sl. Escuta, ó meu povo, a minha Lei, ouve atento as palavras que eu te digo.",
+      "textoLatim": "Sitiéntes veníte ad aquas, dicit Dóminus: et qui non habétis prétium, veníte, et bíbite cum laetítia. Ps. Atténdite pópule meus legem meam: inclináte aurem vestram in verba oris mei. (Cf. Is. 55, 1; Ps. 77)",
+      "melodia": "https://gradualromano.com.br/a/18o-domingo-do-tempo-comum-entrada-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-02"
+      ],
+      "observacao": "Forma do ciclo A."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 69, 2. 3. 4; Cf. LH: Sl 65, 2. 3ab. e 3cd",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Vinde, ó Deus, em meu auxílio, sem demora, apressai-vos, ó Senhor, em socorrer-me! Que sejam confundidos e humilhados os que procuram acabar com minha vida! Sl. Que voltem para trás envergonhados os que se alegram com os males que eu padeço!",
+      "textoLatim": "Deus in adiutórium meum intende: Dómine ad adiuvándum me festína: confundántur et revereántur inimíci mei, qui quaerunt ánimam meam. Ps. Avertántur retrórsum et erubéscant, qui volunt mihi mala. (Ps. 69, 2. 3. 4)",
+      "melodia": "https://gradualromano.com.br/a/18o-domingo-do-tempo-comum-entrada-bc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-03"
+      ],
+      "observacao": "Forma dos ciclos B/C (melodia 'entrada-bc'). Distinta da forma do ciclo A."
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Assisti, Senhor, os vossos fiéis e cumulai com vossa inesgotável bondade, aqueles que vos imploram e se gloriam de vos ter como criador e guia, restaurando para eles a vossa criação e conservando-a renovada. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-03",
+        "2026-08-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Is 55, 1-3",
+      "titulo": "Leitura do Livro do Profeta Isaías",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Isaías\n\nAssim diz o Senhor:1“Ó vós todos que estais com sede, vinde às águas; vós que não tendes dinheiro, apressai-vos, vinde e comei, vinde comprar sem dinheiro, tomar vinho e leite, sem nenhuma paga.2Por que gastar dinheiro com outra coisa que não o pão, desperdiçar o salário senão com satisfação completa? Ouvi-me com atenção, e alimentai-vos bem, para deleite e revigoramento do vosso corpo.3Inclinai vosso ouvido e vinde a mim, ouvi e tereis vida; farei convosco um pacto eterno, manterei fielmente as graças concedidas a Davi”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Ecl 1, 2; 2, 21-23",
+      "titulo": "Leitura do Livro do Eclesiastes",
+      "refrao": "",
+      "texto": "Leitura do Livro do Eclesiastes\n\n“Vaidade das vaidades, diz o Eclesiastes, vaidade das vaidades! Tudo é vaidade”. 2, 21Por exemplo: um homem que trabalhou com inteligência, competência e sucesso, vê-se obrigado a deixar tudo em herança a outro que em nada colaborou. Também isso é vaidade e grande desgraça. 22De fato, que resta ao homem de todos os trabalhos e preocupações que o desgastam debaixo do sol? 23Toda a sua vida é sofrimento, sua ocupação, um tormento. Nem mesmo de noite repousa o seu coração. Também isso é vaidade.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Sl 144(145), 8-9. 15-16. 17-18 (R. cf. 16)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Vós abris a vossa mão e saciais os vossos filhos.",
+      "texto": "Misericórdia e piedade é o Senhor, ele é amor, é paciência, é compaixão. O Senhor é muito bom para com todos, sua ternura abraça toda criatura.\nTodos os olhos, ó Senhor, em vós esperam e vós lhes dais no tempo certo o alimento; vós abris a vossa mão prodigamente e saciais todo ser vivo com fartura.\nÉ justo o Senhor em seus caminhos, é santo em toda obra que ele faz. Ele está perto da pessoa que o invoca, de todo aquele que o invoca lealmente.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/VFz4gO81sYE?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Sl 89(90), 3-4. 5-6. 12-13. 14. 17 (R. 1)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Vós fostes, ó Senhor, um refúgio para nós.",
+      "texto": "Vós fazeis voltar ao pó todo mortal, quando dizeis: “Voltai ao pó, filhos de Adão!” Pois mil anos para vós são como ontem, qual vigília de uma noite que passou.\nEles passam como o sono da manhã, são iguais à erva verde pelos campos: de manhã ela floresce vicejante, mas à tarde é cortada e logo seca.\nEnsinai-nos a contar os nossos dias, e dai ao nosso coração sabedoria! Senhor, voltai-vos! Até quando tardareis? Tende piedade e compaixão de vossos servos!\nSaciai-nos de manhã com vosso amor, e exultaremos de alegria todo o dia! Que a bondade do Senhor e nosso Deus repouse sobre nós e nos conduza! Tornai fecundo, ó Senhor, nosso trabalho.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/nDL1KoPPfZg?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Rm 8, 35. 37-39",
+      "titulo": "Leitura da Carta de São Paulo aos Romanos",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Romanos\n\nIrmãos:35Quem nos separará do amor de Cristo? Tribulação? Angústia? Perseguição? Fome? Nudez? Perigo? Espada?37Em tudo isso, somos mais que vencedores, graças àquele que nos amou!38Tenho a certeza de que nem a morte, nem a vida, nem os anjos, nem os poderes celestiais, nem o presente nem o futuro, nem as forças cósmicas,39nem a altura, nem a profundeza, nem outra criatura qualquer, será capaz de nos separar do amor de Deus por nós, manifestado em Cristo Jesus, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Cl 3, 1-5. 9-11",
+      "titulo": "Leitura da Carta de São Paulo aos Colossenses",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Colossenses\n\nIrmãos: 1Se ressuscitastes com Cristo, esforçai-vos por alcançar as coisas do alto, onde está Cristo, sentado à direita de Deus; 2aspirai às coisas celestes e não às coisas terrestres. 3Pois vós morrestes, e a vossa vida está escondida, com Cristo, em Deus.\n\n4Quando Cristo, vossa vida, aparecer em seu triunfo, então vós aparecereis também com ele, revestidos de glória.\n\n5Portanto, fazei morrer o que em vós pertence à terra: imoralidade, impureza, paixão, maus desejos e a cobiça, que é idolatria.\n\n9Não mintais uns aos outros. Já vos despojastes do homem velho e da sua maneira de agir 10e vos revestistes do homem novo, que se renova segundo a imagem do seu Criador, em ordem ao conhecimento.\n\n11Aí não se faz distinção entre grego e judeu, circunciso e incircunciso, inculto, selvagem, escravo e livre, mas Cristo é tudo em todos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Mt 4, 4b",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "O homem não vive somente de pão, mas vive de toda palavra que sai da boca de Deus, e não só de pão. Amém.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Mt 5, 3",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Felizes os humildes de espírito, porque deles é o Reino dos Céus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Mt 14, 13-21",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 13quando soube da morte de João Batista, Jesus partiu e foi de barco para um lugar deserto e afastado. Mas, quando as multidões souberam disso, saíram das cidades e o seguiram a pé. 14Ao sair do barco, Jesus viu uma grande multidão. Encheu-se de compaixão por eles e curou os que estavam doentes. 15Ao entardecer, os discípulos aproximaram-se de Jesus e disseram: “Este lugar é deserto e a hora já está adiantada. Despede as multidões, para que possam ir aos povoados comprar comida!” 16Jesus porém lhes disse: “Eles não precisam ir embora. Dai-lhes vós mesmos de comer!” 17Os discípulos responderam: “Só temos aqui cinco pães e dois peixes”. 18Jesus disse: “Trazei-os aqui”. 19Jesus mandou que as multidões se sentassem na grama. Então pegou os cinco pães e os dois peixes, ergueu os olhos para o céu e pronunciou a bênção. Em seguida partiu os pães, e os deu aos discípulos. Os discípulos os distribuíram às multidões. 20Todos comeram e ficaram satisfeitos, e dos pedaços que sobraram, recolheram ainda doze cestos cheios. 21E os que haviam comido eram mais ou menos cinco mil homens, sem contar mulheres e crianças.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Lc 12, 13-21",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 13alguém, do meio da multidão, disse a Jesus: “Mestre, dize ao meu irmão que reparta a herança comigo”.\n\n14Jesus respondeu: “Homem, quem me encarregou de julgar ou de dividir vossos bens?”\n\n15E disse-lhes: “Atenção! Tomai cuidado contra todo tipo de ganância, porque, mesmo que alguém tenha muitas coisas, a vida de um homem não consiste na abundância de bens”.\n\n16E contou-lhes uma parábola: “A terra de um homem rico deu uma grande colheita. 17Ele pensava consigo mesmo: ‘O que vou fazer? Não tenho onde guardar minha colheita’.\n\n18Então resolveu: ‘Já sei o que fazer! Vou derrubar meus celeiros e construir maiores; neles vou guardar todo o meu trigo, junto com os meus bens. 19Então poderei dizer a mim mesmo: Meu caro, tu tens uma boa reserva para muitos anos. Descansa, come, bebe, aproveita!’\n\n20Mas Deus lhe disse: ‘Louco! Ainda nesta noite, pedirão de volta a tua vida. E para quem ficará o que tu acumulaste?’ 21Assim acontece com quem ajunta tesouros para si mesmo, mas não é rico diante de Deus”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Ex. 32, 11. 12. 13",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Moisés, porém, suplicou ao Senhor, seu Deus, dizendo: Por que se inflama, ó Senhor, tua ira contra teu povo? Desiste do ardor de tua ira, e abandona a ameaça contra teu povo. Lembra-te de Abraão, Isaac e Israel, teus servos, aos quais juraste por ti mesmo toda esta terra. E o Senhor desistiu do mal que prometeu fazer a seu povo.",
+      "textoLatim": "Precátus est Móyses in conspéctu Dómini Dei sui, et dixit. Precátus est Móyses in conspéctu Dómini Dei sui, et dixit: quare, Dómine, irásceris in pópulo tuo? Parce irae ánimae tuae: meménto Abraham, Isaac et Iacob, quibus iurásti dare terram fluéntem lac et mel. Et placátus factus est Dóminus de malignitáte, quam dixit fácere pópulo suo. (Cf. Ex. 32, 11. 12. 13. 14)",
+      "melodia": "https://gradualromano.com.br/a/18o-domingo-do-tempo-comum-ofertorio-ab",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-02"
+      ],
+      "observacao": "Forma dos ciclos A/B."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Ex 24, 4. 5",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Moisés edificou ao pé da montanha um altar. Em seguida, mandou alguns jovens israelitas oferecer holocaustos e imolar novilhos como sacrifícios de paz para o Senhor.",
+      "textoLatim": "Sanctificávit Móyses altáre Dómino, ófferens super illud holocáusta, et ímmolans víctimas: fecit sacrifícium vespertínum in odórem suavitátis Dómino Deo, in conspéctu filiórum Israel. (Cf. Ex. 24, 4. 5)",
+      "melodia": "https://gradualromano.com.br/a/18o-domingo-do-tempo-comum-ofertorio-c",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-03"
+      ],
+      "observacao": "Forma do ciclo C (melodia 'ofertorio-c'). Distinta da forma dos ciclos A/B."
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Nós vos pedimos, Senhor de bondade, santificai estes dons e, aceitando a oblação do sacrifício espiritual, fazei de nós mesmos uma eterna oferenda para vós. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-03",
+        "2026-08-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sb 16, 20",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Vós nos destes, Senhor, o pão do Céu, que contém toda delícia e suave sabor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-03",
+        "2026-08-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 6, 35",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Eu sou o pão da vida, diz o Senhor. Quem vem a mim não terá mais fome e quem crê em mim nunca mais terá sede.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-03",
+        "2026-08-02"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sb 16, 20",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Vós nos destes, Senhor, o pão do Céu, que contém toda delícia e suave sabor.",
+      "textoLatim": "Panem de caelo dedísti nobis, Dómine, habéntem omne delectaméntum, et omnem sapórem suavitátis. (Sap. 16, 20; ℣. Ps. 77, 1. 2. 3-4a. 4bcd. 23. 24. 25. 27. 28. 29)",
+      "melodia": "https://gradualromano.com.br/a/18o-domingo-do-tempo-comum-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-03",
+        "2026-08-02"
+      ],
+      "observacao": "Corresponde à opção 1."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Acompanhai, Senhor, com vossa constante proteção aqueles que restaurais com os dons do céu e, como não cessais de protegê-los, concedei que se tornem dignos da eterna redenção. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-03",
+        "2026-08-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Ex 16, 2-4. 12-15",
+      "titulo": "Leitura do Livro do Êxodo",
+      "refrao": "",
+      "texto": "Leitura do Livro do Êxodo\n\nNaqueles dias, 2a comunidade dos filhos de Israel pôs-se a murmurar contra Moisés e Aarão, no deserto, dizendo: 3“Quem dera que tivéssemos morrido pela mão do Senhor no Egito, quando nos sentávamos junto às panelas de carne e comíamos pão com fartura! Por que nos trouxestes a este deserto para matar de fome a toda esta gente?”\n\n4O Senhor disse a Moisés: “Eis que farei chover para vós o pão do céu. O povo sairá diariamente e só recolherá a porção de cada dia, a fim de que eu o ponha à prova, para ver se anda ou não na minha lei. 12Eu ouvi as murmurações dos filhos de Israel. Dize-lhes, pois: ‘Ao anoitecer, comereis carne, e pela manhã vos fartareis de pão. Assim sabereis que eu sou o Senhor vosso Deus’”.\n\n13Com efeito, à tarde, veio um bando de codornizes e cobriu o acampamento; e, pela manhã, formou-se uma camada de orvalho ao redor do acampamento. 14Quando se evaporou o orvalho que caíra, apareceu na superfície do deserto uma coisa miúda, em forma de grãos, fina como a geada sobre a terra.\n\n15Vendo aquilo, os filhos de Israel disseram entre si: “Que é isto?” Porque não sabiam o que era. Moisés respondeu-lhes: “Isto é o pão que o Senhor vos deu como alimento”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-08-04",
+        "2021-08-01"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Sl 77",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor deu a comer o pão do céu.",
+      "texto": "Tudo aquilo que ouvimos e aprendemos, e transmitiram para nós os nossos pais, não haveremos de ocultar a nossos filhos, mas à nova geração nós contaremos: as grandezas do Senhor e seu poder.\n\nOrdenou, então, às nuvens lá dos céus, e as comportas das alturas fez abrir; fez chover-lhes o maná e alimentou-os, e lhes deu para comer o pão do céu.\n\nO homem se nutriu do pão dos anjos, e mandou-lhes alimento em abundância; conduziu-os para a Terra Prometida, para o Monte que seu braço conquistou.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/5IxuFmNCogw?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-08-04",
+        "2021-08-01"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Ef 4, 17. 20-24",
+      "titulo": "Leitura da Carta de São Paulo aos Efésios",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Efésios\n\nIrmãos: 17Eis, pois, o que eu digo e atesto no Senhor: não continueis a viver como vivem os pagãos, cuja inteligência os leva para o nada.\n\n20Quanto a vós, não é assim que aprendestes de Cristo, 21se ao menos foi bem ele que ouvistes falar, e se é ele que vos foi ensinado, em conformidade com a verdade que está em Jesus. 22Renunciando à vossa existência passada, despojai-vos do homem velho, que se corrompe sob o efeito das paixões enganadoras, 23e renovai o vosso espírito e a vossa mentalidade. 24Revesti o homem novo, criado à imagem de Deus, em verdadeira justiça e santidade.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-08-04",
+        "2021-08-01"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Mt 4, 4b",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "O homem não vive somente de pão, mas vive de toda palavra que sai da boca de Deus e não só de pão, amém, aleluia, aleluia!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-08-04",
+        "2021-08-01"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Jo 6, 24-35",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\nNaquele tempo, 24quando a multidão viu que Jesus não estava ali, nem os seus discípulos, subiram às barcas e foram à procura de Jesus, em Cafarnaum. 25Quando o encontraram no outro lado do mar, perguntaram-lhe: “Rabi, quando chegaste aqui?” 26Jesus respondeu: “Em verdade, em verdade, eu vos digo: estais me procurando não porque vistes sinais, mas porque comestes pão e ficastes satisfeitos. 27Esforçai-vos não pelo alimento que se perde, mas pelo alimento que permanece até a vida eterna, e que o Filho do Homem vos dará. Pois este é quem o Pai marcou com seu selo”. 28Então perguntaram: “Que devemos fazer para realizar as obras de Deus?”\n\n29Jesus respondeu: “A obra de Deus é que acrediteis naquele que ele enviou”.\n\n30Eles perguntaram: “Que sinal realizas, para que possamos ver e crer em ti? Que obra fazes? 31Nossos pais comeram o maná no deserto, como está na Escritura: ‘Pão do céu deu-lhes a comer’”.\n\n32Jesus respondeu: “Em verdade, em verdade vos digo, não foi Moisés quem vos deu o pão que veio do céu. É meu Pai que vos dá o verdadeiro pão do céu. 33Pois o pão de Deus é aquele que desce do céu e dá vida ao mundo”.\n\n34Então pediram: “Senhor, dá-nos sempre desse pão”. 35Jesus lhes disse: “Eu sou o pão da vida. Quem vem a mim não terá mais fome e quem crê em mim nunca mais terá sede”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-08-04",
+        "2021-08-01"
+      ],
+      "observacao": "Ciclo B."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-08-03",
+      "slot": "*, ciclo C",
+      "descricao": "Acrescentadas as leituras/salmo/segunda leitura/evangelho/aclamação do ciclo C (Ecl 1 / Sl 89 / Cl 3 / Lc 12) e as formas do ciclo C do Gradual (entrada 'entrada-bc', ofertório 'ofertorio-c'); as formas A/B do Gradual ficam restritas aos ciclos A/B."
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "slug": "tc-s26-qui",
+  "nome": "Quinta-feira da 26ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Dn 3, 31. 29. 30. 43. 42",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Senhor, tudo o que fizestes conosco, com razão o fizestes, pois pecamos contra vós e não obedecemos aos vossos mandamentos. Mas honrai o vosso nome, tratando-nos segundo vossa misericórdia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-10-05"
+      ],
+      "observacao": "Extensão do 26º Domingo do Tempo Comum (féria); havia memórias facultativas de São Benedito e Santa Faustina Kowalska. Melodia aponta para o 26º Domingo do TC."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Dn 3, 31. 29. 30. 43. 42; Cf. LH: Sl 118, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Senhor, tudo o que fizestes conosco com razão o fizestes, pois pecamos contra vós e não obedecemos aos vossos mandamentos. Mas honrai o vosso nome, tratando-nos segundo vossa misericórdia. Sl. Feliz o homem sem pecado em seu caminho, que na lei do Senhor Deus vai progredindo!",
+      "textoLatim": "Omnia quae fecísti nobis, Dómine, in vero iudício fecísti, quia peccávimus tibi, et mandátis tuis non obedívimus: sed da glóriam nómini tuo, et fac nobíscum secúndum multitúdinem misericórdiae tuae. Ps. Beáti immaculáti in via: qui ámbulant in lege Dómini. (Dan. 3, 31. 29. 30. 43. 42; Ps. 118)",
+      "melodia": "https://gradualromano.com.br/a/26o-domingo-do-tempo-comum-entrada-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-10-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, que mostrais vosso poder sobretudo no perdão e na misericórdia, derramai sempre em nós a vossa graça, para que, caminhando ao encontro das vossas promessas, alcancemos os bens que reservais. Por nosso Senhor Jesus Cristo, vosso Filho, na unidade do Espírito Santo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-10-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Ne 8, 1-4a. 5-6. 7b-12",
+      "titulo": "Leitura do Livro de Neemias",
+      "refrao": "",
+      "texto": "Leitura do Livro de Neemias\n\nNaqueles dias, 1todo o povo se reuniu como um só homem na praça que fica defronte da porta das Águas, e pediu ao escriba Esdras que trouxesse o livro da Lei de Moisés, que o Senhor havia prescrito a Israel. 2O sacerdote Esdras apresentou a Lei diante da assembleia de homens, de mulheres e de todos os que eram capazes de compreender. Era o primeiro dia do sétimo mês. 3Assim, na praça que fica defronte da porta das Águas, Esdras fez a leitura do livro, desde o amanhecer até ao meio-dia, na presença dos homens, das mulheres e de todos os que eram capazes de compreender. E todo o povo escutava com atenção a leitura do livro da Lei. 4aEsdras, o escriba, estava de pé sobre um estrado de madeira, erguido para esse fim. 5Estando num lugar mais alto, ele abriu o livro à vista de todo o povo. E, quando o abriu, todo o povo ficou de pé. 6Esdras bendisse o Senhor, o grande Deus, e todo o povo respondeu, levantando as mãos: “Amém! Amém!” Depois inclinaram-se e prostraram-se diante do Senhor, com o rosto em terra. 7bOs levitas explicavam a Lei ao povo, e cada um ficou em seu lugar. 8E leram clara e distintamente o livro da Lei de Deus e explicaram seu sentido, de maneira que se pudesse compreender a leitura. 9O governador Neemias e Esdras, sacerdote e escriba, e os levitas que instruíam o povo, disseram a todos: “Este é um dia consagrado ao Senhor, vosso Deus! Não fiqueis tristes nem choreis”, pois todo o povo chorava ao ouvir as palavras da Lei. 10E Neemias disse-lhes: “Ide para vossas casas e comei carnes gordas, tomai bebidas doces e reparti com aqueles que nada prepararam, pois este dia é santo para o nosso Senhor. Não fiqueis tristes, porque a alegria do Senhor será a vossa força”. 11E os levitas acalmavam todo o povo, dizendo: “Ficai tranquilos; hoje é um dia santo. Não vos aflijais!” 12E todo o povo se retirou para comer e beber. Distribuíram também aos outros e expandiram-se em grande alegria, pois haviam entendido as palavras que lhes tinham sido explicadas.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-10-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 18",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Os ensinos do Senhor são sempre retos, alegria ao coração.",
+      "texto": "A lei do Senhor Deus é perfeita, conforto para a alma! O testemunho do Senhor é fiel, sabedoria dos humildes.\nOs preceitos do Senhor são precisos, alegria ao coração. O mandamento do Senhor é brilhante, para os olhos é uma luz.\nÉ puro o temor do Senhor, imutável para sempre. Os julgamentos do Senhor são corretos e justos igualmente.\nMais desejáveis do que o ouro são eles, do que o ouro refinado. Suas palavras são mais doces que o mel, que o mel que sai dos favos.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/OCLuH4a0toA?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-10-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 1, 15",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Convertei-vos e crede no Evangelho, pois o Reino de Deus está chegando!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-10-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 10, 1-12",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 1o Senhor escolheu outros setenta e dois discípulos e os enviou dois a dois, na sua frente, a toda cidade e lugar aonde ele próprio devia ir.\n2E dizia-lhes: “A messe é grande, mas os trabalhadores são poucos. Por isso, pedi ao dono da messe que mande trabalhadores para a colheita. 3Eis que vos envio como cordeiros para o meio de lobos. 4Não leveis bolsa nem sacola nem sandálias, e não cumprimenteis ninguém pelo caminho! 5Em qualquer casa em que entrardes, dizei primeiro: ‘A paz esteja nesta casa!’ 6Se ali morar um amigo da paz, a vossa paz repousará sobre ele; se não, ela voltará para vós. 7Permanecei naquela mesma casa, comei e bebei do que tiverem, porque o trabalhador merece o seu salário. Não passeis de casa em casa.\n8Quando entrardes numa cidade e fordes bem recebidos, comei do que vos servirem, 9curai os doentes que nela houver e dizei ao povo: ‘O Reino de Deus está próximo de vós’.\n10Mas, quando entrardes numa cidade e não fordes bem recebidos, saindo pelas ruas, dizei: 11‘Até a poeira de vossa cidade, que se apegou aos nossos pés, sacudimos contra vós. No entanto, sabei que o Reino de Deus está próximo!’ 12Eu vos digo que, naquele dia, Sodoma será tratada com menos rigor do que essa cidade”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-10-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Ó Deus de misericórdia, que esta oferenda vos seja agradável e possa abrir para nós a fonte de toda bênção. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-10-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 118, 49-50",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Lembrai-vos da promessa ao vosso servo, pela qual me cumulastes de esperança! O que me anima na aflição é uma certeza: Vossa palavra me dá a vida, ó Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-10-05"
+      ],
+      "observacao": "O Missal traz 2 opções para a comunhão ferial."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "1Jo 3, 16",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Nisto conhecemos o amor de Deus: Jesus deu sua vida por nós; por isso nós também devemos dar a nossa vida pelos irmãos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-10-05"
+      ],
+      "observacao": "Segunda opção da antífona da comunhão.",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Ne 8, 10",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Ide e comei carnes gordas, tomai bebidas doces e dai porções àqueles para quem nada se preparou, pois este dia é santo para o nosso Senhor. Não é dia de luto, pois a alegria pelo Senhor é vossa força.",
+      "textoLatim": "Comédite pínguia, et bíbite mulsum, et míttite partes eis qui non praeparavérunt sibi: sanctus enim dies Dómini est, nolíte contristári: gáudium étenim Dómini est fortitúdo nostra. (2 Esdr. 8, 10; ℣. Ps. 33)",
+      "melodia": "https://gradualromano.com.br/a/26o-domingo-do-tempo-comum-comunhao-feria-5-custom-2",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-10-05"
+      ],
+      "observacao": "Gradual da comunhão próprio da féria (quinta-feira), ligado à 1ª leitura (Ne 8)."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Ó Deus, que a comunhão nesta Eucaristia renove a nossa vida para que, participando da paixão de Cristo neste mistério, e anunciando a sua morte, sejamos herdeiros da sua glória. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-10-05"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

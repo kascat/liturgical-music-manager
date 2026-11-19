@@ -1,0 +1,124 @@
+{
+  "slug": "tc-s15-ter",
+  "nome": "Terça-feira da 15ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Is 7, 1-9",
+      "titulo": "Leitura do Livro do Profeta Isaías",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Isaías\n\n1No tempo de Acaz, filho de Joatão, filho de Ozias, rei de Judá, aconteceu que Rason, rei da Síria, e Facéia, filho de Romelias, rei de Israel, puseram-se em marcha para atacar Jerusalém, mas não conseguiram conquistá-la. 2Foi dada a notícia à casa de Davi: “Os homens da Síria estão acampados em Efraim”. Tremeu o coração do rei e de todo o povo, como as árvores da floresta diante do vento.\n\n3Então disse o Senhor a Isaías: “Vai ao encontro de Acaz com teu filho Sear-Iasub (isto é, ‘um resto voltará’) até a ponta do canal, na piscina superior, na direção da estrada do Campo dos pisadores; 4e dirás ao rei: Procura estar calmo; não temas nem estremeça o teu coração por causa desses dois pedaços de tição fumegantes, diante da ira furiosa de Rason e da Síria, e do filho de Romelias, 5por terem a Síria, Efraim e o filho de Romelias conjurado contra ti, dizendo: 6‘Vamos atacar Judá, enchê-lo de medo e conquistá-lo para nós, e nomear novo rei, o filho de Tabeel’. 7Isto diz o Senhor Deus: ‘Este plano fracassará, nada disso se realizará! 8Que seja Damasco a capital da Síria e Rason o chefe de Damasco; dentro de sessenta e cinco anos deixará Efraim de ser povo; 9que seja a Samaria capital de Efraim e o filho de Romelias chefe de Efraim. De resto, se não confiardes, não podereis manter-vos firmes’.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-07-12",
+        "2026-07-14"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Ex 2, 1-15a",
+      "titulo": "Leitura do Livro do Êxodo",
+      "refrao": "",
+      "texto": "Leitura do Livro do Êxodo\n\nNaqueles dias, 1um homem da família de Levi casou-se com uma mulher da mesma tribo, 2e ela concebeu e deu à luz um filho. Ao ver que era um belo menino, manteve-o escondido durante três meses. 3Mas não podendo escondê-lo por mais tempo, tomou uma cesta de junco, calafetou-a com betume e piche, pôs dentro dela a criança e deixou-a entre os caniços na margem do rio Nilo.\n\n4A irmã do menino ficou a certa distância para ver o que ia acontecer. 5A filha do Faraó desceu para se banhar no rio, enquanto suas companheiras passeavam pela margem. Vendo, então, a cesta no meio dos caniços, mandou uma das servas apanhá-la. 6Abrindo a cesta, viu a criança: era um menino, que chorava. Ela compadeceu-se dele e disse: “É um menino dos hebreus”.\n\n7A irmã do menino disse, então, à filha do Faraó: “Queres que te vá chamar uma mulher hebreia, que possa amamentar o menino?” 8A filha do Faraó respondeu: “Vai”. E a menina foi e chamou a mãe do menino.\n\n9A filha do Faraó disse à mulher: “Leva este menino, amamenta-o para mim, e eu te pagarei o teu salário”. A mulher levou o menino e o amamentou. 10Quando já estava crescido, ela levou-o à filha do Faraó, que o adotou como filho e lhe deu o nome de Moisés, porque, disse ela, “eu o tirei das águas”.\n\n11Um dia, quando já era adulto, Moisés saiu para visitar seus irmãos hebreus; viu sua aflição e como um egípcio maltratava um deles. 12Olhou para os lados e, não vendo ninguém, matou o egípcio e escondeu-o na areia.\n\n13No dia seguinte, saiu de novo e viu dois hebreus brigando, e disse ao agressor: “Por que bates no teu companheiro?” 14E este replicou: “Quem te estabeleceu nosso chefe e nosso juiz? Acaso pretendes matar-me, como mataste o egípcio?” Moisés ficou com medo e disse consigo: “Com certeza, o fato se tornou conhecido”. 15aO Faraó foi informado do que aconteceu, e procurava matar Moisés. Mas este, fugindo da sua vista, parou na terra de Madiã.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-15"
+      ],
+      "observacao": "Ferial I. Em 2025-07-15 a memória de São Boaventura assume o dia; a féria fornece as leituras ferais."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 47(48), 2-3a. 3b-4. 5-6. 7-8 (R. 9d)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor estabelece sua cidade para sempre.",
+      "texto": "Grande é o Senhor e muito digno de louvores na cidade onde ele mora; seu Monte santo, esta colina encantadora é a alegria do universo.\nMonte Sião, no extremo norte situado, és a mansão do grande Rei! Deus revelou-se em suas fortes cidadelas um refúgio poderoso.\nPois eis que os reis da terra se aliaram, e todos juntos avançaram; mal a viram, de pavor estremeceram, debandaram perturbados.\nComo as dores da mulher sofrendo parto, uma angústia os invadiu; semelhante ao vento leste impetuoso, que despedaça as naus de Társis.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/s8KmV8t4f7Q?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-07-12",
+        "2026-07-14"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 68(69), 3. 14. 30-31. 33-34 (R. cf. 33)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Humildes, procurai o Senhor Deus, e o vosso coração reviverá.",
+      "texto": "Na lama do abismo eu me afundo e não encontro um apoio para os pés. Nestas águas muito fundas vim cair, e as ondas já começam a cobrir-me!\nPor isso elevo para vós minha oração, neste tempo favorável, Senhor Deus! Respondei-me pelo vosso imenso amor, pela vossa salvação que nunca falha!\nPobre de mim, sou infeliz e sofredor! Que vosso auxílio me levante, Senhor Deus! Cantando eu louvarei o vosso nome e agradecido exultarei de alegria!\nHumildes, vede isto e alegrai-vos: o vosso coração reviverá, se procurardes o Senhor continuamente! Pois nosso Deus atende à prece dos seus pobres, e não despreza o clamor de seus cativos.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/IlYQ0OjPCkI?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-15"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 94, 8ab",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Oxalá ouvísseis hoje a sua voz. Não fecheis os corações como em Meriba!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-07-12",
+        "2026-07-14",
+        "2025-07-15"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 11, 20-24",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 20Jesus começou a censurar as cidades onde fora realizada a maior parte de seus milagres, porque não se tinham convertido. 21“Ai de ti, Corazim! Ai de ti, Betsaida! Porque, se os milagres que se realizaram no meio de vós, tivessem sido feitos em Tiro e Sidônia, há muito tempo elas teriam feito penitência, vestindo-se de cilício e cobrindo-se de cinza.\n\n22Pois bem! Eu vos digo: no dia do julgamento, Tiro e Sidônia serão tratadas com menos dureza do que vós. 23E tu, Cafarnaum! Acaso serás erguida até o céu? Não! Serás jogada no inferno! Porque, se os milagres que foram realizados no meio de ti tivessem sido feitos em Sodoma, ela existiria até hoje! 24Eu, porém, vos digo: no dia do juízo, Sodoma será tratada com menos dureza do que vós!”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-07-12",
+        "2026-07-14",
+        "2025-07-15"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

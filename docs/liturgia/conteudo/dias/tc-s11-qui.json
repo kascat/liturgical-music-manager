@@ -1,0 +1,118 @@
+{
+  "slug": "tc-s11-qui",
+  "nome": "Quinta-feira da 11ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-09",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Eclo 48, 1-15",
+      "titulo": "Leitura do Livro do Eclesiástico",
+      "refrao": "",
+      "texto": "Leitura do Livro do Eclesiástico\n\n1O profeta Elias surgiu como um fogo, e sua palavra queimava como uma tocha. 2Fez vir a fome sobre eles e, no seu zelo, reduziu-os a pouca gente. 3Pela palavra do Senhor fechou o céu e de lá fez cair fogo por três vezes. 4Ó Elias, como te tornaste glorioso por teus prodígios! Quem poderia gloriar-se de ser semelhante a ti? 5Tu, que levantaste um homem da morte e dos abismos, pela palavra do Senhor; 6tu, que precipitaste reis na ruína e fizeste cair do leito homens ilustres; 7tu, que ouviste censuras no Sinai e decretos de vingança no Horeb. 8Tu ungiste reis, para tirar vingança, e profetas, para te sucederem; 9tu foste arrebatado num turbilhão de fogo, um carro de cavalos também de fogo, 10tu, nas ameaças para os tempos futuros, foste designado para acalmar a ira do Senhor antes do furor, para reconduzir o coração do pai ao filho, e restabelecer as tribos de Jacó.\n\n11Felizes os que te viram, e os que adormeceram na tua amizade! 12Nós também, com certeza, viveremos; mas, após a morte, não será tal o nosso nome. 13Apenas Elias foi envolvido no turbilhão, Eliseu ficou repleto do seu espírito. Durante a vida não temeu príncipe algum, e ninguém o superou em poder. 14Nada havia acima de suas forças, e, até já morto, seu corpo profetizou. 15Durante a vida realizou prodígios e, mesmo na morte, suas obras foram maravilhosas.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-18"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 96(97), 1-2. 3-4. 5-6. 7 (R. 12a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Ó justos, alegrai-vos no Senhor!",
+      "texto": "Deus é Rei! Exulte a terra de alegria, e as ilhas numerosas rejubilem! Treva e nuvem o rodeiam no seu trono, que se apoia na justiça e no direito.\nVai um fogo caminhando à sua frente e devora ao redor seus inimigos. Seus relâmpagos clareiam toda a terra; toda a terra ao contemplá-los estremece.\nAs montanhas se derretem como cera ante a face do Senhor de toda a terra; e assim proclama o céu sua justiça, todos os povos podem ver a sua glória.\n“Os que adoram as estátuas se envergonhem e os que põem a sua glória nos seus ídolos; aos pés de Deus vêm se prostrar todos os deuses!”",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/zwSyY1JafP0?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-18"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "2Cor 11, 1-11",
+      "titulo": "Leitura da Segunda Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Segunda Carta de São Paulo aos Coríntios\n\nIrmãos, 1oxalá pudésseis suportar um pouco de insensatez, da minha parte. Na verdade, vós me suportais. 2Sinto por vós um amor ciumento semelhante ao amor que Deus vos tem. Fui eu que vos desposei a um único esposo, apresentando-vos a Cristo como virgem pura. 3Porém, receio que, como Eva foi enganada pela esperteza da serpente, também vossos pensamentos se corrompam, afastando-se da simplicidade e purezas devidas a Cristo. 4De fato, se aparece alguém pregando outro Jesus, que nós não pregamos, ou prometendo um outro Espírito, que não recebestes, ou anunciando um outro evangelho, que não acolhestes, vós o suportais de bom grado. 5No entanto, entendo que em nada sou inferior a esses “super-apóstolos”! 6Mesmo que eu seja inábil na arte de falar, não o sou quanto à ciência: eu vo-lo tenho demonstrado em tudo e de todas as maneiras. 7Acaso cometi algum pecado, pelo fato de vos ter anunciado o evangelho de Deus gratuitamente, humilhando-me a mim mesmo para vos exaltar? 8Para vos servir, despojei outras Igrejas, delas recebendo o meu sustento. 9E quando, estando entre vós, tive alguma necessidade, não fui pesado a ninguém, pois os irmãos vindos da Macedônia supriram as minhas necessidades. Em todas as circunstâncias, cuidei - e cuidarei ainda - de não ser pesado a vós. 10Tão certo como a verdade de Cristo está em mim, essa minha glória não me será arrebatada nas regiões da Acaia. 11E por quê? Será porque eu não vos amo? Deus o sabe!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-06-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 110(111), 1-2. 3-4. 7-8 (R. 7a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Vossas obras, ó Senhor, são verdade e são justiça.",
+      "texto": "Eu agradeço a Deus de todo o coração junto com todos os seus justos reunidos! Que grandiosas são as obras do Senhor, elas merecem todo o amor e admiração!\nQue beleza e esplendor são os seus feitos! Sua justiça permanece eternamente! O Senhor bom e clemente nos deixou a lembrança de suas grandes maravilhas.\nSuas obras são verdade e são justiça, seus preceitos, todos eles, são estáveis, confirmados para sempre e pelos séculos, realizados na verdade e retidão.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/LMGF0BAtKiQ?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-06-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Rm 8, 15bc",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Recebestes um espírito de adoção, no qual clamamos Aba! Pai!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 6, 7-15",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, disse Jesus aos seus discípulos: 7“Quando orardes, não useis muitas palavras, como fazem os pagãos. Eles pensam que serão ouvidos por força das muitas palavras. 8Não sejais como eles, pois vosso Pai sabe do que precisais, muito antes que vós o peçais. 9Vós deveis rezar assim: Pai nosso que estás nos céus, santificado seja o teu nome; 10venha o teu Reino; seja feita a tua vontade, assim na terra como nos céus. 11O pão nosso de cada dia dá-nos hoje. 12Perdoa as nossas ofensas, assim como nós perdoamos a quem nos tem ofendido. 13E não nos deixes cair em tentação, mas livra-nos do mal. 14De fato, se vós perdoardes aos homens as faltas que eles cometeram, vosso Pai que está nos céus também vos perdoará. 15Mas, se vós não perdoardes aos homens, vosso Pai também não perdoará as faltas que vós cometestes”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-18"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

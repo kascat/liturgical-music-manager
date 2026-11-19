@@ -1,0 +1,254 @@
+{
+  "slug": "santos-timoteo-e-tito-bispos",
+  "nome": "Santos Timóteo e Tito, bispos",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 95, 3-4",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Manifestai a sua glória entre as nações e entre os povos do universo seus prodígios! Pois Deus é grande e muito digno de louvor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-26"
+      ],
+      "observacao": "Antífona possivelmente do Comum dos Pastores."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 131, 16 e 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Vestirei de salvação seus sacerdotes, de alegria exultarão os seus fiéis! Sl. Recordai-vos, ó Senhor, do rei Davi e de quanto vos foi ele dedicado.",
+      "textoLatim": "Sacerdótes eius índuant salutáre, et sancti eius exsultatióne exsultábunt. Ps. Meménto Dómine David: et omnis mansuetúdinis eius. (Ps. 131, 16 et 1)",
+      "melodia": "https://gradualromano.com.br/a/sao-timoteo-e-sao-tito-bispos-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, que ornastes os Santos Timóteo e Tito com as virtudes dos Apóstolos, concedei-nos, por sua intercessão, viver neste mundo com justiça e piedade, para merecermos chegar à pátria celeste. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "2Tm 1, 1-8",
+      "titulo": "Início da Segunda Carta de São Paulo a Timóteo",
+      "refrao": "",
+      "texto": "Início da Segunda Carta de São Paulo a Timóteo\n\n1Paulo, Apóstolo de Jesus Cristo pelo desígnio de Deus referente à promessa de vida que temos em Cristo Jesus, 2a Timóteo, meu querido filho: Graça, misericórdia e paz da parte de Deus Pai e de Cristo Jesus, nosso Senhor! 3Dou graças a Deus — a quem sirvo com a consciência pura, como aprendi dos meus antepassados — quando me lembro de ti, dia e noite, nas minhas orações. 4Lembrando-me das tuas lágrimas, sinto grande desejo de rever-te, e assim ficar cheio de alegria. 5Recordo-me da fé sincera que tens, aquela mesma fé que antes tiveram tua avó Loide e tua mãe Eunice. Sem dúvida, assim é também a tua. 6Por este motivo, exorto-te a reavivar a chama do dom de Deus que recebeste pela imposição das minhas mãos. 7Pois Deus não nos deu um espírito de timidez mas de fortaleza, de amor e sobriedade. 8Não te envergonhes do testemunho de Nosso Senhor nem de mim, seu prisioneiro, mas sofre comigo pelo Evangelho, fortificado pelo poder de Deus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-26"
+      ],
+      "observacao": "A memória traz 2 opções de 1ª leitura (2Tm 1 ou Tt 1).",
+      "opcao": 0
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Tt 1, 1-5",
+      "titulo": "Início da Carta de São Paulo a Tito",
+      "refrao": "",
+      "texto": "Início da Carta de São Paulo a Tito\n\n1Paulo, servo de Deus e apóstolo de Jesus Cristo, para levar os eleitos de Deus à fé e a conhecerem a verdade da piedade 2que se apoia na esperança da vida eterna. Deus, que não mente, havia prometido esta vida desde os tempos antigos, 3e, no tempo marcado, manifestou a sua palavra por meio do anúncio que me foi confiado por ordem de Deus nosso salvador. 4A Tito, meu legítimo filho na fé comum, graça e paz da parte de Deus Pai e de Jesus Cristo nosso Salvador. 5Eu deixei-te em Creta, para organizares o que ainda falta e constituíres presbíteros em cada cidade, conforme o que te ordenei.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-26"
+      ],
+      "observacao": "Segunda opção de 1ª leitura.",
+      "opcao": 1
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 95(96), 1-2a. 2b-3. 7-8a. 10 (R. 3)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Anunciai entre as nações os grandes feitos do Senhor!",
+      "texto": "Cantai ao Senhor Deus um canto novo, cantai ao Senhor Deus, ó terra inteira! Cantai e bendizei seu santo nome!\nDia após dia anunciai sua salvação, manifestai a sua glória entre as nações, e entre os povos do universo seus prodígios!\nÓ família das nações, dai ao Senhor, nações, dai ao Senhor poder e glória, dai-lhe a glória que é devida ao seu nome!\nPublicai entre as nações: “Reina o Senhor!” Ele firmou o universo inabalável, e os povos ele julga com justiça.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/H7QeBHxTtC8?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 4, 18",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "O Espírito do Senhor repousa sobre mim e enviou-me a anunciar aos pobres o Evangelho.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 10, 1-9",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 1o Senhor escolheu outros setenta e dois discípulos e os enviou dois a dois, na sua frente, a toda cidade e lugar aonde ele próprio devia ir. 2E dizia-lhes: “A messe é grande, mas os trabalhadores são poucos. Por isso, pedi ao dono da messe que mande trabalhadores para a colheita. 3Eis que vos envio como cordeiros para o meio de lobos. 4Não leveis bolsa, nem sacola, nem sandálias, e não cumprimenteis ninguém pelo caminho! 5Em qualquer casa em que entrardes, dizei primeiro: ‘A paz esteja nesta casa!’ 6Se ali morar um amigo da paz, a vossa paz repousará sobre ele; se não, ela voltará para vós. 7Permanecei naquela mesma casa, comei e bebei do que tiverem, porque o trabalhador merece o seu salário. Não passeis de casa em casa. 8Quando entrardes numa cidade e fordes bem recebidos, comei do que vos servirem, 9curai os doentes que nela houver e dizei ao povo: ‘O Reino de Deus está próximo de vós’.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 5, 12. 13",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Mas exulte de alegria todo aquele que em vós se refugia; sob a vossa proteção se regozijem, os que amam vosso nome! Porque ao justo abençoais com vosso amor, e o protegeis como um escudo!",
+      "textoLatim": "Gloriabúntur in te omnes qui díligunt nomen tuum, quóniam tu, Dómine, benedíces iusto: Dómine, ut scuto bonae voluntátis tuae coronásti nos. (Ps. 5, 12. 13)",
+      "melodia": "https://gradualromano.com.br/a/sao-timoteo-e-sao-tito-bispos-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, nós vos pedimos, acolhei os dons do vosso povo que trazemos na comemoração de São Timóteo e São Tito; e fazei que vos agrademos na sinceridade de nosso coração. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 16, 15; Mt 28, 20",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Ide pelo mundo inteiro e anunciai o Evangelho! Eis que estarei convosco todos os dias, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 19, 27-29",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Em verdade vos digo: vós que deixastes tudo e me seguistes recebereis cem vezes mais e tereis como herança a vida eterna.",
+      "textoLatim": "Amen dico vobis: quod vos, qui reliquístis ómnia, et secúti estis me, céntuplum accipiétis, et vitam aetérnam possidébitis. (Mt. 19, 28. 29; ℣. Ps. 20, 2. 3. 4. 5. 6. 7. 14)",
+      "melodia": "https://gradualromano.com.br/a/sao-timoteo-e-sao-tito-bispos-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor nosso Deus, os sacramentos que recebemos alimentem em nós a mesma fé transmitida pela pregação apostólica e que os Santos Timóteo e Tito guardaram com solicitude. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-26"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-01-26",
+      "slot": "calendario",
+      "descricao": "Memória (ordemDestaque 40) com liturgia própria (leituras 2Tm/Tt, Sl 95, Lc 10,1-9); a féria tc-s3-seg (ordemDestaque 10) fica sem conteúdo neste ano (liturgia totalmente própria da memória)."
+    }
+  ]
+}

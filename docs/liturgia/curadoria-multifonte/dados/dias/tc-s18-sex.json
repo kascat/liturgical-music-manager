@@ -1,0 +1,145 @@
+{
+  "slug": "tc-s18-sex",
+  "nome": "Sexta-feira da 18ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Na 2, 1. 3; 3, 1-3. 6-7",
+      "titulo": "Leitura da Profecia de Naum",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Naum\n\n2, 1“Eis sobre os montes os passos de um mensageiro, que anuncia a paz. Ó Judá, celebra tuas festas, cumpre tuas promessas: nunca mais Belial pisará teu solo; ele foi aniquilado. 3O Senhor há de restaurar a grandeza de Jacó, assim como a grandeza de Israel, pois os ladrões os saquearam e devastaram suas videiras.\n\n3, 1Ai de ti, cidade sanguinária, cheia de imposturas, cheia de espoliação e de incessante rapinagem. 2Estalo de chicotes, fragor de rodas, cavalos relinchando, ringir de carros impetuosos, cavaleiros à carga, 3espadas brilhando e lanças reluzentes, trucidados sem conta, mortos aos montes; cadáveres sem fim, tropeça-se sobre os corpos.\n\n6Farei cair sobre ti tuas abominações, e te lançarei em rosto merecidos insultos; de ti farei um exemplo. 7Assim, todos os que te virem, fugirão para longe, dizendo: ‘Nínive está em ruínas! Quem terá compaixão dela? Onde achar quem a console?’”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-07"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Dt 4, 32-40",
+      "titulo": "Leitura do Livro do Deuteronômio",
+      "refrao": "",
+      "texto": "Leitura do Livro do Deuteronômio\n\nMoisés falou ao povo dizendo: 32“Interroga os tempos antigos que te precederam, desde o dia em que Deus criou o homem sobre a terra, e investiga de um extremo ao outro dos céus, se houve jamais um acontecimento tão grande, ou se ouviu algo semelhante. 33Existe, porventura, algum povo que tenha ouvido a voz de Deus falando-lhe do meio do fogo, como tu ouviste, e tenha permanecido vivo? 34Ou terá vindo algum Deus escolher para si um povo entre as nações, por meio de provações, de sinais e prodígios, por meio de combates, com mão forte e braço estendido, e por meio de grandes terrores, como tudo o que por ti o Senhor vosso Deus fez no Egito, diante de teus próprios olhos?\n\n35A ti foi dado ver tudo isso, para que reconheças que o Senhor é na verdade Deus e que não há outro Deus fora ele. 36Do céu ele te fez ouvir sua voz para te instruir, e sobre a terra te fez ver o seu grande fogo; e do meio do fogo ouviste suas palavras, 37porque amou teus pais e, depois deles, escolheu seus descendentes.\n\nEle te fez sair do Egito por seu grande poder, 38para expulsar, diante de ti, nações maiores e mais fortes do que tu, e para te introduzir na terra deles e dá-la a ti como herança, como tu estás vendo hoje. 39Reconhece, pois, hoje, e grava-o em teu coração, que o Senhor é o Deus lá em cima do céu e cá embaixo na terra, e que não há outro além dele. 40Guarda suas leis e seus mandamentos que hoje te prescrevo, para que sejas feliz, tu e teus filhos depois de ti, e vivas longos dias sobre a terra que o Senhor teu Deus te vai dar para sempre”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-08"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Dt 32, 35cd-36ab. 39abcd. 41 (R. 39c)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Sou eu que tiro a vida, sou eu quem faz viver!",
+      "texto": "Já vem o dia em que serão arruinados e o seu destino se apressa em chegar. Porque o Senhor fará justiça ao seu povo e salvará todos aqueles que o servem.\nSaibam todos que eu sou, somente eu, e não existe outro Deus além de mim: quem mata e faz viver, sou eu somente, sou eu que firo e eu que torno a curar.\nSe eu afiar a minha espada reluzente e com as minhas próprias mãos fizer justiça, dos adversários todos hei de me vingar e vou retribuir aos que odeiam.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/SU1UJRf_UgE?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-07"
+      ],
+      "observacao": "Ferial II. Cântico de Dt 32 usado como salmo responsorial (PT rotula 'Salmo Responsorial')."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 76(77), 12-13. 14-15. 16 e 21 (R. 12a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Penso em vossas maravilhas, ó Senhor!",
+      "texto": "Recordando os grandes feitos do passado, vossos prodígios eu relembro, ó Senhor; eu medito sobre as vossas maravilhas e sobre as obras grandiosas que fizestes.\nSão santos, ó Senhor, vossos caminhos! Haverá deus que se compare ao nosso Deus? Sois o Deus que operastes maravilhas, vosso poder manifestastes entre os povos.\nCom vosso braço redimistes vosso povo, os filhos de Jacó e de José. Como um rebanho conduzistes vosso povo e o guiastes por Moisés e Aarão.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/iU9Y9hDi8OE?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-08"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 5, 10",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Felizes os que são perseguidos por causa da justiça do Senhor, porque o reino dos céus há de ser deles!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-08",
+        "2026-08-07"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 16, 24-28",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 24Jesus disse aos discípulos: “Se alguém quer me seguir, renuncie a si mesmo, tome a sua cruz e me siga. 25Pois quem quiser salvar a sua vida vai perdê-la; e quem perder a sua vida por causa de mim, vai encontrá-la.\n\n26De fato, que adianta ao homem ganhar o mundo inteiro mas perder a sua vida? O que poderá alguém dar em troca de sua vida? 27Porque o Filho do Homem virá na glória do seu Pai, com os seus anjos, e então retribuirá a cada um de acordo com a sua conduta. 28Em verdade vos digo: Alguns daqueles que estão aqui não morrerão antes de verem o Filho do Homem vindo com o seu Reino”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-08",
+        "2026-08-07"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 16, 24",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Se alguém quer me seguir, renuncie a si mesmo, tome a sua cruz e me siga, diz o Senhor.",
+      "textoLatim": "Qui vult veníre post me, ábneget semetípsum: et tollat crucem suam, et sequátur me. (Mt. 16, 24; ℣. Ps. 33, 2. 6. 7. 15. 16. 17. 18. 19. 20. 21)",
+      "melodia": "https://gradualromano.com.br/a/18o-domingo-do-tempo-comum-comunhao-feria-6-custom-2",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-07"
+      ],
+      "observacao": "Gradual próprio da féria (6ª feira), distinto da antífona da comunhão do domingo."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-08-08",
+      "slot": "leitura/salmo",
+      "descricao": "Dia com memória de São Domingos (ordem 40): o PT exibiu antífonas/orações próprias do santo (gravadas em sao-domingos-de-gusmao-presbitero) e as leituras ferais (Dt 4,32-40 / Sl 76, feriais I), atribuídas à féria. As antífonas de extensão do 18º Domingo (ciclo C) não são exibidas neste dia — ver formas 'entrada-bc'/'ofertorio-c' em tc-s18-sab (2025-08-09)."
+    }
+  ]
+}

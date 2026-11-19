@@ -1,0 +1,248 @@
+{
+  "slug": "santo-estevao-primeiro-martir",
+  "nome": "Santo Estêvão, primeiro mártir",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Abriram-se as portas do céu para Santo Estêvão, que foi o primeiro dos mártires e por isso, coroado, triunfa no céu.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-26"
+      ],
+      "observacao": "Festa que assume o dia (ordemDestaque 45); suprime o 2º dia da Oitava. Bloco de UI 'Abstinência de carne' ignorado."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MRQ Mosteiro de Singeverga; Cf. LH: Sl 118, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Sentaram-se os príncipes, e falavam contra mim; e os maus perseguiram-me. Ajudai-me, Senhor, meu Deus, porque o vosso servo seguia os vossos ensinamentos. Sl. Feliz o homem sem pecado em seu caminho, que na lei do Senhor Deus vai progredindo.",
+      "textoLatim": "Etenim sedérunt príncipes, et advérsum me loquebántur: et iníqui persecúti sunt me: ádiuva me, Dómine Deus meus, quia servus tuus exercebátur in tuis iustificatiónibus. Ps. Beáti immaculáti in via: qui ámbulant in lege Dómini. (Ps. 118, 23. 86. 23 et 1; cf. Ps. 108, 26)",
+      "melodia": "https://gradualromano.com.br/a/santo-estevao-protomartir-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Senhor, concedei-nos imitar o que celebramos, para aprendermos a amar até os inimigos, pois festejamos o martírio de Santo Estêvão, que soube orar por seus perseguidores. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "At 6, 8-10. 7, 54-59",
+      "titulo": "Leitura dos Atos dos Apóstolos",
+      "refrao": "",
+      "texto": "Leitura dos Atos dos Apóstolos\n\n8Naqueles dias, Estêvão, cheio de graça e poder, fazia prodígios e grandes sinais entre o povo. 9Mas alguns membros da chamada Sinagoga dos Libertos, junto com cirenenses e alexandrinos, e alguns da Cilícia e da Ásia, começaram a discutir com Estêvão. 10Porém, não conseguiam resistir à sabedoria e ao Espírito com que ele falava.\n\n7, 54Ao ouvir essas palavras, eles ficaram enfurecidos e rangeram os dentes contra Estêvão. 55Estêvão, cheio do Espírito Santo, olhou para o céu e viu a glória de Deus e Jesus, de pé, à direita de Deus. 56E disse: “Estou vendo o céu aberto, e o Filho do Homem, de pé, à direita de Deus”. 57Mas eles, dando grandes gritos e, tapando os ouvidos, avançaram todos juntos contra Estêvão; 58arrastaram-no para fora da cidade e começaram a apedrejá-lo. As testemunhas deixaram suas vestes aos pés de um jovem, chamado Saulo. 59Enquanto o apedrejavam, Estêvão clamou dizendo: “Senhor Jesus, acolhe o meu espírito”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 30(31), 3cd-4. 6 e 8ab. 16bc e 17 (R. 6a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Em vossas mãos, Senhor, entrego o meu espírito.",
+      "texto": "Sede uma rocha protetora para mim, um abrigo bem seguro que me salve! Sim, sois vós a minha rocha e fortaleza; por vossa honra orientai-me e conduzi-me!\nEm vossas mãos, Senhor, entrego o meu espírito, porque vós me salvareis, ó Deus fiel. Vosso amor me faz saltar de alegria, pois olhastes para as minhas aflições.\nEu entrego em vossas mãos o meu destino; libertai-me do inimigo e do opressor! Mostrai serena a vossa face ao vosso servo, e salvai-me pela vossa compaixão!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/VP5QQSuPuXI?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 117, 26a. 27a",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Bendito o que vem em nome do Senhor. Nosso Deus é o Senhor, ele é a nossa luz",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 10, 17-22",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, disse Jesus aos seus apóstolos: 17“Cuidado com os homens, porque eles vos entregarão aos tribunais e vos açoitarão nas suas sinagogas. 18Vós sereis levados diante de governadores e reis, por minha causa, para dar testemunho diante deles e das nações. 19Quando vos entregarem, não fiqueis preocupados como falar ou o que dizer. Então naquele momento vos será indicado o que deveis dizer. 20Com efeito, não sereis vós que havereis de falar, mas sim o Espírito do vosso Pai é que falará através de vós. 21O irmão entregará à morte o próprio irmão; o pai entregará o filho; os filhos se levantarão contra seus pais, e os matarão. 22Vós sereis odiados por todos, por causa do meu nome. Mas quem perseverar até o fim, esse será salvo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: At 6, 5 e 7, 59",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Escolheram então Estêvão, homem cheio de fé e do Espírito Santo; apedrejavam, enquanto ele invocava: \"Senhor Jesus, acolhe o meu espírito\".",
+      "textoLatim": "Elegérunt Apóstoli Stéphanum levítam, plenum fide et Spíritu Sancto: quem lapidavérunt Iudaéi orántem, et dicéntem: Dómine Iesu, áccipe spíritum meum, allelúia. (Act. 6, 5 et 7, 59)",
+      "melodia": "https://gradualromano.com.br/a/santo-estevao-protomartir-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 20, 2. 3",
+      "titulo": "Antífona do Ofertório (opção 2)",
+      "refrao": "",
+      "texto": "Ó Senhor, em vossa força o rei se alegra; quanto exulta de alegria em vosso auxílio! O que sonhou seu coração, lhe concedestes; não recusastes os pedidos de seus lábios.",
+      "textoLatim": "In virtúte tua, Dómine, laetábitur iustus, et super salutáre tuum exsultábit veheménter: desidérium ánimae eius tribuísti ei. (Ps. 20, 2. 3)",
+      "melodia": "https://gradualromano.com.br/a/santo-estevao-protomartir-ofertorio-abc-opcional",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-26"
+      ],
+      "observacao": "Alternativa 'Ou:' do PT.",
+      "opcao": 1
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, ao celebrarmos hoje a gloriosa comemoração do mártir Santo Estevão, pedimos que vos sejam agradáveis as oferendas de nossa devoção. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-26"
+      ],
+      "observacao": "A fonte grafa 'Santo Estevão' (sem acento)."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. At 7, 59",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Apedrejavam Estêvão, que exclamava: Senhor Jesus, acolhe o meu espírito.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: At 7, 56. 59. 60",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Estou vendo o céu aberto e o Filho do Homem, de pé à direita de Deus. Senhor Jesus, acolhe o meu espírito, não lhes atribuas este pecado.",
+      "textoLatim": "Video caelos apértos, et Iesum stantem a dextris virtútis Dei: Dómine Iesu, áccipe spíritum meum, et ne státuas illis hoc peccátum, quia nesciunt quid fáciunt. (Act. 7, 56. 59. 60; ℣. Ps. 118, 1. 78. 86. 95. 150. 153. 157. 161. 173)",
+      "melodia": "https://gradualromano.com.br/a/santo-estevao-protomartir-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Nós vos damos graças, Senhor, pela abundância da vossa misericórdia para conosco, pois nos salvais pelo nascimento do vosso Filho e nos alegrais com a celebração do mártir Santo Estêvão. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-26"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

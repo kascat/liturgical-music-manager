@@ -1,0 +1,11 @@
+# Fontes brutas grandes: os arquivos ficam FISICAMENTE nesta pasta (para copiar a pasta
+# para outra máquina), mas não entram no git (o PT sozinho tem ~104 MB / 2.098 HTMLs).
+# Versionar apenas manifestos, mapeamentos e amostras pequenas.
+dados/fontes/*/html/
+dados/fontes/*/bruto/
+dados/fontes/*/raw/
+dados/fontes/*/texto/
+
+# Markers de checkpoint (se adotados; ver ESTADO.md/PENDENCIAS.md).
+# O README da pasta continua versionado; os markers *.json não.
+_progresso/*.json

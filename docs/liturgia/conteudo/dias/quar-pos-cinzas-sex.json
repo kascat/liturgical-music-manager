@@ -1,0 +1,246 @@
+{
+  "slug": "quar-pos-cinzas-sex",
+  "nome": "Sexta-feira após as Cinzas",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 29, 11",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Escutai-me, Senhor Deus, tende piedade! Sede, Senhor, meu abrigo protetor!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-07",
+        "2026-02-20"
+      ],
+      "observacao": "H1 do PT = “6ª feira depois das Cinzas”."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 29, 11; Cf. LH: Sl 29, 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Escutai-me, Senhor Deus, tende piedade! Sede, Senhor, meu abrigo protetor! Sl. Eu vos exalto, ó Senhor, pois me livrastes, e não deixastes rir de mim meus inimigos!",
+      "textoLatim": "Audívit Dóminus, et misértus est mihi: Dóminus factus est adiútor meus. Ps. Exaltábo te Dómine, quóniam suscepísti me: nec delectásti inimícos meos super me. (Ps. 29, 11 et 2)",
+      "melodia": "https://gradualromano.com.br/antifona?celebracao=6%C2%AA%20feira%20depois%20das%20Cinzas&tipo=entrada&origem=romano&incipit=Aud%C3%ADvit%20D%C3%B3minus%2C%20et%20mis%C3%A9rtus%20est%20mihi%3A",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-07",
+        "2026-02-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Nós vos pedimos, Senhor, acompanhai com vossa bondade a penitência que iniciamos, para que possamos realizar com sinceridade de coração o que corporalmente praticamos. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-07",
+        "2026-02-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Is 58, 1-9a",
+      "titulo": "Leitura do Livro do Profeta Isaías",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Isaías\n\nAssim fala o Senhor Deus: 1“Grita forte, sem cessar, levanta a voz como trombeta e denuncia os crimes do meu povo e os pecados da casa de Jacó. 2Buscam-me cada dia e desejam conhecer meus propósitos, como gente que pratica a justiça e não abandonou a lei de Deus. Exigem de mim julgamentos justos e querem estar na proximidade de Deus: 3‘Por que não te regozijaste, quando jejuávamos, e o ignoraste, quando nos humilhávamos?’ — É porque no dia do vosso jejum tratais de negócios e oprimis os vossos empregados. 4É porque, ao mesmo tempo que jejuais, fazeis litígios e brigas e agressões impiedosas.\n\nNão façais jejum com esse espírito, se quereis que vosso pedido seja ouvido no céu. 5Acaso é esse jejum que aprecio, o dia em que uma pessoa se mortifica? Trata-se talvez de curvar a cabeça como junco, e de deitar-se em saco e sobre cinza? Acaso chamas a isso jejum, dia grato ao Senhor?\n\n6Acaso o jejum que prefiro não é outro: — quebrar as cadeias injustas, desligar as amarras do jugo, tornar livres os que estão detidos, enfim, romper todo tipo de sujeição? 7Não é repartir o pão com o faminto, acolher em casa os pobres e peregrinos? Quando encontrares um nu, cobre-o, e não desprezes a tua carne. 8Então, brilhará tua luz como a aurora e tua saúde há de recuperar-se mais depressa; à frente caminhará tua justiça e a glória do Senhor te seguirá. 9aEntão invocarás o Senhor e ele te atenderá, pedirás socorro, e ele dirá: ‘Eis-me aqui’”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-07",
+        "2026-02-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 50(51), 3-4. 5-6a. 18-19 (R. 19b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Ó Senhor, não desprezeis um coração arrependido!",
+      "texto": "Tende piedade, ó meu Deus, misericórdia! Na imensidão de vosso amor, purificai-me! Lavai-me todo inteiro do pecado, e apagai completamente a minha culpa!\nEu reconheço toda a minha iniquidade, o meu pecado está sempre à minha frente. Foi contra vós, só contra vós, que eu pequei, e pratiquei o que é mau aos vossos olhos!\nPois não são de vosso agrado os sacrifícios, e, se oferto um holocausto, o rejeitais. Meu sacrifício é minha alma penitente, não desprezeis um coração arrependido!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/YO3cQhZuLqI?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-07",
+        "2026-02-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Am 5, 14",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Salve, Cristo, Luz da vida, companheiro na partilha!",
+      "texto": "Buscai o bem, não o mal, pois assim vivereis; então, o Senhor, nosso Deus, convosco estará!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-07",
+        "2026-02-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 9, 14-15",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 14os discípulos de João aproximaram-se de Jesus e perguntaram: “Por que razão nós e os fariseus praticamos jejuns, mas os teus discípulos não?”\n\n15Disse-lhes Jesus: “Por acaso, os amigos do noivo podem estar de luto enquanto o noivo está com eles? Dias virão em que o noivo será tirado do meio deles. Então, sim, eles jejuarão”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-07",
+        "2026-02-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 118, 107b. 125b",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Vossa palavra me devolva a minha vida, para que eu possa compreender vossa Aliança!",
+      "textoLatim": "Domine, vivífica me secúndum elóquium tuum: ut sciam testimónia tua. (Ps. 118, 107. 125)",
+      "melodia": "https://gradualromano.com.br/a/6a-feira-depois-das-cinzas-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-07",
+        "2026-02-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Ó Senhor, ao vos oferecer o sacrifício da observância quaresmal, vos pedimos: que ele vos torne agradável a nossa vida, e nos ajude a realizar com maior fervor as obras de penitência. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-07",
+        "2026-02-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 24, 4",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Mostrai-me, Senhor, vossos caminhos, e fazei-me conhecer a vossa estrada.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-07",
+        "2026-02-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 2, 11 e 12ab",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Com temor servi a Deus, rendei-lhe glória e prestai-lhe homenagem com respeito! Se o irritais, perecereis pelo caminho, pois depressa se acende a sua ira!",
+      "textoLatim": "Servíte Dómino in timóre, et exsultáte ei cum tremóre: apprehéndite disciplínam, ne pereátis de via iusta. (Ps. 2, 11 et 12ab; ℣. Ps. 2, 1. 2. 3. 4. 5. 6. 7. 8. 9)",
+      "melodia": "https://gradualromano.com.br/antifona?celebracao=6%C2%AA%20feira%20depois%20das%20Cinzas&tipo=comunhao&origem=romano&incipit=Serv%C3%ADte%20D%C3%B3mino%20in%20tim%C3%B3re%2C%20et%20exsult%C3%A1te",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-07",
+        "2026-02-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Nós vos pedimos, Deus todo-poderoso, que, pela participação neste mistério, sejamos purificados de todas as faltas e transformados pelos remédios da vossa bondade. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-07",
+        "2026-02-20"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-03-07",
+      "slot": "",
+      "descricao": "Textos conferem com 2026-02-20 (diferenças menores de pontuação e quebra de parágrafo na 1ª leitura). Memória facultativa Santas Perpétua e Felicidade (sem textos próprios). Bloco de UI “Abstinência de carne” ignorado."
+    }
+  ]
+}

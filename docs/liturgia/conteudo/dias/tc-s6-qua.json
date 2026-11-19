@@ -1,0 +1,124 @@
+{
+  "slug": "tc-s6-qua",
+  "nome": "Quarta-feira da 6ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Gn 8, 6-13. 20-22",
+      "titulo": "Leitura do Livro do Gênesis",
+      "refrao": "",
+      "texto": "Leitura do Livro do Gênesis\n\n6Passados quarenta dias, Noé abriu a janela, que tinha feito na arca, e soltou um corvo, 7que ficou revoando, até que secassem as águas sobre a terra. 8Soltou, também, uma pomba para ver se as águas tinham baixado sobre a face da terra. 9Mas a pomba, não achando onde pousar, voltou para junto dele na arca; porque as águas ainda cobriam a superfície de toda a terra. Noé estendeu a mão para fora, apanhou a pomba e recolheu-a na arca. 10Esperou, então, mais sete dias e soltou de novo a pomba. 11Pela tardinha, ela voltou, e eis que trazia no bico um ramo de oliveira com as folhas verdes. Assim, Noé compreendeu que as águas tinham cessado de cobrir a terra. 12Esperou ainda sete dias, e soltou a pomba, que não voltou mais.\n\n13Foi no ano seiscentos e um da vida de Noé, no primeiro dia do primeiro mês, que as águas se retiraram da terra. Noé abriu o teto da arca, olhou e viu que toda a superfície da terra estava seca. 20Então Noé construiu um altar ao Senhor e, tomando animais e aves de todas as espécies puras, ofereceu holocaustos sobre o altar. 21O Senhor aspirou o agradável odor e disse consigo mesmo: “Nunca mais tornarei a amaldiçoar a terra por causa do homem, pois as inclinações do seu coração são más desde a juventude. Não tornarei, também, a ferir todos os seres vivos, como fiz. 22Enquanto a terra durar, plantio e colheita, frio e calor, verão e inverno, dia e noite, jamais hão de acabar”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-19"
+      ],
+      "observacao": "Variante ferial I (ano ímpar). Ferial II pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 115(116B), 12-13. 14-15. 18-19 (R. 17a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Oferto ao Senhor um sacrifício de louvor.",
+      "texto": "Que poderei retribuir ao Senhor Deus por tudo aquilo que ele fez em meu favor? Elevo o cálice da minha salvação, invocando o nome santo do Senhor.\nVou cumprir minhas promessas ao Senhor na presença de seu povo reunido. É sentida por demais pelo Senhor a morte de seus santos, seus amigos.\nVou cumprir minhas promessas ao Senhor na presença de seu povo reunido; nos átrios da casa do Senhor, em teu meio, ó cidade de Sião!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/hP8ZOGAQg44?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-19"
+      ],
+      "observacao": "Variante ferial I (ano ímpar). Ferial II pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Tg 1, 19-27",
+      "titulo": "Leitura da Carta de São Tiago",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Tiago\n\n19Meus queridos irmãos, sabei que todo homem deve ser pronto para ouvir, mas moroso para falar e moroso para se irritar. 20Pois a cólera do homem não é capaz de realizar a justiça de Deus. 21Por esta razão, rejeitai toda impureza e todos os excessos do mal, mas recebei com humildade a Palavra que em vós foi implantada, e que é capaz de salvar as vossas almas. 22Todavia, sede praticantes da Palavra e não meros ouvintes, enganando-vos a vós mesmos. 23Com efeito, aquele que ouve a Palavra e não a põe em prática é semelhante a uma pessoa que observa o seu rosto no espelho: 24apenas se observou, vai-se embora e logo esquece como era a sua aparência.\n\n25Aquele, porém, que se debruça sobre a Lei da liberdade, agora levada à perfeição, e nela persevera, não como um ouvinte distraído, mas praticando o que ela ordena, esse será feliz naquilo que faz. 26Se alguém julga ser religioso e não refreia a sua língua, engana-se a si mesmo: a sua religião é vã. 27Com efeito, a religião pura e sem mancha diante de Deus Pai é esta: assistir os órfãos e as viúvas em suas tribulações e não se deixar contaminar pelo mundo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-02-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 14",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Senhor, quem morará em vosso Monte Santo?",
+      "texto": "É aquele que caminha sem pecado e pratica a justiça fielmente; que pensa a verdade no seu íntimo e não solta em calúnias sua língua.\nQue em nada prejudica o seu irmão, nem cobre de insultos seu vizinho; que não dá valor algum ao homem ímpio, mas honra os que respeitam o Senhor;\nnão empresta o seu dinheiro com usura, nem se deixa subornar contra o inocente. Jamais vacilará quem vive assim!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/jfId14RW8lo?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-02-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Ef 1, 17-18",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Que o Pai do Senhor Jesus Cristo vos dê do saber o Espírito; para que conheçais a esperança, reservada para vós como herança!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 8, 22-26",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 22Jesus e seus discípulos chegaram a Betsaida. Algumas pessoas trouxeram-lhe um cego e pediram a Jesus que tocasse nele. 23Jesus pegou o cego pela mão, levou-o para fora do povoado, cuspiu nos olhos dele, colocou as mãos sobre ele, e perguntou: “Estás vendo alguma coisa?”\n\n24O homem levantou os olhos e disse: “Estou vendo os homens. Eles parecem árvores que andam”. 25Então Jesus colocou de novo as mãos sobre os olhos dele e ele passou a enxergar claramente. Ficou curado, e enxergava todas as coisas com nitidez. 26Jesus mandou o homem ir para casa, e lhe disse: “Não entres no povoado!”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-19"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-02-19",
+      "slot": "",
+      "descricao": "Canônico criado do zero (em 2026 o dia caiu na Quaresma). Féria ferial I: Gn 8, 6-13. 20-22 / Sl 115; falta o ferial II. H1 do PT = “4ª feira da 6ª Semana do Tempo Comum”."
+    }
+  ]
+}

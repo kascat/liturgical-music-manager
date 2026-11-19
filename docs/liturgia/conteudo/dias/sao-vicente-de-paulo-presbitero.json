@@ -1,0 +1,161 @@
+{
+  "slug": "sao-vicente-de-paulo-presbitero",
+  "nome": "São Vicente de Paulo, presbítero",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Lc 4, 18",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "O Espírito do Senhor repousa sobre mim; ele me consagrou com a unção, enviou-me para levar a boa-nova aos pobres e curar os corações contritos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 91, 13-14; Cf. LH: Sl 91, 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "O justo florescerá como a palmeira e crescerá como o cedro do Líbano, plantado na casa do Senhor, nos átrios da casa do nosso Deus. Sl. Como é bom agradecermos ao Senhor, e cantar salmos de louvor ao Deus Altíssimo!",
+      "textoLatim": "Iustus ut palma florébit: sicut cedrus Líbani multiplicábitur: plantátus in domo Dómini, in átriis domus Dei nostri. Ps. Bonum est confitéri Dómino: et psállere nómini tuo, Altíssime. (Ps. 91, 13. 14 et 2)",
+      "melodia": "https://gradualromano.com.br/a/sao-vicente-de-paulo-presbitero-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, que, para o socorro dos pobres e formação do clero, enriquecestes o presbítero São Vicente de Paulo com as virtudes apostólicas, fazei-nos, animados pelo mesmo espírito, amar o que ele amou e praticar o que ensinou. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 20, 2. 3",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Ó Senhor, em vossa força o rei se alegra; quanto exulta de alegria em vosso auxílio! O que sonhou seu coração, lhe concedestes; não recusastes os pedidos de seus lábios.",
+      "textoLatim": "In virtúte tua, Dómine, laetábitur iustus, et super salutáre tuum exsultábit veheménter: desidérium ánimae eius tribuísti ei. (Ps. 20, 2. 3)",
+      "melodia": "https://gradualromano.com.br/a/sao-vicente-de-paulo-presbitero-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Ó Deus, concedestes a São Vicente de Paulo a graça de imitar em sua vida o que celebrava nestes divinos mistérios; concedei-nos, pela força deste sacrifício, ser uma oferenda agradável aos vossos olhos. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 106, 8-9",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Agradeçam ao Senhor por seu amor, e por suas maravilhas entre os homens! Deu de beber aos que sofriam tanta sede e os famintos saciou com muitos bens.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 19, 27-29",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Em verdade vos digo: vós que deixastes tudo e me seguistes recebereis cem vezes mais e tereis como herança a vida eterna.",
+      "textoLatim": "Amen dico vobis: quod vos, qui reliquístis ómnia, et secúti estis me, céntuplum accipiétis, et vitam aetérnam possidébitis. (Mt. 19, 28. 29; ℣. Ps. 20, 2. 3. 4. 5. 6. 7. 14)",
+      "melodia": "https://gradualromano.com.br/a/sao-vicente-de-paulo-presbitero-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor, refeitos pelos sacramentos celestes, nós vos pedimos humildemente que o exemplo e a proteção de São Vicente de Paulo nos ajudem a imitar o vosso Filho na evangelização dos pobres. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-27"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-09-27",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras ferais do dia (Zc 2,5-9.14-15a / Jr 31 / Lc 9,43b-45) atribuídas à féria tc-s25-sab; São Vicente de Paulo tem apenas antífonas/orações próprias."
+    }
+  ]
+}

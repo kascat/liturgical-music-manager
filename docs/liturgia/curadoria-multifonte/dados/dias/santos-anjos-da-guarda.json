@@ -1,0 +1,228 @@
+{
+  "slug": "santos-anjos-da-guarda",
+  "nome": "Santos Anjos da Guarda",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Dn 3, 58",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Anjos do Senhor, bendizei ao Senhor; louvai-o e exaltai-o pelos séculos sem fim!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 102, 20; Cf. LH: Sl 102, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Bendizei ao Senhor, todos os seus Anjos, poderosos executores de suas ordens, sempre prontos para ouvir a sua voz. Sl. Bendize, ó minha alma, ao Senhor, e todo o meu ser, seu santo nome!",
+      "textoLatim": "Benedicite Dóminum omnes ángeli eius: poténtes virtúte, qui fácitis verbum eius, ad audiéndam vocem sermónum eius. Ps. Bénedic ánima mea Dómino: et ómnia quae intra me sunt, nómini sancto eius. (Sl. 102, 20)",
+      "melodia": "https://gradualromano.com.br/a/santos-anjos-da-guarda-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, que na vossa inefável providência vos dignais enviar os vossos Santos Anjos para nos guardar, concedei que sejamos sempre defendidos pela sua proteção e gozemos eternamente de sua companhia. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Ex 23, 20-23",
+      "titulo": "Leitura do Livro do Êxodo",
+      "refrao": "",
+      "texto": "Leitura do Livro do Êxodo\n\nAssim diz o Senhor: 20“Vou enviar um anjo que vá à tua frente, que te guarde pelo caminho e te conduza ao lugar que te preparei. 21Respeita-o e ouve a sua voz. Não lhe sejas rebelde, porque não suportará as vossas transgressões, e nele está o meu nome. 22Se ouvires a sua voz e fizeres tudo o que eu disser, serei inimigo dos teus inimigos, e adversário dos teus adversários. 23O meu anjo irá à tua frente e te conduzirá à terra dos amorreus, dos hititas, dos fereseus, dos cananeus, dos heveus e dos jebuseus, e eu os exterminarei”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 90(91), 1-2. 3-4. 5-6. 10-11 (R. 11)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor deu uma ordem aos seus anjos, para em todos os caminhos te guardarem.",
+      "texto": "Quem habita ao abrigo do Altíssimo e vive à sombra do Senhor onipotente, diz ao Senhor: “Sois meu refúgio e proteção, sois o meu Deus, no qual confio inteiramente”.\nDo caçador e do seu laço ele te livra. Ele te salva da palavra que destrói. Com suas asas haverá de proteger-te, com seu escudo e suas armas, defender-te.\nNão temerás terror algum durante a noite, nem a flecha disparada em pleno dia; nem a peste que caminha pelo escuro, nem a desgraça que devasta ao meio-dia.\nNenhum mal há de chegar perto de ti, nem a desgraça baterá à tua porta; pois o Senhor deu uma ordem a seus anjos para em todos os caminhos te guardarem.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/ZswKdvKCvO0?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 102, 21",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Bendizei ao Senhor Deus, os seus poderes, seus ministros que fazeis sua vontade!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 18, 1-5. 10",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquela hora, 1os discípulos aproximaram-se de Jesus e perguntaram: “Quem é o maior no Reino dos Céus?” 2Jesus chamou uma criança, colocou-a no meio deles 3e disse: “Em verdade vos digo, se não vos converterdes, e não vos tornardes como crianças, não entrareis no Reino dos Céus. 4Quem se faz pequeno como esta criança, esse é o maior no Reino dos Céus. 5E quem recebe em meu nome uma criança como esta, é a mim que recebe. 10Não desprezeis nenhum desses pequeninos, pois eu vos digo que os seus anjos nos céus veem sem cessar a face do meu Pai que está nos céus”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 33, 8. 9",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "O anjo do Senhor vem acampar ao redor dos que o temem, e os salva. Provai e vede quão suave é o Senhor! Feliz o homem que tem nele o seu refúgio!",
+      "textoLatim": "Immíttet ángelus Dómini in circúitu timéntium eum, et erípiet eos: gustáte et vidéte, quóniam suávis est Dóminus. (Ps. 33, 8. 9)",
+      "melodia": "https://gradualromano.com.br/a/santos-anjos-da-guarda-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, acolhei as oferendas que apresentamos em honra dos vossos Santos Anjos; concedei benigno que, por sua constante proteção, sejamos livres dos perigos desta vida e felizes alcancemos as alegrias eternas. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 137, 1",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Perante os vossos Anjos vou cantar-vos, ó meu Deus!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Dn 3, 58",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Anjos do Senhor, bendizei ao Senhor; louvai-o e exaltai-o pelos séculos sem fim!",
+      "textoLatim": "Benedícite omnes ángeli Dómini Dóminum: hymnum dícite, et superexaltáte eum in saécula. (Dan. 3, 58; ℣. Cant. Danielis 3, 57. 60a-61a. 62a-63a. 64a-65a. 83. 84a-85a. 86a-87a)",
+      "melodia": "https://gradualromano.com.br/a/santos-anjos-da-guarda-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor, que nos alimentais com tão grande sacramento em nossa peregrinação para a vida eterna, guiai-nos, por meio dos vossos anjos, no caminho da salvação e da paz. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-02"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

@@ -1,0 +1,447 @@
+{
+  "slug": "tc-s33-dom",
+  "nome": "Domingo da 33ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Jr 29, 11. 12. 14",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Meus pensamentos são de paz e não de aflição, diz o Senhor. Vós me invocareis e hei de escutar-vos, e de todos os lugares reconduzirei vossos cativos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-16"
+      ],
+      "observacao": "Base da extensão das férias da 33ª semana."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Jr 29, 11. 12. 14; Cf. LH: Sl 84, 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Meus pensamentos são de paz e não de aflição, diz o Senhor. Vós me invocareis e hei de escutar-vos, e de todos os lugares reconduzirei vossos cativos. Sl. Favorecestes, ó Senhor, a vossa terra, libertastes os cativos de Jacó.",
+      "textoLatim": "Dicit Dóminus: Ego cógito cogitatiónes pacis, et non afflictiónis: invocábitis me, et ego exáudiam vos: et redúcam captivitátem vestram de cunctis locis. Ps. Benedixísti, Dómine, terram tuam: avertísti captivitátem Iacob. (Ier. 29, 11. 12. 14; Ps. 84)",
+      "melodia": "https://gradualromano.com.br/a/33o-domingo-do-tempo-comum-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Senhor nosso Deus, concedei-nos a graça de sempre nos alegrar em vosso serviço, porque só alcançaremos duradoura e plena felicidade sendo fiéis a vós, criador de todos os bens. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Ml 3, 19-20a",
+      "titulo": "Leitura da Profecia de Malaquias",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Malaquias\n\nEis que virá o dia, abrasador como fornalha, em que todos os soberbos e ímpios serão como palha; e esse dia vindouro haverá de queimá-los, diz o Senhor dos exércitos, tal que não lhes deixará raiz nem ramo.20aPara vós, que temeis o meu nome, nascerá o sol da justiça, trazendo salvação em suas asas.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Sl 97(98), 5-6. 7-8. 9a. 9bc (R. cf. 9)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor virá julgar a terra inteira; com justiça julgará.",
+      "texto": "Cantai salmos ao Senhor ao som da harpa e da cítara suave! Aclamai, com os clarins e as trombetas, ao Senhor, o nosso Rei!\nAplauda o mar com todo ser que nele vive, o mundo inteiro e toda gente! As montanhas e os rios batam palmas e exultem de alegria.\nExultem na presença do Senhor, pois ele vem, vem julgar a terra inteira. Julgará o universo com justiça e as nações com equidade.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/Q2p2E3krOXw?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "2Ts 3, 7-12",
+      "titulo": "Leitura da Segunda Carta de São Paulo aos Tessalonicenses",
+      "refrao": "",
+      "texto": "Leitura da Segunda Carta de São Paulo aos Tessalonicenses\n\nIrmãos: 7Bem sabeis como deveis seguir o nosso exemplo, pois não temos vivido entre vós na ociosidade. 8De ninguém recebemos de graça o pão que comemos. Pelo contrário, trabalhamos com esforço e cansaço, de dia e de noite, para não sermos pesados a ninguém. 9Não que não tivéssemos o direito de fazê-lo, mas queríamos apresentar-nos como exemplo a ser imitado.\n\n10Com efeito, quando estávamos entre vós, demos esta regra: “Quem não quer trabalhar, também não deve comer”.\n\n11Ora, ouvimos dizer que entre vós há alguns que vivem à toa, muito ocupados em não fazer nada. 12Em nome do Senhor Jesus Cristo, ordenamos e exortamos a estas pessoas que, trabalhando, comam na tranquilidade o seu próprio pão.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Lc 21, 28",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Levantai vossa cabeça e olhai, pois a vossa redenção se aproxima!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Lc 21, 5-19",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 5algumas pessoas comentavam a respeito do Templo que era enfeitado com belas pedras e com ofertas votivas.\n\nJesus disse: 6“Vós admirais estas coisas? Dias virão em que não ficará pedra sobre pedra. Tudo será destruído”.\n\n7Mas eles perguntaram: “Mestre, quando acontecerá isto? E qual vai ser o sinal de que estas coisas estão para acontecer?”\n\n8Jesus respondeu: “Cuidado para não serdes enganados, porque muitos virão em meu nome, dizendo: ‘Sou eu!’ e ainda: ‘O tempo está próximo’. Não sigais essa gente! 9Quando ouvirdes falar de guerras e revoluções, não fiqueis apavorados. É preciso que estas coisas aconteçam primeiro, mas não será logo o fim”.\n\n10E Jesus continuou: “Um povo se levantará contra outro povo, um país atacará outro país. 11Haverá grandes terremotos, fomes e pestes em muitos lugares; acontecerão coisas pavorosas e grandes sinais serão vistos no céu. 12Antes, porém, que estas coisas aconteçam, sereis presos e perseguidos; sereis entregues às sinagogas e postos na prisão; sereis levados diante de reis e governadores por causa do meu nome. 13Esta será a ocasião em que testemunhareis a vossa fé.\n\n14Fazei o firme propósito de não planejar com antecedência a própria defesa; 15porque eu vos darei palavras tão acertadas, que nenhum dos inimigos vos poderá resistir ou rebater. 16Sereis entregues até mesmo pelos próprios pais, irmãos, parentes e amigos. E eles matarão alguns de vós.\n\n17Todos vos odiarão por causa do meu nome. 18Mas vós não perdereis um só fio de cabelo da vossa cabeça. 19É permanecendo firmes que ireis ganhar a vida!”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 129, 1. 2",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Das profundezas eu clamo a vós, Senhor, escutai a minha voz! Das profundezas eu clamo a vós, Senhor.",
+      "textoLatim": "De profúndis clamávi ad te, Dómine: Dómine, exáudi oratiónem meam: de profúndis clamávi at te, Dómine. (Ps. 129, 1. 2)",
+      "melodia": "https://gradualromano.com.br/a/33o-domingo-do-tempo-comum-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Nós vos pedimos, Senhor, concedei que a oferenda colocada sob vosso divino olhar nos obtenha a graça de vos servir e alcançar um dia a eternidade feliz. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 72, 28",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Para mim só há um bem: é estar com Deus, é colocar o meu refúgio no Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 11, 23. 24",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Em verdade vos digo: tudo o que pedirdes na oração, acreditai que já o recebestes, e assim será, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-16"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mc 11, 23. 24",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Em verdade vos digo: tudo o que pedirdes na oração, acreditai que já o recebestes, e assim será, diz o Senhor.",
+      "textoLatim": "Amen dico vobis, quidquid orántes pétitis, crédite quia accipiétis, et fiet vobis. (Mc. 11, 24; ℣. Ps. 60, 2. 3. 4. 5. 6. 7. 8. 9)",
+      "melodia": "https://gradualromano.com.br/a/33o-domingo-do-tempo-comum-comunhao-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-16"
+      ],
+      "observacao": "Corresponde à opção 1."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Alimentados, Senhor, com os dons deste sagrado mistério, nós vos pedimos humildemente que nos faça crescer na caridade a Eucaristia que vosso Filho nos mandou celebrar em sua memória. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Pr 31, 10-13. 19-20. 30-31",
+      "titulo": "Leitura do Livro dos Provérbios",
+      "refrao": "",
+      "texto": "Leitura do Livro dos Provérbios\n\nUma mulher forte, quem a encontrará? Ela vale muito mais do que as joias. 11Seu marido confia nela plenamente, e não terá falta de recursos. 12Ela lhe dá só alegria e nenhum desgosto, todos os dias de sua vida. 13Procura lã e linho, e com habilidade trabalham as suas mãos.\n\n19Estende a mão para a roca, e seus dedos seguram o fuso. 20Abre suas mãos ao necessitado e estende suas mãos ao pobre.\n\n30O encanto é enganador e a beleza é passageira; a mulher que teme ao Senhor, essa sim, merece louvor. 31Proclamem o êxito de suas mãos, e na praça louvem-na as suas obras!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-11-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Sl 127(128)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Felizes os que temem o Senhor e trilham seus caminhos!",
+      "texto": "Feliz és tu, se temes o Senhor e trilhas seus caminhos! Do trabalho de tuas mãos hás de viver, serás feliz, tudo irá bem!\n\nA tua esposa é uma videira bem fecunda no coração da tua casa; os teus filhos são rebentos de oliveira ao redor de tua mesa.\n\nSerá assim abençoado todo homem que teme o Senhor. O Senhor te abençoe de Sião, cada dia de tua vida.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/oVVyK3go718?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-11-19"
+      ],
+      "observacao": "PT (HTML antigo) traz a referência abreviada 'Sl 127' (Vg = Sl 127(128))."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "1Ts 5, 1-6",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Tessalonicenses",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Tessalonicenses\n\nQuanto ao tempo e à hora, meus irmãos, não há por que vos escrever. 2Vós mesmos sabeis perfeitamente que o dia do Senhor virá como ladrão, de noite. 3Quando as pessoas disserem: “Paz e segurança!”, então de repente sobrevirá a destruição, como as dores de parto sobre a mulher grávida. E não poderão escapar. 4Mas vós, meus irmãos, não estais nas trevas, de modo que esse dia vos surpreenda como um ladrão. 5Todos vós sois filhos da luz e filhos do dia. Não somos da noite, nem das trevas. 6Portanto, não durmamos, como os outros, mas sejamos vigilantes e sóbrios.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-11-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Jo 15, 4a. 5b",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Ficai em mim, e eu em vós hei de ficar, diz o Senhor; quem em mim permanece, esse dá muito fruto.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-11-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Mt 25, 14-30",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, Jesus contou esta parábola a seus discípulos: 14“Um homem ia viajar para o estrangeiro. Chamou seus empregados e lhes entregou seus bens. 15A um deu cinco talentos, a outro deu dois e ao terceiro, um; a cada qual de acordo com a sua capacidade. Em seguida viajou.\n\n16O empregado que havia recebido cinco talentos saiu logo, trabalhou com eles, e lucrou outros cinco. 17Do mesmo modo, o que havia recebido dois lucrou outros dois. 18Mas aquele que havia recebido um só, saiu, cavou um buraco na terra e escondeu o dinheiro do seu patrão. 19Depois de muito tempo, o patrão voltou e foi acertar contas com os empregados. 20O empregado que havia recebido cinco talentos entregou-lhe mais cinco, dizendo: ‘Senhor, tu me entregaste cinco talentos. Aqui estão mais cinco que lucrei’. 21O patrão lhe disse: ‘Muito bem, servo bom e fiel! Como foste fiel na administração de tão pouco, eu te confiarei muito mais. Vem participar da minha alegria!’\n\n22Chegou também o que havia recebido dois talentos, e disse: ‘Senhor, tu me entregaste dois talentos. Aqui estão mais dois que lucrei’. 23O patrão lhe disse: ‘Muito bem, servo bom e fiel! Como foste fiel na administração de tão pouco, eu te confiarei muito mais. Vem participar da minha alegria!’\n\n24Por fim, chegou aquele que havia recebido um talento, e disse: ‘Senhor, sei que és um homem severo, pois colhes onde não plantaste e ceifas onde não semeaste. 25Por isso, fiquei com medo e escondi o teu talento no chão. Aqui tens o que te pertence’.\n\n26O patrão lhe respondeu: ‘Servo mau e preguiçoso! Tu sabias que eu colho onde não plantei e ceifo onde não semeei? 27Então, devias ter depositado meu dinheiro no banco, para que, ao voltar, eu recebesse com juros o que me pertence’. 28Em seguida, o patrão ordenou: ‘Tirai dele o talento e dai-o àquele que tem dez! 29Porque a todo aquele que tem será dado mais, e terá em abundância, mas daquele que não tem, até o que tem lhe será tirado. 30Quanto a este servo inútil, jogai-o lá fora, na escuridão. Aí haverá choro e ranger de dentes!’”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-11-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Dn 12, 1-3",
+      "titulo": "Leitura da Profecia de Daniel",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Daniel\n\n“Naquele tempo, se levantará Miguel, o grande príncipe, defensor dos filhos de teu povo; e será um tempo de angústia, como nunca houve até então, desde que começaram a existir nações. Mas, nesse tempo, teu povo será salvo, todos os que se acharem inscritos no Livro. 2Muitos dos que dormem no pó da terra, despertarão, uns para a vida eterna, outros para o opróbrio eterno.\n\n3Mas os que tiverem sido sábios, brilharão como o firmamento; e os que tiverem ensinado a muitos homens os caminhos da virtude, brilharão como as estrelas, por toda a eternidade”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Sl 15(16), 5. 8. 9-10. 11 (R. 1a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Guardai-me, ó Deus, porque em vós me refugio!",
+      "texto": "Ó Senhor, sois minha herança e minha taça, meu destino está seguro em vossas mãos! Tenho sempre o Senhor ante meus olhos, pois se o tenho a meu lado não vacilo.\n\nEis porque meu coração está em festa, minha alma rejubila de alegria, e até meu corpo no repouso está tranquilo; pois não haveis de me deixar entregue à morte, nem vosso amigo conhecer a corrupção.\n\nVós me ensinais vosso caminho para a vida; junto a vós, felicidade sem limites, delícia eterna e alegria ao vosso lado!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/Jcza9J6Smcg?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Hb 10, 11-14. 18",
+      "titulo": "Leitura da Carta aos Hebreus",
+      "refrao": "",
+      "texto": "Leitura da Carta aos Hebreus\n\nTodo sacerdote se apresenta diariamente para celebrar o culto, oferecendo muitas vezes os mesmos sacrifícios, incapazes de apagar os pecados. 12Cristo, ao contrário, depois de ter oferecido um sacrifício único pelos pecados, sentou-se para sempre à direita de Deus. 13Não lhe resta mais senão esperar até que seus inimigos sejam postos debaixo de seus pés.\n\n14De fato, com esta única oferenda, levou à perfeição definitiva os que ele santifica. 18Ora, onde existe o perdão, já não se faz oferenda pelo pecado.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Lc 21, 36",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "É preciso vigiar e ficar de prontidão; em que dia o Senhor há de vir, não sabeis, não!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Mc 13, 24-32",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, Jesus disse a seus discípulos: 24“Naqueles dias, depois da grande tribulação, o sol vai se escurecer, e a lua não brilhará mais, 25as estrelas começarão a cair do céu e as forças do céu serão abaladas. 26Então vereis o Filho do Homem vindo nas nuvens com grande poder e glória. 27Ele enviará os anjos aos quatro cantos da terra e reunirá os eleitos de Deus, de uma extremidade à outra da terra.\n\n28Aprendei, pois, da figueira esta parábola: quando seus ramos ficam verdes e as folhas começam a brotar, sabeis que o verão está perto. 29Assim também, quando virdes acontecer essas coisas, ficai sabendo que o Filho do Homem está próximo, às portas.\n\n30Em verdade vos digo, esta geração não passará até que tudo isto aconteça. 31O céu e a terra passarão, mas as minhas palavras não passarão. 32Quanto àquele dia e hora, ninguém sabe, nem os anjos do céu, nem o Filho, mas somente o Pai”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-17"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

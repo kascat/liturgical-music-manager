@@ -1,0 +1,100 @@
+{
+  "slug": "tc-s26-seg",
+  "nome": "Segunda-feira da 26ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-09",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Dn 3, 31. 29. 30. 43. 42; Cf. LH: Sl 118, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Tudo quanto nos fizestes, Senhor, com verdadeira justiça o fizestes, porque pecamos contra vós e não obedecemos a vossos mandamentos; mas dai glória ao vosso nome e tratai-nos conforme a grandeza da vossa misericórdia. Sl. Feliz o homem sem pecado em seu caminho, que na lei do Senhor Deus vai progredindo!",
+      "textoLatim": "Omnia quae fecísti nobis, Dómine, in vero iudício fecísti, quia peccávimus tibi, et mandátis tuis non obedívimus: sed da glóriam nómini tuo, et fac nobíscum secúndum multitúdinem misericórdiae tuae. Ps. Beáti immaculáti in via: qui ámbulant in lege Dómini. (Dan. 3, 31. 29. 30. 43. 42; Ps. 118)",
+      "melodia": "https://gradualromano.com.br/a/26o-domingo-do-tempo-comum-entrada-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Jó 1, 6-22",
+      "titulo": "Leitura do Livro de Jó",
+      "refrao": "",
+      "texto": "Leitura do Livro de Jó\n\n6Um dia, foram os filhos de Deus apresentar-se ao Senhor; entre eles também Satanás. 7O Senhor, então, disse a Satanás: “Donde vens?” “Venho de dar umas voltas pela terra”, respondeu ele. 8O Senhor disse-lhe: “Reparaste no meu servo Jó? Na terra não há outro igual: é um homem íntegro e correto, teme a Deus e afasta-se do mal”.\n\n9Satanás respondeu ao Senhor: “Mas será por nada que Jó teme a Deus? 10Porventura não levantaste um muro de proteção ao redor dele, de sua casa e de todos os seus bens? Tu abençoaste tudo o que ele fez, e seus rebanhos cobrem toda a região. 11Mas, estende a mão e toca em todos os seus bens; e eu garanto que ele te lançará maldições no rosto!”\n\n12Então o Senhor disse a Satanás: “Pois bem, de tudo o que ele possui, podes dispor, mas não estendas a mão contra ele”. E Satanás saiu da presença do Senhor. 13Ora, num dia em que os filhos e filhas de Jó comiam e bebiam vinho na casa do irmão mais velho, 14um mensageiro veio dizer a Jó: “Estavam os bois lavrando e as mulas pastando a seu lado, 15quando, de repente, apareceram os sabeus e roubaram tudo, passando os criados ao fio da espada. Só eu consegui escapar para trazer-te a notícia”.\n\n16Estava ainda falando, quando chegou outro e disse: “Caiu do céu o fogo de Deus e matou ovelhas e pastores, reduzindo-os a cinza. Só eu consegui escapar para trazer-te a notícia”. 17Este ainda falava, quando chegou outro e disse: “Os caldeus, divididos em três bandos, lançaram-se sobre os camelos e levaram-nos consigo, depois de passarem os criados ao fio da espada. Só eu consegui escapar para trazer-te a notícia”.\n\n18Este ainda falava, quando chegou outro e disse: “Teus filhos e tuas filhas estavam comendo e bebendo vinho na casa do irmão mais velho, 19quando um furacão se levantou das bandas do deserto e se lançou contra os quatro cantos da casa, que desabou sobre os jovens e os matou. Só eu consegui escapar para trazer-te a notícia”.\n\n20Então, Jó levantou-se, rasgou o manto, rapou a cabeça, caiu por terra e, prostrado, disse: 21“Nu eu saí do ventre de minha mãe e nu voltarei para lá. O Senhor deu, o Senhor tirou: como foi do agrado do Senhor, assim foi feito. Bendito seja o nome do Senhor!” 22Apesar de tudo isso, Jó não cometeu pecado nem se revoltou contra Deus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 16(17), 1. 2-3. 6-7 (R. 6b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Inclinai o vosso ouvido e escutai-me!",
+      "texto": "Ó Senhor, ouvi a minha justa causa, escutai-me e atendei o meu clamor! Inclinai o vosso ouvido à minha prece, pois não existe falsidade nos meus lábios!\nDe vossa face é que me venha o julgamento, pois vossos olhos sabem ver o que é justo. Provai meu coração durante a noite, visitai-o, examinai-o pelo fogo, mas em mim não achareis iniquidade.\nEu vos chamo, ó meu Deus, porque me ouvis, inclinai o vosso ouvido e escutai-me! Mostrai-me vosso amor maravilhoso, vós que salvais e libertais do inimigo quem procura a proteção junto de vós.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/-hNm2u-6qZE?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 10, 45",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Veio o Filho do Homem, a fim de servir e dar sua vida em resgate por muitos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 9, 46-50",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 46houve entre os discípulos uma discussão, para saber qual deles seria o maior. 47Jesus sabia o que estavam pensando. Pegou então uma criança, colocou-a junto de si 48e disse-lhes: “Quem receber esta criança em meu nome, estará recebendo a mim. E quem me receber, estará recebendo aquele que me enviou. Pois aquele que entre todos vós for o menor, esse é o maior”.\n\n49João disse a Jesus: “Mestre, vimos um homem que expulsa demônios em teu nome. Mas nós lho proibimos, porque não anda conosco”. 50Jesus disse-lhe: “Não o proibais, pois quem não está contra vós, está a vosso favor”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-28"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

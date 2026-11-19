@@ -1,0 +1,133 @@
+{
+  "slug": "tc-s6-ter",
+  "nome": "Terça-feira da 6ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Tg 1, 12-18",
+      "titulo": "Leitura da Carta de São Tiago",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Tiago\n\n12Feliz o homem que suporta a provação. Porque, uma vez provado, receberá a coroa da vida, que o Senhor prometeu àqueles que o amam.\n\n13Ninguém, ao ser tentado, deve dizer: “É Deus que me está tentando”, pois Deus não pode ser tentado pelo mal e tampouco ele tenta a ninguém. 14Antes, cada qual é tentado por sua própria concupiscência, que o arrasta e seduz. 15Em seguida, a concupiscência concebe o pecado e o dá à luz, e o pecado, uma vez consumado, gera a morte.\n\n16Meus queridos irmãos, não vos enganeis. 17Todo dom precioso e toda dádiva perfeita vêm do alto; descem do Pai das luzes, no qual não há mudança, nem sombra de variação. 18De livre vontade ele nos gerou, pela Palavra da verdade, a fim de sermos como que as primícias de suas criaturas.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "observacao": "Ferial II. Variante I pendente.",
+      "evidencias": [
+        "2025-02-18",
+        "2026-02-17"
+      ]
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 93(94), 12-13a. 14-15. 18-19 (R. 12a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Bem-aventurado é aquele a quem ensinais vossa lei!",
+      "texto": "É feliz, ó Senhor, quem formais e educais nos caminhos da Lei, para dar-lhe um alívio na angústia.\nO Senhor não rejeita o seu povo e não pode esquecer sua herança: voltarão a juízo as sentenças; quem é reto andará na justiça.\nQuando eu penso: “Estou quase caindo!” Vosso amor me sustenta, Senhor! Quando o meu coração se angustia, consolais e alegrais minha alma.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/9LocqyOyZWI?rel=0",
+      "fonte": "pocketterco",
+      "observacao": "Ferial II. Variante I pendente.",
+      "evidencias": [
+        "2025-02-18",
+        "2026-02-17"
+      ]
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Gn 6, 5-8; 7, 1-5. 10",
+      "titulo": "Leitura do Livro do Gênesis",
+      "refrao": "",
+      "texto": "Leitura do Livro do Gênesis\n\n6, 5O Senhor viu que havia crescido a maldade do homem na terra, e como os projetos do seu coração tendiam sempre para o mal. 6Então o Senhor arrependeu-se de ter feito o homem na terra e ficou com o coração muito magoado, 7e disse: “Vou exterminar da face da terra o homem que criei; e com ele, os animais, os répteis e até as aves do céu, pois estou arrependido de os ter feito!”\n\n8Mas Noé encontrou graça aos olhos do Senhor. 7, 1O Senhor disse a Noé: “Entra na arca com toda a tua família, pois tu és o único homem justo que vejo no meio desta geração. 2De todos os animais puros toma sete casais, machos e fêmeas, e dos animais impuros, um casal, macho e fêmea. 3Também das aves do céu tomarás sete casais, machos e fêmeas, para que suas espécies se conservem vivas sobre a face da terra. 4Pois, dentro de sete dias, farei chover sobre a terra, quarenta dias e quarenta noites, e exterminarei da superfície da terra todos os seres vivos que fiz”.\n\n5Noé fez tudo o que o Senhor lhe havia ordenado. 10E, passados os sete dias, caíram sobre a terra as águas do dilúvio.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-18"
+      ],
+      "observacao": "Variante ferial I (ano ímpar)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 28(29), 1a e 2. 3ac-4. 3b e 9b-10 (R. 11b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Que o Senhor abençoe, com a paz, o seu povo!",
+      "texto": "Filhos de Deus, tributai ao Senhor, tributai-lhe a glória e o poder! Dai-lhe a glória devida ao seu nome; adorai-o com santo ornamento!\nEis a voz do Senhor sobre as águas, sua voz sobre as águas imensas! Eis a voz do Senhor com poder! Eis a voz do Senhor majestosa.\nSua voz no trovão reboando! No seu templo os fiéis bradam: “Glória!” É o Senhor que domina os dilúvios, o Senhor reinará para sempre!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/yubSIAnR0Bw?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-18"
+      ],
+      "observacao": "Variante ferial I (ano ímpar)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 14, 23",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Quem me ama realmente, guardará minha palavra e meu Pai o amará, e a ele nós viremos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "observacao": "A fonte cita \"Jo 14, 2\", mas o versículo corresponde a Jo 14, 23 (provável typo da fonte; referência preservada como no PT).",
+      "evidencias": [
+        "2025-02-18",
+        "2026-02-17"
+      ]
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 8, 14-21",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 14os discípulos tinham se esquecido de levar pães. Tinham consigo na barca apenas um pão. 15Então Jesus os advertiu: “Prestai atenção e tomai cuidado com o fermento dos fariseus e com o fermento de Herodes”.\n\n16Os discípulos diziam entre si: “É porque não temos pão”. 17Mas Jesus percebeu e perguntou-lhes: “Por que discutis sobre a falta de pão? Ainda não entendeis e nem compreendeis? Vós tendes o coração endurecido? 18Tendo olhos, vós não vedes, e tendo ouvidos, não ouvis? Não vos lembrais 19de quando reparti cinco pães para cinco mil pessoas? Quantos cestos vós recolhestes cheios de pedaços?”\n\nEles responderam: “Doze”. 20Jesus perguntou: E quando reparti sete pães com quatro mil pessoas, quantos cestos vós recolhestes cheios de pedaços? Eles responderam: “Sete”. 21Jesus disse: “E vós ainda não compreendeis?”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "observacao": "",
+      "evidencias": [
+        "2025-02-18",
+        "2026-02-17"
+      ]
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-02-17",
+      "slot": "fechamento/leitura",
+      "descricao": "Memória facultativa dos Santos Sete Fundadores da Ordem dos Servitas não tem liturgia própria no PT (apenas rótulo); todo o conteúdo do dia é ferial."
+    },
+    {
+      "data": "2025-02-18",
+      "slot": "aclamacao",
+      "descricao": "Referência da aclamação corrigida de “Jo 14, 2” (PT-2026) para “Jo 14, 23”. Adicionada a variante ferial I (Gn 6 / Sl 28)."
+    }
+  ]
+}

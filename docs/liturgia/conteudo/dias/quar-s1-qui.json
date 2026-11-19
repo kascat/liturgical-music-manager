@@ -1,0 +1,246 @@
+{
+  "slug": "quar-s1-qui",
+  "nome": "Quinta-feira da 1ª Semana da Quaresma",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 5, 2-3",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Prestai ouvidos, Senhor, às minhas palavras, escutai o meu clamor. Ficai atento ao meu apelo, ó meu Rei e meu Deus!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-13",
+        "2026-02-26"
+      ],
+      "observacao": "H1 do PT = “5ª feira da 1ª Semana da Quaresma”."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 5, 2-3; Cf. LH: Sl 5, 4ab",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Prestai ouvidos, Senhor, às minhas palavras, escutai o meu clamor. Ficai atento ao meu apelo, ó meu Rei e meu Deus! Sl. É a vós que eu dirijo a minha prece; de manhã já me escutais! Desde cedo eu me preparo para vós, e permaneço à vossa espera.",
+      "textoLatim": "Verba mea áuribus pércipe Dómine: intéllege clamórem meum: inténde voci oratiónis meae. Ps. Quóniam ad te orábo, Dómine: mane exáudies vocem meam. (Ps. 5, 2. 3 et 4ab)",
+      "melodia": "https://gradualromano.com.br/antifona?celebracao=5%C2%AA%20feira%20da%201%C2%AA%20Semana%20da%20Quaresma&tipo=entrada&origem=romano&incipit=Verba%20mea%20%C3%A1uribus%20p%C3%A9rcipe%20D%C3%B3mine%3A%20int%C3%A9llege",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-13",
+        "2026-02-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Dai-nos, ó Deus, pensar sempre o que é reto e realizá-lo com solicitude. E como só podemos existir em vós, fazei-nos viver segundo a vossa vontade. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-13",
+        "2026-02-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Est 14, 17n. p-r. aa-bb. gg-hh",
+      "titulo": "Leitura do Livro de Ester",
+      "refrao": "",
+      "texto": "Leitura do Livro de Ester\n\nNaqueles dias, 17na rainha Ester, temendo o perigo de morte que se aproximava, buscou refúgio no Senhor. 17pProstrou-se por terra desde a manhã até ao anoitecer, juntamente com suas servas, e disse: 17q“Deus de Abraão, Deus de Isaac e Deus de Jacó, tu és bendito. Vem em meu socorro, pois estou só e não tenho outro defensor fora de ti, Senhor, 17rpois eu mesma me expus ao perigo. 17aaSenhor, eu ouvi, dos livros de meus antepassados, que tu libertas, Senhor, até ao fim, todos os que te são caros.\n\n17bbAgora, pois, ajuda-me, a mim que estou sozinha e não tenho mais ninguém senão a ti, Senhor meu Deus. 17ggVem, pois, em auxílio de minha orfandade. Põe em meus lábios um discurso atraente, quando eu estiver diante do leão, e muda o seu coração para que odeie aquele que nos ataca, para que este pereça com todos os seus cúmplices. 17hhE livra-nos da mão de nossos inimigos. Transforma nosso luto em alegria e nossas dores em bem-estar”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-13",
+        "2026-02-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 137(138), 1-2a. 2bc-3. 7c-8 (R. 3a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Naquele dia em que gritei, vós me escutastes, ó Senhor!",
+      "texto": "Ó Senhor, de coração eu vos dou graças, porque ouvistes as palavras dos meus lábios! Perante os vossos anjos vou cantar-vos e ante o vosso templo vou prostrar-me.\nEu agradeço vosso amor, vossa verdade, porque fizestes muito mais que prometestes; naquele dia em que gritei, vós me escutastes e aumentastes o vigor da minha alma.\nEstendereis o vosso braço em meu auxílio e havereis de me salvar com vossa destra. Completai em mim a obra começada; ó Senhor, vossa bondade é para sempre! Eu vos peço: não deixeis inacabada esta obra que fizeram vossas mãos!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/guN_IdU9UvA?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-13",
+        "2026-02-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 50, 12a. 14a",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Salve, ó Cristo, Imagem do Pai, a plena verdade nos comunicai!",
+      "texto": "Criai em mim um coração que seja puro, dai-me de novo a alegria de ser salvo!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-13",
+        "2026-02-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 7, 7-12",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, disse Jesus aos seus discípulos: 7“Pedi e vos será dado! Procurai e achareis! Batei e a porta vos será aberta! 8Pois todo aquele que pede, recebe; quem procura, encontra; e a quem bate, a porta será aberta.\n\n9Quem de vós dá ao filho uma pedra, quando ele pede um pão? 10Ou lhe dá uma cobra, quando ele pede um peixe? 11Ora, se vós, que sois maus, sabeis dar coisas boas a vossos filhos, quanto mais vosso Pai que está nos céus dará coisas boas aos que lhe pedirem! 12Tudo quanto quereis que os outros vos façam, fazei também a eles. Nisto consiste a Lei e os Profetas”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-13",
+        "2026-02-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MRQ: Est. 14, 12. 13",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Lembrai-vos de mim, Senhor, vós que estais acima de todo o poder. E dai à minha boca uma palavra justa para que agrade na presença do príncipe.",
+      "textoLatim": "Recordáre mei, Dómine, omni potentátui dóminans: da sermónem rectum in os meum, ut pláceant verba mea in conspéctu príncipis. (Esth. 14, 12. 13)",
+      "melodia": "https://gradualromano.com.br/a/5a-feira-da-1a-semana-da-quaresma-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-13",
+        "2026-02-26"
+      ],
+      "observacao": "Referência da fonte grafada “MRQ”."
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Sede propício, Senhor, às orações dos que vos suplicam e, acolhendo as preces e oblações do vosso povo, convertei a vós os nossos corações. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-13",
+        "2026-02-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Mt 7, 8",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Todo aquele que pede, recebe; quem procura, encontra; e a quem bate, a porta será aberta.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-13",
+        "2026-02-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Lc 11, 9; Cf. MR: Mt 7, 8",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Pedi e recebereis; procurai e encontrareis; batei e vos será aberto. Todo aquele que pede, recebe; quem procura, encontra; e a quem bate, a porta será aberta.",
+      "textoLatim": "Petite, et accipiétis: quaérite, et inveniétis: pulsáte, et aperiétur vobis: omnis enim qui petit, áccipit: et qui quaerit, ínvenit: pulsánti aperiétur. (Cf. Lc. 11, 9. 10; Mt. 7, 7. 8 et 10, 1; ℣. Ps. 30, 2. 3ab. 3cd. 4. 5. 8ab. 8c-9)",
+      "melodia": "https://gradualromano.com.br/a/5a-feira-da-1a-semana-da-quaresma-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-13",
+        "2026-02-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Nós vos pedimos, Senhor nosso Deus, que os sacrossantos mistérios, instituídos para a nossa salvação, nos sirvam de remédio hoje e sempre. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-13",
+        "2026-02-26"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-03-13",
+      "slot": "",
+      "descricao": "Textos idênticos ao de 2026 (só acentuação latina e link de melodia da entrada em formato de busca URL-encoded no PT de 2026)."
+    }
+  ]
+}

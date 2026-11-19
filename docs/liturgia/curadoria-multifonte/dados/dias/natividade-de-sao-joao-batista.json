@@ -1,0 +1,259 @@
+{
+  "slug": "natividade-de-sao-joao-batista",
+  "nome": "Natividade de São João Batista",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 1, 6-7; Lc 1, 17",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Surgiu um homem enviado por Deus; seu nome era João. Ele veio dar testemunho da luz e preparar para o Senhor um povo bem-disposto.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-24",
+        "2026-06-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Is 49, 1. 2; Cf. LH: Sl 91, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Desde o ventre de minha mãe, pronunciou o meu nome. Fez de minha boca uma espada afiada, protegeu-me à sombra de sua mão, fez de mim como uma seta escolhida. Sl. Como é bom agradecermos ao Senhor e cantar salmos de louvor ao Deus Altíssimo!",
+      "textoLatim": "De ventre matris meae vocávit me Dóminus nómine meo: et pósuit os meum ut gládium acútum: sub teguménto manus suae protéxit me, pósuit me quasi sagíttam eléctam. Ps. Bonum est confitéri Dómino: et psállere nómini tuo, Altíssime. (Is. 49, 1. 2; Ps. 91)",
+      "melodia": "https://gradualromano.com.br/a/natividade-de-sao-joao-batista-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-24",
+        "2026-06-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, que suscitastes São João Batista, a fim de preparar para o Cristo um povo perfeito, concedei ao vosso povo a graça das alegrias espirituais e dirigi os corações de todos os fiéis pelo caminho da salvação e da paz. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-24",
+        "2026-06-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Is 49, 1-6",
+      "titulo": "Leitura do Livro do Profeta Isaías",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Isaías\n\nNações marinhas, ouvi-me, povos distantes, prestai atenção: o Senhor chamou-me antes de eu nascer, desde o ventre de minha mãe ele tinha na mente o meu nome; 2fez de minha palavra uma espada afiada, protegeu-me à sombra de sua mão e fez de mim uma flecha aguçada, escondida em sua aljava, 3e disse-me: “Tu és o meu Servo, Israel, em quem serei glorificado”. 4E eu disse: “Trabalhei em vão, gastei minhas forças sem fruto, inutilmente; entretanto o Senhor me fará justiça e o meu Deus me dará recompensa”. 5E agora diz-me o Senhor – ele que me preparou desde o nascimento para ser seu Servo – que eu recupere Jacó para ele e faça Israel unir-se a ele; aos olhos do Senhor esta é a minha glória. 6Disse ele: “Não basta seres meu Servo para restaurar as tribos de Jacó e reconduzir os remanescentes de Israel: eu te farei luz das nações, para que minha salvação chegue até aos confins da terra”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-24",
+        "2026-06-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 138(139), 1-3. 13-14ab. 14c-15 (R. 14a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Eu vos louvo e vos dou graças, ó Senhor, porque de modo admirável me formastes!",
+      "texto": "Senhor, vós me sondais e conheceis, sabeis quando me sento ou me levanto; de longe penetrais meus pensamentos; percebeis quando me deito e quando eu ando, os meus caminhos vos são todos conhecidos.\nFostes vós que me formastes as entranhas, e no seio de minha mãe vós me tecestes. Eu vos louvo e vos dou graças, ó Senhor, porque de modo admirável me formastes!\nAté o mais íntimo, Senhor, me conheceis; nenhuma sequer de minhas fibras ignoráveis, quando eu era modelado ocultamente, era formado nas entranhas subterrâneas.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/K-rPZh0Q9XY?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-24",
+        "2026-06-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "At 13, 22-26",
+      "titulo": "Leitura dos Atos dos Apóstolos",
+      "refrao": "",
+      "texto": "Leitura dos Atos dos Apóstolos\n\nNaqueles dias, Paulo disse: 22“Deus fez surgir Davi como rei e assim testemunhou a seu respeito: ‘Encontrei Davi, filho de Jessé, homem segundo o meu coração, que vai fazer em tudo a minha vontade’. 23Conforme prometera, da descendência de Davi Deus fez surgir para Israel um Salvador, que é Jesus.\n\n24Antes que ele chegasse, João pregou um batismo de conversão para todo o povo de Israel. 25Estando para terminar sua missão, João declarou: ‘Eu não sou aquele que pensais que eu seja! Mas vede: depois de mim vem aquele, do qual nem mereço desamarrar as sandálias’. 26Irmãos, descendentes de Abraão, e todos vós que temeis a Deus, a nós foi enviada esta mensagem de salvação”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-24",
+        "2026-06-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 1, 76",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Serás chamado, ó menino, o profeta do Altíssimo: irás diante do Senhor, preparando-lhe os caminhos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-24",
+        "2026-06-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 1, 57-66. 80",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nCompletou-se o tempo da gravidez de Isabel, e ela deu à luz um filho. 58Os vizinhos e parentes ouviram dizer como o Senhor tinha sido misericordioso para com Isabel, e alegraram-se com ela. 59No oitavo dia, foram circuncidar o menino, e queriam dar-lhe o nome de seu pai, Zacarias. 60A mãe, porém, disse: “Não! Ele vai chamar-se João”.\n\n61Os outros disseram: “Não existe nenhum parente teu com esse nome!” 62Então fizeram sinais ao pai, perguntando como ele queria que o menino se chamasse. 63Zacarias pediu uma tabuinha, e escreveu: “João é o seu nome”. E todos ficaram admirados. 64No mesmo instante, a boca de Zacarias se abriu, sua língua se soltou, e ele começou a louvar a Deus. 65Todos os vizinhos ficaram com medo, e a notícia espalhou-se por toda a região montanhosa da Judeia. 66E todos os que ouviam a notícia, ficavam pensando: “O que virá a ser este menino?” De fato, a mão do Senhor estava com ele. 80E o menino crescia e se fortalecia em espírito. Ele vivia nos lugares desertos, até ao dia em que se apresentou publicamente a Israel.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-24",
+        "2026-06-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 91, 13",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "O justo crescerá como a palmeira, florirá igual ao cedro que há no Líbano.",
+      "textoLatim": "Iustus ut palma florébit, sicut cedrus, quae in Líbano est, multiplicábitur. (Ps. 91, 13)",
+      "melodia": "https://gradualromano.com.br/a/natividade-de-sao-joao-batista-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-24",
+        "2026-06-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Acorremos, Senhor, ao vosso altar com a abundância dos nossos dons, celebrando com a devida honra o nascimento de São João Batista, que anunciou a vinda do Salvador e o mostrou presente no mundo. Ele, que vive e reina pelos séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-24",
+        "2026-06-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Lc 1, 78",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Pela bondade e compaixão de nosso Deus, que sobre nós fará brilhar o Sol nascente.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-24",
+        "2026-06-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Lc 1, 76",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "E tu, menino, serás chamado profeta do Altíssimo, pois irás à frente do Senhor preparando os seus caminhos.",
+      "textoLatim": "Tu, puer, prophéta Altíssimi vocáberis: praeíbis enim ante fáciem Dómini paráre vias eius. (Lc. 1, 76; ℣. Cant. Benedictus: Lc. 1, 68. 69. 70. 71. 72. 73. 74. 75. 77. 78. 79)",
+      "melodia": "https://gradualromano.com.br/a/natividade-de-sao-joao-batista-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-24",
+        "2026-06-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Refeitos pelo banquete do Cordeiro celestial, na alegria da festa do nascimento de São João Batista, que a vossa Igreja reconheça, naquele cuja vinda iminente João anunciou, o autor de nossa regeneração. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-24",
+        "2026-06-24"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

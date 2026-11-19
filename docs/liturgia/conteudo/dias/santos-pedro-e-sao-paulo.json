@@ -1,0 +1,259 @@
+{
+  "slug": "santos-pedro-e-sao-paulo",
+  "nome": "Santos Pedro e Paulo, apóstolos",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Eis os santos que, vivendo neste mundo, plantaram a Igreja, regando-a com seu sangue. Beberam do cálice do Senhor e se tornaram amigos de Deus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-29",
+        "2026-06-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: At 12, 11; Cf. LH: Sl 138, 1-2a",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Agora sei, de fato, que o Senhor enviou o seu anjo para me livrar do poder de Herodes e de tudo o que o povo judeu esperava! Sl. Senhor, vós me sondais e conheceis, sabeis quando me sento ou me levanto.",
+      "textoLatim": "Nunc scio vere, quia misit Dóminus Angelum suum: et erípuit me de manu Heródis, et de omni exspectatióne plebis Iudaeórum. Ps. Dómine, probásti me, et cognovísti me: tu cognovísti sessiónem meam, et resúrrectiónem meam. (Act. 12, 11; Ps. 138)",
+      "melodia": "https://gradualromano.com.br/a/sao-pedro-e-sao-paulo-apostolos-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-29",
+        "2026-06-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, que hoje nos concedeis a santa alegria de festejar os apóstolos São Pedro e São Paulo, dai à vossa Igreja seguir em tudo os ensinamentos destes Apóstolos que nos deram os fundamentos da fé. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-29",
+        "2026-06-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "At 12, 1-11",
+      "titulo": "Leitura dos Atos dos Apóstolos",
+      "refrao": "",
+      "texto": "Leitura dos Atos dos Apóstolos\n\nNaqueles dias, 1o rei Herodes prendeu alguns membros da Igreja, para torturá-los. 2Mandou matar à espada Tiago, irmão de João. 3E, vendo que isso agradava aos judeus, mandou também prender a Pedro. Eram os dias dos Pães ázimos.\n\n4Depois de prender Pedro, Herodes colocou-o na prisão, guardado por quatro grupos de soldados, com quatro soldados cada um. Herodes tinha a intenção de apresentá-lo ao povo, depois da festa da Páscoa. 5Enquanto Pedro era mantido na prisão, a Igreja rezava continuamente a Deus por ele.\n\n6Herodes estava para apresentá-lo. Naquela mesma noite, Pedro dormia entre dois soldados, preso com duas correntes; e os guardas vigiavam a porta da prisão.\n\n7Eis que apareceu o anjo do Senhor e uma luz iluminou a cela. O anjo tocou o ombro de Pedro, acordou-o e disse: “Levanta-te depressa!” As correntes caíram-lhe das mãos.\n\n8O anjo continuou: “Coloca o cinto e calça tuas sandálias!” Pedro obedeceu e o anjo lhe disse: “Põe tua capa e vem comigo!” 9Pedro acompanhou-o, e não sabia que era realidade o que estava acontecendo por meio do anjo, pois pensava que aquilo era uma visão. 10Depois de passarem pela primeira e segunda guarda, chegaram ao portão de ferro que dava para a cidade. O portão abriu-se sozinho. Eles saíram, caminharam por uma rua e logo depois o anjo o deixou. 11Então Pedro caiu em si e disse: “Agora sei, de fato, que o Senhor enviou o seu anjo para me libertar do poder de Herodes e de tudo o que o povo judeu esperava!”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-29",
+        "2026-06-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 33(34), 2-3. 4-5. 6-7. 8-9 (R. 5b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "De todos os temores me livrou o Senhor Deus.",
+      "texto": "Bendirei o Senhor Deus em todo o tempo, seu louvor estará sempre em minha boca. Minha alma se gloria no Senhor; que ouçam os humildes e se alegrem!\nComigo engrandecei ao Senhor Deus, exaltemos todos juntos o seu nome! Todas as vezes que o busquei, ele me ouviu, e de todos os temores me livrou.\nContemplai a sua face e alegrai-vos, e vosso rosto não se cubra de vergonha! Este infeliz gritou a Deus, e foi ouvido, e o Senhor o libertou de toda angústia.\nO anjo do Senhor vem acampar ao redor dos que o temem, e os salva. Provai e vede quão suave é o Senhor! Feliz o homem que tem nele o seu refúgio!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/EAZSj2FiQeE?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-29",
+        "2026-06-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "2Tm 4, 6-8. 17-18",
+      "titulo": "Leitura da Segunda Carta de São Paulo a Timóteo",
+      "refrao": "",
+      "texto": "Leitura da Segunda Carta de São Paulo a Timóteo\n\nCaríssimo: 6quanto a mim, eu já estou para ser derramado em sacrifício; aproxima-se o momento de minha partida. 7Combati o bom combate, completei a corrida, guardei a fé. 8Agora está reservada para mim a coroa da justiça, que o Senhor, justo juiz, me dará naquele dia; e não somente a mim, mas também a todos os que esperam com amor a sua manifestação gloriosa.\n\n17Mas o Senhor esteve a meu lado e me deu forças, ele fez com que a mensagem fosse anunciada por mim integralmente, e ouvida por todas as nações; e eu fui libertado da boca do leão.18O Senhor me libertará de todo mal e me salvará para o seu Reino celeste. A ele a glória, pelos séculos dos séculos! Amém.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-29",
+        "2026-06-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 16, 18",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Tu és Pedro e sobre esta pedra eu irei construir minha Igreja; e as portas do inferno não irão derrotá-la.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-29",
+        "2026-06-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 16, 13-19",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 13Jesus foi à região de Cesareia de Filipe e ali perguntou aos seus discípulos: “Quem dizem os homens ser o Filho do Homem?”14Eles responderam: “Alguns dizem que é João Batista; outros que é Elias; outros ainda, que é Jeremias ou algum dos profetas”.\n\n15Então Jesus lhes perguntou: “E vós, quem dizeis que eu sou?”\n\n16Simão Pedro respondeu: “Tu és o Messias, o Filho do Deus vivo”. 17Respondendo, Jesus lhe disse: “Feliz és tu, Simão, filho de Jonas, porque não foi um ser humano que te revelou isso, mas o meu Pai que está no céu. 18Por isso eu te digo que tu és Pedro, e sobre esta pedra construirei a minha Igreja, e o poder do inferno nunca poderá vencê-la. 19Eu te darei as chaves do Reino dos Céus: tudo o que tu ligares na terra será ligado nos céus; tudo o que tu desligares na terra será desligado nos céus”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-29",
+        "2026-06-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 44, 17. 18",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Fareis deles os reis soberanos da terra. Cantarei vosso nome de idade em idade, para sempre haverão de louvar-vos os povos!",
+      "textoLatim": "Constítues eos príncipes super omnem terram: mémores erunt nóminis tui, in omni progénie et generatióne. (Ps. 44, 17. 18)",
+      "melodia": "https://gradualromano.com.br/a/sao-pedro-e-sao-paulo-apostolos-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-29",
+        "2026-06-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "A oração de vossos Apóstolos, Senhor, acompanhe as oferendas que vos apresentamos para serem consagradas e volva para vós o nosso coração, ao celebrarmos este sacrifício. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-29",
+        "2026-06-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Mt 16, 16. 18",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Simão Pedro disse a Jesus: Tu és o Cristo, o Filho do Deus vivo. Jesus então declarou: Tu és Pedro, e sobre esta pedra construirei a minha Igreja.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-29",
+        "2026-06-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "MR: Mt 16, 18",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Tu és Pedro, e sobre esta pedra construirei a minha Igreja.",
+      "textoLatim": "Tu es Petrus, et super hanc petram aedificábo Ecclésiam meam. (Mt. 16, 18; ℣. Ps. 79, 2ab. 8. 9. 10. 11. 12. 15. 16. 18. 19. 20)",
+      "melodia": "https://gradualromano.com.br/a/sao-pedro-e-sao-paulo-apostolos-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-29",
+        "2026-06-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Refeitos por este sacramento, concedei-nos, Senhor, viver de tal modo na vossa Igreja que, perseverando na fração do pão e no ensinamento dos Apóstolos, enraizados no vosso amor, sejamos um só coração e uma só alma. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-29",
+        "2026-06-28"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

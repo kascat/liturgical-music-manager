@@ -1,0 +1,493 @@
+{
+  "slug": "tc-s28-dom",
+  "nome": "Domingo da 28ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 129, 3-4",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Se levardes em conta, Senhor, nossas faltas, quem haverá de subsistir? Mas em vós se encontra o perdão.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-10",
+        "2022-10-09",
+        "2023-10-15",
+        "2024-10-13"
+      ],
+      "observacao": "Texto conforme a redação mais recente (2024). Os HTML de 2021–2023 trazem redação anterior (“Senhor, se levardes em conta as nossas faltas… Mas em vós encontra-se o perdão, Deus de Israel.”). O HTML de 2021 não traz latim/melodia."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 129, 3-4; Cf. LH: Sl 129, 1. 2a",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Se levardes em conta, Senhor, nossas faltas, quem haverá de subsistir? Mas em vós se encontra o perdão. Sl. Das profundezas eu clamo a vós, Senhor, escutai a minha voz!",
+      "textoLatim": "Si iniquitátes observáveris Dómine, Dómine quis sustinébit? Quia apud te propitiátio est, Deus Israel. Ps. De profúndis clamávi ad te Dómine: Dómine exáudi vocem meam. (Ps. 129, 3. 4 et 1. 2)",
+      "melodia": "https://gradualromano.com.br/a/28o-domingo-do-tempo-comum-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-10",
+        "2022-10-09",
+        "2023-10-15",
+        "2024-10-13"
+      ],
+      "observacao": "Texto conforme a redação mais recente (2024). Os HTML de 2021–2023 variam na redação do versículo gradual."
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Nós vos pedimos, Senhor, que vossa graça nos preceda e acompanhe e nos torne atentos para perseverar na prática do bem. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-10",
+        "2022-10-09",
+        "2023-10-15",
+        "2024-10-13"
+      ],
+      "observacao": "Texto conforme a redação mais recente (2024). Os HTML de 2021–2023 trazem redação anterior."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Is 25, 6-10a",
+      "titulo": "Leitura do Livro do profeta Isaías",
+      "refrao": "",
+      "texto": "Leitura do Livro do profeta Isaías\n\nO Senhor dos exércitos dará neste monte, para todos os povos, um banquete de ricas iguarias, regado com vinho puro, servido de pratos deliciosos e dos mais finos vinhos. 7Ele removerá, neste monte, a ponta da cadeia que ligava todos os povos, a teia em que tinha envolvido todas as nações. 8O Senhor Deus eliminará para sempre a morte e enxugará as lágrimas de todas as faces e acabará com a desonra do seu povo em toda a terra; o Senhor o disse. 9Naquele dia, se dirá: “Este é o nosso Deus, esperamos nele, até que nos salvou; este é o Senhor, nele temos confiado: vamos alegrar-nos e exultar por nos ter salvo”. 10aE a mão do Senhor repousará sobre este monte.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-10-15"
+      ],
+      "observacao": "Ciclo A."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Sl 22(23)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Na casa do Senhor habitarei, eternamente.",
+      "texto": "O Senhor é o pastor que me conduz; não me falta coisa alguma. Pelos prados e campinas verdejantes ele me leva a descansar. Para as águas repousantes me encaminha, e restaura as minhas forças.\n\nEle me guia no caminho mais seguro, pela honra do seu nome. Mesmo que eu passe pelo vale tenebroso, nenhum mal eu temerei; estais comigo com bastão e com cajado; eles me dão a segurança!\n\nPreparais à minha frente uma mesa, bem à vista do inimigo, e com óleo vós ungis minha cabeça; o meu cálice transborda.\n\nFelicidade e todo bem hão de seguir-me por toda a minha vida; e na casa do Senhor habitarei pelos tempos infinitos.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/OQ3TTD483Tk?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-10-15"
+      ],
+      "observacao": "Ciclo A. O PT traz a referência abreviada (Sl 22)."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Fl 4, 12-14. 19-20",
+      "titulo": "Leitura da Carta de São Paulo aos Filipenses",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Filipenses\n\nIrmãos: 12Sei viver na miséria e sei viver na abundância. Eu aprendi o segredo de viver em toda e qualquer situação, estando farto ou passando fome, tendo de sobra ou sofrendo necessidade. 13Tudo posso naquele que me dá força. 14No entanto, fizestes bem em compartilhar as minhas dificuldades. 19O meu Deus proverá esplendidamente com sua riqueza a todas as vossas necessidades, em Cristo Jesus. 20Ao nosso Deus e Pai a glória pelos séculos dos séculos. Amém.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-10-15"
+      ],
+      "observacao": "Ciclo A."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Ef 1, 17-18",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Que o Pai do Senhor Jesus Cristo nos dê do saber o espírito; conheçamos, assim, a esperança à qual nos chamou, como herança!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-10-15"
+      ],
+      "observacao": "Ciclo A."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Mt 22, 1-14",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 1Jesus voltou a falar em parábolas aos sumos sacerdotes e aos anciãos do povo, dizendo: 2“O Reino dos Céus é como a história do rei que preparou a festa de casamento do seu filho. 3E mandou os seus empregados para chamar os convidados para a festa, mas estes não quiseram ir. 4O rei mandou outros empregados, dizendo: ‘Dizei aos convidados: já preparei o banquete, os bois e os animais cevados já foram abatidos e tudo está pronto. Vinde para a festa!’\n\n5Mas os convidados não deram a menor atenção: um foi para o seu campo, outro para os seus negócios, 6outros agarraram os empregados, bateram neles e os mataram. 7O rei ficou indignado e mandou suas tropas para matar aqueles assassinos e incendiar a cidade deles. 8Em seguida, o rei disse aos empregados: ‘A festa de casamento está pronta, mas os convidados não foram dignos dela. 9Portanto, ide até as encruzilhadas dos caminhos e convidai para a festa todos os que encontrardes’.\n\n10Então os empregados saíram pelos caminhos e reuniram todos os que encontraram, maus e bons. E a sala da festa ficou cheia de convidados. 11Quando o rei entrou para ver os convidados, observou aí um homem que não estava usando traje de festa 12e perguntou-lhe: ‘Amigo, como entraste aqui sem o traje de festa?’ Mas o homem nada respondeu.\n\n13Então o rei disse aos que serviam: ‘Amarrai os pés e as mãos desse homem e jogai-o fora, na escuridão! Aí haverá choro e ranger de dentes’. 14Porque muitos são chamados, e poucos são escolhidos”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-10-15"
+      ],
+      "observacao": "Ciclo A. O PT indica forma mais breve: Mt 22, 1-10."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Sb 7, 7-11",
+      "titulo": "Leitura do Livro da Sabedoria",
+      "refrao": "",
+      "texto": "Leitura do Livro da Sabedoria\n\n“Orei, e foi-me dada a prudência; supliquei, e veio a mim o espírito da sabedoria.\n\n8Preferi a Sabedoria aos cetros e tronos e, em comparação com ela, julguei sem valor a riqueza; 9a ela não igualei nenhuma pedra preciosa, pois, a seu lado, todo o ouro do mundo é um punhado de areia e, diante dela, a prata será como a lama. 10Amei-a mais que a saúde e a beleza, e quis possuí-la mais que a luz, pois o esplendor que dela irradia não se apaga. 11Todos os bens me vieram com ela, pois uma riqueza incalculável está em suas mãos”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-10",
+        "2024-10-13"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Sl 89(90)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Saciai-nos, ó Senhor, com vosso amor, e exultaremos de alegria!",
+      "texto": "Ensinai-nos a contar os nossos dias, e dai ao nosso coração sabedoria! Senhor, voltai-vos! Até quando tardareis? Tende piedade e compaixão de vossos servos!\n\nSaciai-nos de manhã com vosso amor, e exultaremos de alegria todo o dia! Alegrai-nos pelos dias que sofremos, pelos anos que passamos na desgraça!\n\nManifestai a vossa obra a vossos servos, e a seus filhos revelai a vossa glória! Que a bondade do Senhor e nosso Deus repouse sobre nós e nos conduza! Tornai fecundo, ó Senhor, nosso trabalho.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/Oj3Y1RZh_Gg?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-10",
+        "2024-10-13"
+      ],
+      "observacao": "Ciclo B. O PT traz a referência abreviada (Sl 89). Vídeo conforme 2024 (2021 usava yB7vOFxq8GA)."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Hb 4, 12-13",
+      "titulo": "Leitura da Carta aos Hebreus",
+      "refrao": "",
+      "texto": "Leitura da Carta aos Hebreus\n\nA Palavra de Deus é viva, eficaz e mais cortante do que qualquer espada de dois gumes. Penetra até dividir alma e espírito, articulações e medulas. Ela julga os pensamentos e as intenções do coração. 13E não há criatura que possa ocultar-se diante dela. Tudo está nu e descoberto aos seus olhos, e é a ela que devemos prestar contas.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-10",
+        "2024-10-13"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Mt 5, 3",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Felizes os pobres em espírito, porque deles é o Reino dos Céus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-10",
+        "2024-10-13"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Mc 10, 17-30",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 17quando Jesus saiu a caminhar, veio alguém correndo, ajoelhou-se diante dele, e perguntou: “Bom Mestre, que devo fazer para ganhar a vida eterna?”\n\n18Jesus disse: “Por que me chamas de bom? Só Deus é bom, e mais ninguém. 19Tu conheces os mandamentos: não matarás; não cometerás adultério; não roubarás; não levantarás falso testemunho; não prejudicarás ninguém; honra teu pai e tua mãe”. 20Ele respondeu: “Mestre, tudo isso tenho observado desde a minha juventude”.\n\n21Jesus olhou para ele com amor, e disse: “Só uma coisa te falta: vai, vende tudo o que tens e dá aos pobres, e terás um tesouro no céu. Depois vem e segue-me!”\n\n22Mas quando ele ouviu isso, ficou abatido e foi embora cheio de tristeza, porque era muito rico. 23Jesus então olhou ao redor e disse aos discípulos: “Como é difícil para os ricos entrar no Reino de Deus!”\n\n24Os discípulos se admiravam com estas palavras, mas ele disse de novo: “Meus filhos, como é difícil entrar no Reino de Deus! 25É mais fácil um camelo passar pelo buraco de uma agulha do que um rico entrar no Reino de Deus!” 26Eles ficaram muito espantados ao ouvirem isso, e perguntavam uns aos outros: “Então, quem pode ser salvo?”\n\n27Jesus olhou para eles e disse: “Para os homens isso é impossível, mas não para Deus. Para Deus tudo é possível”.\n\n28Pedro então começou a dizer-lhe: “Eis que nós deixamos tudo e te seguimos”.\n\n29Respondeu Jesus: “Em verdade vos digo, quem tiver deixado casa, irmãos, irmãs, mãe, pai, filhos, campos, por causa de mim e do Evangelho, 30receberá cem vezes mais agora, durante esta vida — casa, irmãos, irmãs, mães, filhos e campos, com perseguições — e, no mundo futuro, a vida eterna.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-10",
+        "2024-10-13"
+      ],
+      "observacao": "Ciclo B. O PT indica forma mais breve: Mc 10, 17-27 (omite os vv. 28-30, entre colchetes na fonte)."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "2Rs 5, 14-17",
+      "titulo": "Leitura do Segundo Livro dos Reis",
+      "refrao": "",
+      "texto": "Leitura do Segundo Livro dos Reis\n\nNaqueles dias, 14Naamã, o sírio, desceu e mergulhou sete vezes no Jordão, conforme o homem de Deus tinha mandado, e sua carne tornou-se semelhante à de uma criancinha, e ele ficou purificado.\n\n15Em seguida, voltou com toda a sua comitiva para junto do homem de Deus. Ao chegar, apresentou-se diante dele e disse: “Agora estou convencido de que não há outro Deus em toda a terra, senão o que há em Israel! Por favor, aceita um presente de mim, teu servo”.\n\n16Eliseu respondeu: “Pela vida do Senhor, a quem sirvo, nada aceitarei”. E, por mais que Naamã insistisse, ficou firme na recusa.\n\n17Naamã disse então: “Seja como queres. Mas permite que teu servo leve daqui a terra que dois jumentos podem carregar. Pois teu servo já não oferecerá holocausto ou sacrifício a outros deuses, mas somente ao Senhor”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-10-09"
+      ],
+      "observacao": "Ciclo C."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Sl 97(98)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor fez conhecer a salvação e às nações revelou sua justiça.",
+      "texto": "Cantai ao Senhor Deus um canto novo, porque ele fez prodígios! Sua mão e o seu braço forte e santo alcançaram-lhe a vitória.\n\nO Senhor fez conhecer a salvação, e às nações, sua justiça; recordou o seu amor sempre fiel pela casa de Israel.\n\nOs confins do universo contemplaram a salvação do nosso Deus. Aclamai o Senhor Deus, ó terra inteira, alegrai-vos e exultai!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/ip1ac7d4_fg?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-10-09"
+      ],
+      "observacao": "Ciclo C. O PT traz a referência abreviada (Sl 97)."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "2Tm 2, 8-13",
+      "titulo": "Leitura da Segunda Carta de São Paulo a Timóteo",
+      "refrao": "",
+      "texto": "Leitura da Segunda Carta de São Paulo a Timóteo\n\nCaríssimo: 8Lembra-te de Jesus Cristo, da descendência de Davi, ressuscitado dentre os mortos, segundo o meu evangelho. 9Por ele eu estou sofrendo até às algemas, como se eu fosse um malfeitor; mas a palavra de Deus não está algemada. 10Por isso suporto qualquer coisa pelos eleitos, para que eles também alcancem a salvação, que está em Cristo Jesus, com a glória eterna.\n\n11Merece fé esta palavra: se com ele morremos, com ele viveremos. 12Se com ele ficamos firmes, com ele reinaremos. Se nós o negamos, também ele nos negará. 13Se lhe somos infiéis, ele permanece fiel, pois não pode negar-se a si mesmo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-10-09"
+      ],
+      "observacao": "Ciclo C."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "1Ts 5, 18",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Em tudo dai graças, pois esta é a vontade de Deus para convosco em Cristo Jesus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-10-09"
+      ],
+      "observacao": "Ciclo C."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Lc 17, 11-19",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nAconteceu que, caminhando para Jerusalém, Jesus passava entre a Samaria e a Galileia. 12Quando estava para entrar num povoado, dez leprosos vieram ao seu encontro. Pararam à distância, 13e gritaram: “Jesus, Mestre, tem compaixão de nós!”\n\n14Ao vê-los, Jesus disse: “Ide apresentar-vos aos sacerdotes”.\n\nEnquanto caminhavam, aconteceu que ficaram curados. 15Um deles, ao perceber que estava curado, voltou glorificando a Deus em alta voz; 16atirou-se aos pés de Jesus, com o rosto por terra, e lhe agradeceu. E este era um samaritano. 17Então Jesus lhe perguntou: “Não foram dez os curados? E os outros nove, onde estão? 18Não houve quem voltasse para dar glória a Deus, a não ser este estrangeiro?” 19E disse-lhe: “Levanta-te e vai! Tua fé te salvou”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-10-09"
+      ],
+      "observacao": "Ciclo C."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MRQ: Est. 14, 12. 13",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Lembrai-vos de mim, Senhor, vós que estais acima de todo o poder. E dai à minha boca uma palavra justa para que agrade na presença do príncipe.",
+      "textoLatim": "Recordáre mei, Dómine, omni potentátui dóminans: da sermónem rectum in os meum, ut pláceant verba mea in conspéctu príncipis. (Esth. 14, 12. 13)",
+      "melodia": "https://gradualromano.com.br/a/28o-domingo-do-tempo-comum-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-10-09",
+        "2023-10-15",
+        "2024-10-13"
+      ],
+      "observacao": "Não consta no HTML de 2021-10-10."
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Acolhei, Senhor, as preces dos fiéis com a oblação do sacrifício, para que possamos, por este serviço da nossa piedosa devoção, alcançar a glória do céu. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-10",
+        "2022-10-09",
+        "2023-10-15",
+        "2024-10-13"
+      ],
+      "observacao": "Texto conforme a redação mais recente (2024). Os HTML de 2021–2023 trazem redação anterior (“Acolhei, ó Deus, com estas oferendas…”)."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 33, 11",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Os ricos empobrecem e passam fome, mas nada falta aos que procuram o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-10",
+        "2022-10-09",
+        "2023-10-15",
+        "2024-10-13"
+      ],
+      "observacao": "Texto conforme a redação mais recente (2024). Os HTML de 2021–2023 trazem redação anterior (“Os ricos empobrecem, passam fome, mas aos que buscam o Senhor, não falta nada.”)."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. 1Jo 3, 2",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Quando o Senhor se manifestar, seremos semelhantes a ele, pois o veremos tal como ele é.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-10",
+        "2022-10-09",
+        "2023-10-15",
+        "2024-10-13"
+      ],
+      "observacao": "Texto conforme a redação mais recente (2024). Os HTML de 2021–2023 trazem redação anterior (“Quando Cristo aparecer…”).",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 118, 22. 24",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Livrai-me do insulto e do desprezo, pois eu guardo as vossas ordens, ó Senhor. Minha alegria é a vossa Aliança, meus conselheiros são os vossos mandamentos.",
+      "textoLatim": "Aufer a me oppróbrium et contémptum, quia mandáta tua exquisívi, Dómine: nam et testimónia tua meditátio mea est. (Ps. 118, 22. 24; ℣. Ps. 118, 1. 2. 39. 45. 77. 99. 100. 143)",
+      "melodia": "https://gradualromano.com.br/a/28o-domingo-do-tempo-comum-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-10-09",
+        "2023-10-15",
+        "2024-10-13"
+      ],
+      "observacao": "Não consta no HTML de 2021-10-10."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Deus todo-poderoso, nós vos pedimos humildemente: assim como nos alimentais com o sacramento do Corpo e Sangue de Cristo, fazei-nos participar da natureza divina. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-10",
+        "2022-10-09",
+        "2023-10-15",
+        "2024-10-13"
+      ],
+      "observacao": "Texto conforme a redação mais recente (2024). Os HTML de 2021–2023 trazem redação anterior (“Ó Deus todo-poderoso, nós vos pedimos humildemente que, alimentando-nos…”)."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2024-10-13",
+      "slot": "",
+      "descricao": "Antífonas/orações comuns (ciclo *) apresentam revisão de redação entre os anos: adotada a redação mais recente (2024) e anotada a anterior (2021–2023) em observacao."
+    },
+    {
+      "data": "2024-10-13",
+      "slot": "antifona_comunhao",
+      "descricao": "Antífona da comunhão (gradual) igual entre os ciclos (URL “…comunhao-abc”), registrada com ciclo *."
+    },
+    {
+      "data": "2021-10-10",
+      "slot": "",
+      "descricao": "O ofertório e o gradual da comunhão não constam no HTML de 2021-10-10; evidências restritas aos anos em que aparecem (2022–2024)."
+    }
+  ]
+}

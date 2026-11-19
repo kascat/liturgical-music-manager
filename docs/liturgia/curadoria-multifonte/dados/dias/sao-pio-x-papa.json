@@ -1,0 +1,210 @@
+{
+  "slug": "sao-pio-x-papa",
+  "nome": "São Pio X, papa",
+  "atualizadoEm": "2026-10-09",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "O Senhor o escolheu para a plenitude do sacerdócio e, abrindo o seu tesouro, o cumulou de todos os bens.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-21",
+        "2025-08-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Eclo 45, 30; Cf. LH: Sl 131, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "O Senhor firmou com ele uma aliança de paz e o colocou à frente do seu povo a fim de ser sacerdote para sempre. Sl. Recordai-vos, ó Senhor, do rei Davi e de quanto vos foi ele dedicado.",
+      "textoLatim": "Státuit ei Dóminus testaméntum pacis, et príncipem fecit eum: ut sit illi sacerdótii dígnitas in aetérnum. Ps. Meménto Dómine David: et omnis mansuetúdinis eius. (Sir. 45, 30; Ps. 131)",
+      "melodia": "https://gradualromano.com.br/a/sao-pio-x-papa-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-21",
+        "2025-08-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Eclo 50, 1; 44. 16. 22",
+      "titulo": "Antífona de entrada (opção 2)",
+      "refrao": "",
+      "texto": "Eis o sumo sacerdote que em sua vida agradou a Deus; por isso, com juramento, o Senhor o engrandeceu no meio do seu povo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-21",
+        "2025-08-21"
+      ],
+      "observacao": "Segunda opção da antífona de entrada exibida pela fonte ('Ou:').",
+      "opcao": 1
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, para defender a fé católica e restaurar todas as coisas em Cristo, cumulastes o papa São Pio X de sabedoria divina e coragem apostólica; concedei benigno que, seguindo seus exemplos e instruções, alcancemos o prêmio eterno. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-21",
+        "2025-08-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 15, 7. 8",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Eu bendigo o Senhor, que me aconselha, e até de noite me adverte o coração. Tenho sempre o Senhor ante meus olhos, pois se o tenho a meu lado não vacilo.",
+      "textoLatim": "Benedícam Dóminum, qui mihi tríbuit intelléctum: providébam Deum in conspéctu meo semper: quóniam a dextris est mihi, ne commóvear. (Ps. 15, 7. 8)",
+      "melodia": "https://gradualromano.com.br/a/sao-pio-x-papa-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-21",
+        "2025-08-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, acolhei com bondade as nossas oferendas e dai-nos seguir os ensinamentos de São Pio X, para celebrar dignamente estes divinos mistérios e recebê-los com fé. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-21",
+        "2025-08-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Jo 10, 11",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "O bom pastor deu a vida por suas ovelhas.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-21",
+        "2025-08-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 77, 29-30",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Eles comeram e beberam à vontade. O Senhor satisfizera os seus desejos.",
+      "textoLatim": "Manducavérunt, et saturáti sunt nimis, et desidérium eórum áttulit eis Dóminus: non sunt fraudáti a desidério suo. (Ps. 77, 29. 30; ℣. Ps. 77, 1. 3-4a. 4bcd. 23. 24. 25. 27. 28)",
+      "melodia": "https://gradualromano.com.br/a/sao-pio-x-papa-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-21",
+        "2025-08-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Jo 6, 56",
+      "titulo": "Antífona da Comunhão (opção 2)",
+      "refrao": "",
+      "texto": "Quem come a minha carne e bebe o meu sangue, permanece em mim e eu nele, diz o Senhor.",
+      "textoLatim": "Qui mandúcat carnem meam, et bibit sánguinem meum, in me manet, et ego in eo, dicit Dóminus. (Io. 6, 57; ℣. Ps. 118, 1. 2. 11. 49. 50. 72. 103. 105. 162 vel Ps. 22, 1-2a. 2b-3a. 3b. 4ab. 4cd. 5ab. 5cd. 6ab)",
+      "melodia": "https://gradualromano.com.br/a/5a-feira-da-2a-semana-da-quaresma-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-21",
+        "2025-08-21"
+      ],
+      "observacao": "Segunda opção do Gradual exibida pela fonte ('Ou:'/'Vel:').",
+      "opcao": 1
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor nosso Deus, na comemoração do papa São Pio X, nós vos pedimos que, pela força desta mesa celeste, nos tornemos firmes na fé e unidos na vossa caridade. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-21",
+        "2025-08-21"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-08-21",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras ferais do dia (Ez 37, 1-14 / Sl 106 / Sl 24, 4b.5a / Mt 22, 34-40) atribuídas à féria tc-s20-sex; o santo tem só antífonas/orações próprias."
+    }
+  ]
+}

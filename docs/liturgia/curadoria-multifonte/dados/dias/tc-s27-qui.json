@@ -1,0 +1,139 @@
+{
+  "slug": "tc-s27-qui",
+  "nome": "Quinta-feira da 27ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Ml 3, 13-20a",
+      "titulo": "Leitura da Profecia de Malaquias",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Malaquias\n\n13“Vossas palavras são duras contra mim, diz o Senhor, e ainda perguntais: 14‘Que dissemos contra ti?’ Vós estais dizendo: ‘É coisa inútil servir a Deus; que vantagem tivemos em observar seus preceitos e em levar uma vida severa na presença do Senhor dos exércitos? 15Portanto, hoje os felizardos são os soberbos, pois consolidaram-se, praticando o mal, e, mesmo provocando a Deus, estão impunes’”. 16Vieram, entretanto, a falar uns com os outros, os tementes a Deus. O Senhor prestou atenção e ouviu-os; em sua presença foi escrito um livro de feitos notáveis, aberto aos que temem o Senhor e têm seu nome no pensamento. 17“Serão para mim o tesouro, diz o Senhor dos exércitos, para o dia que eu me reservar; hei de favorecê-los, como o pai ao filho que o serve. 18De novo vereis a distância que há entre o justo e o ímpio, entre o que serve a Deus e o que não o serve. 19Eis que virá o dia, abrasador como fornalha, em que todos os soberbos e ímpios serão como palha; e esse dia vindouro haverá de queimá-los, diz o Senhor dos exércitos, tal que não lhes deixará raiz nem ramo. 20aPara vós, que temeis o meu nome, nascerá o sol da justiça, trazendo salvação em suas asas.”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-09"
+      ],
+      "observacao": "Ferial I. Variante II pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 1, 1-2. 3. 4 e 6 (R. Sl 39, 5a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "É feliz quem a Deus se confia!",
+      "texto": "Feliz é todo aquele que não anda conforme os conselhos dos perversos; que não entra no caminho dos malvados, nem junto aos zombadores vai sentar-se; mas encontra seu prazer na lei de Deus e a medita, dia e noite, sem cessar.\nEis que ele é semelhante a uma árvore que à beira da torrente está plantada; ela sempre dá seus frutos a seu tempo, e jamais as suas folhas vão murchar. Eis que tudo o que ele faz vai prosperar,\nmas bem outra é a sorte dos perversos. Ao contrário, são iguais à palha seca espalhada e dispersada pelo vento. Pois Deus vigia o caminho dos eleitos, mas a estrada dos malvados leva à morte.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/zFPSKh8vbIM?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-09"
+      ],
+      "observacao": "Ferial I. Variante II pendente."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. At 16, 14b",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Abri-nos, ó Senhor, o coração, para ouvirmos a palavra de Jesus!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-09"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 11, 5-13",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, disse Jesus aos seus discípulos: 5“Se um de vós tiver um amigo e for procurá-lo à meia-noite e lhe disser: ‘Amigo, empresta-me três pães, 6porque um amigo meu chegou de viagem e nada tenho para lhe oferecer’, 7e se o outro responder lá de dentro: ‘Não me incomodes! Já tranquei a porta, e meus filhos e eu já estamos deitados; não me posso levantar para te dar os pães’; 8eu vos declaro: mesmo que o outro não se levante para dá-los porque é seu amigo, vai levantar-se ao menos por causa da impertinência dele e lhe dará quanto for necessário. 9Portanto, eu vos digo: pedi e recebereis; procurai e encontrareis; batei e vos será aberto. 10Pois quem pede, recebe; quem procura, encontra; e, para quem bate, se abrirá. 11Será que algum de vós que é pai, se o filho pedir um peixe, lhe dará uma cobra? 12Ou ainda, se pedir um ovo, lhe dará um escorpião? 13Ora, se vós, que sois maus, sabeis dar coisas boas aos vossos filhos, quanto mais o Pai do Céu dará o Espírito Santo aos que o pedirem!”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-09"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Lc 11, 9; Cf. MR: Mt 7, 8",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Pedi e recebereis; procurai e encontrareis; batei e vos será aberto. Todo aquele que pede, recebe; quem procura, encontra; e a quem bate, a porta será aberta.",
+      "textoLatim": "Petite, et accipiétis: quaérite, et inveniétis: pulsáte, et aperiétur vobis: omnis enim qui petit, áccipit: et qui quaerit, ínvenit: pulsánti aperiétur, allelúia. (Cf. Lc. 11, 9. 10; cf. Mt. 7, 7. 8 et 10, 1; ℣. Ps. 30, 2. 3ab. 3cd. 4. 5. 6. 8ab. 25)",
+      "melodia": "https://gradualromano.com.br/a/27o-domingo-do-tempo-comum-comunhao-feria-5-custom-2",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-09"
+      ],
+      "observacao": "Gradual próprio da féria (5ª feira), distinto da antífona da comunhão do domingo."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Gl 3, 1-5",
+      "titulo": "Leitura da Carta de São Paulo aos Gálatas",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Gálatas\n\n1Ó gálatas insensatos, quem é que vos fascinou? Diante de vossos olhos, não foi acaso representado, como que ao vivo, Jesus Cristo crucificado? 2Só isto quero saber de vós: Recebestes o Espírito pela prática da Lei ou pela fé através da pregação? 3Sois assim tão insensatos? A ponto de, depois de terdes começado pelo espírito, quererdes terminar pela carne? 4Foi acaso em vão que sofrestes tanto? Se é que foi mesmo em vão! 5Aquele que vos dá generosamente o Espírito e realiza milagres entre vós, faz isso porque praticais a Lei ou porque crestes, através da pregação?",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-10-06",
+        "2024-10-10"
+      ],
+      "observacao": "Ferial II (ano par)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Lc 1, 68-75",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Bendito seja o Senhor Deus de Israel, porque a seu povo visitou e libertou!",
+      "texto": "Fez surgir um poderoso Salvador na casa de Davi, seu servidor, como falara pela boca de seus santos, os profetas desde os tempos mais antigos.\nPara salvar-nos do poder dos inimigos e da mão de todos quantos nos odeiam. Assim mostrou misericórdia a nossos pais, recordando a sua santa Aliança.\nE o juramento a Abraão, nosso pai, de conceder-nos que, libertos do inimigo, a ele nós sirvamos sem temor em santidade e em justiça diante dele, enquanto perdurarem nossos dias.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/0iniv7isNu8?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-10-06",
+        "2024-10-10"
+      ],
+      "observacao": "Ferial II (ano par). Cântico de Zacarias (Benedictus). O PT (formato antigo) traz “Lc 1, 68-75” (2022) e “Lc 1, 69-75” (2024)."
+    }
+  ],
+  "divergencias": []
+}

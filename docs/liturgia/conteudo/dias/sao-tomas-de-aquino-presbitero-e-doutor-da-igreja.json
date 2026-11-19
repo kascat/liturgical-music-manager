@@ -1,0 +1,219 @@
+{
+  "slug": "sao-tomas-de-aquino-presbitero-e-doutor-da-igreja",
+  "nome": "São Tomás de Aquino, presbítero e doutor da Igreja",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Eclo 15, 5",
+      "titulo": "Antífona de entrada (Missal, opção 1)",
+      "refrao": "",
+      "texto": "No meio da Igreja o Senhor abriu os seus lábios, encheu-o com o espírito de sabedoria e inteligência e o revestiu com um manto de glória.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-28",
+        "2026-01-28"
+      ],
+      "observacao": "Antífona do Comum dos Doutores."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 36, 30-31",
+      "titulo": "Antífona de entrada (Missal, opção 2)",
+      "refrao": "",
+      "texto": "O justo tem nos lábios o que é sábio, sua língua tem palavras de justiça; traz a aliança do seu Deus no coração.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-28",
+        "2026-01-28"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Eclo 44, 15. 14; Cf. LH: Sl 32",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Os povos proclamem a sua sabedoria, e a assembleia celebre o seu louvor. Seus corpos estão sepultados na paz, e seu nome dura através das gerações. Sl. Ó justos, alegrai-vos no Senhor! Aos retos fica bem glorificá-lo.",
+      "textoLatim": "Sapiéntiam sanctórum narrent pópuli, et laudes eórum núntiet ecclésia: nómina autem eórum vivent in saéculum saéculi. Ps. Exsultáte iusti in Dómino: rectos decet collaudátio. (Sir. 44, 15. 14; Ps. 32)",
+      "melodia": "https://gradualromano.com.br/a/santo-tomas-de-aquino-presbitero-e-doutor-da-igreja-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-28",
+        "2026-01-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, que engrandecestes Santo Tomás pela busca da santidade e o amor à ciência sagrada, concedei-nos a graça de compreender os seus ensinamentos e imitar os seus exemplos. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-28",
+        "2026-01-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 118, 47. 48",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Muito me alegro com os vossos mandamentos, que eu amo, amo tanto, mais que tudo! Elevarei as minhas mãos para louvar-vos e com prazer meditarei vossa vontade.",
+      "textoLatim": "Meditábor in mandátis tuis, quae diléxi valde: et levábo manus meas ad mandáta tua, quae diléxi. (Ps. 118, 47. 48)",
+      "melodia": "https://gradualromano.com.br/a/santo-tomas-de-aquino-presbitero-e-doutor-da-igreja-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-28",
+        "2026-01-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Ó Deus, possa agradar-vos o sacrifício oferecido com alegria na festa de Santo Tomás; fazei que, por sua exortação, também nós nos entreguemos totalmente ao vosso louvor. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-28",
+        "2026-01-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Lc 12, 42",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Servo fiel e prudente, a quem o Senhor confiou a sua família para dar-lhe alimento no tempo oportuno.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-28",
+        "2026-01-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 1, 2-3",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Quem medita dia e noite na lei do Senhor dará seu fruto no devido tempo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-28",
+        "2026-01-28"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 15, 11",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Vós me ensinais vosso caminho para a vida; junto a vós, felicidade sem limites, delícia eterna e alegria ao vosso lado!",
+      "textoLatim": "Notas mihi fecísti vias vitae: adimplébis me laetítia cum vultu tuo, Dómine. (Ps. 15, 11; ℣. Ps. 15, 1. 2. 3. 5. 6. 7. 8. 9. 10)",
+      "melodia": "https://gradualromano.com.br/a/1o-domingo-do-tempo-comum-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-28",
+        "2026-01-28"
+      ],
+      "observacao": "O link de melodia do PT aponta para o 1º Domingo do TC (provável inconsistência da fonte; preservado)."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor, instruí pelo Cristo Mestre aqueles que alimentais com o Cristo, pão da vida, para que, na celebração da festa de Santo Tomás, aprendam a vossa verdade e a realizem pela caridade. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-28",
+        "2026-01-28"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-01-28",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras ferais (2Sm 7,4-17 / Sl 88 / Mc 4,1-20) atribuídas à féria tc-s3-qua; a memória tem só antífonas/orações próprias."
+    },
+    {
+      "data": "2026-01-28",
+      "slot": "antifona_comunhao",
+      "descricao": "O link de melodia (Gradual) da comunhão aponta para '1o-domingo-do-tempo-comum-comunhao-abc' — provável inconsistência da fonte."
+    },
+    {
+      "data": "2025-01-28",
+      "slot": "",
+      "descricao": "Memória celebrada também em 2025 (ferial I); antífonas/orações próprias conferem. Leituras são FERAIS (Hb 10 / Mc 3,31-35) → féria tc-s3-ter."
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "slug": "santos-andre-kim-taegon-presbitero-paulo-chong-hasang-e-companheiros-martires",
+  "nome": "Santos André Kim Taegon, presbítero, Paulo Chong Hasang e Companheiros, mártires",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona de entrada (Missal)",
+      "texto": "Os santos mártires derramaram o seu sangue por Cristo na terra; por isso alcançaram o prêmio eterno.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-20"
+      ],
+      "observacao": "provável Comum dos Mártires."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 33, 18 e 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "texto": "Clamam os justos, e o Senhor bondoso escuta e de todas as angústias os liberta. Sl. Bendirei o Senhor Deus em todo o tempo, seu louvor estará sempre em minha boca.",
+      "textoLatim": "Clamavérunt iusti, et Dóminus exaudívit eos: et ex ómnibus tribulatiónibus eórum liberávit eos. Ps. Benedícam Dóminum in omni témpore: semper laus eius in ore meo. (Ps. 33, 18 et 2)",
+      "melodia": "https://gradualromano.com.br/antifona?celebracao=Santos%20Andr%C3%A9%20Kim%20Tae-gon%2C%20Presb%C3%ADtero%2C%20Paulo%20Ch%C3%B3ng%20Hasang%20e%20comp.%2C%20M%C3%A1rtires%2C%20Mem%C3%B3ria&tipo=entrada&origem=romano&incipit=Clamav%C3%A9runt%20iusti%2C%20et%20D%C3%B3minus%20exaud%C3%ADvit%20eos%3A",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-20"
+      ],
+      "observacao": "provável Comum dos Mártires."
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "texto": "Ó Deus, vos dignastes multiplicar filhos adotivos no mundo inteiro e tornastes o sangue dos Santos mártires André e seus companheiros uma fecunda semente de cristãos; concedei que cada vez mais sejamos fortalecidos por seu auxílio e revigorados por seu exemplo. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 149, 5. 6",
+      "titulo": "Antífona do Ofertório",
+      "texto": "Exultem os fiéis por sua glória, e cantando se levantem de seus leitos, com louvores do Senhor em sua boca e espadas de dois gumes em sua mão.",
+      "textoLatim": "Exsultábunt sancti in glória, laetabúntur in cubílibus suis: exaltatiónes Dei in fáucibus eórum. (Ps. 149, 5. 6)",
+      "melodia": "https://gradualromano.com.br/antifona?celebracao=Santos%20Andr%C3%A9%20Kim%20Tae-gon%2C%20Presb%C3%ADtero%2C%20Paulo%20Ch%C3%B3ng%20Hasang%20e%20comp.%2C%20M%C3%A1rtires%2C%20Mem%C3%B3ria&tipo=ofertorio&origem=romano&incipit=Exsult%C3%A1bunt%20sancti%20in%20gl%C3%B3ria%2C%20laetab%C3%BAntur%20in",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-20"
+      ],
+      "observacao": "provável Comum dos Mártires."
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "texto": "Ó Deus todo-poderoso, olhai benigno as oferendas do vosso povo e, pela intercessão dos santos mártires coreanos, concedei que nos tornemos um agradável sacrifício para a salvação do mundo inteiro. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 10, 32",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "texto": "Todo aquele que se declarar a meu favor diante dos homens, também eu me declararei em favor dele diante do meu Pai que está nos céus, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-20"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Lc 12, 4",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "texto": "A vós, meus amigos, eu digo: não tenhais medo dos que vos perseguem.",
+      "textoLatim": "Dico autem vobis amícis meis: ne terreámini ab his, que vos persequúntur. (Lc. 12, 4; ℣. Sl. 33, 2. 6. 16. 18. 19. 20. 21. 23)",
+      "melodia": "https://gradualromano.com.br/antifona?celebracao=Santos%20Andr%C3%A9%20Kim%20Tae-gon%2C%20Presb%C3%ADtero%2C%20Paulo%20Ch%C3%B3ng%20Hasang%20e%20comp.%2C%20M%C3%A1rtires%2C%20Mem%C3%B3ria&tipo=comunhao&origem=romano&incipit=Dico%20autem%20vobis%20am%C3%ADcis%20meis%3A%20ne",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-20"
+      ],
+      "observacao": "provável Comum dos Mártires."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "texto": "Nutridos pelo alimento dos fortes, na celebração dos santos mártires, nós vos pedimos humildemente, Senhor, que seguindo fielmente a Cristo, trabalhemos na Igreja pela salvação de todos. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-20"
+      ],
+      "observacao": "provável Comum dos Mártires."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-09-20",
+      "slot": "primeira_leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras ferais (1Tm 6,13-16 / Sl 99 / Lc 8,15 / Lc 8,4-15) atribuídas à féria tc-s24-sab (ferial I). A memória tem só antífonas/orações próprias."
+    }
+  ]
+}

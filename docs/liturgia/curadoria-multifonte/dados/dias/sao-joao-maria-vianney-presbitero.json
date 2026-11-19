@@ -1,0 +1,215 @@
+{
+  "slug": "sao-joao-maria-vianney-presbitero",
+  "nome": "São João Maria Vianney, presbítero",
+  "atualizadoEm": "2026-10-09",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 131, 9",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Vossos sacerdotes, Senhor, se vistam de justiça e vossos santos exultem de alegria.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-04",
+        "2026-08-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 36, 30. 31 e 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "O justo tem nos lábios o que é sábio, sua língua tem palavras de justiça; traz a Aliança do seu Deus no coração, e seus passos não vacilam no caminho. Sl. Não te irrites com as obras dos malvados nem invejes as pessoas desonestas;",
+      "textoLatim": "Os iusti meditábitur sapiéntiam, et lingua eius loquétur iudícium: lex Dei eius in corde ipsíus. Ps. Noli aemulári in malignántibus: neque zeláveris faciéntes iniquitátem. (Ps. 36, 30. 31 et 1)",
+      "melodia": "https://gradualromano.com.br/a/sao-joao-maria-vianney-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-04",
+        "2026-08-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Deus de poder e misericórdia, que tornastes o presbítero São João Maria Vianney admirável por seu zelo pastoral, concedei-nos, por seu exemplo e intercessão, conquistar no amor irmãos e irmãs para Cristo e com eles alcançar a glória eterna. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-04",
+        "2026-08-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 88, 25",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Minha verdade e meu amor estarão sempre com ele, sua força e seu poder por meu nome crescerão.",
+      "textoLatim": "Veritas mea et misericórdia mea cum ipso: et in nómine meo exaltábitur cornu eius. (Ps. 88, 25)",
+      "melodia": "https://gradualromano.com.br/a/sao-joao-maria-vianney-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-04",
+        "2026-08-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Olhai, Senhor, para os dons colocados sobre o vosso altar na celebração da memória de São João Maria Vianney, e, como por estes santos mistérios lhe destes a glória, concedei-nos agora o vosso perdão. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-04",
+        "2026-08-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Mt 24, 46-47",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Feliz o servo que o Senhor, ao chegar, encontrar acordado; em verdade vos digo: Ele lhe confiará a administração de todos os seus bens.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-04",
+        "2026-08-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Lc 12, 42",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Servo fiel e prudente, a quem o Senhor confiou a sua família para dar-lhes alimento no tempo oportuno.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-04",
+        "2026-08-04"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 24, 46-47",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Feliz o servo que o Senhor, ao chegar, encontrar acordado; em verdade vos digo: Ele lhe confiará a administração de todos os seus bens.",
+      "textoLatim": "Beátus servus, quem, cum vénerit Dóminus, invénerit vigilántem: amen dico vobis, super ómnia bona sua constítuet eum. (Mt. 24, 46. 47; ℣. Ps. 120, 1. 2. 3. 4. 5. 6. 7. 8)",
+      "melodia": "https://gradualromano.com.br/a/sao-joao-maria-vianney-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-04",
+        "2026-08-04"
+      ],
+      "observacao": "Corresponde à opção 1."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Lc 6, 17. 18. 19",
+      "titulo": "Antífona da Comunhão (Gradual, opção 2)",
+      "refrao": "",
+      "texto": "Muitos dos seus discípulos e uma grande multidão do povo vieram para ouvi-lo e serem curados de suas doenças. Também os atormentados por espíritos impuros eram curados, porque dele saía uma força que curava a todos.",
+      "textoLatim": "Multitúdo languéntium, et qui vexabántur a spirítibus immúndis, veniébant ad eum: quia virtus de illo exíbat, et sanábat omnes. (Lc. 6, 17. 18. 19; ℣. Ps. 33, 2. 6. 16. 18. 19. 20. 21. 23)",
+      "melodia": "https://gradualromano.com.br/a/5o-domingo-do-tempo-comum-comunhao-feria-2-custom-3",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-04",
+        "2026-08-04"
+      ],
+      "observacao": "Provável erro de rótulo da fonte: o link de melodia aponta para '5o-domingo...comunhao-feria-2-custom-3', embora o texto seja Lc 6, 17-19.",
+      "opcao": 1
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Deus todo-poderoso, a mesa celestial revigore e aumente as forças do alto em todos os que celebram a memória de São João Maria Vianney para podermos guardar íntegro o dom da fé e progredir no caminho da salvação que este santo nos mostrou. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-04",
+        "2026-08-04"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-08-04",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras ferais da segunda da 18ª semana (Nm 11,4b-15 / Sl 80 / Mt 4,4b / Mt 14,13-21, feriais I) associadas à féria tc-s18-seg; São João Maria Vianney tem apenas antífonas/orações próprias."
+    },
+    {
+      "data": "2026-08-04",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras ferais do dia (Jr 30,1-2.12-15.18-22 / Sl 101 / Jo 1,49b / Mt 15,1-2.10-14) foram atribuídas à féria tc-s18-ter; São João Maria Vianney tem apenas antífonas/orações próprias."
+    }
+  ]
+}

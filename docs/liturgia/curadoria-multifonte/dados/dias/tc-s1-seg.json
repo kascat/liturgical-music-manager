@@ -1,0 +1,286 @@
+{
+  "slug": "tc-s1-seg",
+  "nome": "Segunda-feira da 1ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Dn 7, 9. 10. 13. 14; Is 6, 1-3",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Vi um homem sentado num trono excelso; a multidão dos Anjos o adora, cantando a uma só voz: Eis aquele cujo nome e império permanecem eternamente.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-12"
+      ],
+      "observacao": "Extensão do 1º Domingo do TC (féria)."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR; Cf. Dn 7, 9. 10. 13. 14; Is 6, 1-3",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Vi um homem sentado num trono excelso; a multidão dos Anjos o adora, cantando a uma só voz: Eis aquele cujo nome e império permanecem eternamente.",
+      "textoLatim": "In excélso throno vidi sedére virum, quem adórat multitúdo angelórum, psalléntes in unum: ecce cuius impérii nomen est in aetérnum. Ps. Iubiláte Deo omnis terra: servíte Dómino in laetítia. (Cf. Dan. 7, 9. 10. 13. 14. et Is. 6, 1-3; ℣. Ps. 99)",
+      "melodia": "https://gradualromano.com.br/a/1o-domingo-do-tempo-comum-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-12"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Senhor, atendei com bondade paterna as preces do vosso povo suplicante, dai-lhe luz para ver o que deve ser feito e coragem para realizar o que viu. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-12"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Hb 1, 1-6",
+      "titulo": "Início da Carta aos Hebreus",
+      "refrao": "",
+      "texto": "Início da Carta aos Hebreus\n\n1Muitas vezes e de muitos modos falou Deus outrora aos nossos pais, pelos profetas; 2nestes dias, que são os últimos, ele nos falou por meio do Filho, a quem ele constituiu herdeiro de todas as coisas e pelo qual também ele criou o universo.\n\n3Este é o esplendor da glória do Pai, a expressão do seu ser. Ele sustenta o universo com o poder de sua palavra. Tendo feito a purificação dos pecados, ele sentou-se à direita da majestade divina, nas alturas. 4Ele foi colocado tanto acima dos anjos quanto o nome que ele herdou supera o nome deles.\n\n5De fato, a qual dos anjos Deus disse alguma vez: “Tu és o meu Filho, eu hoje te gerei?” Ou ainda: “Eu serei para ele um Pai e ele será para mim um Filho?” 6Mas, quando faz entrar o Primogênito no mundo, Deus diz: “Todos os anjos devem adorá-lo!”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-01-11",
+        "2025-01-13"
+      ],
+      "observacao": "Ferial I. A 1ª semana do TC (ano ímpar) lê a Carta aos Hebreus; o ferial II (ano par) lê 1Samuel."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 96(97), 1-2. 6 e 7c. 9 (R. cf. 7c)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Adorai o Senhor Deus, vós anjos todos!",
+      "texto": "Deus é Rei! Exulte a terra de alegria, e as ilhas numerosas rejubilem! Treva e nuvem o rodeiam no seu trono, que se apoia na justiça e no direito.\nE assim proclama o céu sua justiça, todos os povos podem ver a sua glória. Aos pés de Deus vêm se prostrar todos os deuses!\nPorque vós sois o Altíssimo, Senhor, muito acima do universo que criastes, e de muito superais todos os deuses.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/K1P877z02pU?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-01-11",
+        "2025-01-13"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Sm 1, 1-8",
+      "titulo": "Início do Primeiro Livro de Samuel",
+      "refrao": "",
+      "texto": "Início do Primeiro Livro de Samuel\n\n1Havia um homem sufita, oriundo de Ramá, no monte Efraim, que se chamava Elcana, filho de Jeroam, filho de Eliú, filho de Tou, filho de Suf, efraimita. 2Elcana tinha duas mulheres; uma chamava-se Ana e a outra Fenena. Fenena tinha filhos; Ana, porém, não tinha. 3Todos os anos, esse homem subia da sua cidade para adorar e oferecer sacrifícios ao Senhor Todo-poderoso, em Silo.\n\nOs dois filhos de Heli, Hofni e Finéias, eram sacerdotes do Senhor naquele santuário. 4Quando oferecia sacrifício, Elcana dava à sua mulher Fenena e a todos os seus filhos e filhas as porções que lhes cabiam. 5A Ana, embora a amasse, dava apenas uma porção escolhida, pois o Senhor a tinha deixado estéril.\n\n6Sua rival também a magoava e atormentava, humilhando-a pelo fato de o Senhor a ter tornado estéril. 7E isso acontecia todos os anos. Sempre que subiam à casa do Senhor, ela a provocava do mesmo modo. E Ana chorava e não comia. 8Então, Elcana, seu marido, lhe disse: “Ana, por que estás chorando e não te alimentas? E por que se aflige o teu coração? Acaso não sou eu melhor para ti do que dez filhos?”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-12"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 115(116), 12-13. 14. 17. 18-19 (R. 17a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Oferto ao Senhor um sacrifício de louvor.",
+      "texto": "Que poderei retribuir ao Senhor Deus por tudo aquilo que ele fez em meu favor? Elevo o cálice da minha salvação, invocando o nome santo do Senhor.\nVou cumprir minhas promessas ao Senhor na presença de seu povo reunido. Por isso oferto um sacrifício de louvor, invocando o nome santo do Senhor.\nVou cumprir minhas promessas ao Senhor na presença de seu povo reunido; nos átrios da casa do Senhor, em teu meio, ó cidade de Sião!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/8PNaF9BjJ7E?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-12"
+      ],
+      "observacao": "Ferial II. Variante I pendente. O PT traz refrão alternativo: “Aleluia, Aleluia, Aleluia.”"
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 1, 15",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Convertei-vos e crede no Evangelho, pois, o Reino de Deus está chegando!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-12"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 1, 14-20",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\n14Depois que João Batista foi preso, Jesus foi para a Galileia, pregando o Evangelho de Deus e dizendo: 15“O tempo já se completou e o Reino de Deus está próximo. Convertei-vos e crede no Evangelho!”\n\n16E, passando à beira do mar da Galileia, Jesus viu Simão e André, seu irmão, que lançavam a rede ao mar, pois eram pescadores. 17Jesus lhes disse: “Segui-me e eu farei de vós pescadores de homens”. 18E eles, deixando imediatamente as redes, seguiram a Jesus. 19Caminhando mais um pouco, viu também Tiago e João, filhos de Zebedeu. Estavam na barca, consertando as redes; 20e logo os chamou. Eles deixaram seu pai Zebedeu na barca com os empregados, e partiram, seguindo Jesus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-12"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 99, 1. 2",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Aclamai o Senhor, ó terra inteira, servi ao Senhor com alegria, ide a ele cantando jubilosos!",
+      "textoLatim": "Iubiláte Deo omnis terra: iubiláte Deo omnis terra, servíte Dómino in laetítia: intráte in conspéctu eius in exsultatióne, quia Dóminus ipse est Deus. (Ps. 99, 1. 2)",
+      "melodia": "https://gradualromano.com.br/a/1o-domingo-do-tempo-comum-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-12"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Possa agradar-vos, Senhor, a oferenda do vosso povo; ela nos obtenha a santificação e o que confiantes vos pedimos. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-12"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 35, 10",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Junto de vós, Senhor, está a fonte da vida, e em vossa luz veremos a luz.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-12"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 10, 10",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Eu vim para que tenham vida e a tenham em abundância, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-12"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Mt 4, 19. 20",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "“Vinde após mim, e eu farei de vós pescadores de homens”. Então, imediatamente, eles deixaram as redes e o seguiram.",
+      "textoLatim": "Veníte post me: fáciam vos piscatóres hóminum: at illi, relíctis rétibus et navi, secúti sunt Dóminum. (Mt. 4, 19. 20; ℣. Ps. 118, 1. 20. 40. 48. 65. 103. 167. 174)",
+      "melodia": "https://gradualromano.com.br/a/1o-domingo-do-tempo-comum-comunhao-feria-2-custom-2",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-12"
+      ],
+      "observacao": "Gradual próprio da féria (2ª feira), distinto da antífona da comunhão do domingo."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Deus todo-poderoso, que refazeis nossas forças pelos vossos sacramentos, nós vos pedimos a graça de vos servir por uma vida que vos seja agradável. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-12"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

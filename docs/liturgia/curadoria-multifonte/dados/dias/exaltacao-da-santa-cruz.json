@@ -1,0 +1,259 @@
+{
+  "slug": "exaltacao-da-santa-cruz",
+  "nome": "Exaltação da Santa Cruz",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Gl 6, 14",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Nós, porém, devemos gloriar-nos na cruz de nosso Senhor Jesus Cristo; nele está a salvação, nossa vida e ressurreição; por ele somos salvos e libertos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-14",
+        "2026-09-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Gl 6, 14; Cf. LH: Sl 66, 2. 3. 4",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Nós, porém, devemos gloriar-nos na cruz de nosso Senhor Jesus Cristo; nele está a salvação, nossa vida e ressurreição; por ele somos salvos e libertos. Sl. Que Deus nos dê a sua graça e sua bênção, e sua face resplandeça sobre nós! Ant. 2. Que na terra se conheça o seu caminho e a sua salvação por entre os povos. Ant. 3. Que as nações vos glorifiquem, ó Senhor, que todas as nações vos glorifiquem!",
+      "textoLatim": "Nos autem gloriári opórtet, in cruce Dómini nostri Iesu Christi: in quo est salus, vita, et resurréctio nostra: per quem salváti, et liberáti sumus. Ps. 1. Deus misereátur nostri, et benedícat nobis: illúminet vultum suum super nos, et misereátur nostri. 2. Ut cognoscámus in terra viam tuam: in ómnibus géntibus salutáre tuum. 3. Confiteántur tibi pópuli, Deus: confiteántur tibi pópuli omnes. (Cf. Gal. 6, 14; Ps. 66)",
+      "melodia": "https://gradualromano.com.br/a/exaltacao-da-santa-cruz-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-14",
+        "2026-09-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, quisestes que vosso Filho Unigênito sofresse o suplício da cruz para salvar o gênero humano; concedei que, tendo conhecido na terra este mistério, mereçamos alcançar no céu o prêmio da redenção. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-14",
+        "2026-09-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Nm 21, 4b-9",
+      "titulo": "Leitura do Livro dos Números",
+      "refrao": "",
+      "texto": "Leitura do Livro dos Números\n\nNaqueles dias, 4bos filhos de Israel partiram do monte Hor, pelo caminho que leva ao mar Vermelho, para contornarem o país de Edom. Durante a viagem o povo começou a impacientar-se, 5e se pôs a falar contra Deus e contra Moisés, dizendo: “Por que nos fizestes sair do Egito para morrermos no deserto? Não há pão, falta água, e já estamos com nojo desse alimento miserável”. 6Então o Senhor mandou contra o povo serpentes venenosas, que os mordiam; e morreu muita gente em Israel. 7O povo foi ter com Moisés e disse: “Pecamos, falando contra o Senhor e contra ti. Roga ao Senhor que afaste de nós as serpentes”. Moisés intercedeu pelo povo, 8e o Senhor respondeu: “Faze uma serpente de bronze e coloca-a como sinal sobre uma haste; aquele que for mordido e olhar para ela viverá”. 9Moisés fez, pois, uma serpente de bronze e colocou-a como sinal sobre uma haste. Quando alguém era mordido por uma serpente, e olhava para a serpente de bronze, ficava curado.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-14",
+        "2026-09-14"
+      ],
+      "observacao": "Própria da Festa."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 77(78), 1-2. 34-35. 36-37. 38 (R. cf. 7c)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Das obras do Senhor, ó meu povo, não te esqueças!",
+      "texto": "Escuta, ó meu povo, a minha Lei, ouve atento as palavras que eu te digo; abrirei a minha boca em parábolas, os mistérios do passado lembrarei.\nQuando os feria, eles então o procuravam, convertiam-se correndo para ele; recordavam que o Senhor é sua rocha e que Deus, seu Redentor, é o Deus Altíssimo.\nMas apenas o honravam com seus lábios e mentiam ao Senhor com suas línguas; seus corações enganadores eram falsos e, infiéis, eles rompiam a Aliança.\nMas o Senhor, sempre benigno e compassivo, não os matava e perdoava seu pecado; quantas vezes dominou a sua ira e não deu largas à vazão de seu furor.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/B7OBjouMFOY?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-14",
+        "2026-09-14"
+      ],
+      "observacao": "Próprio da Festa."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Fl 2, 6-11",
+      "titulo": "Leitura da Carta de São Paulo aos Filipenses",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Filipenses\n\nJesus Cristo, existindo em condição divina, não fez do ser igual a Deus uma usurpação, 7mas ele esvaziou-se a si mesmo, assumindo a condição de escravo e tornando-se igual aos homens. Encontrado com aspecto humano, 8humilhou-se a si mesmo, fazendo-se obediente até a morte, e morte de cruz.\n\n9Por isso, Deus o exaltou acima de tudo e lhe deu o Nome que está acima de todo nome. 10Assim, ao nome de Jesus, todo joelho se dobre no céu, na terra e abaixo da terra, 11e toda língua proclame: “Jesus Cristo é o Senhor” — para a glória de Deus Pai.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-14",
+        "2026-09-14"
+      ],
+      "observacao": "Própria da Festa."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Nós vos adoramos, Senhor Jesus Cristo, e vos bendizemos, porque pela cruz remistes o mundo!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-14",
+        "2026-09-14"
+      ],
+      "observacao": "Sem referência na fonte."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 3, 13-17",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\nNaquele tempo, disse Jesus a Nicodemos: 13“Ninguém subiu ao céu, a não ser aquele que desceu do céu, o Filho do Homem. 14Do mesmo modo como Moisés levantou a serpente no deserto, assim é necessário que o Filho do Homem seja levantado, 15para que todos os que nele crerem tenham a vida eterna.\n\n16Pois Deus amou tanto o mundo, que deu o seu Filho unigênito, para que não morra todo o que nele crer, mas tenha a vida eterna. 17De fato, Deus não enviou o seu Filho ao mundo para condenar o mundo, mas para que o mundo seja salvo por ele”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-14",
+        "2026-09-14"
+      ],
+      "observacao": "Próprio da Festa."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MRQ",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Protegei, ó Senhor, o vosso povo pelo sinal da santa cruz; livrai-o das insídias de todos os seus inimigos; fazei que vos sirvamos agradecidos, e que este nosso sacrifício vos seja agradável. Aleluia.",
+      "textoLatim": "Prótege, Dómine, plebem tuam, per signum sanctae Crucis, ab ómnibus insídiis inimicórum ómnium: ut tibi gratam exhibeámus servitútem, et acceptábile tibi fiat sacrifícium nostrum, allelúia. (Graduale Romanum)",
+      "melodia": "https://gradualromano.com.br/a/exaltacao-da-santa-cruz-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-14",
+        "2026-09-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Purifique-nos, Senhor, de todas as ofensas, este sacrifício que, no altar da cruz, tirou o pecado do mundo inteiro. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-14",
+        "2026-09-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Jo 12, 32",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Quando eu for elevado da terra, diz o Senhor, atrairei todos a mim",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-14",
+        "2026-09-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MRQ",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Pelo sinal da cruz livrai-nos, Senhor, nosso Deus, de nossos inimigos.",
+      "textoLatim": "Per signum Crucis de inimícis nostris líbera nos, Deus noster. (Graduale Romanum; ℣. Ps. 17, 2-3a. 3bc. 4. 18. 38. 39. 41. 48. 49. 50)",
+      "melodia": "https://gradualromano.com.br/a/exaltacao-da-santa-cruz-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-14",
+        "2026-09-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor Jesus Cristo, alimentados pela vossa santa ceia, humildemente vos pedimos: levai à glória da ressurreição os redimidos pela árvore da cruz que nos trouxe a vida. Vós que viveis e reinais pelos séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-14",
+        "2026-09-14"
+      ],
+      "observacao": "Em 2026-09-14 o PT não trouxe o texto (seção vazia); texto obtido em 2025-09-14."
+    }
+  ],
+  "divergencias": []
+}

@@ -1,0 +1,239 @@
+{
+  "slug": "adv-s1-sex",
+  "nome": "Sexta-feira da 1ª Semana do Advento",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "O Senhor descerá com esplendor para visitar o seu povo na paz e comunicar-lhe a vida eterna.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-05",
+        "2024-12-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 26, 1-2; Cf. LH: Sl 26, 3",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "O Senhor é minha luz e salvação, de quem eu terei medo? O Senhor é a proteção da minha vida; perante quem eu tremerei? São eles, inimigos e opressores, que tropeçam e sucumbem. ℣. Se os inimigos se acamparem contra mim, não temerá meu coração.",
+      "textoLatim": "Dominus illuminátio mea, et salus mea, quem timébo? Dóminus defénsor vitae meae, a quo trepidábo? Qui tríbulant me inimíci mei, infirmáti sunt, et cecidérunt. ℣. Si consístant advérsum me castra: non timébit cor meum. (Ps. 26, 1. 2. 3)",
+      "melodia": "https://gradualromano.com.br/a/1o-domingo-do-advento-entrada-sexta-feira-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-05",
+        "2024-12-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Despertai, Senhor, vosso poder e vinde, para que vossa proteção afaste os perigos a que nossos pecados nos expõem, e a vossa salvação nos liberte. Vós, que sois Deus, e viveis e reinais com o Pai, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-05",
+        "2024-12-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Is 29, 17-24",
+      "titulo": "Leitura do Livro do Profeta Isaías",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Isaías\n\nAssim fala o Senhor Deus: 17Dentro de pouco tempo, não se transformará o Líbano em jardim? E não poderá o jardim tornar-se floresta? 18Naquele dia, os surdos ouvirão as palavras do livro e os olhos dos cegos verão, no meio das trevas e das sombras. 19Os humildes aumentarão sua alegria no Senhor, e os mais pobres dos homens se rejubilarão no Santo de Israel; 20fracassou o prepotente, desapareceu o trapaceiro, e sucumbiram todos os malfeitores precoces, 21os que faziam os outros pecar por palavras, e armavam ciladas ao juiz à porta da cidade e atacavam o justo com palavras falsas. 22Isto diz o Senhor à casa de Jacó, ele que libertou Abraão: “Agora, Jacó não mais terá que envergonhar-se nem seu rosto terá que enrubescer; 23quando contemplarem as obras de minhas mãos, hão de honrar meu nome no meio do povo, honrarão o Santo de Jacó, e temerão o Deus de Israel; 24os homens de espírito inconstante conseguirão sabedoria e os maldizentes concordarão em aprender”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-05",
+        "2024-12-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 26(27), 1. 4. 13-14 (R. 1a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor é minha luz e salvação.",
+      "texto": "O Senhor é minha luz e salvação; de quem eu terei medo? O Senhor é a proteção da minha vida; perante quem eu tremerei?\nAo Senhor eu peço apenas uma coisa, e é só isto que eu desejo: habitar no santuário do Senhor por toda a minha vida; saborear a suavidade do Senhor e contemplá-lo no seu templo.\nSei que a bondade do Senhor eu hei de ver na terra dos viventes. Espera no Senhor e tem coragem, espera no Senhor!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/AoDzVm-j6MU?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-05",
+        "2024-12-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Eis que virá o nosso Deus com poder e majestade, e ele há de iluminar os olhos dos seus servos!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-05",
+        "2024-12-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 9, 27-31",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Naquele tempo, 27partindo Jesus, dois cegos o seguiram, gritando: “Tem piedade de nós, filho de Davi!” 28Quando Jesus entrou em casa, os cegos se aproximaram dele. Então Jesus perguntou-lhes: “Vós acreditais que eu posso fazer isso?”\n\nEles responderam: “Sim, Senhor”. 29Então Jesus tocou nos olhos deles, dizendo: “Faça-se conforme a vossa fé”. 30E os olhos deles se abriram. Jesus os advertiu severamente: “Tomai cuidado para que ninguém fique sabendo”. 31Mas eles saíram, e espalharam sua fama por toda aquela região.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-05",
+        "2024-12-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 24,1-3",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "A vós, meu Deus, elevo a minha alma, e confio em vós. Que eu não seja envergonhado, nem se riam de mim os meus inimigos! Pois não será desiludido quem em vós espera. (Cf. MR: Sl 24,1-3)",
+      "textoLatim": "Ad te Dómine levávi ánimam meam: Deus meus, in te confído, non erubéscam: neque irrídeant me inimíci mei: étenim univérsi qui te exspéctant, non confundéntur. (Ps. 24, 1-3)",
+      "melodia": "https://gradualromano.com.br/a/1o-domingo-do-advento-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-05",
+        "2024-12-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Aceitai, Senhor, com bondade as nossas humildes preces e oferendas; e como não podemos invocar os nossos méritos, socorrei-nos com o remédio da vossa misericórdia. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-05",
+        "2024-12-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Fl 3, 20-21",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Aguardamos como salvador o Senhor Jesus Cristo. Ele transformará o nosso corpo, humilhado, tornando-o semelhante ao seu corpo glorioso.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-05",
+        "2024-12-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 84, 13",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "O Senhor nos dará tudo o que é bom, e a nossa terra nos dará suas colheitas. (Cf. MR: Sl 84, 13)",
+      "textoLatim": "Dominus dabit benignitátem: et terra nostra dabit fructum suum. (Ps. 84, 13; ℣. Ps. 84, 2. 3. 4. 5. 7. 8. 10. 11. 12)",
+      "melodia": "https://gradualromano.com.br/a/1o-domingo-do-advento-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-05",
+        "2024-12-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Nós vos suplicamos, Senhor, que saciados com o alimento espiritual, pela participação nestes santos mistérios, nos ensineis a apreciar com sabedoria as coisas terrenas e colocar nossas esperanças nos bens eternos. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-05",
+        "2024-12-06"
+      ],
+      "observacao": ""
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "slug": "tc-s23-seg",
+  "nome": "Segunda-feira da 23ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Cl 1, 24-2, 3",
+      "titulo": "Leitura da Carta de São Paulo aos Colossenses",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Colossenses\n\nIrmãos, 1, 24alegro-me de tudo o que já sofri por vós e procuro completar na minha própria carne o que falta das tribulações de Cristo, em solidariedade com o seu corpo, isto é, a Igreja. 25A ela eu sirvo, exercendo o cargo que Deus me confiou em sua plenitude: 26o mistério escondido por séculos e gerações, mas agora revelado aos seus santos. 27A estes, Deus quis manifestar como é rico e glorioso entre as nações este mistério: a presença de Cristo em vós, a esperança da glória. 28Nós o anunciamos, admoestando a todos e ensinando a todos, com toda sabedoria, para a todos tornar perfeitos em sua união com Cristo. 29Para isso eu me esforço com todo o empenho, sustentado pela sua força que em mim opera. 2, 1Quero pois que saibais que luta difícil sustento por vós, pelos fiéis de Laodiceia e por tantos outros, que não me conhecem pessoalmente, 2para que sejam consolados e se mantenham unidos na caridade, para que eles cheguem a entender profunda e plenamente o mistério de Deus Pai e de Cristo Jesus, 3no qual estão encerrados todos os tesouros da sabedoria e da ciência.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-09-06",
+        "2023-09-11"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 61",
+      "titulo": "Salmo Responsorial",
+      "refrao": "A minha glória e salvação estão em Deus.",
+      "texto": "Só em Deus a minha alma tem repouso, porque dele é que me vem a salvação! Só ele é meu rochedo e salvação, a fortaleza, onde encontro segurança!\nPovo todo, esperai sempre no Senhor, e abri diante dele o coração: nosso Deus é um refúgio para nós!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/5bCmsl4pClc?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-09-06",
+        "2023-09-11"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Cor 5, 1-8",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\nIrmãos, 1é voz geral que está acontecendo, entre vós, um caso de imoralidade; e de imoralidade tal que nem entre os pagãos costuma acontecer: um dentre vós está convivendo com a própria madrasta. 2No entanto, estais inchados de orgulho, ao invés de vestirdes luto, a fim de que fosse tirado do meio de vós aquele que assim procede?\n\n3Pois bem, embora ausente de corpo, mas presente em espírito, eu julguei, como se estivesse aí entre vós, esse tal que tem procedido assim: 4Em nome do Senhor Jesus — estando vós e eu espiritualmente reunidos com o poder do Senhor nosso, Jesus —, 5entregamos tal homem a Satanás, para a ruína da carne, a fim de que o espírito seja salvo, no dia do Senhor. 6Vós vos gloriais sem razão! Acaso ignorais que um pouco de fermento leveda a massa toda?\n\n7Lançai fora o fermento velho, para que sejais uma massa nova, já que deveis ser sem fermento. Pois o nosso cordeiro pascal, Cristo, já está imolado. 8Assim, celebremos a festa, não com velho fermento, nem com fermento de maldade ou de perversidade, mas com os pães ázimos de pureza e de verdade.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-07"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 5, 5-6. 7. 12 (R. 9a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Na vossa justiça guiai-me, Senhor!",
+      "texto": "Não sois um Deus a quem agrade a iniquidade, não pode o mau morar convosco; nem os ímpios poderão permanecer perante os vossos olhos.\nDetestais o que pratica a iniquidade e destruís o mentiroso. Ó Senhor, abominais o sanguinário, o perverso e enganador.\nMas exulte de alegria todo aquele que em vós se refugia; sob a vossa proteção se regozijem, os que amam vosso nome!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/fxm3kcrTqx0?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-07"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 10, 27",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Minhas ovelhas escutam minha voz, eu as conheço e elas me seguem.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-07"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 6, 6-11",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nAconteceu num dia de sábado que 6Jesus entrou na sinagoga, e começou a ensinar. Aí havia um homem cuja mão direita era seca. 7Os mestres da Lei e os fariseus o observavam, para verem se Jesus iria curá-lo em dia de sábado, e assim encontrarem motivo para acusá-lo. 8Jesus, porém, conhecendo seus pensamentos, disse ao homem da mão seca: “Levanta-te, e fica aqui no meio”. Ele se levantou, e ficou de pé. 9Disse-lhes Jesus: “Eu vos pergunto: O que é permitido fazer no sábado: o bem ou o mal, salvar uma vida ou deixar que se perca?”\n\n10Então Jesus olhou para todos os que estavam ao seu redor, e disse ao homem: “Estende a tua mão”. O homem assim o fez e sua mão ficou curada. 11Eles ficaram com muita raiva, e começaram a discutir entre si sobre o que poderiam fazer contra Jesus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-07"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

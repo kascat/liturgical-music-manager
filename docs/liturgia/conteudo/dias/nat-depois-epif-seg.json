@@ -1,0 +1,288 @@
+{
+  "slug": "nat-depois-epif-seg",
+  "nome": "Segunda-feira do Tempo do Natal depois da Epifania",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Raiou para nós um dia de bênção; vinde, nações, e adorai o Senhor, porque grande luz desceu sobre a terra.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Ml 3, 1; 1Cr 29, 12; ℣. Sl 71, 1. 10. 11",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Eis que vem o Senhor dos senhores, em suas mãos, o reino, o poder e o império. Sl. 1. Dai ao Rei vossos poderes, Senhor Deus, vossa justiça ao descendente da realeza! 2. Os reis de Társis e das ilhas hão de vir e oferecer-lhes seus presentes e seus dons; e também os reis de Seba e de Sabá hão de trazer-lhe oferendas e tributos. 3. Os reis de toda a terra hão de adorá-lo, e todas as nações hão de servi-lo. (Cf. MR: Ml 3, 1; 1Cr 29, 12; ℣. Sl 71, 1. 10. 11)",
+      "textoLatim": "Ecce advénit dominátor Dóminus: et regnum in manu eius, et potéstas, et impérium. Ps. 1. Deus, iudícium tuum regi da: et iustítiam tuam fílio regis. 2. Reges Tharsis et ínsulae múnera ófferent: reges Arabum et Saba dona addúcent. 3. Et adorábunt eum omnes reges terrae: omnes gentes sérvient ei. (Cf. Mal. 3, 1; I Chron. 29, 12; ℣. Ps. 71, 1. 10. 11)",
+      "melodia": "https://gradualromano.com.br/antifona?celebracao=2%C2%AA%20feira%20do%20Tempo%20do%20Natal%20depois%20da%20Epifania&tipo=entrada&origem=romano&incipit=Ecce%20adv%C3%A9nit%20domin%C3%A1tor%20D%C3%B3minus%3A%20et%20regnum",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Is 9, 2. 6; Lc 1, 33; Cf. LH: Sl 92",
+      "titulo": "Antífona de entrada (Gradual, opção 2)",
+      "refrao": "",
+      "texto": "Hoje a luz brilhará sobre nós, porque nasceu para nós o Senhor; ele será chamado Admirável, Deus, Príncipe da paz, Pai do mundo novo, o seu reino não terá fim. (Cf. MR: Is 9, 2. 6; Lc 1, 33) Sl. Deus é Rei e se vestiu de majestade, revestiu-se de poder e de esplendor! (Cf. LH: Sl 92)",
+      "textoLatim": "Lux fulgébit hódie super nos: quia natus est nobis Dóminus: et vocábitur Admirábilis, Deus, Princeps pacis, Pater futúri saéculi: cuius regni non erit finis. Ps. Dóminus regnávit, decórem indútus est: indútus est Dóminus fortitúdinem, et praecínxit se. (Cf. Is. 9, 2. 6; Lc. 1, 33; Ps. 92)",
+      "melodia": "https://gradualromano.com.br/antifona?celebracao=2%C2%AA%20feira%20do%20Tempo%20do%20Natal%20depois%20da%20Epifania&tipo=entrada&origem=romano&incipit=Lux%20fulg%C3%A9bit%20h%C3%B3die%20super%20nos%3A%20quia",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-05"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, o vosso Verbo eterno ornou a face do céu e assumiu da Virgem Maria a fragilidade da nossa carne. Nós vos pedimos: aquele que, como esplendor da verdade, apareceu entre nós, manifeste a plenitude do seu poder para a redenção do mundo. Ele, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "1Jo 3, 22-4, 6",
+      "titulo": "Leitura da Primeira Carta de São João",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São João\n\nCaríssimos: 22qualquer coisa que pedimos recebemos dele, porque guardamos os seus mandamentos e fazemos o que é do seu agrado. 23Este é o seu mandamento: que creiamos no nome do seu Filho, Jesus Cristo, e nos amemos uns aos outros, de acordo com o mandamento que ele nos deu. 24Quem guarda os seus mandamentos permanece com Deus e Deus permanece com ele. Que ele permanece conosco, sabemo-lo pelo Espírito que ele nos deu.4, 1Caríssimos, não acrediteis em qualquer espírito, mas examinai os espíritos para ver se são de Deus, pois muitos falsos profetas vieram ao mundo. 2Este é o critério para saber se uma inspiração vem de Deus: todo espírito que leva a professar que Jesus Cristo veio na carne é de Deus; 3e todo espírito que não professa a fé em Jesus não é de Deus; é o espírito do Anticristo. Ouvistes dizer que o Anticristo virá; pois bem, ele já está no mundo.\n\n4Filhinhos, vós sois de Deus e vós vencestes o Anticristo. Pois convosco está quem é maior do que aquele que está no mundo. 5Os vossos adversários são do mundo; por isso, agem conforme o mundo, e o mundo lhes presta ouvidos.\n\n6Nós somos de Deus. Quem conhece a Deus, escuta-nos; quem não é de Deus não nos escuta. Nisto reconhecemos o espírito da verdade e o espírito do erro.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 2, 7-8. 10-11 (R. 8a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Eu te darei por tua herança os povos todos.",
+      "texto": "O decreto do Senhor promulgarei, foi assim que me falou o Senhor Deus: “Tu és meu Filho, e eu hoje te gerei!” Podes pedir-me, e em resposta eu te darei por tua herança os povos todos e as nações, e há de ser a terra inteira o teu domínio\nE agora, poderosos, entendei; soberanos, aprendei esta lição: Com temor servi a Deus, rendei-lhe glória e prestai-lhe homenagem com respeito!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/t2u5qmuJ3yE?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 4, 23",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Jesus pregava a Boa nova, o Reino anunciando, e curava toda espécie de doenças entre o povo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 4, 12-17. 23-25",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 12ao saber que João tinha sido preso, Jesus voltou para a Galileia. 13Deixou Nazaré e foi morar em Cafarnaum, que fica às margens do mar da Galileia, 14no território de Zabulon e Neftali, para se cumprir o que foi dito pelo profeta Isaías: 15“Terra de Zabulon, terra de Neftali, caminho do mar, região do outro lado do rio Jordão, Galileia dos pagãos! 16O povo que vivia nas trevas viu uma grande luz; e para os que viviam na região escura da morte brilhou uma luz”.\n\n17Daí em diante, Jesus começou a pregar, dizendo: “Convertei-vos, porque o Reino dos Céus está próximo”. 23Jesus andava por toda a Galileia, ensinando em suas sinagogas, pregando o Evangelho do Reino e curando todo tipo de doença e enfermidade do povo. 24E sua fama espalhou-se por toda a Síria. Levavam-lhe todos os doentes, que sofriam diversas enfermidades e tormentos: endemoninhados, epiléticos e paralíticos. E Jesus os curava. 25Numerosas multidões o seguiam, vindas da Galileia, da Decápole, de Jerusalém, da Judeia, e da região além do Jordão.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 71, 10. 11",
+      "titulo": "Antífona do Ofertório (Gradual)",
+      "refrao": "",
+      "texto": "Os reis de Társis e das ilhas hão de vir, e oferecer-lhes seus presentes e seus dons; e também os reis de Seba e de Sabá, hão de trazer-lhe oferendas e tributos. Os reis de toda a terra hão de adorá-lo, e todas as nações hão de servi-lo.",
+      "textoLatim": "Reges Tharsis et ínsulae múnera ófferent: reges Arabum et Saba dona addúcent: et adorábunt eum omnes reges terrae, omnes gentes sérvient ei. (Ps. 71, 10. 11)",
+      "melodia": "https://gradualromano.com.br/a/batismo-do-senhor-ofertorio-segunda-feira-abc-depois-da-epifania",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 92, 1c. 2",
+      "titulo": "Antífona do Ofertório (Gradual, opção 2)",
+      "refrao": "",
+      "texto": "Vós firmastes o universo inabalável, vós firmastes vosso trono desde a origem, desde sempre, ó Senhor, vós existis!",
+      "textoLatim": "Deus enim firmávit orbem terrae, qui non commovébitur: paráta sedes tua, Deus, ex tunc, a saéculo tues. (Ps. 92, 1c. 2)",
+      "melodia": "https://gradualromano.com.br/a/batismo-do-senhor-ofertorio-segunda-feira-abc-depois-da-epifania",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-05"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Aceitai, Senhor, as nossas oferendas, nesta admirável troca de dons, para que oferecendo-vos o que nos destes, mereçamos acolher-vos em nós. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 1, 14",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Contemplamos a sua glória, glória que recebe do Pai como Filho unigênito, cheio de graça e de verdade.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 2, 2",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Vimos sua estrela no Oriente, e viemos com presentes adorar o Senhor.",
+      "textoLatim": "Vidimus stellam eius in Oriénte, et vénimus cum munéribus adoráre Dóminum. (Cf. Mt 2, 2; ℣. Sl. 71, 1. 2. 3. 7. 8. 10. 11. 12. 17ab. 17cd. 18)",
+      "melodia": "https://gradualromano.com.br/a/batismo-do-senhor-comunhao-segunda-feira-abc-depois-da-epifania",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Zc 9, 9a",
+      "titulo": "Antífona da Comunhão (Gradual, opção 2)",
+      "refrao": "",
+      "texto": "Enche-te de grande júbilo, filha de Sião, prorrompe em gritos, filha de Jerusalém! Eis que teu rei vem a ti; ele é justo e salvador.",
+      "textoLatim": "Exsúlta fília Sion, lauda fília Ierúsalem: ecce Rex tuus venit sanctus, et Salvátor mundi. (Zach. 9, 9; ℣. Ps. 33)",
+      "melodia": "https://gradualromano.com.br/a/batismo-do-senhor-comunhao-segunda-feira-abc-depois-da-epifania",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-05"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Nós vos pedimos, ó Deus todo-poderoso, que a nossa vida seja sempre sustentada pela força dos vossos santos mistérios. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-05"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

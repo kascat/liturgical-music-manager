@@ -1,370 +1,651 @@
 # Plano: Conteúdo litúrgico por dia (leituras, salmos, antífonas, orações)
 
-**Status:** 📝 planejado (próxima etapa após a normalização de dias).
-**Área:** `prisma/schema.prisma`, `prisma/referencia-*`, `server/api/**`, `pages/dia/[data].vue`,
-`server/api/admin/**`, `pages/admin/**`, `scripts/*`.
+**Status:** 🔶 em andamento (execução; ver o **[handoff](conteudo-liturgico-handoff.md)** para o
+pipeline, as armadilhas da extração do PT, a prova cruzada por ciclo, o estado e as pendências).
+**Área:** `prisma/schema.prisma`, `prisma/migrations/`, `scripts/*`, `server/api/dia/*`,
+`server/api/admin/*`, `pages/dia/[data].vue`, `pages/admin/dias/*`, `constants/liturgia.ts`,
+`utils/liturgia.ts`, `Dockerfile`, `data/liturgia/conteudo/` (volume, fora do git).
 **Relacionado:** `docs/plans/concluidos/dias-liturgicos-slugs-e-normalizacao.md` (§15),
-`docs/liturgia/README.md`, `docs/liturgia/verificacao-cnbb-pocketterco.md`,
-`docs/calendario-liturgico.md`, `docs/banco-de-dados.md`.
+`docs/liturgia/verificacao-cnbb-pocketterco.md`, `docs/calendario-liturgico-brasil.md`
+(§§4, 8, 9), `docs/calendario-liturgico.md`, `docs/banco-de-dados.md`.
 
-> A normalização dos dias (slug único, dataset canônico, ciclo A/B/C em `CantoDia.anos`) já
-> está pronta. Esta etapa é **aditiva**: não muda o modelo de dias.
+> A normalização dos dias (`slug` único, dataset canônico, `CantoDia.anos`) já está pronta.
+> Esta etapa é **aditiva**: não muda o modelo de dias. O conteúdo é **ancorado ao dia por
+> `slug`** (sync) e ligado por `id` (leitura em runtime).
 
 ---
 
 ## 1. Objetivo
 
-Guardar e exibir o **conteúdo litúrgico** de cada dia: leituras, salmo responsorial,
-aclamação, evangelho, sequência, antífonas (entrada/ofertório/comunhão) e orações
-(coleta, sobre as oferendas, após a comunhão). Exibir na coluna "Liturgia do dia"
-(`/dia/[data]`) e permitir curadoria no admin.
+Guardar, exibir e permitir curadoria do **conteúdo litúrgico de cada dia**: leituras,
+salmo responsorial (com refrão), aclamação ao Evangelho, Evangelho, sequência, antífonas
+(entrada/ofertório/comunhão) e orações (coleta, sobre as oferendas, após a comunhão),
+além de textos extras (Exulte, bênção do fogo, anúncio do Natal…). Deve suportar:
 
-Também faz parte deste escopo (anotações do dono):
+- **Ciclo dominical A/B/C** (domingos e solenidades — leituras, salmo, Evangelho,
+  aclamação e a antífona de comunhão no Advento/Quaresma).
+- **Ciclo ferial I/II (par/ímpar)** — **apenas 1ª leitura e salmo** das férias.
+- **Antífonas** com suas regras de variação (§4).
+- **Formulários de Missa** (Vigília/Noite/Aurora/Dia) em dias próprios.
+- (Fase 2) **Comum dos santos** e vínculo do canto a Comuns.
 
-- **Ciclos das leituras**: **A/B/C** (domingos/solenidades) e **ferial I/II (ano par e
-  ímpar)** conforme o Ordo.
-- **Antífonas** (entrada, ofertório, comunhão) e **orações** (coleta, sobre as oferendas,
-  após a comunhão).
-- **Comum dos santos** (dos Mártires, dos Pastores, das Virgens, das Santas Mulheres, dos
-  Doutores, etc.): muitos dias de santo **não têm textos próprios** e usam um **Comum**.
-  Modelar os **Comuns** e permitir que o **dia** aponte qual(is) Comum(ns) se aplicam.
-- **Vínculo do canto ao Comum**: assim como o canto se vincula ao **dia** com os anos
-  **A/B/C** (`CantoDia.anos`), permitir vincular o canto a um **Comum** (ex.: canto do
-  "Comum das Virgens") para aparecer nos dias que usam esse Comum.
-- **Vínculo do canto por ano par/ímpar** (ciclo ferial I/II): nova opção análoga ao vínculo
-  A/B/C, para cantos que só valem em ano par ou ímpar.
-- **Novo momento de canto**: `Preces` / `Resposta das preces` (ver §9).
+Exibir na coluna **"Liturgia do dia"** (`/dia/[data]`) e permitir curadoria no admin.
 
-## 2. Decisões (herdadas da §15)
+## 2. Decisões travadas (dono, 2026-09-29)
 
-- `DiasLiturgicos` é a definição **ano-independente** (slug/id estável) e serve de âncora.
-- Os ciclos são atributos do **conteúdo**, não do dia → tabela filha.
-- Ciclos: **A/B/C** (domingos e solenidades/festas — `utils/liturgia.ts` → `anoLiturgico`);
-  **I/II** ferial (férias de 2ª a sábado — atenção: o ciclo ferial deve usar a paridade do
-  **ano litúrgico**, não o ano civil; conferir no Ordo/pocketterco); **próprio do santo**
-  (`ciclo`/`ferial` nulos).
-- Dados canônicos em `docs/liturgia/dias-conteudo.csv` (chaves:
-  `dia_slug,ciclo,ferial,tipo,ordem,variante,referencia,titulo,texto,fonte,observacao`),
-  ligados ao dia por `slug`.
-- **Comuns**: são um conjunto de textos **reutilizáveis** por vários dias. Modelar como
-  entidade própria (`Comum`, com um `slug`/tipo — Mártires/Pastores/Virgens/...) e permitir
-  que o dia referencie os Comuns aplicáveis (`DiaComum`) **e/ou** que o conteúdo
-  (`DiaConteudo`) seja marcado como pertencente a um Comum. **❓** definir se o vínculo do
-  Comum é do **dia** (recomendado: o dia "usa" um Comum) ou do **conteúdo**.
-- **Ano par/ímpar**: o ciclo ferial I/II deve usar a paridade do **ano litúrgico** (não o
-  civil) — conferir no Ordo/pocketterco. O vínculo do canto também ganha essa dimensão
-  (§8).
+1. **Persistência:** tabela filha **`DiaConteudo`** (aditiva), com **`diaId` (FK, leitura em
+   runtime/GET)** **+ `diaSlug` (espelho do slug do dia, usado como chave de
+   sincronização/paridade)**. A sincronização casa por `diaSlug`; o app consulta por
+   `diaId`. Assim a relação não se perde mesmo que a sincronização rode muitas vezes.
+2. **Fonte de dados:** **API `liturgia-diaria` v3** (JSON estruturado) como fonte primária,
+   com **Pocket Terço** para completar **aclamação ao Evangelho** e **antífona do
+   ofertório** (campos ausentes na API). Cruzamento com as duas fontes nos dias-chave.
+3. **Direitos autorais (revisado 29/09):** decisão do dono — **comitar todo o conteúdo
+   necessário para popular PROD, inclusive os textos das leituras**. O dataset canônico passa
+   a **incluir `texto`/`textoLatim`** e é a fonte do `db:sync-conteudo` em PROD
+   (`docs/liturgia/dias-conteudo.csv` + `docs/liturgia/dias-conteudo-textos.json`, ambos
+   **versionados**). Os **HTMLs brutos** do Pocket Terço seguem em `data/` (fora do git),
+   como **insumo de análise**.
+4. **Ciclos:** A/B/C = ano litúrgico (`utils/liturgia.ts → anoLiturgico`);
+   ferial I/II = **paridade do ano civil** (`anoParImpar`) — ver §4 (confirmado na fonte).
 
-## 3. Modelo proposto (aditivo)
+## 3. Pesquisa de fontes (2026-09-29)
+
+### 3.1 API `liturgia-diaria` v3 (fonte primária) — `https://liturgia.up.railway.app/v3/`
+
+Repositório: `github.com/Dancrf/liturgia-diaria` (217★, ativo). Serviço hospedado
+(Railway), **não** é open-source (só a doc). Retorna **JSON limpo** em pt-BR.
+
+- Consulta: `GET /v3/?dia={d}&mes={m}&ano={a}` (ou rota `/v3/{d}-{m}-{a}`).
+- Resposta: `{ data, celebracoes: [ { id, liturgia, cor, principal, oracoes, antifonas,
+  leituras } ] }`.
+  - `oracoes`: `coleta`, `oferendas`, `comunhao`, `extras[] {titulo,texto}`.
+  - `antifonas`: **`entrada`**, **`comunhao`** (⚠️ **não** traz ofertório nem aclamação).
+  - `leituras[]`: `ordem`, `tipo` (`leitura|salmo|evangelho|extra`), `rotulo`
+    ("Primeira Leitura", "Salmo Responsorial", "Evangelho", "Proclamação da Páscoa"…),
+    `opcoes[] { referencia, titulo, refrao, texto }` (opções = forma longa/breve; Vigília
+    Pascal traz 7 leituras + salmos + Exulte).
+  - **Múltiplas celebrações por dia** (`principal: true|false`) — cobre memória facultativa
+    × féria e formulários (ex.: 24/12 devolve "Missa da Manhã" e "Missa da Noite").
+- **Cobertura verificada:** **2024 em diante** (2023 e anteriores retornam 404; 2027 OK).
+  - **2024** ⇒ ciclo **B** (jan–nov) e **C** (Advento/dez).
+  - **2025** ⇒ ciclo **C** (jan–nov) e **A** (Advento/dez).
+  - **2026** ⇒ ciclo **A** (jan–nov) e **B** (Advento/dez).
+  - **Logo, 2024+2025+2026 cobrem A, B e C completos** (inclusive Advento/Natal de dezembro).
+- **Limitações:** sem aclamação e sem antífona de ofertório; **não indica nem isola o
+  Comum** dos santos (§5.2); dias com vários formulários aparecem parcialmente (ex.: 24/12
+  sem a Vigília nem a Aurora); serviço de terceiros (sem SLA) — **coletar uma vez e
+  guardar**, nunca consultar em runtime.
+
+### 3.1.1 Cobertura por prioridade (importante)
+
+A fonte devolve **as celebrações que vencem o dia**, não todas as do calendário. Verificado
+em 29/09/2026:
+
+- **Solenidade/festa/memória que assume o dia** (domingo substituído por solenidade/festa, ou
+  féria substituída por festa/memória) ⇒ **1 celebração** (a principal). Ex.: Imaculada
+  08/12/2024 (domingo), SP&Paulo 29/06/2025 (domingo), Todos os Santos 01/11/2026 (domingo),
+  São José 19/03/2025 (féria da Quaresma), S. Filipe e Tiago 03/05/2024 (Tempo Pascal).
+- **Memória facultativa que coexiste com a féria** ⇒ **2 celebrações** (féria principal +
+  memória secundária). Ex.: 03/01/2024 (féria do Natal + Santíssimo Nome de Jesus).
+- **Memória que cai no domingo** ⇒ a fonte devolve **só o domingo** (a memória **não** vem).
+  O projeto decidiu **exibir** memórias no domingo, mas isso é secundário e a fonte não
+  fornece esse texto (**gap conhecido**; opcionalmente buscar a seção "Santo do dia" do
+  Pocket Terço).
+
+**Consequência:** a liturgia do dia **suprimido** não existe naquele ano (é o correto
+liturgicamente). Como o motor **sempre gera** o dia estrutural (domingo/féria), esse
+registro pode ficar **sem `DiaConteudo` naquele ano**. Mitigação:
+
+- Coletar **3 anos**: um domingo suprimido num ano (ex.: `tc-s14-dom` em 2025 por causa de
+  SP&Paulo) normalmente **tem conteúdo nos outros anos**.
+- O app deve exibir o conteúdo do **dia de maior `ordemDestaque`** (título) e, se ele não
+  tiver, **cair para o dia que tiver** — nunca assumir que o dia estrutural tem conteúdo.
+- Relatório (§7.3) lista os **dias estruturais sem conteúdo em nenhum ano** = gaps reais.
+
+### 3.2 Pocket Terço — fonte **primária de conteúdo** (HTML) · `pocketterco.com.br/liturgia/DD/MM/AAAA`
+
+Textos **© CNBB**. HTML estático **rico** — mais completo que a API. Estrutura verificada
+(29/09/2026):
+
+- Existe **`<main>`**; o miolo é salvo sem scripts/menu/ads.
+- Seções rotuladas em `<strong>`: Antífona de entrada · Coleta · Primeira Leitura · Salmo
+  Responsorial (refrão + estrofes) · **Aclamação ao Evangelho** · Evangelho · **Antífona do
+  Ofertório** · Sobre as Oferendas · **Antífona da Comunhão** · Depois da Comunhão · Homilia
+  · Santo do dia.
+- **Antífonas com variantes**: entrada e comunhão trazem **Missal _e_ Gradual** em divs
+  separadas (`id='antifonaEntradaMissal'/'antifonaEntradaGradual'`; idem comunhão), com
+  **latim + vernáculo**. O ofertório vem em bloco único (latim + vernáculo + link do Gradual).
+- **Salmo**: refrão + estrofes e o **vídeo (YouTube embed) logo após o salmo** (extraível).
+- **`<h1>` resolve a celebração do dia** (féria × memória × solenidade) e aplica a **regra da
+  extensão** (nas férias, o Gradual aponta para o domingo). Ex.: 13/08/2024 = "Santa Dulce"
+  (memória, com leituras ferais); 16/10/2024 = "4ª feira da 28ª Semana" (féria, memória
+  facultativa só no "Santo do dia").
+- **`Comum` não é rotulado** (dos Mártires/Virgens/…) → **inferir** por comparação/referência
+  e mandar para a **fila de revisão**.
+- **Uma celebração por data** (o `<h1>`); a API v3 complementa os dias com **mais de uma**
+  (féria + memória; Vigília/Noite).
+- **Cobertura desde 01/01/2021** (confirmado).
+
+**Coleta (feita):** o script salva **só o `<main>`** por dia em
+`data/liturgia/conteudo/pocketterco-html/YYYY-MM-DD.html` (2021→hoje; ~2.095 dias, ~104 MB,
+fora do git), **sem** extrair JSON agora — a estrutura do site mudou entre 2021 e 2026, então
+a extração/estruturação é feita na **etapa de análise dia a dia** (§7.6).
+
+- Uso no plano: **fonte primária** de conteúdo (todas as leituras, antífonas com variantes,
+  aclamação, ofertório, vídeo); a API v3 segue como **apoio/verificação**.
+
+### 3.3 Direitos autorais
+
+Textos completos **não vão para o git** (§2.3). O artefato canônico distribuído é o **`.db`**
+(backup/restore do admin, regra de ouro 9). O JSON coletado fica em
+`data/liturgia/conteudo/` (gitignored) como fonte reprocessável local.
+
+## 4. Regras litúrgicas (confirmadas)
+
+Regras de negócio em `docs/calendario-liturgico-brasil.md` §§8–9. Resumo aplicado ao
+conteúdo:
+
+| Tipo de dia | Leituras | Salmo | Evangelho | Aclamação | Antífonas | Orações |
+|---|---|---|---|---|---|---|
+| **Domingo / Solenidade** | **A/B/C** (1ª e 2ª) | A/B/C | A/B/C | A/B/C | entrada **fixa**; comunhão A/B/C só no **Advento/Quaresma** | próprias (fixas) |
+| **Féria (2ª–sáb)** | **1ª leitura I/II**; demais próprias | 1º salmo I/II | próprio (não varia) | próprio (não varia) | estáticas (não variam por par/ímpar) | próprias (fixas) |
+| **Memória / Festa** | próprio; se sem próprio → férias/Comum | idem | idem | idem | próprio ou Comum | próprias |
+
+- **Ciclo ferial = paridade do ano civil**: ímpar ⇒ **I**, par ⇒ **II**. **Confirmado na
+  fonte**: `2ª feira da 34ª Semana` em **2024** = `Ap` (ano II) e em **2025** = `Dn`
+  (ano I), com o **mesmo Evangelho** (`Lc 21,1-4`) nos dois — isto é, muda só a 1ª
+  leitura/salmo. Portanto `anoParImpar` (ano civil) já é a base correta.
+- **A/B/C** = `anoLiturgico(data)` (o ciclo começa no Advento). Ex.: Advento 2024 → C;
+  2025 → A; 2026 → B.
+- **Advento 17–24/12:** organização **por data fixa** (dias `adv-d17..d24`) — antífonas do
+  Ó na aclamação, entrada e comunhão próprias (ver §10). Par/ímpar não afeta antífonas.
+- **Formulários de Missa** (Vigília/Noite/Aurora/Dia) já são `DiasLiturgicos` próprios
+  (ver §11) — o conteúdo é vinculado ao `slug` de cada formulário.
+- **Férias do Tempo Comum/Natal/Páscoa**: **regra da extensão** (repetem antífonas do
+  domingo anterior). Guardamos o que a fonte devolve para o dia (duplicado) — simples e sem
+  lógica especial no runtime.
+
+## 5. Modelo de dados (aditivo)
+
+### 5.1 `DiaConteudo`
 
 ```prisma
 model DiaConteudo {
-  id         Int     @id @default(autoincrement())
+  id         Int      @id @default(autoincrement())
   diaId      Int
   dia        DiasLiturgicos @relation(fields: [diaId], references: [id], onDelete: Cascade)
-  ciclo      String?  // 'A' | 'B' | 'C'  (null = serve a todos)
-  ferial     String?  // 'I' | 'II'       (null = não se aplica)
-  tipo       String   // leitura1|salmo|leitura2|aclamacao|evangelho|sequencia
-                      // antifona_entrada|antifona_ofertorio|antifona_comunhao
-                      // coleta|sobre_oferendas|apos_comunhao
-  ordem      Int      @default(0)
-  variante   String?  // ex.: Finados 1..7; 'votiva'; sequência pascal
-  referencia String?
-  titulo     String?
-  texto      String?
-  fonte      String?
-  observacao String?
+  diaSlug    String   // espelho estável do slug do dia (chave de sync/paridade)
 
-  @@unique([diaId, ciclo, ferial, tipo, ordem, variante])
+  ciclo      String   @default("*")  // 'A' | 'B' | 'C' | '*' (= todos/indiferente)
+  ferial     String   @default("*")  // 'I' | 'II'      | '*' (= não varia por par/ímpar)
+  tipo       String                  // ver enum abaixo
+  ordem      Int      @default(0)    // posição/ordem (leituras múltiplas, salmos, opções)
+  variante   String   @default("")   // 'longa' | 'breve' | '1'..'7' | 'vigilia' | ...
+  referencia String?                 // "Jr 20,10-13"
+  titulo     String?                 // "Leitura da Profecia de Jeremias"
+  refrao     String?                 // exclusivo do salmo
+  texto      String?                 // texto completo (© CNBB) — fica no volume/BD
+  textoLatim String?                 // opcional (Pocket Terço; antífonas)
+  fonte      String?                 // 'liturgia-diaria-v3' | 'pocketterco' | 'manual'
+  fonteId    String?                 // id da celebração na fonte (rastreabilidade)
+  observacao String?
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  @@unique([diaSlug, ciclo, ferial, tipo, ordem, variante])
   @@index([diaId])
+  @@index([diaSlug])
 }
 ```
 
-E em `DiasLiturgicos`: `conteudos DiaConteudo[]`.
+Em `DiasLiturgicos`: `conteudos DiaConteudo[]`.
 
-**Comuns** (novo — ver §7/§8):
+**`tipo` (valores):** `leitura`, `salmo`, `evangelho`, `aclamacao`, `sequencia`,
+`antifona_entrada`, `antifona_ofertorio`, `antifona_comunhao`, `coleta`, `sobre_oferendas`,
+`apos_comunhao`, `extra`.
+
+> **Por que sentinelas `'*'`/`''` e não `NULL`:** o SQLite trata `NULL` como distinto em
+> índices únicos, o que impediria o **upsert por chave** (`@@unique`). Usando `'*'` (ciclo/
+> ferial) e `''` (variante), a chave composta deduplica corretamente. No app/API, `'*'` é
+> traduzido para "serve a todos / não se aplica".
+>
+> **Ordem das leituras:** `tipo='leitura'` + `ordem` (1 = 1ª leitura, 2 = 2ª…; a Vigília
+> Pascal chega a 7 leituras + Epístola). `tipo='salmo'` usa a mesma `ordem` do seu canto.
+> `tipo='extra'` usa `titulo` (Exulte, bênção do fogo, anúncio do Natal).
+>
+> **Como os três casos se representam:**
+> - **Liturgia única** (santos/festas/memórias e itens fixos de qualquer dia: antífona de
+>   entrada, ofertório, orações) → `ciclo='*'`, `ferial='*'`. **Não varia por ano.**
+> - **Domingo/solenidade** (1ª/2ª leitura, salmo, evangelho, aclamação; comunhão no
+>   Advento/Quaresma) → uma linha por `ciclo='A'|'B'|'C'`.
+> - **Féria** (1ª leitura + salmo) → uma linha por `ferial='I'|'II'`; o restante `'*'`.
+>
+> **Referência e texto** ficam em colunas próprias (`referencia`, `titulo`, `refrao`,
+> `texto`) — sem problema em guardar os dois; o `texto` é o campo completo (© CNBB).
+
+### 5.2 Comuns (fase 2 — modelar agora, popular depois)
 
 ```prisma
 model Comum {
   id        Int     @id @default(autoincrement())
-  slug      String  @unique  // ex.: comum-virgens, comum-martires, comum-pastores
-  nome      String           // ex.: "Comum das Virgens"
-  tipo      String?          // agrupamento/ordem (opcional)
-  diaRefs   DiaComum[]
-  cantoRefs CantoComum[]
+  slug      String  @unique  // comum-martires, comum-virgens, comum-pastores...
+  nome      String
+  tipo      String?          // agrupamento/ordem
+  conteudos?                 // decidir: ComumConteudo (ver abaixo) ou reusar DiaConteudo
+  dias      DiaComum[]
+  cantos    CantoComum[]
 }
-
-model DiaComum {           // N:N entre dia e comuns aplicáveis
+model DiaComum {                 // N:N dia × Comuns aplicáveis
   diaId   Int
   comumId Int
-  ordem   Int    @default(0)
+  ordem   Int @default(0)
   @@id([diaId, comumId])
 }
-
-model CantoComum {         // vínculo do canto a um Comum (análogo a CantoDia)
-  cantoId Int
-  comumId Int
-  anos    String @default("[]")   // A/B/C (vazio = todos)
-  paridade String @default("[]")  // ['par','impar'] (vazio = ambos) — §8
+model CantoComum {               // canto × Comum (análogo a CantoDia)
+  cantoId  Int
+  comumId  Int
+  anos     String @default("[]")  // A/B/C
+  paridade String @default("[]")  // ['par','impar']
   @@id([cantoId, comumId])
 }
 ```
 
-## 4. Passos sugeridos
+O conteúdo do Comum pode usar `DiaConteudo` (seção 5.1) ancorado a um dia sintético
+(ou uma tabela `ComumConteudo` equivalente). **Decisão adiada** para a fase 2.
 
-1. Migration `add_dia_conteudo` (tabela + relação).
-2. Script(s) de seed/sync a partir de `docs/liturgia/dias-conteudo.csv` (upsert por chave,
-   não-destrutivo), no mesmo padrão do `db:sync` de dias.
-3. API de leitura: estender `/api/dia/cantos` (ou nova rota `/api/dia/conteudo`) devolvendo o
-   conteúdo filtrado por **ciclo A/B/C** (da data) e **ferial I/II**.
-4. UI: preencher a coluna "Liturgia do dia" (hoje só tem badges + link do Pocket Terço).
-5. Admin: curadoria do conteúdo por dia (form/tabela), reaproveitando `RemoteSelect`.
-6. Validação: conferir dias-chave (Finados com variantes; sequência pascal; domingo com
-   memória; férias I/II).
+> **A fonte NÃO indica o Comum (verificado 29/09/2026):** nem a API v3 nem o Pocket Terço
+> dizem qual Comum se aplica. A API devolve apenas `id/liturgia/cor/principal/oracoes/
+> antifonas/leituras` — isto é, os textos (possivelmente já resolvidos do Comum), mas
+> **sem informar** se é "Comum dos Mártires", "das Virgens", "dos Pastores" etc. Logo o
+> **Comum tem de ser registrado por nós** (não vem da coleta). Fase 2:
+> **(a)** guardar o(s) Comum(ns) no dia — via **`DiaComum` (N:N, recomendado**, pois um dia
+> pode usar mais de um, ex.: mártir virgem) **ou** uma coluna `DiasLiturgicos.comuns`
+> (JSON de slugs, no padrão do projeto);
+> **(b)** definir uma **fonte para alimentar** esse vínculo (Missal Romano / Comum dos
+> Santos da CNBB) e um script de sync dedicado.
 
-## 5. Fonte do conteúdo (futuro)
+### 5.3 Campos do canto (fase 2)
 
-Crawl completo do `pocketterco.com.br` (textos CNBB) por dia, em mais de um ano, para
-preencher `dias-conteudo.csv`. Ver `docs/liturgia/verificacao-cnbb-pocketterco.md`.
+- `CantoDia` ganha **`paridade`** (JSON `['par']|['impar']`, vazio = ambos), análogo a
+  `anos`; a tela do dia filtra também por `anoParImpar(data)`.
+- `CantoComum` (acima) para o canto aparecer nos dias que usam um Comum.
 
-## 6. Fora de escopo agora
+### 5.4 Migration
 
-- Não implementar nesta sessão: apenas planejamento/registro.
-- Crawl do pocketterco (item separado).
+- `add_dia_conteudo` (tabela `DiaConteudo` + relação). Aditiva, sem backfill.
+- `add_comum_e_canto_paridade` (fase 2). `CantoDia.paridade` com default `"[]"`.
 
----
+## 6. Sincronização (padrão `db:sync`)
 
-## 7. Comum dos santos (Mártires, Pastores, Virgens, etc.) + vínculo do canto
+Espelha o padrão de `docs/liturgia/dias-liturgicos.csv` → `db:sync`, mas os **textos** ficam
+fora do git (`data/liturgia/conteudo/` — §2.3).
 
-### Contexto
-- Vários dias de santo não possuem textos próprios e usam um **Comum** (Mártires, Pastores,
-  Virgens, Santas Mulheres, Doutores, Santos homens/mulheres, para a Igreja...). O dia
-  precisa indicar **qual Comum** se aplica; o conteúdo do Comum é reutilizável.
+### 6.1 Dataset canônico (duas camadas)
 
-### Comportamento desejado
-- Cadastrar **Comuns** (slug/nome) e permitir que cada **dia** referencie os Comuns
-  aplicáveis (N:N `DiaComum`).
-- Na **Liturgia do dia** (`/dia/[data]`), exibir os textos do Comum quando o dia não tiver
-  próprio (ou em paralelo).
-- **Vínculo do canto ao Comum**: assim como `CantoDia` (dia × canto × anos A/B/C), criar
-  `CantoComum` para o canto aparecer nos dias que usam aquele Comum. A regra de exibição
-  combina dia/Comum com o filtro de ano.
-- **❓** UI de seleção no cadastro do canto (similar ao `RemoteSelect` de dias hoje).
-- **❓** Um canto vinculado a um Comum deve **sempre** aparecer no dia que usa o Comum, ou
-  entrar como candidato como os cantos de semana/tempo (sujeito à regra de Glória/Creio)?
+Como o projeto decide **não versionar os textos completos** (§2.3), a base se divide em:
 
-## 8. Ciclo ferial par/ímpar no vínculo do canto
+- **`docs/liturgia/dias-conteudo.csv`** (**commitado**) — **estrutura/referências**, sem
+  `texto`: `dia_slug,ciclo,ferial,tipo,ordem,variante,referencia,titulo,refrao,fonte,observacao`.
+  É o **arquivo base** análogo a `dias-liturgicos.csv`: diffável e fonte de verdade da
+  **estrutura** (o que existe, em que ordem, em que ciclo). Gerado por `normalizar-conteudo.ts`.
+- **`docs/liturgia/dias-conteudo-textos.json`** (**versionado** — decisão 29/09) — mapa
+  `chave → { texto, textoLatim }` (© CNBB), para popular PROD junto do CSV. (O HTML bruto do
+  Pocket Terço permanece em `data/` como insumo.)
+- (Opcional) **`prisma/referencia-dia-conteudo.ts`** gerado do CSV (estrutura, sem texto),
+  espelhando `referencia-dias-liturgicos.ts`, caso um dia o sync precise rodar no container.
 
-- Hoje o vínculo `CantoDia.anos` guarda **A/B/C** (vazio = todos) e a tela do dia filtra
-  pelo ano (`utils/liturgia.ts` → `anoLiturgico`, `anoParImpar`).
-- **Novo**: adicionar a dimensão **par/ímpar** (ciclo ferial **I/II**) ao vínculo, tanto no
-  dia quanto no canto, **análoga ao A/B/C**:
-  - `CantoDia.paridade` (JSON-string `['par']`/`['impar']`; vazio = ambos).
-  - No cadastro do canto, checkboxes **Par/Ímpar** por dia selecionado (junto de A/B/C).
-  - A tela do dia filtra também por `anoParImpar(data)`.
-- **❓** a paridade deriva da data (já existe `anoParImpar` em `utils/liturgia.ts`) e o
-  vínculo deve permitir "qualquer" (vazio). Confirmar a base (ano litúrgico, não civil).
+`db:sync-conteudo` **funde as duas camadas** (CSV = estrutura + JSON = textos) e faz o
+upsert. Para **correções futuras** basta editar o CSV (estrutura/referências) e/ou o
+`textos.json` (texto) e rodar o sync — não-destrutivo por chave. Se um dia se preferir
+reproduzibilidade total em repo privado, é só incluir o campo `texto` no CSV.
 
-## 9. Novo momento: Preces / Resposta das preces
+**Passos da sincronização:**
 
-- Adicionar a `MOMENTOS` (`constants/liturgia.ts`) o momento **`Preces`** (e, se fizer
-  sentido como item separado, **`Resposta das preces`**) — ex.: preces da comunidade,
-  oração dos fiéis, resposta cantada.
-- Verificar impacto: seleção de momentos no cadastro do canto, agrupamento em
-  `/api/dia/cantos`, exibição na `/lista` e no `.docx`, e cor/ordem do momento no momento
-  litúrgico. Hoje já existe `Oração dos Fiéis` na lista — avaliar se `Preces` é um item
-  distinto (decisão do dono). **❓** `Preces` e `Resposta das preces` são **um** momento ou
-  **dois**?
+1. **`db:sync-conteudo`** (`scripts/sync-dia-conteudo.ts`): lê `docs/liturgia/dias-conteudo.csv`
+   (estrutura) + `data/liturgia/conteudo/textos.json` (texto), resolve **`diaSlug → dia.id`**
+   e faz **upsert não-destrutivo** pela chave `[diaSlug, ciclo, ferial, tipo, ordem, variante]`
+   (grava `diaId` e `diaSlug` juntos). Nunca deleta por padrão.
+2. **`--prune`** (opcional): remove linhas de conteúdo que não constam do dataset, após
+   relatório e confirmação (para limpar conteúdo que saiu da fonte).
+3. **Dry-run/relatório**: imprime totais (inseridos/atualizados/inalterados/órfãos de slug)
+   antes de gravar.
+4. **Produção:** o `.db` populado é o artefato (backup/restore). Como os scripts de coleta
+   usam o motor (`server/utils/liturgical-calendar.ts`), eles são **dev-local**; o estágio
+   `production` do `Dockerfile` **não copia `server/`**. Se no futuro quisermos rodar o sync
+   no container, adicionar `COPY --from=base /app/server/utils ./server/utils` e colocar o
+   dataset no volume. Por ora: rodar local → subir o `.db`.
 
----
+## 7. Pipeline de coleta e normalização (dev-local)
 
-## 10. Vínculo por data fixa do Advento (17–23/12) e antífonas
+Scripts em `scripts/` (executados via `tsx`, como os demais). Entrada/saída em
+`data/liturgia/conteudo/` (gitignored). Etapas:
 
-> Regras litúrgicas em `docs/calendario-liturgico-brasil.md` §8 (Advento em duas partes e
-> Antífonas do Ó). Aqui fica o **desenho técnico** de como permitir os vínculos.
+### 7.1 `coletar-liturgia-api.ts` — API v3
 
-> **Status:** os dias fixos `adv-d17..adv-d24` e os **formulários de Missa**
-> (Vigília/Noite/Dia — §11) foram **implementados** no gerador
-> (`scripts/gerar-dados-dias-liturgicos.ts`), no dataset (`docs/liturgia/dias-liturgicos.csv`),
-> no módulo `prisma/referencia-dias-liturgicos.ts` e no motor (vigílias móveis), e
-> sincronizados no banco (`npm run db:sync`). Falta: resetar os anos no admin (regeração
-> lazy), preencher o `DiaConteudo` das antífonas, vincular os cantos e o **seletor** de
-> celebração no dia.
+- Percorre **2024-01-01 → 2026-12-31** (opcional 2027) e salva o JSON bruto em
+  `data/liturgia/conteudo/api/YYYY-MM-DD.json` (resume-safe: pula existentes).
+- Throttle (ex.: 300–500 ms/req) e tolerância a 404/erro (registra em log/relatório).
+- Guarda `id`/`liturgia`/`cor`/`principal` para o mapeamento.
 
-### 10.1 Problema
-- Hoje o vínculo do canto é por **dia** (`CantoDia` → `slug` do dia) ou por **semana**
-  (`Canto.semanas` → `semanaSlug`). Nenhum dos dois representa "**todo 17 de dezembro**":
-  de 17 a 23/12 a liturgia é regida pela **data fixa do mês**, e o dia da semana varia a
-  cada ano (um canto vinculado a `adv-s4-seg` só apareceria quando 17/12 caísse numa
-  segunda-feira).
-- Vale para **antífonas/leituras** (conteúdo do dia — futuro `DiaConteudo`) e para
-  **cantos com a letra da antífona** (vínculo do canto ao dia).
+### 7.2 `coletar-pocketterco.ts` — Pocket Terço (HTML do `<main>`) · ✅ feito
 
-### 10.2 Solução recomendada — cadastrar os dias fixos 17–24/12
-Criar **7 dias litúrgicos estruturais de data fixa** (o mesmo padrão já usado na Oitava do
-Natal, `nat-oitava-d2..d7`, com `dataFixa` 12-26..12-31):
+- **2021-01-01 → hoje** (default `--de 2021-01-01 --ate <hoje>`), `--conc N` (concorrência,
+  default 4) e `--delay ms`; resume-safe; salva o **`<main>` limpo** (sem scripts/estilos) em
+  `data/liturgia/conteudo/pocketterco-html/YYYY-MM-DD.html`.
+- **Não** extrai JSON nesta etapa: a extração/estruturação é feita na **análise dia a dia**
+  (§7.6), porque a estrutura do site variou entre 2021 e 2026.
+- Resultado: **2.095 dias** (~104 MB).
 
-| slug | nome (sugerido) | tipo | dataFixa | tempo | semanaSlug | diaSemana | ordemDestaque | regra |
-|---|---|---|---|---|---|---|---|---|
-| `adv-d17` | Féria do Advento (17 de dezembro) | estrutural | 12-17 | advento | null | null | 20 | `feria-advento-data` |
-| `adv-d18` | Féria do Advento (18 de dezembro) | estrutural | 12-18 | advento | null | null | 20 | `feria-advento-data` |
-| … | … | … | … | … | … | … | … | … |
-| `adv-d23` | Féria do Advento (23 de dezembro) | estrutural | 12-23 | advento | null | null | 20 | `feria-advento-data` |
-| `adv-d24` (opcional) | Véspera do Natal (24 de dezembro) | estrutural | 12-24 | advento | null | null | 20 | `feria-advento-data` |
+### 7.3 `normalizar-conteudo.ts` — consolidação e derivação de ciclos
 
-- **`slug` estável e próprio** (`adv-d17`…) → vira a **âncora** de `CantoDia`,
-  `DiaConteudo` (antífonas/leituras) e dos cantos das antífonas.
-- `semanaSlug`/`diaSemana` **nulos** — quem manda é a `dataFixa`.
-- O motor já associa **por `dataFixa`** (etapa 1 do gerador) **e** mantém o dia regular
-  da semana (etapa 4, sempre gerada). Logo, 17/12 ganha o **dia fixo** **e** a **féria
-  semanal**; a `ordemDestaque` decide o título (fixo 20 > féria 10).
-- O **24/12** (véspera) tem formulário próprio e **não** entra nas Antífonas do Ó; o
-  cadastro é opcional.
+Para **cada data**:
+1. Resolve os dias do BD pela data (motor: `obterQueryDiaLiturgico`/`Calendario`; gera o ano
+   se preciso) → candidatos com `slug`, `nome`, `ordemDestaque`, `grau`.
+2. **Mapeia cada `celebracao` da fonte → `diaSlug`**:
+   - 1 celebração → dia de **maior `ordemDestaque`** (título), salvo regra de nome.
+   - Heurísticas de nome normalizado (ex.: "2ª feira da 34ª Semana do Tempo Comum" →
+     `tc-s34-seg`; "Santa Dulce Lopes Pontes, Virgem, Memória" → `santa-dulce-lopes-pontes`).
+   - `principal` da fonte ajuda a escolher o título.
+   - **Tabela de overrides manual** em `data/liturgia/conteudo/mapeamento.json`
+     (`data + liturgia-da-fonte → diaSlug`), para os casos ambíguos e formulários
+     (24/12: "Missa da Manhã" → `adv-d24`; "Missa da Noite" → `natal-noite`).
+3. **Deriva `ciclo`/`ferial` do ano** da data (`anoLiturgico`/`anoParImpar`):
+   - Compara as ocorrências do **mesmo `diaSlug`** nos 3 anos:
+     - conteúdo idêntico nos 3 → gravado uma vez com `ciclo='*'`/`ferial='*'`;
+     - divergente por ano dominical → três linhas `A`,`B`,`C`;
+     - divergente por paridade (férias) → linhas `I`/`II`.
+   - Isto **deduz automaticamente** onde o ciclo importa (e valida 2024×2026, ambos
+     ferial II, para detectar divergências).
+4. **Funde** os campos do Pocket Terço (`aclamacao`, `antifona_ofertorio`, latim).
+5. **Confronta com as regras** (§4): avisa se uma leitura ferial vier fora de I/II, se
+   antífonas ferais variarem, etc.
+6. Emite o **dataset em duas camadas** (§6.1):
+   - `docs/liturgia/dias-conteudo.csv` (estrutura/referências, **commitado**);
+   - `data/liturgia/conteudo/textos.json` (textos © CNBB, **gitignored**);
+   - `data/liturgia/conteudo/relatorio.md` com: dias **não mapeados**, **sem aclamação**,
+     **dias estruturais sem conteúdo em nenhum ano** (gaps reais) e **divergências** entre as
+     fontes — inclui pendências de formulário (ex.: Vigília/Aurora do Natal, memória no
+     domingo).
 
-**Por que é a melhor solução:**
-- **Zero mudança de schema**: reusa `DiasLiturgicos.dataFixa`, o gerador e os vínculos.
-- **Consistente** com a Oitava do Natal (mesmo padrão) e com o dataset canônico
-  (`docs/liturgia/dias-liturgicos.csv`).
-- Serve para **antífonas/leituras** e para **cantos** no **mesmo dia-âncora**.
-- Os filtros **A/B/C** (`CantoDia.anos`) e **par/ímpar** continuam valendo por cima.
+> **Leituras ferais × próprias (regra descoberta/implementada):** em dia de semana,
+> memórias/festas geralmente usam o **lecionário feral** (varia por dia da semana e ciclo
+> I/II); algumas têm **leituras próprias** (ex.: Anjos da Guarda, N. Sra. do Rosário). O
+> normalizador decide **por celebração**: se as leituras **variam** entre os anos coletados →
+> ferais (roteadas para a **féria estrutural** `tc-sNN-x`); se **estáveis** → próprias (ficam
+> na celebração). Leituras **diretas** da féria/domingo têm **precedência** sobre as
+> roteadas. Casos ambíguos vão para o relatório de **conflitos** para curadoria (na amostra
+> out–dez: 51 de 1.350 linhas).
 
-### 10.3 Alternativas consideradas (e por que não)
-| Alternativa | Problema |
+### 7.4 `db:sync-conteudo` — gravar no BD
+
+Conforme §6. Depois: inspecionar em `/dia/[data]` e no admin.
+
+### 7.5 Cobertura e esforço
+
+- **Pocket Terço (feito):** 2.095 dias (2021→hoje), `--conc 4`, ~104 MB, **0 erros**.
+- **API v3 (feito):** 2024–2026 (~1.096 dias) para apoio/verificação e ciclos A/B/C.
+- Dias com formulários faltantes na fonte (Vigília/Aurora do Natal) entram no **relatório**
+  para complemento manual/consulta em outra fonte.
+
+### 7.6 Análise assistida dia a dia (etapa posterior — parser **assistido**, não script fixo)
+
+> ⚠️ **VIGENTE (09/10/2026):** esta é a abordagem ativa. O processo operacional completo,
+> autossuficiente para retomar em nova sessão, está em
+> **[`../liturgia/conteudo/INSTRUCOES.md`](../liturgia/conteudo/INSTRUCOES.md)** (+ ledger
+> [`conteudo/PROGRESSO.md`](../liturgia/conteudo/PROGRESSO.md)). Diferenças em relação ao
+> texto abaixo: o canônico é **um JSON por dia litúrgico**
+> (`docs/liturgia/conteudo/dias/<slug>.json`), não o CSV; o schema ganhou `DiaConteudo.slot`
+> (identificador semântico) e os tipos `canto`/`oracao`; a extração vai **do mais recente ao
+> mais antigo**, **10 dias por etapa**, com ledger. O texto de 2026-09-29 abaixo fica como
+> referência histórica.
+
+> O `<main>` de cada dia já está salvo (2021→hoje). Como a estrutura do site mudou entre
+> 2021 e 2026, a extração/estruturação **não** é um parser rígido: é feita **lendo dia a dia**
+> (assistida por IA), decidindo com base nas regras e no calendário local, e **alimentando o
+> arquivo central** (`docs/liturgia/dias-conteudo.csv`) + textos no volume.
+
+Para cada `YYYY-MM-DD`:
+1. Ler `data/liturgia/conteudo/pocketterco-html/YYYY-MM-DD.html` e extrair **todas** as
+   seções/estilos do dia: antífonas (entrada/comunhão: **Missal + Gradual**, com latim;
+   ofertório: latim + vernáculo), leituras, salmo (refrão + estrofes + **vídeo**), aclamação,
+   orações, extras.
+2. Cruzar com o **`<h1>`** (celebração do dia) e com os **dias do `Calendario` local** na
+   data. Se houver mais de um dia, decidir a qual pertence cada item (féria × memória ×
+   solenidade × domingo × móvel), usando a **mesma data em outro ano** e **outras fontes**
+   (ex.: Missal/CNBB) para provar. Aplicar a **regra da extensão** (férias repetem antífonas
+   do domingo) e a regra de **17–24/12 por data fixa**.
+3. Sinalizar **possível Comum** (texto de antifona compartilhado por vários santos) → fila de
+   revisão.
+4. Gravar no dataset (`docs/liturgia/dias-conteudo.csv`, sem texto) + `textos.json` (volume),
+   com `fonte`/`observacao`.
+5. Relatório por lote: não mapeados, conflitos reais, pendências (Vigília/Aurora, Comum).
+
+> **Tarefas futuras registradas (fazer depois, dados já ficam disponíveis):**
+> - **Canto do Salmo** por dia: `nome` = "Salmo - Sl X(Y) [refrão]", `fonteBiblica` =
+>   referência + refrão, `cifra` = texto puro do salmo, `artistas` = `["Somente letra"]`,
+>   `momentos` = `["Salmo"]`, vinculado ao dia (anos A/B/C; paridade I/II). Dedup por
+>   referência+refrão (recomendado). Exige `CantoDia.paridade` (fase 2).
+> - **Canto da Aclamação** seguindo a mesma ideia, vinculado ao dia correspondente.
+> - Detalhes/regras finais a decidir quando a tarefa for executada.
+
+### 7.7 Formato canônico do conteúdo do Pocket Terço (mapeamento → `DiaConteudo`)
+
+| Conteúdo PT | `tipo` | `variante` | Observação |
+|---|---|---|---|
+| Antífona de entrada — Missal | `antifona_entrada` | `missal` | vernáculo em `texto` |
+| Antífona de entrada — Gradual | `antifona_entrada` | `gradual` | latim em `textoLatim`; vernáculo em `texto` |
+| Antífona da comunhão — Missal/Gradual | `antifona_comunhao` | `missal`/`gradual` | idem |
+| Antífona do ofertório | `antifona_ofertorio` | `''` | latim em `textoLatim`, vernáculo em `texto` |
+| Leituras / Evangelho | `leitura`/`evangelho` | `''`/`longa`/`breve` | `ordem` 1..n |
+| Salmo | `salmo` | `''` | `refrao` + `texto` (estrofes); **vídeo** guardado para o futuro canto |
+| Aclamação | `aclamacao` | `''` | verso + referência |
+| Coleta / Sobre as oferendas / Depois da comunhão | `coleta`/`sobre_oferendas`/`apos_comunhao` | `''` | |
+
+- **Ancoragem:** prender o conteúdo ao **dia de maior `ordemDestaque`** (título) da data; se o
+  **`<h1>` do PT divergir**, encaminhar para revisão. Aplicar as dimensões empíricas
+  (ciclo A/B/C; ferial I/II) como no §7.3.
+- **Possível Comum:** quando a mesma antífona/oração aparecer para **vários santos**, marcar
+  como provável Comum → fila de revisão (não gravar como próprio sem confirmação).
+- **Vídeo do salmo:** campo novo a definir quando implementar o **canto do Salmo** (tarefa
+  futura registrada no §7.6).
+
+> **Extração ✅ (2021→hoje):** `scripts/extrair-pocketterco.ts` gerou JSON rico dos **2.098
+> dias** (`data/liturgia/conteudo/pocketterco-json/`), tolerante às variações de estrutura:
+> entrada ~365/ano, leituras ~365/ano, salmo ~365/ano (refrão+estrofes+vídeo), aclamação
+> ~357–362/ano (2021: 305 — formato antigo `<b>V./R.</b>` e Quaresma). Antífonas com
+> variantes **Missal/Gradual** + latim capturadas.
+
+> **Próxima etapa:** `normalizar-pocketterco.ts` — consolida esses JSONs no dataset canônico
+> (associação ao dia-título, dimensões empíricas A/B/C e I/II, flag de provável Comum),
+> **substituindo** o conteúdo vindo da API onde o PT for mais completo (§7.7), e grava
+> `docs/liturgia/dias-conteudo.csv` + `dias-conteudo-textos.json` (versionados).
+
+## 8. API
+
+- **Leitura pública:** nova rota `GET /api/dia/conteudo?data=YYYY-MM-DD`.
+  - Calcula `anoLiturgico(data)` e `anoParImpar(data)`; busca `DiaConteudo` dos dias da data
+    e filtra `ciclo ∈ {anoData, '*'}` e `ferial ∈ {paridade, '*'}` (o registro específico
+    tem precedência sobre o universal quando ambos casam).
+  - Devolve os itens **ordenados** (por `dia`/`ordemDestaque` e por `tipo`+`ordem`), com
+    `diaId`/`nome` do dia, seções prontas para a UI e um resumo (ciclo/paridade).
+  - Não incluir no `/api/dia/cantos` (evita engordar o payload); a página busca em paralelo.
+- **Admin (escrita, `requireAuth`):** `server/api/admin/dia-conteudo/`
+  (`index.get`/`index.post`/`[id].put`/`[id].delete`), filtro por `diaId`/`slug`; grava
+  `diaSlug` a partir do dia informado.
+
+## 9. UI
+
+### 9.1 Público — `/dia/[data]`, coluna "Liturgia do dia"
+
+(hoje só badges + link Pocket Terço) Renderizar seções na ordem litúrgica — Antífona de
+entrada · Coleta · 1ª Leitura · Salmo (refrão destacado) · Aclamação (aleluia + verso) ·
+Evangelho · 2ª Leitura/Sequência (quando houver) · Antífona do ofertório · Sobre as
+oferendas · Antífona da comunhão · Depois da comunhão · Extras. Badges de **A/B/C** e
+**Par/Ímpar** (já existem). Referência copiável; sanfoninha/colapsável; manter o link do
+Pocket Terço. Exibe o conteúdo do **dia de maior `ordemDestaque`** com fallback para o dia
+que tiver (ver §3.1.1).
+
+> **Implementado (30/09):** o bloco lateral passou a ser **mesclado por prioridade** (`mesclado`
+> na API) e o conteúdo principal ganhou **abas Cantos | Liturgia**. No bloco lateral aparecem
+> **antífonas (texto)**, **salmo (referência + refrão)**, **aclamação (texto)** e
+> **leituras/evangelho (só referência)**; **orações não aparecem** ali. A aba **Liturgia** mostra
+> o conteúdo **completo, sem expansores**. O seletor de celebração foi removido.
+
+### 9.2 Admin — formulário do dia (`/admin/dias/[id]`), seção "Conteúdo litúrgico"
+
+Cada `DiasLiturgicos` é **um** cadastro (féria/domingo/santo **ou** um formulário de Missa),
+então cada formulário edita **somente o seu** conteúdo. Para não poluir, **não** se mostram
+todos os campos de todos os ciclos: usam-se **abas contextuais**.
+
+**Abas de variante** (só aparecem as que fazem sentido para o dia):
+
+| Aba | Quando aparece | `ciclo`/`ferial` gravados |
+|---|---|---|
+| **Único (todos)** | sempre | `ciclo='*'`, `ferial='*'` |
+| **Ciclo A / B / C** | domingo/solenidade (ou se já houver conteúdo A/B/C) | `ciclo='A'/'B'/'C'` |
+| **Ferial I / II** | féria de 2ª–sáb (ou se já houver conteúdo I/II) | `ferial='I'/'II'` |
+
+- **Santo / memória / festa (liturgia única):** só a aba **Único** — tudo `*`, **não varia
+  por ano**. É o caso mais simples; o formulário abre limpo e enxuto.
+- **Domingo/solenidade:** `Único` (entrada fixa, orações; comunhão fixa no Tempo Comum) +
+  `A`/`B`/`C` (1ª/2ª leitura, salmo, evangelho, aclamação; comunhão no Advento/Quaresma).
+- **Féria:** `Único` (evangelho, aclamação, antífonas, orações) + `I`/`II` (1ª leitura + salmo).
+- **Formulários de Missa** (Vigília/Noite/Aurora/Dia) são dias separados → cada um com sua
+  própria seção/abas.
+
+**Dentro de cada aba**, os itens seguem a **ordem litúrgica** e cada um tem:
+`tipo` (select) · `ordem` (1ª/2ª leitura, salmo n, quando houver mais de um) ·
+`referencia` · `titulo` · `refrao` (só salmo) · **`texto`** (textarea) · `variante`
+(longa/breve…) · `observacao`. **Referência e texto são salvos em colunas próprias.**
+Ações: **Adicionar item**, **Duplicar**, **Remover** e **Aplicar a…** (copiar de A → B/C, ou
+"marcar como Único" gravando `*`).
+
+**Resumo/cobertura** no topo da seção: listagem read-only (variante × tipo) com destaque de
+gaps (ex.: "Ciclo B: falta o Salmo; Ferial I: falta 1ª Leitura"), para ver de relance o que
+está preenchido e o que falta.
+
+- **Listagem `/admin/dias`:** coluna/ícone de **cobertura** (ex.: "A/B/C ✓", "I/II —") e
+  filtro "com/sem conteúdo", para achar dias pendentes.
+- **Preview:** link "ver no site" → `/dia/[data]` (data de exemplo do ciclo) para conferir o
+  resultado final.
+- Reaproveitar `RemoteSelect`, `ConfirmDialog`, `BaseModal`, `useAppToast` e as classes
+  globais de UI (`main.css`).
+- **Alternativa de layout** (se preferirem): **matriz** linhas = tipo/ordem, colunas =
+  Único/A/B/C/I/II. Compacta para conferência, porém ruim para textos longos — por isso a
+  recomendação é **abas + lista por seção**.
+
+### 9.3 Cantos
+
+Avaliar `Preces` em `MOMENTOS` (§ roadmap) — independente deste plano.
+
+## 10. Advento 17–24/12 e antífonas (já ancorado)
+
+- Dias fixos `adv-d17..adv-d24` já existem no dataset/motor (implementados). O conteúdo
+  (antífonas do Ó na aclamação, entrada/comunhão) será cadastrado nesses `slug`s, com
+  `ciclo='*'` e `ferial='*'` (não variam).
+- Cantos com a letra da antífona vinculam-se ao dia fixo via `CantoDia` (`anos=[]`).
+
+## 11. Formulários de Missa (Vigília/Noite/Dia)
+
+- Já modelados como `DiasLiturgicos` próprios (`natal-noite`, `natal-vigilia`,
+  `natal-aurora`, `natal-do-senhor`, `pentecostes-vigilia`, `epifania-vigilia`, vigílias de
+  solenidades — ver `docs/calendario-liturgico-brasil.md` §9).
+- O conteúdo é vinculado ao `slug` de cada formulário. O mapeamento da fonte para os
+  formulários (ex.: 24/12 "Missa da Manhã" → `adv-d24`, "Missa da Noite" → `natal-noite`)
+  fica na tabela de overrides (§7.3).
+- Pendente (etapa futura): **seletor de celebração** no dia (troca o título/conteúdo entre
+  os formulários disponíveis).
+
+## 12. Fases de execução
+
+> **Status:** iniciado em 2026-09-29. ✅ feito · 🔶 parcial.
+
+1. ✅ **Schema:** migration `20260929223204_add_dia_conteudo`; `DiasLiturgicos.conteudos`.
+2. ✅ **Coleta:** API v3 2024–2026 (`npm run liturgia:coletar`) + **Pocket Terço `<main>`
+   2021→hoje** (`scripts/coletar-pocketterco.ts`, 2.095 dias, ~104 MB) concluídas.
+3. 🔶 **Normalização (API v3):** `normalizar-conteudo.ts` ✅ (mapeia `diaSlug`, deriva
+   ciclo/ferial empiricamente, roteia ferais × próprias, ferramenta de conflitos, gera
+   CSV/textos/relatório). Falta: **overrides de mapeamento** (ex.: 24/12 Vigília/Aurora) e
+   curadoria dos conflitos.
+3b. ✅ **Pocket Terço (fonte primária) → canônico:** coletor (`<main>` 2021→hoje), extrator
+   (`pocketterco-json/`, tolerante às eras) e `normalizar-pocketterco.ts` (associa ao
+   dia-título, deriva A/B/C e I/II, antífonas em linhas `missal`/`gradual`, salmo, aclamação).
+   Grava **`docs/liturgia/dias-conteudo.csv`** + **`dias-conteudo-textos.json`** (versionados)
+   e **`conteudo-faltantes.csv`** (151 dias sem liturgia). Pendente: **revisar na fila** os 114
+   conflitos de leitura + 40 mismatches (`data/liturgia/conteudo/pt/relatorio.md`) e decidir a
+   fonte dos faltantes (vigílias/formulários, férias estruturais duplicadas, memórias
+   facultativas). A API v3 deixou de ser a fonte do canônico (apoio/verificação).
+4. ✅ **Sync:** `db:sync-conteudo` (CSV + `textos.json` → `DiaConteudo`; `--prune` opcional).
+5. ✅ **API:** `GET /api/dia/conteudo` (público, filtra ciclo/ferial, ordena e devolve os dias
+   com conteúdo) + `GET/PUT /api/admin/dia-conteudo` (bulk por dia, com prune).
+6. ✅ **UI:** `/dia/[data]` — bloco "Liturgia do dia" **mesclado por prioridade** (antífonas/
+   salmo/aclamação com texto; leituras/evangelho só referência; orações fora) e conteúdo
+   principal em **abas Cantos | Liturgia** (aba Liturgia completa, sem expansores);
+   `/admin/dias` — seção **"Conteúdo litúrgico"** no modal, com **abas Único/A·B·C/I·II**,
+   adicionar/remover item e salvamento junto do dia.
+7. ⬜ **Validação/refino:** §13; rodar coleta completa, Pocket Terço (aclamação/ofertório),
+   overrides e curadoria dos conflitos; atualizar `docs/estado-atual.md`, `docs/api/*`,
+   `docs/banco-de-dados.md`.
+8. ⬜ **(Fase 2)** Comuns (`Comum`/`DiaComum`/`CantoComum`) + `CantoDia.paridade` + vínculo do
+   canto ao Comum; `Preces` em `MOMENTOS`.
+
+### 12.1 Como rodar (dev, dentro do container)
+
+```bash
+# 1) coletar a fonte (pode rodar na máquina; usa só HTTP)
+npx tsx scripts/coletar-liturgia-api.ts            # 2024-01-01 a 2026-12-31 (resume-safe)
+# 2) normalizar (precisa do Prisma/Calendario)
+docker compose -f docker-compose.dev.yml exec app npm run liturgia:normalizar
+# 3) gravar no banco (upsert; --prune remove o que saiu do dataset)
+docker compose -f docker-compose.dev.yml exec app npm run db:sync-conteudo
+```
+
+## 13. Validação
+
+- **Dias-chave:** um domingo do Tempo Comum nos 3 ciclos (A/B/C) — conferir 1ª/2ª leitura,
+  salmo, Evangelho e antífonas; uma **féria** em ano **par (II)** e **ímpar (I)** — conferir
+  que só 1ª leitura/salmo mudam; **Advento 17–24/12** (antífonas do Ó); **Vigília Pascal**
+  (7 leituras + Exulte); **24/12** (féria + Noite) e **25/12** (Aurora + Dia); **Finados**
+  (variantes).
+- **Cobertura × prioridade:** confirmar que dias suprimidos (ex.: domingo substituído por
+  solenidade) **não** dependem de conteúdo próprio — o app exibe o do dia titular; e que o
+  relatório **não** acusa gap para dias que têm conteúdo em **ao menos um** dos 3 anos.
+  Conferir um caso de **memória facultativa com féria** (2 celebrações mapeadas) e um de
+  **memória no domingo** (gap conhecido).
+- **Cruzamento:** ≥ 2 fontes nos dias-chave; registrar `fonte`/`observacao`; divergências
+  viram pendência (não gravar).
+- **Testes leves:** `npm run test:liturgical` e `npm run test:regras-cantos` (garantir que
+  nada do calendário/cantos regrediu); `npm run build` ao final.
+- **Conferência visual:** `/dia/[data]` em datas representativas (domingo A/B/C, féria
+  I/II, Natal, Páscoa).
+
+## 14. Riscos e mitigações
+
+| Risco | Mitigação |
 |---|---|
-| Novo campo `datasFixas` (JSON) em `Canto` | cria um **segundo** modelo de vínculo só para esse caso; **não** serve às antífonas/leituras (que precisam de um dia-âncora para `DiaConteudo`) e foge dos dias canônicos. |
-| Estender `Canto.semanas`/`semanaSlug` com um "dia do mês" | a semana **não** identifica o dia do mês (17–23 variam); exigiria lógica nova no motor. |
-| Slug de semana especial `advento-reta-final` | agruparia **os 7 dias juntos**, sem distinguir 17 de 18 nem a antífona de cada dia. |
-| Regra só no frontend, sem cadastrar dia | conteúdo/canto sem âncora, sem curadoria no admin e sem prioridade/título. |
+| API de terceiros instável/sem SLA | Coleta **única** e armazenamento local; nunca consultar em runtime; JSON bruto preservado para reprocessar |
+| Perda de referência na sincronização | Chave de sync por **`diaSlug`** + `diaId` para leitura (§2.1); upsert não-destrutivo por padrão |
+| `NULL` quebrar unique/upsert no SQLite | Sentinelas `'*'`/`''` (§5.1) |
+| Direitos autorais (© CNBB) | Textos completos só no volume/BD; repo sem texto integral (§2.3) |
+| Mapeamento fonte → `diaSlug` ambíguo | Relatório de não mapeados + tabela de overrides manual (§7.3) |
+| Formulários ausentes na fonte | Relatório dedicado; complemento manual/outra fonte (§7.3, §11) |
+| Scripts importam `server/utils` (não copiado em prod) | Scripts de coleta **dev-local**; `.db` é o artefato; opcional copiar `server/utils` no Dockerfile (§6.4) |
+| Grande volume de requisições | Throttle + resume-safe + janela 2024–2026 (~2.200 req) |
 
-### 10.4 Modelagem das antífonas (encadeia com §3)
-- Cada dia fixo recebe seu `DiaConteudo` do tipo `antifona_entrada` | `aclamacao` |
-  `antifona_comunhao`. A **Antífona do Ó** entra como **`aclamacao`** do respectivo dia
-  (17–23/12) — ou como tipo próprio `antifona_o`, se valer separar.
-- `ciclo` (A/B/C): **nulo** aqui (antífonas de 17–23/12 são fixas).
-- `ferial` (I/II): **nulo** aqui — par/ímpar **não** afeta antífonas (só 1ª leitura/salmo).
-- **Cantos com a letra da antífona**: vinculados ao dia fixo via `CantoDia` com
-  `anos = []` (não varia por ciclo) → aparecem na tela do dia **todos os anos**.
+## 15. Fora de escopo (por ora)
 
-### 10.5 Casos de borda
-- **4º Domingo do Advento** (pode cair entre 18 e 24/12): o domingo tem precedência
-  (`ordemDestaque` 85) e seu formulário substitui a féria; o dia fixo continua gerado
-  (inofensivo, prioridade menor). Avaliar se canto/antífona por data deve seguir
-  aparecendo como opção no domingo.
-- **Memórias facultativas fixas** de 21/12 (São Pedro Canísio) e 23/12 (São João de Kenty):
-  hoje têm `ordemDestaque` 30 > 20 (são de férias privilegiadas, sigla `m*`). Não é
-  regressão (já vinham por `dataFixa`), mas o **título** do dia pode ficar com o santo.
-- **24/12**: véspera do Natal, formulário próprio — não confundir com o "Ó".
+- **Comuns** e vínculo do canto ao Comum / por paridade (`CantoDia.paridade`,
+  `CantoComum`) — **fase 2**.
+- **Seletor de celebração** no dia (Vigília/Noite/Dia) — etapa futura.
+- Novo momento `Preces` — item separado do roadmap.
+- Importação/uso do conteúdo na `/lista` e no `.docx`.
 
-### 10.6 Passos de implementação
-1. Adicionar as 7 (ou 8) linhas em `docs/liturgia/dias-liturgicos.csv` (**fonte de verdade**).
-2. `npx tsx scripts/gerar-dados-dias-liturgicos.ts` (regenera
-   `prisma/referencia-dias-liturgicos.ts`).
-3. `npm run db:sync` (upsert por `slug`, não-destrutivo).
-4. Validar: `npm run test:liturgical` e conferir `/dia/2026-12-17` … `/dia/2026-12-24`
-   (e um ano em que o 4º Domingo caia na faixa); resetar o ano no admin se preciso.
-5. (Depois) preencher `DiaConteudo` e vincular os cantos das antífonas aos slugs `adv-d17…`.
+## 16. Referências
 
----
-
-## 11. Formulários de Missa (Vigília / Noite / Dia)
-
-> Regra litúrgica na íntegra em `docs/calendario-liturgico-brasil.md` §9. Aqui fica o
-> registro da **implementação** (v1).
-
-### 11.1 O que foi feito (v1)
-- Um `DiasLiturgicos` por formulário. Só os formulários de **Vigília/Noite** ganham
-  sufixo no nome (`(Missa da Vigília)`, `(Missa da Noite)`); a **Missa do Dia mantém o
-  nome original** da celebração (sem sufixo).
-- **Fixas ancoradas por `dataFixa` na MESMA data da solenidade** (`ordemDestaque` 60;
-  transferem em grupo com a base): `natividade-de-sao-joao-batista-vigilia` (06-24),
-  `santos-pedro-e-sao-paulo-vigilia` (06-29), `assuncao-vigilia` (08-15),
-  `todos-os-santos-vigilia` (11-01) e `natal-noite` (12-24, caso específico).
-- **Móveis resolvidas pelo motor** (`SLUGS_MOVEIS` + `mapSlugsPorData`):
-  `pentecostes-vigilia` (Pentecostes−1) e `epifania-vigilia` (Epifania−1). A **Páscoa
-  não é duplicada**: o Sábado Santo tem uma só missa, já representada por
-  `quar-s6-sab` ("Sábado Santo — Vigília Pascal"), e o Domingo é `pascoa` sem sufixo.
-- **24/12**: `adv-d24` ("Féria do Advento (24 de dezembro)") + `natal-noite`
-  ("Natal do Senhor (Missa da Noite)"); 25/12 = `natal-do-senhor` ("Natal do Senhor").
-
-### 11.2 Comportamento
-- **Vigílias de data fixa** ficam no **mesmo dia** da celebração e **transferem juntas**
-  para o domingo: o motor move em grupo os dias cujo `slug` termina em `-vigilia`
-  (`calcularTransferenciasSolenidades`). A **Missa do Dia** (70) é o título; a Vigília
-  (60) aparece como formulário alternativo no mesmo dia.
-- **Vigílias móveis** (Pentecostes/Epifania) permanecem na **véspera** com
-  `ordemDestaque` **5**: **não** viram título do dia anterior (a féria é), mas aparecem
-  como formulário da data. **Páscoa** não tem duplicata (Sábado Santo = `quar-s6-sab`).
-- **Natal** (4 formulários): `natal-noite` (60, **título de 24/12**), `adv-d24` (féria, 20)
-  e `natal-vigilia` (5, secundária) em **24/12**; `natal-do-senhor` (70, título) e
-  `natal-aurora` (60) em **25/12**. A Vigília fica em 5 porque a Noite é a celebração
-  exibida pela fonte (Pocket Terço/CNBB) — ver §12.
-- Ex.: 14/08/2026 **não** mostra mais a Assunção (vai para 16/08 com a Missa do Dia);
-  28/06/2026 → Missa do Dia + Vigília; 04/04/2026 (Sábado Santo) → só `quar-s6-sab`
-  (a Páscoa não é duplicada).
-
-### 11.3 Pendências
-- Seletor de celebração no dia + filtro no `DiaConteudo`/cantos por formulário.
-- O seletor deve trocar o **título** do dia entre os formulários disponíveis.
-- Preencher o **conteúdo** (leituras/antífonas) de cada formulário — ver §§12–13.
-
----
-
-## 12. Coleta de conteúdo (Pocket Terço e outras fontes) — cuidados
-
-> Referência: `docs/liturgia/verificacao-cnbb-pocketterco.md`. Fonte primária CNBB:
-> `https://pocketterco.com.br/liturgia/DD/MM/AAAA`. **Cruzar com outras fontes confiáveis.**
-
-### 12.1 O que o Pocket Terço NÃO garante
-- **Nem toda celebração tem a liturgia completa no site.** Em dias com **mais de um
-  formulário** (Natal — Vigília/Noite/Aurora/Dia; vigílias de solenidades; Vigília Pascal),
-  o site costuma exibir **apenas um ou dois**. **Anotar as celebrações/dias que ficarem
-  faltando** e buscar a liturgia em outra fonte.
-- **Exemplo real (24/12/2025):** o Pocket Terço exibe **"Dia"** = féria do Advento
-  (**Lc 1,67-79**) e **"Noite"** = Missa da Noite (**Lc 2,1-14**). **Não** exibe a
-  **Missa da Vigília** (Mt 1) nem a **Aurora** (Lc 2,15-20).
-- **Cuidado ao associar**: casar a liturgia exibida com o **dia certo do BD**. No exemplo,
-  o "Dia" **não** é a "Missa do Dia do Natal" — é a **féria** (`adv-d24`); e a "Noite" é a
-  `natal-noite` (não a `natal-vigilia`). Erro comum: colar o "Dia" em `natal-do-senhor` ou
-  a "Noite" em `natal-vigilia`.
-
-### 12.2 Verificação cruzada (obrigatória)
-- Conferir **leituras, salmo, aclamação (versículo), evangelho, antífonas e orações** em
-  **pelo menos duas fontes** confiáveis, além do Pocket Terço (edições oficiais
-  CNBB/Missal Romano; lecionário/liturgia das horas citando a fonte).
-- Registrar **fonte** e **observação** em cada registro (`DiaConteudo.fonte/observacao`).
-- Só cadastrar após o conteúdo **bater** entre as fontes; em divergência, anotar e **não**
-  cadastrar.
-
-### 12.3 Processo sugerido (não é cadastro automático)
-1. Coletar **por data** (`DD/MM/AAAA`) e **salvar em arquivo** nomeado pela **data
-   litúrgica** (ex.: `2025-12-24.json`/`.md` ou `<dia-slug>-<ano>.<ext>`), cobrindo
-   **2021 → atual** (e anos variáveis relevantes).
-2. Buscar **vários dias por vez** (ex.: um mês) para agilizar, mas **sem** gravar direto
-   no BD.
-3. **Análise humana/assistida** decidindo o que é próprio do dia, qual ciclo (A/B/C) ou
-   par/ímpar, e qual antífona/formulário corresponde — **antes** de gerar o dataset.
-4. Gerar `docs/liturgia/dias-conteudo.csv` e sincronizar no mesmo padrão do `db:sync`
-   (upsert **não-destrutivo**, por chave).
-
----
-
-## 13. Regras de ciclo (A/B/C e par/ímpar) aplicadas ao conteúdo
-
-> Regras litúrgicas na íntegra em `docs/calendario-liturgico-brasil.md` §8.
-
-| Tipo de dia | Leituras | Salmo | Evangelho | Antífonas | Campo no conteúdo |
-|---|---|---|---|---|---|
-| Domingo / Solenidade | **A/B/C** | A/B/C | A/B/C | entrada **fixa**; comunhão A/B/C só no Advento/Quaresma | `ciclo = 'A'\|'B'\|'C'` |
-| Féria (2ª–sáb) | **I/II** (par/ímpar) na 1ª leitura; demais próprias | I/II (1ª leitura) | **próprio** (não varia por ciclo) | **estáticas** (não variam por par/ímpar) | `ferial = 'I'\|'II'` |
-| Memória/Festa/Próprio | próprio | próprio | próprio | próprio/Comum | `ciclo`/`ferial` nulos |
-
-- **A/B/C** = ciclo do **ano litúrgico** (`utils/liturgia.ts` → `anoLiturgico`), não o civil.
-- **I/II (par/ímpar)** = paridade do **ano litúrgico** (`anoParImpar`); aplicar **somente**
-  à **1ª leitura e ao salmo** das férias — **evangelho e antífonas não mudam**.
-- **Tempo Comum/Natal/Páscoa (féria)**: sem textos próprios → **regra da extensão**
-  (repetem as antífonas do domingo anterior) — referenciar em vez de duplicar.
-- **Modelo**: relação `DiaConteudo` (§3), **aditiva** — mantém `DiasLiturgicos` enxuto
-  (1:N dia → conteúdo; cada linha tem `ciclo`/`ferial`/`tipo`/`ordem`). Colocar tudo em
-  colunas de `DiasLiturgicos` incharia a tabela (vários tipos × ciclos por dia).
-- **Consultar sempre pelo dia + ciclo/ferial da data** no servidor
-  (`utils/liturgia.ts`), como já é feito para os cantos (`CantoDia.anos`).
+- Regras: `docs/calendario-liturgico-brasil.md` (§§4, 8, 9), `docs/calendario-liturgico.md`.
+- Fonte primária: API `liturgia-diaria` v3 — `https://liturgia.up.railway.app/v3/`
+  (`github.com/Dancrf/liturgia-diaria`, doc `docs/v3/README.md`).
+- Complemento/verificação: `https://pocketterco.com.br/liturgia/DD/MM/AAAA` (textos © CNBB)
+  e `docs/liturgia/verificacao-cnbb-pocketterco.md`.
+- Modelo de dias: `docs/plans/concluidos/dias-liturgicos-slugs-e-normalizacao.md` (§15).

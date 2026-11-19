@@ -1,0 +1,251 @@
+{
+  "slug": "quar-s1-sex",
+  "nome": "Sexta-feira da 1ª Semana da Quaresma",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 24, 17-18",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Livrai-me, Senhor, das minhas aflições, vede minha pequenez e minha fadiga e perdoai todos os meus pecados.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-14",
+        "2026-02-27"
+      ],
+      "observacao": "H1 do PT = “6ª feira da 1ª Semana da Quaresma”. Memória facultativa de São Gregório de Narek comemorada sem textos próprios no PT; bloco de UI “Abstinência de carne” ignorado."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 24, 17-18; Cf. LH: Sl 24, 1-2a",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Livrai-me, Senhor, das minhas aflições, vede minha pequenez e minha fadiga e perdoai todos os meus pecados. Sl. Senhor meu Deus, a vós elevo a minha alma, em vós confio: que eu não seja envergonhado.",
+      "textoLatim": "De necessitátibus meis éripe me Dómine: vide humilitátem meam et labórem meum, et dimítte ómnia peccáta mea. Ps. Ad te Dómine levávi ánimam meam: Deus meus in te confído, non erubéscam. (Ps. 24, 17. 18 et 1-2)",
+      "melodia": "https://gradualromano.com.br/a/6a-feira-da-1a-semana-da-quaresma-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-14",
+        "2026-02-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Concedei, Senhor, que vossos fiéis se preparem dignamente para a festa da Páscoa, de modo que a mortificação corporal que assumimos traga fruto e renove nosso espírito. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-14",
+        "2026-02-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Ez 18, 21-28",
+      "titulo": "Leitura da Profecia de Ezequiel",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Ezequiel\n\nAssim fala o Senhor: 21“Se o ímpio se arrepender de todos os pecados cometidos, e guardar todas as minhas leis, e praticar o direito e a justiça, viverá com certeza e não morrerá. 22Nenhum dos pecados que cometeu será lembrado contra ele. Viverá por causa da justiça que praticou.\n\n23Será que eu tenho prazer na morte do ímpio? — oráculo do Senhor Deus. Não desejo, antes, que mude de conduta e viva? 24Mas, se o justo desviar de sua justiça e praticar o mal, imitando todas as práticas detestáveis feitas pelo ímpio, poderá fazer isso e viver? Da justiça que ele praticou, nada mais será lembrado. Por causa da infidelidade e do pecado que cometeu, por causa disso morrerá. 25Mas vós andais dizendo: ‘A conduta do Senhor não é correta’.\n\nOuvi, vós da casa de Israel: É a minha conduta que não é correta, ou antes é a vossa conduta que não é correta? 26Quando um justo se desvia da justiça, pratica o mal e morre, é por causa do mal praticado que ele morre. 27Quando um ímpio se arrepende da maldade que praticou e observa o direito e a justiça, conserva a própria vida. 28Arrependendo-se de todos os seus pecados, com certeza viverá; não morrerá”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-14",
+        "2026-02-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 129(130), 1-2. 3-4. 5-6. 7-8 (R. 3)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Se levardes em conta nossas faltas, quem haverá de subsistir?",
+      "texto": "Das profundezas eu clamo a vós, Senhor, escutai a minha voz! Vossos ouvidos estejam bem atentos ao clamor da minha prece!\nSe levardes em conta nossas faltas, quem haverá de subsistir? Mas em vós se encontra o perdão, eu vos temo e em vós espero.\nNo Senhor ponho a minha esperança, espero em sua palavra. A minh’alma espera no Senhor, mais que o vigia pela aurora.\nEspere Israel pelo Senhor, mais que o vigia pela aurora! Pois no Senhor se encontra toda graça e copiosa redenção. Ele vem libertar a Israel de toda a sua culpa.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/lcPtjt4xBFM?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-14",
+        "2026-02-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Ez 18, 31",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Salve, ó Cristo, Imagem do Pai, a plena verdade nos comunicai!",
+      "texto": "Lançai para bem longe toda a vossa iniquidade! Criai em vós um novo espírito e um novo coração!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-14",
+        "2026-02-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 5, 20-26",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, disse Jesus aos seus discípulos: 20“Se a vossa justiça não for maior que a justiça dos mestres da Lei e dos fariseus, vós não entrareis no Reino dos Céus.\n\n21Vós ouvistes o que foi dito aos antigos: ‘Não matarás! Quem matar será condenado pelo tribunal’. 22Eu, porém, vos digo: todo aquele que se encoleriza com seu irmão será réu em juízo; quem disser ao seu irmão: ‘patife!’ será condenado pelo tribunal; quem chamar o irmão de ‘tolo’ será condenado ao fogo do inferno.\n\n23Portanto, quando tu estiveres levando a tua oferta para o altar, e ali te lembrares que teu irmão tem alguma coisa contra ti, 24deixa a tua oferta ali diante do altar, e vai primeiro reconciliar-te com o teu irmão. Só então vai apresentar a tua oferta.\n\n25Procura reconciliar-te com teu adversário, enquanto caminha contigo para o tribunal. Senão o adversário te entregará ao juiz, o juiz te entregará ao oficial de justiça, e tu serás jogado na prisão. 26Em verdade eu te digo: dali não sairás, enquanto não pagares o último centavo”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-14",
+        "2026-02-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 102, 2. 5",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Bendize, ó minha alma, ao Senhor, não te esqueças de nenhum de seus favores! De bens ele sacia tua vida, e te tornas sempre jovem como a águia!",
+      "textoLatim": "Benedic ánima mea Dómino, et noli oblivísci omnes retributiónes eius: et renovábitur, sicut áquilae, iuvéntus tua. (Ps. 102, 2. 5)",
+      "melodia": "https://gradualromano.com.br/a/6a-feira-da-1a-semana-da-quaresma-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-14",
+        "2026-02-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Acolhei, Senhor, com bondade estes dons para o sacrifício que nos reconcilia convosco e, no vosso grande amor, dai-nos de novo a salvação. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-14",
+        "2026-02-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Ez 33, 11",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Por minha vida, diz o Senhor: não quero a morte do pecador, mas que se converta e viva.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-14",
+        "2026-02-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 6, 11",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Apavorem-se os meus inimigos; com vergonha, se afastem depressa!",
+      "textoLatim": "Erubéscant, et conturbéntur omnes inimíci mei: avertántur retrórsum, et erubéscant valde velóciter. (Ps. 6, 11; ℣. Ps. 6, 2. 3. 4. 5. 6. 7)",
+      "melodia": "https://gradualromano.com.br/a/6a-feira-da-1a-semana-da-quaresma-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-14",
+        "2026-02-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor, este sacramento da santa ceia nos restaure, para que, purificados da antiga culpa, sejamos admitidos na comunhão do mistério da salvação. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-14",
+        "2026-02-27"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-02-27",
+      "slot": "",
+      "descricao": "Memória facultativa de São Gregório de Narek comemorada; o PT não traz textos próprios — conteúdo é o da féria (melodia aponta para “6a-feira-da-1a-semana-da-quaresma”). Bloco de UI “Abstinência de carne” ignorado."
+    },
+    {
+      "data": "2025-03-14",
+      "slot": "",
+      "descricao": "Textos conferem com 2026 (diferenças menores de redação); em 2026 o PT lista memória facultativa São Gregório de Narek (sem textos próprios)."
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "slug": "tc-s16-seg",
+  "nome": "Segunda-feira da 16ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-16",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Mq 6, 1-4. 6-8",
+      "titulo": "Leitura da Profecia de Miqueias",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Miqueias\n\n1Ouvi o que diz o Senhor: “Levanta-te, convoca um julgamento perante os montes e faze que as colinas ouçam tua voz”.\n\n2Ouvi, montes, as razões do Senhor em juízo, escutai-o, fundamentos da terra; a pendência do Senhor é com seu povo, ele disputa em juízo contra Israel. 3“Povo meu, que é que te fiz? Em que te fui penoso? Responde-me. 4Eu te retirei da terra do Egito e te libertei da casa de servidão, e pus à tua frente Moisés, Aarão e Maria”.\n\n6“Que oferta farei ao Senhor, digna dele, ao ajoelhar-me diante do Deus altíssimo? Acaso oferecerei holocaustos e novilhos de um ano? 7Acaso agradam ao Senhor carneiros aos milhares e torrentes de óleo? Porventura ofertaria eu o meu primogênito, por um crime meu, o fruto do meu sangue pelos pecados da minha vida?” 8Foi-te revelado, ó homem, o que é o bem, e o que o Senhor exige de ti: principalmente praticar a justiça e amar a misericórdia, e caminhar solícito com teu Deus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-20"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Ex 14, 5-18",
+      "titulo": "Leitura do Livro do Êxodo",
+      "refrao": "",
+      "texto": "Leitura do Livro do Êxodo\n\nNaqueles dias, 5foi anunciado ao rei dos egípcios que o povo tinha fugido. Então, mudaram-se contra ele os sentimentos do Faraó e dos seus servos, os quais disseram: “Que fizemos? Como deixamos Israel escapar, privando-nos assim dos seus serviços?”\n\n6O Faraó mandou atrelar o seu carro e levou consigo o seu povo. 7Tomou seiscentos carros escolhidos e todos os carros do Egito, com os respectivos escudeiros. 8O Senhor endureceu o coração do Faraó, rei do Egito, que foi no encalço dos filhos de Israel, enquanto estes tinham saído de braço erguido.\n\n9Os egípcios perseguiram os filhos de Israel com todos os cavalos e carros do Faraó, seus cavaleiros e seu exército, e encontraram-nos acampados junto do mar, perto de Fiairot, defronte de Beel-Sefon.\n\n10Como o Faraó se aproximasse, levantando os olhos, os filhos de Israel viram os egípcios às suas costas. Aterrorizados, eles clamaram ao Senhor. 11E disseram a Moisés: “Foi por não haver sepulturas no Egito que tu nos trouxeste para morrermos no deserto? De que nos valeu ter sido tirados do Egito? 12Não era isso que te dizíamos lá: ‘Deixa-nos em paz servir os egípcios?’ Porque era muito melhor servir aos egípcios do que morrer no deserto”.\n\n13Moisés disse ao povo: “Não temais! Permanecei firmes, e vereis o que o Senhor fará hoje para vos salvar; os egípcios que hoje estais vendo, nunca mais os tornareis a ver. 14O Senhor combaterá por vós, e vós, ficai tranquilos”.\n\n15O Senhor disse a Moisés: “Por que clamas a mim por socorro? Dize aos filhos de Israel que se ponham em marcha. 16Quanto a ti, ergue a vara, estende o braço sobre o mar e divide-o, para que os filhos de Israel caminhem em seco pelo meio do mar.\n\n17De minha parte, endurecerei o coração dos egípcios, para que sigam atrás deles, e eu serei glorificado às custas do Faraó, e de todo o seu exército, dos seus carros e cavaleiros. 18E os egípcios saberão que eu sou o Senhor, quando eu for glorificado às custas do Faraó, dos seus carros e cavaleiros”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-21"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 49(50), 5-6. 8-9. 16bc-17. 21 e 23 (R. 23b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "A todo homem que procede retamente, eu mostrarei a salvação que vem de Deus.",
+      "texto": "“Reuni à minha frente os meus eleitos, que selaram a Aliança em sacrifícios!” Testemunha o próprio céu seu julgamento, porque Deus mesmo é juiz e vai julgar.\nEu não venho censurar teus sacrifícios, pois sempre estão perante mim teus holocaustos; não preciso dos novilhos de tua casa nem dos carneiros que estão nos teus rebanhos.\n“Como ousas repetir os meus preceitos e trazer minha Aliança em tua boca? Tu que odiaste minhas leis e meus conselhos e deste as costas às palavras dos meus lábios!\nDiante disso que fizeste, eu calarei? Acaso pensas que eu sou igual a ti? É disso que te acuso e repreendo e manifesto essas coisas aos teus olhos.\nQuem me oferece um sacrifício de louvor, este sim é que me honra de verdade. A todo homem que procede retamente, eu mostrarei a salvação que vem de Deus”.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/n9gLhsNDNJs?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-20"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Ex 15, 1-2. 3-4. 5-6 (R. 1a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Ao Senhor quero cantar, pois fez brilhar a sua glória!",
+      "texto": "Ao Senhor quero cantar, pois fez brilhar a sua glória: precipitou no mar Vermelho o cavalo e o cavaleiro! O Senhor é minha força, é a razão do meu cantar, pois foi ele neste dia para mim libertação! Ele é meu Deus e o louvarei, Deus de meu pai e o honrarei.\nO Senhor é um Deus guerreiro, o seu nome é “Onipotente”: os soldados e os carros do Faraó jogou no mar, seus melhores capitães afogou no mar Vermelho.\nAfundaram como pedras e as ondas os cobriram. Ó Senhor, o vosso braço é duma força insuperável! Ó Senhor, o vosso braço esmigalhou os inimigos!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/6D2U92Lxkn0?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-21"
+      ],
+      "observacao": "Ferial I. Cântico de Êxodo 15."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 94, 8ab",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Oxalá ouvísseis hoje a sua voz: Não fecheis os corações como em Meriba!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-20",
+        "2025-07-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 12, 38-42",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 38alguns mestres da Lei e fariseus disseram a Jesus: “Mestre, queremos ver um sinal realizado por ti”. 39Jesus respondeu-lhes: “Uma geração má e adúltera busca um sinal, mas nenhum sinal lhe será dado, a não ser o sinal do profeta Jonas. 40Com efeito, assim como Jonas esteve três dias e três noites no ventre da baleia, assim também o Filho do Homem estará três dias e três noites no seio da terra. 41No dia do juízo, os habitantes de Nínive se levantarão contra essa geração e a condenarão, porque se converteram diante da pregação de Jonas. E aqui está quem é maior do que Jonas. 42No dia do juízo, a rainha do Sul se levantará contra essa geração, e a condenará, porque veio dos confins da terra para ouvir a sabedoria de Salomão. E aqui está quem é maior do que Salomão”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-20",
+        "2025-07-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 50, 21",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "E aceitareis o verdadeiro sacrifício, os holocaustos e oblações em vosso altar!",
+      "textoLatim": "Acceptábis sacrifícium iustítiae, oblatiónes et holocáusta, super altáre tuum, Dómine. (Ps. 50, 21; ℣. Ps. 50, 3a. 10. 12. 13. 14. 15. 17. 19. 20)",
+      "melodia": "https://gradualromano.com.br/a/16o-domingo-do-tempo-comum-comunhao-ab",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-07-24",
+        "2026-07-20"
+      ],
+      "observacao": "Gradual da comunhão no ciclo A; forma A/B (melodia \"comunhao-ab\")."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 50, 21",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "E aceitareis o verdadeiro sacrifício, os holocaustos e oblações em vosso altar!",
+      "textoLatim": "Acceptábis sacrifícium iustítiae, oblatiónes et holocáusta, super altáre tuum, Dómine. (Ps. 50, 21; ℣. Ps. 50, 3a. 10. 12. 13. 14. 15. 17. 19. 20)",
+      "melodia": "https://gradualromano.com.br/a/16o-domingo-do-tempo-comum-comunhao-ab",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-07-24",
+        "2026-07-20"
+      ],
+      "observacao": "Gradual da comunhão no ciclo B; forma A/B (melodia \"comunhao-ab\")."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-07-20",
+      "slot": "memoria",
+      "descricao": "Memória facultativa de Santo Apolinário (ordemDestaque 8) comemorada sem texto próprio no PT; conteúdo todo na féria."
+    },
+    {
+      "data": "2025-07-21",
+      "slot": "memoria",
+      "descricao": "Memória facultativa de São Lourenço de Bríndisi (ordemDestaque 8) comemorada sem texto próprio no PT; conteúdo todo na féria."
+    }
+  ]
+}

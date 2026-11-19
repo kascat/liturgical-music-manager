@@ -1,0 +1,226 @@
+{
+  "slug": "santa-isabel-da-hungria-religiosa",
+  "nome": "Santa Isabel da Hungria, religiosa",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Mt 25, 34. 36. 40",
+      "titulo": "Antífona de entrada (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Vinde, benditos do meu Pai, diz o Senhor. Estava doente e me visitastes. Em verdade vos digo: todas as vezes que fizestes isso a um destes pequeninos que são meus irmãos, foi a mim que o fizestes.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-17"
+      ],
+      "observacao": "Redação anterior (2022-11-17 / 2023-11-17): “Vinde, benditos de meu Pai, diz o Senhor: eu estava doente e me visitastes. Em verdade vos digo: tudo o que fizestes ao menor dos meus irmãos, foi a mim que o fizestes.”"
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 111, 9",
+      "titulo": "Antífona de entrada (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Ele reparte com os pobres os seus bens, permanece para sempre o bem que fez e crescerão a sua glória e seu poder.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-17"
+      ],
+      "observacao": "Opção exibida pelo PT apenas em 2025-11-17.",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 118, 75 e 120",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Sei que os vossos julgamentos são corretos, e com justiça me provastes, ó Senhor! Perante vós sinto tremer a minha carne, porque temo vosso justo julgamento! Sl. Feliz o homem sem pecado em seu caminho, que na lei do Senhor Deus vai progredindo!",
+      "textoLatim": "Cognóvi Dómine, quia aéquitas iudícia tua, et in veritáte tua humiliásti me: confíge timóre tuo carnes meas, a mandátis tuis non me repéllas. Ps. Beáti immaculáti in via: qui ámbulant in lege Dómini. (Ps. 118, 75 et 120)",
+      "melodia": "https://gradualromano.com.br/a/santa-isabel-da-hungria-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-11-17",
+        "2023-11-17",
+        "2025-11-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, que destes a Santa Isabel da Hungria o dom de reconhecer e venerar o Cristo nos pobres, concedei-nos, por sua intercessão, servir os necessitados e aflitos com incansável caridade. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-17"
+      ],
+      "observacao": "Redação anterior (2022-11-17 / 2023-11-17): “…concedei-nos, por sua intercessão, servir os pobres e aflitos com incansável caridade. Por nosso Senhor Jesus Cristo, vosso Filho, na unidade do Espírito Santo.”"
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 44, 3",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Sois tão belo, o mais belo entre os filhos dos homens! Vossos lábios espalham a graça, o encanto, porque Deus, para sempre, vos deu sua bênção.",
+      "textoLatim": "Diffúsa est grátia in lábiis tuis: proptérea benedíxit te Deus in aetérnum, et in saéculum saéculi. (Ps. 44, 3)",
+      "melodia": "https://gradualromano.com.br/a/santa-isabel-da-hungria-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-11-17",
+        "2025-11-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Recebei, Senhor, os dons do vosso povo e concedei a nós, que recordamos a obra da imensa caridade do vosso Filho, ser confirmados, a exemplo de Santa Isabel da Hungria, no amor a vós e ao próximo. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-17"
+      ],
+      "observacao": "Redação anterior (2022-11-17 / 2023-11-17): “Recebei, ó Pai, os dons do vosso povo, para que, recordando a imensa misericórdia do vosso Filho, sejamos confirmados no amor a Deus e ao próximo, a exemplo dos vossos Santos.”"
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Jo 15, 13",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Ninguém tem maior amor do que aquele que dá a vida por seus amigos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-17"
+      ],
+      "observacao": "Redação anterior (2022-11-17 / 2023-11-17): “Não há maior prova de amor que dar a vida pelos amigos.”"
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Jo 13, 35",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Nisto todos saberão que vós sois os meus discípulos, se vos amardes uns aos outros, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-17"
+      ],
+      "observacao": "Redação anterior (2022-11-17 / 2023-11-17): “Por este sinal sereis reconhecidos como meus discípulos, se vos amardes uns aos outros, diz o Senhor.”",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 44, 8",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Vós amais a justiça e odiais a maldade. É por isso que Deus vos ungiu com seu óleo, deu-vos mais alegria que aos vossos amigos.",
+      "textoLatim": "Dilexísti iustítiam, et odísti iniquitátem: proptérea unxit te Deus, Deus tuus. (Ps. 44, 8; ℣. Ps. 44, 2ab. 11. 12. 13. 14. 15. 16)",
+      "melodia": "https://gradualromano.com.br/a/santa-isabel-da-hungria-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-17"
+      ],
+      "observacao": "Redação anterior (2022-11-17 / 2023-11-17) terminava em “…vos ungiu com seu óleo.”"
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão (opção 1)",
+      "refrao": "",
+      "texto": "Revigorados por estes sagrados mistérios, concedei-nos, Senhor, seguir o exemplo de Santa Isabel da Hungria, que vos serviu com filial constância e se dedicou ao vosso povo com imensa caridade. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-17"
+      ],
+      "observacao": "Redação anterior (2022-11-17): “Renovados por estes sagrados mistérios, concedei-nos, ó Deus, seguir o exemplo de Santa Isabel da Hungria…”"
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão (opção 2)",
+      "refrao": "",
+      "texto": "Alimentados com as delícias do sacramento da salvação, suplicamos vossa bondade, Senhor, para que, imitando a caridade de Santa Isabel da Hungria, participemos também de sua glória. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-17"
+      ],
+      "observacao": "Presente também em 2022-11-17 (iniciando por “Tendo participado com alegria do banquete da salvação…”).",
+      "opcao": 1
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-11-17",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras ferais do dia (1Mc 1,10-15.41-43.54-57.62-64 / Sl 118 / Jo 8,12 / Lc 18,35-43 — segunda da 33ª semana, ano I) atribuídas a tc-s33-seg. Confirmado: em 2022-11-17 (qui, ano II) e 2023-11-17 (sex, ano I) as leituras também eram as ferais do respectivo dia. O santo tem apenas antífonas e orações próprias."
+    },
+    {
+      "data": "2025-11-17",
+      "slot": "coleta/oferendas/apos_comunhao/comunhao",
+      "descricao": "Textos próprios com redação oficial mais recente em 2025; as ocorrências de 2022/2023 traziam redação anterior (ver observacao de cada item). Mantida a versão mais recente."
+    }
+  ]
+}

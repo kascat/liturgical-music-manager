@@ -1,0 +1,126 @@
+{
+  "slug": "tc-s7-qui",
+  "nome": "Quinta-feira da 7ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Eclo 5, 1-10",
+      "titulo": "Leitura do Livro do Eclesiástico",
+      "refrao": "",
+      "texto": "Leitura do Livro do Eclesiástico\n\n1Não confies nas tuas riquezas e não digas: “Basta-me viver!” 2Não deixes que tua força te leve a seguir as paixões do coração. 3Não digas: “Quem terá poder sobre mim?” ou: “Quem me fará prestar contas das minhas ações?”, pois o Senhor, com certeza, te castigará. 4Não digas: “Pequei, e que de mal me aconteceu?”, pois o Altíssimo é paciente. 5Não percas o temor por causa do perdão, cometendo pecado sobre pecado. 6Não digas: “A misericórdia do Senhor é grande, ele me perdoará a multidão dos meus pecados!”, 7pois dele procedem misericórdia e cólera, e sua ira se abate sobre os pecadores. 8Não demores em voltar para o Senhor, e não adies de um dia para outro, 9pois a sua cólera vem de repente e, no dia do castigo, serás aniquilado. 10Não te apoies em riquezas injustas, pois elas de nada te valerão no dia da desgraça.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-27"
+      ],
+      "observacao": "Variante ferial I (ano ímpar). Ferial II pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 1, 1-2. 3. 4 e 6 (R. Sl 39, 5a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "É feliz quem a Deus se confia!",
+      "texto": "Feliz é todo aquele que não anda conforme os conselhos dos perversos; que não entra no caminho dos malvados, nem junto aos zombadores vai sentar-se; mas encontra seu prazer na lei de Deus e a medita, dia e noite, sem cessar.\nEis que ele é semelhante a uma árvore, que à beira da torrente está plantada; ela sempre dá seus frutos a seu tempo, e jamais as suas folhas vão murchar. Eis que tudo o que ele faz vai prosperar,\nmas bem outra é a sorte dos perversos. Ao contrário, são iguais à palha seca espalhada e dispersada pelo vento. Pois Deus vigia o caminho dos eleitos, mas a estrada dos malvados leva à morte.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/FWWbu_brCCs?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-27"
+      ],
+      "observacao": "Variante ferial I (ano ímpar). Ferial II pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Tg 5, 1-6",
+      "titulo": "Leitura da Carta de São Tiago",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Tiago\n\n1E agora, ricos, chorai e gemei, por causa das desgraças que estão para cair sobre vós. 2Vossa riqueza está apodrecendo, e vossas roupas estão carcomidas pelas traças. 3Vosso ouro e vossa prata estão enferrujados, e a ferrugem deles vai servir de testemunho contra vós e devorar vossas carnes, como fogo! Amontoastes tesouros nos últimos dias. 4Vede: o salário dos trabalhadores que ceifaram os vossos campos, que vós deixastes de pagar, está gritando, e o clamor dos trabalhadores chegou aos ouvidos do Senhor todo-poderoso. 5Vós vivestes luxuosamente na terra, entregues à boa vida, cevando os vossos corações para o dia da matança. 6Condenastes o justo e o assassinastes; ele não resiste a vós.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-02-24",
+        "2024-05-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 48",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Felizes os humildes de espírito porque deles é o Reino dos Céus!",
+      "texto": "Este é o fim do que espera estultamente, o fim daqueles que se alegram com sua sorte; são um rebanho recolhido ao cemitério, e a própria morte é o pastor que os apascenta.\nSão empurrados e deslizam para o abismo. Logo seu corpo e seu semblante se desfazem, e entre os mortos fixarão sua morada. Deus, porém, me salvará das mãos da morte e junto a si me tomará em suas mãos.\nNão te inquietes, quando um homem fica rico e aumenta a opulência de sua casa; pois ao morrer não levará nada consigo, nem seu prestígio poderá acompanhá-lo.\nFelicitava-se a si mesmo enquanto vivo: “Todos te aplaudem, tudo bem, isto que é vida!” Mas vai-se ele para junto de seus pais, que nunca mais e nunca mais verão a luz!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/HNSa9STI9p4?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-02-24",
+        "2024-05-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "1Ts 2, 13",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Acolhei a palavra de Deus não como palavra humana, mas como mensagem de Deus, o que ela é, em verdade!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 9, 41-50",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, disse Jesus aos seus discípulos: 41“Quem vos der a beber um copo de água, porque sois de Cristo, não ficará sem receber a sua recompensa. 42E se alguém escandalizar um destes pequeninos que creem, melhor seria que fosse jogado no mar com uma pedra de moinho amarrada ao pescoço.\n\n43Se tua mão te leva a pecar, corta-a! 44É melhor entrar na Vida sem uma das mãos, do que, tendo as duas, ir para o inferno, para o fogo que nunca se apaga. 45Se teu pé te leva a pecar, corta-o! 46É melhor entrar na Vida sem um dos pés, do que, tendo os dois, ser jogado no inferno. 47Se teu olho te leva a pecar, arranca-o! É melhor entrar no Reino de Deus com um olho só, do que, tendo os dois, ser jogado no inferno, 48‘onde o verme deles não morre, e o fogo não se apaga’. 49Pois todos hão de ser salgados pelo fogo. 50Coisa boa é o sal. Mas se o sal se tornar insosso, com que lhe restituireis o tempero? Tende, pois, sal em vós mesmos e vivei em paz uns com os outros”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-27"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-02-27",
+      "slot": "",
+      "descricao": "Canônico criado do zero (em 2026 a quinta da 7ª semana do TC foi suprimida pela Quaresma). Féria ferial I: Eclo 5, 1-10 / Sl 1; falta o ferial II. Memória facultativa São Gregório de Narek (sem textos próprios). H1 do PT = “5ª feira da 7ª Semana do Tempo Comum”."
+    }
+  ]
+}

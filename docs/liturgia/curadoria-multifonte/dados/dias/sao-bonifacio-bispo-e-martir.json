@@ -1,0 +1,372 @@
+{
+  "slug": "sao-bonifacio-bispo-e-martir",
+  "nome": "São Bonifácio, bispo e mártir",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona de entrada (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Este santo lutou até à morte pela lei do seu Deus e não teve medo das ameaças dos ímpios, sua casa estava fundada sobre a rocha.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-05"
+      ],
+      "observacao": "Referência não indicada na fonte (Comum dos Mártires)."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sb 10, 12",
+      "titulo": "Antífona de entrada (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Um duro combate o Senhor deu-lhe enfrentar para que aprendesse a vencer, pois a sabedoria é em tudo a mais poderosa.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-05"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 118, 75. 120 e 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Sei que os vossos julgamentos são corretos, e com justiça me provastes, ó Senhor! Perante vós sinto tremer a minha carne, porque temo vosso justo julgamento! Sl. Feliz o homem sem pecado em seu caminho, que na lei do Senhor Deus vai progredindo!",
+      "textoLatim": "Loquébar de testimóniis tuis in conspéctu regum, et non confundébar: et meditábar in mandátis tuis, quae diléxi nimis. Ps. Beáti immaculáti in via: qui ámbulant in lege Dómini. (Ps. 118, 75. 120 et 1)",
+      "melodia": "https://gradualromano.com.br/a/sao-bonifacio-bispo-martir-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-05",
+        "2026-06-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Interceda por nós, Senhor, o mártir São Bonifácio, para que guardemos fielmente e proclamemos por nossas ações a fé que ele ensinou pela palavra e selou com o seu sangue. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 15, 7. 8",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Eu bendigo o Senhor, que me aconselha, e até de noite me adverte o coração. Tenho sempre o Senhor ante meus olhos, pois se o tenho a meu lado não vacilo.",
+      "textoLatim": "Benedícam Dóminum, qui mihi tríbuit intelléctum: providébam Deum in conspéctu meo semper: quóniam a dextris est mihi, ne commóvear. (Ps. 15, 7. 8)",
+      "melodia": "https://gradualromano.com.br/a/sao-bonifacio-bispo-martir-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-05",
+        "2026-06-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Santificai, Senhor, com vossa bênção, os dons que de vós recebemos e agora vos apresentamos; e acendei em nós o fogo do vosso amor que levou São Bonifácio a vencer os tormentos do martírio. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas (opção 2)",
+      "refrao": "",
+      "texto": "Aceitai, Senhor, os dons que trazemos na comemoração do vosso santo mártir Bonifácio; como foi preciosa diante de vós a efusão do seu sangue, assim também vos agrade a nossa oblação. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-05"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 16, 24",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Se alguém quer me seguir, renuncie a si mesmo, tome a sua cruz e me siga, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Mt 10, 39",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Quem perde a sua vida por causa de mim vai encontrá-la, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-05"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Mc 16, 17a. 18b",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Eis os sinais que acompanharão aqueles que crerem: expulsarão demônios em meu nome e quando impuserem as mãos sobre os enfermos, estes ficarão curados.",
+      "textoLatim": "Signa eos qui in me credunt, haec sequéntur: daemónia eícient: super aegros manus impónent, et bene habébunt. (Mc. 16, 17. 18; ℣. Ps. 33)",
+      "melodia": "https://gradualromano.com.br/a/sao-bonifacio-bispo-martir-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor, os sagrados mistérios que comungamos nos concedam a fortaleza de ânimo que levou o santo mártir Bonifácio a ser fiel no vosso serviço e vitorioso no martírio. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal (Tempo Pascal)",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. 4 Esd 2, 35",
+      "titulo": "Antífona de entrada (Missal, Tempo Pascal)",
+      "refrao": "",
+      "texto": "A luz eterna brilhará para os vossos santos, Senhor, e eles viverão pelos séculos sem fim, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-05"
+      ],
+      "observacao": "Formulário exibido pelo PT no Tempo Pascal (2025); provável Comum dos Mártires no Tempo Pascal."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal (Tempo Pascal)",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona de entrada (Missal, opção 2, Tempo Pascal)",
+      "refrao": "",
+      "texto": "Este é o homem que Deus não abandonou no dia do combate; logo será coroado, porque venceu, seguindo fielmente os mandamentos do Senhor, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-05"
+      ],
+      "observacao": "Sem referência indicada na fonte.",
+      "opcao": 1
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "Tempo Pascal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta (Tempo Pascal)",
+      "refrao": "",
+      "texto": "Ó Deus, para glorificar a vossa Igreja, honrastes São Bonifácio com a palma do martírio; concedei-nos propício que, assim como ele imitou a paixão do Senhor, também nós, seguindo seus passos, mereçamos chegar às alegrias eternas. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-05"
+      ],
+      "observacao": "Orações exibidas pelo PT no Tempo Pascal (2025), distintas das de 2024/2026 (Tempo Comum)."
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "Tempo Pascal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas (Tempo Pascal)",
+      "refrao": "",
+      "texto": "Aceitai, Senhor, o sacrifício de reconciliação e louvor que vos oferecemos na comemoração do santo mártir Bonifácio, para que nos obtenha o perdão e nos faça viver em contínua ação de graças. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal (Tempo Pascal)",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 12, 24",
+      "titulo": "Antífona da Comunhão (Missal, Tempo Pascal)",
+      "refrao": "",
+      "texto": "Se o grão de trigo que cai na terra não morre, ele continua só um grão de trigo; mas se morre, então produz muito fruto, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal (Tempo Pascal)",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 115, 15",
+      "titulo": "Antífona da Comunhão (Missal, opção 2, Tempo Pascal)",
+      "refrao": "",
+      "texto": "É sentida por demais pelo Senhor a morte dos seus santos, seus amigos, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-05"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual (Tempo Pascal)",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 63, 11",
+      "titulo": "Antífona da Comunhão (Gradual, Tempo Pascal)",
+      "refrao": "",
+      "texto": "O homem justo há de alegrar-se no Senhor e junto dele encontrará o seu refúgio, e os de reto coração triunfarão.",
+      "textoLatim": "Laetábitur iustus in Dómino, et sperábit in eo: et laudabúntur omnes recti corde, allelúia, allelúia. (Ps. 63, 11; ℣. Ps. 33, 2. 6. 7. 15. 16. 17. 18. 19. 20. 21)",
+      "melodia": "https://gradualromano.com.br/a/santo-estanislau-bispo-e-martir-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-05"
+      ],
+      "observacao": "Melodia aponta para o Comum (Santo Estanislau) — indício de texto de Comum dos Mártires."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "Tempo Pascal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão (Tempo Pascal)",
+      "refrao": "",
+      "texto": "Recebemos, ó Deus, os dons celestes, alegrando-nos pela festa de hoje. Assim como anunciamos nesta Eucaristia a morte do vosso Filho, possamos participar, com os santos mártires, de sua ressurreição e de sua glória. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-05"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-06-05",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras ferais do dia (2Tm 3,10-17 / Sl 118 / Jo 14,23 / Mc 12,35-37) atribuídas à féria tc-s9-sex; o santo tem só antífonas/orações próprias."
+    },
+    {
+      "data": "2025-06-05",
+      "slot": "antifonas/orações",
+      "descricao": "No Tempo Pascal (2025-06-05) o PT exibiu para São Bonifácio um formulário distinto do usado no Tempo Comum (2024-06-05 e 2026-06-05): antífonas de entrada/comunhão e orações próprias do Tempo Pascal (provável Comum dos Mártires no Tempo Pascal). Preservados ambos os conjuntos; o de 2025 foi gravado como variante “(Tempo Pascal)”."
+    }
+  ]
+}

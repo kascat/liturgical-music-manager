@@ -1,0 +1,190 @@
+{
+  "slug": "tc-s4-qua",
+  "nome": "Quarta-feira da 4ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-16",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "2Sm 24, 2. 9-17",
+      "titulo": "Leitura do Segundo Livro de Samuel",
+      "refrao": "",
+      "texto": "Leitura do Segundo Livro de Samuel\n\nNaqueles dias, 2disse o rei Davi a Joab e aos chefes do seu exército que estavam com ele: “Percorre todas as tribos de Israel, desde Dã até Bersabeia, e faze o recenseamento do povo, de maneira que eu saiba o seu número”.\n\n9Joab apresentou ao rei o resultado do recenseamento do povo: havia em Israel oitocentos mil homens de guerra, que manejavam a espada; e, em Judá, quinhentos mil homens. 10Mas, depois que o povo foi recenseado, Davi sentiu remorsos e disse ao Senhor: “Cometi um grande pecado, ao fazer o que fiz. Mas perdoa a iniquidade do teu servo, porque procedi como um grande insensato”. 11Pela manhã, quando Davi se levantou, a palavra do Senhor tinha sido dirigida ao profeta Gad, vidente de Davi, nestes termos: 12“Vai dizer a Davi: Assim fala o Senhor: dou-te a escolher três coisas: escolhe aquela que queres que eu te envie”. 13Gad foi ter com Davi e referiu-lhe estas palavras, dizendo: “Que preferes: três anos de fome na tua terra, três meses de derrotas diante dos inimigos que te perseguem, ou três dias de peste no país? Reflete, pois e vê o que devo responder a quem me enviou”. 14Davi respondeu a Gad: “Estou em grande angústia. É melhor cair nas mãos do Senhor, cuja misericórdia é grande, do que cair nas mãos dos homens!”\n\n15E Davi escolheu a peste. Era o tempo da colheita do trigo. O Senhor mandou, então, a peste a Israel, desde aquela manhã até o dia fixado, de modo que morreram setenta mil homens da população, desde Dã até Bersabeia. 16Quando o anjo estendeu a mão para exterminar Jerusalém, o Senhor arrependeu-se desse mal e disse ao anjo que exterminava o povo: “Basta! Retira agora a tua mão!” O anjo estava junto à eira de Areuna, o jebuseu. 17Quando Davi viu o anjo que afligia o povo, disse ao Senhor: “Fui eu que pequei, eu é que tenho a culpa. Mas estes, que são como ovelhas, que fizeram? Peço-te que a tua mão se volte contra mim e contra a minha família!”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-05",
+        "2026-02-04"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 31(32), 1-2. 5. 6. 7 (R. cf. 5c)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Perdoai-me, Senhor, meu pecado!",
+      "texto": "Feliz o homem que foi perdoado e cuja falta já foi encoberta! Feliz o homem a quem o Senhor não olha mais como sendo culpado, e em cuja alma não há falsidade!\nEu confessei, afinal, meu pecado, e minha falta vos fiz conhecer. Disse: “Eu irei confessar meu pecado!” E perdoastes, Senhor, minha falta.\nTodo fiel pode, assim, invocar-vos, durante o tempo da angústia e aflição, porque, ainda que irrompam as águas, não poderão atingi-lo jamais.\nSois para mim proteção e refúgio; na minha angústia me haveis de salvar, e envolvereis a minha alma no gozo da salvação que me vem só de vós.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/8D8F-9LKnAA?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-05",
+        "2026-02-04"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Hb 12, 4-7. 11-15",
+      "titulo": "Leitura da Carta aos Hebreus",
+      "refrao": "",
+      "texto": "Leitura da Carta aos Hebreus\n\nIrmãos, 4vós ainda não resististes até ao sangue na vossa luta contra o pecado, 5e já esquecestes as palavras de encorajamento que vos foram dirigidas como a filhos: “Meu filho, não desprezes a educação do Senhor, não desanimes quando ele te repreende; 6pois o Senhor corrige a quem ele ama e castiga a quem aceita como filho”. 7É para a vossa educação que sofreis, e é como filhos que Deus vos trata. Pois qual é o filho a quem o pai não corrige? 11No momento mesmo, nenhuma correção parece alegrar, mas causa dor. Depois, porém, produz um fruto de paz e de justiça para aqueles que nela foram exercitados. 12Portanto, “firmai as mãos cansadas e os joelhos enfraquecidos; 13acertai os passos dos vossos pés”, para que não se extravie o que é manco, mas antes seja curado. 14Procurai a paz com todos, e a santificação, sem a qual ninguém verá o Senhor; 15cuidai para que ninguém abandone a graça de Deus. Que nenhuma raiz venenosa cresça no meio de vós, tumultuando e contaminando a comunidade.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-05"
+      ],
+      "observacao": "Variante ferial I (ano ímpar)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 102(103), 1-2. 13-14. 17-18a (R. cf. 17)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O amor do Senhor por quem o respeita é de sempre e para sempre.",
+      "texto": "Bendize, ó minha alma, ao Senhor, e todo o meu ser, seu santo nome! Bendize, ó minha alma, ao Senhor, não te esqueças de nenhum de seus favores!\nComo um pai se compadece de seus filhos, o Senhor tem compaixão dos que o temem. Porque sabe de que barro somos feitos, e se lembra de que apenas somos pó.\nMas o amor do Senhor Deus por quem o teme é de sempre e perdura para sempre; e também sua justiça se estende por gerações até os filhos de seus filhos, aos que guardam fielmente sua Aliança.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/HUNFopwKvs0?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-05"
+      ],
+      "observacao": "Variante ferial I (ano ímpar)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 10, 27",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Minhas ovelhas escutam minha voz; eu as conheço e elas me seguem.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-05",
+        "2026-02-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 6, 1-6",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 1Jesus foi a Nazaré, sua terra, e seus discípulos o acompanharam. 2Quando chegou o sábado, começou a ensinar na sinagoga. Muitos que o escutavam ficavam admirados e diziam: “De onde recebeu ele tudo isto? Como conseguiu tanta sabedoria? E esses grandes milagres que são realizados por suas mãos? 3Este homem não é o carpinteiro, filho de Maria e irmão de Tiago, de Joset, de Judas e de Simão? Suas irmãs não moram aqui conosco?” E ficaram escandalizados por causa dele. 4Jesus lhes dizia: “Um profeta só não é estimado em sua pátria, entre seus parentes e familiares”. 5E ali não pôde fazer milagre algum. Apenas curou alguns doentes, impondo-lhes as mãos. 6E admirou-se com a falta de fé deles. Jesus percorria os povoados das redondezas, ensinando.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-05",
+        "2026-02-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Mt 5, 8. 9. 10",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Bem-aventurados os puros no coração, pois eles verão a Deus. Bem-aventurados os que promovem a paz, pois eles serão chamados filhos de Deus. Bem-aventurados os perseguidos por causa da justiça, pois deles é o Reino dos Céus.",
+      "textoLatim": "Beáti mundo corde, quóniam ipsi Deum vidébunt: beáti pacífici, quóniam fílii Dei vocabúntur: beáti qui persecutiónem patiúntur propter iustítiam, quóniam ipsórum est regnum caelórum. (Mt. 5, 8. 9. 10; ℣. Ps. 33, vel Ps. 36, 1. 3. 16. 18. 19. 23. 27)",
+      "melodia": "https://gradualromano.com.br/a/4o-domingo-do-tempo-comum-comunhao-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-02-04"
+      ],
+      "observacao": "Ciclo A: gradual da comunhão = Mt 5, 8.9.10."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 30, 17-18",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Mostrai serena a vossa face ao vosso servo e salvai-me pela vossa compaixão. Não serei confundido, Senhor, porque vos invoquei.",
+      "textoLatim": "Illúmina fáciem tuam super servum tuum, et salvum me fac in tua misericórdia: Dómine, non confúndar, quóniam invocávi te. (Ps. 30, 17. 18; ℣. Ps. 30, 2. 3ab. 3cd. 4. 5. 6. 8ab. 15-16a)",
+      "melodia": "https://gradualromano.com.br/a/4o-domingo-do-tempo-comum-comunhao-bc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-02-03"
+      ],
+      "observacao": "Ciclo B: B/C compartilham o gradual da comunhão Sl 30,17-18 (`comunhao-bc`); só A diverge (Mt 5,8.9.10). PT-2021 (HTML antigo) não exibe o bloco do gradual; melodia confirmada nas férias irmãs de 2024 (ex.: 2024-02-01)."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 30, 17-18",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Mostrai serena a vossa face ao vosso servo e salvai-me pela vossa compaixão. Não serei confundido, Senhor, porque vos invoquei.",
+      "textoLatim": "Illúmina fáciem tuam super servum tuum, et salvum me fac in tua misericórdia: Dómine, non confúndar, quóniam invocávi te. (Ps. 30, 17. 18; ℣. Ps. 30, 2. 3ab. 3cd. 4. 5. 6. 8ab. 15-16a)",
+      "melodia": "https://gradualromano.com.br/a/4o-domingo-do-tempo-comum-comunhao-bc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-05"
+      ],
+      "observacao": "Ciclo B/C: gradual da comunhão = Sl 30, 17-18 (varia por ciclo na 4ª semana do TC)."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-02-05",
+      "slot": "",
+      "descricao": "Memória de Santa Águeda: antífonas/orações próprias no slug do santo; leituras FERAIS (Hb 12,4-7.11-15 / Sl 102 / Mc 6,1-6) → cá. Adicionada variante ferial I."
+    },
+    {
+      "data": "2025-02-05",
+      "slot": "antifona_comunhao",
+      "descricao": "Gradual da comunhão da 4ª semana varia por CICLO: A = Mt 5,8.9.10 (comunhao-a); B/C = Sl 30,17-18 (comunhao-bc). Variante C adicionada; base convertida em ciclo A."
+    }
+  ]
+}

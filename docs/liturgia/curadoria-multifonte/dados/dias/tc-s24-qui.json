@@ -1,0 +1,120 @@
+{
+  "slug": "tc-s24-qui",
+  "nome": "Quinta-feira da 24ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Cor 15, 1-11",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\n1Irmãos, quero lembrar-vos o evangelho que vos preguei e que recebestes, e no qual estais firmes. 2Por ele sois salvos, se o estais guardando tal qual vos foi pregado por mim. De outro modo, teríeis abraçado a fé em vão.\n\n3Com efeito, transmiti-vos, em primeiro lugar, aquilo que eu mesmo tinha recebido, a saber: que Cristo morreu por nossos pecados, segundo as Escrituras; 4que foi sepultado; que, ao terceiro dia, ressuscitou, segundo as Escrituras; 5e que apareceu a Cefas e, depois, aos Doze. 6Mais tarde, apareceu a mais de quinhentos irmãos, de uma vez. Destes, a maioria ainda vive e alguns já morreram. 7Depois, apareceu a Tiago e, depois, apareceu aos apóstolos todos juntos. 8Por último, apareceu também a mim, como a um abortivo.\n\n9Na verdade, eu sou o menor dos apóstolos, nem mereço o nome de apóstolo, porque persegui a Igreja de Deus. 10É pela graça de Deus que eu sou o que sou. Sua graça para comigo não foi estéril: prova é que tenho trabalhado mais do que os outros apóstolos – não propriamente eu, mas a graça de Deus comigo.\n\n11É isso, em resumo, o que eu e eles temos pregado e é isso o que crestes.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-17"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "1Tm 4, 12-16",
+      "titulo": "Leitura da Primeira Carta de São Paulo a Timóteo",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo a Timóteo\n\nCaríssimo, 12ninguém te despreze por seres jovem. Pelo contrário, serve de exemplo para os fiéis, na palavra, na conduta, na caridade, na fé, na pureza. 13Até que eu chegue, dedica-te à leitura, à exortação, ao ensino. 14Não descuides o dom da graça que tu tens e que te foi dada por indicação da profecia, acompanhada da imposição das mãos do presbitério.\n\n15Com perseverança, põe estas coisas em prática, para que todos vejam o teu progresso. 16Cuida de ti mesmo e daquilo que ensinas. Mostra-te perseverante. Assim te salvarás a ti mesmo e também àqueles que te escutam.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-18"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 117(118), 1-2. 16ab-17. 28 (R. 1)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Dai graças ao Senhor, porque ele é bom!",
+      "texto": "Dai graças ao Senhor, porque ele é bom. “Eterna é a sua misericórdia!” A casa de Israel agora o diga: “Eterna é a sua misericórdia!”\nA mão direita do Senhor fez maravilhas, a mão direita do Senhor me levantou, a mão direita do Senhor fez maravilhas! Não morrerei, mas ao contrário, viverei para cantar as grandes obras do Senhor!\nVós sois meu Deus, eu vos bendigo e agradeço! Vós sois meu Deus, eu vos exalto com louvores!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/qS3FJuBEbbI?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-17"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 110(111), 7-8. 9. 10 (R. 2a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Grandiosas são as obras do Senhor!",
+      "texto": "Suas obras são verdade e são justiça, seus preceitos, todos eles, são estáveis, confirmados para sempre e pelos séculos, realizados na verdade e retidão.\nEnviou libertação para o seu povo, confirmou sua Aliança para sempre. Seu nome é santo e é digno de respeito.\nTemer a Deus é o princípio do saber, e é sábio todo aquele que o pratica. Permaneça eternamente o seu louvor.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/R3CLbNbRLvQ?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-18"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 11, 28",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Vinde a mim, todos vós que estais cansados, e descanso eu vos darei, diz o Senhor!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-18",
+        "2026-09-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 7, 36-50",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 36um fariseu convidou Jesus para uma refeição em sua casa. Jesus entrou na casa do fariseu e pôs-se à mesa. 37Certa mulher, conhecida na cidade como pecadora, soube que Jesus estava à mesa, na casa do fariseu. Ela trouxe um frasco de alabastro com perfume, 38e, ficando por detrás, chorava aos pés de Jesus; com as lágrimas começou a banhar-lhe os pés, enxugava-os com os cabelos, cobria-os de beijos e os ungia com o perfume.\n\n39Vendo isso, o fariseu que o havia convidado ficou pensando: “Se este homem fosse um profeta, saberia que tipo de mulher está tocando nele, pois é uma pecadora”.\n\n40Jesus disse então ao fariseu: “Simão, tenho uma coisa para te dizer”. Simão respondeu: “Fala, mestre!” 41“Certo credor tinha dois devedores; um lhe devia quinhentas moedas de prata, o outro cinquenta. 42Como não tivessem com que pagar, o homem perdoou os dois. Qual deles o amará mais?” 43Simão respondeu: “Acho que é aquele ao qual perdoou mais”. Jesus lhe disse: “Tu julgaste corretamente”.\n\n44Então Jesus virou-se para a mulher e disse a Simão: “Estás vendo esta mulher? Quando entrei em tua casa, tu não me ofereceste água para lavar os pés; ela, porém, banhou meus pés com lágrimas e enxugou-os com os cabelos. 45Tu não me deste o beijo de saudação; ela, porém, desde que entrei, não parou de beijar meus pés. 46Tu não derramaste óleo na minha cabeça; ela, porém, ungiu meus pés com perfume. 47Por esta razão, eu te declaro: os muitos pecados que ela cometeu estão perdoados porque ela mostrou muito amor. Aquele a quem se perdoa pouco mostra pouco amor”. 48E Jesus disse à mulher: “Teus pecados estão perdoados”. 49Então, os convidados começaram a pensar: “Quem é este que até perdoa pecados?” 50Mas Jesus disse à mulher: “Tua fé te salvou. Vai em paz!”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-18",
+        "2026-09-17"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

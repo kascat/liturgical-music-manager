@@ -1,0 +1,462 @@
+{
+  "slug": "tc-s14-dom",
+  "nome": "Domingo da 14ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 47, 10-11",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Recebemos, Senhor, vossa misericórdia no meio do vosso templo. Como vosso nome, ó Deus, assim vosso louvor ressoa até os confins da terra; vossa destra está cheia de justiça.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-05",
+        "2025-07-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 47, 10-11; Cf. LH: Sl 47, 2. 3a",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Recebemos, Senhor, vossa misericórdia no meio do vosso templo. Como vosso nome, ó Deus, assim vosso louvor ressoa até os confins da terra; vossa destra está cheia de justiça. Sl. Grande é o Senhor e muito digno de louvores na cidade onde ele mora. Seu monte santo, esta colina encantadora.",
+      "textoLatim": "Suscépimus, Deus, misericórdiam tuam in médio templi tui: secúndum nomen tuum Deus, ita et laus tua in fines terrae: iustítia plena est déxtera tua. Ps. Magnus Dóminus et laudábilis nimis: in civitáte Dei nostri, in monte sancto eius. (Ps. 47, 10. 11 et 2)",
+      "melodia": "https://gradualromano.com.br/a/14o-domingo-do-tempo-comum-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-05",
+        "2025-07-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, pela humilhação do vosso Filho reerguestes o mundo decaído, dai-nos uma santa alegria, para que, livres da servidão do pecado, cheguemos à felicidade eterna. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-05",
+        "2025-07-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Zc 9, 9-10",
+      "titulo": "Leitura da Profecia de Zacarias",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Zacarias\n\nAssim diz o Senhor: 9“Exulta, cidade de Sião! Rejubila, cidade de Jerusalém. Eis que vem teu rei ao teu encontro; ele é justo, ele salva; é humilde e vem montado num jumento, um potro, cria de jumenta. 10Eliminará os carros de Efraim, os cavalos de Jerusalém; ele quebrará o arco de guerreiro, anunciará a paz às nações. Seu domínio se estenderá de um mar a outro mar, e desde o rio até aos confins da terra”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "refrao": "",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-06"
+      ],
+      "observacao": "",
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Is 66, 10-14c",
+      "titulo": "Leitura do Livro do Profeta Isaías",
+      "texto": "Leitura do Livro do Profeta Isaías\n\nAlegrai-vos com Jerusalém e exultai com ela, 10todos vós que a amais; tomai parte em seu júbilo, todos vós que choráveis por ela,\n\n11 para poderdes sugar e saciar-vos ao seio de sua consolação, e aleitar-vos e deliciar-vos aos úberes de sua glória.\n\n12Isto diz o Senhor: “Eis que farei correr para ela a paz como um rio e a glória das nações como torrente transbordante. Sereis amamentados, carregados ao colo e acariciados sobre os joelhos.\n\n13Como uma mãe que acaricia o filho, assim eu vos consolarei; e sereis consolados em Jerusalém.\n\n14cTudo isso haveis de ver e o vosso coração exultará, e o vosso vigor se renovará como a relva do campo. A mão do Senhor se manifestará em favor de seus servos”."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Sl 144(145), 1-2. 8-9. 10-11. 13cd-14 (R. 1b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Bendirei, eternamente, vosso nome, ó Senhor!",
+      "texto": "Ó meu Deus, quero exaltar-vos, ó meu Rei, e bendizer o vosso nome pelos séculos. Todos os dias haverei de bendizer-vos, hei de louvar o vosso nome para sempre.\nMisericórdia e piedade é o Senhor, ele é amor, é paciência, é compaixão. O Senhor é muito bom para com todos, sua ternura abraça toda criatura.\nQue vossas obras, ó Senhor, vos glorifiquem, e os vossos santos com louvores vos bendigam! Narrem a glória e o esplendor do vosso reino e saibam proclamar vosso poder!\nO Senhor é amor fiel em sua palavra, é santidade em toda obra que ele faz. Ele sustenta todo aquele que vacila e levanta todo aquele que tombou.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/LwvmJdYnpn0?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "refrao": "Aclamai o Senhor Deus, ó terra inteira.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-06"
+      ],
+      "observacao": "",
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Sl 65(66), 1-3a. 4-5. 6-7a. 16. 20 (R. 1)",
+      "titulo": "Salmo Responsorial",
+      "texto": "Aclamai o Senhor Deus, ó terra inteira, cantai salmos a seu nome glorioso, dai a Deus a mais sublime louvação! Dizei a Deus: “Como são grandes vossas obras!”\nToda a terra vos adore com respeito e proclame o louvor de vosso nome!” Vinde ver todas as obras do Senhor: seus prodígios estupendos entre os homens!\nO mar ele mudou em terra firme, e passaram pelo rio a pé enxuto. Exultemos de alegria no Senhor! Ele domina para sempre com poder!\nTodos vós que a Deus temeis, vinde escutar: vou contar-vos todo bem que ele me fez! Bendito seja o Senhor Deus que me escutou, não rejeitou minha oração e meu clamor, nem afastou longe de mim o seu amor!",
+      "video": "https://www.youtube.com/embed/kV2dhmdOCDE?rel=0"
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Rm 8, 9. 11-13",
+      "titulo": "Leitura da Carta de São Paulo aos Romanos",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Romanos\n\nIrmãos: 9Vós não viveis segundo a carne, mas segundo o espírito, se realmente o Espírito de Deus mora em vós. Se alguém não tem o Espírito de Cristo, não pertence a Cristo.\n\n11E, se o Espírito daquele que ressuscitou Jesus dentre os mortos mora em vós, então aquele que ressuscitou Jesus Cristo dentre os mortos vivificará também vossos corpos mortais por meio do seu Espírito que mora em vós. 12Portanto, irmãos, temos uma dívida, mas não para com a carne, para vivermos segundo a carne. 13Pois, se viverdes segundo a carne, morrereis, mas se, pelo espírito, matardes o procedimento carnal, então vivereis.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "refrao": "",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-06"
+      ],
+      "observacao": "",
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Gl 6, 14-18",
+      "titulo": "Leitura da Carta de São Paulo aos Gálatas",
+      "texto": "Leitura da Carta de São Paulo aos Gálatas\n\nIrmãos: 14 Quanto a mim, que eu me glorie somente da cruz do Senhor nosso, Jesus Cristo. Por ele, o mundo está crucificado para mim, como eu estou crucificado para o mundo.\n\n15 Pois nem a circuncisão, nem a incircuncisão têm valor; o que conta é a criação nova.\n\n16 E para todos os que seguirem esta norma, como para o Israel de Deus, paz e misericórdia.\n\n17 Doravante, que ninguém me moleste, pois eu trago em meu corpo as marcas de Jesus.\n\n18 Irmãos, a graça do Senhor nosso, Jesus Cristo, esteja convosco. Amém!"
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Mt 11, 25",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Eu te louvo, ó Pai Santo, Deus do céu, Senhor da terra; os mistérios do teu Reino aos pequenos, Pai, revelas!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-06"
+      ],
+      "observacao": "",
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Cl 3, 15a. 16a",
+      "titulo": "Aclamação ao Evangelho",
+      "texto": "A paz de Cristo reine em vossos corações; ricamente habite em vós sua palavra!"
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Mt 11, 25-30",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, Jesus pôs-se a dizer: 25“Eu te louvo, ó Pai, Senhor do céu e da terra, porque escondeste estas coisas aos sábios e entendidos e as revelaste aos pequeninos. 26Sim, Pai, porque assim foi do teu agrado. 27Tudo me foi entregue por meu Pai, e ninguém conhece o Filho, senão o Pai, e ninguém conhece o Pai, senão o Filho e aquele a quem o Filho o quiser revelar. 28Vinde a mim todos vós que estais cansados e fatigados sob o peso dos vossos fardos, e eu vos darei descanso. 29Tomai sobre vós o meu jugo e aprendei de mim, porque sou manso e humilde de coração, e vós encontrareis descanso. 30Pois o meu jugo é suave e o meu fardo é leve”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "refrao": "",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-06"
+      ],
+      "observacao": "",
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Lc 10, 1-12. 17-20",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 1 o Senhor escolheu outros setenta e dois discípulos e os enviou dois a dois, na sua frente, a toda cidade e lugar aonde ele próprio devia ir.2E dizia-lhes: “A messe é grande, mas os trabalhadores são poucos. Por isso, pedi ao dono da messe que mande trabalhadores para a colheita.3Eis que vos envio como cordeiros para o meio de lobos.4Não leveis bolsa, nem sacola, nem sandálias, e não cumprimenteis ninguém pelo caminho!5Em qualquer casa em que entrardes, dizei primeiro: ‘A paz esteja nesta casa!’6Se ali morar um amigo da paz, a vossa paz repousará sobre ele; se não, ela voltará para vós.7Permanecei naquela mesma casa, comei e bebei do que tiverem, porque o trabalhador merece o seu salário. Não passeis de casa em casa.8Quando entrardes numa cidade e fordes bem recebidos, comei do que vos servirem,9curai os doentes que nela houver e dizei ao povo: ‘O Reino de Deus está próximo de vós’.10Mas, quando entrardes numa cidade e não fordes bem recebidos, saindo pelas ruas, dizei:11‘Até a poeira de vossa cidade, que se apegou aos nossos pés, sacudimos contra vós’. No entanto, sabei que o Reino de Deus está próximo!12Eu vos digo que, naquele dia, Sodoma será tratada com menos rigor do que essa cidade”.17Os setenta e dois voltaram muito contentes, dizendo: “Senhor, até os demônios nos obedeceram por causa do teu nome”.18Jesus respondeu: “Eu vi Satanás cair do céu, como um relâmpago.19Eu vos dei o poder de pisar em cima de cobras e escorpiões e sobre toda a força do inimigo. E nada vos poderá fazer mal.20Contudo, não vos alegreis porque os espíritos vos obedecem. Antes, ficai alegres porque vossos nomes estão escritos no céu”."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 17, 28. 32a",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Pois salvais, ó Senhor Deus, o povo humilde, mas os olhos dos soberbos humilhais. Quem é deus além de Deus nosso Senhor?",
+      "textoLatim": "Populum húmilem salvum fácies, Dómine, et óculos superbórum humiliábis: quóniam quis Deus praeter te, Dómine? (Ps. 17, 28. 32)",
+      "melodia": "https://gradualromano.com.br/a/14o-domingo-do-tempo-comum-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-05",
+        "2025-07-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Fazei, Senhor, que este sacrifício celebrado em honra do vosso nome, nos purifique e nos leve, cada vez mais, a viver a vida do vosso reino. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-05",
+        "2025-07-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 33, 9",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Provai e vede quão suave é o Senhor. Feliz o homem que tem nele o seu refúgio!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-05",
+        "2025-07-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 11, 28",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Vinde a mim todos vós que estais cansados e fatigados, e eu vos darei descanso, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-05",
+        "2025-07-06"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 33, 9",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Provai e vede quão suave é o Senhor. Feliz o homem que tem nele o seu refúgio!",
+      "textoLatim": "Gustáte et vidéte, quóniam suávis est Dóminus: beátus vir, qui sperat in eo. (Ps. 33, 9; ℣. Ps. 33, praeter ℣. 9)",
+      "melodia": "https://gradualromano.com.br/a/14o-domingo-do-tempo-comum-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-05",
+        "2025-07-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Nós vos pedimos, Senhor, que, enriquecidos por essa tão grande dádiva, possamos colher os frutos da salvação sem jamais cessar vosso louvor. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-05",
+        "2025-07-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Ez 2, 2-5",
+      "titulo": "Leitura da Profecia de Ezequiel",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Ezequiel\n\nNaqueles dias, depois de me ter falado, entrou em mim um espírito que me pôs de pé. Então, eu ouvi aquele que me falava, 3o qual me disse: “Filho do homem, eu te envio aos israelitas, nação de rebeldes, que se afastaram de mim. Eles e seus pais se revoltaram contra mim até ao dia de hoje. 4A estes filhos de cabeça dura e coração de pedra, vou-te enviar, e tu lhes dirás: ʽAssim diz o Senhor Deusʼ. 5Quer te escutem, quer não – pois são um bando de rebeldes – ficarão sabendo que houve entre eles um profeta”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-07-07"
+      ],
+      "observacao": "Ciclo B. Em 2021-07-04 não ocorreu: a data foi assumida por São Pedro e São Paulo, Apóstolos."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Sl 122",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Os nossos olhos, estão fitos no Senhor: tende piedade, ó Senhor tende piedade!",
+      "texto": "Eu levanto os meus olhos para vós, que habitais nos altos céus. Como os olhos dos escravos estão fitos nas mãos do seu senhor.\n\nComo os olhos das escravas estão fitos nas mãos de sua senhora, assim os nossos olhos, no Senhor, até de nós ter piedade.\n\nTende piedade, ó Senhor, tende piedade; já é demais esse desprezo! Estamos fartos do escárnio dos ricaços e do desprezo dos soberbos!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/QdUWxBVKIX0?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-07-07"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "2Cor 12, 7-10",
+      "titulo": "Leitura da Segunda Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Segunda Carta de São Paulo aos Coríntios\n\nIrmãos: 7Para que a extraordinária grandeza das revelações não me ensoberbecesse, foi espetado na minha carne um espinho, que é como um anjo de Satanás a esbofetear-me, a fim de que eu não me exalte demais.\n\n8A esse propósito, roguei três vezes ao Senhor que o afastasse de mim. 9Mas ele disse-me: “Basta-te a minha graça. Pois é na fraqueza que a força se manifesta”. Por isso, de bom grado, eu me gloriarei das minhas fraquezas, para que a força de Cristo habite em mim. 10Eis porque me comprazo nas fraquezas, nas injúrias, nas necessidades, nas perseguições e nas angústias sofridas por amor a Cristo. Pois, quando eu me sinto fraco, é então que sou forte.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-07-07"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Lc 4, 18",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "O Espírito do Senhor, sobre mim fez a sua unção; enviou-me aos empobrecidos a fazer feliz proclamação.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-07-07"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Mc 6, 1-6",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 1Jesus foi a Nazaré, sua terra, e seus discípulos o acompanharam. 2Quando chegou o sábado, começou a ensinar na sinagoga. Muitos que o escutavam ficavam admirados e diziam: “De onde recebeu ele tudo isto? Como conseguiu tanta sabedoria? E esses grandes milagres que são realizados por suas mãos? 3Este homem não é o carpinteiro, filho de Maria e irmão de Tiago, de Joset, de Judas e de Simão? Suas irmãs não moram aqui conosco?” E ficaram escandalizados por causa dele. 4Jesus lhes dizia: “Um profeta só não é estimado em sua pátria, entre seus parentes e familiares”. 5E ali não pôde fazer milagre algum. Apenas curou alguns doentes, impondo-lhes as mãos. 6E admirou-se com a falta de fé deles. Jesus percorria os povoados das redondezas, ensinando.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-07-07"
+      ],
+      "observacao": "Ciclo B."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-07-06",
+      "slot": "—",
+      "descricao": "Memória facultativa de Santa Maria Goretti apenas mencionada pela fonte, sem textos próprios; prevalece o Domingo (ciclo C)."
+    }
+  ]
+}

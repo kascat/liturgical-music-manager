@@ -1,0 +1,142 @@
+{
+  "slug": "tc-s26-sab",
+  "nome": "Sábado da 26ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Dn 3, 31. 29. 30. 43. 42; Cf. LH: Sl 118, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Tudo quanto nos fizestes, Senhor, com verdadeira justiça o fizestes, porque pecamos contra vós e não obedecemos a vossos mandamentos; mas dai glória ao vosso nome e tratai-nos conforme a grandeza da vossa misericórdia. Sl. Feliz o homem sem pecado em seu caminho, que na lei do Senhor Deus vai progredindo!",
+      "textoLatim": "Omnia quae fecísti nobis, Dómine, in vero iudício fecísti, quia peccávimus tibi, et mandátis tuis non obedívimus: sed da glóriam nómini tuo, et fac nobíscum secúndum multitúdinem misericórdiae tuae. Ps. Beáti immaculáti in via: qui ámbulant in lege Dómini. (Dan. 3, 31. 29. 30. 43. 42; Ps. 118)",
+      "melodia": "https://gradualromano.com.br/a/26o-domingo-do-tempo-comum-entrada-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-04",
+        "2026-09-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Br 4, 5-12. 27-29",
+      "titulo": "Leitura do Livro de Baruc",
+      "refrao": "",
+      "texto": "Leitura do Livro de Baruc\n\n5Coragem, meu povo, que sois a lembrança viva de Israel: 6fostes vendido às nações, mas não para serdes exterminados; por terdes provocado a ira de Deus é que fostes entregues aos inimigos. 7Exasperastes Aquele que vos criou, oferecendo sacrifícios aos demônios, e não a Deus. 8Esquecestes o Deus que vos alimentou, o Deus eterno, e entristecestes aquela que vos nutriu, Jerusalém. 9Ela viu desabar sobre vós a ira de Deus e disse: “Escutai, vizinhas de Sião: Deus fez cair sobre mim uma grande aflição. 10Eu vi o cativeiro de meus filhos e filhas, que o Eterno lhes infligiu. 11Eu os havia criado com alegria; com lágrimas e luto os vi partir. 12Ninguém se alegre por ver-me viúva e abandonada por muitos! Por causa dos pecados de meus filhos, fiquei deserta; eles se desviaram da lei de Deus. 27Animai-vos, meus filhos, e clamai a Deus; ele, que vos fez sofrer, há de lembrar-se de vós. 28Como por livre vontade vos desviastes de Deus, agora, voltando, buscai-o com zelo dez vezes maior; 29aquele que trouxe sofrimento para vós, para vós trará, com a vossa salvação, eterna alegria”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-04"
+      ],
+      "observacao": "Ferial I. Variante II pendente. Memória de São Francisco de Assis assume o dia com antífonas/orações próprias; as leituras são ferais."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 68(69), 33-35. 36-37 (R. 34a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Nosso Deus atende a prece dos seus pobres.",
+      "texto": "Humildes, vede isto e alegrai-vos: o vosso coração reviverá, se procurardes o Senhor continuamente! Pois nosso Deus atende à prece dos seus pobres, e não despreza o clamor de seus cativos. Que céus e terra glorifiquem o Senhor com o mar e todo ser que neles vive!\nSim, Deus virá e salvará Jerusalém, reconstruindo as cidades de Judá, onde os pobres morarão, sendo seus donos. A descendência de seus servos há de herdá-las, e os que amam o santo nome do Senhor dentro delas fixarão sua morada!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/lTxHIH7vp9E?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-04"
+      ],
+      "observacao": "Ferial I. Variante II pendente. Vídeo do salmo não exibido pelo liturgia-view; recuperado do HTML do dia."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Mt 11, 25",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Graças te dou, ó Pai, Senhor do céu e da terra, pois revelaste os mistérios do teu Reino aos pequeninos, escondendo-os aos doutores!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-10-05",
+        "2025-10-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 10, 17-24",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 17os setenta e dois voltaram muito contentes, dizendo: “Senhor, até os demônios nos obedeceram por causa do teu nome”. 18Jesus respondeu: “Eu vi Satanás cair do céu, como um relâmpago. 19Eu vos dei o poder de pisar em cima de cobras e escorpiões e sobre toda a força do inimigo. E nada vos poderá fazer mal. 20Contudo, não vos alegreis porque os espíritos vos obedecem. Antes, ficai alegres porque vossos nomes estão escritos no céu”. 21Naquele momento, Jesus exultou no Espírito Santo e disse: “Eu te louvo, Pai, Senhor do céu e da terra, porque escondeste essas coisas aos sábios e inteligentes, e as revelaste aos pequeninos. Sim, Pai, porque assim foi do teu agrado. 22Tudo me foi entregue pelo meu Pai. Ninguém conhece quem é o Filho, a não ser o Pai; e ninguém conhece quem é o Pai, a não ser o Filho e aquele a quem o Filho o quiser revelar”. 23Jesus voltou-se para os discípulos e disse-lhes em particular: “Felizes os olhos que veem o que vós vedes! 24Pois eu vos digo que muitos profetas e reis quiseram ver o que estais vendo, e não puderam ver; quiseram ouvir o que estais ouvindo, e não puderam ouvir”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-10-05",
+        "2025-10-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Jó 42, 1-3. 5-6. 12-16",
+      "titulo": "Leitura do Livro de Jó",
+      "refrao": "",
+      "texto": "Leitura do Livro de Jó\n\n1Jó respondeu ao Senhor, dizendo: 2“Reconheço que podes tudo e que para ti nenhum pensamento é oculto. — 3Quem é esse que ofusca a Providência, sem nada entender? — Falei, pois, de coisas que não entendia, de maravilhas que ultrapassam a minha compreensão. 5Conhecia o Senhor apenas por ouvir falar, mas, agora, eu o vejo com meus olhos. 6Por isso me retrato e faço penitência no pó e na cinza”.\n\n12O Senhor abençoou a Jó no fim de sua vida mais do que no princípio; ele possuía agora catorze mil ovelhas, seis mil camelos, mil juntas de bois e mil jumentas.\n\n13Teve outros sete filhos e três filhas: 14a primeira chamava-se “Rola”, a segunda “Cássia”, e a terceira “Azeviche”. 15Não havia em toda a terra mulheres mais belas que as filhas de Jó. Seu pai lhes destinou uma parte da herança, entre os seus irmãos. 16Depois destes acontecimentos, Jó viveu cento e quarenta anos, e viu seus filhos e os filhos de seus filhos até a quarta geração. E Jó morreu velho e repleto de anos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-10-01",
+        "2024-10-05"
+      ],
+      "observacao": "Ferial II (ano par)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 118",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Fazei brilhar vosso semblante ao vosso servo e ensinai-me vossas leis e mandamentos.",
+      "texto": "Dai-me bom senso, retidão, sabedoria, pois tenho fé nos vossos santos mandamentos!\nPara mim foi muito bom ser humilhado, porque assim eu aprendi vossa vontade!\nSei que os vossos julgamentos são corretos, e com justiça me provastes, ó Senhor!\nPorque mandastes, tudo existe até agora; todas as coisas, ó Senhor, vos obedecem!\nSou vosso servo: concedei-me inteligência, para que eu possa compreender vossa Aliança!\nVossa palavra, ao revelar-se, me ilumina, ela dá sabedoria aos pequeninos.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/5j2J3m14JHE?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-10-01",
+        "2024-10-05"
+      ],
+      "observacao": "Ferial II (ano par). O PT (formato antigo) traz apenas “Sl 118” como referência."
+    }
+  ],
+  "divergencias": []
+}

@@ -1,0 +1,123 @@
+{
+  "slug": "tc-s8-seg",
+  "nome": "Segunda-feira da 8ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Eclo 17, 20-28",
+      "titulo": "Leitura do Livro do Eclesiástico",
+      "refrao": "",
+      "texto": "Leitura do Livro do Eclesiástico\n\n20Aos arrependidos Deus concede o caminho de regresso, e conforta aqueles que perderam a esperança, e lhes dá a alegria da verdade. 21Volta ao Senhor e deixa os teus pecados, 22suplica em sua presença e diminui as tuas ofensas. 23Volta ao Altíssimo, desvia-te da injustiça e detesta firmemente a iniquidade. 24Conhece a justiça e os juízos de Deus e permanece constante no estado em que ele te colocou, e na oração ao Deus altíssimo. 25Anda na companhia do povo santo, com aqueles, que vivem e proclamam a glória de Deus. 26Não te demores no erro dos ímpios, louva a Deus antes da morte; o morto, como quem não existe, já não louva. 27Louva a Deus enquanto vives; glorifica-o enquanto tens vida e saúde. Louva a Deus e glorifica-o nas suas misericórdias. 28Quão grande é a misericórdia do Senhor, e o seu perdão para com todos aqueles que a ele se convertem!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-03"
+      ],
+      "observacao": "Variante ferial I (ano ímpar). Ferial II pendente (preencher ao varrer ano par)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 31(32), 1-2. 5. 6. 7 (R. 11a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Ó justos, alegrai-vos no Senhor!",
+      "texto": "Feliz o homem que foi perdoado e cuja falta já foi encoberta! Feliz o homem a quem o Senhor não olha mais como sendo culpado, e em cuja alma não há falsidade!\nEu confessei, afinal, meu pecado, e minha falta vos fiz conhecer. Disse: “Eu irei confessar meu pecado!” E perdoastes, Senhor, minha falta.\nTodo fiel pode, assim, invocar-vos, durante o tempo da angústia e aflição, porque, ainda que irrompam as águas, não poderão atingi-lo jamais.\nSois para mim proteção e refúgio; na minha angústia me haveis de salvar, e envolvereis a minha alma no gozo da salvação que me vem só de vós.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-03"
+      ],
+      "observacao": "Variante ferial I (ano ímpar). PT-2025 não trouxe vídeo do salmo. Ferial II pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Pd 1, 3-9",
+      "titulo": "Leitura da Primeira Carta de São Pedro",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Pedro\n\n3Bendito seja Deus, Pai de nosso Senhor Jesus Cristo. Em sua grande misericórdia, pela ressurreição de Jesus Cristo dentre os mortos, ele nos fez nascer de novo, para uma esperança viva, 4para uma herança incorruptível, que não estraga, que não se mancha nem murcha, e que é reservada para vós nos céus.\n\n5Graças à fé, e pelo poder de Deus, vós fostes guardados para a salvação que deve manifestar-se nos últimos tempos. 6Isto é motivo de alegria para vós, embora seja necessário que agora fiqueis por algum tempo aflitos, por causa de várias provações. 7Deste modo, a vossa fé será provada como sendo verdadeira — mais preciosa que o ouro perecível, que é provado no fogo — e alcançará louvor, honra e glória, no dia da manifestação de Jesus Cristo. 8Sem ter visto o Senhor, vós o amais. Sem o ver ainda, nele acreditais. Isso será para vós fonte de alegria indizível e gloriosa, 9pois obtereis aquilo em que acreditais: a vossa salvação.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-02-28"
+      ],
+      "observacao": "Variante ferial II (ano par)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 110",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor se lembra sempre da Aliança!",
+      "texto": "Eu agradeço a Deus de todo o coração junto com todos os seus justos reunidos! Que grandiosas são as obras do Senhor, elas merecem todo o amor e admiração!\nEle dá o alimento aos que o temem e jamais esquecerá sua Aliança. Ao seu povo manifesta seu poder, dando a ele a herança das nações.\nEnviou libertação para o seu povo, confirmou sua Aliança para sempre. Seu nome é santo e é digno de respeito. Permaneça eternamente o seu louvor.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/8JQLiq0pIuE?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-02-28"
+      ],
+      "observacao": "Variante ferial II (ano par)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "2Cor 8, 9",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Jesus Cristo, Senhor nosso, embora sendo rico, para nós se tornou pobre, a fim de enriquecer-nos mediante sua pobreza.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 10, 17-27",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 17quando Jesus saiu a caminhar, veio alguém correndo, ajoelhou-se diante dele, e perguntou: “Bom Mestre, que devo fazer para ganhar a vida eterna?”\n\n18Jesus disse: “Por que me chamas de bom? Só Deus é bom, e mais ninguém. 19Tu conheces os mandamentos: não matarás; não cometerás adultério; não roubarás; não levantarás falso testemunho; não prejudicarás ninguém; honra teu pai e tua mãe!”\n\n20Ele respondeu: “Mestre, tudo isso tenho observado desde a minha juventude”. 21Jesus olhou para ele com amor, e disse: “Só uma coisa te falta: vai, vende tudo o que tens e dá aos pobres, e terás um tesouro no céu. Depois vem e segue-me!”\n\n22Mas quando ele ouviu isso, ficou abatido e foi embora cheio de tristeza, porque era muito rico. 23Jesus então olhou ao redor e disse aos discípulos: “Como é difícil para os ricos entrar no Reino de Deus!”\n\n24Os discípulos se admiravam com estas palavras, mas ele disse de novo: “Meus filhos, como é difícil entrar no Reino de Deus! 25É mais fácil um camelo passar pelo buraco de uma agulha do que um rico entrar no Reino de Deus!”\n\n26Eles ficaram muito espantados ao ouvirem isso, e perguntavam uns aos outros: “Então, quem pode ser salvo?” 27Jesus olhou para eles e disse: “Para os homens isso é impossível, mas não para Deus. Para Deus tudo é possível”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-03"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-03-03",
+      "slot": "",
+      "descricao": "Canônico criado do zero (não havia). Féria do TC: 2025 = ano ímpar = ferial I (1ª leitura/salmo Eclo 17 / Sl 31); falta o ferial II (preencher ao varrer ano par). H1 do PT = “2ª feira da 8ª Semana do Tempo Comum”."
+    }
+  ]
+}

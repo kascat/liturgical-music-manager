@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "curadoria-multifonte-1",
+  "slug": "__PREENCHER_SLUG__",
+  "nome": "__PREENCHER_NOME__",
+  "tipo": "comum",
+  "grau": "",
+  "cor": "",
+  "tempo": "",
+  "semanaSlug": "",
+  "categorias": [],
+  "nomeLiturgicoCurto": "",
+  "atualizadoEm": "AAAA-MM-DD",
+  "cobertura": {
+    "status": "nao-iniciado",
+    "dimensoesEsperadas": [],
+    "dimensoesPreenchidas": [],
+    "slotsEsperados": [
+      "antifona_entrada",
+      "coleta",
+      "sobre_oferendas",
+      "antifona_comunhao",
+      "apos_comunhao"
+    ],
+    "observacao": ""
+  },
+  "itens": [
+    {
+      "id": "__PREENCHER_SLUG__:coleta:*:*:missal:0:0",
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "opcao": 0,
+      "variante": "missal",
+      "uso": "",
+      "forma": "",
+      "contexto": {
+        "tempo": "",
+        "nota": ""
+      },
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Oração Coleta",
+      "refrao": "",
+      "texto": "",
+      "textoLatim": "",
+      "video": "",
+      "melodia": "",
+      "partitura": "",
+      "fonte": "",
+      "fontes": [],
+      "evidencias": [],
+      "status": "revisar",
+      "observacao": "Preservar os marcadores (Nome)/(N.) no texto; a substituição é feita em runtime."
+    }
+  ],
+  "faltantes": [],
+  "divergencias": [],
+  "historico": []
+}

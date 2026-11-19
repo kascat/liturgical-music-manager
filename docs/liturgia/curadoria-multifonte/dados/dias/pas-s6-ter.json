@@ -1,0 +1,251 @@
+{
+  "slug": "pas-s6-ter",
+  "nome": "Terça-feira da 6ª Semana da Páscoa",
+  "atualizadoEm": "2026-10-09",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Ap 19, 7. 6",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Alegremo-nos e exultemos, demos glória a Deus. O Senhor, nosso Deus, o Todo-poderoso passou a reinar, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-05-27",
+        "2026-05-12"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Is 48, 20; Cf. LH: Sl 65, 1-2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Anunciai com gritos de alegria, proclamai até os confins da terra: O Senhor libertou o seu povo, aleluia! Sl. Aclamai o Senhor Deus, ó terra inteira, cantai salmos a seu nome glorioso, dai a Deus a mais sublime louvação!",
+      "textoLatim": "Vocem iucunditátis annuntiáte, et audiátur, allelúia: nuntiáte usque ad extrémum terrae: liberávit Dóminus pópulum suum, allelúia, allelúia. Ps. Iubiláte Deo omnis terra: psalmum dícite nómini eius, date glóriam laudi eius. (Cf. Is. 48, 20; Ps. 65)",
+      "melodia": "https://gradualromano.com.br/a/6o-domingo-da-pascoa-entrada-terca-feira-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-05-27",
+        "2026-05-12"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Deus todo-poderoso e Pai de misericórdia, fazei-nos participar verdadeiramente da ressurreição de Cristo, vosso Filho. Ele, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-05-27",
+        "2026-05-12"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "At 16, 22-34",
+      "titulo": "Leitura dos Atos dos Apóstolos",
+      "refrao": "",
+      "texto": "Leitura dos Atos dos Apóstolos\n\nNaqueles dias, 22a multidão dos filipenses levantou-se contra Paulo e Silas; e os magistrados, depois de lhes rasgarem as vestes, mandaram açoitar os dois com varas. 23Depois de açoitá-los bastante, lançaram-nos na prisão, ordenando ao carcereiro que os guardasse com toda a segurança. 24Ao receber essa ordem, o carcereiro levou-os para o fundo da prisão e prendeu os pés deles no tronco.\n\n25À meia-noite, Paulo e Silas estavam rezando e cantando hinos a Deus. Os outros prisioneiros os escutavam. 26De repente, houve um terremoto tão violento que sacudiu os alicerces da prisão. Todas as portas se abriram e as correntes de todos se soltaram. 27O carcereiro acordou e viu as portas da prisão abertas. Pensando que os prisioneiros tivessem fugido, puxou da espada e estava para suicidar-se. 28Mas Paulo gritou com voz forte: “Não te faças mal algum! Nós estamos todos aqui”.\n\n29Então o carcereiro pediu tochas, correu para dentro e, tremendo, caiu aos pés de Paulo e Silas. 30Conduzindo-os para fora, perguntou: “Senhores, que devo fazer para ser salvo?” 31Paulo e Silas responderam: “Crê no Senhor Jesus, e sereis salvos tu e todos os de tua família”.\n\n32Então Paulo e Silas anunciaram a Palavra do Senhor ao carcereiro e a todos os da sua família. 33Na mesma hora da noite, o carcereiro levou-os consigo para lavar as feridas causadas pelos açoites. E, imediatamente, foi batizado junto com todos os seus familiares. 34Depois fez Paulo e Silas subirem até sua casa, preparou-lhes um jantar e alegrou-se com todos os seus familiares por ter acreditado em Deus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-05-27",
+        "2026-05-12"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 137(138), 1-2a. 2bc-3. 7c-8 (R. 7c)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Ó Senhor, me estendeis o vosso braço e me ajudais.",
+      "texto": "Ó Senhor, de coração eu vos dou graças, porque ouvistes as palavras dos meus lábios! Perante os vossos anjos vou cantar-vos e ante o vosso templo vou prostrar-me.\nEu agradeço vosso amor, vossa verdade, porque fizestes muito mais que prometestes; naquele dia em que gritei, vós me escutastes e aumentastes o vigor da minha alma.\nEstendereis o vosso braço em meu auxílio e havereis de me salvar com vossa destra. Completai em mim a obra começada; ó Senhor, vossa bondade é para sempre! Eu vos peço: não deixeis inacabada esta obra que fizeram vossas mãos!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/xjJBCKZJsLc?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-05-27",
+        "2026-05-12"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Jo 16, 7. 13",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Eu hei de enviar-vos o Espírito da verdade; ele vos conduzirá a toda a verdade.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-05-27",
+        "2026-05-12"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 16, 5-11",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\nNaquele tempo, disse Jesus aos seus discípulos: 5“Agora, parto para aquele que me enviou, e nenhum de vós me pergunta: ‘Para onde vais?’ 6Mas, porque vos disse isto, a tristeza encheu os vossos corações. 7No entanto, eu vos digo a verdade: É bom para vós que eu parta; se eu não for, não virá até vós o Defensor; mas, se eu me for, eu vo-lo mandarei. 8E quando vier, ele demonstrará ao mundo em que consistem o pecado, a justiça e o julgamento: 9o pecado, porque não acreditaram em mim; 10a justiça, porque vou para o Pai, de modo que não mais me vereis; 11e o julgamento, porque o chefe deste mundo já está condenado”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-05-27",
+        "2026-05-12"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 65, 8. 9. 20",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Nações, glorificai ao nosso Deus, anunciai em alta voz o seu louvor! É ele quem dá vida à nossa vida, e não permite que vacilem nossos pés. Bendito seja o Senhor Deus que me escutou, não rejeitou minha oração e meu clamor, nem afastou longe de mim o seu amor!",
+      "textoLatim": "Benedícite gentes Dóminum Deum nostrum, et obaudíte vocem laudis eius: qui pósuit ánimam meam ad vitam, et non dedit commovéri pedes meos: benedíctus Dóminus, qui non amóvit deprecatiónem meam, et misericórdiam suam a me, allelúia. (Ps. 65, 8. 9. 20)",
+      "melodia": "https://gradualromano.com.br/a/6o-domingo-da-pascoa-ofertorio-terca-feira-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-05-27",
+        "2026-05-12"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Concedei, Senhor, que exultemos sem cessar por estes mistérios pascais, para que a contínua obra de nossa redenção seja causa de eterna alegria. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-05-27",
+        "2026-05-12"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Lc 24, 46. 26",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Era necessário que o Cristo padecesse e ressuscitasse dos mortos e assim entrasse na sua glória, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-05-27",
+        "2026-05-12"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Jo 16, 8",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Quando ele vier, convencerá o mundo a respeito do pecado, da justiça e do julgamento, aleluia, aleluia.",
+      "textoLatim": "Dum vénerit Paráclitus Spíritus veritátis, ille árguet mundum de peccáto, et de iustítia, et de iudício, allelúia, allelúia. (Io. 16, 8; ℣. Ps. 33)",
+      "melodia": "https://gradualromano.com.br/a/6o-domingo-da-pascoa-comunhao-terca-feira-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-05-27",
+        "2026-05-12"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Escutai, Senhor, as nossas preces, a fim de que, por este sacramento, intercâmbio da nossa redenção, recebamos o auxílio para a vida presente e o dom da eterna alegria. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-05-27",
+        "2026-05-12"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-05-12",
+      "slot": "memoria",
+      "descricao": "O PT marca memórias facultativas 'Santos Nereu e Aquiles, Mártires' e 'São Pancrácio, Mártir', mas não traz textos próprios (só a liturgia ferial da 3ª feira) — conteúdo integralmente ferial, gravado em pas-s6-ter."
+    },
+    {
+      "data": "2025-05-27",
+      "slot": "memoria",
+      "descricao": "O PT marca a memória facultativa 'Santo Agostinho de Cantuária, Bispo', mas não traz textos próprios (só a liturgia ferial da 3ª feira) — conteúdo integralmente ferial."
+    }
+  ]
+}

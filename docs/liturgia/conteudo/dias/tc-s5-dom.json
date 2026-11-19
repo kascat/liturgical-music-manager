@@ -1,0 +1,472 @@
+{
+  "slug": "tc-s5-dom",
+  "nome": "Domingo da 5ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 94, 6-7",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Vinde, adoremos e prostremo-nos por terra, e ajoelhemo-nos ante o Deus que nos criou! Porque ele é o nosso Deus, nosso Pastor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-09",
+        "2026-02-08"
+      ],
+      "observacao": "Base da extensão das férias da 5ª semana."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 94, 6-7; Cf. LH: Sl 94, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Vinde, adoremos e prostremo-nos por terra, e ajoelhemo-nos ante o Deus que nos criou! Porque ele é o nosso Deus, nosso Pastor. Sl. Vinde, exultemos de alegria no Senhor, aclamemos o Rochedo que nos salva!",
+      "textoLatim": "Veníte, adorémus Deum, et procidámus ante Dóminum: plorémus ante eum, qui fecit nos: quia ipse est Dóminus Deus noster. Ps. Veníte, exsultémus Dómino: iubilémus Deo salutári nostro. (Ps. 94, 6. 7 et 1)",
+      "melodia": "https://gradualromano.com.br/a/5o-domingo-do-tempo-comum-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-09",
+        "2026-02-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Velai, Senhor, nós vos pedimos, com incansável amor sobre vossa família; e porque só em vós coloca a sua esperança, defendei-a sempre com vossa proteção. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-09",
+        "2026-02-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Is 58, 7-10",
+      "titulo": "Leitura do Livro do profeta Isaías",
+      "refrao": "",
+      "texto": "Leitura do Livro do profeta Isaías\n\nAssim diz o Senhor: 7Reparte o pão com o faminto, acolhe em casa os pobres e peregrinos. Quando encontrares um nu, cobre-o, e não desprezes a tua carne. 8Então, brilhará tua luz como a aurora e tua saúde há de recuperar-se mais depressa; à frente caminhará tua justiça e a glória do Senhor te seguirá. 9Então invocarás o Senhor e ele te atenderá, pedirás socorro, e ele dirá: “Eis-me aqui”. Se destruíres teus instrumentos de opressão, e deixares os hábitos autoritários e a linguagem maldosa;10se acolheres de coração aberto o indigente e prestares todo o socorro ao necessitado, nascerá nas trevas a tua luz e tua vida obscura será como o meio-dia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-09",
+        "2026-02-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Sl 111(112), 4-5. 6-7. 8a. 9 (R. 4a. 3b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Uma luz brilha nas trevas para o justo, permanece para sempre o bem que fez.",
+      "texto": "Ele é correto, generoso e compassivo, como luz brilha nas trevas para os justos. Feliz o homem caridoso e prestativo, que resolve seus negócios com justiça.\nPorque jamais vacilará o homem reto, sua lembrança permanece eternamente! Ele não teme receber notícias más: confiando em Deus, seu coração está seguro.\nSeu coração está tranquilo e nada teme. Ele reparte com os pobres os seus bens, permanece para sempre o bem que fez e crescerão a sua glória e seu poder.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/M3Fy141dqco?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-09",
+        "2026-02-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Is 6, 1-2a. 3-8",
+      "titulo": "Leitura do Livro do Profeta Isaías",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Isaías\n\nNo ano da morte do rei Ozias, vi o Senhor sentado num trono de grande altura; o seu manto estendia-se pelo templo. 2aHavia serafins de pé a seu lado; cada um tinha seis asas. 3Eles exclamavam uns para os outros: “Santo, santo, santo é o Senhor dos exércitos; toda a terra está repleta de sua glória”.\n\n4Ao clamor dessas vozes, começaram a tremer as portas em seus gonzos e o templo encheu-se de fumaça. 5Disse eu então: “Ai de mim, estou perdido! Sou apenas um homem de lábios impuros, mas eu vi com meus olhos o rei, o Senhor dos exércitos”.\n\n6Nisto, um dos serafins voou para mim, tendo na mão uma brasa, que retirara do altar com uma tenaz, 7e tocou minha boca, dizendo: “Assim que isto tocou teus lábios, desapareceu tua culpa, e teu pecado está perdoado”.\n\n8Ouvi a voz do Senhor que dizia: “Quem enviarei? Quem irá por nós?” Eu respondi: “Aqui estou! Envia-me”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-09"
+      ],
+      "observacao": "Ciclo C."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Sl 137(138), 1-2a. 2bc-3. 4-5. 7c-8 (R. 1c. 2a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Vou cantar-vos ante os anjos, ó Senhor, e ante o vosso templo vou prostrar-me.",
+      "texto": "Ó Senhor, de coração eu vos dou graças, porque ouvistes as palavras dos meus lábios! Perante os vossos anjos vou cantar-vos e ante o vosso templo vou prostrar-me.\nEu agradeço vosso amor, vossa verdade, porque fizestes muito mais que prometestes; naquele dia em que gritei, vós me escutastes e aumentastes o vigor da minha alma.\nOs reis de toda a terra hão de louvar-vos, quando ouvirem, ó Senhor, vossa promessa. Hão de cantar vossos caminhos e dirão: “Como a glória do Senhor é grandiosa!”\nEstendereis o vosso braço em meu auxílio e havereis de me salvar com vossa destra. Completai em mim a obra começada; ó Senhor, vossa bondade é para sempre! Eu vos peço: não deixeis inacabada esta obra que fizeram vossas mãos!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/mIMdMSFs06E?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-09"
+      ],
+      "observacao": "Ciclo C."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "1Cor 15, 1-11",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\nQuero lembrar-vos, irmãos, o evangelho que vos preguei e que recebestes, e no qual estais firmes. 2Por ele sois salvos, se o estais guardando tal qual ele vos foi pregado por mim. De outro modo, teríeis abraçado a fé em vão.\n\n3Com efeito, transmiti-vos em primeiro lugar, aquilo que eu mesmo tinha recebido, a saber: que Cristo morreu por nossos pecados, segundo as Escrituras; 4que foi sepultado; que, ao terceiro dia, ressuscitou, segundo as Escrituras; 5e que apareceu a Cefas e, depois, aos Doze.\n\n6Mais tarde, apareceu a mais de quinhentos irmãos, de uma vez. Destes, a maioria ainda vive e alguns já morreram. 7Depois, apareceu a Tiago e, depois, apareceu aos apóstolos todos juntos. 8Por último, apareceu também a mim, como a um abortivo.\n\n9Na verdade, eu sou o menor dos apóstolos, nem mereço o nome de apóstolo, porque persegui a Igreja de Deus. 10É pela graça de Deus que eu sou o que sou. Sua graça para comigo não foi estéril: a prova é que tenho trabalhado mais do que os outros apóstolos - não propriamente eu, mas a graça de Deus comigo.\n\n11É isso, em resumo, o que eu e eles temos pregado e é isso o que crestes.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-09"
+      ],
+      "observacao": "Ciclo C."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Mt 4, 19",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "“Vinde após mim!”, o Senhor lhes falou, “e vos farei pescadores de homens”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-09"
+      ],
+      "observacao": "Ciclo C."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Lc 5, 1-11",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 1Jesus estava na margem do lago de Genesaré, e a multidão apertava-se ao seu redor para ouvir a palavra de Deus.\n\n2Jesus viu duas barcas paradas na margem do lago. Os pescadores haviam desembarcado e lavavam as redes.\n\n3Subindo numa das barcas, que era de Simão, pediu que se afastasse um pouco da margem. Depois sentou-se e, da barca, ensinava as multidões.\n\n4Quando acabou de falar, disse a Simão: “Avança para águas mais profundas, e lançai vossas redes para a pesca”.\n\n5Simão respondeu: “Mestre, nós trabalhamos a noite inteira e nada pescamos. Mas, em atenção à tua palavra, vou lançar as redes”.\n\n6Assim fizeram, e apanharam tamanha quantidade de peixes que as redes se rompiam. 7Então fizeram sinal aos companheiros da outra barca, para que viessem ajudá-los. Eles vieram, e encheram as duas barcas, a ponto de quase afundarem.\n\n8Ao ver aquilo, Simão Pedro atirou-se aos pés de Jesus, dizendo: “Senhor, afasta-te de mim, porque sou um pecador!”\n\n9É que o espanto se apoderara de Simão e de todos os seus companheiros, por causa da pesca que acabavam de fazer.\n\n10Tiago e João, filhos de Zebedeu, que eram sócios de Simão, também ficaram espantados. Jesus, porém, disse a Simão: “Não tenhas medo! De hoje em diante tu serás pescador de homens”.\n\n11Então levaram as barcas para a margem, deixaram tudo e seguiram a Jesus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-09"
+      ],
+      "observacao": "Ciclo C. PT omitiu o Creio (não incluído)."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "1Cor 2, 1-5",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\nIrmãos, quando fui à vossa cidade anunciar-vos o mistério de Deus, não recorri a uma linguagem elevada ou ao prestígio da sabedoria humana. 2Pois, entre vós, não julguei saber coisa alguma, a não ser Jesus Cristo, e este, crucificado. 3Aliás, eu estive junto de vós, com fraqueza e receio, e muito tremor. 4Também a minha palavra e a minha pregação não tinham nada dos discursos persuasivos da sabedoria, mas eram uma demonstração do poder do Espírito,5para que a vossa fé se baseasse no poder de Deus, e não na sabedoria dos homens.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-09",
+        "2026-02-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Jo 8, 12",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Pois eu sou a Luz do mundo, quem nos diz é o Senhor; e vai ter a Luz da Vida quem se faz meu seguidor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-09",
+        "2026-02-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Mt 5, 13-16",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, disse Jesus a seus discípulos:13“Vós sois o sal da terra. Ora, se o sal se tornar insosso, com que salgaremos? Ele não servirá para mais nada, senão para ser jogado fora e ser pisado pelos homens.\n\n14Vós sois a luz do mundo. Não pode ficar escondida uma cidade construída sobre um monte.15Ninguém acende uma lâmpada e a coloca debaixo de uma vasilha, mas sim, num candeeiro, onde brilha para todos, que estão na casa. 16Assim também brilhe a vossa luz diante dos homens, para que vejam as vossas boas obras e louvem o vosso Pai que está nos céus”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-09",
+        "2026-02-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 16, 5. 6b. 7",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Os meus passos eu firmei na vossa estrada, e por isso os meus pés não vacilaram. Inclinai o vosso ouvido e escutai-me! Mostrai-me vosso amor maravilhoso, vós que salvais e libertais do inimigo quem procura a proteção junto de vós.",
+      "textoLatim": "Perfice gressus meos in sémitis tuis, ut non moveántur vestígia mea: inclína aurem tuam, et exáudi verba mea: mirífica misericórdias tuas, qui salvos facis sperántes in te, Dómine. (Ps. 16, 5. 6. 7)",
+      "melodia": "https://gradualromano.com.br/a/5o-domingo-do-tempo-comum-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-09",
+        "2026-02-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor nosso Deus, que criastes o pão e o vinho para alimentar nossa fraqueza, concedei, nós vos pedimos, que se tornem para nós sacramento de vida eterna. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-09",
+        "2026-02-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 106, 8-9",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Agradeçam ao Senhor por seu amor e por suas maravilhas entre os homens! Deu de beber aos que sofriam tanta sede e os famintos saciou com muitos bens.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-09",
+        "2026-02-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 5, 4. 6",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Bem-aventurados os aflitos porque serão consolados. Bem-aventurados os que têm fome e sede da justiça, porque serão saciados.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-09",
+        "2026-02-08"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 42, 4ab",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Então irei aos altares do Senhor, Deus da minha alegria.",
+      "textoLatim": "Introíbo ad altáre Dei, ad Deum qui laetíficat iuventútem meam. (Ps. 42, 4; ℣. Ps. 42, 1. 2. 3. 5a. 5bc)",
+      "melodia": "https://gradualromano.com.br/a/5o-domingo-do-tempo-comum-comunhao-b",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-09",
+        "2026-02-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Ó Deus, quisestes que participássemos do mesmo pão e do mesmo cálice; fazei-nos viver de tal modo unidos em Cristo, que possamos com alegria produzir fruto para a salvação do mundo. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-09",
+        "2026-02-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Jó 7, 1-4. 6-7",
+      "titulo": "Leitura do Livro de Jó",
+      "refrao": "",
+      "texto": "Leitura do Livro de Jó\n\nJó disse: 1“Não é acaso uma luta a vida do homem sobre a terra? Seus dias não são como dias de um mercenário?\n\n2Como um escravo suspira pela sombra, como um assalariado aguarda sua paga, 3assim tive por ganho meses de decepção, e couberam-me noites de sofrimento. 4Se me deito, penso: Quando poderei levantar-me? E, ao amanhecer, espero novamente a tarde e me encho de sofrimentos até ao anoitecer.\n\n6Meus dias correm mais rápido do que a lançadeira do tear e se consomem sem esperança.\n\n7Lembra-te de que minha vida é apenas um sopro e meus olhos não voltarão a ver a felicidade!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-02-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Sl 146(147)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Louvai a Deus, porque ele é bom e conforta os corações.",
+      "texto": "Louvai o Senhor Deus, porque ele é bom, cantai ao nosso Deus, porque é suave: ele é digno de louvor, ele o merece! O Senhor reconstruiu Jerusalém, e os dispersos de Israel juntou de novo.\n\nEle conforta os corações despedaçados, ele enfaixa suas feridas e as cura; fixa o número de todas as estrelas e chama a cada uma por seu nome.\n\nÉ grande e onipotente o nosso Deus, seu saber não tem medida nem limites. O Senhor Deus é o amparo dos humildes, mas dobra até o chão os que são ímpios.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/9ycVglksRBs?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-02-04"
+      ],
+      "observacao": "PT (HTML antigo) traz a referência abreviada 'Sl 146' (Vg = Sl 146(147))."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "1Cor 9, 16-19. 22-23",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\nIrmãos: 16Pregar o evangelho não é para mim motivo de glória. É antes uma necessidade para mim, uma imposição. Ai de mim se eu não pregar o Evangelho!\n\n17Se eu exercesse minha função de pregador por iniciativa própria, eu teria direito a salário. Mas, como a iniciativa não é minha, trata-se de um encargo que me foi confiado. 18Em que consiste, então, o meu salário? Em pregar o evangelho, oferecendo-o de graça, sem usar os direitos que o evangelho me dá. 19Assim, livre em relação a todos, eu me tornei escravo de todos, a fim de ganhar o maior número possível.\n\n22Com os fracos, eu me fiz fraco, para ganhar os fracos. Com todos, eu me fiz tudo, para certamente salvar alguns. 23Por causa do evangelho eu faço tudo, para ter parte nele.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-02-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Mt 8, 17",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "O Cristo tomou sobre si nossas dores, carregou em seu corpo as nossas fraquezas.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-02-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Mc 1, 29-39",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 29Jesus saiu da sinagoga e foi, com Tiago e João, para a casa de Simão e André.\n\n30A sogra de Simão estava de cama, com febre, e eles logo contaram a Jesus.\n\n31E ele se aproximou, segurou sua mão e ajudou-a a levantar-se. Então, a febre desapareceu; e ela começou a servi-los.\n\n32À tarde, depois do pôr do sol, levaram a Jesus todos os doentes e os possuídos pelo demônio. 33A cidade inteira se reuniu em frente da casa.\n\n34Jesus curou muitas pessoas de diversas doenças e expulsou muitos demônios. E não deixava que os demônios falassem, pois sabiam quem ele era.\n\n35De madrugada, quando ainda estava escuro, Jesus se levantou e foi rezar num lugar deserto.\n\n36Simão e seus companheiros foram à procura de Jesus. 37Quando o encontraram, disseram: “Todos estão te procurando”.\n\n38Jesus respondeu: “Vamos a outros lugares, às aldeias da redondeza! Devo pregar também ali, pois foi para isso que eu vim”. 39E andava por toda a Galileia, pregando em suas sinagogas e expulsando os demônios.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-02-04"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-02-09",
+      "slot": "",
+      "descricao": "Registrado o ciclo C (2025): Is 6 / Sl 137 / 1Cor 15 / Lc 5. Falta o ciclo B."
+    },
+    {
+      "data": "2026-10-15",
+      "slot": "",
+      "descricao": "Ciclo B preenchido nesta rodada de gap-fill (2024-02-04)."
+    }
+  ]
+}

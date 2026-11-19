@@ -1,0 +1,124 @@
+{
+  "slug": "tc-s17-qua",
+  "nome": "Quarta-feira da 17ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Ex 34, 29-35",
+      "titulo": "Leitura do Livro do Êxodo",
+      "refrao": "",
+      "texto": "Leitura do Livro do Êxodo\n\n29Quando Moisés desceu da montanha do Sinai, trazendo nas mãos as duas tábuas da aliança, não sabia que a pele do seu rosto resplandecia por ter falado com o Senhor. 30Aarão e os filhos de Israel, vendo o rosto de Moisés resplandecente, tiveram medo de se aproximar.\n\n31Então Moisés os chamou, e tanto Aarão como os chefes da comunidade foram para junto dele. E, depois que lhes falou, 32todos os filhos de Israel também se aproximaram dele, e Moisés transmitiu-lhes todas as ordens que tinha recebido do Senhor no monte Sinai.\n\n33Quando Moisés acabou de lhes falar, cobriu o rosto com um véu. 34Todas as vezes que Moisés se apresentava ao Senhor, para falar com ele, retirava o véu, até a hora de sair; depois saía e dizia aos filhos de Israel tudo o que lhe tinha sido ordenado.\n\n35E eles viam a pele do rosto de Moisés resplandecer; mas ele voltava a cobrir o rosto com o véu, até o momento em que entrava para falar com o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-30"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Jr 15, 10. 16-21",
+      "titulo": "Leitura do Livro do Profeta Jeremias",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Jeremias\n\n10“Ai de mim, minha mãe, que me geraste um homem de controvérsia, um homem em discórdia com toda a gente! Não emprestei com usura nem ninguém me emprestou, e contudo todos me amaldiçoam. 16Quando encontrei tuas palavras, alimentei-me, elas se tornaram para mim uma delícia e a alegria do coração, o modo como invocar teu nome sobre mim, Senhor Deus dos exércitos.\n\n17Não costumo frequentar a roda dos folgazões e gabo-me disso; fiquei a sós, sob o influxo de tua presença e cheio de indignação. 18Por que se tornou eterna minha dor, por que não sara minha chaga maligna? Para mim te tornaste como miragem de um regato, como visão d’águas ilusórias”. 19Ainda assim, isto diz-me o Senhor: “Se te converteres, converterei teu coração, para te sustentares em minha presença; se souberes separar o precioso do vil, falarás por minha boca; os outros voltarão para ti, e tu não voltarás para eles. 20Em favor deste povo, farei de ti uma muralha de bronze fortificada; combaterão contra ti, mas não prevalecerão, porque eu estou contigo para te salvar e te defender diz o Senhor. 21Eu te libertarei das mãos dos perversos e te salvarei dos prepotentes”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-07-27"
+      ],
+      "observacao": "Ferial II. Confirmado em 2024-07-31 (par)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 98(99), 5. 6. 7. 9 (R. cf. 9c)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Santo é o Senhor nosso Deus!",
+      "texto": "Exaltai o Senhor nosso Deus, e prostrai-vos perante seus pés, pois é santo o Senhor nosso Deus!\nEis Moisés e Aarão entre os seus sacerdotes. E também Samuel invocava seu nome, e ele mesmo, o Senhor, os ouvia.\nDa coluna de nuvem falava com eles. E guardavam a lei e os preceitos divinos, que o Senhor nosso Deus tinha dado.\nExaltai o Senhor nosso Deus, e prostrai-vos perante seu monte, pois é santo o Senhor nosso Deus!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/q1ctgJ6wVzc?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-30"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 58(59), 2-3. 4-5. 10-11. 17-18 (R. cf. 17)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Sois meu refúgio no dia da aflição.",
+      "texto": "Libertai-me do inimigo, ó meu Deus, e protegei-me contra os meus perseguidores! Libertai-me dos obreiros da maldade, defendei-me desses homens sanguinários!\nEis que ficam espreitando a minha vida, poderosos armam tramas contra mim. Mas eu, Senhor, não cometi pecado ou crime.\nMinha força, é a vós que me dirijo, porque sois o meu refúgio e proteção, Deus clemente e compassivo, meu amor! Deus virá com seu amor ao meu encontro, e hei de ver meus inimigos humilhados.\nEu, então, hei de cantar vosso poder, e de manhã celebrarei vossa bondade, porque fostes para mim o meu abrigo, o meu refúgio no dia da aflição.\nMinha força, cantarei vossos louvores, porque sois o meu refúgio e proteção, Deus clemente e compassivo, meu amor!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/RZIQWDW3KKg?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-07-27"
+      ],
+      "observacao": "Ferial II. Confirmado em 2024-07-31 (par)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 15, 15b",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Eu vos chamo meus amigos, pois vos dei a conhecer o que o Pai me revelou.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-30"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 13, 44-46",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, disse Jesus à multidão: 44“O Reino dos Céus é como um tesouro escondido no campo. Um homem o encontra e o mantém escondido. Cheio de alegria, ele vai, vende todos os seus bens e compra aquele campo. 45O Reino dos Céus também é como um comprador que procura pérolas preciosas. 46Quando encontra uma pérola de grande valor, ele vai, vende todos os seus bens e compra aquela pérola”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-30"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-07-30",
+      "slot": "memoria",
+      "descricao": "Memória facultativa de São Pedro Crisólogo (ordemDestaque 8) comemorada sem texto próprio no PT; conteúdo todo na féria."
+    }
+  ]
+}

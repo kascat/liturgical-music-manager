@@ -1,0 +1,194 @@
+{
+  "slug": "santa-monica",
+  "nome": "Santa Mônica",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Pr 31, 30. 28",
+      "titulo": "Antífona de entrada (Missal, opção 1)",
+      "refrao": "",
+      "texto": "A mulher que teme o Senhor será louvada, seus filhos a proclamaram feliz, seu marido lhe fez elogios.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-27",
+        "2025-08-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Pr 31, 20. 27",
+      "titulo": "Antífona de entrada (Missal, opção 2)",
+      "refrao": "",
+      "texto": "A mulher de valor abriu sua mão ao necessitado e a estendeu para o pobre; ela não come o pão na ociosidade.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-27",
+        "2025-08-27"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 118, 75 e 120",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Sei que os vossos julgamentos são corretos, e com justiça me provastes, ó Senhor! Perante vós sinto tremer a minha carne, porque temo vosso justo julgamento! Sl. Feliz o homem sem pecado em seu caminho, que na lei do Senhor Deus vai progredindo!",
+      "textoLatim": "Cognóvi Dómine, quia aéquitas iudícia tua, et in veritáte tua humiliásti me: confíge timóre tuo carnes meas, a mandátis tuis non me repéllas. Ps. Beáti immaculáti in via: qui ámbulant in lege Dómini. (Ps. 118, 75 et 120)",
+      "melodia": "https://gradualromano.com.br/a/santa-monica-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-27",
+        "2025-08-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, consolador dos aflitos, que acolhestes, em vossa misericórdia, as lágrimas de Santa Mônica pela conversão de seu filho Agostinho, concedei-nos, pela intercessão de ambos, chorar os nossos pecados e encontrar a graça do vosso perdão. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-27",
+        "2025-08-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 44, 3bc",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Vossos lábios espalham a graça, o encanto, porque Deus, para sempre, vos deu sua bênção.",
+      "textoLatim": "Diffúsa est grátia in lábiis tuis: proptérea benedíxit te Deus in aetérnum, et in saéculum saéculi. (Ps. 44, 3)",
+      "melodia": "https://gradualromano.com.br/a/santa-monica-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-27",
+        "2025-08-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, nós vos pedimos humildemente que os dons apresentados na comemoração de Santa Mônica nos alcancem indulgência e salvação. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-27",
+        "2025-08-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Mt 13, 45-46",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "O reino dos céus é como um negociante que procura pérolas preciosas; tendo encontrado uma de grande valor, vendeu todos os seus bens e a comprou.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-27",
+        "2025-08-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 44, 8",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Vós amais a justiça e odiais a maldade. É por isso que Deus vos ungiu com seu óleo, deu-vos mais alegria que aos vossos amigos.",
+      "textoLatim": "Dilexísti iustítiam, et odísti iniquitátem: proptérea unxit te Deus, Deus tuus. (Ps. 44, 8; ℣. Ps. 44, 2ab. 11. 12. 13. 14. 15. 16)",
+      "melodia": "https://gradualromano.com.br/a/santa-monica-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-27",
+        "2025-08-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Deus onipotente, a atuação deste divino sacramento, na festa de Santa Mônica, nos ilumine e nos inflame para que, sempre ardendo de santos desejos, demos copiosos frutos de boas obras. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-27",
+        "2025-08-27"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-08-27",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras ferais (1Cor 1,1-9 / Sl 144 / Mt 24,42a.44 / Mt 24,42-51) atribuídas à féria tc-s21-qui; a memória tem só antífonas/orações próprias."
+    },
+    {
+      "data": "2025-08-27",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras ferais (1Ts 2,9-13 / Sl 138 / 1Jo 2,5 / Mt 23,27-32) atribuídas à féria tc-s21-qua (ferial I); a memória tem só antífonas/orações próprias."
+    }
+  ]
+}

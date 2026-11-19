@@ -1,0 +1,246 @@
+{
+  "slug": "sao-tome-apostolo",
+  "nome": "São Tomé, apóstolo",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 117, 28. 21",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Vós sois o meu Deus e eu vos dou graças; vós sois o meu Deus e eu vos exalto: Eu vos dou graças porque vos tornastes para mim salvação.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-03",
+        "2025-07-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 138, 17 e 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Quão insondáveis são os vossos pensamentos! Incontável, ó Senhor, é o seu número! Sl. Senhor, vós me sondais e conheceis, sabeis quando me sento ou me levanto.",
+      "textoLatim": "Mihi autem nimis honoráti sunt amíci tui, Deus: nimis confortátus est principátus eórum. Ps. Dómine probásti me, et cognovísti me: tu cognovísti sessiónem meam, et resurrectiónem meam. (Ps. 138, 17 et 1)",
+      "melodia": "https://gradualromano.com.br/a/sao-tome-apostolo-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-03",
+        "2025-07-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Concedei-nos, Deus todo poderoso, celebrar com alegria a festa de São Tomé, para que sejamos sempre sustentados por sua proteção e tenhamos a vida pela fé no nome de Jesus Cristo, que o Apóstolo reconheceu como Senhor. Ele, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-03",
+        "2025-07-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Ef 2, 19-22",
+      "titulo": "Leitura da Carta de São Paulo aos Efésios",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Efésios\n\nIrmãos, 19já não sois mais estrangeiros nem migrantes, mas concidadãos dos santos. Sois da família de Deus. 20Vós fostes integrados no edifício que tem como fundamento os apóstolos e os profetas, e o próprio Jesus Cristo como pedra principal. 21É nele que toda a construção se ajusta e se eleva para formar um templo Santo no Senhor. 22E vós também sois integrados nesta construção, para vos tornardes morada de Deus pelo Espírito.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-03",
+        "2025-07-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 116(117), 1-2 (R. Mc 16, 15)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Ide, por todo o mundo, a todos pregai o Evangelho.",
+      "texto": "Cantai louvores ao Senhor, todas as gentes, povos todos, festejai-o!\nPois comprovado é seu amor para conosco, para sempre ele é fiel!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/BOv8RKw92xs?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-03",
+        "2025-07-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 20, 29",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Acreditaste, Tomé, porque me viste. Felizes os que creem sem ter visto.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-03",
+        "2025-07-03"
+      ],
+      "observacao": "2025-07-03 trazia a grafia antiga \"crêem\"; adotada a grafia atual \"creem\"."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 20, 24-29",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\n24Tomé, chamado Dídimo, que era um dos doze, não estava com eles quando Jesus veio. 25Os outros discípulos contaram-lhe depois: “Vimos o Senhor!” Mas Tomé disse-lhes: “Se eu não vir a marca dos pregos em suas mãos, se eu não puser o dedo nas marcas dos pregos e não puser a mão no seu lado, não acreditarei”.\n\n26Oito dias depois, encontravam-se os discípulos novamente reunidos em casa, e Tomé estava com eles. Estando fechadas as portas, Jesus entrou, pôs-se no meio deles e disse: “A paz esteja convosco”. 27Depois disse a Tomé: “Põe o teu dedo aqui e olha as minhas mãos. Estende a tua mão e coloca-a no meu lado. E não sejas incrédulo, mas fiel”. 28Tomé respondeu: “Meu Senhor e meu Deus!” 29Jesus lhe disse: “Acreditaste, porque me viste? Bem-aventurados os que creram sem terem visto!”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-03",
+        "2025-07-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 18, 5",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Seu som ressoa e se espalha em toda a terra, chega aos confins do universo a sua voz.",
+      "textoLatim": "In omnem terram exívit sonus eórum: et in fines orbis terrae verba eórum. (Ps. 18, 5)",
+      "melodia": "https://gradualromano.com.br/a/sao-tome-apostolo-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-03",
+        "2025-07-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Na celebração da profissão de fé do apóstolo São Tomé, nós vos oferecemos, Senhor, este sacrifício de louvor, prestando-vos nosso culto de servos, e pedimos humildemente que conserveis em nós os vossos dons. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-03",
+        "2025-07-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Jo 20, 27",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Coloca aqui a tua mão e reconhece o lugar dos cravos, e não sejas incrédulo, mas fiel.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-03",
+        "2025-07-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Jo 20, 27",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Coloca aqui a tua mão e reconhece o lugar dos cravos, e não sejas incrédulo, mas fiel.",
+      "textoLatim": "Mitte manum tuam, et cognósce loca clavórum, allelúia: et noli esse incrédulus, sed fidélis, allelúia, allelúia. (Io. 20, 27; ℣. Ps. 117, 1. 8. 9. 14. 15. 16. 17. 18. 21. 28 vel Ps. 115, 10. 12. 13. 14. 15. 16ab. 16c-17. 18. 19)",
+      "melodia": "https://gradualromano.com.br/a/sao-tome-apostolo-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-03",
+        "2025-07-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Ó Deus, neste sacramento recebemos verdadeiramente o Corpo do vosso Filho Unigênito; concedei que proclamemos o Cristo, com nossa vida e ações, reconhecendo nele nosso Deus e Senhor, como fez o apóstolo São Tomé. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-03",
+        "2025-07-03"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-07-03",
+      "slot": "—",
+      "descricao": "Festa de São Tomé (ordem 45) assume o dia; a féria tc-s13-qui fica suprimida em 2025. Liturgia totalmente própria (Ef 2 / Sl 116 / Jo 20)."
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "slug": "tc-s24-sex",
+  "nome": "Sexta-feira da 24ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Cor 15, 12-20",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\nIrmãos, 12se se prega que Cristo ressuscitou dos mortos, como podem alguns dizer entre vós que não há ressurreição dos mortos? 13Se não há ressurreição dos mortos, então Cristo não ressuscitou. 14E se Cristo não ressuscitou, a nossa pregação é vã e a vossa fé é vã também. 15Nesse caso, nós seríamos testemunhas mentirosas de Deus, porque teríamos atestado — contra Deus — que ele ressuscitou Cristo, quando, de fato, ele não o teria ressuscitado — se é verdade que os mortos não ressuscitam.\n\n16Pois, se os mortos não ressuscitam, então Cristo também não ressuscitou. 17E se Cristo não ressuscitou, a vossa fé não tem nenhum valor e ainda estais nos vossos pecados. 18Então, também os que morreram em Cristo pereceram. 19Se é para esta vida que pusemos a nossa esperança em Cristo, nós somos — de todos os homens — os mais dignos de compaixão. 20Mas, na realidade, Cristo ressuscitou dos mortos como primícias dos que morreram.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-18"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "1Tm 6, 2c-12",
+      "titulo": "Leitura da Primeira Carta de São Paulo a Timóteo",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo a Timóteo\n\nCaríssimo, 2censina e recomenda estas coisas. 3Quem ensina doutrinas estranhas e discorda das palavras salutares de nosso Senhor Jesus Cristo e da doutrina conforme à piedade, 4é um obcecado pelo orgulho, um ignorante que morbidamente se compraz em questões e discussões de palavras. Daí é que nascem invejas, contendas, insultos, suspeitas, 5porfias de homens com mente corrompida e privados da verdade que fazem da piedade assunto de lucro.\n\n6Sem dúvida, grande fonte de lucro é a piedade, mas quando acompanhada do espírito de desprendimento. 7Porque nada trouxemos ao mundo como tampouco nada poderemos levar. 8Tendo alimento e vestuário, fiquemos satisfeitos.\n\n9Os que desejam enriquecer, caem em tentação e armadilhas, em muitos desejos loucos e perniciosos que afundam os homens na perdição e na ruína, 10porque a raiz de todos os males é a cobiça do dinheiro. Por se terem deixado levar por ela, muitos se extraviaram da fé e se atormentam a si mesmos com muitos sofrimentos.\n\n11Tu que és um homem de Deus, foge das coisas perversas, procura a justiça, a piedade, a fé, o amor, a firmeza, a mansidão. 12Combate o bom combate da fé, conquista a vida eterna, para a qual foste chamado e pela qual fizeste tua nobre profissão de fé diante de muitas testemunhas.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-19"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 16(17), 1. 6-7. 8b e 15 (R. 15b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Ao despertar, me saciará vossa presença, ó Senhor.",
+      "texto": "Ó Senhor, ouvi a minha justa causa, escutai-me e atendei o meu clamor! Inclinai o vosso ouvido à minha prece, pois não existe falsidade nos meus lábios!\nEu vos chamo, ó meu Deus, porque me ouvis, inclinai o vosso ouvido e escutai-me! Mostrai-me vosso amor maravilhoso, vós que salvais e libertais do inimigo quem procura a proteção junto de vós.\nProtegei-me qual dos olhos a pupila e guardai-me à proteção de vossas asas. E verei, justificado, a vossa face e ao despertar me saciará vossa presença.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/kYF2qPmXSjc?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-18"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 48(49), 6-7. 8-10. 17-18. 19-20 (R. Mt 5, 3)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Felizes os humildes de espírito, porque deles é o Reino dos céus.",
+      "texto": "Por que temer os dias maus e infelizes, quando a malícia dos perversos me circunda? Por que temer os que confiam nas riquezas e se gloriam na abundância de seus bens?\nNinguém se livra de sua morte por dinheiro nem a Deus pode pagar o seu resgate. A isenção da própria morte não tem preço; não há riqueza que a possa adquirir, nem dar ao homem uma vida sem limites e garantir-lhe uma existência imortal.\nNão te inquietes, quando um homem fica rico e aumenta a opulência de sua casa; pois ao morrer não levará nada consigo, nem seu prestígio poderá acompanhá-lo.\nFelicitava-se a si mesmo enquanto vivo: “Todos te aplaudem, tudo bem, isto que é vida”! Mas vai-se ele para junto de seus pais, que nunca mais e nunca mais verão a luz!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/pwRnesXHMd4?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-19"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 11, 25",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Graças te dou, ó Pai, Senhor do céu e da terra, pois revelaste os mistérios do teu Reino aos pequeninos, escondendo-os aos doutores!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-19",
+        "2026-09-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 8, 1-3",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 1Jesus andava por cidades e povoados, pregando e anunciando a Boa nova do Reino de Deus. Os doze iam com ele; 2e também algumas mulheres que haviam sido curadas de maus espíritos e doenças: Maria, chamada Madalena, da qual tinham saído sete demônios; 3Joana, mulher de Cuza, alto funcionário de Herodes; Susana, e várias outras mulheres que ajudavam a Jesus e aos discípulos com os bens que possuíam.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-19",
+        "2026-09-18"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

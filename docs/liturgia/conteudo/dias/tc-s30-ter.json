@@ -1,0 +1,124 @@
+{
+  "slug": "tc-s30-ter",
+  "nome": "Terça-feira da 30ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Rm 8, 18-25",
+      "titulo": "Leitura da Carta de São Paulo aos Romanos",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Romanos\n\nIrmãos, 18eu entendo que os sofrimentos do tempo presente nem merecem ser comparados com a glória que deve ser revelada em nós. 19De fato, toda a criação está esperando ansiosamente o momento de se revelarem os filhos de Deus. 20Pois a criação ficou sujeita à vaidade, não por sua livre vontade, mas por sua dependência daquele que a sujeitou; 21também ela espera ser libertada da escravidão da corrupção e, assim, participar da liberdade e da glória dos filhos de Deus. 22Com efeito, sabemos que toda a criação, até ao tempo presente, está gemendo como que em dores de parto. 23E não somente ela, mas nós também, que temos os primeiros frutos do Espírito, estamos interiormente gemendo, aguardando a adoção filial e a libertação para o nosso corpo. 24Pois já fomos salvos, mas na esperança. Ora, o objeto da esperança não é aquilo que a gente está vendo; como pode alguém esperar o que já vê? 25Mas se esperamos o que não vemos, é porque o estamos aguardando mediante a perseverança.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-26",
+        "2023-10-31"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Ef 5, 21-33",
+      "titulo": "Leitura da Carta de São Paulo aos Efésios",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Efésios\n\nIrmãos, 21vós que temeis a Cristo, sede solícitos uns para com os outros. 22As mulheres sejam submissas aos seus maridos como ao Senhor. 23Pois o marido é a cabeça da mulher, do mesmo modo que Cristo é a cabeça da Igreja, ele, o Salvador do seu Corpo. 24Mas como a Igreja é solícita por Cristo, sejam as mulheres solícitas em tudo pelos seus maridos. 25Maridos, amai as vossas mulheres, como o Cristo amou a Igreja e se entregou por ela. 26Ele quis assim torná-la santa, purificando-a com o banho da água unida à Palavra. 27Ele quis apresentá-la a si mesmo esplêndida, sem mancha nem ruga nem defeito algum, mas santa e irrepreensível. 28Assim é que o marido deve amar a sua mulher, como ao seu próprio corpo. Aquele que ama a sua mulher ama-se a si mesmo. 29Ninguém jamais odiou a sua própria carne. Ao contrário, alimenta-a e cerca-a de cuidados, como o Cristo faz com a sua Igreja; 30e nós somos membros do seu corpo! 31Por isso o homem deixará seu pai e sua mãe e se unirá à sua mulher, e os dois serão uma só carne. 32Este mistério é grande, e eu o interpreto em relação a Cristo e à Igreja. 33Em todo caso, cada um, no que lhe toca, deve amar a sua mulher como a si mesmo; e a mulher deve respeitar o seu marido.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-10-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 125",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Maravilhas fez conosco o Senhor!",
+      "texto": "Quando o Senhor reconduziu nossos cativos, parecíamos sonhar; encheu-se de sorriso nossa boca, nossos lábios, de canções.\nEntre os gentios se dizia: “Maravilhas fez com eles o Senhor!” Sim, maravilhas fez conosco o Senhor, exultemos de alegria!\nMudai a nossa sorte, ó Senhor, como torrentes no deserto. Os que lançam as sementes entre lágrimas, ceifarão com alegria.\nChorando de tristeza sairão, espalhando suas sementes; cantando de alegria voltarão, carregando os seus feixes!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/Lb_w62NY2_Y?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-26",
+        "2023-10-31"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 127",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Felizes todos que respeitam o Senhor!",
+      "texto": "Feliz és tu se temes o Senhor e trilhas seus caminhos! Do trabalho de tuas mãos hás de viver, serás feliz, tudo irá bem!\nA tua esposa é uma videira bem fecunda no coração da tua casa; os teus filhos são rebentos de oliveira ao redor de tua mesa.\nSerá assim abençoado todo homem que teme o Senhor. O Senhor te abençoe de Sião, cada dia de tua vida.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/Uv3NwisHCfo?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-10-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Mt 11, 25",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Graças te dou, ó Pai, Senhor do céu e da terra, pois revelaste os mistérios do teu Reino aos pequeninos, escondendo-os aos doutores!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-26",
+        "2023-10-31",
+        "2024-10-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 13, 18-21",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 18Jesus dizia: “A que é semelhante o Reino de Deus, e com que poderei compará-lo? 19Ele é como a semente de mostarda, que um homem pega e atira no seu jardim. A semente cresce, torna-se uma grande árvore, e as aves do céu fazem ninhos nos seus ramos”. 20Jesus disse ainda: “Com que poderei ainda comparar o Reino de Deus? 21Ele é como o fermento que uma mulher pega e mistura com três porções de farinha, até que tudo fique fermentado”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-26",
+        "2023-10-31",
+        "2024-10-29"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}
