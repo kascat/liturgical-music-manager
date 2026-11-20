@@ -81,7 +81,7 @@
       <!-- Coluna lateral -->
       <aside class="home-side">
         <div class="side-card">
-          <h3 class="side-titulo"><Icon name="mdi:playlist-check" /> Como gerar uma lista</h3>
+          <h3 class="side-titulo"><Icon name="mdi:playlist-check" /> Como gerar uma lista de cantos</h3>
           <ol class="passos">
             <li>Abra o dia litúrgico desejado no calendário.</li>
             <li>Marque os cantos que você quer usar.</li>

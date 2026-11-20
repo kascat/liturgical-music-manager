@@ -142,7 +142,7 @@ menu expansivo **Cantos** (Buscar cantos / Listas de cantos) e botão **Entrar**
 - "Próximos 30 dias" (`/api/destaques/proximos`) em **grid de 2 colunas** (1 no mobile),
   com imagem ~2× maior; **cruz padrão** (`ImagemCruz`) quando não há imagem;
   card → `/dia/YYYY-MM-DD`.
-- Coluna lateral (`home-side`) com "Como gerar uma lista" e links ("Explore").
+- Coluna lateral (`home-side`) com "Como gerar uma lista de cantos" e links ("Explore").
 - O calendário foi movido para `/calendario`.
 
 ### `/calendario` — Calendário litúrgico (`pages/calendario.vue`)
