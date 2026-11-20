@@ -6,6 +6,15 @@ ao finalizar tarefas relevantes. Para o funcionamento em si, ver `docs/frontend.
 
 ## Entregue recentemente
 
+- **Home: acesso rápido aos dias próximos**:
+  - Novo card **Acesso rápido** abaixo do hero, com carrossel horizontal mostrando o dia
+    atual centralizado e 3 dias antes/depois (`GET /api/calendario/proximos?data=&dias=`).
+  - Cada item exibe `QUA` / `18/NOV`, usa a cor efetiva do dia principal (fallback para a
+    cor do tempo) e navega para `/dia/<data>`.
+  - O botão **Liturgia e cantos de hoje** passou a mostrar a data curta e veio antes de
+    **Ver calendário litúrgico**.
+  - Componente: `components/AcessoRapidoDias.vue`.
+
 - **Cantos: filtro por paridade do ano, "Não listar", clonagem e ajustes de UX**:
   - `CantoDia.paridades` (JSON `Par`/`Ímpar`) ao lado de `CantoDia.anos` (A/B/C). A tela
     do dia e a listagem por dia filtram as duas dimensões em **AND**; vazio ou todos os

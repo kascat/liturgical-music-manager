@@ -31,6 +31,11 @@ Outras mudanças incluídas:
   vínculos e adiciona o sufixo `" (Cópia)"`.
 - `Canto.tempos` fica **deprecado** (usar `genericoTempos`); a seção “Tags informativas”
   foi removida e “Momentos da missa” foi movido para o card **Uso litúrgico**.
+- **Home:** novo card **Acesso rápido** abaixo do hero, com carrossel horizontal de dias
+  (dia atual centralizado + 3 antes/depois), quadradinhos no formato `QUA` / `18/NOV` e cor
+  litúrgica do dia principal (fallback para a cor do tempo). O botão **Liturgia e cantos de
+  hoje** passou a mostrar a data curta (`QUI 19/NOV`) e veio antes de **Ver calendário
+  litúrgico**.
 - Atualização de `docs/` e `AGENTS.md` com as regras e o funcionamento.
 
 Migration: `20261120000702_canto_nao_listar_e_paridades`
@@ -52,15 +57,17 @@ Migration: `20261120000702_canto_nao_listar_e_paridades`
 - **Backend:** `server/utils/canto-dias.ts`, `server/api/dia/cantos.get.ts`,
   `server/api/cantos/index.ts`, `server/api/cantos/[id].ts`,
   `server/api/cantos/artistas.get.ts`, `server/api/admin/cantos/index.ts`,
-  `server/api/admin/cantos/[id].ts`, `server/api/admin/cantos/[id]/clonar.post.ts`
+  `server/api/admin/cantos/[id].ts`, `server/api/admin/cantos/[id]/clonar.post.ts`,
+  `server/api/calendario/proximos.get.ts`
 - **Frontend:** `pages/admin/cantos/[id].vue`, `pages/dia/[data].vue`,
-  `pages/cantos/index.vue`, `components/LinksInput.vue`,
+  `pages/cantos/index.vue`, `pages/index.vue`, `components/LinksInput.vue`,
   `components/ListaCantoCard.vue`, `components/ListaSidebar.vue`,
-  `components/ArtistaAutocomplete.vue`
-- **Utilitários:** `utils/liturgia.ts`
+  `components/ArtistaAutocomplete.vue`, `components/AcessoRapidoDias.vue`
+- **Utilitários:** `utils/liturgia.ts`, `utils/date.ts`
 - **Docs:** `docs/banco-de-dados.md`, `docs/api/{README,publicas,admin}.md`,
   `docs/frontend.md`, `docs/estado-atual.md`, `AGENTS.md`,
-  `docs/plans/concluidos/cantos-filtros-ano-paridade-e-nao-listar.md`
+  `docs/plans/concluidos/cantos-filtros-ano-paridade-e-nao-listar.md`,
+  `docs/plans/concluidos/home-acesso-rapido-dias.md`
 
 ## Como testar
 
@@ -78,7 +85,10 @@ Migration: `20261120000702_canto_nao_listar_e_paridades`
 6. Editar um link pelo botão de lápis, testar o autocomplete de artistas e clonar um canto
    (confirmar o popup e verificar a cópia com sufixo `" (Cópia)"`).
 7. Em um canto com áudio/vídeo, confirmar o botão **Ouvir** na tela do dia e na `/lista`.
-8. Rodar `npm run test:regras-cantos`, `npm run test:liturgical` e `npm run build`
+8. Na home, conferir o card **Acesso rápido** (dia atual centralizado, 3 dias para cada
+   lado, cores litúrgicas e navegação para `/dia/<data>`) e o rótulo
+   **Liturgia e cantos de hoje - QUI 19/NOV** antes de **Ver calendário litúrgico**.
+9. Rodar `npm run test:regras-cantos`, `npm run test:liturgical` e `npm run build`
    (via Docker, se o Node local for < 20.12).
 
 ## Checklist

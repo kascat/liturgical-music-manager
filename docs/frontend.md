@@ -130,8 +130,14 @@ menu expansivo **Cantos** (Buscar cantos / Listas de cantos) e botão **Entrar**
 (ícone de usuário); responsivo (menu colapsável no mobile).
 
 ### `/` — Home (`pages/index.vue`)
-- Apresentação (hero) com texto explicativo e CTAs: **Ver calendário litúrgico**,
-  **Liturgia e cantos de hoje** (`/dia/<hoje>`) e **Procurar cantos específicos** (`/cantos`).
+- Apresentação (hero) com texto explicativo e CTAs, nesta ordem: **Liturgia e cantos de hoje —
+  QUI 19/NOV** (`/dia/<hoje>`, com a data curta no rótulo), **Ver calendário litúrgico** e
+  **Procurar cantos específicos** (`/cantos`).
+- **Acesso rápido** (`components/AcessoRapidoDias.vue`, abaixo do hero): carrossel horizontal
+  com o dia atual centralizado e **3 dias antes + 3 depois** (`/api/calendario/proximos`).
+  Cada quadradinho mostra `QUA` / `18/NOV`, usa a **cor efetiva do dia principal** (fallback
+  para a cor do tempo) e leva a `/dia/<data>`. O dia atual fica com contorno destacado e o
+  trilho é centralizado automaticamente ao montar. Pode atravessar meses.
 - "Próximos 30 dias" (`/api/destaques/proximos`) em **grid de 2 colunas** (1 no mobile),
   com imagem ~2× maior; **cruz padrão** (`ImagemCruz`) quando não há imagem;
   card → `/dia/YYYY-MM-DD`.

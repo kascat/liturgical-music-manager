@@ -100,6 +100,15 @@ são usados só no servidor para montar `grupos`.
 
 ## Calendário
 
+### `GET /api/calendario/proximos?data=YYYY-MM-DD&dias=3`
+Janela de dias ao redor de uma data (usada no card **Acesso rápido** da home).
+- `data` (obrigatório, `YYYY-MM-DD`): dia central.
+- `dias` (opcional, default 3, máx. 14): quantidade de dias antes e depois.
+- Garante o calendário dos anos envolvidos (lazy).
+- Retorna `{ centro, inicio, fim, dias: [{ data, tempo, isDomingo, dias: [{ nome, cor, grau, ordemDestaque }] }] }`.
+- `dias` de cada data vem ordenado por `ordemDestaque` desc; o primeiro é o dia principal.
+- `cor` é a **cor efetiva** do dia (`corEfetiva`), com fallback para a cor do tempo no frontend.
+
 ### `GET /api/calendario/mes?ano=2026&mes=3`
 Dados do calendário mensal (home, `/calendario`, coluna lateral do dia).
 Query: `ano` (obrigatório), `mes` 1–12 (obrigatório).
