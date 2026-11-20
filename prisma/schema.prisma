@@ -46,7 +46,9 @@ model Canto {
   fonteBiblica   String?
   rascunho       Boolean  @default(false)
   sugestao       Boolean  @default(false)
+  naoListar      Boolean  @default(false)
   ritmo          String?
+  /// DEPRECADO: usar genericoTempos. Mantido apenas para leitura de dados legados.
   tempos         String   @default("[]")
   momentos       String   @default("[]")
   genericoTempos String   @default("[]")
@@ -71,11 +73,12 @@ model Link {
 }
 
 model CantoDia {
-  cantoId Int
-  diaId   Int
-  anos    String         @default("[]")
-  canto   Canto          @relation(fields: [cantoId], references: [id], onDelete: Cascade)
-  dia     DiasLiturgicos @relation(fields: [diaId], references: [id], onDelete: Cascade)
+  cantoId   Int
+  diaId     Int
+  anos      String         @default("[]")
+  paridades String         @default("[]")
+  canto     Canto          @relation(fields: [cantoId], references: [id], onDelete: Cascade)
+  dia       DiasLiturgicos @relation(fields: [diaId], references: [id], onDelete: Cascade)
 
   @@id([cantoId, diaId])
 }

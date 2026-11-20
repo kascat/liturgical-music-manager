@@ -62,10 +62,11 @@ Relações: `cantos → CantoDia[]`, `calendario → Calendario[]`.
 | artistas | String | JSON-string `string[]` (default `"[]"`) |
 | cifra | String? | linhas de acordes/letra; pode conter `<strong>` (negrito do usuário) — formato canônico "texto puro + `<strong>`" (`utils/cifra-html.ts`) |
 | fonteBiblica | String? | |
-| rascunho | Boolean | pendente de revisão (filtro admin) |
-| sugestao | Boolean | canto "sugestão" (sem cifra; não vai para impressão) |
+| rascunho | Boolean | marcador interno de **Pendente** (revisão). **Não oculta** o canto em nenhuma listagem pública |
+| sugestao | Boolean | marcador de **Sugestão** (a busca pública usa `sugestao=false`); pode ter cifra/letra |
+| naoListar | Boolean | default `false`. **Oculta** o canto de todas as listagens públicas (busca e tela do dia). O acesso direto `/canto/:id` continua funcionando |
 | ritmo | String? | |
-| tempos | String | JSON-string `string[]` |
+| tempos | String | **DEPRECADO** — JSON-string `string[]`; substituído por `genericoTempos`. Mantido apenas para leitura de dados legados (a UI não edita mais) |
 | momentos | String | JSON-string `string[]` (momentos da missa) |
 | genericoTempos | String | JSON-string `string[]` — aparece em todos os dias do tempo |
 | semanas | String | JSON-string `string[]` de **slugs** de semanas (`constants/liturgia.ts`); aparece em todos os dias da semana. Substitui a antiga `CantoSemana` |
@@ -95,7 +96,8 @@ Relações: `links`, `dias → CantoDia[]`.
 |---|---|---|
 | cantoId | Int | PK composta |
 | diaId | Int | PK composta |
-| anos | String | JSON-string `string[]` (`A`/`B`/`C`); **vazio = todos os anos** |
+| anos | String | JSON-string `string[]` (`A`/`B`/`C`); **vazio ou todos = todos os anos** |
+| paridades | String | JSON-string `string[]` (`Par`/`Ímpar`); **vazio ou ambos = todos**. Aplicado em conjunto com `anos` (AND) |
 
 ### Calendario (associação data → dia litúrgico)
 | Campo | Tipo | Obs |
@@ -137,6 +139,7 @@ Relações: `links`, `dias → CantoDia[]`.
 | `20260918003747_add_grau_cor_dias` | `DiasLiturgicos.grau` e `DiasLiturgicos.cor` (TEXT) |
 | `20260925233000_dias_slug_tipo_regra` | `DiasLiturgicos.slug`/`tipo`/`regra` (slug único, backfill) |
 | `20260925234500_dias_slug_unico_remove_identificador` | `slug` NOT NULL/único; remove `identificador` |
+| `20261120000702_canto_nao_listar_e_paridades` | `Canto.naoListar` + `CantoDia.paridades` |
 
 > A migration `20260616221123_auto` acompanha o trabalho v2 do gerador. Quando a v2
 > for concluída, ela é aplicada via `prisma migrate deploy`.

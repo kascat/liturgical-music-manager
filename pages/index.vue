@@ -10,17 +10,19 @@
         Monte a sua própria lista para imprimir ou baixar em Word.
       </p>
       <div class="hero-acoes">
+        <NuxtLink :to="`/dia/${dataHoje}`" class="btn btn-secondary">
+          <Icon name="mdi:calendar-today" /> Liturgia e cantos de hoje - {{ dataHojeFormatada }}
+        </NuxtLink>
         <NuxtLink to="/calendario" class="btn btn-secondary">
           <Icon name="mdi:calendar-month-outline" /> Ver calendário litúrgico
-        </NuxtLink>
-        <NuxtLink :to="`/dia/${dataHoje}`" class="btn btn-secondary">
-          <Icon name="mdi:calendar-today" /> Liturgia e cantos de hoje
         </NuxtLink>
         <NuxtLink to="/cantos" class="btn btn-primary">
           <Icon name="mdi:magnify" /> Procurar cantos específicos
         </NuxtLink>
       </div>
     </section>
+
+    <AcessoRapidoDias :data-inicial="dataHoje" />
 
     <!-- Contribuição e direitos autorais -->
     <section class="contrib-section">
@@ -79,7 +81,7 @@
       <!-- Coluna lateral -->
       <aside class="home-side">
         <div class="side-card">
-          <h3 class="side-titulo"><Icon name="mdi:playlist-check" /> Como gerar uma lista</h3>
+          <h3 class="side-titulo"><Icon name="mdi:playlist-check" /> Como gerar uma lista de cantos</h3>
           <ol class="passos">
             <li>Abra o dia litúrgico desejado no calendário.</li>
             <li>Marque os cantos que você quer usar.</li>
@@ -107,9 +109,10 @@
 </template>
 
 <script setup lang="ts">
-import { hojeLocal } from '~/utils/date'
+import { hojeLocal, formatarDataCurta } from '~/utils/date'
 
 const dataHoje = hojeLocal()
+const dataHojeFormatada = formatarDataCurta(dataHoje)
 
 const { data: destaques, pending: loadingDestaques } = await useFetch('/api/destaques/proximos')
 

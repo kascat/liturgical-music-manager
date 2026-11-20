@@ -12,9 +12,16 @@
           <input v-model="form.sugestao" type="checkbox" />
           <span>Sugestão</span>
         </label>
+        <label class="rascunho-toggle" title="Oculta o canto das listagens públicas, mas mantém o acesso direto pelo link">
+          <input v-model="form.naoListar" type="checkbox" />
+          <span>Não listar</span>
+        </label>
         <NuxtLink v-if="!isNovo" :to="`/canto/${id}`" class="btn btn-ghost btn-ghost-info icon-btn" aria-label="Ver canto" title="Ver canto">
           <Icon name="mdi:eye-outline" />
         </NuxtLink>
+        <button v-if="!isNovo" class="btn btn-ghost btn-ghost-primary" :disabled="clonando" @click="confirmarClone">
+          <Icon name="mdi:content-copy" /> {{ clonando ? 'Clonando...' : 'Clonar' }}
+        </button>
         <button class="btn btn-ghost btn-ghost-success" :disabled="salvando" @click="salvar">
           {{ salvando ? 'Salvando...' : 'Salvar' }}
         </button>
@@ -38,18 +45,9 @@
           <label class="form-label">Artistas / Compositores</label>
           <div class="artistas-lista">
             <div v-for="(_, i) in form.artistas" :key="i" class="artista-row">
-              <input
-                v-model="form.artistas[i]"
-                type="text"
-                class="form-input"
-                placeholder="Nome do artista..."
-                list="artistas-sugestoes"
-              />
+              <ArtistaAutocomplete v-model="form.artistas[i]" />
               <button v-if="i > 0" type="button" class="artista-remove" @click="removerArtista(i)"><Icon name="mdi:close" /></button>
             </div>
-            <datalist id="artistas-sugestoes">
-              <option v-for="s in sugestoesArtistas" :key="s" :value="s" />
-            </datalist>
           </div>
           <button type="button" class="btn btn-secondary btn-sm" style="margin-top: 0.5rem" @click="adicionarArtista">
             <Icon name="mdi:plus" /> Artista
@@ -73,7 +71,7 @@
       </section>
 
       <!-- CIFRA -->
-      <section v-if="!form.sugestao" class="form-section card">
+      <section class="form-section card">
         <h2 class="section-title">Cifra</h2>
         <p class="section-hint">Cole o texto em formato monoespaçado. Selecione um trecho e use o botão <strong>N</strong> (ou Ctrl+B) para negrito. Linhas com apenas acordes são destacadas automaticamente.</p>
         <div class="cifra-edit-bar">
@@ -99,20 +97,10 @@
         <LinksInput v-model="form.links" />
       </section>
 
-      <!-- TAGS INFORMATIVAS -->
+      <!-- USO LITÚRGICO -->
       <section class="form-section card">
-        <h2 class="section-title">Tags informativas</h2>
-        <p class="section-hint">Estas tags são descritivas — para organização e busca futura.</p>
-
-        <div class="form-group">
-          <label class="form-label">Tempos litúrgicos</label>
-          <div class="checkboxes-grid">
-            <label v-for="t in tempos" :key="t.valor" class="checkbox-label">
-              <input v-model="form.tempos" type="checkbox" :value="t.valor" />
-              <span>{{ t.label }}</span>
-            </label>
-          </div>
-        </div>
+        <h2 class="section-title">Uso litúrgico <small>(Usado para exibir no calendário)</small></h2>
+        <p class="section-hint">Define quando este canto aparece no calendário. Todos os campos são opcionais.</p>
 
         <div class="form-group">
           <label class="form-label">Momentos da missa</label>
@@ -123,12 +111,6 @@
             </label>
           </div>
         </div>
-      </section>
-
-      <!-- USO LITÚRGICO -->
-      <section class="form-section card">
-        <h2 class="section-title">Uso litúrgico <small>(Usado para exibir no calendário)</small></h2>
-        <p class="section-hint">Define quando este canto aparece no calendário. Todos os campos são opcionais.</p>
 
         <div class="form-group">
           <label class="form-label">Genérico para os tempos</label>
@@ -179,7 +161,7 @@
           <div class="multi-select-search">
             <input v-model="buscaDia" type="text" class="form-input" placeholder="Buscar dia..." @input="buscarDias" />
             <div class="multi-select-list">
-              <!-- Selecionados sempre no topo (com anos A/B/C por dia) -->
+              <!-- Selecionados sempre no topo (com anos A/B/C e paridade por dia) -->
               <template v-if="diasSelecionados.length">
                 <div
                   v-for="d in diasSelecionados"
@@ -190,13 +172,18 @@
                     <input v-model="form.diasIds" type="checkbox" :value="d.id" @change="onAlternarDia(d, ($event.target as HTMLInputElement).checked)" />
                     <span class="dia-sel-nome">{{ d.nome }}</span>
                   </label>
-                  <div class="dia-anos" title="Anos litúrgicos em que o canto aparece neste dia (vazio = todos)">
+                  <div class="dia-anos" title="Restrições de exibição neste dia (vazio = todos)">
                     <span class="dia-anos-label">Anos:</span>
                     <label v-for="ano in ANOS" :key="ano" class="ano-toggle">
                       <input type="checkbox" :checked="temAno(d.id, ano)" @change="toggleAno(d.id, ano)" />
                       <span>{{ ano }}</span>
                     </label>
-                    <span v-if="!anosPorDia[d.id]?.length" class="dia-anos-vazio">todos</span>
+                    <span class="dia-anos-label dia-anos-label-sec">Paridade:</span>
+                    <label v-for="p in PARIDADES" :key="p" class="ano-toggle">
+                      <input type="checkbox" :checked="temParidade(d.id, p)" @change="toggleParidade(d.id, p)" />
+                      <span>{{ p }}</span>
+                    </label>
+                    <span v-if="!anosPorDia[d.id]?.length && !paridadesPorDia[d.id]?.length" class="dia-anos-vazio">todos</span>
                   </div>
                 </div>
                 <div class="multi-select-divider" />
@@ -227,6 +214,16 @@
       </button>
     </div>
 
+    <ConfirmDialog
+      v-if="confirmarCloneAberto"
+      title="Clonar canto?"
+      :message="`Será criada uma cópia de <strong>${form.nome}</strong> com todos os dados e vínculos, com o sufixo <strong>(Cópia)</strong> no título.`"
+      confirm-text="Clonar"
+      cancel-text="Cancelar"
+      @cancel="confirmarCloneAberto = false"
+      @confirm="clonar"
+    />
+
     <!-- Toast -->
     <Toast v-if="toast.msg" :message="toast.msg" :type="toast.tipo as any" />
   </div>
@@ -234,6 +231,8 @@
 
 <script setup lang="ts">
 import Toast from '~/components/Toast.vue'
+import ConfirmDialog from '~/components/ConfirmDialog.vue'
+import ArtistaAutocomplete from '~/components/ArtistaAutocomplete.vue'
 import { TEMPOS as tempos, MOMENTOS as momentos, SEMANAS as todasSemanas } from '~/constants/liturgia'
 import { parseJsonArray } from '~/utils/json'
 import { renderCifra } from '~/composables/useCifra'
@@ -245,14 +244,15 @@ const id = route.params.id as string
 const isNovo = id === 'novo'
 
 const salvando = ref(false)
+const clonando = ref(false)
+const confirmarCloneAberto = ref(false)
 const erro = ref('')
 const { toast, mostrarToast } = useAppToast()
 const buscaSemana = ref('')
 const buscaDia = ref('')
-const sugestoesArtistas = ref<string[]>([])
 const cifraEl = ref<HTMLElement | null>(null)
 
-// Renderiza o conteúdo canônico no editor quando ele monta (ou ao sair de "Sugestão")
+// Renderiza o conteúdo canônico no editor quando ele monta
 watch(cifraEl, (el) => {
   if (!el || el.dataset.carregado === '1') return
   el.innerHTML = renderCifra(form.value.cifra || '')
@@ -277,8 +277,10 @@ const form = ref({
   fonteBiblica: '',
   rascunho: false,
   sugestao: false,
+  naoListar: false,
   ritmo: '',
   observacoes: '',
+  // DEPRECADO: campo mantido apenas para não apagar dados legados. A UI usa genericoTempos.
   tempos: [] as string[],
   momentos: [] as string[],
   genericoTempos: [] as string[],
@@ -287,9 +289,11 @@ const form = ref({
   semanas: [] as string[],
 })
 
-// Anos litúrgicos por dia vinculado (vazio = todos os anos)
+// Restrições por dia vinculado (vazio = todos)
 const ANOS = ['A', 'B', 'C'] as const
+const PARIDADES = ['Par', 'Ímpar'] as const
 const anosPorDia = ref<Record<number, string[]>>({})
+const paridadesPorDia = ref<Record<number, string[]>>({})
 
 function temAno(diaId: number, ano: string): boolean {
   return (anosPorDia.value[diaId] || []).includes(ano)
@@ -298,6 +302,14 @@ function toggleAno(diaId: number, ano: string) {
   const atual = anosPorDia.value[diaId] || []
   const novo = atual.includes(ano) ? atual.filter((a) => a !== ano) : [...atual, ano]
   anosPorDia.value = { ...anosPorDia.value, [diaId]: novo }
+}
+function temParidade(diaId: number, paridade: string): boolean {
+  return (paridadesPorDia.value[diaId] || []).includes(paridade)
+}
+function toggleParidade(diaId: number, paridade: string) {
+  const atual = paridadesPorDia.value[diaId] || []
+  const novo = atual.includes(paridade) ? atual.filter((p) => p !== paridade) : [...atual, paridade]
+  paridadesPorDia.value = { ...paridadesPorDia.value, [diaId]: novo }
 }
 
 // Dias litúrgicos: busca no backend ao digitar + selecionados sempre visíveis
@@ -329,9 +341,12 @@ function onAlternarDia(d: { id: number; nome: string }, checked: boolean) {
   }
   if (!checked) {
     diasSelecionadosObj.value = diasSelecionadosObj.value.filter((x) => x.id !== d.id)
-    const next = { ...anosPorDia.value }
-    delete next[d.id]
-    anosPorDia.value = next
+    const nextAnos = { ...anosPorDia.value }
+    delete nextAnos[d.id]
+    anosPorDia.value = nextAnos
+    const nextParidades = { ...paridadesPorDia.value }
+    delete nextParidades[d.id]
+    paridadesPorDia.value = nextParidades
   }
 }
 
@@ -367,11 +382,8 @@ async function carregarDiasSelecionados() {
 function adicionarArtista() { form.value.artistas.push('') }
 function removerArtista(i: number) { form.value.artistas.splice(i, 1) }
 
-// Carregar sugestões de artistas + dias do select
+// Carregar dias do select
 onMounted(async () => {
-  try {
-    sugestoesArtistas.value = await $fetch<string[]>('/api/cantos/artistas')
-  } catch {}
   buscarDias()
   await carregarDiasSelecionados()
 })
@@ -388,6 +400,7 @@ if (!isNovo) {
   form.value = {
     nome: canto.nome,
     sugestao: canto.sugestao ?? false,
+    naoListar: canto.naoListar ?? false,
     artistas: artistasArr.length ? artistasArr : [''],
     cifra: canto.cifra || '',
     fonteBiblica: canto.fonteBiblica || '',
@@ -408,13 +421,17 @@ if (!isNovo) {
     semanas: parseJsonArray<string>(canto.semanas),
   }
 
-  // Anos por dia (só preenche quando houver restrição)
+  // Restrições por dia (só preenche quando houver restrição)
   const mapaAnos: Record<number, string[]> = {}
+  const mapaParidades: Record<number, string[]> = {}
   for (const d of canto.dias) {
     const anos = parseJsonArray<string>(d.anos)
     if (anos.length) mapaAnos[d.diaId] = anos
+    const paridades = parseJsonArray<string>(d.paridades)
+    if (paridades.length) mapaParidades[d.diaId] = paridades
   }
   anosPorDia.value = mapaAnos
+  paridadesPorDia.value = mapaParidades
 }
 
 async function salvar() {
@@ -429,7 +446,11 @@ async function salvar() {
     const payload = {
       ...form.value,
       artistas: form.value.artistas.filter((a) => a.trim()),
-      dias: form.value.diasIds.map((diaId) => ({ diaId, anos: anosPorDia.value[diaId] || [] })),
+      dias: form.value.diasIds.map((diaId) => ({
+        diaId,
+        anos: anosPorDia.value[diaId] || [],
+        paridades: paridadesPorDia.value[diaId] || [],
+      })),
     }
     if (isNovo) {
       const novo = await $fetch<{ id: number }>('/api/admin/cantos', { method: 'POST', body: payload })
@@ -447,6 +468,26 @@ async function salvar() {
   }
 }
 
+function confirmarClone() {
+  confirmarCloneAberto.value = true
+}
+
+async function clonar() {
+  if (isNovo || clonando.value) return
+  clonando.value = true
+  try {
+    const novo = await $fetch<{ id: number }>(`/api/admin/cantos/${id}/clonar`, { method: 'POST' })
+    confirmarCloneAberto.value = false
+    mostrarToast('✓ Canto clonado com sucesso!', 'ok')
+    await navigateTo(`/admin/cantos/${novo.id}`)
+  } catch (e: any) {
+    mostrarToast('✗ Erro ao clonar', 'erro')
+    erro.value = e?.data?.statusMessage || 'Erro ao clonar.'
+  } finally {
+    clonando.value = false
+  }
+}
+
 useHead({ title: isNovo ? 'Novo canto' : 'Editar canto' })
 </script>
 
@@ -454,7 +495,7 @@ useHead({ title: isNovo ? 'Novo canto' : 'Editar canto' })
 .canto-form-page { max-width: 800px; }
 .page-header { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.75rem; flex-wrap: wrap; }
 .page-header h1 { font-size: 1.5rem; flex: 1; }
-.header-actions { display: flex; align-items: center; gap: 0.75rem; }
+.header-actions { display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap; }
 .rascunho-toggle { display: flex; align-items: center; gap: 0.4rem; font-size: 0.8rem; color: var(--text-secondary); cursor: pointer; }
 .canto-form { display: flex; flex-direction: column; gap: 1.25rem; }
 .section-title { font-family: var(--font-display); font-size: 1.05rem; margin: 0 0 0.35rem; }
@@ -505,6 +546,7 @@ useHead({ title: isNovo ? 'Novo canto' : 'Editar canto' })
 .dia-sel-nome { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .dia-anos { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; padding-left: 1.4rem; }
 .dia-anos-label { font-size: 0.72rem; color: var(--text-muted); }
+.dia-anos-label-sec { margin-left: 0.35rem; }
 .ano-toggle { display: inline-flex; align-items: center; gap: 0.2rem; font-size: 0.72rem; color: var(--text-secondary); cursor: pointer; }
 .ano-toggle input { margin: 0; }
 .dia-anos-vazio { font-size: 0.7rem; color: var(--text-muted); font-style: italic; }

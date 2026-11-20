@@ -175,7 +175,7 @@ function onBuscaCanto() {
   const q = buscaCanto.value.trim()
   if (!q) { resultadosBusca.value = []; resultadosAbertos.value = false; return }
   buscaTimeout = setTimeout(async () => {
-    const res = await $fetch<{ cantos: CantoImpressao[] }>('/api/cantos', { query: { busca: buscaCanto.value, porPagina: 10, sugestao: 'false' } })
+    const res = await $fetch<{ cantos: CantoImpressao[] }>('/api/cantos', { query: { busca: buscaCanto.value, porPagina: 10, sugestao: 'false', naoListar: 'false' } })
     resultadosBusca.value = res.cantos || []
     resultadosAbertos.value = true
     await nextTick()

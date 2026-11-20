@@ -38,6 +38,7 @@
               <span>Exibir</span>
             </label>
 
+            <button type="button" class="link-edit" title="Editar link" aria-label="Editar link" @click="editar(item.index)"><Icon name="mdi:pencil-outline" /></button>
             <button type="button" class="link-remove" @click="remover(item.index)"><Icon name="mdi:close" /></button>
           </div>
         </div>
@@ -45,10 +46,11 @@
     </div>
 
     <div class="add-link-form">
-      <button v-if="!formAberto" type="button" class="btn btn-secondary btn-sm" @click="formAberto = true">
+      <button v-if="!formAberto" type="button" class="btn btn-secondary btn-sm" @click="abrirNovo">
         <Icon name="mdi:plus" /> Adicionar link
       </button>
       <div v-else class="link-campos">
+        <h4 class="link-form-titulo">{{ editandoIndex !== null ? 'Editar link' : 'Novo link' }}</h4>
         <select v-model="novoLink.tipo" class="form-select">
           <option value="">Tipo...</option>
           <option v-for="t in tipos" :key="t" :value="t">{{ t }}</option>
@@ -57,8 +59,8 @@
         <input v-model="novoLink.descricao" type="text" class="form-input" placeholder="Descrição (opcional)" />
         <div class="link-form-actions">
           <button type="button" class="btn btn-secondary btn-sm" @click="cancelar">Cancelar</button>
-          <button type="button" class="btn btn-primary btn-sm" :disabled="!novoLink.tipo || !novoLink.url" @click="adicionar">
-            Adicionar
+          <button type="button" class="btn btn-primary btn-sm" :disabled="!novoLink.tipo || !novoLink.url" @click="salvar">
+            {{ editandoIndex !== null ? 'Salvar' : 'Adicionar' }}
           </button>
         </div>
       </div>
@@ -82,7 +84,13 @@ const emit = defineEmits<{ 'update:modelValue': [v: LinkForm[]] }>()
 
 const tipos = [...LINK_TIPOS]
 const formAberto = ref(false)
-const novoLink = ref<LinkForm>({ url: '', tipo: '', descricao: '', exibirVisualizacao: false, exibirPartitura: false })
+const editandoIndex = ref<number | null>(null)
+
+function linkVazio(): LinkForm {
+  return { url: '', tipo: '', descricao: '', exibirVisualizacao: false, exibirPartitura: false }
+}
+
+const novoLink = ref<LinkForm>(linkVazio())
 
 const grupos = computed(() => {
   const mapa: Record<string, { link: LinkForm; index: number }[]> = {}
@@ -115,23 +123,45 @@ function toggleExibir(i: number, campo: 'exibirVisualizacao' | 'exibirPartitura'
   emit('update:modelValue', novo)
 }
 
-function adicionar() {
+function abrirNovo() {
+  cancelar()
+  formAberto.value = true
+}
+
+function editar(i: number) {
+  const link = props.modelValue[i]
+  if (!link) return
+  editandoIndex.value = i
+  novoLink.value = { ...link }
+  formAberto.value = true
+}
+
+function salvar() {
   if (!novoLink.value.tipo || !novoLink.value.url) return
-  // Novos links de Partitura já entram marcados para exibição no modo Partitura
-  const exibirPartitura = novoLink.value.tipo === 'Partitura'
-  emit('update:modelValue', [...props.modelValue, { ...novoLink.value, exibirPartitura }])
-  novoLink.value = { url: '', tipo: '', descricao: '', exibirVisualizacao: false, exibirPartitura: false }
-  formAberto.value = false
+
+  if (editandoIndex.value !== null) {
+    const novo = props.modelValue.map((link, i) =>
+      i === editandoIndex.value ? { ...novoLink.value } : link
+    )
+    emit('update:modelValue', novo)
+  } else {
+    // Novos links de Partitura já entram marcados para exibição no modo Partitura
+    const exibirPartitura = novoLink.value.tipo === 'Partitura'
+    emit('update:modelValue', [...props.modelValue, { ...novoLink.value, exibirPartitura }])
+  }
+  cancelar()
 }
 
 function remover(i: number) {
   const novo = [...props.modelValue]
   novo.splice(i, 1)
   emit('update:modelValue', novo)
+  if (editandoIndex.value !== null) cancelar()
 }
 
 function cancelar() {
-  novoLink.value = { url: '', tipo: '', descricao: '', exibirVisualizacao: false, exibirPartitura: false }
+  novoLink.value = linkVazio()
+  editandoIndex.value = null
   formAberto.value = false
 }
 </script>
@@ -158,8 +188,10 @@ function cancelar() {
 .link-desc { color: var(--text-muted); flex-shrink: 0; }
 .exibir-label { display: flex; align-items: center; gap: 0.3rem; font-size: 0.72rem; color: var(--text-secondary); cursor: pointer; flex-shrink: 0; white-space: nowrap; }
 .exibir-label input:disabled { cursor: not-allowed; opacity: 0.4; }
-.link-remove { background: none; border: none; cursor: pointer; color: var(--text-muted); font-size: 0.7rem; padding: 0.2rem; flex-shrink: 0; }
+.link-edit, .link-remove { background: none; border: none; cursor: pointer; color: var(--text-muted); font-size: 0.7rem; padding: 0.2rem; flex-shrink: 0; }
+.link-edit:hover { color: var(--color-primary); }
 .link-remove:hover { color: var(--color-danger); }
+.link-form-titulo { font-family: var(--font-display); font-size: 0.85rem; margin: 0; color: var(--text-secondary); }
 .link-campos { display: flex; flex-direction: column; gap: 0.5rem; background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 0.875rem; }
 .link-form-actions { display: flex; gap: 0.5rem; justify-content: flex-end; }
 </style>

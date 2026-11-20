@@ -1,7 +1,13 @@
 import { prisma } from '~/server/utils/prisma'
 import { obterQueryDiaLiturgico, gerarCalendarioAno } from '~/server/utils/liturgical-calendar'
 import { MOMENTOS as ORDEM_MOMENTOS, corEfetiva, semanaLabel } from '~/constants/liturgia'
-import { anoLiturgico } from '~/utils/liturgia'
+import {
+  anoLiturgico,
+  anoParImpar,
+  anosPermitem,
+  paridadesPermitem,
+  formatarRestricaoAnos,
+} from '~/utils/liturgia'
 import {
   MOMENTO_GLORIA,
   MOMENTO_CREIO,
@@ -41,6 +47,7 @@ export default defineEventHandler(async (event) => {
           cantos: {
             select: {
               anos: true,
+              paridades: true,
               canto: {
                 select: {
                   id: true,
@@ -49,6 +56,11 @@ export default defineEventHandler(async (event) => {
                   fonteBiblica: true,
                   momentos: true,
                   sugestao: true,
+                  naoListar: true,
+                  links: {
+                    where: { tipo: { in: ['Audio', 'Video'] } },
+                    select: { id: true, url: true, tipo: true, descricao: true, exibirVisualizacao: true },
+                  },
                 },
               },
             },
@@ -60,8 +72,10 @@ export default defineEventHandler(async (event) => {
 
   const diasRaw = entradas.map((e) => e.diaLiturgico)
 
-  // Ano litúrgico (A/B/C) da data — usado para filtrar os vínculos canto×dia
+  // Ano litúrgico (A/B/C) e paridade do ano civil da data —
+  // usados para filtrar os vínculos canto×dia.
   const anoData = anoLiturgico(data)
+  const paridadeData = anoParImpar(data)
 
   // Regra de Glória/Creio: tempo/semana vêm do motor (mais confiáveis que o
   // registro do dia); grau vem do cadastro do dia. A data permite se qualquer
@@ -88,7 +102,7 @@ export default defineEventHandler(async (event) => {
   const cantosPorSemana: Record<string, { semanaNome: string; itens: any[] }> = {}
   if (semanaSlugs.length) {
     const possiveis = await prisma.canto.findMany({
-      where: { OR: semanaSlugs.map((s) => ({ semanas: { contains: `"${s}"` } })) },
+      where: { naoListar: false, OR: semanaSlugs.map((s) => ({ semanas: { contains: `"${s}"` } })) },
       select: {
         id: true,
         nome: true,
@@ -97,6 +111,10 @@ export default defineEventHandler(async (event) => {
         momentos: true,
         sugestao: true,
         semanas: true,
+        links: {
+          where: { tipo: { in: ['Audio', 'Video'] } },
+          select: { id: true, url: true, tipo: true, descricao: true, exibirVisualizacao: true },
+        },
       },
     })
     for (const canto of possiveis) {
@@ -112,8 +130,19 @@ export default defineEventHandler(async (event) => {
   // Cantos genéricos do tempo
   const tokenTempo = `"${q.tempo}"`
   const cantosGenericos = await prisma.canto.findMany({
-    where: { rascunho: false, genericoTempos: { contains: tokenTempo } },
-    select: { id: true, nome: true, artistas: true, fonteBiblica: true, momentos: true, sugestao: true },
+    where: { naoListar: false, genericoTempos: { contains: tokenTempo } },
+    select: {
+      id: true,
+      nome: true,
+      artistas: true,
+      fonteBiblica: true,
+      momentos: true,
+      sugestao: true,
+      links: {
+        where: { tipo: { in: ['Audio', 'Video'] } },
+        select: { id: true, url: true, tipo: true, descricao: true, exibirVisualizacao: true },
+      },
+    },
   })
 
   // Montar dias com campos mínimos + nome da semana
@@ -130,11 +159,17 @@ export default defineEventHandler(async (event) => {
     semanaNome: semanaLabel(dia.semanaSlug) || undefined,
     cantos: (dia.cantos || [])
       .filter((c: any) => {
+        if (!c.canto || c.canto.naoListar) return false
         const anos: string[] = parseArray(c.anos)
-        // anos vazio = aparece em todos os anos
-        return anos.length === 0 || anos.includes(anoData)
+        const paridades: string[] = parseArray(c.paridades)
+        // vazio/todos = aparece em todos; caso contrário, filtra pela data.
+        return anosPermitem(anos, anoData) && paridadesPermitem(paridades, paridadeData)
       })
-      .map((c: any) => ({ canto: c.canto })),
+      .map((c: any) => ({
+        canto: c.canto,
+        anos: parseArray(c.anos),
+        paridades: parseArray(c.paridades),
+      })),
     cantosSemana: dia.semanaSlug ? (cantosPorSemana[dia.semanaSlug]?.itens || []) : [],
   }))
 
@@ -174,8 +209,15 @@ export default defineEventHandler(async (event) => {
 
   // 1) Cantos do(s) dia(s)
   for (const dia of diasOrdenados) {
-    const tag = multiDia ? dia.nome : undefined
-    for (const item of dia.cantos || []) adicionar(item.canto, 0, tag)
+    for (const item of dia.cantos || []) {
+      const restricao = formatarRestricaoAnos(item.anos, item.paridades)
+      const partes: string[] = []
+      // Mostra o nome do dia quando há mais de um dia ou quando há restrição
+      // de ano (para o vínculo ficar explícito: "Dia X - Ano: Par").
+      if (multiDia || restricao) partes.push(dia.nome)
+      if (restricao) partes.push(restricao)
+      adicionar(item.canto, 0, partes.length ? partes.join(' - ') : undefined)
+    }
   }
 
   // 2) Cantos da(s) semana(s)

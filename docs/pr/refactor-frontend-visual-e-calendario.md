@@ -39,7 +39,7 @@ busca pública de cantos e a base de documentação/tooling de PR.
 - Novo hero com texto e CTAs: **Ver calendário litúrgico**, **Liturgia e cantos de hoje**
   (`/dia/<hoje>`) e **Procurar cantos específicos** (`/cantos`).
 - "Próximos dias" em grid de 2 colunas (1 no mobile), imagens ~2× e cruz padrão.
-- Coluna lateral ("Como gerar uma lista" + "Explore").
+- Coluna lateral ("Como gerar uma lista de cantos" + "Explore").
 - Menu superior mais fino, com **Calendário** direto, menu expansivo **Cantos** e botão
   **Entrar**; responsivo (colapsável no mobile).
 

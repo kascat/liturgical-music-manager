@@ -50,9 +50,6 @@
                   class="canto-item"
                   :class="{ selecionado: selecionados.includes(item.canto.id) }"
                 >
-                  <label class="canto-checkbox">
-                    <input type="checkbox" :value="item.canto.id" v-model="selecionados" />
-                  </label>
                   <NuxtLink :to="`/canto/${item.canto.id}`" class="canto-link">
                     <div class="canto-info">
                       <span class="canto-nome">{{ item.canto.nome }}</span>
@@ -65,6 +62,20 @@
                     </div>
                     <span class="canto-seta"><Icon name="mdi:chevron-right" /></span>
                   </NuxtLink>
+                  <div class="canto-actions no-print">
+                    <button
+                      v-if="temMidia(item.canto)"
+                      type="button"
+                      class="btn btn-ghost btn-ghost-info btn-sm canto-ouvir"
+                      title="Ouvir áudios e vídeos"
+                      @click="abrirMidia(item.canto)"
+                    >
+                      <Icon name="mdi:play-box-multiple-outline" /> Ouvir
+                    </button>
+                    <label class="canto-checkbox" title="Selecionar canto">
+                      <input type="checkbox" :value="item.canto.id" v-model="selecionados" />
+                    </label>
+                  </div>
                 </div>
               </div>
             </div>
@@ -121,6 +132,8 @@
         </aside>
       </div>
     </div>
+
+    <CantoMidiaModal v-if="midiaCanto" :canto="midiaCanto" @close="fecharMidia" />
   </div>
 </template>
 
@@ -128,6 +141,7 @@
 import { tempoLabel, classeCorDia } from '~/constants/liturgia'
 import { parseJsonArray } from '~/utils/json'
 import { anoLiturgico, anoParImpar } from '~/utils/liturgia'
+import CantoMidiaModal from '~/components/CantoMidiaModal.vue'
 
 definePageMeta({ key: (route) => route.fullPath })
 
@@ -154,6 +168,14 @@ const linkPocketTerco = computed(() => {
 function parseArray(json: string): string[] {
   return parseJsonArray<string>(json)
 }
+
+// Áudios/vídeos: abrir o mesmo modal reutilizado da tela de impressão.
+const midiaCanto = ref<any | null>(null)
+function temMidia(canto: any): boolean {
+  return (canto?.links || []).some((l: any) => ['Audio', 'Video'].includes(l.tipo))
+}
+function abrirMidia(canto: any) { midiaCanto.value = canto }
+function fecharMidia() { midiaCanto.value = null }
 
 // ── Prioridade litúrgica ──
 function diaPrioritario(dias: any[]): any | null {
@@ -376,8 +398,10 @@ useHead({ title: `${dataFormatada.value} — Cantos Litúrgicos` })
 
 .canto-item.selecionado { border-color: var(--color-primary); background: var(--color-primary-soft); }
 .canto-item:hover { box-shadow: var(--shadow-sm); }
-.canto-checkbox { padding: 0.45rem 0.4rem 0.45rem 0.75rem; display: flex; align-items: center; cursor: pointer; }
-.canto-link { flex: 1; display: flex; align-items: center; justify-content: space-between; padding: 0.45rem 0.75rem; text-decoration: none; color: var(--text-primary); gap: 0.5rem; }
+.canto-checkbox { padding: 0; display: flex; align-items: center; cursor: pointer; }
+.canto-actions { display: flex; align-items: center; gap: 0.35rem; padding: 0.45rem 0.6rem 0.45rem 0; flex-shrink: 0; }
+.canto-ouvir { white-space: nowrap; }
+.canto-link { flex: 1; min-width: 0; display: flex; align-items: center; justify-content: space-between; padding: 0.45rem 0.65rem; text-decoration: none; color: var(--text-primary); gap: 0.5rem; }
 .canto-link:hover { text-decoration: none; }
 .canto-info { display: flex; flex-direction: column; gap: 0.1rem; }
 .canto-nome { font-size: 0.875rem; font-weight: 600; }
