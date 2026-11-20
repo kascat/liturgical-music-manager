@@ -161,7 +161,10 @@ menu expansivo **Cantos** (Buscar cantos / Listas de cantos) e botão **Entrar**
 
 ### `/cantos` — Busca pública de cantos (`pages/cantos/index.vue`)
 - Reusa `GET /api/cantos` (busca acento-insensível) com filtros de tempo e momento.
+- Envia `naoListar=false` (cantos marcados como "Não listar" não aparecem) e mantém
+  `sugestao=false`.
 - Sem ações administrativas; paginação (`Pagination`); card → `/canto/[id]`.
+- **Acesso direto** a `/canto/[id]` continua funcionando para qualquer canto.
 
 ### `/dia/[data]` — Tela do dia (`pages/dia/[data].vue`)
 - `GET /api/dia/cantos?data=YYYY-MM-DD` (rota otimizada que já agrupa por momento).
@@ -177,7 +180,14 @@ menu expansivo **Cantos** (Buscar cantos / Listas de cantos) e botão **Entrar**
 - Lista de cantos agrupados por **momento da missa**, com prioridade: dia → semana → genérico.
   **Glória/Creio** seguem a regra litúrgica no servidor (`server/utils/regras-cantos-dia.ts`):
   só entram se o dia permitir (exceto cantos vinculados ao dia).
-- Tags de origem (nome do dia / "da semana") e badge "Sugestão".
+- **Não listar**: cantos com `Canto.naoListar=true` não aparecem (nem por dia, semana ou
+  genérico). **Pendente** (`rascunho`) não oculta mais nada.
+- **Ano/paridade**: o servidor filtra os vínculos `CantoDia` por `anos` (A/B/C) e
+  `paridades` (Par/Ímpar); vazio ou todos = todos. Tags de origem mostram o nome do dia e,
+  quando houver restrição, `" - Ano: ..."` (ex.: `... - Ano: Par` ou `... - Ano: A, C`).
+- Cada item tem o **checkbox à direita** e, quando há áudio/vídeo, o botão **Ouvir**, que
+  reutiliza `CantoMidiaModal` (mesmo modal da `/lista`).
+- Badge "Sugestão" quando aplicável.
 - Checkbox de seleção → `/lista?cantos=id,id,...`.
 - Coluna lateral (nesta ordem): **Liturgia do dia** (título fixo) com badges de tempo,
   **Ano A/B/C** (`utils/liturgia.ts`) e **Ano Par/Ímpar**, + link do Pocket Terço
@@ -229,9 +239,9 @@ menu expansivo **Cantos** (Buscar cantos / Listas de cantos) e botão **Entrar**
   cantos **sem partitura** (os cantos com partitura/embeds ficam ocultos via CSS de
   impressão); o botão **Word** é ocultado nesse modo. Cada PDF tem ações **Imprimir**
   (tenta `contentWindow.print()`, com fallback para nova aba) e **Abrir em nova aba**.
-- Botão **Áudios e vídeos** por canto (`CantoMidiaModal`, modal maior `xlarge` + botão de
-  fechar): lista à esquerda, player (`MediaEmbed`) à direita; o link com `exibirVisualizacao`
-  vem por padrão.
+- Botão **Ouvir** por canto (antes “Áudios e vídeos”), exibido só quando há áudio/vídeo
+  (`CantoMidiaModal`, modal maior `xlarge` + botão de fechar): lista à esquerda, player
+  (`MediaEmbed`) à direita; o link com `exibirVisualizacao` vem por padrão.
 - Exportar `.docx` (`POST /api/cantos/exportar-docx`); nome do arquivo sanitizado (`utils/file.ts`).
 - Compartilhar (Web Share API ou clipboard).
 - `SalvarLista` (só logado): salvar/atualizar/copiar lista (`/api/listas`).
@@ -255,20 +265,26 @@ Todas usam `definePageMeta({ layout: 'admin' })` (exceto `login.vue`: `layout: f
 
 ### `/admin/cantos` — Lista
 - `GET /api/cantos` com filtros (busca, rascunho, sugestao, diaId, tempo, momento,
-  paginação 20/pág).
+  paginação 20/pág). A API também aceita `naoListar` para filtros administrativos.
 - Select remoto de dia litúrgico (`GET /api/admin/dias/select?busca=`).
 - Exclusão com `ConfirmDialog` (`DELETE /api/admin/cantos/{id}`).
 
 ### `/admin/cantos/[id]` — Form (novo/editar)
 - `POST`/`PUT /api/admin/cantos` + `GET /api/cantos/{id}`.
-- Campos: nome, artistas (inputs dinâmicos + datalist de sugestão), cifra (oculto se
-  sugestão; textarea monoespaçada alta, `min-height: 540px`), links (`LinksInput`,
-  agrupados por tipo), tags (tempos, momentos), uso litúrgico (`genericoTempos`, semanas,
-  dias).
+- **Cabeçalho**: toggles **Pendente** (`rascunho`, só marcador interno), **Sugestão** e
+  **Não listar** (`naoListar`). Em edição, botão **Clonar** ao lado de **Salvar** (confirma
+  via `ConfirmDialog`; `POST /api/admin/cantos/{id}/clonar`; navega para a cópia).
+- Campos: nome; artistas em inputs dinâmicos com `ArtistaAutocomplete` (dropdown próprio;
+  carrega opções no foco e busca no backend com debounce e sem acentos); cifra (sempre
+  visível, inclusive em Sugestão; editor monoespaçado com negrito); links (`LinksInput`,
+  agrupados por tipo, com botão de **editar** que reusa o mesmo formulário de adicionar).
+- **Uso litúrgico**: Momentos da missa, `genericoTempos`, semanas e dias. A seção
+  "Tags informativas" foi removida; `Canto.tempos` está **deprecado** e não é mais editado
+  (continua sendo enviado no save para preservar dados legados).
 - **Dias litúrgicos específicos**: multi-select com busca; cada **dia selecionado** tem
-  **checkboxes de ano A/B/C** na mesma linha (vazio = aparece em todos os anos). Persistido
-  em `CantoDia.anos`.
-- Toggles "Pendente" e "Sugestão".
+  **Anos A/B/C** e **Paridade Par/Ímpar** (vazio ou todos = todos). Persistido em
+  `CantoDia.anos` e `CantoDia.paridades`; as duas dimensões são aplicadas em **AND**.
+- Toggles "Pendente", "Sugestão" e "Não listar".
 
 ### `/admin/dias` — Dias litúrgicos (CRUD em modal)
 - `GET/POST/PUT/DELETE /api/admin/dias`.

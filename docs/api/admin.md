@@ -38,13 +38,15 @@ Busca de dias para selects (sem auth). Retorna `[{ id, nome }]`, `limit` máx. 1
 Cria canto. Body:
 ```ts
 {
-  nome, artistas: string[], cifra?, fonteBiblica?, rascunho?, sugestao?,
-  ritmo?, observacoes?, tempos: string[], momentos: string[],
+  nome, artistas: string[], cifra?, fonteBiblica?, rascunho?, sugestao?, naoListar?,
+  ritmo?, observacoes?,
+  tempos?: string[], // DEPRECADO: usar genericoTempos
+  momentos: string[],
   genericoTempos: string[],
   semanas: string[], // slugs das semanas constantes (ex.: ['tempo-comum-25'])
-  // Dias: anos vazio = todos os anos (A/B/C)
-  dias?: Array<{ diaId: number, anos: string[] }>,
-  diasIds?: number[], // formato antigo (retrocompatível; anos = [])
+  // Dias: anos/paridades vazios (ou todos) = todos os anos
+  dias?: Array<{ diaId: number, anos: string[], paridades: string[] }>,
+  diasIds?: number[], // formato antigo (retrocompatível; anos/paridades = [])
   links?: Array<{ url, tipo, descricao?, exibirVisualizacao?, exibirPartitura? }>
 }
 ```
@@ -59,6 +61,10 @@ Mesmo body do POST. Recria as relações: `deleteMany` + `createMany` de
 
 ### `DELETE /api/admin/cantos/:id` (auth)
 Remove o canto (cascata em links e relações N:N). Resposta: `{ ok: true }`.
+
+### `POST /api/admin/cantos/:id/clonar` (auth)
+Duplica o canto com **todos** os dados e vínculos (`Link` e `CantoDia`, incluindo
+`anos`/`paridades`). O nome recebe o sufixo `" (Cópia)"`. Resposta: `{ id }` do novo canto.
 
 ## Destaques (ordemDestaque)
 

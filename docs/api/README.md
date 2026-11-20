@@ -8,8 +8,8 @@ Nitro (file-based routing). Toda resposta é JSON, exceto download de arquivos
 
 - **Erros**: `createError({ statusCode, statusMessage })`, mensagens em pt-BR.
 - **Datas**: strings `YYYY-MM-DD`.
-- **Arrays** (artistas, tempos, momentos, genericoTempos, `CantoDia.anos`): JSON-string —
-  filtros Prisma usam `contains: '"valor"'`.
+- **Arrays** (artistas, tempos, momentos, genericoTempos, `CantoDia.anos`,
+  `CantoDia.paridades`): JSON-string — filtros Prisma usam `contains: '"valor"'`.
 - **Auth**: cookie `auth_token` (httpOnly). Rotas de escrita exigem login.
   `requireAuth(event)` em `server/utils/auth.ts`.
 - **Métodos**: algumas rotas aceitam múltiplos métodos no mesmo arquivo (via `event.method`).

@@ -6,6 +6,24 @@ ao finalizar tarefas relevantes. Para o funcionamento em si, ver `docs/frontend.
 
 ## Entregue recentemente
 
+- **Cantos: filtro por paridade do ano, "Não listar", clonagem e ajustes de UX**:
+  - `CantoDia.paridades` (JSON `Par`/`Ímpar`) ao lado de `CantoDia.anos` (A/B/C). A tela
+    do dia e a listagem por dia filtram as duas dimensões em **AND**; vazio ou todos os
+    valores = todos. Migration `20261120000702_canto_nao_listar_e_paridades`.
+  - `Canto.naoListar`: oculta o canto de **todas as listagens públicas** (busca geral e tela
+    do dia), mantendo o acesso direto `/canto/:id`. `Canto.rascunho` (Pendente) virou apenas
+    marcador interno e **não oculta mais** cantos.
+  - Tags do dia mostram a restrição (`" - Ano: Par"`, `" - Ano: A, C"`).
+  - `Sugestão` não esconde mais a cifra; `Canto.tempos` está **deprecado** (usar
+    `genericoTempos`) e a seção "Tags informativas" foi removida; "Momentos da missa" foi
+    para o card "Uso litúrgico".
+  - Links agora podem ser **editados** (mesmo formulário de adicionar). Artistas usam
+    autocomplete com busca no backend (debounce e sem acentos). Botão **Clonar** cria uma
+    cópia com sufixo `" (Cópia)"` e todos os vínculos.
+  - Tela do dia: checkbox à direita e botão **Ouvir** (só com áudio/vídeo) reutilizando
+    `CantoMidiaModal`; a `/lista` também usa o rótulo **Ouvir**.
+  - Documentação: `docs/plans/concluidos/cantos-filtros-ano-paridade-e-nao-listar.md`.
+
 - **Calendário: visual por cor do tempo/prioridade + lista lateral + form de dias completo**:
   - `GET /api/calendario/mes` devolve **a lista de dias** de cada data
     (`dias: [{ nome, cor, grau, ordemDestaque }]`, ordenada por prioridade) + `tempo`/
@@ -120,8 +138,8 @@ ao finalizar tarefas relevantes. Para o funcionamento em si, ver `docs/frontend.
   momento continua por canto (`Canto.momentos`).
 - **Ajustes de UX recentes**: ordem dos blocos no **mobile** em `/canto/[id]` (letra/cifra →
   vídeo → links → outras informações); novos links de **Partitura** já entram com **"Exibir"
-  marcado** (`LinksInput`); botão **"Áudios e vídeos"** da `/lista` não quebra linha com
-  título grande.
+  marcado** (`LinksInput`); botão **"Ouvir"** (antes "Áudios e vídeos") da `/lista` não
+  quebra linha com título grande.
 - **Modo Partitura + mídia embutida** (plano `docs/plans/concluidos/modo-partitura-e-midia.md`):
   - `utils/media.ts` normaliza URLs para embed (Drive `/view`/`/edit`/`open?id=` →
     `/preview`; PDFs diretos; Google Docs) — `MediaEmbed` e `PartituraEmbed` usam.

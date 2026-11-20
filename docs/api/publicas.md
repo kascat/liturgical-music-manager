@@ -23,22 +23,29 @@ Listagem pública com filtros e paginação.
 Query params:
 - `busca` — nome, artistas (JSON), fonteBiblica. **Acento-insensível** (normaliza em
   memória, ex.: `amem` encontra `Amém`).
-- `rascunho` (`true|false`), `sugestao` (`true|false`).
+- `rascunho` (`true|false`) — filtro administrativo; **não** deve ser usado por telas públicas.
+- `sugestao` (`true|false`).
+- `naoListar` (`true|false`) — as telas públicas enviam `false`.
 - `diaId` — filtro por dia litúrgico (relação `CantoDia`).
-- `tempo` — `tempos` OU `genericoTempos` (JSON contains token).
+- `tempo` — `tempos` OU `genericoTempos` (JSON contains token; `tempos` é legado).
 - `momento` — `momentos` (JSON contains token).
 - `pagina` (default 1), `porPagina` (default 20).
 
 Resposta: `{ cantos[], total, pagina, porPagina, totalPaginas }`.
-`cantos` usa `select` mínimo (id, nome, artistas, fonteBiblica, momentos, rascunho, sugestao).
+`cantos` usa `select` mínimo (id, nome, artistas, fonteBiblica, momentos, rascunho, sugestao, naoListar).
+A rota **não** filtra `naoListar` por padrão (o admin vê tudo); telas públicas passam
+`naoListar=false`.
 
 ### `GET /api/cantos/:id`
-Detalhe do canto com `links`, `dias` (diaId) e `semanas` (JSON-string de slugs de semana).
+Detalhe do canto com `links`, `dias` (`diaId`, `anos`, `paridades`) e `semanas`
+(JSON-string de slugs de semana). Inclui `naoListar`. **Acesso direto funciona mesmo
+para cantos com `naoListar=true`.**
 404 se não existir.
 
-### `GET /api/cantos/artistas?q=`
-Extrai artistas únicos de todos os cantos (JSON parse tolerante), filtra por `q`,
-ordena e limita a 20. Usado em autocomplete.
+### `GET /api/cantos/artistas?q=&limit=`
+Extrai artistas únicos de todos os cantos (JSON parse tolerante), filtra por `q`
+**sem acento/caixa** (`normalizarTexto`), ordena e limita (default 20, máx. 50).
+Usado pelo autocomplete do formulário de canto.
 
 ### `POST /api/cantos/download-audio`
 Body: `{ url }`. Usa `yt-dlp` (binário do container) para baixar MP3 (bestaudio,
@@ -66,8 +73,17 @@ Rota otimizada da tela do dia.
 - Garante o ano gerado (lazy).
 - `obterQueryDiaLiturgico*` para `tempo`.
 - Busca os dias litúrgicos da data + cantos do dia e das semanas + cantos genéricos do tempo.
+- **Filtro de visibilidade**: todas as fontes ignoram `Canto.naoListar = true`. O
+  `rascunho` (Pendente) **não** é mais considerado.
+- **Filtro por ano/paridade** (só vínculos `CantoDia`, prioridade 0):
+  `CantoDia.anos` (A/B/C) e `CantoDia.paridades` (Par/Ímpar). Vazio ou todos = passa;
+  caso contrário, o valor precisa conter o ano litúrgico / a paridade da data. As duas
+  dimensões são aplicadas em **AND**.
 - Agrupa por momento com prioridade: **0 = dia**, **1 = semana**, **2 = genérico do tempo**.
 - Ordena grupos pela ordem de `MOMENTOS` (constantes).
+- **Tags de origem**: canto do dia mostra o nome do dia e, quando houver restrição,
+  `" - Ano: ..."` (ex.: `Domingo da Páscoa - Ano: A, C`; `Segunda-feira ... - Ano: Par`).
+- Cada item de `canto` inclui apenas links de mídia (`Audio`/`Video`) para o botão **Ouvir**.
 - **Regra de Glória/Creio** (`server/utils/regras-cantos-dia.ts`): para cantos de **semana** e
   **genéricos** (prioridade > 0), o momento só entra na lista se o dia permitir — Glória em
   domingos fora do Advento/Quaresma, festas e solenidades; Creio em domingos e solenidades
@@ -77,6 +93,7 @@ Rota otimizada da tela do dia.
 Resposta:
 ```ts
 { data, tempo, dias: [{ id, nome, imagemUrl, ordemDestaque, diaSemana, grau, cor }], grupos: [{ nome, cantos: [{ canto, prioridade, tags[] }] }] }
+// `canto` inclui `links` (somente Audio/Video) para o modal Ouvir
 ```
 `dias` traz apenas os campos usados pela tela; os demais (cantos do dia/semana, semana, dataFixa)
 são usados só no servidor para montar `grupos`.

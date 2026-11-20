@@ -11,6 +11,7 @@ export default defineEventHandler(async (event) => {
 
     if (query.rascunho !== undefined) andWhere.push({ rascunho: query.rascunho === 'true' })
     if (query.sugestao !== undefined) andWhere.push({ sugestao: query.sugestao === 'true' })
+    if (query.naoListar !== undefined) andWhere.push({ naoListar: query.naoListar === 'true' })
 
     // Busca em nome, artistas (JSON string) e fonteBiblica.
     // Acentos são ignorados (ex.: "amem" encontra "Amém") — filtro em memória,
@@ -53,6 +54,7 @@ export default defineEventHandler(async (event) => {
       momentos: true,
       rascunho: true,
       sugestao: true,
+      naoListar: true,
     }
 
     if (buscaNorm) {
