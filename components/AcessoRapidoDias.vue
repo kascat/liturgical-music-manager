@@ -27,14 +27,15 @@
 
 <script setup lang="ts">
 import { classeCorDia } from '~/constants/liturgia'
-import { diaMesCurto, diaSemanaCurto } from '~/utils/date'
+import { adicionarDiasISO, diaMesCurto, diaSemanaCurto, domingoDaSemana } from '~/utils/date'
 
-const props = withDefaults(defineProps<{
+const props = defineProps<{
   dataInicial: string
-  diasLaterais?: number
-}>(), {
-  diasLaterais: 3,
-})
+}>()
+
+// Duas semanas: do domingo da semana atual até o sábado da semana seguinte (14 dias).
+const inicio = domingoDaSemana(props.dataInicial)
+const fim = adicionarDiasISO(inicio, 13)
 
 interface DiaLiturgico {
   nome: string
@@ -50,7 +51,7 @@ interface DiaProximo {
 }
 
 const { data, pending } = await useFetch<{ dias: DiaProximo[] }>('/api/calendario/proximos', {
-  query: { data: props.dataInicial, dias: props.diasLaterais },
+  query: { inicio, fim },
 })
 
 const dias = computed(() => data.value?.dias || [])
@@ -65,16 +66,10 @@ function tituloDia(d: DiaProximo): string {
   return nomes.length ? nomes.join(' · ') : `${diaSemanaCurto(d.data)} ${diaMesCurto(d.data)}`
 }
 
-function centralizarHoje() {
-  const trilho = trilhoEl.value
-  if (!trilho) return
-  const alvo = trilho.querySelector<HTMLElement>('[data-hoje="1"]')
-  if (!alvo) return
-  trilho.scrollLeft = alvo.offsetLeft - trilho.clientWidth / 2 + alvo.clientWidth / 2
-}
-
-onMounted(() => nextTick(centralizarHoje))
-watch(dias, () => nextTick(centralizarHoje))
+// A lista começa sempre no domingo da semana atual; no mobile ela rola a partir daqui.
+onMounted(() => nextTick(() => {
+  if (trilhoEl.value) trilhoEl.value.scrollLeft = 0
+}))
 </script>
 
 <style scoped>
@@ -85,7 +80,7 @@ watch(dias, () => nextTick(centralizarHoje))
 
 .acesso-trilho {
   display: flex;
-  gap: 0.55rem;
+  gap: 0.4rem;
   overflow-x: auto;
   padding: 0.2rem 0.1rem 0.6rem;
   scroll-snap-type: x mandatory;
@@ -95,15 +90,15 @@ watch(dias, () => nextTick(centralizarHoje))
 .acesso-dia {
   position: relative;
   flex: 0 0 auto;
-  scroll-snap-align: center;
-  width: 82px;
-  min-height: 88px;
+  scroll-snap-align: start;
+  width: 64px;
+  min-height: 72px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 0.2rem;
-  border-radius: 12px;
+  gap: 0.15rem;
+  border-radius: 10px;
   overflow: hidden;
   text-decoration: none;
   transition: transform 0.12s, box-shadow 0.12s;
@@ -121,12 +116,12 @@ watch(dias, () => nextTick(centralizarHoje))
 .acesso-dia:hover { transform: translateY(-1px); box-shadow: var(--shadow-md); text-decoration: none; }
 .acesso-dia.hoje { outline: 2px solid var(--color-primary); outline-offset: 1px; font-weight: 700; }
 
-.acesso-dia-semana { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.06em; }
-.acesso-dia-data { font-size: 0.8rem; font-weight: 700; }
+.acesso-dia-semana { font-size: 0.6rem; font-weight: 700; letter-spacing: 0.05em; }
+.acesso-dia-data { font-size: 0.72rem; font-weight: 700; }
 .acesso-loading { font-size: 0.8rem; color: var(--text-muted); padding: 0.5rem 0; }
 
 @media (max-width: 600px) {
   .acesso-rapido { padding: 1rem; }
-  .acesso-dia { width: 70px; min-height: 80px; }
+  .acesso-dia { width: 58px; min-height: 68px; }
 }
 </style>

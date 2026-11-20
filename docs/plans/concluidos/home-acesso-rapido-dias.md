@@ -4,15 +4,15 @@ Status: ✅ implementado.
 
 ## Objetivo
 
-Dar acesso rápido, a partir da home, aos cantos/liturgia dos dias próximos, com o dia
-atual centralizado e contexto de 3 dias antes e 3 depois.
+Dar acesso rápido, a partir da home, aos cantos/liturgia de **duas semanas**: começando no
+**domingo da semana atual** e indo até o **sábado da semana seguinte** (14 dias).
 
 ## Endpoint
 
-`GET /api/calendario/proximos?data=YYYY-MM-DD&dias=3`
+`GET /api/calendario/proximos?inicio=YYYY-MM-DD&fim=YYYY-MM-DD`
 
-- `data`: dia central.
-- `dias`: dias para cada lado (default 3, máx. 14).
+- Intervalo fechado (as duas pontas entram); se invertido, é normalizado.
+- Limite de segurança: 31 dias.
 - Garante o calendário dos anos envolvidos (`gerarCalendarioAno` lazy).
 - Retorna uma lista cronológica:
 
@@ -29,16 +29,21 @@ atual centralizado e contexto de 3 dias antes e 3 depois.
 O array interno de cada data é ordenado por `ordemDestaque` desc (o primeiro é o dia
 principal) e `cor` já vem com `corEfetiva` aplicada.
 
+Modo legado: `?data=YYYY-MM-DD&dias=3` continua retornando uma janela simétrica ao redor
+da data (`centro` preenchido; no modo intervalo, `centro` é `null`).
+
 ## Componente
 
 `components/AcessoRapidoDias.vue`:
 
+- Calcula `domingoDaSemana(dataInicial)` e busca `inicio` + 13 dias (`fim`).
 - Card com título **Acesso rápido**.
 - Carrossel horizontal (`scroll-snap`) com a data no formato `QUA` / `18/NOV`.
+- Itens menores (~64px) para caber melhor as duas semanas.
 - Classe de cor `classeCorDia(corPrincipal, tempo)`, ou seja, cor própria do dia principal
   quando houver; senão a cor do tempo.
 - Dia atual com contorno destacado (`hoje`).
-- Ao montar, centraliza o item do dia atual no trilho.
+- O trilho abre no começo (domingo) e rola horizontalmente no mobile.
 - Cada item navega para `/dia/<data>`.
 
 ## Home
@@ -54,5 +59,7 @@ principal) e `cor` já vem com `corEfetiva` aplicada.
 - `diaSemanaCurto(iso)` → `QUI`
 - `diaMesCurto(iso)` → `19/NOV`
 - `formatarDataCurta(iso)` → `QUI 19/NOV`
+- `adicionarDiasISO(iso, delta)` → soma/subtrai dias em UTC
+- `domingoDaSemana(iso)` → domingo da semana civil da data
 
 Datas são interpretadas em UTC para não variar por fuso.

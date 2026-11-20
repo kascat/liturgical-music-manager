@@ -31,11 +31,11 @@ Outras mudanças incluídas:
   vínculos e adiciona o sufixo `" (Cópia)"`.
 - `Canto.tempos` fica **deprecado** (usar `genericoTempos`); a seção “Tags informativas”
   foi removida e “Momentos da missa” foi movido para o card **Uso litúrgico**.
-- **Home:** novo card **Acesso rápido** abaixo do hero, com carrossel horizontal de dias
-  (dia atual centralizado + 3 antes/depois), quadradinhos no formato `QUA` / `18/NOV` e cor
-  litúrgica do dia principal (fallback para a cor do tempo). O botão **Liturgia e cantos de
-  hoje** passou a mostrar a data curta (`QUI 19/NOV`) e veio antes de **Ver calendário
-  litúrgico**.
+- **Home:** novo card **Acesso rápido** abaixo do hero, com carrossel horizontal das
+  **duas semanas** seguintes (do domingo da semana atual ao sábado da semana seguinte —
+  14 dias), quadradinhos menores no formato `QUA` / `18/NOV` e cor litúrgica do dia
+  principal (fallback para a cor do tempo). O botão **Liturgia e cantos de hoje** passou a
+  mostrar a data curta (`QUI 19/NOV`) e veio antes de **Ver calendário litúrgico**.
 - Atualização de `docs/` e `AGENTS.md` com as regras e o funcionamento.
 
 Migration: `20261120000702_canto_nao_listar_e_paridades`
@@ -85,8 +85,8 @@ Migration: `20261120000702_canto_nao_listar_e_paridades`
 6. Editar um link pelo botão de lápis, testar o autocomplete de artistas e clonar um canto
    (confirmar o popup e verificar a cópia com sufixo `" (Cópia)"`).
 7. Em um canto com áudio/vídeo, confirmar o botão **Ouvir** na tela do dia e na `/lista`.
-8. Na home, conferir o card **Acesso rápido** (dia atual centralizado, 3 dias para cada
-   lado, cores litúrgicas e navegação para `/dia/<data>`) e o rótulo
+8. Na home, conferir o card **Acesso rápido** (14 dias, começando no domingo da semana
+   atual, cores litúrgicas e navegação para `/dia/<data>`) e o rótulo
    **Liturgia e cantos de hoje - QUI 19/NOV** antes de **Ver calendário litúrgico**.
 9. Rodar `npm run test:regras-cantos`, `npm run test:liturgical` e `npm run build`
    (via Docker, se o Node local for < 20.12).

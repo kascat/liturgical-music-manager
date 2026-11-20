@@ -22,7 +22,7 @@
       </div>
     </section>
 
-    <AcessoRapidoDias :data-inicial="dataHoje" :dias-laterais="3" />
+    <AcessoRapidoDias :data-inicial="dataHoje" />
 
     <!-- Contribuição e direitos autorais -->
     <section class="contrib-section">

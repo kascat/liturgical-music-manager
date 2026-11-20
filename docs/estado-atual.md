@@ -7,10 +7,11 @@ ao finalizar tarefas relevantes. Para o funcionamento em si, ver `docs/frontend.
 ## Entregue recentemente
 
 - **Home: acesso rápido aos dias próximos**:
-  - Novo card **Acesso rápido** abaixo do hero, com carrossel horizontal mostrando o dia
-    atual centralizado e 3 dias antes/depois (`GET /api/calendario/proximos?data=&dias=`).
-  - Cada item exibe `QUA` / `18/NOV`, usa a cor efetiva do dia principal (fallback para a
-    cor do tempo) e navega para `/dia/<data>`.
+  - Novo card **Acesso rápido** abaixo do hero, com carrossel horizontal mostrando **duas
+    semanas**: do **domingo da semana atual** até o sábado da semana seguinte (14 dias,
+    `GET /api/calendario/proximos?inicio=&fim=`).
+  - Cada item (menor, ~64px) exibe `QUA` / `18/NOV`, usa a cor efetiva do dia principal
+    (fallback para a cor do tempo) e navega para `/dia/<data>`. O trilho abre no domingo.
   - O botão **Liturgia e cantos de hoje** passou a mostrar a data curta e veio antes de
     **Ver calendário litúrgico**.
   - Componente: `components/AcessoRapidoDias.vue`.

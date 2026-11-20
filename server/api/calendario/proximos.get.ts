@@ -9,25 +9,55 @@ function addDias(iso: string, delta: number): string {
   return d.toISOString().slice(0, 10)
 }
 
-// GET /api/calendario/proximos?data=YYYY-MM-DD&dias=3
-// Retorna uma janela de dias ao redor da data (incluindo-a), com o tempo litúrgico,
-// domingo e a lista de dias litúrgicos da data (mesmo formato de /calendario/mes).
+function isoValida(iso: string): boolean {
+  return /^\d{4}-\d{2}-\d{2}$/.test(iso)
+}
+
+// GET /api/calendario/proximos?inicio=YYYY-MM-DD&fim=YYYY-MM-DD
+// GET /api/calendario/proximos?data=YYYY-MM-DD&dias=3   (modo legado, janela ao redor)
+//
+// Retorna os dias do intervalo (incluindo as pontas), com o tempo litúrgico, domingo e a
+// lista de dias litúrgicos da data (mesmo formato de /calendario/mes).
 export default defineEventHandler(async (event) => {
   const query = getQuery(event)
-  const data = String(query.data || '')
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(data)) {
-    throw createError({ statusCode: 400, statusMessage: 'data inválida. Use YYYY-MM-DD' })
+  const inicioParam = String(query.inicio || '')
+  const fimParam = String(query.fim || '')
+  const dataParam = String(query.data || '')
+
+  let inicio: string
+  let fim: string
+  let centro: string | null = null
+
+  if (inicioParam || fimParam) {
+    if (!isoValida(inicioParam) || !isoValida(fimParam)) {
+      throw createError({ statusCode: 400, statusMessage: 'início/fim inválidos. Use YYYY-MM-DD' })
+    }
+    inicio = inicioParam
+    fim = fimParam
+    if (inicio > fim) [inicio, fim] = [fim, inicio]
+  } else {
+    if (!isoValida(dataParam)) {
+      throw createError({ statusCode: 400, statusMessage: 'data inválida. Use YYYY-MM-DD' })
+    }
+    const lateral = Math.min(Math.max(Number(query.dias) || 3, 1), 14)
+    centro = dataParam
+    inicio = addDias(dataParam, -lateral)
+    fim = addDias(dataParam, lateral)
   }
 
-  const lateral = Math.min(Math.max(Number(query.dias) || 3, 1), 14)
-  const inicio = addDias(data, -lateral)
-  const fim = addDias(data, lateral)
+  // Lista fechada de datas do intervalo (limite de segurança de 31 dias).
+  const listaDias: string[] = []
+  let cursor = inicio
+  while (cursor <= fim) {
+    listaDias.push(cursor)
+    if (listaDias.length > 31) {
+      throw createError({ statusCode: 400, statusMessage: 'intervalo máximo de 31 dias' })
+    }
+    cursor = addDias(cursor, 1)
+  }
 
   // Garante que os anos envolvidos tenham o calendário gerado (lazy).
-  const anos = new Set<number>()
-  for (let i = -lateral; i <= lateral; i++) {
-    anos.add(Number(addDias(data, i).slice(0, 4)))
-  }
+  const anos = new Set<number>(listaDias.map((d) => Number(d.slice(0, 4))))
   for (const ano of anos) {
     const existe = await prisma.calendario.count({ where: { ano } })
     if (existe === 0) await gerarCalendarioAno(ano)
@@ -56,8 +86,7 @@ export default defineEventHandler(async (event) => {
     porData.get(entrada.data)!.push(d)
   }
 
-  const dias = Array.from({ length: lateral * 2 + 1 }, (_, idx) => {
-    const dataStr = addDias(data, idx - lateral)
+  const dias = listaDias.map((dataStr) => {
     const q = obterQueryDiaLiturgico(dataStr)
     const isDomingo = new Date(dataStr + 'T12:00:00Z').getUTCDay() === 0
 
@@ -73,5 +102,5 @@ export default defineEventHandler(async (event) => {
     return { data: dataStr, tempo: q.tempo, isDomingo, dias: diasLiturgicos }
   })
 
-  return { centro: data, inicio, fim, dias }
+  return { centro, inicio, fim, dias }
 })

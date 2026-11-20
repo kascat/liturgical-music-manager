@@ -42,3 +42,19 @@ export function formatarDataCurta(iso: string): string {
   const semana = diaSemanaCurto(iso)
   return semana ? `${semana} ${diaMesCurto(iso)}` : iso
 }
+
+/** Soma (ou subtrai) dias de uma data ISO, em UTC. */
+export function adicionarDiasISO(iso: string, delta: number): string {
+  const d = dataUTC(iso)
+  if (!d) return iso
+  d.setUTCDate(d.getUTCDate() + delta)
+  return d.toISOString().slice(0, 10)
+}
+
+/** Domingo da semana da data informada (semana civil, domingo a sábado). */
+export function domingoDaSemana(iso: string): string {
+  const d = dataUTC(iso)
+  if (!d) return iso
+  d.setUTCDate(d.getUTCDate() - d.getUTCDay())
+  return d.toISOString().slice(0, 10)
+}
