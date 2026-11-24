@@ -640,13 +640,17 @@ Para posts que **não são todos do mesmo dia**, criar `vinculos.json` na pasta 
 
 #### Letra/cifra das descrições
 
-- Se a descrição tiver a **letra/cifra completa e inequívoca do canto**, **pode** preencher
-  `Canto.cifra` (limpando título/créditos/links ao redor) e registrar em `observacoes`
-  (“extraída da descrição do vídeo; conferir formatação/tonalidade”).
+- **Na revisão de um lote, ler a descrição de todos os cantos com vídeo** (não só os que o
+  dono citar). Se a descrição tiver a **letra/cifra completa e inequívoca do canto**,
+  preencher `Canto.cifra` (limpando título/créditos/links ao redor) e registrar em
+  `observacoes` (“extraída da descrição do vídeo; conferir formatação/tonalidade”).
+- Antes de preencher, confira se **título/créditos da descrição batem** com o canto; em
+  matches de baixa confiança, não preencher sem essa checagem.
 - Se for trecho, crédito, letra de outro canto ou ambíguo: **não** preencher; deixar
   pendente/observação.
-- Exemplo validado: “Salmo 127 — Felizes os que temem o Senhor” (Reginaldo Veloso, `#227`),
-  cifra/letra extraída da descrição e vinculada ao salmo do 33º (Ano A).
+- Exemplos validados: “Salmo 127 — Felizes os que temem o Senhor” (Reginaldo Veloso, `#227`)
+  e “Ó Senhor nosso Deus — Salmo 8” (Maria de Fátima/Pe. José Weber, `#360`) — letra/cifra
+  extraída da descrição; `#227` vinculado ao salmo do 33º (Ano A).
 - Ao revisar cantos já cadastrados, reconsiderar a descrição local e **ajustar a
   observação** se necessário.
 

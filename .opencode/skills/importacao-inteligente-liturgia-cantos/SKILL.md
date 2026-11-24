@@ -149,13 +149,19 @@ Para cada canto, usar a **liturgia do dia** + o momento/seção + o texto/crédi
 
 ### 3.4 Letra/cifra da descrição do vídeo
 
-- Se a descrição tiver a **letra/cifra completa e inequívoca do canto**, pode preencher
-  `Canto.cifra` (limpando título/créditos/links ao redor) e registrar em `observacoes`
-  (“extraída da descrição do vídeo; conferir formatação/tonalidade”).
+- **Na revisão de um lote, verificar a descrição de todos os cantos com vídeo** — não só
+  quando o dono pedir. Se a descrição tiver a **letra/cifra completa e inequívoca do canto**,
+  preencher `Canto.cifra` (limpando título/créditos/links ao redor) e registrar em
+  `observacoes` (“extraída da descrição do vídeo; conferir formatação/tonalidade”).
+- Antes de preencher, confira se **título/créditos da descrição batem com o canto** (evita
+  pegar letra de versão/vídeo errado em matches de baixa confiança).
 - Se for **trecho, crédito, letra de outro canto ou ambíguo**, **não** preencher: deixar
   pendente/observação.
-- Exemplo validado: “Salmo 127 — Felizes os que temem o Senhor” (Reginaldo Veloso, `#227`) —
-  cifra/letra extraída da descrição do vídeo e vinculada ao salmo do 33º (Ano A).
+- Exemplos validados: “Salmo 127 — Felizes os que temem o Senhor” (Reginaldo Veloso, `#227`)
+  e “Ó Senhor nosso Deus — Salmo 8” (Maria de Fátima/Pe. José Weber, `#360`) — letra/cifra
+  extraída da descrição do vídeo; `#227` vinculado ao salmo do 33º (Ano A).
+- Ferramenta: `yt-dlp --skip-download --dump-single-json --no-warnings <url>`; descrição em
+  `.description`. Remova cabeçalhos/rodapés promocionais (inscrição, redes, site).
 - Ao revisar cantos já cadastrados, reconsiderar a descrição local e **ajustar observação**
   se a informação antiga estiver incompleta/incorreta.
 

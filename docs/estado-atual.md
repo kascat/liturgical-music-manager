@@ -25,7 +25,8 @@ ao finalizar tarefas relevantes. Para o funcionamento em si, ver `docs/frontend.
       removidos, `genericoTempos=tempo_comum`), 29 vínculos de semana, 58 de conteúdo.
     - **Cristo Rei:** 80 próprios (73 completos + 7 sem vídeo), 26 genéricos do TC, 66 de
       conteúdo e **10 incertos** com `naoListar=true`.
-    - **`#227`** (salmo de Reginaldo Veloso): cifra/letra extraída da descrição do vídeo.
+    - **`#227`** (salmo de Reginaldo Veloso): cifra/letra extraída da descrição do vídeo;
+    - **`#360`** (“Ó Senhor nosso Deus — Salmo 8”): letra extraída da descrição do vídeo.
     - **`#318`** (“O Senhor vai falar-nos de paz”): mantido no 34º Domingo/semana e agora listado.
     - Relatório: `docs/plans/cadastro-automatico-cantos/dados/revisao-genericos-2026-11-24.md`.
   - Conteúdo completo **não** foi importado: os JSONs ainda precisam de revisão. Inventário e
