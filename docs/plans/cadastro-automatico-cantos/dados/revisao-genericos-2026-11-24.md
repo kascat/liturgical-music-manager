@@ -52,6 +52,7 @@
 
 - **Salmo “Felizes os que temem o Senhor” (Reginaldo Veloso) `#227`**: cifra/letra extraída da descrição do vídeo (703 caracteres; fonte https://www.youtube.com/watch?v=s3s-5b7lwpk) e vinculada ao salmo do 33º (Ano A); listado.
 - **“O Senhor vai falar-nos de paz” `#318`**: mantido em `tc-s34-dom` + `tempo-comum-34` (não em Cristo Rei), agora **listado** por vínculo confirmado pelo dono.
+- **“Ó Senhor nosso Deus — Salmo 8” `#360`**: letra completa extraída da descrição do vídeo (556 caracteres; sem cifra) e gravada em `Canto.cifra`; título/créditos da descrição conferem.
 - **`#210`**: artistas corrigidos para `Marcelo Oliveira`.
 - **`#130`** “Ide pelo mundo”: momento corrigido para Final; agora genérico do TC.
 
