@@ -6,6 +6,20 @@ ao finalizar tarefas relevantes. Para o funcionamento em si, ver `docs/frontend.
 
 ## Entregue recentemente
 
+- **Liturgia/Comuns — estrutura e importador inicial (2026-11-24)**:
+  - Migration `20261124170000_add_liturgia_conteudo_comuns`: `DiaConteudo`,
+    `CantoConteudo`, `DiasLiturgicos.categorias`/`nomeLiturgicoCurto`.
+  - Scripts: validador v3, importador (`--dry`/`--apply`, Comuns sintéticos, `categorias`,
+    mídia paralela em `data/liturgia/midia`, `--only`/`--prune`) e teste de fumaça.
+  - Motor/resolver: próprio do dia > Comum > herança féria→domingo; `ORDEM_SLOT` inclui
+    Vigília Pascal/extras; `(Nome)` substituído no Comum.
+  - API `GET /api/dia/conteudo` e bloco “Liturgia do dia” na `/dia/[data]`.
+  - **Amostra validada:** 8 dias + 7 Comuns = **199 itens** (Vigília Pascal, Natal Noite/Dia,
+    Santo Agostinho via Comum, feria herdando do domingo, 33º Domingo e Cristo Rei).
+  - Conteúdo completo **não** foi importado: os JSONs ainda precisam de revisão. Inventário e
+    operação em `docs/plans/liturgia-conteudo-local.md`; plano em
+    `docs/plans/liturgia-comuns-e-vinculos.md`.
+
 - **Cadastro automatizado de cantos — 2ª importação (Cristo Rei, 2026-11-22)**:
   - **118 itens**: **107 criados** (`rascunho`+`sugestao`+`naoListar`) e **11 enriquecidos**
     (inclusive cantos do post anterior, como “Bendito sejas, Senhor Deus!”).

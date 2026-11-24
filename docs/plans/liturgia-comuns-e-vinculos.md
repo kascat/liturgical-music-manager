@@ -1,16 +1,17 @@
 # Plano — Liturgia, Comuns e vínculos de cantos (implementação limpa)
 
-**Status:** ✅ decisões do §10 aprovadas com ajustes (2026-11-24); **implementação ainda não
-iniciada**. O conteúdo dos JSONs será revisado separadamente; a estrutura pode ser implementada
-antes.
+**Status:** 🔶 **estrutura implementada em 2026-11-24** (schema, importador/validador, API e
+bloco inicial na tela do dia) com **amostra de 8 dias + 7 Comuns = 199 itens**. O conteúdo
+completo ainda **não foi revisado/importado**; a importação em massa fica para depois da revisão.
 **Objetivo:** deixar o sistema 100% pronto para importar a liturgia por dia, os Comuns e os
 conteúdos especiais (Vigília Pascal etc.), com os cantos vinculados corretamente — e só então
 retomar os cadastros em massa.
 **Base:** documentação e curadoria da branch `liturgia-vinculada-ao-dia` + decisões já travadas em
 `docs/liturgia/arquitetura-conteudo-liturgico.md`.
 
-> **Regra desta entrega:** as decisões de estrutura estão aprovadas (com as correções do dono).
-> A implementação começa pela Fase 0/1; **o conteúdo só será importado após revisão**.
+> **Regra desta entrega:** estrutura aprovada e implementada; **o conteúdo só será importado
+> em massa após revisão**. O que está no banco é uma **amostra de validação** (ver
+> [`liturgia-conteudo-local.md`](liturgia-conteudo-local.md)).
 
 ---
 
@@ -592,3 +593,37 @@ Depois da estrutura pronta:
 2. Fazer o merge/rebase da `main` e backup do DB.
 3. Implementar a Fase 1 (schema/migration) em branch própria.
 4. Rodar a Fase 2 em `--dry` e revisar o relatório antes de qualquer import real.
+
+
+---
+
+## 15. Execução 2026-11-24 (estrutura + amostra)
+
+**Feito:**
+- Merge da `main` na branch da liturgia (preserva `naoListar`, `paridades`, home).
+- Backup do banco antes da migration/import.
+- Migration `20261124170000_add_liturgia_conteudo_comuns`:
+  `DiaConteudo`, `CantoConteudo`, `DiasLiturgicos.categorias`, `nomeLiturgicoCurto`.
+- Scripts:
+  - `scripts/lib/liturgia-conteudo.ts` (normalização/validação compartilhada);
+  - `scripts/validar-conteudo-liturgia.ts`;
+  - `scripts/importar-conteudo-liturgia.ts` (dry-run/`--apply`, Comuns sintéticos,
+    `categorias`, mídia paralela, `--only`/`--prune`);
+  - `scripts/test-liturgia-conteudo.ts`.
+- Motor `server/utils/liturgia-motor.ts` (hierarquia de Comuns, `ORDEM_SLOT`, nome curto,
+  `(Nome)`); resolver `server/utils/liturgia-resolver.ts` (próprio > Comum > domingo).
+- API `GET /api/dia/conteudo`.
+- Tela `/dia/[data]`: bloco “Liturgia do dia” colapsável com o conteúdo do BD.
+- npm: `liturgia:validar`, `liturgia:importar`, `test:liturgia-conteudo`.
+
+**Amostra importada:** 8 dias + 7 Comuns = **199 itens** (`DiaConteudo`).
+Casos: `tc-s33-dom`, `cristo-rei`, `quar-s6-sab` (Vigília), `natal-noite`,
+`natal-do-senhor`, `santo-agostinho` (Comum), `tc-s15-qua` (herança) e `tc-s15-dom`.
+Mídia extraída para `data/liturgia/midia` (fora do `DiaConteudo`).
+
+**Testes (`npm run test:liturgia-conteudo`):** todos passaram — Vigília com 7 leituras/
+orações + Epístola + Evangelho; Natal Noite/Dia; fallback de Comum; herança féria→domingo.
+
+**Pendente:** revisar/importar todo o conteúdo, popular `categorias` de todos os santos,
+resolver `faltantes`/divergências, UI/admin completa, vínculo de cantos aos Comuns/conteúdo
+e limpeza dos textos do git.

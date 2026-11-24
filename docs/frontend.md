@@ -174,7 +174,8 @@ menu expansivo **Cantos** (Buscar cantos / Listas de cantos) e botão **Entrar**
 - **Acesso direto** a `/canto/[id]` continua funcionando para qualquer canto.
 
 ### `/dia/[data]` — Tela do dia (`pages/dia/[data].vue`)
-- `GET /api/dia/cantos?data=YYYY-MM-DD` (rota otimizada que já agrupa por momento).
+- `GET /api/dia/cantos?data=YYYY-MM-DD` (rota otimizada que já agrupa por momento) e
+  `GET /api/dia/conteudo?data=YYYY-MM-DD` (liturgia do dia).
 - `definePageMeta({ key: (route) => route.fullPath })`: **remonta** a página ao trocar de dia
   (necessário porque o calendário compacto navega entre dias na mesma rota).
 - Layout em **duas colunas**: conteúdo à esquerda e **coluna lateral** à direita.
@@ -184,7 +185,8 @@ menu expansivo **Cantos** (Buscar cantos / Listas de cantos) e botão **Entrar**
   (demais dias, cada um com uma **bolinha de cor** —
   `classeCorDia`/`.ponto-dia`; fallback para a cor do tempo — e o **grau** ao lado),
   imagem (ou **cruz padrão** `ImagemCruz` quando não há imagem).
-- Lista de cantos agrupados por **momento da missa**, com prioridade: dia → semana → genérico.
+- Lista de cantos agrupados por **momento da missa**, com prioridade:
+  dia/conteúdo → **Comum** (`DiasLiturgicos.categorias`) → semana → genérico.
   **Glória/Creio** seguem a regra litúrgica no servidor (`server/utils/regras-cantos-dia.ts`):
   só entram se o dia permitir (exceto cantos vinculados ao dia).
 - **Não listar**: cantos com `Canto.naoListar=true` não aparecem (nem por dia, semana ou
@@ -197,8 +199,9 @@ menu expansivo **Cantos** (Buscar cantos / Listas de cantos) e botão **Entrar**
 - Badge "Sugestão" quando aplicável.
 - Checkbox de seleção → `/lista?cantos=id,id,...`.
 - Coluna lateral (nesta ordem): **Liturgia do dia** (título fixo) com badges de tempo,
-  **Ano A/B/C** (`utils/liturgia.ts`) e **Ano Par/Ímpar**, + link do Pocket Terço
-  (`https://pocketterco.com.br/liturgia/dd/mm/aaaa`); **Cantos selecionados** (remover,
+  **Ano A/B/C** (`utils/liturgia.ts`) e **Ano Par/Ímpar**, **conteúdo do BD** em `<details>`
+  (antífonas/leituras/salmos/orações/evangelho/extras; proveniência Comum/domingo) e link do
+  Pocket Terço (`https://pocketterco.com.br/liturgia/dd/mm/aaaa`); **Cantos selecionados** (remover,
   reordenar e **Limpar lista**), com a seleção **persistida em `localStorage`**
   (`canto-sacro:cantos-selecionados`) para não se perder ao navegar entre dias/cantos —
   é limpa ao clicar em "Gerar lista"; **calendário compacto**

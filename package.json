@@ -24,7 +24,10 @@
     "cantos:descricoes": "tsx scripts/extrair-descricoes-youtube.ts",
     "cantos:importar": "tsx scripts/importar-cantos-instagram.ts",
     "cantos:limpar-links": "tsx scripts/limpar-links-duplicados.ts",
-    "cantos:auditar": "tsx scripts/auditar-cantos-similares.ts"
+    "cantos:auditar": "tsx scripts/auditar-cantos-similares.ts",
+    "liturgia:validar": "tsx scripts/validar-conteudo-liturgia.ts",
+    "liturgia:importar": "tsx scripts/importar-conteudo-liturgia.ts",
+    "test:liturgia-conteudo": "tsx --tsconfig .nuxt/tsconfig.json scripts/test-liturgia-conteudo.ts"
   },
   "dependencies": {
     "@nuxt/ui": "^2.18.0",

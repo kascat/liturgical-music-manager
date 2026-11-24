@@ -103,6 +103,11 @@ npm run create-user       # tsx scripts/create-user.ts
 npm run test:liturgical   # motor do calendário litúrgico (funções puras)
 npm run test:regras-cantos  # regra de Glória/Creio na lista do dia
 
+# Liturgia / conteúdo por dia (branch de liturgia)
+npm run liturgia:validar -- --dir=data/liturgia/conteudo
+npm run liturgia:importar -- --dir=data/liturgia/conteudo [--only=slug] [--apply]
+npm run test:liturgia-conteudo
+
 # Cadastro automatizado de cantos (Instagram + YouTube)
 # Processo/runbook: docs/plans/cadastro-automatico-cantos/PROCESSO.md
 npm run cantos:preparar -- --dir=<pasta>            # parser + casamento (sem banco)
