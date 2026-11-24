@@ -627,6 +627,16 @@ Mídia extraída para `data/liturgia/midia` (fora do `DiaConteudo`).
 **Testes (`npm run test:liturgia-conteudo`):** todos passaram — Vigília com 7 leituras/
 orações + Epístola + Evangelho; Natal Noite/Dia; fallback de Comum; herança féria→domingo.
 
+**Revisão do 33º Domingo (2026-11-24):**
+- Liturgia da semana 33 importada (7 dias `tc-s33-*` + 3 santos com JSON v3; faltam 4 santos
+  sem JSON no staging). Total de teste: **272 itens / 17 dias + 7 Comuns**.
+- **99 cantos revisados**: **29 vínculos de semana** (antífonas de entrada/ofertório/comunhão),
+  **58 vínculos de conteúdo** (`CantoConteudo`), 5 refrão orante genéricos do TC, 5 sem vídeo,
+  todos com `naoListar=false`.
+- **35 opções genéricas/finais** ficaram **apenas no dia**, com observação “avaliar se é
+  genérico”; lista em
+  [`cadastro-automatico-cantos/dados/2026-tempo-comum-33/revisao-vinculos.md`](cadastro-automatico-cantos/dados/2026-tempo-comum-33/revisao-vinculos.md).
+
 **Pendente:** revisar/importar todo o conteúdo, popular `categorias` de todos os santos,
 resolver `faltantes`/divergências, UI/admin completa, vínculo de cantos aos Comuns/conteúdo
-e limpeza dos textos do git.
+além do 33º, e limpeza dos textos do git.

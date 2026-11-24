@@ -19,9 +19,14 @@ ao finalizar tarefas relevantes. Para o funcionamento em si, ver `docs/frontend.
     faltarem vêm do dia principal (`origem=principal`).
   - **Amostra validada:** 8 dias + 7 Comuns = **199 itens** (Vigília Pascal, Natal Noite/Dia,
     Santo Agostinho via Comum, feria herdando do domingo, 33º Domingo e Cristo Rei).
+  - **33º Domingo revisado (2026-11-24):** liturgia da semana 33 importada (7 dias + 3 santos
+    com JSON v3), total de teste **272 itens / 17 dias + 7 Comuns**; **99 cantos** revisados —
+    29 vínculos de semana, 58 de conteúdo, 5 refrão orante genéricos, 5 sem vídeo e 35
+    opções genéricas/finais pendentes; todos com `naoListar=false`.
   - Conteúdo completo **não** foi importado: os JSONs ainda precisam de revisão. Inventário e
     operação em `docs/plans/liturgia-conteudo-local.md`; plano em
-    `docs/plans/liturgia-comuns-e-vinculos.md`.
+    `docs/plans/liturgia-comuns-e-vinculos.md`; revisão do 33º em
+    `docs/plans/cadastro-automatico-cantos/dados/2026-tempo-comum-33/revisao-vinculos.md`.
 
 - **Cadastro automatizado de cantos — 2ª importação (Cristo Rei, 2026-11-22)**:
   - **118 itens**: **107 criados** (`rascunho`+`sugestao`+`naoListar`) e **11 enriquecidos**

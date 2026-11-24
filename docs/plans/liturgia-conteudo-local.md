@@ -21,11 +21,12 @@
 
 ## 2. Amostra importada para validação (2026-11-24)
 
-**8 dias + 7 Comuns = 199 itens** em `DiaConteudo` (banco local).
+**17 dias + 7 Comuns = 272 itens** em `DiaConteudo` (banco local). Inclui a **semana 33**
+(7 dias) e 3 santos dessa semana além da amostra inicial.
 
 | Tipo | Slugs |
 |---|---|
-| Dias | `tc-s33-dom`, `cristo-rei`, `quar-s6-sab` (Vigília Pascal), `natal-noite`, `natal-do-senhor`, `santo-agostinho-bispo-e-doutor-da-igreja`, `tc-s15-qua`, `tc-s15-dom` |
+| Dias | `tc-s33-dom` + `tc-s33-seg`…`tc-s33-sab`, `cristo-rei`, `quar-s6-sab` (Vigília Pascal), `natal-noite`, `natal-do-senhor`, `santo-agostinho`, `tc-s15-qua`, `tc-s15-dom`, `santa-isabel-da-hungria-religiosa`, `santos-roque-gonzalez...`, `apresentacao-de-nossa-senhora` |
 | Comuns | os 7 (`comum-nossa-senhora`, `comum-martires`, `comum-pastores`, `comum-doutores`, `comum-virgens`, `comum-santos-santas`, `comum-geral-tempo-comum`) |
 
 Casos cobertos no teste:

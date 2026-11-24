@@ -68,6 +68,7 @@ async function main() {
     check('Féria tc-s15-qua: herança do domingo', out.mesclado.some((i) => i.origem === 'domingo'))
     check('Féria tc-s15-qua: dimensão ferial', out.dimensoes.ferial)
     check('Féria tc-s15-qua: sem dimensão ciclo', !out.dimensoes.ciclo)
+    check('Féria tc-s15-qua: não usa fallback do principal', !out.mesclado.some((i) => i.origem === 'principal'))
   } else {
     check('Féria tc-s15-qua: data encontrada', false)
   }

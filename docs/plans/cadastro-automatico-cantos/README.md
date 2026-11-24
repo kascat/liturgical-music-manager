@@ -1,7 +1,10 @@
 # Cadastro automatizado de cantos (Instagram + YouTube)
 
 **Status:** ✅ **duas importações realizadas**:
-- **33º Domingo do TC** (2026-11-15): 95 criados + 4 enriquecidos.
+- **33º Domingo do TC** (2026-11-15): 95 criados + 4 enriquecidos; **99 cantos revisados** e
+  liberados (`naoListar=false`), com **29 vínculos de semana**, **58 vínculos de conteúdo**,
+  5 sem vídeo e 35 opções genéricas/finais pendentes de confirmação. Ver
+  [`revisao-vinculos.md`](dados/2026-tempo-comum-33/revisao-vinculos.md).
 - **Cristo Rei** (2026-11-22): 107 criados + 11 enriquecidos; 1 mesclado; **1 canto da 34ª
   semana** vinculado a `tc-s34-dom`/`tempo-comum-34` (não a `cristo-rei`) via
   `vinculos.json`.

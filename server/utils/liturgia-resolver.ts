@@ -240,8 +240,14 @@ export async function obterLiturgiaPorData(
   if (comum.slug) aplicar(comum.itens, 'comum', comum.slug, true)
   if (domingo.slug) aplicar(domingo.itens, 'domingo', domingo.slug, true)
   // Leituras/salmos/etc. que faltam no dia selecionado seguem o dia de maior prioridade.
-  if (principalReal && principalReal.slug !== selecionado.slug) {
-    aplicar(doPrincipal, 'principal', principalReal.slug, false)
+  // Não se aplica a férias (dias estruturais de semana): nelas as leituras são próprias
+  // (I/II) e as antífonas vêm do domingo.
+  const aplicarPrincipal =
+    principalReal &&
+    principalReal.slug !== selecionado.slug &&
+    (selecionado.diaSemana === 0 || selecionado.tipo !== 'estrutural')
+  if (aplicarPrincipal) {
+    aplicar(doPrincipal, 'principal', principalReal!.slug, false)
   }
 
   const mesclado = [...map.values()].sort(compararSlot)
