@@ -88,8 +88,15 @@ marque-o como ✅ e mova o arquivo para `docs/plans/concluidos/`.
       casamento com a playlist, enriquecimento por descrições e cadastro como
       `rascunho`+`sugestao`+`naoListar`. Primeira importação (33º Domingo do TC): 95
       criados + 4 enriquecidos. Scripts, runbook e análise em
-      [`cadastro-automatico-cantos/`](cadastro-automatico-cantos/README.md) (inclui a
-      necessidade de Comuns — ver §6 do README). Próximo: revisão humana e cifras.
+      [`cadastro-automatico-cantos/`](cadastro-automatico-cantos/README.md).
+- [x] **Estrutura de liturgia, Comuns e conteúdo por dia**: `DiaConteudo`,
+      `CantoConteudo`, Comuns, motor/resolver, API `/api/dia/conteudo`, UI de seleção,
+      importador/validador v3; amostra de 17 dias + 7 Comuns (272 itens). Conteúdo
+      completo ainda não importado. Ver [`liturgia-comuns-e-vinculos.md`](liturgia-comuns-e-vinculos.md).
+- [ ] **Revisão completa dos cantos das duas importações (33º + Cristo Rei)**: 205 cantos
+      únicos — liturgia, título, autores, momento, descrição, letra/cifra, links,
+      ano/paridade e flags; 10 incertos, 11 sem vídeo e 186 com vídeo e cifra vazia.
+      Handoff: [`cadastro-automatico-cantos/revisao-completa-33-cristo-rei.md`](cadastro-automatico-cantos/revisao-completa-33-cristo-rei.md).
 - [ ] Importação de cantos via `.docx`.
 - [ ] Editor rich text para cifras (mantendo monospace do Word) — hoje é `contenteditable`
       com negrito apenas.

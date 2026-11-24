@@ -313,40 +313,31 @@ gerar conflito:
    Cifra Club bloqueado; cifra fica para depois).
 5. ~~Implementar o script de cadastro e fazer a primeira execução~~ — concluído
    (95 criados + 4 enriquecidos; runbook §15).
-6. **Revisão humana** no admin (rascunho/sugestao; conferir as observações; desmarcar
-   `naoListar` após validar).
+6. ~~Revisão de vínculos dos dois lotes~~ — concluída em 2026-11-24 (próprios × genéricos
+   × incertos). **Próxima etapa:** revisão completa dos **205 cantos** (liturgia, título,
+   autores, descrição, letra/cifra, links, ano/paridade e flags) — ver
+   [`revisao-completa-33-cristo-rei.md`](revisao-completa-33-cristo-rei.md).
 7. ~~Segunda importação (Cristo Rei)~~ — concluída; primeiro caso de `vinculos.json`
    (canto da 34ª semana em post de Cristo Rei).
-8. **Próxima discussão (outra branch):** preparar a estrutura da liturgia (`DiaConteudo`,
-   antífonas, Comuns) para os vínculos ficarem 100% — ver §10.
+8. ~~Estrutura da liturgia (`DiaConteudo`, antífonas, Comuns)~~ — implementada na branch
+   `liturgia-vinculada-ao-dia` (migration, motor/resolver, API, UI, importador). O conteúdo
+   completo ainda não foi importado; ver §10.
 
 ---
 
-## 10. Próxima fase (outra branch): estrutura da liturgia para vínculos
+## 10. Estrutura da liturgia (implementada em 2026-11-24)
 
-> **Não implementar agora** e **não trocar de branch** sem decisão do dono. A branch da
-> liturgia diária tem mais regras e arquivos em `docs/liturgia/`; qualquer estrutura deve
-> ser discutida lá, de forma **aditiva** (novos modelos/campos + migration própria).
+> **Estado:** estrutura implementada na branch `liturgia-vinculada-ao-dia`; conteúdo
+> completo ainda **não** importado. A próxima sessão revisa os cantos dos dois lotes, não
+> importa os 498 dias em massa sem pedido.
 
-**Objetivo:** ter a estrutura dos textos/antífonas e dos Comuns **antes** de importar o
-conteúdo, para o cadastro de cantos saber vincular corretamente:
-
-- **Antífona própria do dia** (entrada/comunhão) e a regra de uso na semana: no Tempo Comum,
-  a antífona do domingo pode valer para os dias da semana quando não há antífona própria
-  (ou quando a data civil tem outro dia litúrgico de maior prioridade — a exibição do dia já
-  resolve isso; o que falta é a **fonte** para decidir o vínculo).
-- **Comuns** (santos/mártires/pastores/virgens): o canto se vincula ao **Comum**, não ao
-  santo específico; quando o dia com aquele Comum cair no calendário, o canto aparece
-  automaticamente.
-- **Campos de vínculo do canto** (proposta): `CantoDia` para o dia próprio; `Canto.semanas`
-  para a semana; `Canto.comuns` (JSON de slugs ou N:N) para o Comum; `genericoTempos` para
-  o tempo.
-
-**Pré-requisitos:** integrar a branch da liturgia diária (modelo `DiaConteudo`), definir a
-lista canônica de Comuns (como `SEMANAS`), e só então implementar em PR aditivo. Até lá, o
-processo atual (dia apenas + observação para a semana/Comum) é o caminho seguro.
-
-**Primeiro caso concreto (Cristo Rei, 2026-11-22):** “O Senhor vai falar-nos de paz” é
-antífona da 34ª semana; foi vinculado a `tc-s34-dom` + `tempo-comum-34` (não a
-`cristo-rei`) via `vinculos.json` manual. É exatamente o tipo de decisão que a estrutura
-de liturgia/antífonas deverá automatizar (comparar o canto com a antífona do dia/semana).
+- **Antífona própria do dia** (entrada/comunhão) e uso na semana: `CantoDia` para o dia
+  próprio e `Canto.semanas` para a semana (TC).
+- **Comuns** (santos/mártires/pastores/virgens): `DiaConteudo.comumSlug` + `CantoConteudo`;
+  o canto do Comum aparece nos dias que o usam.
+- **Vínculos do canto:** `CantoDia` (dia), `Canto.semanas` (semana), `CantoConteudo`
+  (item litúrgico), `genericoTempos` (tempo). Ver `docs/plans/liturgia-comuns-e-vinculos.md`.
+- **Cristo Rei:** “O Senhor vai falar-nos de paz” (`#318`) está em `tc-s34-dom` +
+  `tempo-comum-34`, não em `cristo-rei`; a estrutura de antífonas permite validar isso.
+- **Handoff da revisão completa:** [`revisao-completa-33-cristo-rei.md`](revisao-completa-33-cristo-rei.md);
+  inventário em [`dados/inventario-33-cristo-rei.csv`](dados/inventario-33-cristo-rei.csv).

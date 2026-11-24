@@ -1,8 +1,10 @@
 # Plano — Liturgia, Comuns e vínculos de cantos (implementação limpa)
 
 **Status:** 🔶 **estrutura implementada em 2026-11-24** (schema, importador/validador, API e
-bloco inicial na tela do dia) com **amostra de 8 dias + 7 Comuns = 199 itens**. O conteúdo
-completo ainda **não foi revisado/importado**; a importação em massa fica para depois da revisão.
+bloco na tela do dia) com **amostra de 17 dias + 7 Comuns = 272 itens**. O conteúdo completo
+ainda **não foi revisado/importado**; a importação em massa fica para depois da revisão.
+**Próxima etapa:** revisão completa dos cantos dos lotes 33º/Cristo Rei — ver
+[`cadastro-automatico-cantos/revisao-completa-33-cristo-rei.md`](cadastro-automatico-cantos/revisao-completa-33-cristo-rei.md).
 **Objetivo:** deixar o sistema 100% pronto para importar a liturgia por dia, os Comuns e os
 conteúdos especiais (Vigília Pascal etc.), com os cantos vinculados corretamente — e só então
 retomar os cadastros em massa.
@@ -34,14 +36,14 @@ retomar os cadastros em massa.
 
 - A branch tem a **documentação/curadoria** e os **JSONs canônicos** (v2 em
   `docs/liturgia/conteudo/dias` + `comuns`; v3 em `docs/liturgia/curadoria-multifonte/dados`).
-- O **código experimental da liturgia foi descartado** (`NOTAS-REFAZER-CODIGO.md`); o schema/API
-  atuais da branch **não** têm `DiaConteudo`/`categorias`.
-- O banco local **não** tem `DiaConteudo`/Comum; tem **644 `DiasLiturgicos`**, **395 cantos** e as
-  tabelas de cantos (com `naoListar`, `paridades`).
-- A branch está **atrás da `main`** em features de cantos (`naoListar`, `paridades`, home). Antes de
-  implementar: **merge/rebase da `main`** e backup do banco.
+- A implementação limpa **já foi feita** (schema `DiaConteudo`/`CantoConteudo`, Comuns,
+  `categorias`, motor/resolver, API, UI, importador/validador). O código experimental antigo
+  segue só como referência em `docs/liturgia/referencia-codigo/`.
+- O banco local **tem** `DiaConteudo` (272 itens), 7 Comuns, **124 `CantoConteudo`** e
+  **395 cantos**, além de `naoListar`/`paridades`.
+- A branch já **incorporou a `main`** (merge `17fbd94`) e está pronta para a revisão dos cantos.
 - O plano anterior falava em 7.226 itens/505 dias, mas isso é de um **banco de referência** que não
-  está no DB local. Vamos **reimportar do JSON canônico**.
+  está no DB local. A importação em massa continua pendente; a amostra atual é de 17 dias + 7 Comuns.
 - Os textos integrais estão versionados hoje; a licença ainda é **pendência aberta** (#3/#25).
   Decidir antes de publicar/redistribuir.
 

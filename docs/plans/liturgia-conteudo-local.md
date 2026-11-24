@@ -3,6 +3,10 @@
 > **Este arquivo não contém textos litúrgicos.** Ele registra **onde** o conteúdo de trabalho
 > está na máquina, o estado atual e como importar. Os textos ficam em `data/` (gitignored) e,
 > depois da revisão, **somente no banco**.
+>
+> **Próxima etapa (não é importação em massa):** revisão completa dos 205 cantos dos lotes
+> 33º/Cristo Rei, com liturgia, descrição, letra/cifra, título, autores e links. Handoff:
+> [`cadastro-automatico-cantos/revisao-completa-33-cristo-rei.md`](cadastro-automatico-cantos/revisao-completa-33-cristo-rei.md).
 
 ## 1. Diretórios de trabalho (gitignored)
 

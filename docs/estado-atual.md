@@ -29,6 +29,10 @@ ao finalizar tarefas relevantes. Para o funcionamento em si, ver `docs/frontend.
     - **`#360`** (“Ó Senhor nosso Deus — Salmo 8”): letra extraída da descrição do vídeo.
     - **`#318`** (“O Senhor vai falar-nos de paz”): mantido no 34º Domingo/semana e agora listado.
     - Relatório: `docs/plans/cadastro-automatico-cantos/dados/revisao-genericos-2026-11-24.md`.
+    - **Próxima sessão:** revisão completa dos **205 cantos** (liturgia, título, autores,
+      descrição, letra/cifra, links, ano/paridade e flags). Handoff:
+      `docs/plans/cadastro-automatico-cantos/revisao-completa-33-cristo-rei.md`; inventário:
+      `docs/plans/cadastro-automatico-cantos/dados/inventario-33-cristo-rei.csv`.
   - Conteúdo completo **não** foi importado: os JSONs ainda precisam de revisão. Inventário e
     operação em `docs/plans/liturgia-conteudo-local.md`; plano em
     `docs/plans/liturgia-comuns-e-vinculos.md`; revisão do 33º em

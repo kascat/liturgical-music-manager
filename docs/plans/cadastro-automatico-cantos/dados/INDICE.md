@@ -4,6 +4,10 @@ Cada pasta guarda os artefatos da extração/decisão daquela semana. O **banco*
 verdade operacional; estas pastas são o **histórico/rastreabilidade** para a IA consultar
 em importações futuras.
 
+> **Próxima etapa:** revisão completa dos 205 cantos dos dois lotes. Ver
+> [`../revisao-completa-33-cristo-rei.md`](../revisao-completa-33-cristo-rei.md) e o
+> inventário [`inventario-33-cristo-rei.csv`](inventario-33-cristo-rei.csv).
+
 | Pasta | Data | Dia(s) | Semana | Itens | Resultado | Relatório |
 |---|---|---|---|---|---|---|
 | [`2026-tempo-comum-33/`](2026-tempo-comum-33/) | 2026-11-15 | `tc-s33-dom` | `tempo-comum-33` | 99 | 95 criados + 4 enriquecidos; **58 próprios no dia (54 completos + 4 sem vídeo), 41 genéricos do TC, 29 na semana, 58 conteúdo** | [1ª importação](2026-tempo-comum-33/relatorio-primeira-importacao.md) · [revisão](2026-tempo-comum-33/revisao-vinculos.md) · [genéricos](revisao-genericos-2026-11-24.md) · [auditoria](2026-tempo-comum-33/auditoria-similares.md) |
