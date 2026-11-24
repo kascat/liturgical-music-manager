@@ -13,7 +13,10 @@ ao finalizar tarefas relevantes. Para o funcionamento em si, ver `docs/frontend.
     mídia paralela em `data/liturgia/midia`, `--only`/`--prune`) e teste de fumaça.
   - Motor/resolver: próprio do dia > Comum > herança féria→domingo; `ORDEM_SLOT` inclui
     Vigília Pascal/extras; `(Nome)` substituído no Comum.
-  - API `GET /api/dia/conteudo` e bloco “Liturgia do dia” na `/dia/[data]`.
+  - API `GET /api/dia/conteudo` e bloco “Liturgia do dia” na `/dia/[data]`, com badges
+    A/B/C vs Par/Ímpar **só quando cabíveis**, alternador **Latim/Vernáculo** por item e
+    seletores de celebração/Comum. Ao trocar para um dia secundário, leituras/salmos que
+    faltarem vêm do dia principal (`origem=principal`).
   - **Amostra validada:** 8 dias + 7 Comuns = **199 itens** (Vigília Pascal, Natal Noite/Dia,
     Santo Agostinho via Comum, feria herdando do domingo, 33º Domingo e Cristo Rei).
   - Conteúdo completo **não** foi importado: os JSONs ainda precisam de revisão. Inventário e

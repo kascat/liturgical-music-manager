@@ -107,13 +107,18 @@ Liturgia do dia (conteúdo do BD `DiaConteudo`).
 - Filtra `ciclo` (A/B/C), `ferial` (I/II) e `contextoTempo` (ex.: pascal) da data.
 - Ordena por `slot` (inclui Vigília Pascal: 7 leituras/salmos/orações, Epístola, Evangelho e extras).
 - **Não** retorna mídia (`video`/`melodia`/`partitura`); isso é do cadastro de cantos.
-- Itens mesclados trazem `origem` (`proprio|comum|domingo|ad_libitum`) e
+- Itens mesclados trazem `origem` (`proprio|comum|domingo|principal|ad_libitum`) e
   `fonte_reaproveitada_slug`; textos de Comum têm `(Nome)`/`(N.)` substituídos.
+- Quando o `dia` selecionado não é o de maior prioridade, os itens faltantes (leituras,
+  salmos etc.) são preenchidos pelo **dia principal** (`origem='principal'`).
+- `dimensoes.ciclo`/`dimensoes.ferial` indicam se o dia realmente varia em A/B/C e/ou
+  Par/Ímpar (para a UI exibir só o badge cabível).
 
 Resposta:
 ```ts
 {
-  data, ciclo, ferial, tempo, diaPrincipal,
+  data, ciclo, ferial, tempo, diaPrincipal, principal, principalNome,
+  dimensoes: { ciclo: boolean, ferial: boolean },
   dias: [{ slug, nome, tipo, ordemDestaque, categorias, comumPadrao, nomeCurto }],
   mesclado: [{ slot, tipo, ordem, opcao, variante, uso, forma, contextoTempo, ciclo, ferial,
                referencia, titulo, refrao, texto, textoLatim, fonte,

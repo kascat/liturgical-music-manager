@@ -613,7 +613,10 @@ Depois da estrutura pronta:
 - Motor `server/utils/liturgia-motor.ts` (hierarquia de Comuns, `ORDEM_SLOT`, nome curto,
   `(Nome)`); resolver `server/utils/liturgia-resolver.ts` (próprio > Comum > domingo).
 - API `GET /api/dia/conteudo`.
-- Tela `/dia/[data]`: bloco “Liturgia do dia” colapsável com o conteúdo do BD.
+- Tela `/dia/[data]`: bloco “Liturgia do dia” colapsável com o conteúdo do BD, badges
+  A/B/C vs Par/Ímpar só quando cabível, alternador **Latim/Vernáculo** por item e seletores de
+  **celebração** (dias da data) e **Comum**. Fallback do dia selecionado para o **dia principal**
+  preenche leituras/salmos que faltarem.
 - npm: `liturgia:validar`, `liturgia:importar`, `test:liturgia-conteudo`.
 
 **Amostra importada:** 8 dias + 7 Comuns = **199 itens** (`DiaConteudo`).

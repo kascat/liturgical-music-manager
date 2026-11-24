@@ -49,6 +49,15 @@ async function main() {
     c.extra?.(out.mesclado as any[])
   }
 
+  const o33 = await obterLiturgiaPorData('2026-11-15', { dia: 'tc-s33-dom' })
+  check('33º: dimensão ciclo', o33.dimensoes.ciclo)
+  check('33º: sem dimensão ferial', !o33.dimensoes.ferial)
+  check('33º: tem texto latim em algum item', o33.mesclado.some((i) => i.textoLatim))
+
+  const cecilia = await obterLiturgiaPorData('2026-11-22', { dia: 'santa-cecilia-virgem-e-martir' })
+  check('Santa Cecília: itens', cecilia.mesclado.length > 0)
+  check('Santa Cecília: leituras do dia principal', cecilia.mesclado.some((i) => i.origem === 'principal'))
+
   const ferial = await prisma.calendario.findFirst({
     where: { ano: 2026, diaLiturgico: { slug: 'tc-s15-qua' } },
     orderBy: { data: 'asc' },
@@ -57,6 +66,8 @@ async function main() {
     const out = await obterLiturgiaPorData(ferial.data, { dia: 'tc-s15-qua' })
     check('Féria tc-s15-qua: itens', out.mesclado.length > 0, `${out.mesclado.length} itens em ${ferial.data}`)
     check('Féria tc-s15-qua: herança do domingo', out.mesclado.some((i) => i.origem === 'domingo'))
+    check('Féria tc-s15-qua: dimensão ferial', out.dimensoes.ferial)
+    check('Féria tc-s15-qua: sem dimensão ciclo', !out.dimensoes.ciclo)
   } else {
     check('Féria tc-s15-qua: data encontrada', false)
   }

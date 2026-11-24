@@ -198,10 +198,13 @@ menu expansivo **Cantos** (Buscar cantos / Listas de cantos) e botão **Entrar**
   reutiliza `CantoMidiaModal` (mesmo modal da `/lista`).
 - Badge "Sugestão" quando aplicável.
 - Checkbox de seleção → `/lista?cantos=id,id,...`.
-- Coluna lateral (nesta ordem): **Liturgia do dia** (título fixo) com badges de tempo,
-  **Ano A/B/C** (`utils/liturgia.ts`) e **Ano Par/Ímpar**, **conteúdo do BD** em `<details>`
-  (antífonas/leituras/salmos/orações/evangelho/extras; proveniência Comum/domingo) e link do
-  Pocket Terço (`https://pocketterco.com.br/liturgia/dd/mm/aaaa`); **Cantos selecionados** (remover,
+- Coluna lateral (nesta ordem): **Liturgia do dia** (título fixo) com badges de tempo e
+  **Ano A/B/C** / **Ano Par/Ímpar** exibidos **só quando o dia varia naquela dimensão**
+  (`dimensoes.ciclo`/`dimensoes.ferial`), **conteúdo do BD** em `<details>`
+  (antífonas/leituras/salmos/orações/evangelho/extras; proveniência Comum/domingo/principal),
+  **alternador Latim/Vernáculo por item** quando houver `textoLatim`, **seletor de celebração**
+  (dias da data) e **seletor de Comum** (quando o dia tem `categorias`), + link do Pocket Terço
+  (`https://pocketterco.com.br/liturgia/dd/mm/aaaa`); **Cantos selecionados** (remover,
   reordenar e **Limpar lista**), com a seleção **persistida em `localStorage`**
   (`canto-sacro:cantos-selecionados`) para não se perder ao navegar entre dias/cantos —
   é limpa ao clicar em "Gerar lista"; **calendário compacto**

@@ -72,5 +72,7 @@ docker exec liturgical-music-dev npm run test:liturgia-conteudo
 
 - Schema aplicado: `DiaConteudo`, `CantoConteudo`, `DiasLiturgicos.categorias`/`nomeLiturgicoCurto`.
 - API: `GET /api/dia/conteudo` (próprio > Comum > domingo; ciclo/ferial/contexto; alternativas).
-- UI: `/dia/[data]` mostra um bloco “Liturgia do dia” (colapsável) com o conteúdo do BD.
+- UI: `/dia/[data]` mostra um bloco “Liturgia do dia” (colapsável) com o conteúdo do BD,
+  badges A/B/C vs Par/Ímpar **conforme a dimensão real**, alternador **Latim/Vernáculo** por
+  item com `textoLatim`, e **seletores de celebração/Comum** quando aplicável.
 - Mídia permanece fora da liturgia; será consumida pelo pipeline de cantos.

@@ -51,7 +51,7 @@ type Conteudo = {
 export type ItemLiturgiaResolvido = Conteudo & {
   diaSlug: string
   diaNome: string
-  origem: 'proprio' | 'comum' | 'domingo' | 'ad_libitum'
+  origem: 'proprio' | 'comum' | 'domingo' | 'principal' | 'ad_libitum'
   fonte_reaproveitada_slug: string | null
   textoOriginal?: string | null
 }
@@ -169,66 +169,100 @@ export async function obterLiturgiaPorData(
     if (dia && dia.tipo !== 'comum') dias = [dia as unknown as Dia]
   }
 
-  let principal: Dia | null = opts.dia ? dias.find((d) => d.slug === opts.dia) || null : dias[0] || null
-  if (!principal && opts.dia) {
+  // Dia de maior prioridade da data (título) e dia selecionado (pode ser outro)
+  const principalReal: Dia | null = dias[0] || null
+  let selecionado: Dia | null = opts.dia ? dias.find((d) => d.slug === opts.dia) || null : principalReal
+  if (!selecionado && opts.dia) {
     const dia = await prisma.diasLiturgicos.findUnique({ where: { slug: opts.dia } })
-    if (dia && dia.tipo !== 'comum') principal = dia as unknown as Dia
+    if (dia && dia.tipo !== 'comum') selecionado = dia as unknown as Dia
   }
-  if (!principal) {
+  if (!selecionado) {
     return {
       data,
       ciclo,
       ferial,
       tempo,
       diaPrincipal: null,
+      principal: null,
+      principalNome: null,
+      dimensoes: { ciclo: false, ferial: false },
       dias: [],
       mesclado: [],
       alternativas: { outrosComuns: [], adLibitum: [] },
     }
   }
 
-  const proprio = await carregarConteudo(principal, ciclo, ferial, tempo)
-  const comum = await carregarComum(principal, opts.usarComum, ciclo, ferial, tempo)
-  const domingo = await carregarDomingo(principal, ciclo, ferial, tempo)
-  const adLibitum = await carregarAdLibitum(principal, ciclo, ferial, tempo)
+  const proprio = await carregarConteudo(selecionado, ciclo, ferial, tempo)
+  const comum = await carregarComum(selecionado, opts.usarComum, ciclo, ferial, tempo)
+  const domingo = await carregarDomingo(selecionado, ciclo, ferial, tempo)
+  const adLibitum = await carregarAdLibitum(selecionado, ciclo, ferial, tempo)
+  const doPrincipal =
+    principalReal && principalReal.slug !== selecionado.slug
+      ? await carregarConteudo(principalReal, ciclo, ferial, tempo)
+      : []
 
   const map = new Map<string, ItemLiturgiaResolvido>()
   for (const i of proprio) {
     map.set(slotKey(i), {
       ...i,
-      diaSlug: principal.slug,
-      diaNome: principal.nome,
+      diaSlug: selecionado.slug,
+      diaNome: selecionado.nome,
       origem: 'proprio',
       fonte_reaproveitada_slug: null,
     })
   }
-  const aplicarFallback = (itens: Conteudo[], origem: 'comum' | 'domingo', slug: string) => {
+  const aplicar = (
+    itens: Conteudo[],
+    origem: 'comum' | 'domingo' | 'principal',
+    slug: string,
+    somenteFallback: boolean
+  ) => {
     for (const i of itens) {
-      if (!FALLBACK_TIPOS.has(i.tipo)) continue
+      if (somenteFallback && !FALLBACK_TIPOS.has(i.tipo)) continue
       const k = slotKey(i)
       if (map.has(k)) continue
       map.set(k, {
         ...i,
-        diaSlug: principal!.slug,
-        diaNome: principal!.nome,
+        diaSlug: selecionado!.slug,
+        diaNome: selecionado!.nome,
         origem,
         fonte_reaproveitada_slug: slug,
-        texto: i.texto ? substituirNome(i.texto, principal!.nomeLiturgicoCurto || principal!.nome) : i.texto,
+        texto:
+          origem === 'principal'
+            ? i.texto
+            : i.texto
+              ? substituirNome(i.texto, selecionado!.nomeLiturgicoCurto || selecionado!.nome)
+              : i.texto,
         textoOriginal: i.texto,
       })
     }
   }
-  if (comum.slug) aplicarFallback(comum.itens, 'comum', comum.slug)
-  if (domingo.slug) aplicarFallback(domingo.itens, 'domingo', domingo.slug)
+  if (comum.slug) aplicar(comum.itens, 'comum', comum.slug, true)
+  if (domingo.slug) aplicar(domingo.itens, 'domingo', domingo.slug, true)
+  // Leituras/salmos/etc. que faltam no dia selecionado seguem o dia de maior prioridade.
+  if (principalReal && principalReal.slug !== selecionado.slug) {
+    aplicar(doPrincipal, 'principal', principalReal.slug, false)
+  }
 
   const mesclado = [...map.values()].sort(compararSlot)
+  const dimensoes = {
+    ciclo: mesclado.some((i) => i.ciclo !== '*'),
+    ferial: mesclado.some((i) => i.ferial !== '*'),
+  }
+  if (!dimensoes.ciclo && !dimensoes.ferial && principalReal) {
+    if (principalReal.diaSemana === 0) dimensoes.ciclo = true
+    else if (principalReal.tipo === 'estrutural' && principalReal.diaSemana !== null) dimensoes.ferial = true
+  }
 
   return {
     data,
     ciclo,
     ferial,
     tempo,
-    diaPrincipal: principal.slug,
+    diaPrincipal: selecionado.slug,
+    principal: principalReal?.slug || null,
+    principalNome: principalReal?.nome || null,
+    dimensoes,
     dias: dias.map((d) => ({
       slug: d.slug,
       nome: d.nome,
