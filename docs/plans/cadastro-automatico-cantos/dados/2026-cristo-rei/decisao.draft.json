@@ -1,0 +1,3653 @@
+{
+  "meta": {
+    "geradoEm": "2026-11-23T20:30:14.961Z",
+    "fonte": "/app/docs/plans/cadastro-automatico-cantos/dados/2026-cristo-rei",
+    "totalItens": 118,
+    "totalVideos": 119,
+    "casados": 107,
+    "naoCasados": 7,
+    "videosSobrando": 8
+  },
+  "itens": [
+    {
+      "ordem": 1,
+      "momento": "Refrão orante",
+      "extraido": {
+        "titulo": "Confiemo-nos ao Senhor!",
+        "creditos": "Taizé",
+        "autores": [
+          "Taizé"
+        ],
+        "textoOriginal": "**Confiemo-nos ao Senhor!** — Taizé"
+      },
+      "youtube": {
+        "videoId": "kaX7By2bUwQ",
+        "titulo": "Confiemo-nos ao Senhor! (Refrão Orante)",
+        "canal": "Edições CNBB",
+        "url": "https://www.youtube.com/watch?v=kaX7By2bUwQ",
+        "score": 0.597,
+        "links": []
+      }
+    },
+    {
+      "ordem": 2,
+      "momento": "Refrão orante",
+      "extraido": {
+        "titulo": "Vinde, benditos de meu Pai (Mt 25, 34-40)",
+        "creditos": "Frei Décio Pacheco Bezerra, OFMCap",
+        "autores": [
+          "Frei Décio Pacheco Bezerra, OFMCap"
+        ],
+        "textoOriginal": "**Vinde, benditos de meu Pai (Mt 25, 34-40)** — Frei Décio Pacheco Bezerra, OFMCap"
+      },
+      "youtube": {
+        "videoId": "jduo9wVCVLo",
+        "titulo": "Vinde, benditos de meu Pai",
+        "canal": "Coro Paulus - Topic",
+        "url": "https://www.youtube.com/watch?v=jduo9wVCVLo",
+        "score": 0.673,
+        "links": []
+      }
+    },
+    {
+      "ordem": 3,
+      "momento": "Refrão orante",
+      "extraido": {
+        "titulo": "O Reino de Deus é paz e justiça",
+        "creditos": "Taizé",
+        "autores": [
+          "Taizé"
+        ],
+        "textoOriginal": "**O Reino de Deus é paz e justiça** — Taizé"
+      },
+      "youtube": {
+        "videoId": "mmGqPz5sOPs",
+        "titulo": "O Reino de Deus é paz e justiça",
+        "canal": "CPA CANTOS LITÚRGICOS",
+        "url": "https://www.youtube.com/watch?v=mmGqPz5sOPs",
+        "score": 0.55,
+        "links": []
+      }
+    },
+    {
+      "ordem": 4,
+      "momento": "Refrão orante",
+      "extraido": {
+        "titulo": "Cristo, do mundo a luz",
+        "creditos": "Taizé",
+        "autores": [
+          "Taizé"
+        ],
+        "textoOriginal": "**Cristo, do mundo a luz** — Taizé"
+      },
+      "youtube": {
+        "videoId": "mXytadlYA_w",
+        "titulo": "CRISTO, DO MUNDO A LUZ, REFRÃO ORANTE",
+        "canal": "CPA CANTOS LITÚRGICOS",
+        "url": "https://www.youtube.com/watch?v=mXytadlYA_w",
+        "score": 0.595,
+        "links": []
+      }
+    },
+    {
+      "ordem": 5,
+      "momento": "Refrão orante",
+      "extraido": {
+        "titulo": "Jesus, lembra-te de mim",
+        "creditos": "Taizé",
+        "autores": [
+          "Taizé"
+        ],
+        "textoOriginal": "**Jesus, lembra-te de mim** — Taizé"
+      },
+      "youtube": {
+        "videoId": "Dn944HglBiM",
+        "titulo": "Jesus lembra te de mim (Refrão Orante)",
+        "canal": "Cantos Litúrgicos",
+        "url": "https://www.youtube.com/watch?v=Dn944HglBiM",
+        "score": 0.597,
+        "links": []
+      }
+    },
+    {
+      "ordem": 6,
+      "momento": "Refrão orante",
+      "extraido": {
+        "titulo": "Cristo querido, Filho do Pai",
+        "creditos": "Taizé",
+        "autores": [
+          "Taizé"
+        ],
+        "textoOriginal": "**Cristo querido, Filho do Pai** — Taizé"
+      },
+      "youtube": {
+        "videoId": "9WgyJyDP3BA",
+        "titulo": "Cristo Querido! (Refrão Orante)",
+        "canal": "Edições CNBB",
+        "url": "https://www.youtube.com/watch?v=9WgyJyDP3BA",
+        "score": 0.375,
+        "links": []
+      }
+    },
+    {
+      "ordem": 7,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "Tu és o Rei dos reis",
+        "creditos": "Letra e Música: Frei Fabreti",
+        "autores": [
+          "Frei Fabreti"
+        ],
+        "textoOriginal": "**Tu és o Rei dos reis** — Letra e Música: Frei Fabreti"
+      },
+      "youtube": {
+        "videoId": "0UkNKyOrZxo",
+        "titulo": "Tu és o Rei dos reis",
+        "canal": "Cantos do Hinário Litúrgico da CNBB - Topic",
+        "url": "https://www.youtube.com/watch?v=0UkNKyOrZxo",
+        "score": 0.62,
+        "links": []
+      }
+    },
+    {
+      "ordem": 8,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "A Ele a glória e o poder!",
+        "creditos": "Letra e Música: Pe. Wallison Rodrigues",
+        "autores": [
+          "Pe. Wallison Rodrigues"
+        ],
+        "textoOriginal": "**A Ele a glória e o poder!** — Letra e Música: Pe. Wallison Rodrigues"
+      },
+      "youtube": {
+        "videoId": "XarDwmZKxLg",
+        "titulo": "A Ele a glória e o poder! | Pe. Wallison Rodrigues (Abertura - Missa do Crisma)",
+        "canal": "Pe. Wallison Rodrigues",
+        "url": "https://www.youtube.com/watch?v=XarDwmZKxLg",
+        "score": 0.909,
+        "links": [
+          {
+            "url": "https://drive.google.com/file/d/1cC6AzFU0SoWUtcC2EkE-yotnoKXgkbl8/view?usp=sharing",
+            "tipo": "Partitura",
+            "rotulo": "PARTITURA:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 9,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "Glória e louvor",
+        "creditos": "Letra e música: Pe. José Alves; Intérprete: Gabriel de Lima",
+        "autores": [
+          "Pe. José Alves",
+          "Intérprete: Gabriel de Lima"
+        ],
+        "textoOriginal": "**Glória e louvor** — Letra e música: Pe. José Alves; Intérprete: Gabriel de Lima"
+      },
+      "youtube": {
+        "videoId": "u8SPDW3DIlU",
+        "titulo": "Glória e louvor (Cristo Rei - Entrada)",
+        "canal": "Gabriel de Lima - Música Litúrgica",
+        "url": "https://www.youtube.com/watch?v=u8SPDW3DIlU",
+        "score": 0.792,
+        "links": [
+          {
+            "url": "https://drive.google.com/file/d/1FoC5xipjcox8522VuXHMxxZdivFyjvyZ/view",
+            "tipo": "Partitura",
+            "rotulo": "Partitura:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 10,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "O Cordeiro imolado é digno",
+        "creditos": "Letra: Reginaldo Velloso; Música: Pe. Jocy Rodrigues",
+        "autores": [
+          "Reginaldo Velloso",
+          "Pe. Jocy Rodrigues"
+        ],
+        "textoOriginal": "**O Cordeiro imolado é digno** _(Antífona da Entrada)_ — Letra: Reginaldo Velloso; Música: Pe. Jocy Rodrigues"
+      },
+      "youtube": {
+        "videoId": "L7u3PWpLtRg",
+        "titulo": "O Cordeiro imolado é digno (Canto de Abertura)",
+        "canal": "Edições CNBB",
+        "url": "https://www.youtube.com/watch?v=L7u3PWpLtRg",
+        "score": 0.594,
+        "links": [
+          {
+            "url": "https://www.instagram.com/edicoescnbb/",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Instagram:"
+          },
+          {
+            "url": "https://www.facebook.com/edicoescnbb",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Facebook:"
+          },
+          {
+            "url": "https://x.com/EDICOESCNBB",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Facebook: https://www.facebook.com/edicoescnbb"
+          },
+          {
+            "url": "https://www.tiktok.com/@edicoescnbb",
+            "tipo": "Social (ignorar)",
+            "rotulo": "TikTok:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 11,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "É Digno o Cordeiro imolado",
+        "creditos": "Letra e Música: Delphim Porto e Pe. José Weber, SVD",
+        "autores": [
+          "Delphim Porto e Pe. José Weber, SVD"
+        ],
+        "textoOriginal": "**É Digno o Cordeiro imolado** _(Antífona da Entrada)_ — Letra e Música: Delphim Porto e Pe. José Weber, SVD"
+      },
+      "youtube": {
+        "videoId": "1Rh2O2Lnms8",
+        "titulo": "Entrada da Solenidade de Nosso Senhor Jesus Cristo, Rei do Universo - É Digno o Cordeiro imolado",
+        "canal": "Edições CNBB",
+        "url": "https://www.youtube.com/watch?v=1Rh2O2Lnms8",
+        "score": 0.551,
+        "links": []
+      }
+    },
+    {
+      "ordem": 12,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "O Cordeiro que foi imolado",
+        "creditos": "Letra: Missal Romano e Liturgia das Horas; Música: Marcus Vinícius Lima e Fr. Wanderson Luiz Freitas, O.Carm.",
+        "autores": [
+          "Missal Romano e Liturgia das Horas",
+          "Marcus Vinícius Lima e Fr. Wanderson Luiz Freitas, O.Carm."
+        ],
+        "textoOriginal": "**O Cordeiro que foi imolado** _(Antífona da Entrada)_ — Letra: Missal Romano e Liturgia das Horas; Música: Marcus Vinícius Lima e Fr. Wanderson Luiz Freitas, O.Carm."
+      },
+      "youtube": {
+        "videoId": "ssl3BdsxqtI",
+        "titulo": "O Cordeiro que foi imolado (Entrada, Cristo Rei)",
+        "canal": "Frei Wanderson, O. Carm. - Música Litúrgica",
+        "url": "https://www.youtube.com/watch?v=ssl3BdsxqtI",
+        "score": 0.779,
+        "links": [
+          {
+            "url": "https://drive.google.com/file/d/1_8zN0IXXM3c0Y-6IvMJW0lubkO6XgaIQ/view?usp=sharing",
+            "tipo": "Partitura",
+            "rotulo": "Partitura:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 13,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "O Cordeiro imolado",
+        "creditos": "Texto: Missal Romano e Liturgia das Horas; Adaptação e Música: Gílson Celerino",
+        "autores": [
+          "Missal Romano e Liturgia das Horas",
+          "Adaptação e Música: Gílson Celerino"
+        ],
+        "textoOriginal": "**O Cordeiro imolado** _(Antífona da Entrada)_ — Texto: Missal Romano e Liturgia das Horas; Adaptação e Música: Gílson Celerino"
+      },
+      "youtube": {
+        "videoId": "2vYnDtvYDaA",
+        "titulo": "O Cordeiro imolado – N. S. J. C. Rei do Universo – Entrada",
+        "canal": "Gílson Celerino",
+        "url": "https://www.youtube.com/watch?v=2vYnDtvYDaA",
+        "score": 0.649,
+        "links": [
+          {
+            "url": "https://drive.google.com/open?id=10bY4y59FXKCAHmIhtIAIJfSuixhk3w8t&authuser=gilsoncelerino%40gmail.com&usp=drive_fs",
+            "tipo": "Drive (indefinido)",
+            "rotulo": ""
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 14,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "O cordeiro imolado é digno de receber",
+        "creditos": "Texto: Gradual Romano / Liturgia das Horas; Música: Angelo La Serra - versos adap. Gregoriano I",
+        "autores": [
+          "Gradual Romano / Liturgia das Horas",
+          "Angelo La Serra - versos adap. Gregoriano I"
+        ],
+        "textoOriginal": "**O cordeiro imolado é digno de receber** _(Antífona da Entrada)_ — Texto: Gradual Romano / Liturgia das Horas; Música: Angelo La Serra - versos adap. Gregoriano I"
+      },
+      "youtube": {
+        "videoId": "Yr9hxB_iopQ",
+        "titulo": "CRISTO REI | Entrada",
+        "canal": "Angelo La Serra",
+        "url": "https://www.youtube.com/watch?v=Yr9hxB_iopQ",
+        "score": 0.24,
+        "links": [
+          {
+            "url": "https://drive.google.com/file/d/1g47bd_CXLkDVIEf01Vj_c8f1Lk9X-s-A/",
+            "tipo": "Partitura",
+            "rotulo": "Partitura:"
+          },
+          {
+            "url": "https://www.instagram.com/liturgia.musica",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Na página do Instagram você encontra formação e um conteúdo exclusivo. Siga:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 15,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "O Cordeiro imolado é digno de receber",
+        "creditos": "Versão da Letra e Música: Willian Damasceno",
+        "autores": [
+          "Willian Damasceno"
+        ],
+        "textoOriginal": "**O Cordeiro imolado é digno de receber** _(Antífona da Entrada)_ — Versão da Letra e Música: Willian Damasceno"
+      },
+      "youtube": {
+        "videoId": "vtlRCCWKDM8",
+        "titulo": "ENTRADA | Jesus Cristo, Rei do Universo - O Cordeiro imolado é digno de receber - Antífona cf. Ap 5",
+        "canal": "Willian Damasceno",
+        "url": "https://www.youtube.com/watch?v=vtlRCCWKDM8",
+        "score": 0.918,
+        "links": [
+          {
+            "url": "https://www.cantodiario.com.br",
+            "tipo": "Cifra",
+            "rotulo": "Acesse este e outros cantos e músicas organizadas para as Missas de cada dia:"
+          },
+          {
+            "url": "https://www.williandamasceno.com.br",
+            "tipo": "Cifra",
+            "rotulo": "Partituras, Cifras, Livro, Aulas, Cursos, Formação Litúrgica e outros materiais:"
+          },
+          {
+            "url": "https://www.instagram.com/damasceno.will",
+            "tipo": "Social (ignorar)",
+            "rotulo": "\udcf8 Instagram:"
+          },
+          {
+            "url": "https://www.facebook.com/damasceno.will",
+            "tipo": "Social (ignorar)",
+            "rotulo": "\udcd8 Facebook:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 16,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "O Cordeiro imolado",
+        "creditos": "Texto: Graduale Romanum / Liturgia das Horas; Música: Gabriel de Lima",
+        "autores": [
+          "Graduale Romanum / Liturgia das Horas",
+          "Gabriel de Lima"
+        ],
+        "textoOriginal": "**O Cordeiro imolado** _(Antífona da Entrada)_ — Texto: Graduale Romanum / Liturgia das Horas; Música: Gabriel de Lima"
+      },
+      "youtube": {
+        "videoId": "v3-Iir2eKEw",
+        "titulo": "O Cordeiro imolado (Cristo Rei - Entrada)",
+        "canal": "Gabriel de Lima - Música Litúrgica",
+        "url": "https://www.youtube.com/watch?v=v3-Iir2eKEw",
+        "score": 0.684,
+        "links": [
+          {
+            "url": "https://drive.google.com/file/d/1zKyQobEO4Uke6LGo7oi9xacE7DK3DvMe/view",
+            "tipo": "Partitura",
+            "rotulo": "Partitura:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 17,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "O Cordeiro que foi imolado",
+        "creditos": "Letra: Gradual Romano / Missal Romano e Liturgia das Horas; Música: Marcela Buback",
+        "autores": [
+          "Gradual Romano / Missal Romano e Liturgia das Horas",
+          "Marcela Buback"
+        ],
+        "textoOriginal": "**O Cordeiro que foi imolado** _(Antífona de Entrada)_ — Letra: Gradual Romano / Missal Romano e Liturgia das Horas; Música: Marcela Buback"
+      },
+      "youtube": null
+    },
+    {
+      "ordem": 18,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "O Cordeiro que foi imolado",
+        "creditos": "Texto: Gradual Romano e Missal Romano | LH Ap 5,12; 1,6 | Sl 71 (72); Música: Vanessa Piaz",
+        "autores": [
+          "Gradual Romano e Missal Romano | LH Ap 5,12",
+          "1,6 | Sl 71 (72)",
+          "Vanessa Piaz"
+        ],
+        "textoOriginal": "**O Cordeiro que foi imolado** _(Antífona da Entrada)_ — Texto: Gradual Romano e Missal Romano | LH Ap 5,12; 1,6 | Sl 71 (72); Música: Vanessa Piaz"
+      },
+      "youtube": {
+        "videoId": "AUHYSOk623E",
+        "titulo": "O Cordeiro que foi imolado | Antífona de Entrada | Cristo Rei | com cifra #missa",
+        "canal": "Vanessa Piaz",
+        "url": "https://www.youtube.com/watch?v=AUHYSOk623E",
+        "score": 0.612,
+        "links": [
+          {
+            "url": "https://www.instagram.com/vanessapiaz/",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Siga"
+          },
+          {
+            "url": "https://drive.google.com/drive/folders/1k8txl16SZjBTGxGsNpuNfb_eAIhqe13y?usp=drive_link",
+            "tipo": "Partitura+Cifra",
+            "rotulo": "Partitura e cifra aqui:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 19,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "O Cordeiro imolado 1",
+        "creditos": "Texto: (R.) Ap 5,12;1,6 - (E.) Sl 71,1-19; Música: Marcelo Koychi",
+        "autores": [
+          "(R.) Ap 5,12",
+          "1,6 - (E.) Sl 71,1-19",
+          "Marcelo Koychi"
+        ],
+        "textoOriginal": "**O Cordeiro imolado 1** _(Antífona da Entrada)_ — Texto: (R.) Ap 5,12;1,6 - (E.) Sl 71,1-19; Música: Marcelo Koychi"
+      },
+      "youtube": {
+        "videoId": "CE5EladgNgM",
+        "titulo": "O CORDEIRO IMOLADO 1 | Jesus Cristo, Rei do Universo | Entrada",
+        "canal": "Marcelo Koychi",
+        "url": "https://www.youtube.com/watch?v=CE5EladgNgM",
+        "score": 0.645,
+        "links": [
+          {
+            "url": "https://drive.google.com/file/d/1d_OreE2CaFwb4mSbHFoYsZXSFLmF8Zso",
+            "tipo": "Partitura",
+            "rotulo": "Partitura (MSC):"
+          },
+          {
+            "url": "https://drive.google.com/file/d/1zKPvvViqWlfcc8CwGDmXxJPr3dnzY6qg",
+            "tipo": "Partitura",
+            "rotulo": "Partitura (PDF):"
+          },
+          {
+            "url": "https://datacifra.com/41GlprKzKG",
+            "tipo": "Cifra",
+            "rotulo": "Cifras:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 20,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "O Cordeiro imolado 2",
+        "creditos": "Texto: (R.): Ap 5,12;1,6 - (E.) Sl 71,1-19; Música: Marcelo Koychi",
+        "autores": [
+          "(R.): Ap 5,12",
+          "1,6 - (E.) Sl 71,1-19",
+          "Marcelo Koychi"
+        ],
+        "textoOriginal": "**O Cordeiro imolado 2** _(Antífona da Entrada)_ — Texto: (R.): Ap 5,12;1,6 - (E.) Sl 71,1-19; Música: Marcelo Koychi"
+      },
+      "youtube": {
+        "videoId": "nhxcMU5NU0M",
+        "titulo": "O CORDEIRO IMOLADO 2 | Jesus Cristo, Rei do Universo | Entrada",
+        "canal": "Marcelo Koychi",
+        "url": "https://www.youtube.com/watch?v=nhxcMU5NU0M",
+        "score": 0.624,
+        "links": [
+          {
+            "url": "https://drive.google.com/file/d/1niSmJDuVQKOe1piftB7uSDlfOpyOH7IP",
+            "tipo": "Partitura",
+            "rotulo": "Partitura (MSC):"
+          },
+          {
+            "url": "https://drive.google.com/file/d/1fj4rrCidGuo1eCuHJdvYXOe4gw7EkX-x",
+            "tipo": "Partitura",
+            "rotulo": "Partitura (PDF):"
+          },
+          {
+            "url": "https://datacifra.com/r40cDZW8y9",
+            "tipo": "Cifra",
+            "rotulo": "Cifras:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 21,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "O Cordeiro que foi imolado",
+        "creditos": "Letra: Missal Romano; Música: Pe. António Cartageno; Coro da Arquidiocese de Campinas - Clayton Dias, regente",
+        "autores": [
+          "Pe. António Cartageno",
+          "Coro da Arquidiocese de Campinas - Clayton Dias, regente"
+        ],
+        "textoOriginal": "**O Cordeiro que foi imolado** _(Antífona da Entrada)_ — Letra: Missal Romano; Música: Pe. António Cartageno; Coro da Arquidiocese de Campinas - Clayton Dias, regente"
+      },
+      "youtube": {
+        "videoId": "BRPZRSP8jHU",
+        "titulo": "O Cordeiro que foi imolado (Pe. António Cartageno)",
+        "canal": "Elaine Marchi",
+        "url": "https://www.youtube.com/watch?v=BRPZRSP8jHU",
+        "score": 0.594,
+        "links": []
+      }
+    },
+    {
+      "ordem": 22,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "O Cordeiro imolado é digno",
+        "creditos": "Letra: Missal Romano; Música: Abadia da Ressurreição",
+        "autores": [
+          "Abadia da Ressurreição"
+        ],
+        "textoOriginal": "**O Cordeiro imolado é digno** _(Antífona da Entrada)_ — Letra: Missal Romano; Música: Abadia da Ressurreição"
+      },
+      "youtube": {
+        "videoId": "vxb9KWkZuRQ",
+        "titulo": "O Cordeiro imolado é digno (Antífona)",
+        "canal": "Abadia da Ressurreição",
+        "url": "https://www.youtube.com/watch?v=vxb9KWkZuRQ",
+        "score": 0.865,
+        "links": [
+          {
+            "url": "https://www.ressurreicao.org.br/",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "Loja Virtual:"
+          },
+          {
+            "url": "https://abadiadaressurreicao.org/",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "Site Institucional:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 23,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "O Cordeiro Imolado",
+        "creditos": "Letra: Gradual Romano e Liturgia das Horas; Música: Rosa de Jesus OCDS",
+        "autores": [
+          "Gradual Romano e Liturgia das Horas",
+          "Rosa de Jesus OCDS"
+        ],
+        "textoOriginal": "**O Cordeiro Imolado** _(Antífona da Entrada)_ — Letra: Gradual Romano e Liturgia das Horas; Música: Rosa de Jesus OCDS"
+      },
+      "youtube": {
+        "videoId": "3MqGrUHfHOA",
+        "titulo": "O Cordeiro Imolado ",
+        "canal": "Rosa de Jesus OCDS",
+        "url": "https://www.youtube.com/watch?v=3MqGrUHfHOA",
+        "score": 0.718,
+        "links": []
+      }
+    },
+    {
+      "ordem": 24,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "Canção para o Rei",
+        "creditos": "Letra: Ap 5,12; 1,6 (refrão) / Liturgia das Horas (estrofe); Música: Marcelo Oliveira",
+        "autores": [
+          "1,6 (refrão) / Liturgia das Horas (estrofe)",
+          "Marcelo Oliveira"
+        ],
+        "textoOriginal": "**Canção para o Rei** _(Antífona da Entrada)_ — Letra: Ap 5,12; 1,6 (refrão) / Liturgia das Horas (estrofe); Música: Marcelo Oliveira"
+      },
+      "youtube": {
+        "videoId": "kY-YDiQn3zE",
+        "titulo": "CANÇÃO PARA O REI (Entrada - Solenidade de Jesus Cristo, Rei do Universo)",
+        "canal": "Um Carismático na Missa",
+        "url": "https://www.youtube.com/watch?v=kY-YDiQn3zE",
+        "score": 0.719,
+        "links": [
+          {
+            "url": "https://drive.google.com/file/d/1GPsK3Y_IwPtxMJ-pwBNVTnL7X7bV1DgJ/view?usp=drivesdk",
+            "tipo": "Partitura+Cifra",
+            "rotulo": "Link para cifra e partitura:"
+          },
+          {
+            "url": "https://youtu.be/1ceQy4O3Uz4?si=3rU_mwYf249Ls1CI",
+            "tipo": "Video",
+            "rotulo": "Divisão vocal:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 25,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "O Cordeiro que foi imolado",
+        "creditos": "Letra e Música: Mônica Siqueira",
+        "autores": [
+          "Mônica Siqueira"
+        ],
+        "textoOriginal": "**O Cordeiro que foi imolado** _(Antífona da Entrada)_ — Letra e Música: Mônica Siqueira"
+      },
+      "youtube": {
+        "videoId": "kU3h6Rgjh8s",
+        "titulo": "O Cordeiro Que Foi Imolado - Solenidade de CRISTO Rei",
+        "canal": "Mônica Siqueira",
+        "url": "https://www.youtube.com/watch?v=kU3h6Rgjh8s",
+        "score": 0.833,
+        "links": [
+          {
+            "url": "https://drive.google.com/drive/folders/1UcAZ3NP6I_hD4-jQbs-BMJY_9WUz0RVQ?usp=sharing",
+            "tipo": "Cifra",
+            "rotulo": "Confira a cifra no hinário do tempo comum que pode ser baixado aqui:"
+          },
+          {
+            "url": "https://youtu.be/kU3h6Rgjh8s",
+            "tipo": "Video",
+            "rotulo": "O Cordeiro que foi imolado -"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=P5FNz_QeTLU",
+            "tipo": "Video",
+            "rotulo": "Senhor que viestes para procurar quem estava perdido -"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=Ce75Ra29EMQ",
+            "tipo": "Video",
+            "rotulo": "Glória in excelsis DEO -"
+          },
+          {
+            "url": "https://youtu.be/n-mTn5QC2qc",
+            "tipo": "Video",
+            "rotulo": "Eis que vos dei a para ser a luz das nações (será postado na próxima segunda-feira) -"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=IDaHZF2T4ck",
+            "tipo": "Video",
+            "rotulo": "O Senhor em seu trono reina para sempre -"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=4hZEsWflKW0",
+            "tipo": "Video",
+            "rotulo": "JESUS, Rei tão admirável -"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 26,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "O Seu Reino é um Reino eterno",
+        "creditos": "Letra: Graduale Simplex e Liturgia das Horas; Música: Gabriel Coelho Soares",
+        "autores": [
+          "Graduale Simplex e Liturgia das Horas",
+          "Gabriel Coelho Soares"
+        ],
+        "textoOriginal": "**O Seu Reino é um Reino eterno** _(Antífona da Entrada)_ — Letra: Graduale Simplex e Liturgia das Horas; Música: Gabriel Coelho Soares"
+      },
+      "youtube": {
+        "videoId": "Or7j0Tr0qrU",
+        "titulo": "O Seu Reino é um Reino eterno - Ant. Entrada - Solenidade Cristo Rei | Graduale Simplex",
+        "canal": "Gabriel Coelho Soares - Repertório Litúrgico",
+        "url": "https://www.youtube.com/watch?v=Or7j0Tr0qrU",
+        "score": 0.718,
+        "links": [
+          {
+            "url": "https://musescore.com/o_gabrielcoelho/o-seu-reino-um-reino-eterno",
+            "tipo": "Partitura",
+            "rotulo": "Partitura:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 27,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "Tu és o nosso Rei!",
+        "creditos": "Letra: Wanderson Sousa; Música: Pe. Wallison Rodrigues",
+        "autores": [
+          "Wanderson Sousa",
+          "Pe. Wallison Rodrigues"
+        ],
+        "textoOriginal": "**Tu és o nosso Rei!** — Letra: Wanderson Sousa; Música: Pe. Wallison Rodrigues"
+      },
+      "youtube": {
+        "videoId": "1qEL2xJ1H8g",
+        "titulo": "Tu és o nosso Rei! - Canto Inicial - Solenidade de Cristo Rei do Universo.",
+        "canal": "Wanderson Sousa",
+        "url": "https://www.youtube.com/watch?v=1qEL2xJ1H8g",
+        "score": 0.587,
+        "links": []
+      }
+    },
+    {
+      "ordem": 28,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "Jesus Cristo, o Filho de Deus",
+        "creditos": "Letra: Frei José Moacyr Cadenassi, OFMCap.; Música: Adenor Leonardo Terra",
+        "autores": [
+          "Frei José Moacyr Cadenassi, OFMCap.",
+          "Adenor Leonardo Terra"
+        ],
+        "textoOriginal": "**Jesus Cristo, o Filho de Deus** — Letra: Frei José Moacyr Cadenassi, OFMCap.; Música: Adenor Leonardo Terra"
+      },
+      "youtube": {
+        "videoId": "ukMlIiUFt7U",
+        "titulo": "JESUS CRISTO, O FILHO DE DEUS (Canto de abertura – Solenidade de Cristo Rei)",
+        "canal": "Adenor Leonardo Terra",
+        "url": "https://www.youtube.com/watch?v=ukMlIiUFt7U",
+        "score": 0.839,
+        "links": [
+          {
+            "url": "https://drive.google.com/file/d/1Y6fAT63dJLYjRzm4psYUBSLRerDWyTu9/view?usp=sharing",
+            "tipo": "Partitura",
+            "rotulo": "Link para a partitura:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 29,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "Jesus Cristo fez de nós um reino",
+        "creditos": "Letra: Inspirada em Ap 1, 6 (refrão) e Sl 88(89); Música: Pe. Luís Henrique Eloy e Silva (2007)",
+        "autores": [
+          "Inspirada em Ap 1, 6 (refrão) e Sl 88(89)",
+          "Pe. Luís Henrique Eloy e Silva (2007)"
+        ],
+        "textoOriginal": "**Jesus Cristo fez de nós um reino** — Letra: Inspirada em Ap 1, 6 (refrão) e Sl 88(89); Música: Pe. Luís Henrique Eloy e Silva (2007)"
+      },
+      "youtube": {
+        "videoId": "N3sS69Db6mM",
+        "titulo": "Jesus Cristo fez de nós um reino (Canto de Entrada- Solenidade de Cristo Rei)",
+        "canal": "Leonardo Damasceno",
+        "url": "https://www.youtube.com/watch?v=N3sS69Db6mM",
+        "score": 0.878,
+        "links": []
+      }
+    },
+    {
+      "ordem": 30,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "Cristo vence, Cristo reina, Cristo impera",
+        "creditos": "Harmonização e adaptação: Leonardo Damasceno",
+        "autores": [
+          "Harmonização e adaptação: Leonardo Damasceno"
+        ],
+        "textoOriginal": "**Cristo vence, Cristo reina, Cristo impera** — Harmonização e adaptação: Leonardo Damasceno"
+      },
+      "youtube": {
+        "videoId": "evJ5MWLGYds",
+        "titulo": "Cristo vence, Cristo reina, Cristo impera (Canto de Entrada- Solenidade de Cristo Rei)",
+        "canal": "Leonardo Damasceno",
+        "url": "https://www.youtube.com/watch?v=evJ5MWLGYds",
+        "score": 0.754,
+        "links": [
+          {
+            "url": "https://go.hotmart.com/N104920144T",
+            "tipo": "Partitura+Cifra",
+            "rotulo": "Para baixar a partitura e a cifra acesse o:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 31,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "Glória, louvor (Hino a Cristo Rei)",
+        "creditos": "Música: Padre J. Ximenes; Harmonização: Leonardo Damasceno",
+        "autores": [
+          "Padre J. Ximenes",
+          "Harmonização: Leonardo Damasceno"
+        ],
+        "textoOriginal": "**Glória, louvor (Hino a Cristo Rei)** — Música: Padre J. Ximenes; Harmonização: Leonardo Damasceno"
+      },
+      "youtube": {
+        "videoId": "A87lLBxBBhE",
+        "titulo": "Glória,louvor-Hino a Cristo Rei(Canto de Entrada da Solenidade de Cristo Rei e procissão D.de Ramos)",
+        "canal": "Leonardo Damasceno",
+        "url": "https://www.youtube.com/watch?v=A87lLBxBBhE",
+        "score": 0.847,
+        "links": [
+          {
+            "url": "https://go.hotmart.com/N104920144T",
+            "tipo": "Partitura+Cifra",
+            "rotulo": "Para baixar a partitura e a cifra acesse o:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 32,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "O Senhor vai falar-nos de paz",
+        "creditos": "Letra e Música: Pe. Jocy Rodrigues",
+        "autores": [
+          "Pe. Jocy Rodrigues"
+        ],
+        "textoOriginal": "**O Senhor vai falar-nos de paz** — Letra e Música: Pe. Jocy Rodrigues"
+      },
+      "youtube": {
+        "videoId": "czbMdoD4puo",
+        "titulo": "Coral Palestrina - O Senhor Vai Falar-nos de Paz (Abertura)",
+        "canal": "Coral Palestrina",
+        "url": "https://www.youtube.com/watch?v=czbMdoD4puo",
+        "score": 0.585,
+        "links": [
+          {
+            "url": "https://www.youtube.com/@CoralPalestrinaOficial",
+            "tipo": "Video",
+            "rotulo": "Inscreva-se no canal do Coral Palestrina:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 33,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "Jesus Cristo ontem, hoje e sempre",
+        "creditos": "Letra e Música: Frei Luiz Turra, OFMCap.",
+        "autores": [
+          "Frei Luiz Turra, OFMCap."
+        ],
+        "textoOriginal": "**Jesus Cristo ontem, hoje e sempre** — Letra e Música: Frei Luiz Turra, OFMCap."
+      },
+      "youtube": {
+        "videoId": "xV8vU14qRiw",
+        "titulo": "Jesus Cristo, ontem, hoje e sempre (Canto de Abertura)",
+        "canal": "Edições CNBB",
+        "url": "https://www.youtube.com/watch?v=xV8vU14qRiw",
+        "score": 0.601,
+        "links": [
+          {
+            "url": "https://www.instagram.com/edicoescnbb/",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Instagram:"
+          },
+          {
+            "url": "https://www.facebook.com/edicoescnbb",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Facebook:"
+          },
+          {
+            "url": "https://x.com/EDICOESCNBB",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Facebook: https://www.facebook.com/edicoescnbb"
+          },
+          {
+            "url": "https://www.tiktok.com/@edicoescnbb",
+            "tipo": "Social (ignorar)",
+            "rotulo": "TikTok:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 34,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "Jesus Cristo ontem, hoje e sempre",
+        "creditos": "Letra e Música: José Acácio Santana",
+        "autores": [
+          "José Acácio Santana"
+        ],
+        "textoOriginal": "**Jesus Cristo ontem, hoje e sempre** — Letra e Música: José Acácio Santana"
+      },
+      "youtube": {
+        "videoId": "8iiIYYEeOAg",
+        "titulo": "José Acácio Santana - Jesus Cristo ontem, hoje e sempre",
+        "canal": "Paulinas-COMEP",
+        "url": "https://www.youtube.com/watch?v=8iiIYYEeOAg",
+        "score": 0.665,
+        "links": [
+          {
+            "url": "http://bit.ly/PaulinasCOMEPYouTube",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "Inscreva-se no canal da Paulinas-COMEP:"
+          },
+          {
+            "url": "http://bit.ly/JesusCristoOntemHojeSempre-PlataformasDigitais",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "O álbum \"Jesus Cristo ontem, hoje e sempre” está disponível nas plataformas digitais:"
+          },
+          {
+            "url": "http://www.paulinas.org.br/comep",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "Site:"
+          },
+          {
+            "url": "https://www.facebook.com/paulinascomep.gravadora",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Facebook:"
+          },
+          {
+            "url": "https://instagram.com/paulinascomep",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Instagram:"
+          },
+          {
+            "url": "https://www.youtube.com/paulinascomep",
+            "tipo": "Video",
+            "rotulo": "YouTube:"
+          },
+          {
+            "url": "https://twitter.com/paulinascomep",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Twitter:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 35,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "Vimos te louvar, ó Senhor",
+        "creditos": "Letra: Frei José Moacyr Cadenassi, OFMCap; Música: Adenor Leonardo Terra",
+        "autores": [
+          "Frei José Moacyr Cadenassi, OFMCap",
+          "Adenor Leonardo Terra"
+        ],
+        "textoOriginal": "**Vimos te louvar, ó Senhor** — Letra: Frei José Moacyr Cadenassi, OFMCap; Música: Adenor Leonardo Terra"
+      },
+      "youtube": {
+        "videoId": "j0vQCsbXN9U",
+        "titulo": "Vimos te louvar, ó Senhor!",
+        "canal": "Coral Nossa Senhora Aparecida - Topic",
+        "url": "https://www.youtube.com/watch?v=j0vQCsbXN9U",
+        "score": 0.718,
+        "links": []
+      }
+    },
+    {
+      "ordem": 36,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "Hino a Cristo Rei",
+        "creditos": "Letra (Inglês): Martin B. Hellriegel; Letra (Português): Thiago Choquetta; Música: To Jesus Christ, Our Sovereign King (Ich Glaub An Gott); Adapt.: Carolina Faustino / Virgílio Solli; Coro Vozes de Dom Bosco",
+        "autores": [
+          "Letra (Inglês): Martin B. Hellriegel",
+          "Letra (Português): Thiago Choquetta",
+          "To Jesus Christ, Our Sovereign King (Ich Glaub An Gott)",
+          "Carolina Faustino / Virgílio Solli",
+          "Coro Vozes de Dom Bosco"
+        ],
+        "textoOriginal": "**Hino a Cristo Rei** — Letra (Inglês): Martin B. Hellriegel; Letra (Português): Thiago Choquetta; Música: To Jesus Christ, Our Sovereign King (Ich Glaub An Gott); Adapt.: Carolina Faustino / Virgílio Solli; Coro Vozes de Dom Bosco"
+      },
+      "youtube": {
+        "videoId": "GuwIEF_i--4",
+        "titulo": "Hino a Cristo Rei",
+        "canal": "Coro Vozes de Dom Bosco",
+        "url": "https://www.youtube.com/watch?v=GuwIEF_i--4",
+        "score": 0.754,
+        "links": []
+      }
+    },
+    {
+      "ordem": 37,
+      "momento": "Aspersão",
+      "extraido": {
+        "titulo": "Banhados em Cristo",
+        "creditos": "Versão: Ione Buyst; Música: D. R.; Arr.: José Acácio Santana",
+        "autores": [
+          "Ione Buyst",
+          "D. R.",
+          "Arr.: José Acácio Santana"
+        ],
+        "textoOriginal": "**Banhados em Cristo** — Versão: Ione Buyst; Música: D. R.; Arr.: José Acácio Santana"
+      },
+      "youtube": {
+        "videoId": "AIW-oMs_47M",
+        "titulo": "🎼 Banhados em Cristo. 🎼 Música: D. R. Arr.: José Acácio Santana.",
+        "canal": "Coro Mater Dei Schola Cantorum / Crato-CE ",
+        "url": "https://www.youtube.com/watch?v=AIW-oMs_47M",
+        "score": 0.655,
+        "links": []
+      }
+    },
+    {
+      "ordem": 38,
+      "momento": "Aspersão",
+      "extraido": {
+        "titulo": "Lavados na Fonte Viva",
+        "creditos": "Letra: Frei José Moacyr Cadenassi, OFMCap.; Música: Roberto Lima",
+        "autores": [
+          "Frei José Moacyr Cadenassi, OFMCap.",
+          "Roberto Lima"
+        ],
+        "textoOriginal": "**Lavados na Fonte Viva** — Letra: Frei José Moacyr Cadenassi, OFMCap.; Música: Roberto Lima"
+      },
+      "youtube": {
+        "videoId": "uGfaagjmx24",
+        "titulo": "Lavados na fonte viva",
+        "canal": "Coral Nossa Senhora Aparecida - Topic",
+        "url": "https://www.youtube.com/watch?v=uGfaagjmx24",
+        "score": 0.643,
+        "links": []
+      }
+    },
+    {
+      "ordem": 39,
+      "momento": "Salmo",
+      "extraido": {
+        "titulo": "Salmo 22 (23) - O Senhor é o pastor que me conduz; não me falta coisa alguma.",
+        "creditos": "Música: (refrão) Ir. Maria Fortunata - (estrofes): Pe. José Weber, SVD",
+        "autores": [
+          "(refrão) Ir. Maria Fortunata - (estrofes): Pe. José Weber, SVD"
+        ],
+        "textoOriginal": "Refrão: “O Senhor é o pastor que me conduz; não me falta coisa alguma.” (Salmo 22 (23)) — Música: (refrão) Ir. Maria Fortunata - (estrofes): Pe. José Weber, SVD"
+      },
+      "youtube": null
+    },
+    {
+      "ordem": 40,
+      "momento": "Salmo",
+      "extraido": {
+        "titulo": "Salmo 22 (23) - O Senhor é o pastor que me conduz; não me falta coisa alguma.",
+        "creditos": "Música: Pe. José Weber, SVD (Livro dos Salmos)",
+        "autores": [
+          "Pe. José Weber, SVD (Livro dos Salmos)"
+        ],
+        "textoOriginal": "Refrão: “O Senhor é o pastor que me conduz; não me falta coisa alguma.” (Salmo 22 (23)) — Música: Pe. José Weber, SVD (Livro dos Salmos)"
+      },
+      "youtube": {
+        "videoId": "hxJMnhkqGt4",
+        "titulo": "O Senhor é o pastor que me conduz (Salmo 22 - 34º Domingo do Tempo Comum)",
+        "canal": "Coro Paulus - Topic",
+        "url": "https://www.youtube.com/watch?v=hxJMnhkqGt4",
+        "score": 0.51,
+        "links": []
+      }
+    },
+    {
+      "ordem": 41,
+      "momento": "Salmo",
+      "extraido": {
+        "titulo": "Salmo 22 (23) - O Senhor é o pastor que me conduz; não me falta coisa alguma.",
+        "creditos": "Música: Ir. Miria T. Kolling",
+        "autores": [
+          "Ir. Miria T. Kolling"
+        ],
+        "textoOriginal": "Refrão: “O Senhor é o pastor que me conduz; não me falta coisa alguma.” (Salmo 22 (23)) — Música: Ir. Miria T. Kolling"
+      },
+      "youtube": {
+        "videoId": "5jDfRmSTbe8",
+        "titulo": "O Senhor é o pastor que me conduz - Sl 23 (22) (Jesus Cristo, Rei do Universo - Ano A)",
+        "canal": "Coral Sacrashow - Topic",
+        "url": "https://www.youtube.com/watch?v=5jDfRmSTbe8",
+        "score": 0.412,
+        "links": []
+      }
+    },
+    {
+      "ordem": 42,
+      "momento": "Salmo",
+      "extraido": {
+        "titulo": "Salmo 22 (23) - O Senhor é o pastor que me conduz; não me falta coisa alguma.",
+        "creditos": "Música: Paulo Neto",
+        "autores": [
+          "Paulo Neto"
+        ],
+        "textoOriginal": "Refrão: “O Senhor é o pastor que me conduz; não me falta coisa alguma.” (Salmo 22 (23)) — Música: Paulo Neto"
+      },
+      "youtube": null
+    },
+    {
+      "ordem": 43,
+      "momento": "Salmo",
+      "extraido": {
+        "titulo": "Salmo 22 (23) - O Senhor é o pastor que me conduz; não me falta coisa alguma.",
+        "creditos": "Música: Paulo Neto - Salmos em sua essência - Portal A12",
+        "autores": [
+          "Paulo Neto - Salmos em sua essência - Portal A12"
+        ],
+        "textoOriginal": "Refrão: “O Senhor é o pastor que me conduz; não me falta coisa alguma.” (Salmo 22 (23)) — Música: Paulo Neto - Salmos em sua essência - Portal A12"
+      },
+      "youtube": {
+        "videoId": "N9zfhBCc5CI",
+        "titulo": "Salmos em sua Essência | Ano A - Solenidade Nosso Senhor Jesus Cristo, Rei do Universo - Salmo 22",
+        "canal": "A12",
+        "url": "https://www.youtube.com/watch?v=N9zfhBCc5CI",
+        "score": 0.45,
+        "links": [
+          {
+            "url": "http://www.a12.com/musica",
+            "tipo": "Cifra",
+            "rotulo": "Acesse a cifra desse Salmo e conheça outros salmos no site:"
+          },
+          {
+            "url": "https://www.facebook.com/portala12",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Fonte Salmo: Site oficial da CNBB - www.liturgiadiaria.cnbb.org.br"
+          },
+          {
+            "url": "https://twitter.com/portal_a12",
+            "tipo": "Social (ignorar)",
+            "rotulo": "https://www.facebook.com/portala12"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 44,
+      "momento": "Salmo",
+      "extraido": {
+        "titulo": "Salmo 22 (23) - O Senhor é o pastor que me conduz; não me falta coisa alguma.",
+        "creditos": "Música: Willian Damasceno",
+        "autores": [
+          "Willian Damasceno"
+        ],
+        "textoOriginal": "Refrão: “O Senhor é o pastor que me conduz; não me falta coisa alguma.” (Salmo 22 (23)) — Música: Willian Damasceno"
+      },
+      "youtube": {
+        "videoId": "NsSc56j__sQ",
+        "titulo": "SALMO | Cristo Rei ANO A - O Senhor é o pastor que me conduz, não me falta coisa alguma - Sl 22/23",
+        "canal": "Willian Damasceno",
+        "url": "https://www.youtube.com/watch?v=NsSc56j__sQ",
+        "score": 1,
+        "links": [
+          {
+            "url": "https://www.cantodiario.com.br",
+            "tipo": "Cifra",
+            "rotulo": "Acesse este e outros cantos e músicas organizadas para as Missas de cada dia:"
+          },
+          {
+            "url": "https://www.williandamasceno.com.br",
+            "tipo": "Cifra",
+            "rotulo": "Partituras, Cifras, Livro, Aulas, Cursos, Formação Litúrgica e outros materiais:"
+          },
+          {
+            "url": "https://www.instagram.com/damasceno.will",
+            "tipo": "Social (ignorar)",
+            "rotulo": "\udcf8 Instagram:"
+          },
+          {
+            "url": "https://www.facebook.com/damasceno.will",
+            "tipo": "Social (ignorar)",
+            "rotulo": "\udcd8 Facebook:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 45,
+      "momento": "Salmo",
+      "extraido": {
+        "titulo": "Salmo 22 (23) - O Senhor é o pastor que me conduz; não me falta coisa alguma.",
+        "creditos": "Música: Vanessa Piaz",
+        "autores": [
+          "Vanessa Piaz"
+        ],
+        "textoOriginal": "Refrão: “O Senhor é o pastor que me conduz; não me falta coisa alguma.” (Salmo 22 (23)) — Música: Vanessa Piaz"
+      },
+      "youtube": null
+    },
+    {
+      "ordem": 46,
+      "momento": "Salmo",
+      "extraido": {
+        "titulo": "Salmo 22 (23) - O Senhor é o pastor que me conduz; não me falta coisa alguma.",
+        "creditos": "Música: Leandro Evaristo",
+        "autores": [
+          "Leandro Evaristo"
+        ],
+        "textoOriginal": "Refrão: “O Senhor é o pastor que me conduz; não me falta coisa alguma.” (Salmo 22 (23)) — Música: Leandro Evaristo"
+      },
+      "youtube": {
+        "videoId": "SxpMl5r2ip8",
+        "titulo": "Salmo Responsorial  - Solenidade de Cristo Rei -  Sl 22(23)",
+        "canal": "Leandro Música Litúrgica",
+        "url": "https://www.youtube.com/watch?v=SxpMl5r2ip8",
+        "score": 0.493,
+        "links": []
+      }
+    },
+    {
+      "ordem": 47,
+      "momento": "Salmo",
+      "extraido": {
+        "titulo": "Salmo 22 (23) - O Senhor é o pastor que me conduz; não me falta coisa alguma.",
+        "creditos": "Música: Rodrigo Lima / Samara Marques",
+        "autores": [
+          "Rodrigo Lima / Samara Marques"
+        ],
+        "textoOriginal": "Refrão: “O Senhor é o pastor que me conduz; não me falta coisa alguma.” (Salmo 22 (23)) — Música: Rodrigo Lima / Samara Marques"
+      },
+      "youtube": {
+        "videoId": "i_x0j9tRLl0",
+        "titulo": "Salmo 22  - O Senhor é o pastor que me conduz; não me falta coisa alguma. - Samara e Rodrigo",
+        "canal": "Samara Marques",
+        "url": "https://www.youtube.com/watch?v=i_x0j9tRLl0",
+        "score": 0.775,
+        "links": [
+          {
+            "url": "https://samaramarques.com.br/",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "\udc47 Acesse agora:"
+          },
+          {
+            "url": "https://instagram.com/samaramarques.alencar?igshid=Yzg5MTU1MDY=",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Siga-nos no  Instagram 👇"
+          },
+          {
+            "url": "https://datacifra.com/y5nBesv9UA",
+            "tipo": "Cifra",
+            "rotulo": "Cifra e Partitura 👇"
+          },
+          {
+            "url": "https://drive.google.com/file/d/12hS0jOK4c4kkjAvOx5yAopkxICRxEkJJ/view?usp=drivesdk",
+            "tipo": "Cifra",
+            "rotulo": "https://datacifra.com/y5nBesv9UA"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=NsKOmrkt5uI",
+            "tipo": "Video",
+            "rotulo": "Confira nossa melodia para o Canto do Santo Versão voz e Violão 👇"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 48,
+      "momento": "Salmo",
+      "extraido": {
+        "titulo": "Salmo 22 (23) - O Senhor é o pastor que me conduz; não me falta coisa alguma.",
+        "creditos": "Música: (ref.) Dusan Stéfani - (salmodia) Pe. Joseph Gelineau; A.: Massimo Palombella; Adapt.: Clayton Dias",
+        "autores": [
+          "(ref.) Dusan Stéfani - (salmodia) Pe. Joseph Gelineau",
+          "A.: Massimo Palombella",
+          "Clayton Dias"
+        ],
+        "textoOriginal": "Refrão: “O Senhor é o pastor que me conduz; não me falta coisa alguma.” (Salmo 22 (23)) — Música: (ref.) Dusan Stéfani - (salmodia) Pe. Joseph Gelineau; A.: Massimo Palombella; Adapt.: Clayton Dias"
+      },
+      "youtube": {
+        "videoId": "7ANyakL3lVU",
+        "titulo": "O Senhor é o pastor que me conduz – Sl 22",
+        "canal": "Elaine Marchi",
+        "url": "https://www.youtube.com/watch?v=7ANyakL3lVU",
+        "score": 0.458,
+        "links": []
+      }
+    },
+    {
+      "ordem": 49,
+      "momento": "Salmo",
+      "extraido": {
+        "titulo": "Salmo 22 (23) - O Senhor é o pastor que me conduz; não me falta coisa alguma.",
+        "creditos": "Música: Marcelo Koychi",
+        "autores": [
+          "Marcelo Koychi"
+        ],
+        "textoOriginal": "Refrão: “O Senhor é o pastor que me conduz; não me falta coisa alguma.” (Salmo 22 (23)) — Música: Marcelo Koychi"
+      },
+      "youtube": {
+        "videoId": "6Cnn0s3LgKA",
+        "titulo": "SALMO 22 | O Senhor é o pastor que me conduz | Jesus Cristo, Rei do Universo | Ano A",
+        "canal": "Marcelo Koychi",
+        "url": "https://www.youtube.com/watch?v=6Cnn0s3LgKA",
+        "score": 0.75,
+        "links": [
+          {
+            "url": "https://drive.google.com/file/d/1SC5EooYKnX2raWYMeY8xKlSWbQOllwH-",
+            "tipo": "Partitura",
+            "rotulo": "Partitura (MSC):"
+          },
+          {
+            "url": "https://drive.google.com/file/d/1e6OtINHM2N6OD0MqHlXxr57p-sdnplYu",
+            "tipo": "Partitura",
+            "rotulo": "Partitura (PDF):"
+          },
+          {
+            "url": "https://datacifra.com/iXawtExgPF",
+            "tipo": "Cifra",
+            "rotulo": "Cifras:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 50,
+      "momento": "Salmo",
+      "extraido": {
+        "titulo": "Salmo 22 (23) - O Senhor é o pastor que me conduz; não me falta coisa alguma.",
+        "creditos": "Música: José David Melo Costa",
+        "autores": [
+          "José David Melo Costa"
+        ],
+        "textoOriginal": "Refrão: “O Senhor é o pastor que me conduz; não me falta coisa alguma.” (Salmo 22 (23)) — Música: José David Melo Costa"
+      },
+      "youtube": {
+        "videoId": "67DihZsejeA",
+        "titulo": "Salmo responsorial 22(23) | O Senhor é o pastor que me conduz | Solenidade de Cristo Rei | Ano A",
+        "canal": "David Melo",
+        "url": "https://www.youtube.com/watch?v=67DihZsejeA",
+        "score": 0.8,
+        "links": [
+          {
+            "url": "https://drive.google.com/file/d/1IsuN9CcXwfFSyFfXtc5WX7bEvuAccF0I/view?usp=drivesdk",
+            "tipo": "Partitura+Cifra",
+            "rotulo": "Link para a partitura com cifras:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 51,
+      "momento": "Salmo",
+      "extraido": {
+        "titulo": "Salmo 22 (23) - O Senhor é o pastor que me conduz; não me falta coisa alguma.",
+        "creditos": "Música: Gabriel Gaudêncio",
+        "autores": [
+          "Gabriel Gaudêncio"
+        ],
+        "textoOriginal": "Refrão: “O Senhor é o pastor que me conduz; não me falta coisa alguma.” (Salmo 22 (23)) — Música: Gabriel Gaudêncio"
+      },
+      "youtube": {
+        "videoId": "13QYtaqMpfc",
+        "titulo": "O Senhor é o pastor que me conduz - Sl 22(23) - Nosso Senhor Jesus Cristo, Rei do Universo (Ano A)",
+        "canal": "Gabriel Gaudêncio - Música Litúrgica",
+        "url": "https://www.youtube.com/watch?v=13QYtaqMpfc",
+        "score": 0.58,
+        "links": [
+          {
+            "url": "https://drive.google.com/file/d/1b9RE5coGmhPKTwIeeB3uebuIXXEmvwX3/view?usp=sharing",
+            "tipo": "Partitura+Cifra",
+            "rotulo": "Partitura e cifra:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 52,
+      "momento": "Salmo",
+      "extraido": {
+        "titulo": "Salmo 22 (23) - O Senhor é o pastor que me conduz; não me falta coisa alguma.",
+        "creditos": "Música: Zoraia Reimer",
+        "autores": [
+          "Zoraia Reimer"
+        ],
+        "textoOriginal": "Refrão: “O Senhor é o pastor que me conduz; não me falta coisa alguma.” (Salmo 22 (23)) — Música: Zoraia Reimer"
+      },
+      "youtube": {
+        "videoId": "0VlGsacvP3E",
+        "titulo": "SALMO DA SOLENIDADE DE CRISTO REI DO UNIVERSO - Sl 22 - \"O Senhor é o pastor que me conduz\"",
+        "canal": "Zoraia Reimer",
+        "url": "https://www.youtube.com/watch?v=0VlGsacvP3E",
+        "score": 0.75,
+        "links": [
+          {
+            "url": "https://drive.google.com/drive/folders/1XkZ2PsL2c5CXrDYELWqTFPsbwgyXvnVt?usp=sharing",
+            "tipo": "Partitura+Cifra",
+            "rotulo": "🎸🎹 LINKS COM AS CIFRAS E PARTITURAS GRATUITAS:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 53,
+      "momento": "Aclam. ao Evangelho",
+      "extraido": {
+        "titulo": "É bendito aquele que vem vindo",
+        "creditos": "Música: Frei Fabreti, OFM",
+        "autores": [
+          "Frei Fabreti, OFM"
+        ],
+        "textoOriginal": "Aclamação — Música: Frei Fabreti, OFM"
+      },
+      "youtube": null
+    },
+    {
+      "ordem": 54,
+      "momento": "Aclam. ao Evangelho",
+      "extraido": {
+        "titulo": "É bendito aquele que vem vindo",
+        "creditos": "Música: Reginaldo Veloso",
+        "autores": [
+          "Reginaldo Veloso"
+        ],
+        "textoOriginal": "Aclamação — Música: Reginaldo Veloso"
+      },
+      "youtube": {
+        "videoId": "Gwnwch4cS_s",
+        "titulo": "Aleluia... É bendito aquele que vem vindo",
+        "canal": "Cantos do Hinário Litúrgico da CNBB - Topic",
+        "url": "https://www.youtube.com/watch?v=Gwnwch4cS_s",
+        "score": 0.808,
+        "links": []
+      }
+    },
+    {
+      "ordem": 55,
+      "momento": "Aclam. ao Evangelho",
+      "extraido": {
+        "titulo": "É bendito aquele que vem vindo",
+        "creditos": "Música: Siro Pontes",
+        "autores": [
+          "Siro Pontes"
+        ],
+        "textoOriginal": "Aclamação — Música: Siro Pontes"
+      },
+      "youtube": {
+        "videoId": "ExJFTZa7rCw",
+        "titulo": "ALELUIA...E BENDITO AQUELE QUE VEM VINDO",
+        "canal": "Canto Arquidiocese de Goiânia",
+        "url": "https://www.youtube.com/watch?v=ExJFTZa7rCw",
+        "score": 0.808,
+        "links": [
+          {
+            "url": "https://www.arquidiocesedegoiania.org.br/liturgia/acervo-musical/apostilas-de-salmos-e-aclamacoes/ano-b",
+            "tipo": "Partitura",
+            "rotulo": "Para CIFRAS/Partitura/Letra, acesse o link abaixo e, em seguida, clique na Apostila SALMOS E ACLAMAÇÕES – ANO B – Vol. 2 (pág. 73):"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 56,
+      "momento": "Aclam. ao Evangelho",
+      "extraido": {
+        "titulo": "É bendito aquele que vem vindo",
+        "creditos": "Música: Cindy Ferrarezi",
+        "autores": [
+          "Cindy Ferrarezi"
+        ],
+        "textoOriginal": "Aclamação — Música: Cindy Ferrarezi"
+      },
+      "youtube": {
+        "videoId": "XbNaomOlniE",
+        "titulo": "Christ the King's Solemnity - 34th Sunday in Ordinary Time - Year A",
+        "canal": "Cindy Ferrarezi",
+        "url": "https://www.youtube.com/watch?v=XbNaomOlniE",
+        "score": 0.35,
+        "links": [
+          {
+            "url": "https://cindyferrarezi.com/2022/10/26/aclamacao-ao-evangelho-jesus-cristo-rei-do-universo/",
+            "tipo": "Cifra",
+            "rotulo": "A cifra 👉👉👉"
+          },
+          {
+            "url": "https://cindyferrarezi.com/musica-para-missa-missa-de-domingo-missa-igreja-catolica/",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "O REPERTÓRIO COMPLETO para missas neste link:"
+          },
+          {
+            "url": "https://cindyferrarezi.com/meus-lugares-na-internet/",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "Encontre tudo neste link:"
+          },
+          {
+            "url": "https://youtu.be/XbNaomOlniE",
+            "tipo": "Video",
+            "rotulo": "COMPARTILHE ESSE VÍDEO:"
+          },
+          {
+            "url": "https://goo.gl/aBQkbd",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "Inscreva-se no canal. Clique no link abaixo:"
+          },
+          {
+            "url": "https://www.facebook.com/Cindy-Ferrarezi",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Curta minha página no Facebook:"
+          },
+          {
+            "url": "https://www.instagram.com/cindyferrarezi",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Siga-me no meu Instagram:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 57,
+      "momento": "Aclam. ao Evangelho",
+      "extraido": {
+        "titulo": "É bendito aquele que vem vindo",
+        "creditos": "Música: D.R.",
+        "autores": [
+          "D.R."
+        ],
+        "textoOriginal": "Aclamação — Música: D.R."
+      },
+      "youtube": {
+        "videoId": "Uxt1xNQDwVI",
+        "titulo": "Aleluia! É bendito aquele que vem vindo",
+        "canal": "Cantos Litúrgicos",
+        "url": "https://www.youtube.com/watch?v=Uxt1xNQDwVI",
+        "score": 0.808,
+        "links": []
+      }
+    },
+    {
+      "ordem": 58,
+      "momento": "Aclam. ao Evangelho",
+      "extraido": {
+        "titulo": "É bendito aquele que vem vindo",
+        "creditos": "Música: Marcelo Koychi",
+        "autores": [
+          "Marcelo Koychi"
+        ],
+        "textoOriginal": "Aclamação — Música: Marcelo Koychi"
+      },
+      "youtube": {
+        "videoId": "DDNcNhOH--Q",
+        "titulo": "ACLAMAÇÃO | É bendito aquele que vem vindo | Cristo Rei do Universo",
+        "canal": "Marcelo Koychi",
+        "url": "https://www.youtube.com/watch?v=DDNcNhOH--Q",
+        "score": 0.928,
+        "links": [
+          {
+            "url": "https://drive.google.com/file/d/1Xz8UjipWH8lrAjLdmKnitjQhgnsYPCsQ",
+            "tipo": "Partitura",
+            "rotulo": "Partitura (MSC):"
+          },
+          {
+            "url": "https://drive.google.com/file/d/1dXv2j2WhpARy-0pDgXVSS5GyTJKAtaqh",
+            "tipo": "Partitura",
+            "rotulo": "Partitura (PDF):"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 59,
+      "momento": "Aclam. ao Evangelho",
+      "extraido": {
+        "titulo": "É bendito aquele que vem vindo",
+        "creditos": "Música: Setor Dia do Senhor - Arquidiocese de Porto Alegre",
+        "autores": [
+          "Setor Dia do Senhor - Arquidiocese de Porto Alegre"
+        ],
+        "textoOriginal": "Aclamação — Música: Setor Dia do Senhor - Arquidiocese de Porto Alegre"
+      },
+      "youtube": {
+        "videoId": "Vg1OEdCvJ8g",
+        "titulo": "Aleluia! É bendito aquele que vem vindo",
+        "canal": "Eduardo Pinzon",
+        "url": "https://www.youtube.com/watch?v=Vg1OEdCvJ8g",
+        "score": 0.621,
+        "links": [
+          {
+            "url": "https://chat.whatsapp.com/JzkZBVWilC5CJ9jWORR1rC?mode=ems_copy_t",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Grupo de whatsapp da música litúrgica no Brasil:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 60,
+      "momento": "Ofertório",
+      "extraido": {
+        "titulo": "Servi ao Senhor ó reis da terra",
+        "creditos": "Letra: Salmo 2; Música: Pe. José Weber, SVD; Intérprete: Leonardo Damasceno",
+        "autores": [
+          "Salmo 2",
+          "Pe. José Weber, SVD",
+          "Intérprete: Leonardo Damasceno"
+        ],
+        "textoOriginal": "**Servi ao Senhor ó reis da terra** — Letra: Salmo 2; Música: Pe. José Weber, SVD; Intérprete: Leonardo Damasceno"
+      },
+      "youtube": {
+        "videoId": "3VBrdJofjxc",
+        "titulo": "Servi ao Senhor (Música de Apresentação das Oferendas- Solenidade de Cristo Rei e Tempo do Natal)",
+        "canal": "Leonardo Damasceno",
+        "url": "https://www.youtube.com/watch?v=3VBrdJofjxc",
+        "score": 0.585,
+        "links": [
+          {
+            "url": "https://go.hotmart.com/N104920144T",
+            "tipo": "Partitura+Cifra",
+            "rotulo": "***Partitura e cifra:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 61,
+      "momento": "Ofertório",
+      "extraido": {
+        "titulo": "Bendito sejas, Senhor Deus!",
+        "creditos": "Letra: Maria de Fátima de Oliveira; Música: Giovanni Rodrigues",
+        "autores": [
+          "Maria de Fátima de Oliveira",
+          "Giovanni Rodrigues"
+        ],
+        "textoOriginal": "**Bendito sejas, Senhor Deus!** — Letra: Maria de Fátima de Oliveira; Música: Giovanni Rodrigues"
+      },
+      "youtube": {
+        "videoId": "HEpd0TRJAtU",
+        "titulo": "Blessed Be You, Lord God (Presentation of the Offerings)",
+        "canal": "Edições CNBB",
+        "url": "https://www.youtube.com/watch?v=HEpd0TRJAtU",
+        "score": 0,
+        "links": [
+          {
+            "url": "https://www.instagram.com/edicoescnbb/",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Instagram:"
+          },
+          {
+            "url": "https://www.facebook.com/edicoescnbb",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Facebook:"
+          },
+          {
+            "url": "https://x.com/EDICOESCNBB",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Facebook: https://www.facebook.com/edicoescnbb"
+          },
+          {
+            "url": "https://www.tiktok.com/@edicoescnbb",
+            "tipo": "Social (ignorar)",
+            "rotulo": "TikTok:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 62,
+      "momento": "Ofertório",
+      "extraido": {
+        "titulo": "Bendito seja Deus Pai!",
+        "creditos": "Letra e Música: Pe. José Cândido da Silva",
+        "autores": [
+          "Pe. José Cândido da Silva"
+        ],
+        "textoOriginal": "**Bendito seja Deus Pai!** — Letra e Música: Pe. José Cândido da Silva"
+      },
+      "youtube": {
+        "videoId": "fV6pMr_YybU",
+        "titulo": "Coral Palestrina - Bendito Seja Deus Pai (Oferendas)",
+        "canal": "Coral Palestrina",
+        "url": "https://www.youtube.com/watch?v=fV6pMr_YybU",
+        "score": 0.573,
+        "links": [
+          {
+            "url": "https://www.youtube.com/@CoralPalestrinaOficial",
+            "tipo": "Video",
+            "rotulo": "Inscreva-se no canal do Coral Palestrina:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 63,
+      "momento": "Ofertório",
+      "extraido": {
+        "titulo": "Bendito seja o nome do Senhor",
+        "creditos": "Letra e Música: Pe. José Weber, SVD",
+        "autores": [
+          "Pe. José Weber, SVD"
+        ],
+        "textoOriginal": "**Bendito seja o nome do Senhor** — Letra e Música: Pe. José Weber, SVD"
+      },
+      "youtube": {
+        "videoId": "jX7NbKF4tJk",
+        "titulo": "Bendito seja o nome do Senhor | Ofertório | Santa Missa",
+        "canal": "Fabricio Arêdes ",
+        "url": "https://www.youtube.com/watch?v=jX7NbKF4tJk",
+        "score": 0.591,
+        "links": [
+          {
+            "url": "https://www.youtube.com/channel/UC_xhCFuTPgkrYk4xqDoyoWw/join",
+            "tipo": "Video",
+            "rotulo": "Seja membro deste canal e ganhe benefícios:"
+          },
+          {
+            "url": "https://amzn.to/3Pb4oMf",
+            "tipo": "Afiliado (ignorar)",
+            "rotulo": "Documentos sobre música litúrgica:"
+          },
+          {
+            "url": "https://amzn.to/42IeIRc",
+            "tipo": "Afiliado (ignorar)",
+            "rotulo": "Espirito da música (Romano Guardini):"
+          },
+          {
+            "url": "https://amzn.to/42LIhBf",
+            "tipo": "Afiliado (ignorar)",
+            "rotulo": "O Espírito da música (Papa Bento XVI):"
+          },
+          {
+            "url": "https://amzn.to/3U1z9og",
+            "tipo": "Afiliado (ignorar)",
+            "rotulo": "Espírito da liturgia (Papa Bento XVI):"
+          },
+          {
+            "url": "https://amzn.to/4aFiZYI",
+            "tipo": "Afiliado (ignorar)",
+            "rotulo": "Instrução Geral do Missal Romano:"
+          },
+          {
+            "url": "https://amzn.to/3Q6JKNu",
+            "tipo": "Afiliado (ignorar)",
+            "rotulo": "Canto Gregoriano (Clayton Dias):"
+          },
+          {
+            "url": "https://amzn.to/3UkYY3U",
+            "tipo": "Afiliado (ignorar)",
+            "rotulo": "Catecismo  da Missa:"
+          },
+          {
+            "url": "https://amzn.to/3UmbHU8",
+            "tipo": "Afiliado (ignorar)",
+            "rotulo": "100 questões sobre liturgia:"
+          },
+          {
+            "url": "https://amzn.to/3W4a6Ue",
+            "tipo": "Afiliado (ignorar)",
+            "rotulo": "Por uma Santa Liturgia:"
+          },
+          {
+            "url": "https://amzn.to/4226Xph",
+            "tipo": "Afiliado (ignorar)",
+            "rotulo": "O livro dos salmos:"
+          },
+          {
+            "url": "https://amzn.to/3FKlX3S",
+            "tipo": "Afiliado (ignorar)",
+            "rotulo": "Patrística - comentário dos salmos:"
+          },
+          {
+            "url": "https://amzn.to/42HIas4",
+            "tipo": "Afiliado (ignorar)",
+            "rotulo": "Missal Romano: Cantos dos Ministros e da Assembleia - Livro de Acompanhamentos:"
+          },
+          {
+            "url": "https://amzn.to/42wdZ7d",
+            "tipo": "Afiliado (ignorar)",
+            "rotulo": "Diário de Santa Faustina:"
+          },
+          {
+            "url": "https://www.youtube.com/channel/UC_xhCFuTPgkrYk4xqDoyoWw?sub_confirmation=1",
+            "tipo": "Video",
+            "rotulo": "Inscreva-se:"
+          },
+          {
+            "url": "https://www.instagram.com/fabricioareddes/",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Instagram:"
+          },
+          {
+            "url": "https://drive.google.com/file/d/164VFKIwRkJuayVXQJuzOMfKFp2IzyLX8/view?usp=sharing",
+            "tipo": "Partitura",
+            "rotulo": "Partitura:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 64,
+      "momento": "Ofertório",
+      "extraido": {
+        "titulo": "Bendito seja Deus, Pai do Senhor Jesus Cristo",
+        "creditos": "D.R.",
+        "autores": [
+          "D.R."
+        ],
+        "textoOriginal": "**Bendito seja Deus, Pai do Senhor Jesus Cristo** — D.R."
+      },
+      "youtube": {
+        "videoId": "V9974x1B2Ek",
+        "titulo": "Bendito seja Deus, Pai do Senhor Jesus Cristo (Canto de Comunhão)",
+        "canal": "Edições CNBB",
+        "url": "https://www.youtube.com/watch?v=V9974x1B2Ek",
+        "score": 0.51,
+        "links": [
+          {
+            "url": "https://www.instagram.com/edicoescnbb/",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Instagram:"
+          },
+          {
+            "url": "https://www.facebook.com/edicoescnbb",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Facebook:"
+          },
+          {
+            "url": "https://x.com/EDICOESCNBB",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Facebook: https://www.facebook.com/edicoescnbb"
+          },
+          {
+            "url": "https://www.tiktok.com/@edicoescnbb",
+            "tipo": "Social (ignorar)",
+            "rotulo": "TikTok:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 65,
+      "momento": "Ofertório",
+      "extraido": {
+        "titulo": "Bendito sejais, Senhor!",
+        "creditos": "Letra: D.R.; Música: Pe. Ney Brasil Pereira",
+        "autores": [
+          "D.R.",
+          "Pe. Ney Brasil Pereira"
+        ],
+        "textoOriginal": "**Bendito sejais, Senhor!** — Letra: D.R.; Música: Pe. Ney Brasil Pereira"
+      },
+      "youtube": {
+        "videoId": "cruRcM8w1_w",
+        "titulo": "Bendito sejais, Senhor",
+        "canal": "Cantos do Hinário Litúrgico da CNBB - Topic",
+        "url": "https://www.youtube.com/watch?v=cruRcM8w1_w",
+        "score": 0.62,
+        "links": []
+      }
+    },
+    {
+      "ordem": 66,
+      "momento": "Ofertório",
+      "extraido": {
+        "titulo": "Bendito sejas, nosso Deus",
+        "creditos": "Letra: José Moacyr Cadenassi, OFMCap.; Música: Pe. José de Freitas Campos",
+        "autores": [
+          "José Moacyr Cadenassi, OFMCap.",
+          "Pe. José de Freitas Campos"
+        ],
+        "textoOriginal": "**Bendito sejas, nosso Deus** — Letra: José Moacyr Cadenassi, OFMCap.; Música: Pe. José de Freitas Campos"
+      },
+      "youtube": {
+        "videoId": "BwrgddJ5rGA",
+        "titulo": "Bendito sejas, nosso Deus",
+        "canal": "Coral Nossa Senhora Aparecida - Topic",
+        "url": "https://www.youtube.com/watch?v=BwrgddJ5rGA",
+        "score": 0.674,
+        "links": []
+      }
+    },
+    {
+      "ordem": 67,
+      "momento": "Ofertório",
+      "extraido": {
+        "titulo": "Bendito para sempre o Deus da criação",
+        "creditos": "Letra e Música: Ir. Miria T. Kolling",
+        "autores": [
+          "Ir. Miria T. Kolling"
+        ],
+        "textoOriginal": "**Bendito para sempre o Deus da criação** — Letra e Música: Ir. Miria T. Kolling"
+      },
+      "youtube": {
+        "videoId": "O-5edcLl0yg",
+        "titulo": "Bendito para sempre o Deus da criação | Apres. das oferendas",
+        "canal": "Comissão de Liturgia | Música Litúrgica | ArquiPoa",
+        "url": "https://www.youtube.com/watch?v=O-5edcLl0yg",
+        "score": 0.648,
+        "links": [
+          {
+            "url": "https://bit.ly/3yFRGd4",
+            "tipo": "Partitura",
+            "rotulo": "Link para a partitura:"
+          },
+          {
+            "url": "https://www.arquipoa.com/musica-liturgica/musicas",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "*gravação com fins didáticos*"
+          },
+          {
+            "url": "https://chat.whatsapp.com/CtPuZBl1WUn4TtyquM2Q3o",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Receba atualizações no WhatsApp:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 68,
+      "momento": "Ofertório",
+      "extraido": {
+        "titulo": "Eis que vos dei para ser luz das nações",
+        "creditos": "Texto: Graduale Simplex; Música: Pe. M. Carneiro; Adaptação: Mônica Siqueira",
+        "autores": [
+          "Graduale Simplex",
+          "Pe. M. Carneiro",
+          "Adaptação: Mônica Siqueira"
+        ],
+        "textoOriginal": "**Eis que vos dei para ser luz das nações** — Texto: Graduale Simplex; Música: Pe. M. Carneiro; Adaptação: Mônica Siqueira"
+      },
+      "youtube": {
+        "videoId": "n-mTn5QC2qc",
+        "titulo": "Eis que vos dei para ser luz das nações - Canto Ofertório - Solenidade CRISTO Rei e Batismo Senhor",
+        "canal": "Mônica Siqueira",
+        "url": "https://www.youtube.com/watch?v=n-mTn5QC2qc",
+        "score": 0.657,
+        "links": [
+          {
+            "url": "https://drive.google.com/drive/folders/1UcAZ3NP6I_hD4-jQbs-BMJY_9WUz0RVQ?usp=sharing",
+            "tipo": "Cifra",
+            "rotulo": "Confira a cifra no hinário do tempo comum que pode ser baixado aqui:"
+          },
+          {
+            "url": "http://inspiradonogregoriano.blogspot.com/2017/11/festa-de-cristo-rei-adaptada-do.html?m=1",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "Tradução retirada do site inspirado no gregoriano -"
+          },
+          {
+            "url": "https://youtu.be/kU3h6Rgjh8s",
+            "tipo": "Video",
+            "rotulo": "O Cordeiro que foi imolado -"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=P5FNz_QeTLU",
+            "tipo": "Video",
+            "rotulo": "Senhor que viestes para procurar quem estava perdido -"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=Ce75Ra29EMQ",
+            "tipo": "Video",
+            "rotulo": "Glória in excelsis DEO -"
+          },
+          {
+            "url": "https://youtu.be/n-mTn5QC2qc",
+            "tipo": "Video",
+            "rotulo": "Eis que vos dei a para ser a luz das nações -"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=IDaHZF2T4ck",
+            "tipo": "Video",
+            "rotulo": "O Senhor em seu trono reina para sempre -"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=4hZEsWflKW0",
+            "tipo": "Video",
+            "rotulo": "JESUS, Rei tão admirável -"
+          },
+          {
+            "url": "https://youtu.be/uvF-Xgqo4O0",
+            "tipo": "Video",
+            "rotulo": "Ouviu-se uma voz vinda do céu -"
+          },
+          {
+            "url": "https://youtu.be/YwaC1MADCGk",
+            "tipo": "Video",
+            "rotulo": "Senhor verdadeiro Corpo -"
+          },
+          {
+            "url": "https://youtu.be/u6ov0MaoRcI",
+            "tipo": "Video",
+            "rotulo": "F Roniel -"
+          },
+          {
+            "url": "https://youtu.be/r8Ll12xPwYI",
+            "tipo": "Video",
+            "rotulo": "Bendito seja em nome do Senhor (antífona do Gradual Romano) -"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=mCNd49A5qQM&t=3s",
+            "tipo": "Video",
+            "rotulo": "A Flor anunciada"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=jaho4l5Pjy8&t=9s",
+            "tipo": "Video",
+            "rotulo": "Eis aquele de quem João dizia -"
+          },
+          {
+            "url": "https://youtu.be/77n0lv3dy-g",
+            "tipo": "Video",
+            "rotulo": "Salve verdadeiro Corpo -"
+          },
+          {
+            "url": "https://youtu.be/ho7vgTUqjqU",
+            "tipo": "Video",
+            "rotulo": "Ó Mãe do Redentor do Céu oh porta -"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 69,
+      "momento": "Ofertório",
+      "extraido": {
+        "titulo": "Farei de Ti, a luz das nações",
+        "creditos": "Letra: Graduale Simplex e Liturgia das Horas; Música: Gabriel Coelho Soares",
+        "autores": [
+          "Graduale Simplex e Liturgia das Horas",
+          "Gabriel Coelho Soares"
+        ],
+        "textoOriginal": "**Farei de Ti, a luz das nações** — Letra: Graduale Simplex e Liturgia das Horas; Música: Gabriel Coelho Soares"
+      },
+      "youtube": {
+        "videoId": "fSTMPmv8ivg",
+        "titulo": "Farei de Ti, a luz das nações - Ant. Ofertório - Solenidade de Cristo Rei | Graduale Simplex",
+        "canal": "Gabriel Coelho Soares - Repertório Litúrgico",
+        "url": "https://www.youtube.com/watch?v=fSTMPmv8ivg",
+        "score": 0.714,
+        "links": [
+          {
+            "url": "https://musescore.com/o_gabrielcoelho/farei-de-ti-a-luz-das-na-es",
+            "tipo": "Partitura",
+            "rotulo": "Partitura:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 70,
+      "momento": "Ofertório",
+      "extraido": {
+        "titulo": "Sou Bom Pastor",
+        "creditos": "Letra: D. Carlos Alberto Navarro; Música: Waldeci Farias",
+        "autores": [
+          "D. Carlos Alberto Navarro",
+          "Waldeci Farias"
+        ],
+        "textoOriginal": "**Sou Bom Pastor** — Letra: D. Carlos Alberto Navarro; Música: Waldeci Farias"
+      },
+      "youtube": {
+        "videoId": "LFYiDniJOu8",
+        "titulo": "Sou Bom Pastor",
+        "canal": "Cantos do Hinário Litúrgico da CNBB - Topic",
+        "url": "https://www.youtube.com/watch?v=LFYiDniJOu8",
+        "score": 0.69,
+        "links": []
+      }
+    },
+    {
+      "ordem": 71,
+      "momento": "Ofertório",
+      "extraido": {
+        "titulo": "Igual pastor",
+        "creditos": "Letra e Música: Frei Fabreti",
+        "autores": [
+          "Frei Fabreti"
+        ],
+        "textoOriginal": "**Igual pastor** — Letra e Música: Frei Fabreti"
+      },
+      "youtube": {
+        "videoId": "2NapBKz1Xos",
+        "titulo": "Cristo Rei do Universo - Igual Pastor, Ovelhas Separando",
+        "canal": "Canal de Músicas Católicas",
+        "url": "https://www.youtube.com/watch?v=2NapBKz1Xos",
+        "score": 0.444,
+        "links": [
+          {
+            "url": "https://www.facebook.com/pages/Canal-de-M%C3%BAsicas-Cat%C3%B3licas/499090273556158?fref=ts",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Curta nossa Página no Facebook:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 72,
+      "momento": "Ofertório",
+      "extraido": {
+        "titulo": "Eterna imagem do Altíssimo",
+        "creditos": "Texto: Liturgia das Horas; Música: Gílson Celerino",
+        "autores": [
+          "Gílson Celerino"
+        ],
+        "textoOriginal": "**Eterna imagem do Altíssimo** — Texto: Liturgia das Horas; Música: Gílson Celerino"
+      },
+      "youtube": {
+        "videoId": "6iiySP81vDQ",
+        "titulo": "Eterna imagem do Altíssimo – N. S. J. C. Rei do Universo – Hino de Laudes/Ofertório",
+        "canal": "Gílson Celerino",
+        "url": "https://www.youtube.com/watch?v=6iiySP81vDQ",
+        "score": 0.91,
+        "links": [
+          {
+            "url": "https://drive.google.com/open?id=10eV0TRchdIY0qvNbTghYAjoDSusGKn3F&authuser=gilsoncelerino%40gmail.com&usp=drive_fs",
+            "tipo": "Drive (indefinido)",
+            "rotulo": ""
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 73,
+      "momento": "Ofertório",
+      "extraido": {
+        "titulo": "Eis que eu te dei como luz para as nações",
+        "creditos": "Texto: Gradual Simples (Is 49,6 | Sl 46 (47)); Música: Vanessa Piaz",
+        "autores": [
+          "Gradual Simples (Is 49,6 | Sl 46 (47))",
+          "Vanessa Piaz"
+        ],
+        "textoOriginal": "**Eis que eu te dei como luz para as nações** — Texto: Gradual Simples (Is 49,6 | Sl 46 (47)); Música: Vanessa Piaz"
+      },
+      "youtube": {
+        "videoId": "asu3Lvhwrg8",
+        "titulo": "Eis que eu te dei como luz para as nações | Ofertório | Cristo Rei | com cifra #missa",
+        "canal": "Vanessa Piaz",
+        "url": "https://www.youtube.com/watch?v=asu3Lvhwrg8",
+        "score": 0.655,
+        "links": []
+      }
+    },
+    {
+      "ordem": 74,
+      "momento": "Ofertório",
+      "extraido": {
+        "titulo": "Podes pedir-me, e em resposta eu te darei",
+        "creditos": "Texto: Gradual Romano / Liturgia das Horas; Música: Angelo La Serra",
+        "autores": [
+          "Gradual Romano / Liturgia das Horas",
+          "Angelo La Serra"
+        ],
+        "textoOriginal": "**Podes pedir-me, e em resposta eu te darei** — Texto: Gradual Romano / Liturgia das Horas; Música: Angelo La Serra"
+      },
+      "youtube": {
+        "videoId": "SxU2FOENM6c",
+        "titulo": "CRISTO REI | Apresentação das Oferendas",
+        "canal": "Angelo La Serra",
+        "url": "https://www.youtube.com/watch?v=SxU2FOENM6c",
+        "score": 0.25,
+        "links": [
+          {
+            "url": "https://drive.google.com/file/d/1GN_Q3ac8GpMPSrkNdxR0A3-DAFipj2wZ/",
+            "tipo": "Partitura",
+            "rotulo": "Partitura:"
+          },
+          {
+            "url": "https://www.instagram.com/liturgia.musica",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Na página do Instagram você encontra formação e um conteúdo exclusivo. Siga:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 75,
+      "momento": "Ofertório",
+      "extraido": {
+        "titulo": "Podes pedir-me",
+        "creditos": "Texto: (R.) Sl 2,8 (GR) - (E.) Sl 2,1-7 (LH); Música: Marcelo Koychi",
+        "autores": [
+          "(R.) Sl 2,8 (GR) - (E.) Sl 2,1-7 (LH)",
+          "Marcelo Koychi"
+        ],
+        "textoOriginal": "**Podes pedir-me** — Texto: (R.) Sl 2,8 (GR) - (E.) Sl 2,1-7 (LH); Música: Marcelo Koychi"
+      },
+      "youtube": {
+        "videoId": "rAhoJc782SI",
+        "titulo": "PODES PEDIR-ME | Nosso Senhor Jesus Cristo, Rei do Universo | Ofertório",
+        "canal": "Marcelo Koychi",
+        "url": "https://www.youtube.com/watch?v=rAhoJc782SI",
+        "score": 0.612,
+        "links": [
+          {
+            "url": "https://drive.google.com/file/d/1xmo66YhymonXQ62ClC1vRHAVTugsKX_i",
+            "tipo": "Partitura",
+            "rotulo": "Partitura (MSC):"
+          },
+          {
+            "url": "https://drive.google.com/file/d/1v0DcYob1NF7Nuis0ZWJvyW1SLGoLyrRg",
+            "tipo": "Partitura",
+            "rotulo": "Partitura (PDF):"
+          },
+          {
+            "url": "https://datacifra.com/5xYXHWyVrm",
+            "tipo": "Cifra",
+            "rotulo": "Cifras:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 76,
+      "momento": "Ofertório",
+      "extraido": {
+        "titulo": "Pede-me e eu te darei",
+        "creditos": "Letra: Gradual Romano / Missal Romano e Liturgia das Horas; Música: Marcela Buback",
+        "autores": [
+          "Gradual Romano / Missal Romano e Liturgia das Horas",
+          "Marcela Buback"
+        ],
+        "textoOriginal": "**Pede-me e eu te darei** — Letra: Gradual Romano / Missal Romano e Liturgia das Horas; Música: Marcela Buback"
+      },
+      "youtube": {
+        "videoId": "cQLgQYwLli8",
+        "titulo": "Pede-me e eu te darei | Antífona de Ofertório | Solenidade de Jesus Cristo, Rei do Universo",
+        "canal": "Marcela Buback",
+        "url": "https://www.youtube.com/watch?v=cQLgQYwLli8",
+        "score": 0.646,
+        "links": [
+          {
+            "url": "https://musescore.com/user/508726/scores/7067887",
+            "tipo": "Partitura",
+            "rotulo": "Partitura e cifra:"
+          },
+          {
+            "url": "https://apoia.se/marcelabuback",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Apoia-se:"
+          },
+          {
+            "url": "https://www.instagram.com/marcelabubackdelantonio/?hl=pt-br",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Instagram @marcelabubackdelantonio"
+          },
+          {
+            "url": "https://t.me/marcelabubacksalmoseantifonas",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Repertório Litúrgico"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 77,
+      "momento": "Ofertório",
+      "extraido": {
+        "titulo": "Eu te darei os povos",
+        "creditos": "Texto: Graduale Romanum / Liturgia das Horas; Música: Gabriel de Lima",
+        "autores": [
+          "Graduale Romanum / Liturgia das Horas",
+          "Gabriel de Lima"
+        ],
+        "textoOriginal": "**Eu te darei os povos** — Texto: Graduale Romanum / Liturgia das Horas; Música: Gabriel de Lima"
+      },
+      "youtube": {
+        "videoId": "vxHzSvqSO2s",
+        "titulo": "Eu te darei os povos (Cristo Rei - Oferendas)",
+        "canal": "Gabriel de Lima - Música Litúrgica",
+        "url": "https://www.youtube.com/watch?v=vxHzSvqSO2s",
+        "score": 0.685,
+        "links": [
+          {
+            "url": "https://drive.google.com/file/d/1uVdyA34f3_n0XKz5cCVc9We4JHvND61K/view",
+            "tipo": "Partitura",
+            "rotulo": "Partitura:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 78,
+      "momento": "Ofertório",
+      "extraido": {
+        "titulo": "Ó Senhor nosso Deus - Salmo 8",
+        "creditos": "Letra: Maria de Fátima de Oliveira; Música: Pe. José Weber, SVD",
+        "autores": [
+          "Maria de Fátima de Oliveira",
+          "Pe. José Weber, SVD"
+        ],
+        "textoOriginal": "**Ó Senhor nosso Deus - Salmo 8** — Letra: Maria de Fátima de Oliveira; Música: Pe. José Weber, SVD"
+      },
+      "youtube": {
+        "videoId": "V1j_5wF8xog",
+        "titulo": "Maria Diniz - Ó Senhor, Nosso Deus (Sl 8)",
+        "canal": "Paulinas-COMEP",
+        "url": "https://www.youtube.com/watch?v=V1j_5wF8xog",
+        "score": 0.471,
+        "links": [
+          {
+            "url": "http://bit.ly/PaulinasCOMEPYouTube",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "Inscreva-se no canal da Paulinas-COMEP:"
+          },
+          {
+            "url": "https://bfan.link/deus-vivo-trindade-santa",
+            "tipo": "Audio/Playback",
+            "rotulo": "O álbum \"Deus Vivo Trindade Santa” está disponível nas plataformas digitais:"
+          },
+          {
+            "url": "http://www.paulinas.org.br/comep",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "Site:"
+          },
+          {
+            "url": "https://www.facebook.com/paulinascomep.gravadora",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Facebook:"
+          },
+          {
+            "url": "https://instagram.com/paulinascomep",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Instagram:"
+          },
+          {
+            "url": "https://www.youtube.com/paulinascomep",
+            "tipo": "Video",
+            "rotulo": "YouTube:"
+          },
+          {
+            "url": "https://twitter.com/paulinascomep",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Twitter:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 79,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "Vinde, benditos de meu Pai!",
+        "creditos": "Letra: Mt 25,34 e Sl 22; Música: Pe. José Weber, SVD",
+        "autores": [
+          "Pe. José Weber, SVD"
+        ],
+        "textoOriginal": "**Vinde, benditos de meu Pai!** _(Evangelho)_ — Letra: Mt 25,34 e Sl 22; Música: Pe. José Weber, SVD"
+      },
+      "youtube": {
+        "videoId": "Mc_DrR9Cacg",
+        "titulo": "Vinde, benditos de meu Pai!",
+        "canal": "Coro Paulus - Topic",
+        "url": "https://www.youtube.com/watch?v=Mc_DrR9Cacg",
+        "score": 0.638,
+        "links": []
+      }
+    },
+    {
+      "ordem": 80,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "Vou sair pelos prados buscando",
+        "creditos": "Letra e Música: Frei Fabreti, OFM",
+        "autores": [
+          "Frei Fabreti, OFM"
+        ],
+        "textoOriginal": "**Vou sair pelos prados buscando** _(Evangelho)_ — Letra e Música: Frei Fabreti, OFM"
+      },
+      "youtube": {
+        "videoId": "NAp0Ok9_DgY",
+        "titulo": "VOU SAIR PELOS PRADOS BUSCANDO",
+        "canal": "Canto Arquidiocese de Goiânia",
+        "url": "https://www.youtube.com/watch?v=NAp0Ok9_DgY",
+        "score": 0.667,
+        "links": [
+          {
+            "url": "https://www.arquidiocesedegoiania.org.br/liturgia/acervo-musical/apostilas-de-cursos",
+            "tipo": "Partitura",
+            "rotulo": "Para CIFRAS/PARTITURA/LETRA, acesse o link abaixo e, em seguida, clique na Apostila do 44º Curso de Canto Litúrgico (pág. 36):"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 81,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "O Filho do Homem virá",
+        "creditos": "Letra e Música: Frei Joel Postma",
+        "autores": [
+          "Frei Joel Postma"
+        ],
+        "textoOriginal": "**O Filho do Homem virá** _(Evangelho)_ — Letra e Música: Frei Joel Postma"
+      },
+      "youtube": null
+    },
+    {
+      "ordem": 82,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "Cristo Rei do Universo (Como pastor, é Deus que vem chegando)",
+        "creditos": "Letra e Música: Frei Luiz Turra, OFMCap.",
+        "autores": [
+          "Frei Luiz Turra, OFMCap."
+        ],
+        "textoOriginal": "**Cristo Rei do Universo (Como pastor, é Deus que vem chegando)** _(Evangelho)_ — Letra e Música: Frei Luiz Turra, OFMCap."
+      },
+      "youtube": null
+    },
+    {
+      "ordem": 83,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "Benditos de meu Pai",
+        "creditos": "Letra e Música: Marcus Vinícius Lima",
+        "autores": [
+          "Marcus Vinícius Lima"
+        ],
+        "textoOriginal": "**Benditos de meu Pai** _(Evangelho)_ — Letra e Música: Marcus Vinícius Lima"
+      },
+      "youtube": {
+        "videoId": "7BUT2gfFmFU",
+        "titulo": "Benditos de meu Pai (Canto de Comunhão - Solenidade de Cristo Rei)",
+        "canal": "Marcus Vinícius Lima",
+        "url": "https://www.youtube.com/watch?v=7BUT2gfFmFU",
+        "score": 0.779,
+        "links": [
+          {
+            "url": "https://musicasparamissa.com.br/musica/benditos-de-meu-pai/",
+            "tipo": "Cifra",
+            "rotulo": "Cifra:"
+          },
+          {
+            "url": "https://www.someliturgia.com.br/marcus-lima/benditos-de-meu-pai/1346/cifra",
+            "tipo": "Cifra",
+            "rotulo": "Cifra: https://musicasparamissa.com.br/musica/benditos-de-meu-pai/"
+          },
+          {
+            "url": "https://www.someliturgia.com.br/marcus-lima/benditos-de-meu-pai/1346/letra",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "Letra: https://musicasparamissa.com.br/musica/benditos-de-meu-pai/"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 84,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "Benditos do meu Pai (Vinde benditos do meu Pai)",
+        "creditos": "Letra e Música: José Acácio Santana",
+        "autores": [
+          "José Acácio Santana"
+        ],
+        "textoOriginal": "**Benditos do meu Pai (Vinde benditos do meu Pai)** _(Evangelho / Antífona da Comunhão)_ — Letra e Música: José Acácio Santana"
+      },
+      "youtube": {
+        "videoId": "_lyh1jaLCsw",
+        "titulo": "José Acácio Santana - Benditos do meu Pai (Comunhão) - (Playback)",
+        "canal": "Paulinas-COMEP",
+        "url": "https://www.youtube.com/watch?v=_lyh1jaLCsw",
+        "score": 0.68,
+        "links": [
+          {
+            "url": "http://bit.ly/PaulinasCOMEPYouTube",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "Inscreva-se no canal oficial da Paulinas-COMEP no YouTube:"
+          },
+          {
+            "url": "http://www.paulinas.org.br/comep",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "Site:"
+          },
+          {
+            "url": "https://www.facebook.com/paulinascomep.gravadora",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Facebook:"
+          },
+          {
+            "url": "https://instagram.com/paulinascomep",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Instagram:"
+          },
+          {
+            "url": "https://www.youtube.com/paulinascomep",
+            "tipo": "Video",
+            "rotulo": "YouTube:"
+          },
+          {
+            "url": "https://twitter.com/paulinascomep",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Twitter:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 85,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "Vinde, benditos de meu Pai - Mt 25,34-40",
+        "creditos": "Versão da Letra e Música: Willian Damasceno",
+        "autores": [
+          "Willian Damasceno"
+        ],
+        "textoOriginal": "**Vinde, benditos de meu Pai - Mt 25,34-40** _(Evangelho / Antíf. Ent.)_ — Versão da Letra e Música: Willian Damasceno"
+      },
+      "youtube": {
+        "videoId": "QRH8OU6UTJg",
+        "titulo": "ENTRADA | 4ªf da Oitava da Páscoa - Vinde, benditos de meu Pai - cf. Antífona Mt 25,34",
+        "canal": "Willian Damasceno",
+        "url": "https://www.youtube.com/watch?v=QRH8OU6UTJg",
+        "score": 0.831,
+        "links": [
+          {
+            "url": "https://www.cantodiario.com.br",
+            "tipo": "Cifra",
+            "rotulo": "Acesse este e outros cantos e músicas organizadas para as Missas de cada dia:"
+          },
+          {
+            "url": "https://www.williandamasceno.com.br",
+            "tipo": "Cifra",
+            "rotulo": "Partituras, Cifras, Livro, Aulas, Cursos, Formação Litúrgica e outros materiais:"
+          },
+          {
+            "url": "https://www.instagram.com/damasceno.will",
+            "tipo": "Social (ignorar)",
+            "rotulo": "\udcf8 Instagram:"
+          },
+          {
+            "url": "https://www.facebook.com/damasceno.will",
+            "tipo": "Social (ignorar)",
+            "rotulo": "\udcd8 Facebook:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 86,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "O Senhor em seu trono reina para sempre",
+        "creditos": "Letra: Missal Romano / Liturgia das Horas; Música: Dom André Martins, OSB",
+        "autores": [
+          "Missal Romano / Liturgia das Horas",
+          "Dom André Martins, OSB"
+        ],
+        "textoOriginal": "**O Senhor em seu trono reina para sempre** _(Antífona da Comunhão)_ — Letra: Missal Romano / Liturgia das Horas; Música: Dom André Martins, OSB"
+      },
+      "youtube": {
+        "videoId": "UDs2lXny3hU",
+        "titulo": "Comunhão da Solenidade de Nosso Senhor Jesus Cristo, Rei do Universo - O Senhor em seu trono...",
+        "canal": "Edições CNBB",
+        "url": "https://www.youtube.com/watch?v=UDs2lXny3hU",
+        "score": 0.375,
+        "links": []
+      }
+    },
+    {
+      "ordem": 87,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "O Senhor em seu trono",
+        "creditos": "Letra: Missal Romano e Liturgia das Horas; Música: Frei Wanderson Luiz Freitas, O.Carm.",
+        "autores": [
+          "Missal Romano e Liturgia das Horas",
+          "Frei Wanderson Luiz Freitas, O.Carm."
+        ],
+        "textoOriginal": "**O Senhor em seu trono** _(Antífona da Comunhão)_ — Letra: Missal Romano e Liturgia das Horas; Música: Frei Wanderson Luiz Freitas, O.Carm."
+      },
+      "youtube": {
+        "videoId": "xeQr3M7VkS4",
+        "titulo": "O Senhor em seu trono (Comunhão, Cristo Rei)",
+        "canal": "Frei Wanderson, O. Carm. - Música Litúrgica",
+        "url": "https://www.youtube.com/watch?v=xeQr3M7VkS4",
+        "score": 0.736,
+        "links": [
+          {
+            "url": "https://drive.google.com/drive/folders/1d11owIBkjF401aS_CAaCH6yNaO4VidFe?usp=sharing",
+            "tipo": "Partitura",
+            "rotulo": "Partitura:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 88,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "O Senhor em seu trono reina",
+        "creditos": "Letra: Missal Romano e Liturgia das Horas; Música: Gílson Celerino",
+        "autores": [
+          "Missal Romano e Liturgia das Horas",
+          "Gílson Celerino"
+        ],
+        "textoOriginal": "**O Senhor em seu trono reina** _(Antífona da Comunhão)_ — Letra: Missal Romano e Liturgia das Horas; Música: Gílson Celerino"
+      },
+      "youtube": {
+        "videoId": "grh3P-ap89o",
+        "titulo": "O Senhor em seu trono reina – N. S. J. C. Rei do Universo – Comunhão",
+        "canal": "Gílson Celerino",
+        "url": "https://www.youtube.com/watch?v=grh3P-ap89o",
+        "score": 0.691,
+        "links": [
+          {
+            "url": "https://drive.google.com/open?id=10msOEi0HTbcFkTvOipRkYjhjKlglh3pP&authuser=gilsoncelerino%40gmail.com&usp=drive_fs",
+            "tipo": "Drive (indefinido)",
+            "rotulo": ""
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 89,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "Em seu trono o Senhor reina",
+        "creditos": "Versão da Letra e Música: Willian Damasceno",
+        "autores": [
+          "Willian Damasceno"
+        ],
+        "textoOriginal": "**Em seu trono o Senhor reina** _(Antífona da Comunhão)_ — Versão da Letra e Música: Willian Damasceno"
+      },
+      "youtube": {
+        "videoId": "6rAYg_Db-bA",
+        "titulo": "COMUNHÃO | Jesus Cristo, Rei do Universo - Antífona: Em seu trono o Senhor reina (Sl 28,10-11)",
+        "canal": "Willian Damasceno",
+        "url": "https://www.youtube.com/watch?v=6rAYg_Db-bA",
+        "score": 0.906,
+        "links": [
+          {
+            "url": "https://www.cantodiario.com.br",
+            "tipo": "Cifra",
+            "rotulo": "Acesse este e outros cantos e músicas organizadas para as Missas de cada dia:"
+          },
+          {
+            "url": "https://www.williandamasceno.com.br",
+            "tipo": "Cifra",
+            "rotulo": "Partituras, Cifras, Livro, Aulas, Cursos, Formação Litúrgica e outros materiais:"
+          },
+          {
+            "url": "https://www.instagram.com/damasceno.will",
+            "tipo": "Social (ignorar)",
+            "rotulo": "\udcf8 Instagram:"
+          },
+          {
+            "url": "https://www.facebook.com/damasceno.will",
+            "tipo": "Social (ignorar)",
+            "rotulo": "\udcd8 Facebook:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 90,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "O Senhor reinará para sempre",
+        "creditos": "Texto: Graduale Romanum / Liturgia das Horas; Música: Gabriel de Lima - Salmodia do 1º modo gregoriano",
+        "autores": [
+          "Graduale Romanum / Liturgia das Horas",
+          "Gabriel de Lima - Salmodia do 1º modo gregoriano"
+        ],
+        "textoOriginal": "**O Senhor reinará para sempre** _(Antífona da Comunhão)_ — Texto: Graduale Romanum / Liturgia das Horas; Música: Gabriel de Lima - Salmodia do 1º modo gregoriano"
+      },
+      "youtube": {
+        "videoId": "xuAeuPEUAbw",
+        "titulo": "O Senhor reinará para sempre (Cristo Rei - Comunhão)",
+        "canal": "Gabriel de Lima - Música Litúrgica",
+        "url": "https://www.youtube.com/watch?v=xuAeuPEUAbw",
+        "score": 0.677,
+        "links": [
+          {
+            "url": "https://drive.google.com/file/d/1HqZU3GAL8snZU33FiWGtoNKofd_APMNZ/view",
+            "tipo": "Partitura",
+            "rotulo": "Partitura:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 91,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "O Senhor em seu trono reinará",
+        "creditos": "Texto: Gradual e Missal Romano | LH (Sl 28); Música: Vanessa Piaz",
+        "autores": [
+          "Gradual e Missal Romano | LH (Sl 28)",
+          "Vanessa Piaz"
+        ],
+        "textoOriginal": "**O Senhor em seu trono reinará** _(Antífona da Comunhão)_ — Texto: Gradual e Missal Romano | LH (Sl 28); Música: Vanessa Piaz"
+      },
+      "youtube": {
+        "videoId": "OSf4iphxY1E",
+        "titulo": "O Senhor em seu trono reinará | Antífona de Comunhão | Cristo Rei | com cifra #missa",
+        "canal": "Vanessa Piaz",
+        "url": "https://www.youtube.com/watch?v=OSf4iphxY1E",
+        "score": 0.652,
+        "links": [
+          {
+            "url": "https://www.instagram.com/vanessapiaz/",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Siga"
+          },
+          {
+            "url": "https://drive.google.com/drive/folders/1k8txl16SZjBTGxGsNpuNfb_eAIhqe13y?usp=drive_link",
+            "tipo": "Partitura+Cifra",
+            "rotulo": "Partitura e cifra aqui:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 92,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "O Senhor em seu trono reina para sempre",
+        "creditos": "Letra: Gradual Romano / Missal Romano e Liturgia das Horas; Música: Marcela Buback",
+        "autores": [
+          "Gradual Romano / Missal Romano e Liturgia das Horas",
+          "Marcela Buback"
+        ],
+        "textoOriginal": "**O Senhor em seu trono reina para sempre** _(Antífona da Comunhão)_ — Letra: Gradual Romano / Missal Romano e Liturgia das Horas; Música: Marcela Buback"
+      },
+      "youtube": {
+        "videoId": "S3HXoENsVHo",
+        "titulo": "O Senhor em seu trono reina para sempre | Ant. de Comunhão | Solenidade Jesus Cristo Rei do Universo",
+        "canal": "Marcela Buback",
+        "url": "https://www.youtube.com/watch?v=S3HXoENsVHo",
+        "score": 0.631,
+        "links": [
+          {
+            "url": "https://musescore.com/user/508726/scores/7067933",
+            "tipo": "Partitura",
+            "rotulo": "Partitura e cifra:"
+          },
+          {
+            "url": "https://apoia.se/marcelabuback",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Apoia-se:"
+          },
+          {
+            "url": "https://www.instagram.com/marcelabubackdelantonio/?hl=pt-br",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Instagram @marcelabubackdelantonio"
+          },
+          {
+            "url": "https://t.me/marcelabubacksalmoseantifonas",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Repertório Litúrgico"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 93,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "O Senhor em seu trono (Sl 28)",
+        "creditos": "Texto: (R.): Sl 28,10-11 (MR) E.: Sl 28,1-11 (LH); Música: Marco Frisina (\"Pani di Vita Nuova\"); A.: Marcelo Koychi",
+        "autores": [
+          "(R.): Sl 28,10-11 (MR) E.: Sl 28,1-11 (LH)",
+          "Marco Frisina (\"Pani di Vita Nuova\")",
+          "A.: Marcelo Koychi"
+        ],
+        "textoOriginal": "**O Senhor em seu trono (Sl 28)** _(Antífona da Comunhão)_ — Texto: (R.): Sl 28,10-11 (MR) E.: Sl 28,1-11 (LH); Música: Marco Frisina (\"Pani di Vita Nuova\"); A.: Marcelo Koychi"
+      },
+      "youtube": {
+        "videoId": "VSVsp7cvHYM",
+        "titulo": "O SENHOR EM SEU TRONO (Sl. 28) | Nosso Senhor Jesus Cristo, Rei do Universo | Comunhão (GR|B/C & MR)",
+        "canal": "Marcelo Koychi",
+        "url": "https://www.youtube.com/watch?v=VSVsp7cvHYM",
+        "score": 0.642,
+        "links": [
+          {
+            "url": "https://drive.google.com/file/d/11rhV73OWNpM96CHLn8SrUhC1Dwn_lN4D",
+            "tipo": "Partitura",
+            "rotulo": "Partitura (MSC):"
+          },
+          {
+            "url": "https://drive.google.com/file/d/1RDEvB2ZJZAhDfWbBwIVgMXi3lR1Ed-TG",
+            "tipo": "Partitura",
+            "rotulo": "Partitura (PDF):"
+          },
+          {
+            "url": "https://datacifra.com/eZozWA4j06",
+            "tipo": "Cifra",
+            "rotulo": "Cifras:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 94,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "O Senhor em seu trono (Sl. 71)",
+        "creditos": "Texto: (R.) Sl 28,10-11 (MR) - (E.) Sl 71,1-7.13.14.10.11.8 (LH); Música: Marco Frisina (\"Pani di Vita Nuova\"); A.: Marcelo Koychi",
+        "autores": [
+          "(R.) Sl 28,10-11 (MR) - (E.) Sl 71,1-7.13.14.10.11.8 (LH)",
+          "Marco Frisina (\"Pani di Vita Nuova\")",
+          "A.: Marcelo Koychi"
+        ],
+        "textoOriginal": "**O Senhor em seu trono (Sl. 71)** _(Antífona da Comunhão)_ — Texto: (R.) Sl 28,10-11 (MR) - (E.) Sl 71,1-7.13.14.10.11.8 (LH); Música: Marco Frisina (\"Pani di Vita Nuova\"); A.: Marcelo Koychi"
+      },
+      "youtube": {
+        "videoId": "REe1Jwzv9Ww",
+        "titulo": "O SENHOR EM SEU TRONO (Sl. 71) | Nosso Senhor Jesus Cristo, Rei do Universo | Comunhão (GR|B/C & MR)",
+        "canal": "Marcelo Koychi",
+        "url": "https://www.youtube.com/watch?v=REe1Jwzv9Ww",
+        "score": 0.642,
+        "links": [
+          {
+            "url": "https://drive.google.com/file/d/19NE0-A0QAxsbSfIGztds9QYped37Y2uF",
+            "tipo": "Partitura",
+            "rotulo": "Partitura (MSC):"
+          },
+          {
+            "url": "https://drive.google.com/file/d/19uPdQzwEmCzmPo6PLyWNN0MFas9W5rwE",
+            "tipo": "Partitura",
+            "rotulo": "Partitura (PDF):"
+          },
+          {
+            "url": "https://datacifra.com/iO96UE4i64",
+            "tipo": "Cifra",
+            "rotulo": "Cifras:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 95,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "O Senhor, em seu trono, reina para sempre",
+        "creditos": "Música: Virgílio Solli (Mosteiro de São Bento - Vinhedo / SP); Adaptação: Carolina Faustino",
+        "autores": [
+          "Virgílio Solli (Mosteiro de São Bento - Vinhedo / SP)",
+          "Adaptação: Carolina Faustino"
+        ],
+        "textoOriginal": "**O Senhor, em seu trono, reina para sempre** _(Antífona Comunhão)_ — Música: Virgílio Solli (Mosteiro de São Bento - Vinhedo / SP); Adaptação: Carolina Faustino"
+      },
+      "youtube": {
+        "videoId": "x3uvQJDOo8k",
+        "titulo": "O Senhor, em seu trono, reina para sempre",
+        "canal": "Coro Vozes de Dom Bosco",
+        "url": "https://www.youtube.com/watch?v=x3uvQJDOo8k",
+        "score": 0.55,
+        "links": [
+          {
+            "url": "https://www.youtube.com/playlist?list=PLxrkYdY-r3TQD5CIbqP1Jji7sjlI9VlLL",
+            "tipo": "Video",
+            "rotulo": "Solenidade de Cristo Rei:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 96,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "O Senhor em seu trono reinará para sempre",
+        "creditos": "Letra: Gradual Romano e Liturgia das Horas; Música: Rosa de Jesus OCDS",
+        "autores": [
+          "Gradual Romano e Liturgia das Horas",
+          "Rosa de Jesus OCDS"
+        ],
+        "textoOriginal": "**O Senhor em seu trono reinará para sempre** _(Antífona Comunhão)_ — Letra: Gradual Romano e Liturgia das Horas; Música: Rosa de Jesus OCDS"
+      },
+      "youtube": {
+        "videoId": "tVQCxyRoCzI",
+        "titulo": "O Senhor em seu trono reinará para sempre ",
+        "canal": "Rosa de Jesus OCDS",
+        "url": "https://www.youtube.com/watch?v=tVQCxyRoCzI",
+        "score": 0.7,
+        "links": []
+      }
+    },
+    {
+      "ordem": 97,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "Em seu trono",
+        "creditos": "Letra: Sl 28, 10s (refrão) / Sl 46, 2-4.7-10 (estrofes); Música: Marcelo Oliveira",
+        "autores": [
+          "Marcelo Oliveira"
+        ],
+        "textoOriginal": "**Em seu trono** _(Antífona da Comunhão)_ — Letra: Sl 28, 10s (refrão) / Sl 46, 2-4.7-10 (estrofes); Música: Marcelo Oliveira"
+      },
+      "youtube": {
+        "videoId": "gcdW3_YpKBc",
+        "titulo": "EM SEU TRONO (Comunhão - Solenidade de Jesus Cristo, Rei do Universo)",
+        "canal": "Um Carismático na Missa",
+        "url": "https://www.youtube.com/watch?v=gcdW3_YpKBc",
+        "score": 0.778,
+        "links": [
+          {
+            "url": "https://drive.google.com/file/d/1lrk7LuFHAFW7h3k2OhKAO5aE-j5z7dEx/view?usp=drivesdk",
+            "tipo": "Partitura+Cifra",
+            "rotulo": "Link para cifra e partitura:"
+          },
+          {
+            "url": "https://youtu.be/_2u-pHXCVlI?si=5hGQ1nIM8tvSOUYW",
+            "tipo": "Video",
+            "rotulo": "Divisão vocal:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 98,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "O Senhor abençoa o seu povo",
+        "creditos": "Letra: Gradual Romano / Missal Romano e Salmo 71(72); Música: Marcus Vinícius Lima",
+        "autores": [
+          "Gradual Romano / Missal Romano e Salmo 71(72)",
+          "Marcus Vinícius Lima"
+        ],
+        "textoOriginal": "**O Senhor abençoa o seu povo** _(Antífona da Comunhão)_ — Letra: Gradual Romano / Missal Romano e Salmo 71(72); Música: Marcus Vinícius Lima"
+      },
+      "youtube": {
+        "videoId": "QwZ5rkvnNyQ",
+        "titulo": "O Senhor abençoa o seu povo (Canto de Comunhão para a Solenidade de Cristo Rei)",
+        "canal": "Marcus Vinícius Lima",
+        "url": "https://www.youtube.com/watch?v=QwZ5rkvnNyQ",
+        "score": 0.677,
+        "links": [
+          {
+            "url": "https://musicasparamissa.com.br/musica/o-senhor-abencoa-marcus-lima/",
+            "tipo": "Cifra",
+            "rotulo": "Cifra:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 99,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "Será exaltado até os confins da terra",
+        "creditos": "Gradual Simples (Mq 5,3-4 | 1Cr 29); Música: Vanessa Piaz",
+        "autores": [
+          "Gradual Simples (Mq 5,3-4 | 1Cr 29)",
+          "Vanessa Piaz"
+        ],
+        "textoOriginal": "**Será exaltado até os confins da terra** _(Antífona da Comunhão)_ — Gradual Simples (Mq 5,3-4 | 1Cr 29); Música: Vanessa Piaz"
+      },
+      "youtube": {
+        "videoId": "tHHZ7RALQ4g",
+        "titulo": "Será exaltado até os confins da terra | Antífona de Comunhão | Cristo Rei | com cifra #missa",
+        "canal": "Vanessa Piaz",
+        "url": "https://www.youtube.com/watch?v=tHHZ7RALQ4g",
+        "score": 0.642,
+        "links": [
+          {
+            "url": "https://www.instagram.com/vanessapiaz/",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Siga"
+          },
+          {
+            "url": "https://drive.google.com/drive/folders/1k8txl16SZjBTGxGsNpuNfb_eAIhqe13y?usp=drive_link",
+            "tipo": "Partitura+Cifra",
+            "rotulo": "Partitura e cifra aqui:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 100,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "Tudo o que fizestes",
+        "creditos": "Texto: (R.) Mt 25,40.34 (GR) - (E.) Sl 144.1.5.10-16 (LH); Música: Marcelo Koychi",
+        "autores": [
+          "(R.) Mt 25,40.34 (GR) - (E.) Sl 144.1.5.10-16 (LH)",
+          "Marcelo Koychi"
+        ],
+        "textoOriginal": "**Tudo o que fizestes** _(Antífona da Comunhão)_ — Texto: (R.) Mt 25,40.34 (GR) - (E.) Sl 144.1.5.10-16 (LH); Música: Marcelo Koychi"
+      },
+      "youtube": {
+        "videoId": "Z0W61bl9K5I",
+        "titulo": "TUDO O QUE FIZESTES | Nosso Senhor Jesus Cristo, Rei do Universo | Comunhão (GR|A)",
+        "canal": "Marcelo Koychi",
+        "url": "https://www.youtube.com/watch?v=Z0W61bl9K5I",
+        "score": 0.617,
+        "links": [
+          {
+            "url": "https://drive.google.com/file/d/1xJoGkaUKD9rpRt2ZsHwWBZ_a6YrzVeGN",
+            "tipo": "Partitura",
+            "rotulo": "Partitura (MSC):"
+          },
+          {
+            "url": "https://drive.google.com/file/d/1xpYzo9u6vP0HCZAmqBMyTY6htmGE1T8G",
+            "tipo": "Partitura",
+            "rotulo": "Partitura (PDF):"
+          },
+          {
+            "url": "https://datacifra.com/GUZAVBgGwn",
+            "tipo": "Cifra",
+            "rotulo": "Cifras:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 101,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "Ele será grande em toda a terra",
+        "creditos": "Texto: Gradual Simples / Liturgia das Horas; Música: Angelo La Serra",
+        "autores": [
+          "Gradual Simples / Liturgia das Horas",
+          "Angelo La Serra"
+        ],
+        "textoOriginal": "**Ele será grande em toda a terra** — Texto: Gradual Simples / Liturgia das Horas; Música: Angelo La Serra"
+      },
+      "youtube": {
+        "videoId": "gLdk_x-lUVM",
+        "titulo": "CRISTO REI | Comunhão",
+        "canal": "Angelo La Serra",
+        "url": "https://www.youtube.com/watch?v=gLdk_x-lUVM",
+        "score": 0.25,
+        "links": [
+          {
+            "url": "https://drive.google.com/file/d/1uIVYUxB8pvrkRvgLFP7XYz0rhKJevt5I/",
+            "tipo": "Partitura",
+            "rotulo": "Partitura:"
+          },
+          {
+            "url": "https://www.instagram.com/liturgia.musica",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Na página do Instagram você encontra formação e um conteúdo exclusivo. Siga:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 102,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "Ele será grande",
+        "creditos": "Letra: Graduale Simplex e Liturgia das Horas; Música: Gabriel Coelho Soares",
+        "autores": [
+          "Graduale Simplex e Liturgia das Horas",
+          "Gabriel Coelho Soares"
+        ],
+        "textoOriginal": "**Ele será grande** — Letra: Graduale Simplex e Liturgia das Horas; Música: Gabriel Coelho Soares"
+      },
+      "youtube": {
+        "videoId": "imSLRlgAYAs",
+        "titulo": "Ele será grande - Antífona de Comunhão - Solenidade de Cristo Rei | Graduale Simplex",
+        "canal": "Gabriel Coelho Soares - Repertório Litúrgico",
+        "url": "https://www.youtube.com/watch?v=imSLRlgAYAs",
+        "score": 0.694,
+        "links": [
+          {
+            "url": "https://musescore.com/o_gabrielcoelho/ele-ser-grande",
+            "tipo": "Partitura",
+            "rotulo": "Partitura:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 103,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "Ao Pai agradecemos, pois o Senhor nos conduz",
+        "creditos": "Versão: Cl 1,12-20; D.R.; Ofício Divino das Comunidades",
+        "autores": [
+          "Cl 1,12-20",
+          "D.R.",
+          "Ofício Divino das Comunidades"
+        ],
+        "textoOriginal": "**Ao Pai agradecemos, pois o Senhor nos conduz** — Versão: Cl 1,12-20; D.R.; Ofício Divino das Comunidades"
+      },
+      "youtube": {
+        "videoId": "IWzMA9NEWR0",
+        "titulo": "We Thank the Father, for the Lord Leads Us (Communion Chant)",
+        "canal": "Edições CNBB",
+        "url": "https://www.youtube.com/watch?v=IWzMA9NEWR0",
+        "score": 0,
+        "links": [
+          {
+            "url": "https://www.instagram.com/edicoescnbb/",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Instagram:"
+          },
+          {
+            "url": "https://www.facebook.com/edicoescnbb",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Facebook:"
+          },
+          {
+            "url": "https://x.com/EDICOESCNBB",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Facebook: https://www.facebook.com/edicoescnbb"
+          },
+          {
+            "url": "https://www.tiktok.com/@edicoescnbb",
+            "tipo": "Social (ignorar)",
+            "rotulo": "TikTok:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 104,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "O meu Reino tem muito a dizer",
+        "creditos": "Letra: J. Thomaz Filho; Música: Frei Fabreti",
+        "autores": [
+          "J. Thomaz Filho",
+          "Frei Fabreti"
+        ],
+        "textoOriginal": "**O meu Reino tem muito a dizer** — Letra: J. Thomaz Filho; Música: Frei Fabreti"
+      },
+      "youtube": {
+        "videoId": "ClKAULTlNQw",
+        "titulo": "Coral Palestrina - O Meu Reino Tem Muito a Dizer",
+        "canal": "Coral Palestrina",
+        "url": "https://www.youtube.com/watch?v=ClKAULTlNQw",
+        "score": 0.499,
+        "links": [
+          {
+            "url": "https://www.youtube.com/@CoralPalestrinaOficial",
+            "tipo": "Video",
+            "rotulo": "Inscreva-se no canal do Coral Palestrina:"
+          },
+          {
+            "url": "https://www.facebook.com/coralpalestrinaoficial",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Facebook:"
+          },
+          {
+            "url": "https://www.instagram.com/coralpalestrina",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Instagram:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 105,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "Só tem lugar nesta mesa",
+        "creditos": "Letra e Música: Pe. José Freitas Campos",
+        "autores": [
+          "Pe. José Freitas Campos"
+        ],
+        "textoOriginal": "**Só tem lugar nesta mesa** — Letra e Música: Pe. José Freitas Campos"
+      },
+      "youtube": {
+        "videoId": "hbQpW33JkKk",
+        "titulo": "Só Tem Lugar Nesta Mesa",
+        "canal": "PE. CAMPOS - Topic",
+        "url": "https://www.youtube.com/watch?v=hbQpW33JkKk",
+        "score": 0.69,
+        "links": []
+      }
+    },
+    {
+      "ordem": 106,
+      "momento": "Final",
+      "extraido": {
+        "titulo": "Salve Rainha, Mãe de Deus!",
+        "creditos": "Letra e Música: José Alves",
+        "autores": [
+          "José Alves"
+        ],
+        "textoOriginal": "**Salve Rainha, Mãe de Deus!** — Letra e Música: José Alves"
+      },
+      "youtube": {
+        "videoId": "pqRucXPTyz0",
+        "titulo": "Salve Rainha, Mãe de Deus (Saudade à Mãe do Senhor)",
+        "canal": "Edições CNBB",
+        "url": "https://www.youtube.com/watch?v=pqRucXPTyz0",
+        "score": 0.481,
+        "links": [
+          {
+            "url": "https://www.instagram.com/edicoescnbb/",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Instagram:"
+          },
+          {
+            "url": "https://www.facebook.com/edicoescnbb",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Facebook:"
+          },
+          {
+            "url": "https://x.com/EDICOESCNBB",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Facebook: https://www.facebook.com/edicoescnbb"
+          },
+          {
+            "url": "https://www.tiktok.com/@edicoescnbb",
+            "tipo": "Social (ignorar)",
+            "rotulo": "TikTok:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 107,
+      "momento": "Final",
+      "extraido": {
+        "titulo": "Maria, ó Mãe, cheia de graça!",
+        "creditos": "Letra e Música: Ir. Miria T. Kolling",
+        "autores": [
+          "Ir. Miria T. Kolling"
+        ],
+        "textoOriginal": "**Maria, ó Mãe, cheia de graça!** — Letra e Música: Ir. Miria T. Kolling"
+      },
+      "youtube": {
+        "videoId": "w4xSz9XXqwQ",
+        "titulo": "Maria, ó Mãe cheia de graça",
+        "canal": "Miria Therezinha Kolling - Topic",
+        "url": "https://www.youtube.com/watch?v=w4xSz9XXqwQ",
+        "score": 0.767,
+        "links": []
+      }
+    },
+    {
+      "ordem": 108,
+      "momento": "Final",
+      "extraido": {
+        "titulo": "Viva Cristo Rei",
+        "creditos": "Letra e Música: Cristiane e Marcos da Matta",
+        "autores": [
+          "Cristiane e Marcos da Matta"
+        ],
+        "textoOriginal": "**Viva Cristo Rei** — Letra e Música: Cristiane e Marcos da Matta"
+      },
+      "youtube": {
+        "videoId": "Ns9oiVdR7l4",
+        "titulo": "Viva Cristo Rei",
+        "canal": "Cristiane e Marcos da Matta",
+        "url": "https://www.youtube.com/watch?v=Ns9oiVdR7l4",
+        "score": 0.718,
+        "links": []
+      }
+    },
+    {
+      "ordem": 109,
+      "momento": "Final",
+      "extraido": {
+        "titulo": "Anunciaremos teu Reino, Senhor!",
+        "creditos": "Letra e Música: Cristobal Haffter",
+        "autores": [
+          "Cristobal Haffter"
+        ],
+        "textoOriginal": "**Anunciaremos teu Reino, Senhor!** — Letra e Música: Cristobal Haffter"
+      },
+      "youtube": {
+        "videoId": "oni6pktFs0k",
+        "titulo": "Anunciaremos teu reino, Senhor - Letra: Pe. José Weber | Música: C. Haffter",
+        "canal": "Delphim Rezende Porto",
+        "url": "https://www.youtube.com/watch?v=oni6pktFs0k",
+        "score": 0.683,
+        "links": [
+          {
+            "url": "https://hinariocatolico.com.br",
+            "tipo": "Partitura",
+            "rotulo": "Acesse o Hinário Católico e encontre partituras e materiais de apoio para preparar o canto em sua comunidade:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 110,
+      "momento": "Final",
+      "extraido": {
+        "titulo": "Jesus Cristo ontem, hoje e sempre",
+        "creditos": "Letra e Música: Frei Luiz Turra, OFMCap.",
+        "autores": [
+          "Frei Luiz Turra, OFMCap."
+        ],
+        "textoOriginal": "**Jesus Cristo ontem, hoje e sempre** — Letra e Música: Frei Luiz Turra, OFMCap."
+      },
+      "youtube": {
+        "videoId": "F7Qk26IF9rg",
+        "titulo": "JESUS CRISTO ONTEM, HOJE E SEMPRE",
+        "canal": "Canto Arquidiocese de Goiânia",
+        "url": "https://www.youtube.com/watch?v=F7Qk26IF9rg",
+        "score": 0.643,
+        "links": [
+          {
+            "url": "https://www.arquidiocesedegoiania.org.br/liturgia/acervo-musical/apostilas-de-cursos",
+            "tipo": "Partitura",
+            "rotulo": "Para CIFRAS/Partitura/Letra, acesse o link abaixo e, em seguida, clique na Apostila do 40º Curso de Canto Litúrgico (pág. 17):"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 111,
+      "momento": "Final",
+      "extraido": {
+        "titulo": "Honra, Glória, Louvor Sempiterno",
+        "creditos": "Texto: Amelia Rodrigues; Melodia Alemã",
+        "autores": [
+          "Amelia Rodrigues",
+          "Melodia Alemã"
+        ],
+        "textoOriginal": "**Honra, Glória, Louvor Sempiterno** — Texto: Amelia Rodrigues; Melodia Alemã"
+      },
+      "youtube": {
+        "videoId": "AGNwa_F37VA",
+        "titulo": "Honra glória louvor sempiterno 🎹🎤 (Cifra) | Solenidade de Nosso Senhor Jesus Cristo Rei do Universo",
+        "canal": "Luis Dal'Ava",
+        "url": "https://www.youtube.com/watch?v=AGNwa_F37VA",
+        "score": 0.457,
+        "links": [
+          {
+            "url": "https://www.youtube.com/channel/UCdmbRmA3m4NH5QsYP6-cpYw",
+            "tipo": "Video",
+            "rotulo": "Se inscreva em meu canal:"
+          },
+          {
+            "url": "https://www.facebook.com/luisdalavamusico/",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Curta minha página oficial (Luis Dal’ava música e liturgia):"
+          },
+          {
+            "url": "https://mega.nz/file/Rp1SVJIS#57tZfRlzK8rVKqDg8kKabe9bh7AcrZG7Pu7K245Fruc",
+            "tipo": "Partitura",
+            "rotulo": "Link da Partitura"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 112,
+      "momento": "Final",
+      "extraido": {
+        "titulo": "Glória, louvor e honra a ti",
+        "creditos": "Letra e Música: Nicolau Vale",
+        "autores": [
+          "Nicolau Vale"
+        ],
+        "textoOriginal": "**Glória, louvor e honra a ti** — Letra e Música: Nicolau Vale"
+      },
+      "youtube": {
+        "videoId": "1jBRgd0vPjc",
+        "titulo": "Hinário Litúrgico II: Glória, louvor e honra a ti - Nicolau Vale",
+        "canal": "Anderson Felipe",
+        "url": "https://www.youtube.com/watch?v=1jBRgd0vPjc",
+        "score": 0.612,
+        "links": []
+      }
+    },
+    {
+      "ordem": 113,
+      "momento": "Final",
+      "extraido": {
+        "titulo": "Seu nome é Jesus Cristo",
+        "creditos": "Letra e Música: Jadiel Barbosa",
+        "autores": [
+          "Jadiel Barbosa"
+        ],
+        "textoOriginal": "**Seu nome é Jesus Cristo** — Letra e Música: Jadiel Barbosa"
+      },
+      "youtube": {
+        "videoId": "4pQah4c92OM",
+        "titulo": "SEU NOME É JESUS CRISTO",
+        "canal": "Emerson Sbardelotti",
+        "url": "https://www.youtube.com/watch?v=4pQah4c92OM",
+        "score": 0.55,
+        "links": []
+      }
+    },
+    {
+      "ordem": 114,
+      "momento": "Final",
+      "extraido": {
+        "titulo": "Jesus, Rei tão admirável",
+        "creditos": "Hino da Liturgia das Horas; Música: Mônica Siqueira",
+        "autores": [
+          "Hino da Liturgia das Horas",
+          "Mônica Siqueira"
+        ],
+        "textoOriginal": "**Jesus, Rei tão admirável** — Hino da Liturgia das Horas; Música: Mônica Siqueira"
+      },
+      "youtube": {
+        "videoId": "t2useVVLOTw",
+        "titulo": "JESUS Rei tão admirável- Hino Liturgia das Horas - Solenidade de CRISTO Rei do Universo",
+        "canal": "Mônica Siqueira",
+        "url": "https://www.youtube.com/watch?v=t2useVVLOTw",
+        "score": 0.683,
+        "links": [
+          {
+            "url": "https://drive.google.com/drive/folders/1UcAZ3NP6I_hD4-jQbs-BMJY_9WUz0RVQ?usp=sharing",
+            "tipo": "Cifra",
+            "rotulo": "Confira a cifra no hinário do tempo comum que pode ser baixado aqui:"
+          },
+          {
+            "url": "https://youtu.be/kU3h6Rgjh8s",
+            "tipo": "Video",
+            "rotulo": "O Cordeiro que foi imolado -"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=P5FNz_QeTLU",
+            "tipo": "Video",
+            "rotulo": "Senhor que viestes para procurar quem estava perdido -"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=Ce75Ra29EMQ",
+            "tipo": "Video",
+            "rotulo": "Glória in excelsis DEO -"
+          },
+          {
+            "url": "https://youtu.be/n-mTn5QC2qc",
+            "tipo": "Video",
+            "rotulo": "Eis que vos dei a para ser a luz das nações (será postado dia 16) -"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=IDaHZF2T4ck",
+            "tipo": "Video",
+            "rotulo": "O Senhor em seu trono reina para sempre -"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=4hZEsWflKW0",
+            "tipo": "Video",
+            "rotulo": "JESUS, Rei tão admirável -"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 115,
+      "momento": "Final",
+      "extraido": {
+        "titulo": "Por melhor que seja alguém",
+        "creditos": "Letra: Sl 145; Música: Waldeci Farias",
+        "autores": [
+          "Waldeci Farias"
+        ],
+        "textoOriginal": "**Por melhor que seja alguém** — Letra: Sl 145; Música: Waldeci Farias"
+      },
+      "youtube": {
+        "videoId": "HypWds9vNN8",
+        "titulo": "Por melhor que seja alguém (n. 475)",
+        "canal": "Pastoral da Comunicação - Diocese de Erexim",
+        "url": "https://www.youtube.com/watch?v=HypWds9vNN8",
+        "score": 0.524,
+        "links": []
+      }
+    },
+    {
+      "ordem": 116,
+      "momento": "Final",
+      "extraido": {
+        "titulo": "Jesus Cristo é o Senhor",
+        "creditos": "Monsenhor Jonas Abib",
+        "autores": [
+          "Monsenhor Jonas Abib"
+        ],
+        "textoOriginal": "**Jesus Cristo é o Senhor** — Monsenhor Jonas Abib"
+      },
+      "youtube": {
+        "videoId": "Z_S0hEPnPFI",
+        "titulo": "Monsenhor Jonas Abib - Jesus Cristo é o Senhor",
+        "canal": "Paulinas-COMEP",
+        "url": "https://www.youtube.com/watch?v=Z_S0hEPnPFI",
+        "score": 0.764,
+        "links": [
+          {
+            "url": "http://bit.ly/PaulinasCOMEPYouTube",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "Inscreva-se no canal da Paulinas-COMEP:"
+          },
+          {
+            "url": "https://bfan.link/cancoes-para-orar-vol-6.yde",
+            "tipo": "Audio/Playback",
+            "rotulo": "O álbum \"Canções para orar 6” está disponível nas plataformas digitais:"
+          },
+          {
+            "url": "http://www.paulinas.org.br/comep",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "Site:"
+          },
+          {
+            "url": "https://www.facebook.com/paulinascomep.gravadora",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Facebook:"
+          },
+          {
+            "url": "https://instagram.com/paulinascomep",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Instagram:"
+          },
+          {
+            "url": "https://www.youtube.com/paulinascomep",
+            "tipo": "Video",
+            "rotulo": "YouTube:"
+          },
+          {
+            "url": "https://twitter.com/paulinascomep",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Twitter:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 117,
+      "momento": "Final",
+      "extraido": {
+        "titulo": "A luz brilhou",
+        "creditos": "Letra e Música: Frei Fabreti",
+        "autores": [
+          "Frei Fabreti"
+        ],
+        "textoOriginal": "**A luz brilhou** — Letra e Música: Frei Fabreti"
+      },
+      "youtube": {
+        "videoId": "lcMWvOLj-2A",
+        "titulo": "Solenidade de Cristo Rei - Canto de Envio - A Luz Brilhou",
+        "canal": "Fr. Fabrício Andreosa",
+        "url": "https://www.youtube.com/watch?v=lcMWvOLj-2A",
+        "score": 0.516,
+        "links": []
+      }
+    },
+    {
+      "ordem": 118,
+      "momento": "Final",
+      "extraido": {
+        "titulo": "Jesus Cristo, esperança do mundo",
+        "creditos": "Letra: Edmundo Reinhart e João Carlos Gottinar; Música: Sílvio Meincke",
+        "autores": [
+          "Edmundo Reinhart e João Carlos Gottinar",
+          "Sílvio Meincke"
+        ],
+        "textoOriginal": "**Jesus Cristo, esperança do mundo** — Letra: Edmundo Reinhart e João Carlos Gottinar; Música: Sílvio Meincke"
+      },
+      "youtube": {
+        "videoId": "ktRaG3dMH_4",
+        "titulo": "Jesus Cristo, esperança do mundo",
+        "canal": "Cantos do Hinário Litúrgico da CNBB - Topic",
+        "url": "https://www.youtube.com/watch?v=ktRaG3dMH_4",
+        "score": 0.737,
+        "links": []
+      }
+    }
+  ],
+  "naoCasados": [
+    {
+      "ordem": 17,
+      "momento": "Abertura",
+      "titulo": "O Cordeiro que foi imolado",
+      "creditos": "Letra: Gradual Romano / Missal Romano e Liturgia das Horas; Música: Marcela Buback"
+    },
+    {
+      "ordem": 39,
+      "momento": "Salmo",
+      "titulo": "Salmo 22 (23) - O Senhor é o pastor que me conduz; não me falta coisa alguma.",
+      "creditos": "Música: (refrão) Ir. Maria Fortunata - (estrofes): Pe. José Weber, SVD"
+    },
+    {
+      "ordem": 42,
+      "momento": "Salmo",
+      "titulo": "Salmo 22 (23) - O Senhor é o pastor que me conduz; não me falta coisa alguma.",
+      "creditos": "Música: Paulo Neto"
+    },
+    {
+      "ordem": 45,
+      "momento": "Salmo",
+      "titulo": "Salmo 22 (23) - O Senhor é o pastor que me conduz; não me falta coisa alguma.",
+      "creditos": "Música: Vanessa Piaz"
+    },
+    {
+      "ordem": 53,
+      "momento": "Aclam. ao Evangelho",
+      "titulo": "É bendito aquele que vem vindo",
+      "creditos": "Música: Frei Fabreti, OFM"
+    },
+    {
+      "ordem": 81,
+      "momento": "Comunhão",
+      "titulo": "O Filho do Homem virá",
+      "creditos": "Letra e Música: Frei Joel Postma"
+    },
+    {
+      "ordem": 82,
+      "momento": "Comunhão",
+      "titulo": "Cristo Rei do Universo (Como pastor, é Deus que vem chegando)",
+      "creditos": "Letra e Música: Frei Luiz Turra, OFMCap."
+    }
+  ],
+  "videosSobrando": [
+    {
+      "id": "At3-ZGL2Nuw",
+      "title": "The Lord is my shepherd (Responsorial Psalm)",
+      "channel": "Edições CNBB"
+    },
+    {
+      "id": "auWYupu7g-E",
+      "title": "SOLENIDADE DE CRISTO REI",
+      "channel": "PN LITURGIA CATÓLICA"
+    },
+    {
+      "id": "iH3MDKJI8qs",
+      "title": "Aleluia, aleluia - Cristo Rei (Aclamação ao Evangelho)",
+      "channel": "Edições CNBB"
+    },
+    {
+      "id": "fsj8K7ayVxg",
+      "title": "Cristo Rei",
+      "channel": "Cantos do Hinário Litúrgico da CNBB - Topic"
+    },
+    {
+      "id": "_M3XySG8ru0",
+      "title": "Cristo Rei do Universo – Último Domingo do Ano Litúrgico – Solenidade de Cristo Rei",
+      "channel": "Paulinas-COMEP - Músicas Litúrgicas"
+    },
+    {
+      "id": "0zeYSEPKlGo",
+      "title": "Nosso Senhor Jesus Cristo, Rei do Universo - Em verdade eu vos digo",
+      "channel": "Fabiana Pieczarka"
+    },
+    {
+      "id": "OkjKk2qB54o",
+      "title": "Cristo Rei do Universo | O Senhor Reinará – Antífona de Comunhão",
+      "channel": "Douglas Assumpção"
+    },
+    {
+      "id": "jF4wJodZ1u4",
+      "title": "Coral Palestrina de Curitiba - O amor é a tua lei (Cantos da Semana Santa)",
+      "channel": "Paulinas-COMEP"
+    }
+  ]
+}

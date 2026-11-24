@@ -6,6 +6,35 @@ ao finalizar tarefas relevantes. Para o funcionamento em si, ver `docs/frontend.
 
 ## Entregue recentemente
 
+- **Cadastro automatizado de cantos — 2ª importação (Cristo Rei, 2026-11-22)**:
+  - **118 itens**: **107 criados** (`rascunho`+`sugestao`+`naoListar`) e **11 enriquecidos**
+    (inclusive cantos do post anterior, como “Bendito sejas, Senhor Deus!”).
+  - **1 canto da 34ª semana** (“O Senhor vai falar-nos de paz”) vinculado a
+    `tc-s34-dom` + `tempo-comum-34`, **não** a `cristo-rei`, via `vinculos.json` (mecanismo
+    interino até a liturgia/antífonas existirem).
+  - **1 mesclagem**: “Jesus Cristo ontem, hoje e sempre” (Abertura/Final) unificado em um
+    canto com dois vídeos/momentos.
+  - QA: **0 duplicatas** no lote; 1 par de versões intencionais (Sl 28 × Sl 71).
+  - Docs: `docs/plans/cadastro-automatico-cantos/dados/2026-cristo-rei/` e
+    [`dados/INDICE.md`](plans/cadastro-automatico-cantos/dados/INDICE.md).
+
+- **Cadastro automatizado de cantos — primeira importação (33º Domingo do TC, 2026-11-15)**:
+  - Fluxo em `docs/plans/cadastro-automatico-cantos/`: extração do post do Instagram,
+    playlist do YouTube, casamento post ↔ vídeo, enriquecimento por descrições e cadastro.
+  - Scripts: `scripts/preparar-cantos-instagram.ts` (parser/casamento),
+    `scripts/extrair-descricoes-youtube.ts` (autores/refs/links das descrições),
+    `scripts/importar-cantos-instagram.ts` (dry-run/`--apply`, Prisma),
+    `scripts/limpar-links-duplicados.ts` (normalização YouTube/Drive) e
+    `scripts/auditar-cantos-similares.ts` (QA de deduplicação).
+  - Resultado: **95 cantos criados** (todos `rascunho`+`sugestao`+`naoListar`) e
+    **4 enriquecidos** (flags preservadas); **6 sem vídeo** com observação.
+  - Ajuste manual: “Anunciaremos teu Reino, Senhor!” complementado com **Pe. José Weber**
+    (letra, conforme título do vídeo) e anotado na observação.
+  - QA de similares: **0 duplicatas novas** (as 218 ocorrências de mesmo título são versões
+    intencionais); no BD antigo há 1 duplicata (#33/#34) e vídeos genéricos compartilhados.
+  - Runbook e análise: `docs/plans/cadastro-automatico-cantos/PROCESSO.md` e
+    `ANALISE-PRE-CADASTRO.md`.
+
 - **Home: acesso rápido aos dias próximos**:
   - Novo card **Acesso rápido** abaixo do hero, com carrossel horizontal mostrando **duas
     semanas**: do **domingo da semana atual** até o sábado da semana seguinte (14 dias,

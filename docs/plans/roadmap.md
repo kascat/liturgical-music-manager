@@ -69,7 +69,8 @@ marque-o como ✅ e mova o arquivo para `docs/plans/concluidos/`.
       [`conteudo-liturgico-por-dia.md`](conteudo-liturgico-por-dia.md) §9.
 - [ ] **Vínculo do canto a Comuns** (Comum dos Santos/Mártires/Pastores/Virgens) e
       **vínculo por ano par/ímpar** (ferial I/II), análogos ao A/B/C de `CantoDia`. Ver
-      [`conteudo-liturgico-por-dia.md`](conteudo-liturgico-por-dia.md) §7/§8.
+      [`conteudo-liturgico-por-dia.md`](conteudo-liturgico-por-dia.md) §7/§8 e a modelagem
+      provisória em [`cadastro-automatico-cantos/`](cadastro-automatico-cantos/README.md) §6.
 
 - [x] **Regra automática de Glória e Creio na lista do dia**: o Glória só aparece em
       **domingos, festas e solenidades**; o Creio só em **domingos e solenidades** — a
@@ -81,6 +82,12 @@ marque-o como ✅ e mova o arquivo para `docs/plans/concluidos/`.
 - [ ] **Busca full-text** de cantos (nome, letra, artistas) — hoje a busca é `contains`
       simples no Prisma. Obs.: a busca por nome/artistas/fonte já é **acento-insensível**
       (normalização em memória na rota `GET /api/cantos`).
+- [x] **Cadastro automatizado de cantos (Instagram + YouTube) — v1**: extração do post,
+      casamento com a playlist, enriquecimento por descrições e cadastro como
+      `rascunho`+`sugestao`+`naoListar`. Primeira importação (33º Domingo do TC): 95
+      criados + 4 enriquecidos. Scripts, runbook e análise em
+      [`cadastro-automatico-cantos/`](cadastro-automatico-cantos/README.md) (inclui a
+      necessidade de Comuns — ver §6 do README). Próximo: revisão humana e cifras.
 - [ ] Importação de cantos via `.docx`.
 - [ ] Editor rich text para cifras (mantendo monospace do Word) — hoje é `contenteditable`
       com negrito apenas.
