@@ -1,3 +1,5 @@
+> **Atualização 2026-11-24 (revisão de genéricos):** os 41 genéricos do 33º foram **desvinculados do dia/semana** e marcados como `genericoTempos=["tempo_comum"]`; os **58 próprios** continuam no dia/semana/conteúdo. Ver [`../revisao-genericos-2026-11-24.md`](../revisao-genericos-2026-11-24.md).
+
 # Revisão de vínculos — 33º Domingo do Tempo Comum (2026-11-15)
 
 **Data:** 2026-11-15 · **Dia:** `tc-s33-dom` · **Semana:** `tempo-comum-33` · **Ano:** A

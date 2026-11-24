@@ -1,13 +1,14 @@
 # Cadastro automatizado de cantos (Instagram + YouTube)
 
 **Status:** ✅ **duas importações realizadas**:
-- **33º Domingo do TC** (2026-11-15): 95 criados + 4 enriquecidos; **99 cantos revisados** e
-  liberados (`naoListar=false`), com **29 vínculos de semana**, **58 vínculos de conteúdo**,
-  5 sem vídeo e 35 opções genéricas/finais pendentes de confirmação. Ver
-  [`revisao-vinculos.md`](dados/2026-tempo-comum-33/revisao-vinculos.md).
-- **Cristo Rei** (2026-11-22): 107 criados + 11 enriquecidos; 1 mesclado; **1 canto da 34ª
-  semana** vinculado a `tc-s34-dom`/`tempo-comum-34` (não a `cristo-rei`) via
-  `vinculos.json`.
+- **33º Domingo do TC** (2026-11-15): 95 criados + 4 enriquecidos; **58 próprios** mantidos no
+  dia (54 completos + 4 sem vídeo), **41 genéricos** desvinculados do dia e marcados como
+  `genericoTempos=["tempo_comum"]`, **29 vínculos de semana**, **58 vínculos de conteúdo**.
+  Ver [`revisao-genericos-2026-11-24.md`](dados/revisao-genericos-2026-11-24.md).
+- **Cristo Rei** (2026-11-22): 107 criados + 11 enriquecidos; **80 próprios** (73 completos +
+  7 sem vídeo), **26 genéricos** do TC, **66 vínculos de conteúdo** e **10 incertos**
+  (`naoListar=true`); 1 mesclado; **1 canto da 34ª semana** em `tc-s34-dom`/`tempo-comum-34`.
+  Ver [`revisao-genericos-2026-11-24.md`](dados/revisao-genericos-2026-11-24.md).
 
 **Docs/scripts v1 completos** (extrair post/playlist, descrições, preparar, importar,
 limpar links, auditar). Aguardando **revisão humana**. Próximo passo: definir a estrutura

@@ -287,14 +287,15 @@ intencionais (autores/refs/vídeos diferentes).
   semana (“e durante a semana”), ou quando a decisão humana confirmar.
 - **Tempo (genérico)**: quando o canto for **do tempo inteiro** (ex.: Advento, Quaresma,
   Tempo Comum) e não de um dia/semana específico, usar `Canto.genericoTempos` (um ou mais
-  slugs: `advento`, `quaresma`, `tempo_comum`, etc.). Ex.: canto fixo de missa que serve
-  para todo o Tempo Comum.
-  - **Não** criar vínculo de dia/semana só para “fazer aparecer”; o `genericoTempos` já
-    lista o canto em todos os dias daquele tempo.
-  - Se o canto for genérico **e** também aparecer em um dia específico, o vínculo de dia
-    pode ser mantido (é o mesmo canto enriquecido).
-  - Enquanto não houver liturgia/antífonas, usar `vinculos.json` (`genericoTempos`) ou
-    observação “avaliar genérico do tempo”.
+  slugs: `advento`, `quaresma`, `tempo_comum`, etc.). Ex.: canto fixo de missa / preces de
+  ofertório que servem para todo o Tempo Comum.
+  - **Genérico conhecido:** **remover** vínculos de dia/semana, adicionar `genericoTempos`
+    e **listar** (`naoListar=false`). Não manter o canto “preso” a um domingo só porque veio
+    num post.
+  - **Incerto (genérico × específico):** **não** criar vínculo de dia/semana/tempo; manter
+    `naoListar=true`, `rascunho=true`, `sugestao=true` e explicar em `observacoes`.
+  - Se o canto for genérico **e** também aparecer em um dia específico por outra fonte,
+    o vínculo de dia pode ser mantido (é o mesmo canto enriquecido).
 - **Repetição entre posts**: o mesmo canto pode aparecer em semanas/domingos diferentes.
   **Enriquecer** o canto existente (mais dias/semana/tempo) e **não duplicar**. Se for
   genérico do tempo, adicionar o tempo em `genericoTempos`.
@@ -339,6 +340,11 @@ letrista/compositor. Regra:
 - **Canto novo**: `rascunho = true`, `sugestao = true`, `naoListar = true`.
 - **Canto existente enriquecido**: **não alterar** flags atuais; apenas acrescentar
   links/vínculos e observação.
+- **Marcação final após revisão**:
+  - próprio do dia ou **genérico conhecido** → `naoListar=false`; `rascunho/sugestao` podem
+    ficar `true` se faltar vídeo/verificação;
+  - **incerto** → `naoListar=true` + `rascunho=true` + `sugestao=true`, com o motivo na
+    observação (é a lista filtrável no admin).
 - `observacoes` (anexar, nunca sobrescrever):
   ```
   [auto <AAAA-MM-DD>] Fonte: <post URL>. Momento: <...>. Créditos: <linha original>.
@@ -634,10 +640,30 @@ Para posts que **não são todos do mesmo dia**, criar `vinculos.json` na pasta 
 
 #### Letra/cifra das descrições
 
-- O processo **não** grava a letra/cifra da descrição em `Canto.cifra`; usa a descrição
-  para autores/referências/links e casamento.
-- Captura de letra/cifra fica para a fase seguinte (junto com cifras/partituras), com
-  conferência — descrições misturam letra, créditos, links e textos de outros cantos.
+- Se a descrição tiver a **letra/cifra completa e inequívoca do canto**, **pode** preencher
+  `Canto.cifra` (limpando título/créditos/links ao redor) e registrar em `observacoes`
+  (“extraída da descrição do vídeo; conferir formatação/tonalidade”).
+- Se for trecho, crédito, letra de outro canto ou ambíguo: **não** preencher; deixar
+  pendente/observação.
+- Exemplo validado: “Salmo 127 — Felizes os que temem o Senhor” (Reginaldo Veloso, `#227`),
+  cifra/letra extraída da descrição e vinculada ao salmo do 33º (Ano A).
+- Ao revisar cantos já cadastrados, reconsiderar a descrição local e **ajustar a
+  observação** se necessário.
+
+---
+
+### 15.2 Revisão de genéricos × específicos (2026-11-24)
+
+- **33º Domingo:** **58 próprios** mantidos no dia (54 completos + 4 sem vídeo), **41 genéricos
+  do TC** tiveram os vínculos de dia/semana removidos e receberam
+  `genericoTempos=["tempo_comum"]`; **29 vínculos de semana** e **58 de conteúdo** nos próprios.
+- **Cristo Rei:** **80 próprios** (73 completos + 7 sem vídeo), **26 genéricos do TC**, **66
+  vínculos de conteúdo** e **10 incertos** com `naoListar=true`/`rascunho`/`sugestao` para o
+  dono revisar (lista no relatório).
+- **`#227`** salmo de Reginaldo Veloso: cifra/letra extraída da descrição do vídeo.
+- **`#318`** “O Senhor vai falar-nos de paz”: mantido em `tc-s34-dom`/`tempo-comum-34` e
+  listado (vínculo confirmado pelo dono).
+- Relatório: [`dados/revisao-genericos-2026-11-24.md`](dados/revisao-genericos-2026-11-24.md).
 
 ---
 

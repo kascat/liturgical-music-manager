@@ -630,12 +630,14 @@ orações + Epístola + Evangelho; Natal Noite/Dia; fallback de Comum; herança 
 **Revisão do 33º Domingo (2026-11-24):**
 - Liturgia da semana 33 importada (7 dias `tc-s33-*` + 3 santos com JSON v3; faltam 4 santos
   sem JSON no staging). Total de teste: **272 itens / 17 dias + 7 Comuns**.
-- **99 cantos revisados**: **29 vínculos de semana** (antífonas de entrada/ofertório/comunhão),
-  **58 vínculos de conteúdo** (`CantoConteudo`), 5 refrão orante genéricos do TC, 5 sem vídeo,
-  todos com `naoListar=false`.
-- **35 opções genéricas/finais** ficaram **apenas no dia**, com observação “avaliar se é
-  genérico”; lista em
-  [`cadastro-automatico-cantos/dados/2026-tempo-comum-33/revisao-vinculos.md`](cadastro-automatico-cantos/dados/2026-tempo-comum-33/revisao-vinculos.md).
+- **33º Domingo:** **58 próprios** mantidos no dia (54 completos + 4 sem vídeo), **41 genéricos
+  do TC** desvinculados do dia/semana (agora em `genericoTempos`), **29 vínculos de semana** e
+  **58 de conteúdo**.
+- **Cristo Rei:** **80 próprios** (73 completos + 7 sem vídeo), **26 genéricos do TC**, **66
+  vínculos de conteúdo** e **10 incertos** mantidos com `naoListar=true`.
+- **`#227`** salmo de Reginaldo Veloso: cifra/letra extraída da descrição do vídeo.
+- **`#318`** “O Senhor vai falar-nos de paz”: mantido no 34º Domingo/semana e listado.
+- Relatório: [`cadastro-automatico-cantos/dados/revisao-genericos-2026-11-24.md`](cadastro-automatico-cantos/dados/revisao-genericos-2026-11-24.md).
 
 **Pendente:** revisar/importar todo o conteúdo, popular `categorias` de todos os santos,
 resolver `faltantes`/divergências, UI/admin completa, vínculo de cantos aos Comuns/conteúdo

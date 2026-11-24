@@ -103,6 +103,9 @@ npm run create-user       # tsx scripts/create-user.ts
 npm run test:liturgical   # motor do calendário litúrgico (funções puras)
 npm run test:regras-cantos  # regra de Glória/Creio na lista do dia
 
+# Importação inteligente de liturgia + cantos (skill/comando)
+# /importar-liturgia-cantos  → .opencode/skills/importacao-inteligente-liturgia-cantos/SKILL.md
+
 # Liturgia / conteúdo por dia (branch de liturgia)
 npm run liturgia:validar -- --dir=data/liturgia/conteudo
 npm run liturgia:importar -- --dir=data/liturgia/conteudo [--only=slug] [--apply]

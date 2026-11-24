@@ -76,4 +76,6 @@ docker exec liturgical-music-dev npm run test:liturgia-conteudo
 - UI: `/dia/[data]` mostra um bloco “Liturgia do dia” (colapsável) com o conteúdo do BD,
   badges A/B/C vs Par/Ímpar **conforme a dimensão real**, alternador **Latim/Vernáculo** por
   item com `textoLatim`, e **seletores de celebração/Comum** quando aplicável.
+- Cantos: a revisão dos lotes 33º/Cristo Rei separou **próprios** (dia/semana/conteúdo),
+  **genéricos do TC** (`genericoTempos`) e **incertos** (`naoListar=true`).
 - Mídia permanece fora da liturgia; será consumida pelo pipeline de cantos.

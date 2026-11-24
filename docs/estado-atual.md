@@ -19,10 +19,15 @@ ao finalizar tarefas relevantes. Para o funcionamento em si, ver `docs/frontend.
     faltarem vêm do dia principal (`origem=principal`).
   - **Amostra validada:** 8 dias + 7 Comuns = **199 itens** (Vigília Pascal, Natal Noite/Dia,
     Santo Agostinho via Comum, feria herdando do domingo, 33º Domingo e Cristo Rei).
-  - **33º Domingo revisado (2026-11-24):** liturgia da semana 33 importada (7 dias + 3 santos
-    com JSON v3), total de teste **272 itens / 17 dias + 7 Comuns**; **99 cantos** revisados —
-    29 vínculos de semana, 58 de conteúdo, 5 refrão orante genéricos, 5 sem vídeo e 35
-    opções genéricas/finais pendentes; todos com `naoListar=false`.
+  - **33º Domingo/Cristo Rei revisados (2026-11-24):** liturgia da semana 33 importada (7
+    dias + 3 santos com JSON v3), total de teste **272 itens / 17 dias + 7 Comuns**.
+    - **33º:** 58 próprios (54 completos + 4 sem vídeo), 41 genéricos do TC (dia/semana
+      removidos, `genericoTempos=tempo_comum`), 29 vínculos de semana, 58 de conteúdo.
+    - **Cristo Rei:** 80 próprios (73 completos + 7 sem vídeo), 26 genéricos do TC, 66 de
+      conteúdo e **10 incertos** com `naoListar=true`.
+    - **`#227`** (salmo de Reginaldo Veloso): cifra/letra extraída da descrição do vídeo.
+    - **`#318`** (“O Senhor vai falar-nos de paz”): mantido no 34º Domingo/semana e agora listado.
+    - Relatório: `docs/plans/cadastro-automatico-cantos/dados/revisao-genericos-2026-11-24.md`.
   - Conteúdo completo **não** foi importado: os JSONs ainda precisam de revisão. Inventário e
     operação em `docs/plans/liturgia-conteudo-local.md`; plano em
     `docs/plans/liturgia-comuns-e-vinculos.md`; revisão do 33º em

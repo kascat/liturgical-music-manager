@@ -118,8 +118,14 @@ Para cada canto, usar a **liturgia do dia** + o momento/seção + o texto/crédi
 - **Múltiplos dias na mesma data**: vincular ao dia que o post nomeia; se o dia selecionado não
   tiver leituras, o **dia principal** preenche (origem `principal`), mas isso **não** muda o
   vínculo do canto.
-- **Dúvida** (não sabe se é do dia/semana/tempo/Comum): manter `naoListar=true`, explicar em
-  `observacoes` e listar no relatório.
+- **Genérico conhecido** (ex.: preces de ofertório genéricas, refrão orante, hino do tempo):
+  **não** vincular ao dia/semana; usar `genericoTempos` (ex.: `tempo_comum`) e **listar**.
+  Se o canto já tinha vínculo de dia vindo de uma sugestão, **remover**.
+- **Incerto** (não sabe se é genérico ou específico): **não vincular** a dia/semana/tempo;
+  manter `naoListar=true`, `rascunho=true`, `sugestao=true`, explicar em `observacoes` o que
+  verificar e listar no relatório. Não “chutar” vínculo.
+- **Dúvida de dia/semana/Comum específico:** mesma regra — sem vínculo, `naoListar=true`,
+  detalhes na observação.
 
 ### 3.2 Sinais para decidir
 
@@ -130,7 +136,30 @@ Para cada canto, usar a **liturgia do dia** + o momento/seção + o texto/crédi
 - Descrição do vídeo (letra/cifra/refs/links) — interpretar, não copiar cegamente.
 - `CantoDia.anos`/`paridades` quando o conteúdo varia por ciclo/paridade.
 
-### 3.3 Deduplicação
+### 3.3 Genérico × específico — regra prática
+
+- **Antífona/salmo/aclamacão/evangelho do dia** → específico; `CantoDia`; conteúdo; listar.
+- **Antífona repetida na semana (TC)** → específico; dia + semana; conteúdo; listar.
+- **Preces de ofertório e hinos gerais** (ex.: “Bendito sejas…”, “Bendito seja Deus Pai”,
+  “Que poderei retribuir”, “Ide pelo mundo”, refrão orante) → **genérico do tempo**; sem
+  dia/semana; `genericoTempos`; listar.
+- **Hinos próprios da celebração** (ex.: Cordeiro imolado e “O Senhor em seu trono” em Cristo
+  Rei; “Viva Cristo Rei”; “Hino a Cristo Rei”) → específico; dia; listar.
+- **Não decidiu?** Incerto → sem vínculo; `naoListar=true`; observação.
+
+### 3.4 Letra/cifra da descrição do vídeo
+
+- Se a descrição tiver a **letra/cifra completa e inequívoca do canto**, pode preencher
+  `Canto.cifra` (limpando título/créditos/links ao redor) e registrar em `observacoes`
+  (“extraída da descrição do vídeo; conferir formatação/tonalidade”).
+- Se for **trecho, crédito, letra de outro canto ou ambíguo**, **não** preencher: deixar
+  pendente/observação.
+- Exemplo validado: “Salmo 127 — Felizes os que temem o Senhor” (Reginaldo Veloso, `#227`) —
+  cifra/letra extraída da descrição do vídeo e vinculada ao salmo do 33º (Ano A).
+- Ao revisar cantos já cadastrados, reconsiderar a descrição local e **ajustar observação**
+  se a informação antiga estiver incompleta/incorreta.
+
+### 3.5 Deduplicação
 
 - VideoId já vinculado → mesmo canto.
 - Título + crédito/autor → mesmo canto; versões com crédito/ref diferente → cantos distintos.
@@ -143,11 +172,14 @@ Para cada canto, usar a **liturgia do dia** + o momento/seção + o texto/crédi
 1. `cantos:importar` em **dry-run**; revisar relatório/decisão.
 2. `--apply` com backup; `cantos:limpar-links`; auditar similares.
 3. **Novos cantos**: `rascunho=true`, `sugestao=true`, `naoListar=true` inicialmente.
-4. **Só desmarcar `naoListar`** quando:
-   - o dia/semana/tempo/Comum estiver decidido com segurança;
-   - a liturgia que fundamenta o vínculo estiver importada/conferida;
-   - o vídeo/links não comprometerem a identificação.
-   Em dúvida, manter `naoListar=true` e reportar.
+4. **Marcação final**:
+   - **próprio** ou **genérico conhecido** → `naoListar=false`; `rascunho=false` e
+     `sugestao=false` (exceto sem vídeo/verificação pendente, que pode manter
+     `rascunho/sugestao=true`);
+   - **incerto** → `naoListar=true`, `rascunho=true`, `sugestao=true`, com detalhes na
+     observação. É a lista que o dono filtra no admin.
+   - Só desmarcar `naoListar` quando o dia/semana/tempo/Comum estiver decidido e a liturgia
+     que fundamenta o vínculo estiver importada/conferida.
 5. `rascunho`/`sugestao` são marcadores de revisão; não ocultam. Use-os para o dono filtrar.
 6. Registrar no relatório:
    - criados/enriquecidos/ignorados;
