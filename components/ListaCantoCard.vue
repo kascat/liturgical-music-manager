@@ -9,10 +9,10 @@
             v-if="temMidia"
             type="button"
             class="btn btn-ghost btn-ghost-info btn-sm"
-            title="Áudios e vídeos"
-            aria-label="Áudios e vídeos"
+            title="Ouvir áudios e vídeos"
+            aria-label="Ouvir áudios e vídeos"
             @click="$emit('abrir-midia')"
-          ><Icon name="mdi:play-box-multiple-outline" /> Áudios e vídeos</button>
+          ><Icon name="mdi:play-box-multiple-outline" /> Ouvir</button>
           <NuxtLink
             :to="`/canto/${canto.id}`"
             target="_blank"

@@ -16,6 +16,7 @@ export default defineEventHandler(async (event) => {
         fonteBiblica: true,
         rascunho: true,
         sugestao: true,
+        naoListar: true,
         ritmo: true,
         observacoes: true,
         tempos: true,
@@ -23,7 +24,7 @@ export default defineEventHandler(async (event) => {
         genericoTempos: true,
         semanas: true,
         links: { select: { id: true, url: true, tipo: true, descricao: true, exibirVisualizacao: true, exibirPartitura: true } },
-        dias: { select: { diaId: true, anos: true } },
+        dias: { select: { diaId: true, anos: true, paridades: true } },
       },
     })
     if (!canto) throw createError({ statusCode: 404, statusMessage: 'Canto não encontrado' })

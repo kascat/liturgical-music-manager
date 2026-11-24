@@ -80,7 +80,7 @@ async function carregar(p = pagina.value) {
         busca: busca.value || undefined,
         tempo: filtroTempo.value || undefined,
         momento: filtroMomento.value || undefined,
-        rascunho: 'false',
+        naoListar: 'false',
         sugestao: 'false',
         pagina: p,
         porPagina,

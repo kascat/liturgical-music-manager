@@ -537,8 +537,8 @@ ao finalizar tarefas relevantes. Para o funcionamento em si, ver `docs/frontend.
   momento continua por canto (`Canto.momentos`).
 - **Ajustes de UX recentes**: ordem dos blocos no **mobile** em `/canto/[id]` (letra/cifra →
   vídeo → links → outras informações); novos links de **Partitura** já entram com **"Exibir"
-  marcado** (`LinksInput`); botão **"Áudios e vídeos"** da `/lista` não quebra linha com
-  título grande.
+  marcado** (`LinksInput`); botão **"Ouvir"** (antes "Áudios e vídeos") da `/lista` não
+  quebra linha com título grande.
 - **Modo Partitura + mídia embutida** (plano `docs/plans/concluidos/modo-partitura-e-midia.md`):
   - `utils/media.ts` normaliza URLs para embed (Drive `/view`/`/edit`/`open?id=` →
     `/preview`; PDFs diretos; Google Docs) — `MediaEmbed` e `PartituraEmbed` usam.

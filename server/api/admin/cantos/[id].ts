@@ -20,6 +20,7 @@ export default defineEventHandler(async (event) => {
         fonteBiblica: body.fonteBiblica || null,
         rascunho: body.rascunho ?? false,
         sugestao: body.sugestao ?? false,
+        naoListar: body.naoListar ?? false,
         tempos: JSON.stringify(body.tempos || []),
         momentos: JSON.stringify(body.momentos || []),
         genericoTempos: JSON.stringify(body.genericoTempos || []),
@@ -33,7 +34,12 @@ export default defineEventHandler(async (event) => {
     const dias = parseDiasPayload(body)
     if (dias.length) {
       await prisma.cantoDia.createMany({
-        data: dias.map((d) => ({ cantoId: id, diaId: d.diaId, anos: JSON.stringify(d.anos) })),
+        data: dias.map((d) => ({
+          cantoId: id,
+          diaId: d.diaId,
+          anos: JSON.stringify(d.anos),
+          paridades: JSON.stringify(d.paridades),
+        })),
       })
     }
 

@@ -53,8 +53,9 @@ repensada.
    acesso ao banco → resposta. Sem regra de negócio litúrgica nelas.
 3. **Datas sempre em UTC** no motor litúrgico (`Date.UTC`, hora 12:00) para evitar
    bugs de fuso. No frontend, o fuso é tratado com offset fixo UTC-3 (Brasil).
-4. **Arrays (artistas, tempos, momentos, genericoTempos, `CantoDia.anos`, cantos de lista)
-   são gravados como JSON-string** no SQLite (campos `TEXT`), não como relacionamentos.
+4. **Arrays (artistas, tempos, momentos, genericoTempos, `CantoDia.anos`,
+   `CantoDia.paridades`, cantos de lista) são gravados como JSON-string** no SQLite
+   (campos `TEXT`), não como relacionamentos.
    Use `JSON.parse`/`JSON.stringify` (com fallback tolerante) ao ler/gravar.
 5. **Filtros no Prisma sobre JSON-string** usam `contains: '"valor"'` (token com aspas).
 6. **Nomes de campos/rotas/valores de enum em inglês (slugs)**; **textos de UI em pt-BR**.
@@ -287,6 +288,14 @@ Variáveis principais em `:root`:
   (`SEMANAS`, com slug estável) — não há tabela de semanas; os vínculos são
   `DiasLiturgicos.semanaSlug` (string) e `Canto.semanas` (JSON-string de slugs), no padrão
   de `Canto.genericoTempos`.
+- **Visibilidade dos cantos**: `Canto.naoListar` oculta o canto de **todas as listagens
+  públicas** (busca e tela do dia), mantendo o acesso direto `/canto/:id`. `Canto.rascunho`
+  (Pendente) é apenas marcador interno e **não** filtra listagens. `Canto.tempos` está
+  **deprecado** — usar `genericoTempos`.
+- **Filtro por ano/paridade no dia**: `CantoDia.anos` (`A`/`B`/`C`) e
+  `CantoDia.paridades` (`Par`/`Ímpar`). Vazio ou todos = passa; caso contrário, precisa
+  conter o valor da data. As duas dimensões são aplicadas em **AND**. Helpers em
+  `utils/liturgia.ts` (`anosPermitem`, `paridadesPermitem`, `formatarRestricaoAnos`).
 - `Calendario` é a tabela de associação `data → diaLiturgico`, com `@@unique([data, diaLiturgicoId])`.
   É **gerada pelo algoritmo** (lazy: na primeira consulta de um ano, popula o ano inteiro).
 - `DiasLiturgicos`: campos-chave `slug` (**único e estável** — código de resolução das

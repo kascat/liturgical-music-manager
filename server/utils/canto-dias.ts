@@ -1,24 +1,41 @@
+import { ANOS_LITURGICOS, PARIDADES_ANO } from '~/utils/liturgia'
+
 /**
  * Normaliza o payload de dias litúrgicos de um canto.
  *
- * Formato novo: `dias: { diaId: number; anos: string[] }[]`
- * Formato antigo (retrocompatível): `diasIds: number[]` → anos vazio (todos).
+ * Formato novo: `dias: { diaId: number; anos: string[]; paridades: string[] }[]`
+ * Formato antigo (retrocompatível): `diasIds: number[]` → anos/paridades vazios (todos).
  *
- * `anos` vazio significa "aparece em todos os anos litúrgicos (A/B/C)".
+ * `anos` vazio (ou A,B,C) significa "aparece em todos os anos litúrgicos".
+ * `paridades` vazio (ou Par,Ímpar) significa "aparece em anos pares e ímpares".
  */
-export function parseDiasPayload(body: any): { diaId: number; anos: string[] }[] {
+export interface DiaPayload {
+  diaId: number
+  anos: string[]
+  paridades: string[]
+}
+
+function normalizarLista(valores: unknown, permitidos: readonly string[]): string[] {
+  if (!Array.isArray(valores)) return []
+  return Array.from(
+    new Set(valores.filter((v): v is string => typeof v === 'string' && permitidos.includes(v)))
+  )
+}
+
+export function parseDiasPayload(body: any): DiaPayload[] {
   if (Array.isArray(body?.dias)) {
     return body.dias
       .map((d: any) => ({
         diaId: Number(d?.diaId),
-        anos: Array.isArray(d?.anos) ? d.anos.filter((a: any) => typeof a === 'string') : [],
+        anos: normalizarLista(d?.anos, ANOS_LITURGICOS),
+        paridades: normalizarLista(d?.paridades, PARIDADES_ANO),
       }))
-      .filter((d: { diaId: number }) => Number.isInteger(d.diaId))
+      .filter((d: DiaPayload) => Number.isInteger(d.diaId))
   }
   if (Array.isArray(body?.diasIds)) {
     return body.diasIds
-      .map((diaId: any) => ({ diaId: Number(diaId), anos: [] as string[] }))
-      .filter((d: { diaId: number }) => Number.isInteger(d.diaId))
+      .map((diaId: any) => ({ diaId: Number(diaId), anos: [] as string[], paridades: [] as string[] }))
+      .filter((d: DiaPayload) => Number.isInteger(d.diaId))
   }
   return []
 }
