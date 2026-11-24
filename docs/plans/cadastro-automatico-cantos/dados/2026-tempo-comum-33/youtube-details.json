@@ -1,0 +1,2200 @@
+{
+  "fonte": "yt-dlp --skip-download --dump-json",
+  "videos": 100,
+  "indisponiveis": [
+    {
+      "id": "P9Qor7rpM3M",
+      "motivo": "Video unavailable"
+    },
+    {
+      "id": "5h94GWT815I",
+      "motivo": "Video unavailable"
+    }
+  ],
+  "itens": [
+    {
+      "id": "kaX7By2bUwQ",
+      "title": "Confiemo-nos ao Senhor! (Refrão Orante)",
+      "channel": "Edições CNBB",
+      "desc_len": 222,
+      "autores": [],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "mXytadlYA_w",
+      "title": "CRISTO, DO MUNDO A LUZ, REFRÃO ORANTE",
+      "channel": "CPA CANTOS LITÚRGICOS",
+      "desc_len": 259,
+      "autores": [],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "jtGSxV72x9Y",
+      "title": "O Reino de Deus",
+      "channel": "Coro Edipaul - Topic",
+      "desc_len": 198,
+      "autores": [
+        "O Reino de Deus",
+        "Taizé"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "446OVUdCjMc",
+      "title": "Louvarei a Deus (Refrão Orante)",
+      "channel": "Edições CNBB",
+      "desc_len": 222,
+      "autores": [],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "wRSFcc8r2VI",
+      "title": "MESMO AS TREVAS (Taizé)",
+      "channel": "Canto Arquidiocese de Goiânia",
+      "desc_len": 183,
+      "autores": [],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "y3rkWuHAFpE",
+      "title": "De paz são meus pensamentos (Canto de Abertura)",
+      "channel": "Edições CNBB",
+      "desc_len": 222,
+      "autores": [],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "WOnO2W9y_uw",
+      "title": "Meus pensamentos são de paz (Entrada, 33º Domingo do Tempo Comum)",
+      "channel": "Frei Wanderson, O. Carm. - Música Litúrgica",
+      "desc_len": 899,
+      "autores": [
+        "Frei Wanderson Luiz Freitas, O. Carm"
+      ],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://drive.google.com/file/d/1WJKkQTJl2lYxhDyuNhsZvRRjL8uJVYg2/view?usp=sharing",
+          "tipo": "Partitura",
+          "rotulo": "Partitura"
+        }
+      ]
+    },
+    {
+      "id": "y0mnyE8Krj4",
+      "title": "Entrada 33o Domingo - São de paz meus pensamentos  - Pe. José Weber",
+      "channel": "Delphim Rezende Porto",
+      "desc_len": 927,
+      "autores": [],
+      "referencias": [
+        "Jr 29, 11",
+        "Sl 33"
+      ],
+      "links": [
+        {
+          "url": "https://hinariocatolico.com.br",
+          "tipo": "Partitura",
+          "rotulo": " Hinário Católico e encontre partituras e materiais de apoio para preparar o canto em sua comunidade"
+        }
+      ]
+    },
+    {
+      "id": "MH9BLIGfbhU",
+      "title": "Meus pensamentos são de paz – 33.º Domingo do Tempo Comum – Entrada",
+      "channel": "Gílson Celerino",
+      "desc_len": 944,
+      "autores": [
+        "Gílson Celerino"
+      ],
+      "referencias": [
+        "Jr 29,11.12.14",
+        "Sl 84"
+      ],
+      "links": [
+        {
+          "url": "https://drive.google.com/open?id=1gvcVQCbWjaxjh7kl5PbHe3yZzEYBE2dl&authuser=gilsoncelerino%40gmail.com&usp=drive_fs",
+          "tipo": "Drive (indefinido)",
+          "rotulo": ""
+        }
+      ]
+    },
+    {
+      "id": "RJ9GcC-9PB4",
+      "title": "ENTRADA | 33º Domingo do Tempo Comum e durante a Semana - Antífona: Meus pensamentos são de paz",
+      "channel": "Willian Damasceno",
+      "desc_len": 672,
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://www.cantodiario.com.br",
+          "tipo": "Cifra",
+          "rotulo": "Acesse este e outros cantos e músicas organizadas para as Missas de cada dia"
+        },
+        {
+          "url": "https://www.williandamasceno.com.br",
+          "tipo": "Cifra",
+          "rotulo": "Partituras, Cifras, Livro, Aulas, Cursos, Formação Litúrgica e outros materiais"
+        },
+        {
+          "url": "https://www.instagram.com/damasceno.will",
+          "tipo": "Social (ignorar)",
+          "rotulo": "📸 Instagram"
+        },
+        {
+          "url": "https://www.facebook.com/damasceno.will",
+          "tipo": "Social (ignorar)",
+          "rotulo": "📘 Facebook"
+        }
+      ]
+    },
+    {
+      "id": "4mtKW_DIJ7k",
+      "title": "[CANTO DE ENTRADA] | Meus Pensamentos São de Paz | Sugestão para o 33º Domingo Tempo Comum",
+      "channel": "Raquel Carpejani",
+      "desc_len": 1506,
+      "autores": [],
+      "referencias": [
+        "Jr 29,11.12.14",
+        "Sl 112 1-2.4-9"
+      ],
+      "links": [
+        {
+          "url": "https://drive.google.com/file/d/1M5reoRfZLq9WE0-yYKGZrNmW8ite345Z/view?usp=drivesdk",
+          "tipo": "Partitura+Cifra",
+          "rotulo": "Baixe a letra, cifra e partitura"
+        },
+        {
+          "url": "http://instagram.com/raquelrecado",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Instagram"
+        },
+        {
+          "url": "http://facebook.com/raquelrecado",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Facebook"
+        },
+        {
+          "url": "http://youtube.com/raquelrecado",
+          "tipo": "Video",
+          "rotulo": "YouTube"
+        },
+        {
+          "url": "https://chat.whatsapp.com/HZzzDvP3OVI9F5rKTi9XTp?mode=ems_copy_t",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Dicas para Cantores Católicos | Raquel Carpejani "
+        }
+      ]
+    },
+    {
+      "id": "QNby6qfYJeA",
+      "title": "Meus pensamentos são de paz (Mosteiro de São Bento - Vinhedo / SP)",
+      "channel": "Elaine Marchi",
+      "desc_len": 327,
+      "autores": [],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "pwQLmscJXpc",
+      "title": "Meus pensamentos são de paz | Antífona de Entrada | 33 º Domingo do Tempo Comum | com cifra | #missa",
+      "channel": "Vanessa Piaz",
+      "desc_len": 1246,
+      "autores": [],
+      "referencias": [
+        "Jr 11",
+        "Sl 84"
+      ],
+      "links": [
+        {
+          "url": "https://drive.google.com/drive/folders/1aCCsUii2lrD8qeElv1ijKN4JPUTiM_LE?usp=drive_link",
+          "tipo": "Partitura+Cifra",
+          "rotulo": "Partitura e cifra aqui"
+        }
+      ]
+    },
+    {
+      "id": "j-zBHEn6O5M",
+      "title": "Meus pensamentos são de paz | Canto de Entrada | Antífona | 33º Dom. Tempo Comum (ABC)",
+      "channel": "Vanessa Piaz",
+      "desc_len": 2347,
+      "autores": [],
+      "referencias": [
+        "Jr 29",
+        "Sl 84"
+      ],
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=uVQR20m2eSs",
+          "tipo": "Video",
+          "rotulo": "CANTO DE COMUNHÃO"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=0DmfWoR0ZFg",
+          "tipo": "Video",
+          "rotulo": "CANTO DE OFERTÓRIO"
+        },
+        {
+          "url": "https://drive.google.com/drive/folders/1wKrOL1Ckluj0f0EjHFHtN0MXI4-WRnuZ?usp=drive_link",
+          "tipo": "Partitura",
+          "rotulo": "Para ter acesso partitura,  acesse"
+        },
+        {
+          "url": "https://www.youtube.com/playlist?list=PL74vY-pZTk8KngTCfcn1NBTrkl8e9BpWY",
+          "tipo": "Video",
+          "rotulo": "e a salvação há de seguir os passos seus"
+        }
+      ]
+    },
+    {
+      "id": "TanylMVMbPs",
+      "title": "Meus pensamentos são de paz e não de aflição | Antífona de Entrada | 33º Domingo do Tempo Comum",
+      "channel": "Marcela Buback",
+      "desc_len": 938,
+      "autores": [
+        "Gradual Romano",
+        "Marcela Buback"
+      ],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://apoia.se/marcelabuback",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Torne-se um apoiador deste Canal"
+        },
+        {
+          "url": "https://musescore.com/user/508726/scores/7104705",
+          "tipo": "Partitura",
+          "rotulo": "PARTITURA E CIFRA"
+        },
+        {
+          "url": "https://www.instagram.com/marcelabubackdelantonio/?hl=pt-br",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Instagram @marcelabubackdelantonio"
+        },
+        {
+          "url": "https://t.me/marcelabubacksalmoseantifonas",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Repertório Litúrgico"
+        }
+      ]
+    },
+    {
+      "id": "QSeNLKN-OwM",
+      "title": "MEUS PENSAMENTOS SÃO DE PAZ | 33º Domingo do Tempo Comum | Entrada",
+      "channel": "Marcelo Koychi",
+      "desc_len": 342,
+      "autores": [],
+      "referencias": [
+        "Jr 29,11.12.14",
+        "Sl 84,2-14"
+      ],
+      "links": [
+        {
+          "url": "https://drive.google.com/file/d/1WV17yvIdAmD5XGXpbWEX4Gy_XMz2yhji",
+          "tipo": "Partitura",
+          "rotulo": "Partitura (MSCZ)"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1rOKz1r5yKZmiRjKfPIWh2x0QTP6MU3tT",
+          "tipo": "Partitura",
+          "rotulo": "Partitura (PDF)"
+        },
+        {
+          "url": "https://datacifra.com/GAwFClDD8q",
+          "tipo": "Cifra",
+          "rotulo": "Cifras"
+        }
+      ]
+    },
+    {
+      "id": "c-BRxZKWytM",
+      "title": "VÓS ME INVOCAREIS (Entrada - 33º Domingo Comum)",
+      "channel": "Um Carismático na Missa",
+      "desc_len": 1003,
+      "autores": [
+        "Antífona de entrada do 33º Domingo Comum - Jr 29,11s.14 [refrão - modificada]",
+        "Sl 84, 2-3.13-14",
+        "Marcelo Oliveira"
+      ],
+      "referencias": [
+        "Jr 29,11",
+        "Sl 84, 2-3.13-14"
+      ],
+      "links": [
+        {
+          "url": "https://drive.google.com/file/d/17AO49rVpMurYRiVu-OfVUoN-4bvQ_0DU/view?usp=drivesdk",
+          "tipo": "Partitura+Cifra",
+          "rotulo": "Link para cifra e partitura"
+        }
+      ]
+    },
+    {
+      "id": "ktRaG3dMH_4",
+      "title": "Jesus Cristo, esperança do mundo",
+      "channel": "Cantos do Hinário Litúrgico da CNBB - Topic",
+      "desc_len": 408,
+      "autores": [
+        "Jesus Cristo, esperança do mundo",
+        "Sílvio Meincke",
+        "João Carlos Gottinar",
+        "Edmundo Reinhardt"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "_J86vb8DtNQ",
+      "title": "Aqui chegando, Senhor (Canto de Abertura)",
+      "channel": "Edições CNBB",
+      "desc_len": 433,
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://www.instagram.com/edicoescnbb/",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Instagram"
+        },
+        {
+          "url": "https://www.facebook.com/edicoescnbb",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Facebook"
+        },
+        {
+          "url": "https://x.com/EDICOESCNBB",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Facebook: https://www.facebook.com/edicoescnbb"
+        },
+        {
+          "url": "https://www.tiktok.com/@edicoescnbb",
+          "tipo": "Social (ignorar)",
+          "rotulo": "TikTok"
+        }
+      ]
+    },
+    {
+      "id": "QQ6ESwxvL0E",
+      "title": "Coral Palestrina - Não me Abandones, Senhor (Abertura)",
+      "channel": "Coral Palestrina",
+      "desc_len": 1358,
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://www.youtube.com/@CoralPalestrinaOficial",
+          "tipo": "Video",
+          "rotulo": "Inscreva-se no canal do Coral Palestrina"
+        }
+      ]
+    },
+    {
+      "id": "MyCVtK973yw",
+      "title": "Eis o Dia do Senhor – Canto de Entrada para o Tempo Comum",
+      "channel": "Gílson Celerino",
+      "desc_len": 1019,
+      "autores": [
+        "Gílson Celerino"
+      ],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://drive.google.com/open?id=1gvcVQCbWjaxjh7kl5PbHe3yZzEYBE2dl&authuser=gilsoncelerino%40gmail.com&usp=drive_fs",
+          "tipo": "Drive (indefinido)",
+          "rotulo": ""
+        }
+      ]
+    },
+    {
+      "id": "DndU87JE78s",
+      "title": "Frei Luiz Turra, Terezinha S. Regalin, Ladir Brandalise - Cristo entre nós (Entrada)",
+      "channel": "Paulinas-COMEP",
+      "desc_len": 1048,
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "http://bit.ly/PaulinasCOMEPYouTube",
+          "tipo": "Outro (avaliar)",
+          "rotulo": "Inscreva-se no canal da Paulinas-COMEP"
+        },
+        {
+          "url": "https://bfan.link/missa-jesus-nosso-irmao",
+          "tipo": "Audio/Playback",
+          "rotulo": "O álbum \"Missa Jesus Nosso Irmão” está disponível nas plataformas digitais"
+        },
+        {
+          "url": "http://www.paulinas.org.br/comep",
+          "tipo": "Outro (avaliar)",
+          "rotulo": "Site"
+        },
+        {
+          "url": "https://www.facebook.com/paulinascomep.gravadora",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Facebook"
+        },
+        {
+          "url": "https://instagram.com/paulinascomep",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Instagram"
+        },
+        {
+          "url": "https://www.youtube.com/paulinascomep",
+          "tipo": "Video",
+          "rotulo": "YouTube"
+        },
+        {
+          "url": "https://twitter.com/paulinascomep",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Twitter"
+        }
+      ]
+    },
+    {
+      "id": "IDkl7uCIAv8",
+      "title": "Vimos aqui, ó Senhor",
+      "channel": "Cantos do Hinário Litúrgico da CNBB - Topic",
+      "desc_len": 278,
+      "autores": [
+        "Vimos aqui, ó Senhor",
+        "Lindberg Pires"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "VbI1Bk8mVgw",
+      "title": "Eis, meu povo, o banquete",
+      "channel": "Cantos do Hinário Litúrgico da CNBB - Topic",
+      "desc_len": 351,
+      "autores": [
+        "Eis, meu povo, o banquete",
+        "Waldeci Farias",
+        "Carlos Alberto Navarros"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "FZhiypjGHYs",
+      "title": "Em tua casa, ó Senhor!",
+      "channel": "Telles Ramon do Nascimento - Topic",
+      "desc_len": 395,
+      "autores": [
+        "Em tua casa, ó Senhor!",
+        "Telles Ramon do Nascimento",
+        "Daniel de Angeles Augusto Pereira",
+        "Eurivaldo Ferreira"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "HO_fJIjiw0g",
+      "title": "Juntos Como Irmãos (Entrada 1976)",
+      "channel": "Coro Edipaul - Topic",
+      "desc_len": 276,
+      "autores": [
+        "Juntos Como Irmãos (Entrada 1976)",
+        "Pe. José Weber"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "P4H4ladhQyw",
+      "title": "Junto a vós, Senhor - Entrada (Missa: Junto a vós, Senhor)",
+      "channel": "Coral Imaculada Conceição - Topic",
+      "desc_len": 330,
+      "autores": [
+        "Junto a vós, Senhor - Entrada (Missa: Junto a vós, Senhor)",
+        "Edilene Thompson",
+        "Renato Thompson",
+        "JOSÉ ACÁCIO SANTANA"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "-tNWelQCgf0",
+      "title": "Como Igreja subiremos ao altar do Senhor! (Canto de Abertura)",
+      "channel": "Edições CNBB",
+      "desc_len": 222,
+      "autores": [],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "xXdADTpApT4",
+      "title": "Reúne teu povo, Senhor nosso Deus (Canto de Abertura)",
+      "channel": "Edições CNBB",
+      "desc_len": 433,
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://www.instagram.com/edicoescnbb/",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Instagram"
+        },
+        {
+          "url": "https://www.facebook.com/edicoescnbb",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Facebook"
+        },
+        {
+          "url": "https://x.com/EDICOESCNBB",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Facebook: https://www.facebook.com/edicoescnbb"
+        },
+        {
+          "url": "https://www.tiktok.com/@edicoescnbb",
+          "tipo": "Social (ignorar)",
+          "rotulo": "TikTok"
+        }
+      ]
+    },
+    {
+      "id": "2IBIM0NNOO4",
+      "title": "Irei aos altares de Deus",
+      "channel": "Edmar Tassoni - Música Litúrgica",
+      "desc_len": 148,
+      "autores": [],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "1OrBtKwJot4",
+      "title": "Ó Pai, somos nós o povo eleito",
+      "channel": "Cantos do Hinário Litúrgico da CNBB - Topic",
+      "desc_len": 298,
+      "autores": [
+        "Ó Pai, somos nós o povo eleito",
+        "José Freitas Campos"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "HzNF1O1qwLM",
+      "title": "Do altar de Deus me aproximarei, meu Deus e minha vida",
+      "channel": "Músico Católico",
+      "desc_len": 598,
+      "autores": [
+        "Pe. J. Gelineau",
+        "CPD"
+      ],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://musicocatolico.org/musicas/31",
+          "tipo": "Partitura+Cifra",
+          "rotulo": "Para maiores detalhes sobre a música, cifras e partituras, acesse"
+        }
+      ]
+    },
+    {
+      "id": "3eNh44qJNCk",
+      "title": "Felizes os que temem o Senhor (Salmo Responsorial)",
+      "channel": "Edições CNBB",
+      "desc_len": 433,
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://www.instagram.com/edicoescnbb/",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Instagram"
+        },
+        {
+          "url": "https://www.facebook.com/edicoescnbb",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Facebook"
+        },
+        {
+          "url": "https://x.com/EDICOESCNBB",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Facebook: https://www.facebook.com/edicoescnbb"
+        },
+        {
+          "url": "https://www.tiktok.com/@edicoescnbb",
+          "tipo": "Social (ignorar)",
+          "rotulo": "TikTok"
+        }
+      ]
+    },
+    {
+      "id": "s3s-5b7lwpk",
+      "title": "Felizes os que temem o Senhor",
+      "channel": "CPA CANTOS LITÚRGICOS",
+      "desc_len": 829,
+      "autores": [
+        "Lecionário Dominical",
+        "Reginaldo Veloso"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "_iNLRLb8SnU",
+      "title": "Felizes os que temem o Senhor - Sl Resp.",
+      "channel": "Cantos do Hinário Litúrgico da CNBB - Topic",
+      "desc_len": 339,
+      "autores": [
+        "Felizes os que temem o Senhor - Sl Resp",
+        "Ir. Custódia Maria Cardoso",
+        "José Weber"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "-9yAva7Y2Zo",
+      "title": "Felizes os que temem o Senhor (Salmo 127 - 33º Domingo do Tempo Comum)",
+      "channel": "Coro Paulus - Topic",
+      "desc_len": 254,
+      "autores": [
+        "Felizes os que temem o Senhor (Salmo 127 - 33º Domingo do Tempo Comum)",
+        "José Henrique Weber"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "-QigQ9NSQ4k",
+      "title": "33º DOMINGO DO TEMPO COMUM",
+      "channel": "PN LITURGIA CATÓLICA",
+      "desc_len": 912,
+      "autores": [],
+      "referencias": [
+        "Sl 127,1-2.3.4-5"
+      ],
+      "links": [
+        {
+          "url": "https://mega.nz/file/WhwDVCga#jBvKEOpIqkAdqyBaGrPM2bT1QLNYhlKHRvhcwwBotdg",
+          "tipo": "Partitura",
+          "rotulo": "PARTITURA DISPONIVEL EM"
+        },
+        {
+          "url": "https://www.youtube.com/channel/UC3m-szTFub5et06VxoULHeQ",
+          "tipo": "Video",
+          "rotulo": "+ Música para Missa"
+        },
+        {
+          "url": "https://www.youtube.com/channel/UC4tCDpR1QWMuuovfdmzpX9A",
+          "tipo": "Video",
+          "rotulo": "+ Som e Liturgia"
+        },
+        {
+          "url": "https://www.youtube.com/channel/UCIUx4K_yGRMYaEzBvEn5Ogw",
+          "tipo": "Video",
+          "rotulo": "+ Cantando a Liturgia"
+        }
+      ]
+    },
+    {
+      "id": "nKF9FGaSmLU",
+      "title": "Salmos em sua Essência | Ano A - 33º Domingo do Tempo Comum - Salmo 127",
+      "channel": "A12",
+      "desc_len": 852,
+      "autores": [
+        "Paulo Neto"
+      ],
+      "referencias": [],
+      "links": [
+        {
+          "url": "http://www.a12.com/musica",
+          "tipo": "Cifra",
+          "rotulo": "Acesse a cifra desse Salmo e conheça outros salmos no site"
+        },
+        {
+          "url": "https://www.facebook.com/portala12",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Fonte Salmo: Site oficial da CNBB - www.liturgiadiaria.cnbb.org.br"
+        },
+        {
+          "url": "https://twitter.com/portal_a12",
+          "tipo": "Social (ignorar)",
+          "rotulo": "https://www.facebook.com/portala12"
+        }
+      ]
+    },
+    {
+      "id": "wLRfXQwwDX8",
+      "title": "Felizes os que temem o Senhor - Sl 128 (127) (33º Domingo do Tempo Comum - Ano A)",
+      "channel": "Coral Sacrashow - Topic",
+      "desc_len": 343,
+      "autores": [
+        "Felizes os que temem o Senhor - Sl 128 (127) (33º Domingo do Tempo Comum - Ano A)",
+        "André Jamil Zamur",
+        "Miria Therezinha Kolling"
+      ],
+      "referencias": [
+        "Sl 128"
+      ],
+      "links": []
+    },
+    {
+      "id": "GULznfUWhD0",
+      "title": "SALMO | 33º Domingo do Tempo Comum ANO A - Felizes os que temem o Senhor - Sl 127/128",
+      "channel": "Willian Damasceno",
+      "desc_len": 672,
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://www.cantodiario.com.br",
+          "tipo": "Cifra",
+          "rotulo": "Acesse este e outros cantos e músicas organizadas para as Missas de cada dia"
+        },
+        {
+          "url": "https://www.williandamasceno.com.br",
+          "tipo": "Cifra",
+          "rotulo": "Partituras, Cifras, Livro, Aulas, Cursos, Formação Litúrgica e outros materiais"
+        },
+        {
+          "url": "https://www.instagram.com/damasceno.will",
+          "tipo": "Social (ignorar)",
+          "rotulo": "📸 Instagram"
+        },
+        {
+          "url": "https://www.facebook.com/damasceno.will",
+          "tipo": "Social (ignorar)",
+          "rotulo": "📘 Facebook"
+        }
+      ]
+    },
+    {
+      "id": "Cfg6E8fne6M",
+      "title": "FELIZES OS QUE TEMEM O SENHOR | Melodia Salmo | 33º Dom. Tempo Comum (A) #cifrado",
+      "channel": "Vanessa Piaz",
+      "desc_len": 2193,
+      "autores": [],
+      "referencias": [
+        "Sl 127"
+      ],
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=j-zBHEn6O5M",
+          "tipo": "Video",
+          "rotulo": "CANTO DE ENTRADA"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=uVQR20m2eSs",
+          "tipo": "Video",
+          "rotulo": "CANTO DE COMUNHÃO"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=0DmfWoR0ZFg",
+          "tipo": "Video",
+          "rotulo": "CANTO DE OFERTÓRIO"
+        },
+        {
+          "url": "https://drive.google.com/drive/folders/1wKrOL1Ckluj0f0EjHFHtN0MXI4-WRnuZ?usp=drive_link",
+          "tipo": "Partitura",
+          "rotulo": "Para ter acesso partitura,  acesse"
+        },
+        {
+          "url": "https://www.youtube.com/playlist?list=PL74vY-pZTk8KngTCfcn1NBTrkl8e9BpWY",
+          "tipo": "Video",
+          "rotulo": "cada dia de tua vida. R."
+        }
+      ]
+    },
+    {
+      "id": "24jgoAh7YXM",
+      "title": "33º Domingo do Tempo Comum - (Sl 127) -  Tempo Comum Ano A",
+      "channel": "Leandro Música Litúrgica",
+      "desc_len": 0,
+      "autores": [],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "XSnMmKM7nwM",
+      "title": "Salmo 127 - Felizes os que temem o Senhor e trilham seus caminhos. - Samara e Rodrigo",
+      "channel": "Samara Marques",
+      "desc_len": 1360,
+      "autores": [],
+      "referencias": [
+        "Sl 127,1-2.3.4-5"
+      ],
+      "links": [
+        {
+          "url": "https://vozliturgica.com.br/cadastro-yt/",
+          "tipo": "Outro (avaliar)",
+          "rotulo": "Participe da aula especial DOMINANDO AGUDOS, no dia 25 de Março às 19h. Faça já a sua inscrição e ga"
+        },
+        {
+          "url": "https://instagram.com/samaramarques.alencar?igshid=Yzg5MTU1MDY=",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Siga-nos no  Instagram 👇"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1-oC4x7vEXMlTuGgd8qHPQrK7JLZKEt82/view?usp=drivesdk",
+          "tipo": "Partitura+Cifra",
+          "rotulo": "Cifra e Partitura 👇"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=NsKOmrkt5uI",
+          "tipo": "Video",
+          "rotulo": "Confira nossa melodia para o Canto do Santo Versão voz e Violão 👇"
+        }
+      ]
+    },
+    {
+      "id": "DxDkUYIqB2Y",
+      "title": "Salmo 127 - Felizes os que temem o Senhor e trilham seus caminhos",
+      "channel": "Marcela Buback",
+      "desc_len": 493,
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://musescore.com/user/508726/scores/6745526",
+          "tipo": "Partitura",
+          "rotulo": "Partitura e cifra"
+        }
+      ]
+    },
+    {
+      "id": "HtWOKXCfpIA",
+      "title": "SALMO 127 | Felizes os que temem o Senhor | 33º Domingo do Tempo Comum | Ano A",
+      "channel": "Marcelo Koychi",
+      "desc_len": 251,
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://drive.google.com/file/d/1xBE0rrFfkESD6zJ_1GDJvq24kl1pB_ZP",
+          "tipo": "Partitura",
+          "rotulo": "Partitura (MSC)"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1EblMyY7dQOVt4TYWbT_JB3uL6IEtEXHX",
+          "tipo": "Partitura",
+          "rotulo": "Partitura (PDF)"
+        },
+        {
+          "url": "https://datacifra.com/A6irfcn4Ut",
+          "tipo": "Cifra",
+          "rotulo": "Cifras"
+        }
+      ]
+    },
+    {
+      "id": "hDZJhNvGhU0",
+      "title": "Felizes os que temem o Senhor",
+      "channel": "Coro Vozes de Dom Bosco",
+      "desc_len": 504,
+      "autores": [
+        "Carolina Faustino"
+      ],
+      "referencias": [
+        "Sl127"
+      ],
+      "links": []
+    },
+    {
+      "id": "_edOaeo2dzE",
+      "title": "Felizes os que temem o Senhor - Sl127 (Giacomo Aiazzi)",
+      "channel": "Elaine Marchi",
+      "desc_len": 388,
+      "autores": [
+        "Clayton Dias"
+      ],
+      "referencias": [
+        "Sl 127"
+      ],
+      "links": []
+    },
+    {
+      "id": "vAmouW1My90",
+      "title": "A minh'alma tem sede de vós, e vos deseja, ó Senhor - Sl 62(63) - 32º Domingo do Tempo Comum (Ano A)",
+      "channel": "Gabriel Gaudêncio - Música Litúrgica",
+      "desc_len": 376,
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://drive.google.com/file/d/1ANseTP3r1n_Qr4UphJBcA5SNGLPBf-rB",
+          "tipo": "Partitura+Cifra",
+          "rotulo": "Partitura e cifra"
+        }
+      ]
+    },
+    {
+      "id": "iPotEicIZ9s",
+      "title": "Felizes os que temem o Senhor - Salmo 127(128) - 33º Domingo do Tempo Comum (Ano A)",
+      "channel": "Gabriel Gaudêncio - Música Litúrgica",
+      "desc_len": 380,
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://drive.google.com/file/d/1RsYK-BrFvSI_XJuCGB6ceNUKHXPWIQ0H",
+          "tipo": "Partitura+Cifra",
+          "rotulo": "Partitura e cifra"
+        }
+      ]
+    },
+    {
+      "id": "RXVkR1zQOQ8",
+      "title": "SALMO DO 33° DOMINGO DO TEMPO COMUM - Sl 127 \"Felizes os que temem o Senhor e trilham seus caminhos\"",
+      "channel": "Zoraia Reimer",
+      "desc_len": 1938,
+      "autores": [],
+      "referencias": [
+        "Sl 127-",
+        "Sl 127",
+        "sl127"
+      ],
+      "links": [
+        {
+          "url": "https://drive.google.com/drive/folders/1XkZ2PsL2c5CXrDYELWqTFPsbwgyXvnVt?usp=sharing",
+          "tipo": "Partitura+Cifra",
+          "rotulo": "🎸🎹 LINKS COM AS CIFRAS E PARTITURAS GRATUITAS"
+        }
+      ]
+    },
+    {
+      "id": "6bp5IewJhac",
+      "title": "Aleluia, aleluia - 33º DTC (Aclamação ao Evangelho)",
+      "channel": "Edições CNBB",
+      "desc_len": 433,
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://www.instagram.com/edicoescnbb/",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Instagram"
+        },
+        {
+          "url": "https://www.facebook.com/edicoescnbb",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Facebook"
+        },
+        {
+          "url": "https://x.com/EDICOESCNBB",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Facebook: https://www.facebook.com/edicoescnbb"
+        },
+        {
+          "url": "https://www.tiktok.com/@edicoescnbb",
+          "tipo": "Social (ignorar)",
+          "rotulo": "TikTok"
+        }
+      ]
+    },
+    {
+      "id": "HZcGHcifRVI",
+      "title": "Aleluia. Ficai em mim, e eu em vós hei de ficar (Pe. José Raimundo Galvão)",
+      "channel": "Leonardo Filgueira",
+      "desc_len": 232,
+      "autores": [
+        "Lecionário Dominical",
+        "Pe. José Raimungo Galvão"
+      ],
+      "referencias": [
+        "Jo 15,4"
+      ],
+      "links": []
+    },
+    {
+      "id": "XUDgHvdw2Ww",
+      "title": "ALELUIA... FICAI EM MIM, E EU EM VÓS",
+      "channel": "Canto Arquidiocese de Goiânia",
+      "desc_len": 783,
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://www.arquidiocesedegoiania.org.br/liturgia/acervo-musical/apostilas-de-salmos-e-aclamacoes/ano-a",
+          "tipo": "Partitura",
+          "rotulo": "Para CIFRAS/PARTITURA, acesse o link a abaixo e, em seguida, clique na apostila SALMOS E ACLAMAÇÕES "
+        }
+      ]
+    },
+    {
+      "id": "dMAY-AvK6NM",
+      "title": "ALELUIA... Ficai em mim...- (CIFRAS na Descrição)",
+      "channel": "Canto Arquidiocese de Goiânia",
+      "desc_len": 866,
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://www.arquidiocesedegoiania.org.br/liturgia/acervo-musical/apostilas-de-salmos-e-aclamacoes/ano-b",
+          "tipo": "Partitura",
+          "rotulo": "Para CIFRAS/PARTITURA/LETRA, acesse o link abaixo e, em seguida, clique na Apostila de SALMOS E ACLA"
+        }
+      ]
+    },
+    {
+      "id": "TlE3WxqhkJw",
+      "title": "Aclamação 33º Domingo do Tempo Comum Ano A",
+      "channel": "Cindy Ferrarezi",
+      "desc_len": 1274,
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://wp.me/pcWdBS-Pz",
+          "tipo": "Cifra",
+          "rotulo": "Cifra"
+        },
+        {
+          "url": "https://cindyferrarezi.com",
+          "tipo": "Outro (avaliar)",
+          "rotulo": "No site"
+        },
+        {
+          "url": "https://cindyferrarezi.com/musica-para-missa-missa-de-domingo-missa-igreja-catolica/",
+          "tipo": "Outro (avaliar)",
+          "rotulo": "💒💒 O REPERTÓRIO COMPLETO para missas neste link"
+        },
+        {
+          "url": "https://cindyferrarezi.com/meus-lugares-na-internet/",
+          "tipo": "Outro (avaliar)",
+          "rotulo": "Encontre tudo neste link"
+        },
+        {
+          "url": "https://youtu.be/TlE3WxqhkJw",
+          "tipo": "Video",
+          "rotulo": "COMPARTILHE ESSE VÍDEO"
+        },
+        {
+          "url": "https://www.youtube.com/c/CindyFerrarezi?sub_confirmation=1",
+          "tipo": "Video",
+          "rotulo": "Inscreva-se no canal. Clique no link abaixo"
+        },
+        {
+          "url": "https://www.facebook.com/Cindy-Ferrarezi",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Curta minha página no Facebook"
+        },
+        {
+          "url": "https://www.instagram.com/cindyferrarezi",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Siga-me no meu Instagram"
+        }
+      ]
+    },
+    {
+      "id": "XhiFHpwjEx8",
+      "title": "ACLAMAÇÃO | Ficai em mim | 33º Domingo do Tempo Comum | Ano A",
+      "channel": "Marcelo Koychi",
+      "desc_len": 239,
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://drive.google.com/file/d/1Q677LaFvaPmmBdFyaKucpV3rE_yATRAw",
+          "tipo": "Partitura",
+          "rotulo": "Partitura (MSC)"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1WvGzdnl7nelMdE9N9RaAwBlzKsb4EoRF",
+          "tipo": "Partitura",
+          "rotulo": "Partitura (PDF)"
+        }
+      ]
+    },
+    {
+      "id": "Zbw3Ol0HUHU",
+      "title": "Aleluia! Ficai em mim e eu em vós hei de ficar",
+      "channel": "Cantos Litúrgicos",
+      "desc_len": 679,
+      "autores": [],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "asUK21fAvi8",
+      "title": "ACLAMAÇÃO | Ficai em mim e eu em vós hei de ficar | 33º Domingo do Tempo Comum | Ano A",
+      "channel": "Marcelo Koychi",
+      "desc_len": 299,
+      "autores": [
+        "Gilson Pedrosa",
+        "Marcelo Koychi"
+      ],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://drive.google.com/file/d/1i0G7DtaOLBzbyVWTh4aLkvzICgqkHWx9",
+          "tipo": "Partitura",
+          "rotulo": "Partitura (MSC)"
+        },
+        {
+          "url": "https://drive.google.com/file/d/15r-y3QFY6rnF_bzYEEVn4t3DNuJRsg89",
+          "tipo": "Partitura",
+          "rotulo": "Partitura (PDF)"
+        }
+      ]
+    },
+    {
+      "id": "HEpd0TRJAtU",
+      "title": "Bendito sejas, Senhor Deus (Apresentação das Oferendas)",
+      "channel": "Edições CNBB",
+      "desc_len": 433,
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://www.instagram.com/edicoescnbb/",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Instagram"
+        },
+        {
+          "url": "https://www.facebook.com/edicoescnbb",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Facebook"
+        },
+        {
+          "url": "https://x.com/EDICOESCNBB",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Facebook: https://www.facebook.com/edicoescnbb"
+        },
+        {
+          "url": "https://www.tiktok.com/@edicoescnbb",
+          "tipo": "Social (ignorar)",
+          "rotulo": "TikTok"
+        }
+      ]
+    },
+    {
+      "id": "fV6pMr_YybU",
+      "title": "Coral Palestrina - Bendito Seja Deus Pai (Oferendas)",
+      "channel": "Coral Palestrina",
+      "desc_len": 1361,
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://www.youtube.com/@CoralPalestrinaOficial",
+          "tipo": "Video",
+          "rotulo": "Inscreva-se no canal do Coral Palestrina"
+        }
+      ]
+    },
+    {
+      "id": "aN8RNJKA4LU",
+      "title": "Apresentação das Oferendas - Que Poderei retribuir ao Senhor - Pe. José Weber",
+      "channel": "Delphim Rezende Porto",
+      "desc_len": 147,
+      "autores": [],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "xNyfLyJY_ls",
+      "title": "Coral Palestrina - A Vós, Senhor, Apresentamos (Oferendas)",
+      "channel": "Coral Palestrina",
+      "desc_len": 1351,
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://www.youtube.com/@CoralPalestrinaOficial",
+          "tipo": "Video",
+          "rotulo": "Inscreva-se no canal do Coral Palestrina"
+        }
+      ]
+    },
+    {
+      "id": "jX7NbKF4tJk",
+      "title": "Bendito seja o nome do Senhor | Ofertório | Santa Missa",
+      "channel": "Fabricio Arêdes ",
+      "desc_len": 1549,
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://www.youtube.com/channel/UC_xhCFuTPgkrYk4xqDoyoWw/join",
+          "tipo": "Video",
+          "rotulo": "Seja membro deste canal e ganhe benefícios"
+        },
+        {
+          "url": "https://amzn.to/3Pb4oMf",
+          "tipo": "Afiliado (ignorar)",
+          "rotulo": "Documentos sobre música litúrgica"
+        },
+        {
+          "url": "https://amzn.to/42IeIRc",
+          "tipo": "Afiliado (ignorar)",
+          "rotulo": "Espirito da música (Romano Guardini)"
+        },
+        {
+          "url": "https://amzn.to/42LIhBf",
+          "tipo": "Afiliado (ignorar)",
+          "rotulo": "O Espírito da música (Papa Bento XVI)"
+        },
+        {
+          "url": "https://amzn.to/3U1z9og",
+          "tipo": "Afiliado (ignorar)",
+          "rotulo": "Espírito da liturgia (Papa Bento XVI)"
+        },
+        {
+          "url": "https://amzn.to/4aFiZYI",
+          "tipo": "Afiliado (ignorar)",
+          "rotulo": "Instrução Geral do Missal Romano"
+        },
+        {
+          "url": "https://amzn.to/3Q6JKNu",
+          "tipo": "Afiliado (ignorar)",
+          "rotulo": "Canto Gregoriano (Clayton Dias)"
+        },
+        {
+          "url": "https://amzn.to/3UkYY3U",
+          "tipo": "Afiliado (ignorar)",
+          "rotulo": "Catecismo  da Missa"
+        },
+        {
+          "url": "https://amzn.to/3UmbHU8",
+          "tipo": "Afiliado (ignorar)",
+          "rotulo": "100 questões sobre liturgia"
+        },
+        {
+          "url": "https://amzn.to/3W4a6Ue",
+          "tipo": "Afiliado (ignorar)",
+          "rotulo": "Por uma Santa Liturgia"
+        },
+        {
+          "url": "https://amzn.to/4226Xph",
+          "tipo": "Afiliado (ignorar)",
+          "rotulo": "O livro dos salmos"
+        },
+        {
+          "url": "https://amzn.to/3FKlX3S",
+          "tipo": "Afiliado (ignorar)",
+          "rotulo": "Patrística - comentário dos salmos"
+        },
+        {
+          "url": "https://amzn.to/42HIas4",
+          "tipo": "Afiliado (ignorar)",
+          "rotulo": "Missal Romano: Cantos dos Ministros e da Assembleia - Livro de Acompanhamentos"
+        },
+        {
+          "url": "https://amzn.to/42wdZ7d",
+          "tipo": "Afiliado (ignorar)",
+          "rotulo": "Diário de Santa Faustina"
+        },
+        {
+          "url": "https://www.youtube.com/channel/UC_xhCFuTPgkrYk4xqDoyoWw?sub_confirmation=1",
+          "tipo": "Video",
+          "rotulo": "Inscreva-se"
+        },
+        {
+          "url": "https://www.instagram.com/fabricioareddes/",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Instagram"
+        },
+        {
+          "url": "https://drive.google.com/file/d/164VFKIwRkJuayVXQJuzOMfKFp2IzyLX8/view?usp=sharing",
+          "tipo": "Partitura",
+          "rotulo": "Partitura"
+        }
+      ]
+    },
+    {
+      "id": "cruRcM8w1_w",
+      "title": "Bendito sejais, Senhor",
+      "channel": "Cantos do Hinário Litúrgico da CNBB - Topic",
+      "desc_len": 273,
+      "autores": [
+        "Bendito sejais, Senhor",
+        "Ney Brasil"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "LDXzvhteCM8",
+      "title": "É prova de amor",
+      "channel": "Miria Therezinha Kolling - Topic",
+      "desc_len": 322,
+      "autores": [
+        "É prova de amor",
+        "Míria Therezinha Kolling",
+        "Luiz Turra"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "_OGiFeA9Sqg",
+      "title": "Coro Edipaul - Os grãos que formam a espiga",
+      "channel": "Paulinas-COMEP",
+      "desc_len": 928,
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "http://bit.ly/PaulinasCOMEPYouTube",
+          "tipo": "Outro (avaliar)",
+          "rotulo": "Inscreva-se no canal da Paulinas-COMEP"
+        },
+        {
+          "url": "http://bit.ly/CancoesCatolicas1PlataformasDigitais",
+          "tipo": "Outro (avaliar)",
+          "rotulo": "O álbum \"Canções Católicas - Sucessos de todos os tempos\" está disponível nas plataformas digitais"
+        },
+        {
+          "url": "http://www.paulinas.org.br/comep",
+          "tipo": "Outro (avaliar)",
+          "rotulo": "Site"
+        },
+        {
+          "url": "https://www.facebook.com/paulinascomep.gravadora",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Facebook"
+        },
+        {
+          "url": "https://instagram.com/paulinascomep",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Instagram"
+        },
+        {
+          "url": "https://www.youtube.com/paulinascomep",
+          "tipo": "Video",
+          "rotulo": "YouTube"
+        },
+        {
+          "url": "https://twitter.com/paulinascomep",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Twitter"
+        }
+      ]
+    },
+    {
+      "id": "wwgrRppuuP0",
+      "title": "Coral Palestrina - De Mãos Estendidas (Oferendas)",
+      "channel": "Coral Palestrina",
+      "desc_len": 1361,
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://www.youtube.com/@CoralPalestrinaOficial",
+          "tipo": "Video",
+          "rotulo": "Inscreva-se no canal do Coral Palestrina"
+        }
+      ]
+    },
+    {
+      "id": "nZPgUQRPGVw",
+      "title": "Frei Fabreti, ofm, J. Thomaz - Ofertório - (Missa Ação de Graças)",
+      "channel": "Paulinas-COMEP",
+      "desc_len": 1060,
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "http://bit.ly/PaulinasCOMEPYouTube",
+          "tipo": "Outro (avaliar)",
+          "rotulo": "Inscreva-se no canal da Paulinas-COMEP"
+        },
+        {
+          "url": "https://bfan.link/missas-acao-de-gracas-eu-vos-envio",
+          "tipo": "Audio/Playback",
+          "rotulo": "O álbum \"Missas: Ação de graças/Eu vos envio” está disponível nas plataformas digitais"
+        },
+        {
+          "url": "http://www.paulinas.org.br/comep",
+          "tipo": "Outro (avaliar)",
+          "rotulo": "Site"
+        },
+        {
+          "url": "https://www.facebook.com/paulinascomep.gravadora",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Facebook"
+        },
+        {
+          "url": "https://instagram.com/paulinascomep",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Instagram"
+        },
+        {
+          "url": "https://www.youtube.com/paulinascomep",
+          "tipo": "Video",
+          "rotulo": "YouTube"
+        },
+        {
+          "url": "https://twitter.com/paulinascomep",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Twitter"
+        }
+      ]
+    },
+    {
+      "id": "Q6CiguAG0bo",
+      "title": "A mesa santa",
+      "channel": "Cantos do Hinário Litúrgico da CNBB - Topic",
+      "desc_len": 359,
+      "autores": [
+        "A mesa santa",
+        "Ir. Custódia Maria Cardoso",
+        "Almir dos Reis"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "HCeuSjjnAA4",
+      "title": "Das profundezas eu clamo a vós, Senhor | Antífona de Ofertório | 33º Domingo do Tempo Comum",
+      "channel": "Marcela Buback",
+      "desc_len": 791,
+      "autores": [
+        "Gradual Romano",
+        "Marcela Buback"
+      ],
+      "referencias": [
+        "Sl 129, 1.2"
+      ],
+      "links": [
+        {
+          "url": "https://apoia.se/marcelabuback",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Torne-se um apoiador deste Canal"
+        },
+        {
+          "url": "https://musescore.com/user/508726/scores/7104743",
+          "tipo": "Partitura",
+          "rotulo": "PARTITURA E CIFRA"
+        },
+        {
+          "url": "https://www.instagram.com/marcelabubackdelantonio/?hl=pt-br",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Instagram @marcelabubackdelantonio"
+        },
+        {
+          "url": "https://t.me/marcelabubacksalmoseantifonas",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Repertório Litúrgico"
+        }
+      ]
+    },
+    {
+      "id": "a5in2KiVU1k",
+      "title": "DAS PROFUNDEZAS | 33º Domingo do Tempo Comum | Ofertório",
+      "channel": "Marcelo Koychi",
+      "desc_len": 324,
+      "autores": [],
+      "referencias": [
+        "Sl 129,1.2",
+        "Sl 129, 2"
+      ],
+      "links": [
+        {
+          "url": "https://drive.google.com/file/d/1HNJNzV5cDIvYnPtRB_GnWE5vDn4qoybY",
+          "tipo": "Partitura",
+          "rotulo": "Partitura (MSC)"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1AdgM0FpR4hru4EQUF-TSdK29XfYQQOhH",
+          "tipo": "Partitura",
+          "rotulo": "Partitura (PDF)"
+        },
+        {
+          "url": "https://datacifra.com/9XqCFjyR9o",
+          "tipo": "Cifra",
+          "rotulo": "Cifras"
+        }
+      ]
+    },
+    {
+      "id": "MM1fGQvVnHM",
+      "title": "Bom é louvar o Senhor",
+      "channel": "Cantos do Hinário Litúrgico da CNBB - Topic",
+      "desc_len": 271,
+      "autores": [
+        "Bom é louvar o Senhor",
+        "Ney Brasil"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "BA-yhcJmGLk",
+      "title": "BENDITO SEJAS",
+      "channel": "Canto Arquidiocese de Goiânia",
+      "desc_len": 421,
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://www.arquidiocesedegoiania.org.br/liturgia/acervo-musical/apostilas-de-cursos",
+          "tipo": "Partitura",
+          "rotulo": "Para CIFRAS/Partitura, acesse o link abaixo e, em seguida, clique na Apostila do 45º Curso de Canto "
+        }
+      ]
+    },
+    {
+      "id": "J32h0BRtahs",
+      "title": "Nossas vozes reunidas!",
+      "channel": "Telles Ramon do Nascimento - Topic",
+      "desc_len": 411,
+      "autores": [
+        "Nossas vozes reunidas!",
+        "Telles Ramon do Nascimento",
+        "Daniel de Angeles Augusto Pereira"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "qnVnICTkAks",
+      "title": "Coral Palestrina - As sementes que me deste",
+      "channel": "Paulinas-COMEP",
+      "desc_len": 927,
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "http://bit.ly/PaulinasCOMEPYouTube",
+          "tipo": "Outro (avaliar)",
+          "rotulo": "Inscreva-se no canal da Paulinas-COMEP"
+        },
+        {
+          "url": "http://bit.ly/AVidaRessurgiu-PlataformasDigitais",
+          "tipo": "Outro (avaliar)",
+          "rotulo": "O álbum \"A vida ressurgiu” está disponível nas plataformas digitais"
+        },
+        {
+          "url": "http://www.paulinas.org.br/comep",
+          "tipo": "Outro (avaliar)",
+          "rotulo": "Site"
+        },
+        {
+          "url": "https://www.facebook.com/paulinascomep.gravadora",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Facebook"
+        },
+        {
+          "url": "https://instagram.com/paulinascomep",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Instagram"
+        },
+        {
+          "url": "https://www.youtube.com/paulinascomep",
+          "tipo": "Video",
+          "rotulo": "YouTube"
+        },
+        {
+          "url": "https://twitter.com/paulinascomep",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Twitter"
+        }
+      ]
+    },
+    {
+      "id": "Pkusy8f4cEg",
+      "title": "Coral Palestrina - Muito Obrigado, Senhor (Oferendas)",
+      "channel": "Coral Palestrina",
+      "desc_len": 1367,
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://www.youtube.com/@CoralPalestrinaOficial",
+          "tipo": "Video",
+          "rotulo": "Inscreva-se no canal do Coral Palestrina"
+        }
+      ]
+    },
+    {
+      "id": "xK5f406mlxs",
+      "title": "Muito bem, servidor tão fiel (Canto de Comunhão)",
+      "channel": "Edições CNBB",
+      "desc_len": 433,
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://www.instagram.com/edicoescnbb/",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Instagram"
+        },
+        {
+          "url": "https://www.facebook.com/edicoescnbb",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Facebook"
+        },
+        {
+          "url": "https://x.com/EDICOESCNBB",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Facebook: https://www.facebook.com/edicoescnbb"
+        },
+        {
+          "url": "https://www.tiktok.com/@edicoescnbb",
+          "tipo": "Social (ignorar)",
+          "rotulo": "TikTok"
+        }
+      ]
+    },
+    {
+      "id": "1Dr08GUrmtI",
+      "title": "MUITO BEM, SERVIDOR TÃO FIEL",
+      "channel": "Canto Arquidiocese de Goiânia",
+      "desc_len": 181,
+      "autores": [],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "Gwe5spkjyBw",
+      "title": "Muito bem, meu servidor bom e fiel",
+      "channel": "Coro Paulus - Topic",
+      "desc_len": 268,
+      "autores": [
+        "Muito bem, meu servidor bom e fiel",
+        "José Henrique Weber"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "TJFaYUEwR1g",
+      "title": "Parábola dos talentos (Mt 25, 14-30) - 33º Domingo do Tempo Comum – Ano A",
+      "channel": "Paulinas-COMEP - Músicas Litúrgicas",
+      "desc_len": 2256,
+      "autores": [],
+      "referencias": [
+        "Mt 25, 14-30"
+      ],
+      "links": [
+        {
+          "url": "https://bit.ly/PaulinasCOMEPMusicasLiturgicas",
+          "tipo": "Outro (avaliar)",
+          "rotulo": "Inscreva-se no canal de Músicas Litúrgicas da Paulinas-COMEP"
+        },
+        {
+          "url": "https://bfan.link/cantando-os-evangelhos-tempo-comum-a-vol4",
+          "tipo": "Audio/Playback",
+          "rotulo": "Ouça nas plataformas digitais a versão original"
+        },
+        {
+          "url": "https://bfan.link/cantando-os-evangelhos-tempo-comum-a-vol4-playback",
+          "tipo": "Audio/Playback",
+          "rotulo": "Ouça a versão em playback"
+        },
+        {
+          "url": "https://partituras.paulinas.com.br/Externo/Partituras/198920.pdf",
+          "tipo": "Partitura",
+          "rotulo": "Baixe a partitura"
+        },
+        {
+          "url": "https://bit.ly/PaulinasCOMEPMusicasLiturgicas-Telegram",
+          "tipo": "Outro (avaliar)",
+          "rotulo": "Participe do grupo da Paulinas-COMEP sobre Músicas Litúrgicas no Telegram. Acesse"
+        },
+        {
+          "url": "https://universo.paulinas.com.br",
+          "tipo": "Outro (avaliar)",
+          "rotulo": "Site"
+        },
+        {
+          "url": "https://www.facebook.com/paulinascomep.gravadora",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Facebook"
+        },
+        {
+          "url": "https://instagram.com/paulinascomep",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Instagram"
+        },
+        {
+          "url": "https://www.youtube.com/paulinascomep",
+          "tipo": "Video",
+          "rotulo": "YouTube"
+        },
+        {
+          "url": "https://twitter.com/paulinascomep",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Twitter"
+        }
+      ]
+    },
+    {
+      "id": "rFmD0JfxXcQ",
+      "title": "Para mim só há um bem (Comunhão, 33º Domingo do Tempo Comum)",
+      "channel": "Frei Wanderson, O. Carm. - Música Litúrgica",
+      "desc_len": 1016,
+      "autores": [
+        "Frei Wanderson Luiz Freitas, O. Carm"
+      ],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://drive.google.com/file/d/1UW5e7cnsRAwC-S0cD7XUvol7lH8gjL-g/view?usp=sharing",
+          "tipo": "Partitura",
+          "rotulo": "Partitura"
+        }
+      ]
+    },
+    {
+      "id": "Qw7Nc-Wvhuc",
+      "title": "COMUNHÃO | 33º Domingo do Tempo Comum e durante a semana - Antífona: Para mim só há um bem (Sl 72)",
+      "channel": "Willian Damasceno",
+      "desc_len": 672,
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://www.cantodiario.com.br",
+          "tipo": "Cifra",
+          "rotulo": "Acesse este e outros cantos e músicas organizadas para as Missas de cada dia"
+        },
+        {
+          "url": "https://www.williandamasceno.com.br",
+          "tipo": "Cifra",
+          "rotulo": "Partituras, Cifras, Livro, Aulas, Cursos, Formação Litúrgica e outros materiais"
+        },
+        {
+          "url": "https://www.instagram.com/damasceno.will",
+          "tipo": "Social (ignorar)",
+          "rotulo": "📸 Instagram"
+        },
+        {
+          "url": "https://www.facebook.com/damasceno.will",
+          "tipo": "Social (ignorar)",
+          "rotulo": "📘 Facebook"
+        }
+      ]
+    },
+    {
+      "id": "uVQR20m2eSs",
+      "title": "Para mim só há um bem | Antífona de Comunhão | 33 º Domingo do Tempo Comum | com cifra | #missa",
+      "channel": "Vanessa Piaz",
+      "desc_len": 2426,
+      "autores": [],
+      "referencias": [
+        "Sl 72"
+      ],
+      "links": [
+        {
+          "url": "https://www.instagram.com/vanessapiaz/",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Siga Vanessa Piaz no Instagram"
+        },
+        {
+          "url": "https://drive.google.com/drive/folders/1aCCsUii2lrD8qeElv1ijKN4JPUTiM_LE?usp=drive_link",
+          "tipo": "Partitura+Cifra",
+          "rotulo": "Partitura e cifra aqui"
+        }
+      ]
+    },
+    {
+      "id": "BC5_18tSfpo",
+      "title": "PARA MIM SÓ HÁ UM BEM (Sl. 72) | 33º Domingo do Tempo Comum | Comunhão | MR1",
+      "channel": "Marcelo Koychi",
+      "desc_len": 332,
+      "autores": [],
+      "referencias": [
+        "Sl 72, 28",
+        "Sl 72,1-28"
+      ],
+      "links": [
+        {
+          "url": "https://drive.google.com/file/d/10TYHhKNQso75teK-ABmOSvNtbdnQ_FVl",
+          "tipo": "Partitura",
+          "rotulo": "Partitura (MSC)"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1adXQoXF7ZCj6eQW7sb-T1BlnwSCFO265",
+          "tipo": "Partitura",
+          "rotulo": "Partitura (PDF)"
+        },
+        {
+          "url": "https://datacifra.com/WeHRpEVehg",
+          "tipo": "Cifra",
+          "rotulo": "Cifras"
+        }
+      ]
+    },
+    {
+      "id": "nmhAU8CS9Ck",
+      "title": "PARA MIM SÓ HÁ UM BEM (Sl. 33) | 33º Domingo do Tempo Comum | Comunhão | MR1",
+      "channel": "Marcelo Koychi",
+      "desc_len": 332,
+      "autores": [],
+      "referencias": [
+        "Sl 72, 28",
+        "Sl 33,1-23"
+      ],
+      "links": [
+        {
+          "url": "https://drive.google.com/file/d/1zfkZq-hAkp5_3jd9rdkYN9O2g-bmTPwF",
+          "tipo": "Partitura",
+          "rotulo": "Partitura (MSC)"
+        },
+        {
+          "url": "https://drive.google.com/file/d/12ToRkqnzuNOMx0RWd0t0aIq_qEQ1MNiq",
+          "tipo": "Partitura",
+          "rotulo": "Partitura (PDF)"
+        },
+        {
+          "url": "https://datacifra.com/apJvSdD5px",
+          "tipo": "Cifra",
+          "rotulo": "Cifras"
+        }
+      ]
+    },
+    {
+      "id": "w47k6rjweIQ",
+      "title": "PARA MIM SÓ HÁ UM BEM (Sl. 118) | 33º Domingo do Tempo Comum | Comunhão | MR1",
+      "channel": "Marcelo Koychi",
+      "desc_len": 365,
+      "autores": [],
+      "referencias": [
+        "Sl 72, 28",
+        "Sl 118,1.2.14.24.30.48.99.100.129.130"
+      ],
+      "links": [
+        {
+          "url": "https://drive.google.com/file/d/1wv97ztdw8U44BqxpgfsfYJ6L8i5Wu6U6",
+          "tipo": "Partitura",
+          "rotulo": "Partitura (MSC)"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1xO81IKX5hFFwLsSaj2hZXo1WR5YWwSC8",
+          "tipo": "Partitura",
+          "rotulo": "Partitura (PDF)"
+        },
+        {
+          "url": "https://datacifra.com/xYBQGg36PN",
+          "tipo": "Cifra",
+          "rotulo": "Cifras"
+        }
+      ]
+    },
+    {
+      "id": "_KNYJwaE6Ck",
+      "title": "Para mim só há um bem",
+      "channel": "Elaine Marchi",
+      "desc_len": 331,
+      "autores": [],
+      "referencias": [
+        "Sl 72, 28"
+      ],
+      "links": []
+    },
+    {
+      "id": "ggbZetVe-NQ",
+      "title": "PARA MIM SÓ HÁ UM BEM (Comunhão - 33º Domingo Comum)",
+      "channel": "Um Carismático na Missa",
+      "desc_len": 1581,
+      "autores": [
+        "Antífona de comunhão do 33º Domingo Comum – Sl 72, 28 [refrão]",
+        "Sl 60, 2-6.8-9 [estrofes]",
+        "Marina Tavares",
+        "Adryele Bernardo",
+        "Marcelo Oliveira"
+      ],
+      "referencias": [
+        "Sl 72, 28",
+        "Sl 60, 2-6.8-9"
+      ],
+      "links": [
+        {
+          "url": "https://drive.google.com/file/d/1hT6GbYBdZQMqbzhDbVC5vm_PS9BVJAhB/view?usp=drivesdk",
+          "tipo": "Partitura+Cifra",
+          "rotulo": "Link para cifra e partitura"
+        }
+      ]
+    },
+    {
+      "id": "63TYZjjeVoI",
+      "title": "COMUNHÃO | 33º Domingo do Tempo Comum e durante a semana - Antífona: Tudo quanto pedir (Mc 11,23-24)",
+      "channel": "Willian Damasceno",
+      "desc_len": 672,
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://www.cantodiario.com.br",
+          "tipo": "Cifra",
+          "rotulo": "Acesse este e outros cantos e músicas organizadas para as Missas de cada dia"
+        },
+        {
+          "url": "https://www.williandamasceno.com.br",
+          "tipo": "Cifra",
+          "rotulo": "Partituras, Cifras, Livro, Aulas, Cursos, Formação Litúrgica e outros materiais"
+        },
+        {
+          "url": "https://www.instagram.com/damasceno.will",
+          "tipo": "Social (ignorar)",
+          "rotulo": "📸 Instagram"
+        },
+        {
+          "url": "https://www.facebook.com/damasceno.will",
+          "tipo": "Social (ignorar)",
+          "rotulo": "📘 Facebook"
+        }
+      ]
+    },
+    {
+      "id": "y8132Cx0M3k",
+      "title": "Em verdade eu vos digo: o que pedirdes em oração | Antífona de Comunhão | 33º Domingo do Tempo Comum",
+      "channel": "Marcela Buback",
+      "desc_len": 1486,
+      "autores": [
+        "Gradual Romano",
+        "Marcela Buback",
+        "Ps. 6o*, 2. 3",
+        "4",
+        "5",
+        "6. 7",
+        "8. 9"
+      ],
+      "referencias": [
+        "Mc 11, 24"
+      ],
+      "links": [
+        {
+          "url": "https://apoia.se/marcelabuback",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Torne-se um apoiador deste Canal"
+        },
+        {
+          "url": "https://musescore.com/user/508726/scores/7105956",
+          "tipo": "Partitura",
+          "rotulo": "PARTITURA E CIFRA"
+        },
+        {
+          "url": "https://www.instagram.com/marcelabubackdelantonio/?hl=pt-br",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Instagram @marcelabubackdelantonio"
+        },
+        {
+          "url": "https://t.me/marcelabubacksalmoseantifonas",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Repertório Litúrgico"
+        }
+      ]
+    },
+    {
+      "id": "xXCqEWegIJU",
+      "title": "O QUE PEDIRDES NA ORAÇÃO (Sl. 60) | 33º Domingo do Tempo Comum | Comunhão | GR|B/C|MR2",
+      "channel": "Marcelo Koychi",
+      "desc_len": 373,
+      "autores": [],
+      "referencias": [
+        "Mc 11,23.24",
+        "Sl 60,2-9.33,2"
+      ],
+      "links": [
+        {
+          "url": "https://drive.google.com/file/d/1JP5YoeDEeIZu8P45-tssSdFTUDZWPmW7",
+          "tipo": "Partitura",
+          "rotulo": "Partitura (MSC)"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1BgRlGHOF0IdZQxLkSnIc1vVrYiYFRAKJ",
+          "tipo": "Partitura",
+          "rotulo": "Partitura (PDF)"
+        },
+        {
+          "url": "https://datacifra.com/rbqpdDAXh9",
+          "tipo": "Cifra",
+          "rotulo": "Cifras"
+        }
+      ]
+    },
+    {
+      "id": "KnuA7GgT_Rc",
+      "title": "O QUE PEDIRDES NA ORAÇÃO (Sl. 118) | 33º Domingo do Tempo Comum | Comunhão | GR|B/C|MR2",
+      "channel": "Marcelo Koychi",
+      "desc_len": 399,
+      "autores": [],
+      "referencias": [
+        "Mc 11,23.24",
+        "Sl 118,1.2.14.24.30.48.99.100.129.130"
+      ],
+      "links": [
+        {
+          "url": "https://drive.google.com/file/d/1_ZDWq525rzHyw1se3KZPM0_8tfW5-3s1",
+          "tipo": "Partitura",
+          "rotulo": "Partitura (MSC)"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1JxQKebizuhmeETe42NVpkgmIaDe2CyBg",
+          "tipo": "Partitura",
+          "rotulo": "Partitura (PDF)"
+        },
+        {
+          "url": "https://datacifra.com/jBJOExLKvT",
+          "tipo": "Cifra",
+          "rotulo": "Cifras"
+        }
+      ]
+    },
+    {
+      "id": "lDsC5iq9mgE",
+      "title": "O QUE PEDIRDES NA ORAÇÃO (Sl. 33) | 33º Domingo do Tempo Comum | Comunhão | GR|B/C|MR2",
+      "channel": "Marcelo Koychi",
+      "desc_len": 369,
+      "autores": [],
+      "referencias": [
+        "Mc 11,23.24",
+        "Sl 33,1-23"
+      ],
+      "links": [
+        {
+          "url": "https://drive.google.com/file/d/1Egw3SiSsodL6enwSLqm_TEZx9JZ8JR6v",
+          "tipo": "Partitura",
+          "rotulo": "Partitura (MSC)"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1LaEXL9E9aQFEZ1TDHe8kZ7hJ-4hWyK6x",
+          "tipo": "Partitura",
+          "rotulo": "Partitura (PDF)"
+        },
+        {
+          "url": "https://datacifra.com/cHMq454oGi",
+          "tipo": "Cifra",
+          "rotulo": "Cifras"
+        }
+      ]
+    },
+    {
+      "id": "V-fPWxELORU",
+      "title": "Tudo o que pedirdes (Pe. Carlos Silva)",
+      "channel": "Elaine Marchi",
+      "desc_len": 289,
+      "autores": [],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "7-9Y8DsLdZY",
+      "title": "CINCO TALENTOS | 33º Domingo do Tempo Comum | Comunhão | GR|A",
+      "channel": "Marcelo Koychi",
+      "desc_len": 356,
+      "autores": [],
+      "referencias": [
+        "Mt 25, 20. 21",
+        "Sl 118,1.2.14.24.30.48.99.100.129.130"
+      ],
+      "links": [
+        {
+          "url": "https://drive.google.com/file/d/19mmM4iTP48xZyIorooVXDB-vQs15S9FA",
+          "tipo": "Partitura",
+          "rotulo": "Partitura (MSC)"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1dcNIH6S9T-jkM7JgqcdIgwWSo-Hq-EiN",
+          "tipo": "Partitura",
+          "rotulo": "Partitura (PDF)"
+        },
+        {
+          "url": "https://datacifra.com/pwExQDZNG3",
+          "tipo": "Cifra",
+          "rotulo": "Cifras"
+        }
+      ]
+    },
+    {
+      "id": "w4xSz9XXqwQ",
+      "title": "Maria, ó Mãe cheia de graça",
+      "channel": "Miria Therezinha Kolling - Topic",
+      "desc_len": 358,
+      "autores": [
+        "Maria, ó Mãe cheia de graça",
+        "Míria Therezinha Kolling",
+        "Miria Therezinha Kolling"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "1BR3BBPm_cQ",
+      "title": "Maria de Deus, Maria da Gente (com Maria em Deus exultemos)",
+      "channel": "Emerson Sbardelotti",
+      "desc_len": 182,
+      "autores": [],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "oni6pktFs0k",
+      "title": "Anunciaremos teu reino, Senhor - Letra: Pe. José Weber | Música: C. Haffter",
+      "channel": "Delphim Rezende Porto",
+      "desc_len": 288,
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://hinariocatolico.com.br",
+          "tipo": "Partitura",
+          "rotulo": " Hinário Católico e encontre partituras e materiais de apoio para preparar o canto em sua comunidade"
+        }
+      ]
+    },
+    {
+      "id": "hB-zu_FPkDA",
+      "title": "Que Santidade de Vida (Ao Vivo)",
+      "channel": "Monsenhor Jonas Abib - Topic",
+      "desc_len": 238,
+      "autores": [
+        "Que Santidade de Vida (Ao Vivo)",
+        "Monsenhor Jonas Abib",
+        "Ricardo Sá"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "Y9S7DPF5A94",
+      "title": "Coral Palestrina - Ide pelo mundo - Missa Missionária",
+      "channel": "Paulinas-COMEP",
+      "desc_len": 447,
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "http://bit.ly/PaulinasCOMEPYouTube",
+          "tipo": "Outro (avaliar)",
+          "rotulo": "Inscreva-se no canal da Paulinas-COMEP"
+        },
+        {
+          "url": "https://bfan.link/mestre-onde-estas",
+          "tipo": "Audio/Playback",
+          "rotulo": "O álbum \"Mestre onde estás” está disponível nas plataformas digitais"
+        },
+        {
+          "url": "http://www.paulinas.org.br/comep",
+          "tipo": "Outro (avaliar)",
+          "rotulo": "Site"
+        },
+        {
+          "url": "https://www.facebook.com/paulinascomep.gravadora",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Facebook"
+        },
+        {
+          "url": "https://instagram.com/paulinascomep",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Instagram"
+        },
+        {
+          "url": "https://www.youtube.com/paulinascomep",
+          "tipo": "Video",
+          "rotulo": "YouTube"
+        },
+        {
+          "url": "https://twitter.com/paulinascomep",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Twitter"
+        }
+      ]
+    }
+  ]
+}

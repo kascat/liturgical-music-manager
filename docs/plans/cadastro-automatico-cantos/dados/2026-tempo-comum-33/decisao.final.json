@@ -1,0 +1,5310 @@
+{
+  "meta": {
+    "data": "2026-11-15",
+    "diaSlug": "tc-s33-dom",
+    "semanaSlug": "tempo-comum-33",
+    "outroDia": "Santo Alberto Magno, bispo e doutor da Igreja (ordem 8)"
+  },
+  "itens": [
+    {
+      "ordem": 1,
+      "acao": "enriquecer",
+      "cantoId": 195,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Confiemo-nos ao Senhor!",
+      "artistas": [
+        "Taizé"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Refrão orante"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "kaX7By2bUwQ",
+        "titulo": "Confiemo-nos ao Senhor! (Refrão Orante)",
+        "canal": "Edições CNBB",
+        "url": "https://www.youtube.com/watch?v=kaX7By2bUwQ",
+        "score": 0.597,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=kaX7By2bUwQ",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Refrão orante\nCréditos: Taizé\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 195); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 2,
+      "acao": "enriquecer",
+      "cantoId": 196,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Cristo, do mundo a luz",
+      "artistas": [
+        "Taizé"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Refrão orante"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "mXytadlYA_w",
+        "titulo": "CRISTO, DO MUNDO A LUZ, REFRÃO ORANTE",
+        "canal": "CPA CANTOS LITÚRGICOS",
+        "url": "https://www.youtube.com/watch?v=mXytadlYA_w",
+        "score": 0.595,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=mXytadlYA_w",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Refrão orante\nCréditos: Taizé\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 196); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 3,
+      "acao": "enriquecer",
+      "cantoId": 197,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "O Reino de Deus é paz e justiça",
+      "artistas": [
+        "Taizé"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Refrão orante"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "jtGSxV72x9Y",
+        "titulo": "O Reino de Deus",
+        "canal": "Coro Edipaul - Topic",
+        "url": "https://www.youtube.com/watch?v=jtGSxV72x9Y",
+        "score": 0.759,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=jtGSxV72x9Y",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Refrão orante\nCréditos: Taizé\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 197); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 4,
+      "acao": "enriquecer",
+      "cantoId": 198,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Louvarei a Deus",
+      "artistas": [
+        "Taizé"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Refrão orante"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "446OVUdCjMc",
+        "titulo": "Louvarei a Deus (Refrão Orante)",
+        "canal": "Edições CNBB",
+        "url": "https://www.youtube.com/watch?v=446OVUdCjMc",
+        "score": 0.584,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=446OVUdCjMc",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Refrão orante\nCréditos: Taizé\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 198); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 5,
+      "acao": "enriquecer",
+      "cantoId": 199,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Mesmo as trevas",
+      "artistas": [
+        "Taizé"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Refrão orante"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "wRSFcc8r2VI",
+        "titulo": "MESMO AS TREVAS (Taizé)",
+        "canal": "Canto Arquidiocese de Goiânia",
+        "url": "https://www.youtube.com/watch?v=wRSFcc8r2VI",
+        "score": 0.791,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=wRSFcc8r2VI",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Refrão orante\nCréditos: Taizé\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 199); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 6,
+      "acao": "enriquecer",
+      "cantoId": 200,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "De paz são meus pensamentos!",
+      "artistas": [
+        "Reginaldo Veloso",
+        "Ir. Miria T. Kolling"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Abertura"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "y3rkWuHAFpE",
+        "titulo": "De paz são meus pensamentos (Canto de Abertura)",
+        "canal": "Edições CNBB",
+        "url": "https://www.youtube.com/watch?v=y3rkWuHAFpE",
+        "score": 0.595,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=y3rkWuHAFpE",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Abertura\nCréditos: Versão: Reginaldo Veloso; Música: Ir. Miria T. Kolling\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 200); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 7,
+      "acao": "enriquecer",
+      "cantoId": 201,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Diz o Senhor: meus pensamentos",
+      "artistas": [
+        "Pe. José Weber, SVD"
+      ],
+      "fonteBiblica": "Jr 29,11; Sl 33",
+      "momentos": [
+        "Abertura"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "P9Qor7rpM3M",
+        "titulo": "Entrada do 33º Domingo do Tempo Comum - Diz o Senhor, meus pensamentos são de paz",
+        "canal": "Edições CNBB",
+        "url": "https://www.youtube.com/watch?v=P9Qor7rpM3M",
+        "score": 0.59,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=P9Qor7rpM3M",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Abertura\nCréditos: Letra: Jr 29,11 e Sl 33; Música: Pe. José Weber, SVD\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 201); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 8,
+      "acao": "enriquecer",
+      "cantoId": 192,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Meus pensamentos são de paz",
+      "artistas": [
+        "Frei Wanderson Luiz Freitas, O. Carm."
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Abertura"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": false,
+        "naoListar": false
+      },
+      "video": {
+        "videoId": "WOnO2W9y_uw",
+        "titulo": "Meus pensamentos são de paz (Entrada, 33º Domingo do Tempo Comum)",
+        "canal": "Frei Wanderson, O. Carm. - Música Litúrgica",
+        "url": "https://www.youtube.com/watch?v=WOnO2W9y_uw",
+        "score": 0.732,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=WOnO2W9y_uw",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://drive.google.com/file/d/1WJKkQTJl2lYxhDyuNhsZvRRjL8uJVYg2/view?usp=sharing",
+          "tipo": "Partitura",
+          "descricao": "Partitura (descrição do vídeo)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Abertura\nCréditos: Texto: Missal Romano e Liturgia das Horas; Música: Frei Wanderson Luiz Freitas, O. Carm.\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 192); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 9,
+      "acao": "enriquecer",
+      "cantoId": 202,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "São de paz meus pensamentos",
+      "artistas": [
+        "Pe. José Weber, SVD"
+      ],
+      "fonteBiblica": "Jr 29,11; Sl 33",
+      "momentos": [
+        "Abertura"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "y0mnyE8Krj4",
+        "titulo": "Entrada 33o Domingo - São de paz meus pensamentos  - Pe. José Weber",
+        "canal": "Delphim Rezende Porto",
+        "url": "https://www.youtube.com/watch?v=y0mnyE8Krj4",
+        "score": 0.65,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=y0mnyE8Krj4",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Abertura\nCréditos: Letra: Jr 29,11 e Sl 33; Música: Pe. José Weber, SVD\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 202); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 10,
+      "acao": "enriquecer",
+      "cantoId": 203,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Meus pensamentos são de paz",
+      "artistas": [
+        "Gílson Celerino"
+      ],
+      "fonteBiblica": "Jr 29,11.12.14; Sl 84",
+      "momentos": [
+        "Abertura"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "MH9BLIGfbhU",
+        "titulo": "Meus pensamentos são de paz – 33.º Domingo do Tempo Comum – Entrada",
+        "canal": "Gílson Celerino",
+        "url": "https://www.youtube.com/watch?v=MH9BLIGfbhU",
+        "score": 0.69,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=MH9BLIGfbhU",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Abertura\nCréditos: Texto: Missal Romano e Liturgia das Horas; Música: Gílson Celerino\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 203); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 11,
+      "acao": "enriquecer",
+      "cantoId": 204,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Meus pensamentos são de paz",
+      "artistas": [
+        "Willian Damasceno"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Abertura"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [
+          "tempo-comum-33"
+        ],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "RJ9GcC-9PB4",
+        "titulo": "ENTRADA | 33º Domingo do Tempo Comum e durante a Semana - Antífona: Meus pensamentos são de paz",
+        "canal": "Willian Damasceno",
+        "url": "https://www.youtube.com/watch?v=RJ9GcC-9PB4",
+        "score": 0.904,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=RJ9GcC-9PB4",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Abertura\nCréditos: Versão da Letra e Música: Willian Damasceno\nVínculo: domingo tc-s33-dom + semana tempo-comum-33 (a playlist indica \"e durante a semana\").\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 204); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 12,
+      "acao": "enriquecer",
+      "cantoId": 205,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Meus pensamentos são de paz",
+      "artistas": [
+        "André Zamur"
+      ],
+      "fonteBiblica": "Jr 29,11.12.14; Sl 112 1-2.4-9",
+      "momentos": [
+        "Abertura"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "4mtKW_DIJ7k",
+        "titulo": "[CANTO DE ENTRADA] | Meus Pensamentos São de Paz | Sugestão para o 33º Domingo Tempo Comum",
+        "canal": "Raquel Carpejani",
+        "url": "https://www.youtube.com/watch?v=4mtKW_DIJ7k",
+        "score": 0.557,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=4mtKW_DIJ7k",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://drive.google.com/file/d/1M5reoRfZLq9WE0-yYKGZrNmW8ite345Z/view?usp=drivesdk",
+          "tipo": "Partitura",
+          "descricao": "Partitura (também contém cifra)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Abertura\nCréditos: Texto: Missal Romano; Música: André Zamur\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 205); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 13,
+      "acao": "enriquecer",
+      "cantoId": 206,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Meus pensamentos são de paz",
+      "artistas": [
+        "Mosteiro de São Bento"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Abertura"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "QNby6qfYJeA",
+        "titulo": "Meus pensamentos são de paz (Mosteiro de São Bento - Vinhedo / SP)",
+        "canal": "Elaine Marchi",
+        "url": "https://www.youtube.com/watch?v=QNby6qfYJeA",
+        "score": 0.614,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=QNby6qfYJeA",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Abertura\nCréditos: Texto: Missal Romano / G. R. / L. H.; Música: Mosteiro de São Bento - Vinhedo/SP\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 206); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 14,
+      "acao": "enriquecer",
+      "cantoId": 207,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Meus pensamentos são de paz",
+      "artistas": [
+        "Vanessa Piaz"
+      ],
+      "fonteBiblica": "Jr 11; Sl 84; Jr 29",
+      "momentos": [
+        "Abertura"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "j-zBHEn6O5M",
+        "titulo": "Meus pensamentos são de paz | Canto de Entrada | Antífona | 33º Dom. Tempo Comum (ABC)",
+        "canal": "Vanessa Piaz",
+        "url": "https://www.youtube.com/watch?v=j-zBHEn6O5M",
+        "score": 0.631,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=j-zBHEn6O5M",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://drive.google.com/drive/folders/1wKrOL1Ckluj0f0EjHFHtN0MXI4-WRnuZ?usp=drive_link",
+          "tipo": "Partitura",
+          "descricao": "Partitura (descrição do vídeo)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Abertura\nCréditos: Texto: Gradual Romano e Missal Romano | LH (Jr 11 | Sl 84); Música: Vanessa Piaz\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 207); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 15,
+      "acao": "enriquecer",
+      "cantoId": 208,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Meus pensamentos são de paz e não de aflição",
+      "artistas": [
+        "Marcela Buback"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Abertura"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "TanylMVMbPs",
+        "titulo": "Meus pensamentos são de paz e não de aflição | Antífona de Entrada | 33º Domingo do Tempo Comum",
+        "canal": "Marcela Buback",
+        "url": "https://www.youtube.com/watch?v=TanylMVMbPs",
+        "score": 0.78,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=TanylMVMbPs",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://musescore.com/user/508726/scores/7104705",
+          "tipo": "Partitura",
+          "descricao": "Partitura (descrição do vídeo)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Abertura\nCréditos: Letra: Gradual Romano / Missal Romano e Liturgia das Horas; Música: Marcela Buback\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 208); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 16,
+      "acao": "enriquecer",
+      "cantoId": 209,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Meus pensamentos são de paz",
+      "artistas": [
+        "Marcelo Koychi"
+      ],
+      "fonteBiblica": "Jr 29,11.12.14; Sl 84,2-14",
+      "momentos": [
+        "Abertura"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "QSeNLKN-OwM",
+        "titulo": "MEUS PENSAMENTOS SÃO DE PAZ | 33º Domingo do Tempo Comum | Entrada",
+        "canal": "Marcelo Koychi",
+        "url": "https://www.youtube.com/watch?v=QSeNLKN-OwM",
+        "score": 0.624,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=QSeNLKN-OwM",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://drive.google.com/file/d/1rOKz1r5yKZmiRjKfPIWh2x0QTP6MU3tT",
+          "tipo": "Partitura",
+          "descricao": "Partitura (PDF)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://drive.google.com/file/d/1WV17yvIdAmD5XGXpbWEX4Gy_XMz2yhji",
+          "tipo": "Partitura",
+          "descricao": "Partitura (MSC)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://datacifra.com/GAwFClDD8q",
+          "tipo": "Cifra",
+          "descricao": "Cifra (descrição do vídeo)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Abertura\nCréditos: Texto: (R.) Jr 29,11.12.14 (MR/GR) - (E.) Sl 84,2-14 (LH); Música: Marcelo Koychi\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 209); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 17,
+      "acao": "enriquecer",
+      "cantoId": 210,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Vós me invocareis",
+      "artistas": [
+        "modificada)",
+        "Marcelo Oliveira"
+      ],
+      "fonteBiblica": "Jr 29,11s.14; Sl 84, 2-3.13",
+      "momentos": [
+        "Abertura"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "c-BRxZKWytM",
+        "titulo": "VÓS ME INVOCAREIS (Entrada - 33º Domingo Comum)",
+        "canal": "Um Carismático na Missa",
+        "url": "https://www.youtube.com/watch?v=c-BRxZKWytM",
+        "score": 0.811,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=c-BRxZKWytM",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://drive.google.com/file/d/17AO49rVpMurYRiVu-OfVUoN-4bvQ_0DU/view?usp=drivesdk",
+          "tipo": "Partitura",
+          "descricao": "Partitura (também contém cifra)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Abertura\nCréditos: Letra: Jr 29,11s.14 (refrão - modificada) / Sl 84, 2-3.13-14; Música: Marcelo Oliveira\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 210); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 18,
+      "acao": "enriquecer",
+      "cantoId": 211,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Jesus Cristo, esperança do mundo",
+      "artistas": [
+        "Edmundo Reinhart e João Carlos Gottinar",
+        "Silvio Meincke"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Abertura"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "ktRaG3dMH_4",
+        "titulo": "Jesus Cristo, esperança do mundo",
+        "canal": "Cantos do Hinário Litúrgico da CNBB - Topic",
+        "url": "https://www.youtube.com/watch?v=ktRaG3dMH_4",
+        "score": 0.737,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=ktRaG3dMH_4",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Abertura\nCréditos: Letra: Edmundo Reinhart e João Carlos Gottinar; Música: Silvio Meincke\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 211); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 19,
+      "acao": "enriquecer",
+      "cantoId": 212,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Aqui chegando, Senhor",
+      "artistas": [
+        "Simei Monteiro",
+        "Albete Corrêa"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Abertura"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "_J86vb8DtNQ",
+        "titulo": "Aqui chegando, Senhor (Canto de Abertura)",
+        "canal": "Edições CNBB",
+        "url": "https://www.youtube.com/watch?v=_J86vb8DtNQ",
+        "score": 0.585,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=_J86vb8DtNQ",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Abertura\nCréditos: Letra: Simei Monteiro; Música: Albete Corrêa\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 212); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 20,
+      "acao": "enriquecer",
+      "cantoId": 213,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Não me abandones, Senhor!",
+      "artistas": [
+        "Reginaldo Veloso",
+        "Ir. Miria T. Kolling"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Abertura"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "QQ6ESwxvL0E",
+        "titulo": "Coral Palestrina - Não me Abandones, Senhor (Abertura)",
+        "canal": "Coral Palestrina",
+        "url": "https://www.youtube.com/watch?v=QQ6ESwxvL0E",
+        "score": 0.577,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=QQ6ESwxvL0E",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Abertura\nCréditos: Versão: Reginaldo Veloso; Música: Ir. Miria T. Kolling\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 213); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 21,
+      "acao": "enriquecer",
+      "cantoId": 214,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Eis o Dia do Senhor",
+      "artistas": [
+        "Frei José Moacyr Cadenassi, OFMCap.",
+        "Gílson Celerino"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Abertura"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "MyCVtK973yw",
+        "titulo": "Eis o Dia do Senhor – Canto de Entrada para o Tempo Comum",
+        "canal": "Gílson Celerino",
+        "url": "https://www.youtube.com/watch?v=MyCVtK973yw",
+        "score": 0.66,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=MyCVtK973yw",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Abertura\nCréditos: Texto: Frei José Moacyr Cadenassi, OFMCap.; Música: Gílson Celerino\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 214); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 22,
+      "acao": "enriquecer",
+      "cantoId": 215,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Cristo entre nós",
+      "artistas": [
+        "Frei Luiz Turra, OFMCap."
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Abertura"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "DndU87JE78s",
+        "titulo": "Frei Luiz Turra, Terezinha S. Regalin, Ladir Brandalise - Cristo entre nós (Entrada)",
+        "canal": "Paulinas-COMEP",
+        "url": "https://www.youtube.com/watch?v=DndU87JE78s",
+        "score": 0.681,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=DndU87JE78s",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Abertura\nCréditos: Letra e Música: Frei Luiz Turra, OFMCap.\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 215); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 23,
+      "acao": "enriquecer",
+      "cantoId": 216,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Vimos aqui, ó Senhor",
+      "artistas": [
+        "Lindberg Pires"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Abertura"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "IDkl7uCIAv8",
+        "titulo": "Vimos aqui, ó Senhor",
+        "canal": "Cantos do Hinário Litúrgico da CNBB - Topic",
+        "url": "https://www.youtube.com/watch?v=IDkl7uCIAv8",
+        "score": 0.69,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=IDkl7uCIAv8",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Abertura\nCréditos: Letra e Música: Lindberg Pires\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 216); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 24,
+      "acao": "enriquecer",
+      "cantoId": 217,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Eis, meu povo, o banquete",
+      "artistas": [
+        "D. Carlos Alberto Navarro",
+        "Waldeci Farias"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Abertura"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "VbI1Bk8mVgw",
+        "titulo": "Eis, meu povo, o banquete",
+        "canal": "Cantos do Hinário Litúrgico da CNBB - Topic",
+        "url": "https://www.youtube.com/watch?v=VbI1Bk8mVgw",
+        "score": 0.69,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=VbI1Bk8mVgw",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Abertura\nCréditos: Letra: D. Carlos Alberto Navarro; Música: Waldeci Farias\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 217); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 25,
+      "acao": "enriquecer",
+      "cantoId": 218,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Em tua casa, ó Senhor!",
+      "artistas": [
+        "Eurivaldo S. Ferreira",
+        "Daniel De Angeles"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Abertura"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "FZhiypjGHYs",
+        "titulo": "Em tua casa, ó Senhor!",
+        "canal": "Telles Ramon do Nascimento - Topic",
+        "url": "https://www.youtube.com/watch?v=FZhiypjGHYs",
+        "score": 0.71,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=FZhiypjGHYs",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Abertura\nCréditos: Letra: Eurivaldo S. Ferreira; Música: Daniel De Angeles\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 218); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 26,
+      "acao": "enriquecer",
+      "cantoId": 219,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Juntos como irmãos",
+      "artistas": [
+        "Pe. José Weber, SVD"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Abertura"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "HO_fJIjiw0g",
+        "titulo": "Juntos Como Irmãos (Entrada 1976)",
+        "canal": "Coro Edipaul - Topic",
+        "url": "https://www.youtube.com/watch?v=HO_fJIjiw0g",
+        "score": 0.732,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=HO_fJIjiw0g",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Abertura\nCréditos: Letra e Música: Pe. José Weber, SVD\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 219); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 27,
+      "acao": "enriquecer",
+      "cantoId": 220,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Junto a Vós, Senhor",
+      "artistas": [
+        "José Acácio Santana"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Abertura"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "P4H4ladhQyw",
+        "titulo": "Junto a vós, Senhor - Entrada (Missa: Junto a vós, Senhor)",
+        "canal": "Coral Imaculada Conceição - Topic",
+        "url": "https://www.youtube.com/watch?v=P4H4ladhQyw",
+        "score": 0.729,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=P4H4ladhQyw",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Abertura\nCréditos: Letra e Música: José Acácio Santana\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 220); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 28,
+      "acao": "enriquecer",
+      "cantoId": 221,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Como Igreja subiremos ao altar do Senhor!",
+      "artistas": [
+        "Ir. Maria da Conceição Villac"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Abertura"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "-tNWelQCgf0",
+        "titulo": "Como Igreja subiremos ao altar do Senhor! (Canto de Abertura)",
+        "canal": "Edições CNBB",
+        "url": "https://www.youtube.com/watch?v=-tNWelQCgf0",
+        "score": 0.607,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=-tNWelQCgf0",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Abertura\nCréditos: Letra e Música: Ir. Maria da Conceição Villac\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 221); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 29,
+      "acao": "enriquecer",
+      "cantoId": 222,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Reúne teu povo, Senhor nosso Deus",
+      "artistas": [
+        "Pe. José Weber, SVD"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Abertura"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "xXdADTpApT4",
+        "titulo": "Reúne teu povo, Senhor nosso Deus (Canto de Abertura)",
+        "canal": "Edições CNBB",
+        "url": "https://www.youtube.com/watch?v=xXdADTpApT4",
+        "score": 0.601,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=xXdADTpApT4",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Abertura\nCréditos: Letra e Música: Pe. José Weber, SVD\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 222); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 30,
+      "acao": "enriquecer",
+      "cantoId": 223,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Irei aos altares de Deus",
+      "artistas": [
+        "Pe. Wallison Rodrigues"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Abertura"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "2IBIM0NNOO4",
+        "titulo": "Irei aos altares de Deus",
+        "canal": "Edmar Tassoni - Música Litúrgica",
+        "url": "https://www.youtube.com/watch?v=2IBIM0NNOO4",
+        "score": 0.606,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=2IBIM0NNOO4",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Abertura\nCréditos: Letra e Música: Pe. Wallison Rodrigues\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 223); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 31,
+      "acao": "enriquecer",
+      "cantoId": 224,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Ó Pai, somos nós o povo eleito",
+      "artistas": [
+        "José Freitas Campos"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Abertura"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "1OrBtKwJot4",
+        "titulo": "Ó Pai, somos nós o povo eleito",
+        "canal": "Cantos do Hinário Litúrgico da CNBB - Topic",
+        "url": "https://www.youtube.com/watch?v=1OrBtKwJot4",
+        "score": 0.718,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=1OrBtKwJot4",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Abertura\nCréditos: Letra e Música: José Freitas Campos\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 224); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 32,
+      "acao": "enriquecer",
+      "cantoId": 225,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Do altar de Deus me aproximarei",
+      "artistas": [
+        "Pe. J. Gelineau"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Abertura"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "HzNF1O1qwLM",
+        "titulo": "Do altar de Deus me aproximarei, meu Deus e minha vida",
+        "canal": "Músico Católico",
+        "url": "https://www.youtube.com/watch?v=HzNF1O1qwLM",
+        "score": 0.68,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=HzNF1O1qwLM",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://musicocatolico.org/musicas/31",
+          "tipo": "Partitura",
+          "descricao": "Partitura (também contém cifra)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Abertura\nCréditos: Letra: CPD; Música: Pe. J. Gelineau\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 225); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 33,
+      "acao": "enriquecer",
+      "cantoId": 226,
+      "motivo": "título + créditos (1.00)",
+      "candidatos": [],
+      "nome": "Salmo 127 (128) - Felizes os que temem o Senhor e trilham seus caminhos!",
+      "artistas": [
+        "Ir. Maria Fortunata",
+        "Pe. José Weber, SVD"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Salmo"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [
+              "A"
+            ],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": null,
+      "links": [],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Salmo\nCréditos: Música: (refrão) Ir. Maria Fortunata - (estrofe): Pe. José Weber, SVD\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nAno litúrgico A (restrição aplicada em CantoDia.anos). Avaliar se serve para B/C.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nVídeo não encontrado na playlist; conferir e associar manualmente.\nJá existia (id 226); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 34,
+      "acao": "enriquecer",
+      "cantoId": 227,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Salmo 127 (128) - Felizes os que temem o Senhor e trilham seus caminhos!",
+      "artistas": [
+        "Reginaldo Veloso"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Salmo"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [
+              "A"
+            ],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "s3s-5b7lwpk",
+        "titulo": "Felizes os que temem o Senhor",
+        "canal": "CPA CANTOS LITÚRGICOS",
+        "url": "https://www.youtube.com/watch?v=s3s-5b7lwpk",
+        "score": 0.659,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=s3s-5b7lwpk",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Salmo\nCréditos: Música: Reginaldo Veloso\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nAno litúrgico A (restrição aplicada em CantoDia.anos). Avaliar se serve para B/C.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 227); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 35,
+      "acao": "enriquecer",
+      "cantoId": 228,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Salmo 127 (128) - Felizes os que temem o Senhor e trilham seus caminhos!",
+      "artistas": [
+        "Pe. José Weber, SVD"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Salmo"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [
+              "A"
+            ],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "_iNLRLb8SnU",
+        "titulo": "Felizes os que temem o Senhor - Sl Resp.",
+        "canal": "Cantos do Hinário Litúrgico da CNBB - Topic",
+        "url": "https://www.youtube.com/watch?v=_iNLRLb8SnU",
+        "score": 0.442,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=_iNLRLb8SnU",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Salmo\nCréditos: Música: Pe. José Weber, SVD\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nAno litúrgico A (restrição aplicada em CantoDia.anos). Avaliar se serve para B/C.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nVídeo associado por aproximação (score 0.44); conferir.\nJá existia (id 228); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 36,
+      "acao": "enriquecer",
+      "cantoId": 229,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Salmo 127 (128) - Felizes os que temem o Senhor e trilham seus caminhos!",
+      "artistas": [
+        "Pe. José Weber, SVD"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Salmo"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [
+              "A"
+            ],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "-9yAva7Y2Zo",
+        "titulo": "Felizes os que temem o Senhor (Salmo 127 - 33º Domingo do Tempo Comum)",
+        "canal": "Coro Paulus - Topic",
+        "url": "https://www.youtube.com/watch?v=-9yAva7Y2Zo",
+        "score": 0.486,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=-9yAva7Y2Zo",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Salmo\nCréditos: Música: Pe. José Weber, SVD - Livro dos Salmos\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nAno litúrgico A (restrição aplicada em CantoDia.anos). Avaliar se serve para B/C.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nVídeo associado por aproximação (score 0.49); conferir.\nJá existia (id 229); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 37,
+      "acao": "enriquecer",
+      "cantoId": 230,
+      "motivo": "título + créditos (1.00)",
+      "candidatos": [],
+      "nome": "Salmo 127 (128) - Felizes os que temem o Senhor e trilham seus caminhos!",
+      "artistas": [
+        "Paulo Neto"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Salmo"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [
+              "A"
+            ],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": null,
+      "links": [],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Salmo\nCréditos: Música: Paulo Neto\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nAno litúrgico A (restrição aplicada em CantoDia.anos). Avaliar se serve para B/C.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nVídeo não encontrado na playlist; conferir e associar manualmente.\nJá existia (id 230); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 38,
+      "acao": "enriquecer",
+      "cantoId": 231,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Salmo 127 (128) - Felizes os que temem o Senhor e trilham seus caminhos!",
+      "artistas": [
+        "Paulo Neto"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Salmo"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [
+              "A"
+            ],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "nKF9FGaSmLU",
+        "titulo": "Salmos em sua Essência | Ano A - 33º Domingo do Tempo Comum - Salmo 127",
+        "canal": "A12",
+        "url": "https://www.youtube.com/watch?v=nKF9FGaSmLU",
+        "score": 0.422,
+        "manual": true
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=nKF9FGaSmLU",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Salmo\nCréditos: Música: Paulo Neto - Salmos em sua essência - Portal A12\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nAno litúrgico A (restrição aplicada em CantoDia.anos). Avaliar se serve para B/C.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nVídeo associado manualmente (conferir se é a versão correta).\nJá existia (id 231); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 39,
+      "acao": "enriquecer",
+      "cantoId": 232,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Salmo 127 (128) - Felizes os que temem o Senhor e trilham seus caminhos!",
+      "artistas": [
+        "Ir. Miria T. Kolling"
+      ],
+      "fonteBiblica": "Sl 128",
+      "momentos": [
+        "Salmo"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [
+              "A"
+            ],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "wLRfXQwwDX8",
+        "titulo": "Felizes os que temem o Senhor - Sl 128 (127) (33º Domingo do Tempo Comum - Ano A)",
+        "canal": "Coral Sacrashow - Topic",
+        "url": "https://www.youtube.com/watch?v=wLRfXQwwDX8",
+        "score": 0.418,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=wLRfXQwwDX8",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Salmo\nCréditos: Música: Ir. Miria T. Kolling\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nAno litúrgico A (restrição aplicada em CantoDia.anos). Avaliar se serve para B/C.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nVídeo associado por aproximação (score 0.42); conferir.\nJá existia (id 232); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 40,
+      "acao": "enriquecer",
+      "cantoId": 233,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Salmo 127 (128) - Felizes os que temem o Senhor e trilham seus caminhos!",
+      "artistas": [
+        "Willian Damasceno"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Salmo"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [
+              "A"
+            ],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "GULznfUWhD0",
+        "titulo": "SALMO | 33º Domingo do Tempo Comum ANO A - Felizes os que temem o Senhor - Sl 127/128",
+        "canal": "Willian Damasceno",
+        "url": "https://www.youtube.com/watch?v=GULznfUWhD0",
+        "score": 0.817,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=GULznfUWhD0",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Salmo\nCréditos: Música: Willian Damasceno\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nAno litúrgico A (restrição aplicada em CantoDia.anos). Avaliar se serve para B/C.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 233); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 41,
+      "acao": "enriquecer",
+      "cantoId": 234,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Salmo 127 (128) - Felizes os que temem o Senhor e trilham seus caminhos!",
+      "artistas": [
+        "Vanessa Piaz"
+      ],
+      "fonteBiblica": "Sl 127",
+      "momentos": [
+        "Salmo"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [
+              "A"
+            ],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "Cfg6E8fne6M",
+        "titulo": "FELIZES OS QUE TEMEM O SENHOR | Melodia Salmo | 33º Dom. Tempo Comum (A) #cifrado",
+        "canal": "Vanessa Piaz",
+        "url": "https://www.youtube.com/watch?v=Cfg6E8fne6M",
+        "score": 0.694,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=Cfg6E8fne6M",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://drive.google.com/drive/folders/1wKrOL1Ckluj0f0EjHFHtN0MXI4-WRnuZ?usp=drive_link",
+          "tipo": "Partitura",
+          "descricao": "Partitura (descrição do vídeo)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Salmo\nCréditos: Música: Vanessa Piaz\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nAno litúrgico A (restrição aplicada em CantoDia.anos). Avaliar se serve para B/C.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 234); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 42,
+      "acao": "enriquecer",
+      "cantoId": 235,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Salmo 127 (128) - Felizes os que temem o Senhor e trilham seus caminhos!",
+      "artistas": [
+        "Leandro Evaristo"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Salmo"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [
+              "A"
+            ],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "24jgoAh7YXM",
+        "titulo": "33º Domingo do Tempo Comum - (Sl 127) -  Tempo Comum Ano A",
+        "canal": "Leandro Música Litúrgica",
+        "url": "https://www.youtube.com/watch?v=24jgoAh7YXM",
+        "score": 0.265,
+        "manual": true
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=24jgoAh7YXM",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Salmo\nCréditos: Música: Leandro Evaristo\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nAno litúrgico A (restrição aplicada em CantoDia.anos). Avaliar se serve para B/C.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nVídeo associado manualmente (conferir se é a versão correta).\nJá existia (id 235); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 43,
+      "acao": "enriquecer",
+      "cantoId": 236,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Salmo 127 (128) - Felizes os que temem o Senhor e trilham seus caminhos!",
+      "artistas": [
+        "Rodrigo Lima",
+        "Samara Marques"
+      ],
+      "fonteBiblica": "Sl 127,1-2.3.4-5",
+      "momentos": [
+        "Salmo"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [
+              "A"
+            ],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "XSnMmKM7nwM",
+        "titulo": "Salmo 127 - Felizes os que temem o Senhor e trilham seus caminhos. - Samara e Rodrigo",
+        "canal": "Samara Marques",
+        "url": "https://www.youtube.com/watch?v=XSnMmKM7nwM",
+        "score": 0.764,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=XSnMmKM7nwM",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://drive.google.com/file/d/1-oC4x7vEXMlTuGgd8qHPQrK7JLZKEt82/view?usp=drivesdk",
+          "tipo": "Partitura",
+          "descricao": "Partitura (também contém cifra)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Salmo\nCréditos: Música: Rodrigo Lima / Samara Marques\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nAno litúrgico A (restrição aplicada em CantoDia.anos). Avaliar se serve para B/C.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 236); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 44,
+      "acao": "enriquecer",
+      "cantoId": 237,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Salmo 127 (128) - Felizes os que temem o Senhor e trilham seus caminhos!",
+      "artistas": [
+        "Marcela Buback"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Salmo"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [
+              "A"
+            ],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "DxDkUYIqB2Y",
+        "titulo": "Salmo 127 - Felizes os que temem o Senhor e trilham seus caminhos",
+        "canal": "Marcela Buback",
+        "url": "https://www.youtube.com/watch?v=DxDkUYIqB2Y",
+        "score": 1,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=DxDkUYIqB2Y",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://musescore.com/user/508726/scores/6745526",
+          "tipo": "Partitura",
+          "descricao": "Partitura (descrição do vídeo)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Salmo\nCréditos: Música: Marcela Buback\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nAno litúrgico A (restrição aplicada em CantoDia.anos). Avaliar se serve para B/C.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 237); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 45,
+      "acao": "enriquecer",
+      "cantoId": 238,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Salmo 127 (128) - Felizes os que temem o Senhor e trilham seus caminhos!",
+      "artistas": [
+        "Marcelo Koychi"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Salmo"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [
+              "A"
+            ],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "HtWOKXCfpIA",
+        "titulo": "SALMO 127 | Felizes os que temem o Senhor | 33º Domingo do Tempo Comum | Ano A",
+        "canal": "Marcelo Koychi",
+        "url": "https://www.youtube.com/watch?v=HtWOKXCfpIA",
+        "score": 0.756,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=HtWOKXCfpIA",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://drive.google.com/file/d/1EblMyY7dQOVt4TYWbT_JB3uL6IEtEXHX",
+          "tipo": "Partitura",
+          "descricao": "Partitura (PDF)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://drive.google.com/file/d/1xBE0rrFfkESD6zJ_1GDJvq24kl1pB_ZP",
+          "tipo": "Partitura",
+          "descricao": "Partitura (MSC)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://datacifra.com/A6irfcn4Ut",
+          "tipo": "Cifra",
+          "descricao": "Cifra (descrição do vídeo)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Salmo\nCréditos: Música: Marcelo Koychi\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nAno litúrgico A (restrição aplicada em CantoDia.anos). Avaliar se serve para B/C.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 238); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 46,
+      "acao": "enriquecer",
+      "cantoId": 239,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Salmo 127 (128) - Felizes os que temem o Senhor e trilham seus caminhos!",
+      "artistas": [
+        "Didier Rimaud",
+        "Carolina Faustino (Coro Vozes de Dom Bosco)"
+      ],
+      "fonteBiblica": "Sl127",
+      "momentos": [
+        "Salmo"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [
+              "A"
+            ],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "hDZJhNvGhU0",
+        "titulo": "Felizes os que temem o Senhor",
+        "canal": "Coro Vozes de Dom Bosco",
+        "url": "https://www.youtube.com/watch?v=hDZJhNvGhU0",
+        "score": 0.735,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=hDZJhNvGhU0",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Salmo\nCréditos: Música: Didier Rimaud; Adapt.: Carolina Faustino (Coro Vozes de Dom Bosco)\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nAno litúrgico A (restrição aplicada em CantoDia.anos). Avaliar se serve para B/C.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 239); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 47,
+      "acao": "enriquecer",
+      "cantoId": 240,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Salmo 127 (128) - Felizes os que temem o Senhor e trilham seus caminhos!",
+      "artistas": [
+        "Giacomo Aiazzi",
+        "Clayton Dias"
+      ],
+      "fonteBiblica": "Sl 127",
+      "momentos": [
+        "Salmo"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [
+              "A"
+            ],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "_edOaeo2dzE",
+        "titulo": "Felizes os que temem o Senhor - Sl127 (Giacomo Aiazzi)",
+        "canal": "Elaine Marchi",
+        "url": "https://www.youtube.com/watch?v=_edOaeo2dzE",
+        "score": 0.462,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=_edOaeo2dzE",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Salmo\nCréditos: Música: Giacomo Aiazzi - Adapt.: Clayton Dias\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nAno litúrgico A (restrição aplicada em CantoDia.anos). Avaliar se serve para B/C.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nVídeo associado por aproximação (score 0.46); conferir.\nJá existia (id 240); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 48,
+      "acao": "enriquecer",
+      "cantoId": 241,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Salmo 127 (128) - Felizes os que temem o Senhor e trilham seus caminhos!",
+      "artistas": [
+        "Gabriel Gaudêncio"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Salmo"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [
+              "A"
+            ],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "iPotEicIZ9s",
+        "titulo": "Felizes os que temem o Senhor - Salmo 127(128) - 33º Domingo do Tempo Comum (Ano A)",
+        "canal": "Gabriel Gaudêncio - Música Litúrgica",
+        "url": "https://www.youtube.com/watch?v=iPotEicIZ9s",
+        "score": 0.747,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=iPotEicIZ9s",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://drive.google.com/file/d/1RsYK-BrFvSI_XJuCGB6ceNUKHXPWIQ0H",
+          "tipo": "Partitura",
+          "descricao": "Partitura (também contém cifra)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Salmo\nCréditos: Música: Gabriel Gaudêncio\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nAno litúrgico A (restrição aplicada em CantoDia.anos). Avaliar se serve para B/C.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 241); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 49,
+      "acao": "enriquecer",
+      "cantoId": 242,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Salmo 127 (128) - Felizes os que temem o Senhor e trilham seus caminhos!",
+      "artistas": [
+        "Zoraia Reimer"
+      ],
+      "fonteBiblica": "Sl 127-",
+      "momentos": [
+        "Salmo"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [
+              "A"
+            ],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "RXVkR1zQOQ8",
+        "titulo": "SALMO DO 33° DOMINGO DO TEMPO COMUM - Sl 127 \"Felizes os que temem o Senhor e trilham seus caminhos\"",
+        "canal": "Zoraia Reimer",
+        "url": "https://www.youtube.com/watch?v=RXVkR1zQOQ8",
+        "score": 0.939,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=RXVkR1zQOQ8",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://drive.google.com/drive/folders/1XkZ2PsL2c5CXrDYELWqTFPsbwgyXvnVt?usp=sharing",
+          "tipo": "Partitura",
+          "descricao": "Partitura (também contém cifra)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Salmo\nCréditos: Música: Zoraia Reimer\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nAno litúrgico A (restrição aplicada em CantoDia.anos). Avaliar se serve para B/C.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 242); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 50,
+      "acao": "enriquecer",
+      "cantoId": 243,
+      "motivo": "título + créditos (1.00)",
+      "candidatos": [],
+      "nome": "Aleluia - Ficai em mim, e eu em vós hei de ficar",
+      "artistas": [
+        "J. J. Roux"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Aclam. ao Evangelho"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [
+              "A"
+            ],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": null,
+      "links": [],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Aclam. ao Evangelho\nCréditos: Música: J. J. Roux\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nAno litúrgico A (restrição aplicada em CantoDia.anos). Avaliar se serve para B/C.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nVídeo não encontrado na playlist; conferir e associar manualmente.\nJá existia (id 243); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 51,
+      "acao": "enriquecer",
+      "cantoId": 244,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Aleluia - Ficai em mim, e eu em vós hei de ficar",
+      "artistas": [
+        "Pe. José Raimundo Galvão"
+      ],
+      "fonteBiblica": "Jo 15,4",
+      "momentos": [
+        "Aclam. ao Evangelho"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [
+              "A"
+            ],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "HZcGHcifRVI",
+        "titulo": "Aleluia. Ficai em mim, e eu em vós hei de ficar (Pe. José Raimundo Galvão)",
+        "canal": "Leonardo Filgueira",
+        "url": "https://www.youtube.com/watch?v=HZcGHcifRVI",
+        "score": 0.826,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=HZcGHcifRVI",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Aclam. ao Evangelho\nCréditos: Música: Pe. José Raimundo Galvão\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nAno litúrgico A (restrição aplicada em CantoDia.anos). Avaliar se serve para B/C.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 244); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 52,
+      "acao": "enriquecer",
+      "cantoId": 245,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Aleluia - Ficai em mim, e eu em vós hei de ficar",
+      "artistas": [
+        "Siro Pontes"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Aclam. ao Evangelho"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [
+              "A"
+            ],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "XUDgHvdw2Ww",
+        "titulo": "ALELUIA... FICAI EM MIM, E EU EM VÓS",
+        "canal": "Canto Arquidiocese de Goiânia",
+        "url": "https://www.youtube.com/watch?v=XUDgHvdw2Ww",
+        "score": 0.61,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=XUDgHvdw2Ww",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Aclam. ao Evangelho\nCréditos: Música: Siro Pontes\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nAno litúrgico A (restrição aplicada em CantoDia.anos). Avaliar se serve para B/C.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 245); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 53,
+      "acao": "enriquecer",
+      "cantoId": 246,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Aleluia - Ficai em mim, e eu em vós hei de ficar",
+      "artistas": [
+        "Casimiro Vidal Nogueira"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Aclam. ao Evangelho"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [
+              "A"
+            ],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "dMAY-AvK6NM",
+        "titulo": "ALELUIA... Ficai em mim...- (CIFRAS na Descrição)",
+        "canal": "Canto Arquidiocese de Goiânia",
+        "url": "https://www.youtube.com/watch?v=dMAY-AvK6NM",
+        "score": 0.43,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=dMAY-AvK6NM",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Aclam. ao Evangelho\nCréditos: Música: Casimiro Vidal Nogueira\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nAno litúrgico A (restrição aplicada em CantoDia.anos). Avaliar se serve para B/C.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nVídeo associado por aproximação (score 0.43); conferir.\nJá existia (id 246); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 54,
+      "acao": "enriquecer",
+      "cantoId": 247,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Aleluia - Ficai em mim, e eu em vós hei de ficar",
+      "artistas": [
+        "Cindy Ferrarezi"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Aclam. ao Evangelho"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [
+              "A"
+            ],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "TlE3WxqhkJw",
+        "titulo": "Aclamação 33º Domingo do Tempo Comum Ano A",
+        "canal": "Cindy Ferrarezi",
+        "url": "https://www.youtube.com/watch?v=TlE3WxqhkJw",
+        "score": 0.45,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=TlE3WxqhkJw",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://wp.me/pcWdBS-Pz",
+          "tipo": "Cifra",
+          "descricao": "Cifra (descrição do vídeo)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Aclam. ao Evangelho\nCréditos: Música: Cindy Ferrarezi\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nAno litúrgico A (restrição aplicada em CantoDia.anos). Avaliar se serve para B/C.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nVídeo associado por aproximação (score 0.45); conferir.\nJá existia (id 247); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 55,
+      "acao": "enriquecer",
+      "cantoId": 248,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Aleluia - Ficai em mim, e eu em vós hei de ficar",
+      "artistas": [
+        "Waldeci Farias",
+        "Marcelo Koychi"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Aclam. ao Evangelho"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [
+              "A"
+            ],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "XhiFHpwjEx8",
+        "titulo": "ACLAMAÇÃO | Ficai em mim | 33º Domingo do Tempo Comum | Ano A",
+        "canal": "Marcelo Koychi",
+        "url": "https://www.youtube.com/watch?v=XhiFHpwjEx8",
+        "score": 0.357,
+        "manual": true
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=XhiFHpwjEx8",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://drive.google.com/file/d/1WvGzdnl7nelMdE9N9RaAwBlzKsb4EoRF",
+          "tipo": "Partitura",
+          "descricao": "Partitura (PDF)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://drive.google.com/file/d/1Q677LaFvaPmmBdFyaKucpV3rE_yATRAw",
+          "tipo": "Partitura",
+          "descricao": "Partitura (MSC)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Aclam. ao Evangelho\nCréditos: Música: Waldeci Farias (“Quero cantar ao Senhor”); Adapt.: Marcelo Koychi\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nAno litúrgico A (restrição aplicada em CantoDia.anos). Avaliar se serve para B/C.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nVídeo associado manualmente (conferir se é a versão correta).\nJá existia (id 248); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 56,
+      "acao": "enriquecer",
+      "cantoId": 249,
+      "motivo": "título + créditos (1.00)",
+      "candidatos": [],
+      "nome": "Aleluia - Ficai em mim, e eu em vós hei de ficar",
+      "artistas": [
+        "Frei Fabreti"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Aclam. ao Evangelho"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [
+              "A"
+            ],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": null,
+      "links": [],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Aclam. ao Evangelho\nCréditos: Música: Frei Fabreti\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nAno litúrgico A (restrição aplicada em CantoDia.anos). Avaliar se serve para B/C.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nVídeo não encontrado na playlist; conferir e associar manualmente.\nJá existia (id 249); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 57,
+      "acao": "enriquecer",
+      "cantoId": 250,
+      "motivo": "título + créditos (1.00)",
+      "candidatos": [],
+      "nome": "Bendito sejas, Senhor Deus!",
+      "artistas": [
+        "Maria de Fátima de Oliveira",
+        "Giovanni Rodrigues"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Ofertório"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": null,
+      "links": [],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Ofertório\nCréditos: Letra: Maria de Fátima de Oliveira; Música: Giovanni Rodrigues\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nVídeo não encontrado na playlist; conferir e associar manualmente.\nJá existia (id 250); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 58,
+      "acao": "enriquecer",
+      "cantoId": 251,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Bendito seja Deus Pai!",
+      "artistas": [
+        "Pe. José Cândido da Silva"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Ofertório"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "fV6pMr_YybU",
+        "titulo": "Coral Palestrina - Bendito Seja Deus Pai (Oferendas)",
+        "canal": "Coral Palestrina",
+        "url": "https://www.youtube.com/watch?v=fV6pMr_YybU",
+        "score": 0.573,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=fV6pMr_YybU",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Ofertório\nCréditos: Letra e Música: Pe. José Cândido da Silva\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 251); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 59,
+      "acao": "enriquecer",
+      "cantoId": 252,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Que poderei retribuir",
+      "artistas": [
+        "Pe. José Weber, SVD"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Ofertório"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "aN8RNJKA4LU",
+        "titulo": "Apresentação das Oferendas - Que Poderei retribuir ao Senhor - Pe. José Weber",
+        "canal": "Delphim Rezende Porto",
+        "url": "https://www.youtube.com/watch?v=aN8RNJKA4LU",
+        "score": 0.693,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=aN8RNJKA4LU",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Ofertório\nCréditos: Letra e Música: Pe. José Weber, SVD\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 252); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 60,
+      "acao": "enriquecer",
+      "cantoId": 253,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "A Vós, Senhor, apresentamos",
+      "artistas": [
+        "Elvira Dordlom"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Ofertório"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "xNyfLyJY_ls",
+        "titulo": "Coral Palestrina - A Vós, Senhor, Apresentamos (Oferendas)",
+        "canal": "Coral Palestrina",
+        "url": "https://www.youtube.com/watch?v=xNyfLyJY_ls",
+        "score": 0.579,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=xNyfLyJY_ls",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Ofertório\nCréditos: Letra e Música: Elvira Dordlom\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 253); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 61,
+      "acao": "enriquecer",
+      "cantoId": 254,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Bendito seja o nome do Senhor",
+      "artistas": [
+        "Pe. José Weber, SVD"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Ofertório"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "jX7NbKF4tJk",
+        "titulo": "Bendito seja o nome do Senhor | Ofertório | Santa Missa",
+        "canal": "Fabricio Arêdes ",
+        "url": "https://www.youtube.com/watch?v=jX7NbKF4tJk",
+        "score": 0.591,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=jX7NbKF4tJk",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://drive.google.com/file/d/164VFKIwRkJuayVXQJuzOMfKFp2IzyLX8/view?usp=sharing",
+          "tipo": "Partitura",
+          "descricao": "Partitura (descrição do vídeo)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Ofertório\nCréditos: Letra e Música: Pe. José Weber, SVD\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 254); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 62,
+      "acao": "enriquecer",
+      "cantoId": 106,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Bendito sejais, Senhor",
+      "artistas": [
+        "Pe. Ney Brasil Pereira"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Ofertório"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": false,
+        "sugestao": false,
+        "naoListar": false
+      },
+      "video": {
+        "videoId": "cruRcM8w1_w",
+        "titulo": "Bendito sejais, Senhor",
+        "canal": "Cantos do Hinário Litúrgico da CNBB - Topic",
+        "url": "https://www.youtube.com/watch?v=cruRcM8w1_w",
+        "score": 0.643,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=cruRcM8w1_w",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Ofertório\nCréditos: Letra e Música: Pe. Ney Brasil Pereira\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 106); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 63,
+      "acao": "enriquecer",
+      "cantoId": 255,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "É prova de amor",
+      "artistas": [
+        "Frei Luiz Turra, OFMCap."
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Ofertório"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "LDXzvhteCM8",
+        "titulo": "É prova de amor",
+        "canal": "Miria Therezinha Kolling - Topic",
+        "url": "https://www.youtube.com/watch?v=LDXzvhteCM8",
+        "score": 0.643,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=LDXzvhteCM8",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Ofertório\nCréditos: Letra e Música: Frei Luiz Turra, OFMCap.\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 255); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 64,
+      "acao": "enriquecer",
+      "cantoId": 256,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Os grãos que formam a espiga",
+      "artistas": [
+        "Frei Luiz Turra, OFMCap."
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Ofertório"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "_OGiFeA9Sqg",
+        "titulo": "Coro Edipaul - Os grãos que formam a espiga",
+        "canal": "Paulinas-COMEP",
+        "url": "https://www.youtube.com/watch?v=_OGiFeA9Sqg",
+        "score": 0.506,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=_OGiFeA9Sqg",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Ofertório\nCréditos: Letra e Música: Frei Luiz Turra, OFMCap.\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nVídeo associado por aproximação (score 0.51); conferir.\nJá existia (id 256); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 65,
+      "acao": "enriquecer",
+      "cantoId": 257,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "De mãos estendidas",
+      "artistas": [
+        "Ir. Salete Vieira",
+        "Pe. Sílvio Milanez"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Ofertório"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "wwgrRppuuP0",
+        "titulo": "Coral Palestrina - De Mãos Estendidas (Oferendas)",
+        "canal": "Coral Palestrina",
+        "url": "https://www.youtube.com/watch?v=wwgrRppuuP0",
+        "score": 0.568,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=wwgrRppuuP0",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Ofertório\nCréditos: Letra: Ir. Salete Vieira; Música: Pe. Sílvio Milanez\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 257); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 66,
+      "acao": "enriquecer",
+      "cantoId": 258,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Quem se propõe",
+      "artistas": [
+        "Frei Fabreti"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Ofertório"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "nZPgUQRPGVw",
+        "titulo": "Frei Fabreti, ofm, J. Thomaz - Ofertório - (Missa Ação de Graças)",
+        "canal": "Paulinas-COMEP",
+        "url": "https://www.youtube.com/watch?v=nZPgUQRPGVw",
+        "score": 0.24,
+        "manual": true
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=nZPgUQRPGVw",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Ofertório\nCréditos: Letra e Música: Frei Fabreti\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nVídeo associado manualmente (conferir se é a versão correta).\nJá existia (id 258); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 67,
+      "acao": "enriquecer",
+      "cantoId": 259,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "A mesa santa",
+      "artistas": [
+        "Pe. Almir G. dos Reis",
+        "Valtair Francisco da Silva"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Ofertório"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "Q6CiguAG0bo",
+        "titulo": "A mesa santa",
+        "canal": "Cantos do Hinário Litúrgico da CNBB - Topic",
+        "url": "https://www.youtube.com/watch?v=Q6CiguAG0bo",
+        "score": 0.612,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=Q6CiguAG0bo",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Ofertório\nCréditos: Letra: Pe. Almir G. dos Reis; Música: Valtair Francisco da Silva\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 259); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 68,
+      "acao": "enriquecer",
+      "cantoId": 260,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Das profundezas eu clamo a vós, Senhor",
+      "artistas": [
+        "Marcela Buback"
+      ],
+      "fonteBiblica": "Sl 129, 1.2",
+      "momentos": [
+        "Ofertório"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "HCeuSjjnAA4",
+        "titulo": "Das profundezas eu clamo a vós, Senhor | Antífona de Ofertório | 33º Domingo do Tempo Comum",
+        "canal": "Marcela Buback",
+        "url": "https://www.youtube.com/watch?v=HCeuSjjnAA4",
+        "score": 0.772,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=HCeuSjjnAA4",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://musescore.com/user/508726/scores/7104743",
+          "tipo": "Partitura",
+          "descricao": "Partitura (descrição do vídeo)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Ofertório\nCréditos: Letra: Gradual Romano / Missal Romano e Liturgia das Horas; Música: Marcela Buback\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 260); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 69,
+      "acao": "enriquecer",
+      "cantoId": 261,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Das profundezas",
+      "artistas": [
+        "Marcelo Koychi"
+      ],
+      "fonteBiblica": "Sl 129,1.2a; Sl 129, 2b-8",
+      "momentos": [
+        "Ofertório"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "a5in2KiVU1k",
+        "titulo": "DAS PROFUNDEZAS | 33º Domingo do Tempo Comum | Ofertório",
+        "canal": "Marcelo Koychi",
+        "url": "https://www.youtube.com/watch?v=a5in2KiVU1k",
+        "score": 0.623,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=a5in2KiVU1k",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://drive.google.com/file/d/1AdgM0FpR4hru4EQUF-TSdK29XfYQQOhH",
+          "tipo": "Partitura",
+          "descricao": "Partitura (PDF)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://drive.google.com/file/d/1HNJNzV5cDIvYnPtRB_GnWE5vDn4qoybY",
+          "tipo": "Partitura",
+          "descricao": "Partitura (MSC)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://datacifra.com/9XqCFjyR9o",
+          "tipo": "Cifra",
+          "descricao": "Cifra (descrição do vídeo)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Ofertório\nCréditos: Texto: (R.) Sl 129,1.2a (GR/LH) - (E.) Sl 129, 2b-8 (LH); Música: Marcelo Koychi\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 261); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 70,
+      "acao": "enriquecer",
+      "cantoId": 262,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Bom é louvar o Senhor",
+      "artistas": [
+        "Pe. Ney Brasil Pereira"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Ofertório"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "MM1fGQvVnHM",
+        "titulo": "Bom é louvar o Senhor",
+        "canal": "Cantos do Hinário Litúrgico da CNBB - Topic",
+        "url": "https://www.youtube.com/watch?v=MM1fGQvVnHM",
+        "score": 0.643,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=MM1fGQvVnHM",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Ofertório\nCréditos: Letra e Música: Pe. Ney Brasil Pereira\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 262); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 71,
+      "acao": "enriquecer",
+      "cantoId": 263,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Bendito sejas!",
+      "artistas": [
+        "Eurivaldo S. Ferreira",
+        "Daniel de Angeles"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Ofertório"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "BA-yhcJmGLk",
+        "titulo": "BENDITO SEJAS",
+        "canal": "Canto Arquidiocese de Goiânia",
+        "url": "https://www.youtube.com/watch?v=BA-yhcJmGLk",
+        "score": 0.55,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=BA-yhcJmGLk",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Ofertório\nCréditos: Letra: Eurivaldo S. Ferreira; Música: Daniel de Angeles\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 263); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 72,
+      "acao": "enriquecer",
+      "cantoId": 264,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Nossas vozes reunidas entoam",
+      "artistas": [
+        "Frei Telles Ramon, O. de M.",
+        "Daniel De Angeles"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Ofertório"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "J32h0BRtahs",
+        "titulo": "Nossas vozes reunidas!",
+        "canal": "Telles Ramon do Nascimento - Topic",
+        "url": "https://www.youtube.com/watch?v=J32h0BRtahs",
+        "score": 0.64,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=J32h0BRtahs",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Ofertório\nCréditos: Letra: Frei Telles Ramon, O. de M.; Música e arranjo: Daniel De Angeles\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 264); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 73,
+      "acao": "enriquecer",
+      "cantoId": 265,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "As sementes que me destes",
+      "artistas": [
+        "José Acácio Santana"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Ofertório"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "qnVnICTkAks",
+        "titulo": "Coral Palestrina - As sementes que me deste",
+        "canal": "Paulinas-COMEP",
+        "url": "https://www.youtube.com/watch?v=qnVnICTkAks",
+        "score": 0.367,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=qnVnICTkAks",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Ofertório\nCréditos: Letra e Música: José Acácio Santana\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nVídeo associado por aproximação (score 0.37); conferir.\nJá existia (id 265); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 74,
+      "acao": "enriquecer",
+      "cantoId": 266,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Muito obrigado, Senhor",
+      "artistas": [
+        "José de Freitas Campos"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Ofertório"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "Pkusy8f4cEg",
+        "titulo": "Coral Palestrina - Muito Obrigado, Senhor (Oferendas)",
+        "canal": "Coral Palestrina",
+        "url": "https://www.youtube.com/watch?v=Pkusy8f4cEg",
+        "score": 0.573,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=Pkusy8f4cEg",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Ofertório\nCréditos: Letra e Música: José de Freitas Campos\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 266); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 75,
+      "acao": "enriquecer",
+      "cantoId": 267,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Muito bem, servidor tão fiel",
+      "artistas": [
+        "Jocy Rodrigues e Reginaldo Veloso",
+        "Hamilton F. dos Santos"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Comunhão"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "xK5f406mlxs",
+        "titulo": "Muito bem, servidor tão fiel (Canto de Comunhão)",
+        "canal": "Edições CNBB",
+        "url": "https://www.youtube.com/watch?v=xK5f406mlxs",
+        "score": 0.595,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=xK5f406mlxs",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Comunhão\nCréditos: Versão: Jocy Rodrigues e Reginaldo Veloso; Música: Hamilton F. dos Santos\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 267); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 76,
+      "acao": "enriquecer",
+      "cantoId": 268,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Muito bem, servidor tão fiel!",
+      "artistas": [
+        "Frei Joel Postma"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Comunhão"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "1Dr08GUrmtI",
+        "titulo": "MUITO BEM, SERVIDOR TÃO FIEL",
+        "canal": "Canto Arquidiocese de Goiânia",
+        "url": "https://www.youtube.com/watch?v=1Dr08GUrmtI",
+        "score": 0.55,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=1Dr08GUrmtI",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Comunhão\nCréditos: Letra e Música: Frei Joel Postma\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 268); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 77,
+      "acao": "enriquecer",
+      "cantoId": 269,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Muito bem, meu servidor bom e fiel",
+      "artistas": [
+        "Pe. José Weber, SVD"
+      ],
+      "fonteBiblica": "Mt 25,23; Sl 33",
+      "momentos": [
+        "Comunhão"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [
+              "A"
+            ],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "Gwe5spkjyBw",
+        "titulo": "Muito bem, meu servidor bom e fiel",
+        "canal": "Coro Paulus - Topic",
+        "url": "https://www.youtube.com/watch?v=Gwe5spkjyBw",
+        "score": 0.601,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=Gwe5spkjyBw",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Comunhão\nCréditos: Letra: Mt 25,23 e Sl 33; Música: Pe. José Weber, SVD\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nAno litúrgico A (restrição aplicada em CantoDia.anos). Avaliar se serve para B/C.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 269); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 78,
+      "acao": "enriquecer",
+      "cantoId": 270,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Parábola dos talentos (Mt 25, 14-30)",
+      "artistas": [
+        "Frei Luiz Turra, OFMCap."
+      ],
+      "fonteBiblica": "Mt 25, 14-30",
+      "momentos": [
+        "Comunhão"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [
+              "A"
+            ],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "TJFaYUEwR1g",
+        "titulo": "Parábola dos talentos (Mt 25, 14-30) - 33º Domingo do Tempo Comum – Ano A",
+        "canal": "Paulinas-COMEP - Músicas Litúrgicas",
+        "url": "https://www.youtube.com/watch?v=TJFaYUEwR1g",
+        "score": 0.482,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=TJFaYUEwR1g",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://partituras.paulinas.com.br/Externo/Partituras/198920.pdf",
+          "tipo": "Partitura",
+          "descricao": "Partitura (descrição do vídeo)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Comunhão\nCréditos: Letra e Música: Frei Luiz Turra, OFMCap.\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nAno litúrgico A (restrição aplicada em CantoDia.anos). Avaliar se serve para B/C.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nVídeo associado por aproximação (score 0.48); conferir.\nJá existia (id 270); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 79,
+      "acao": "enriquecer",
+      "cantoId": 191,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Para mim só há um bem",
+      "artistas": [
+        "Frei Wanderson Luiz Freitas, O. Carm."
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Comunhão"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": false,
+        "naoListar": false
+      },
+      "video": {
+        "videoId": "rFmD0JfxXcQ",
+        "titulo": "Para mim só há um bem (Comunhão, 33º Domingo do Tempo Comum)",
+        "canal": "Frei Wanderson, O. Carm. - Música Litúrgica",
+        "url": "https://www.youtube.com/watch?v=rFmD0JfxXcQ",
+        "score": 0.723,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=rFmD0JfxXcQ",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://drive.google.com/file/d/1UW5e7cnsRAwC-S0cD7XUvol7lH8gjL-g/view?usp=sharing",
+          "tipo": "Partitura",
+          "descricao": "Partitura (descrição do vídeo)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Comunhão\nCréditos: Letra: Missal Romano e Liturgia das Horas; Música: Frei Wanderson Luiz Freitas, O. Carm.\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 191); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 80,
+      "acao": "enriquecer",
+      "cantoId": 271,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Para mim, é um bem estar com Deus",
+      "artistas": [
+        "Dom André Martins, OSB"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Comunhão"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "5h94GWT815I",
+        "titulo": "Comunhão do 33º Domingo do Tempo Comum - Para mim, é um bem estar com Deus",
+        "canal": "Edições CNBB",
+        "url": "https://www.youtube.com/watch?v=5h94GWT815I",
+        "score": 0.575,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=5h94GWT815I",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Comunhão\nCréditos: Letra: Missal Romano / Liturgia das Horas; Música: Dom André Martins, OSB\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 271); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 81,
+      "acao": "enriquecer",
+      "cantoId": 272,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Para mim só há um bem",
+      "artistas": [
+        "Willian Damasceno"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Comunhão"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [
+          "tempo-comum-33"
+        ],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "Qw7Nc-Wvhuc",
+        "titulo": "COMUNHÃO | 33º Domingo do Tempo Comum e durante a semana - Antífona: Para mim só há um bem (Sl 72)",
+        "canal": "Willian Damasceno",
+        "url": "https://www.youtube.com/watch?v=Qw7Nc-Wvhuc",
+        "score": 0.895,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=Qw7Nc-Wvhuc",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Comunhão\nCréditos: Versão da Letra e Música: Willian Damasceno\nVínculo: domingo tc-s33-dom + semana tempo-comum-33 (a playlist indica \"e durante a semana\").\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 272); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 82,
+      "acao": "enriquecer",
+      "cantoId": 273,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Para mim só há um bem",
+      "artistas": [
+        "Vanessa Piaz"
+      ],
+      "fonteBiblica": "Sl 72",
+      "momentos": [
+        "Comunhão"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "uVQR20m2eSs",
+        "titulo": "Para mim só há um bem | Antífona de Comunhão | 33 º Domingo do Tempo Comum | com cifra | #missa",
+        "canal": "Vanessa Piaz",
+        "url": "https://www.youtube.com/watch?v=uVQR20m2eSs",
+        "score": 0.664,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=uVQR20m2eSs",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://drive.google.com/drive/folders/1aCCsUii2lrD8qeElv1ijKN4JPUTiM_LE?usp=drive_link",
+          "tipo": "Partitura",
+          "descricao": "Partitura (também contém cifra)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Comunhão\nCréditos: Texto: Missal Romano (Sl 72); Música: Vanessa Piaz\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 273); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 83,
+      "acao": "enriquecer",
+      "cantoId": 274,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Para mim só há um bem",
+      "artistas": [
+        "Marcelo Koychi"
+      ],
+      "fonteBiblica": "Sl 72, 28; Sl 72,1-28",
+      "momentos": [
+        "Comunhão"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "BC5_18tSfpo",
+        "titulo": "PARA MIM SÓ HÁ UM BEM (Sl. 72) | 33º Domingo do Tempo Comum | Comunhão | MR1",
+        "canal": "Marcelo Koychi",
+        "url": "https://www.youtube.com/watch?v=BC5_18tSfpo",
+        "score": 0.658,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=BC5_18tSfpo",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://drive.google.com/file/d/1adXQoXF7ZCj6eQW7sb-T1BlnwSCFO265",
+          "tipo": "Partitura",
+          "descricao": "Partitura (PDF)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://drive.google.com/file/d/10TYHhKNQso75teK-ABmOSvNtbdnQ_FVl",
+          "tipo": "Partitura",
+          "descricao": "Partitura (MSC)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://datacifra.com/WeHRpEVehg",
+          "tipo": "Cifra",
+          "descricao": "Cifra (descrição do vídeo)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Comunhão\nCréditos: Texto: (R.) Sl 72, 28 (MR) - (E.) Sl 72,1-28 (LH); Música: Marcelo Koychi\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 274); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 84,
+      "acao": "enriquecer",
+      "cantoId": 275,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Para mim só há um bem",
+      "artistas": [
+        "Marcelo Koychi"
+      ],
+      "fonteBiblica": "Sl 72, 28; Sl 33,1-23",
+      "momentos": [
+        "Comunhão"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "nmhAU8CS9Ck",
+        "titulo": "PARA MIM SÓ HÁ UM BEM (Sl. 33) | 33º Domingo do Tempo Comum | Comunhão | MR1",
+        "canal": "Marcelo Koychi",
+        "url": "https://www.youtube.com/watch?v=nmhAU8CS9Ck",
+        "score": 0.642,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=nmhAU8CS9Ck",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://drive.google.com/file/d/12ToRkqnzuNOMx0RWd0t0aIq_qEQ1MNiq",
+          "tipo": "Partitura",
+          "descricao": "Partitura (PDF)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://drive.google.com/file/d/1zfkZq-hAkp5_3jd9rdkYN9O2g-bmTPwF",
+          "tipo": "Partitura",
+          "descricao": "Partitura (MSC)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://datacifra.com/apJvSdD5px",
+          "tipo": "Cifra",
+          "descricao": "Cifra (descrição do vídeo)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Comunhão\nCréditos: Texto: (R.) Sl 72, 28 (MR) - (E.) Sl 33,1-23 (LH); Música: Marcelo Koychi\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 275); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 85,
+      "acao": "enriquecer",
+      "cantoId": 276,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Para mim só há um bem",
+      "artistas": [
+        "Marcelo Koychi"
+      ],
+      "fonteBiblica": "Sl 72, 28; Sl 118,1.2.14.24.30.48.99.100.129.130",
+      "momentos": [
+        "Comunhão"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "w47k6rjweIQ",
+        "titulo": "PARA MIM SÓ HÁ UM BEM (Sl. 118) | 33º Domingo do Tempo Comum | Comunhão | MR1",
+        "canal": "Marcelo Koychi",
+        "url": "https://www.youtube.com/watch?v=w47k6rjweIQ",
+        "score": 0.636,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=w47k6rjweIQ",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://drive.google.com/file/d/1xO81IKX5hFFwLsSaj2hZXo1WR5YWwSC8",
+          "tipo": "Partitura",
+          "descricao": "Partitura (PDF)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://drive.google.com/file/d/1wv97ztdw8U44BqxpgfsfYJ6L8i5Wu6U6",
+          "tipo": "Partitura",
+          "descricao": "Partitura (MSC)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://datacifra.com/xYBQGg36PN",
+          "tipo": "Cifra",
+          "descricao": "Cifra (descrição do vídeo)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Comunhão\nCréditos: Texto: (R.) Sl 72, 28 (MR) - (E.) Sl 118,1.2.14.24.30.48.99.100.129.130 (LH); Música: Marcelo Koychi\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 276); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 86,
+      "acao": "enriquecer",
+      "cantoId": 277,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Para mim só há um bem - Sl 72, 28",
+      "artistas": [
+        "Mosteiro de São Bento"
+      ],
+      "fonteBiblica": "Sl 72, 28",
+      "momentos": [
+        "Comunhão"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "_KNYJwaE6Ck",
+        "titulo": "Para mim só há um bem",
+        "canal": "Elaine Marchi",
+        "url": "https://www.youtube.com/watch?v=_KNYJwaE6Ck",
+        "score": 0.509,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=_KNYJwaE6Ck",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Comunhão\nCréditos: Letra: Missal Romano / G. R. / L. H.; Música: Mosteiro de São Bento - Vinhedo / SP\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nVídeo associado por aproximação (score 0.51); conferir.\nJá existia (id 277); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 87,
+      "acao": "enriquecer",
+      "cantoId": 278,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Para mim só há um bem",
+      "artistas": [
+        "Marina Tavares",
+        "Adryele Bernardo",
+        "Marcelo Oliveira"
+      ],
+      "fonteBiblica": "Sl 72, 28; Sl 60, 2-6.8",
+      "momentos": [
+        "Comunhão"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "ggbZetVe-NQ",
+        "titulo": "PARA MIM SÓ HÁ UM BEM (Comunhão - 33º Domingo Comum)",
+        "canal": "Um Carismático na Missa",
+        "url": "https://www.youtube.com/watch?v=ggbZetVe-NQ",
+        "score": 0.823,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=ggbZetVe-NQ",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://drive.google.com/file/d/1hT6GbYBdZQMqbzhDbVC5vm_PS9BVJAhB/view?usp=drivesdk",
+          "tipo": "Partitura",
+          "descricao": "Partitura (também contém cifra)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Comunhão\nCréditos: Letra: Sl 72, 28 [refrão] / Sl 60, 2-6.8-9 [estrofes]; Música: Marina Tavares / Adryele Bernardo / Marcelo Oliveira\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 278); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 88,
+      "acao": "enriquecer",
+      "cantoId": 279,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Tudo quanto pedir",
+      "artistas": [
+        "Willian Damasceno"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Comunhão"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [
+          "tempo-comum-33"
+        ],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "63TYZjjeVoI",
+        "titulo": "COMUNHÃO | 33º Domingo do Tempo Comum e durante a semana - Antífona: Tudo quanto pedir (Mc 11,23-24)",
+        "canal": "Willian Damasceno",
+        "url": "https://www.youtube.com/watch?v=63TYZjjeVoI",
+        "score": 0.888,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=63TYZjjeVoI",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Comunhão\nCréditos: Versão da Letra e Música: Willian Damasceno\nVínculo: domingo tc-s33-dom + semana tempo-comum-33 (a playlist indica \"e durante a semana\").\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 279); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 89,
+      "acao": "enriquecer",
+      "cantoId": 280,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Em verdade eu vos digo: o que pedirdes em oração",
+      "artistas": [
+        "Marcela Buback"
+      ],
+      "fonteBiblica": "Mc 11, 24",
+      "momentos": [
+        "Comunhão"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "y8132Cx0M3k",
+        "titulo": "Em verdade eu vos digo: o que pedirdes em oração | Antífona de Comunhão | 33º Domingo do Tempo Comum",
+        "canal": "Marcela Buback",
+        "url": "https://www.youtube.com/watch?v=y8132Cx0M3k",
+        "score": 0.706,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=y8132Cx0M3k",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://musescore.com/user/508726/scores/7105956",
+          "tipo": "Partitura",
+          "descricao": "Partitura (descrição do vídeo)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Comunhão\nCréditos: Letra: Gradual Romano / Missal Romano e Liturgia das Horas; Música: Marcela Buback\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 280); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 90,
+      "acao": "enriquecer",
+      "cantoId": 281,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "O que pedirdes na oração",
+      "artistas": [
+        "Marcelo Koychi"
+      ],
+      "fonteBiblica": "Mc 11,23.24; Sl 60,2-9.33",
+      "momentos": [
+        "Comunhão"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "xXCqEWegIJU",
+        "titulo": "O QUE PEDIRDES NA ORAÇÃO (Sl. 60) | 33º Domingo do Tempo Comum | Comunhão | GR|B/C|MR2",
+        "canal": "Marcelo Koychi",
+        "url": "https://www.youtube.com/watch?v=xXCqEWegIJU",
+        "score": 0.649,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=xXCqEWegIJU",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://drive.google.com/file/d/1BgRlGHOF0IdZQxLkSnIc1vVrYiYFRAKJ",
+          "tipo": "Partitura",
+          "descricao": "Partitura (PDF)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://drive.google.com/file/d/1JP5YoeDEeIZu8P45-tssSdFTUDZWPmW7",
+          "tipo": "Partitura",
+          "descricao": "Partitura (MSC)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://datacifra.com/rbqpdDAXh9",
+          "tipo": "Cifra",
+          "descricao": "Cifra (descrição do vídeo)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Comunhão\nCréditos: Texto: (R.) Mc 11,23.24 (MR) - (E.) Sl 60,2-9.33,2 (LH); Música: Marcelo Koychi\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 281); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 91,
+      "acao": "enriquecer",
+      "cantoId": 282,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "O que pedirdes na oração",
+      "artistas": [
+        "Marcelo Koychi"
+      ],
+      "fonteBiblica": "Mc 11,23.24; Sl 118,1.2.14.24.30.48.99.100.129.130",
+      "momentos": [
+        "Comunhão"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "KnuA7GgT_Rc",
+        "titulo": "O QUE PEDIRDES NA ORAÇÃO (Sl. 118) | 33º Domingo do Tempo Comum | Comunhão | GR|B/C|MR2",
+        "canal": "Marcelo Koychi",
+        "url": "https://www.youtube.com/watch?v=KnuA7GgT_Rc",
+        "score": 0.705,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=KnuA7GgT_Rc",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://drive.google.com/file/d/1JxQKebizuhmeETe42NVpkgmIaDe2CyBg",
+          "tipo": "Partitura",
+          "descricao": "Partitura (PDF)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://drive.google.com/file/d/1_ZDWq525rzHyw1se3KZPM0_8tfW5-3s1",
+          "tipo": "Partitura",
+          "descricao": "Partitura (MSC)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://datacifra.com/jBJOExLKvT",
+          "tipo": "Cifra",
+          "descricao": "Cifra (descrição do vídeo)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Comunhão\nCréditos: Texto: (R.) Mc 11,23.24 (GR|B/C|MR2) - (E.) Sl 118,1.2.14.24.30.48.99.100.129.130 (LH); Música: Marcelo Koychi\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 282); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 92,
+      "acao": "enriquecer",
+      "cantoId": 283,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "O que pedirdes na oração",
+      "artistas": [
+        "Marcelo Koychi"
+      ],
+      "fonteBiblica": "Mc 11,23.24; Sl 33,1-23",
+      "momentos": [
+        "Comunhão"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "lDsC5iq9mgE",
+        "titulo": "O QUE PEDIRDES NA ORAÇÃO (Sl. 33) | 33º Domingo do Tempo Comum | Comunhão | GR|B/C|MR2",
+        "canal": "Marcelo Koychi",
+        "url": "https://www.youtube.com/watch?v=lDsC5iq9mgE",
+        "score": 0.636,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=lDsC5iq9mgE",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://drive.google.com/file/d/1LaEXL9E9aQFEZ1TDHe8kZ7hJ-4hWyK6x",
+          "tipo": "Partitura",
+          "descricao": "Partitura (PDF)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://drive.google.com/file/d/1Egw3SiSsodL6enwSLqm_TEZx9JZ8JR6v",
+          "tipo": "Partitura",
+          "descricao": "Partitura (MSC)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://datacifra.com/cHMq454oGi",
+          "tipo": "Cifra",
+          "descricao": "Cifra (descrição do vídeo)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Comunhão\nCréditos: Texto: R.: Mc 11,23.24 (MR) - (E.) Sl 33,1-23 (LH); Música: Marcelo Koychi\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 283); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 93,
+      "acao": "enriquecer",
+      "cantoId": 284,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Tudo o que pedirdes na oração",
+      "artistas": [
+        "Pe. Carlos Silva",
+        "Pe. Paulo Cruz",
+        "Coro da Arquidiocese de Campinas - Clayton Dias, regente"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Comunhão"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "V-fPWxELORU",
+        "titulo": "Tudo o que pedirdes (Pe. Carlos Silva)",
+        "canal": "Elaine Marchi",
+        "url": "https://www.youtube.com/watch?v=V-fPWxELORU",
+        "score": 0.487,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=V-fPWxELORU",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Comunhão\nCréditos: Letra e Música: Pe. Carlos Silva; Arranjo: Pe. Paulo Cruz; Coro da Arquidiocese de Campinas - Clayton Dias, regente\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nVídeo associado por aproximação (score 0.49); conferir.\nJá existia (id 284); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 94,
+      "acao": "enriquecer",
+      "cantoId": 285,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Cinco talentos",
+      "artistas": [
+        "Marcelo Koychi"
+      ],
+      "fonteBiblica": "Mt 25, 20. 21; Sl 118,1.2.14.24.30.48.99",
+      "momentos": [
+        "Comunhão"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [
+              "A"
+            ],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "7-9Y8DsLdZY",
+        "titulo": "CINCO TALENTOS | 33º Domingo do Tempo Comum | Comunhão | GR|A",
+        "canal": "Marcelo Koychi",
+        "url": "https://www.youtube.com/watch?v=7-9Y8DsLdZY",
+        "score": 0.632,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=7-9Y8DsLdZY",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://drive.google.com/file/d/1dcNIH6S9T-jkM7JgqcdIgwWSo-Hq-EiN",
+          "tipo": "Partitura",
+          "descricao": "Partitura (PDF)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://drive.google.com/file/d/19mmM4iTP48xZyIorooVXDB-vQs15S9FA",
+          "tipo": "Partitura",
+          "descricao": "Partitura (MSC)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        },
+        {
+          "url": "https://datacifra.com/pwExQDZNG3",
+          "tipo": "Cifra",
+          "descricao": "Cifra (descrição do vídeo)",
+          "exibirVisualizacao": false,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Comunhão\nCréditos: Texto: (R.) Mt 25, 20. 21 (GR) - (E.) Sl 118,1.2.14.24.30.48.99; Música: Marcelo Koychi\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nAno litúrgico A (restrição aplicada em CantoDia.anos). Avaliar se serve para B/C.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 285); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 95,
+      "acao": "enriquecer",
+      "cantoId": 286,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Maria, ó Mãe cheia de graça",
+      "artistas": [
+        "Ir. Miria T. Kolling"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Final"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "w4xSz9XXqwQ",
+        "titulo": "Maria, ó Mãe cheia de graça",
+        "canal": "Miria Therezinha Kolling - Topic",
+        "url": "https://www.youtube.com/watch?v=w4xSz9XXqwQ",
+        "score": 0.743,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=w4xSz9XXqwQ",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Final\nCréditos: Letra e Música: Ir. Miria T. Kolling\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 286); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 96,
+      "acao": "enriquecer",
+      "cantoId": 287,
+      "motivo": "título + créditos (1.00)",
+      "candidatos": [],
+      "nome": "Com Maria!",
+      "artistas": [
+        "Frei Domingos dos Santos, OP"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Final"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": null,
+      "links": [],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Final\nCréditos: Letra e Música: Frei Domingos dos Santos, OP\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nVídeo não encontrado na playlist; conferir e associar manualmente.\nJá existia (id 287); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 97,
+      "acao": "enriquecer",
+      "cantoId": 288,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Anunciaremos teu Reino, Senhor!",
+      "artistas": [
+        "Cristobal Halffter"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Final"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "oni6pktFs0k",
+        "titulo": "Anunciaremos teu reino, Senhor - Letra: Pe. José Weber | Música: C. Haffter",
+        "canal": "Delphim Rezende Porto",
+        "url": "https://www.youtube.com/watch?v=oni6pktFs0k",
+        "score": 0.613,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=oni6pktFs0k",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Final\nCréditos: Letra e Música: Cristobal Halffter\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 288); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 98,
+      "acao": "enriquecer",
+      "cantoId": 289,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Que Santidade de Vida",
+      "artistas": [
+        "Monsenhor Jonas Abib"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Final"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": true,
+        "sugestao": true,
+        "naoListar": true
+      },
+      "video": {
+        "videoId": "hB-zu_FPkDA",
+        "titulo": "Que Santidade de Vida (Ao Vivo)",
+        "canal": "Monsenhor Jonas Abib - Topic",
+        "url": "https://www.youtube.com/watch?v=hB-zu_FPkDA",
+        "score": 0.68,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=hB-zu_FPkDA",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Final\nCréditos: Letra e Música: Monsenhor Jonas Abib\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nJá existia (id 289); enriquecido sem alterar flags."
+    },
+    {
+      "ordem": 99,
+      "acao": "enriquecer",
+      "cantoId": 130,
+      "motivo": "vídeo já vinculado",
+      "candidatos": [],
+      "nome": "Ide pelo mundo",
+      "artistas": [
+        "Pe. José Cândido da Silva"
+      ],
+      "fonteBiblica": null,
+      "momentos": [
+        "Final"
+      ],
+      "vinculos": {
+        "dias": [
+          {
+            "slug": "tc-s33-dom",
+            "diaId": 374,
+            "anos": [],
+            "paridades": []
+          }
+        ],
+        "semanas": [],
+        "genericoTempos": []
+      },
+      "flags": {
+        "rascunho": false,
+        "sugestao": false,
+        "naoListar": false
+      },
+      "video": {
+        "videoId": "Y9S7DPF5A94",
+        "titulo": "Coral Palestrina - Ide pelo mundo - Missa Missionária",
+        "canal": "Paulinas-COMEP",
+        "url": "https://www.youtube.com/watch?v=Y9S7DPF5A94",
+        "score": 0.452,
+        "manual": false
+      },
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=Y9S7DPF5A94",
+          "tipo": "Video",
+          "descricao": "Vídeo (YouTube)",
+          "exibirVisualizacao": true,
+          "exibirPartitura": false
+        }
+      ],
+      "observacoes": "[auto 2026-11-23] Fonte: https://www.instagram.com/p/DfezJKTFbpX/\nMomento: Final\nCréditos: Letra e Música: Pe. José Cândido da Silva\nVínculo: apenas domingo (tc-s33-dom, 33º Domingo do TC). Avaliar se vale para a semana (tempo-comum-33).\nSugestão do post para o Ano A; sem restrição de ano neste canto.\nData 2026-11-15 também tem Santo Alberto Magno, bispo e doutor da Igreja (ordem 8); este post foi vinculado ao domingo (maior prioridade litúrgica).\nVídeo associado por aproximação (score 0.45); conferir.\nJá existia (id 130); enriquecido sem alterar flags."
+    }
+  ]
+}

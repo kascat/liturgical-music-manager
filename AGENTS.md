@@ -102,6 +102,14 @@ npm run create-user       # tsx scripts/create-user.ts
 npm run test:liturgical   # motor do calendário litúrgico (funções puras)
 npm run test:regras-cantos  # regra de Glória/Creio na lista do dia
 
+# Cadastro automatizado de cantos (Instagram + YouTube)
+# Processo/runbook: docs/plans/cadastro-automatico-cantos/PROCESSO.md
+npm run cantos:preparar -- --dir=<pasta>            # parser + casamento (sem banco)
+npm run cantos:descricoes -- --dir=<pasta> [--limit=N] # autores/refs/links das descrições
+npm run cantos:importar -- --dir=<pasta> [--apply]  # dry-run por padrão; rodar no container
+npm run cantos:limpar-links [-- --apply]            # dedup de links (YouTube/Drive)
+npm run cantos:auditar [-- --only-new=<id>]         # QA de cantos parecidos no BD
+
 # Deploy/operacional (Docker)
 bash devops/start-dev.sh
 bash devops/start-prod.sh
@@ -201,7 +209,9 @@ bash devops/stop.sh
 │   └── images/background.webp
 ├── public/icon.webp           # Logo/favicon
 ├── scripts/                   # create-user, sync-dias-liturgicos, gerar-dados-dias-liturgicos,
-│                              # normalizar-dias-liturgicos, validar-calendario, inferir-grau-dias, test-*
+│                              # normalizar-dias-liturgicos, validar-calendario, inferir-grau-dias,
+│                              # preparar/importar-cantos-instagram, extrair-descricoes-youtube,
+│                              # limpar-links-duplicados, auditar-cantos-similares, test-*
 ├── .github/                   # Template de Pull Request
 ├── .opencode/skills/          # Skills do opencode (ex.: finalizar-entrega)
 ├── docs/                      # Documentação (fonte de verdade técnica)

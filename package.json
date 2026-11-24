@@ -19,7 +19,12 @@
     "db:studio": "prisma studio",
     "test:liturgical": "tsx --tsconfig .nuxt/tsconfig.json scripts/test-liturgical-calendar.ts",
     "test:regras-cantos": "tsx scripts/test-regras-cantos-dia.ts",
-    "create-user": "tsx scripts/create-user.ts"
+    "create-user": "tsx scripts/create-user.ts",
+    "cantos:preparar": "tsx scripts/preparar-cantos-instagram.ts",
+    "cantos:descricoes": "tsx scripts/extrair-descricoes-youtube.ts",
+    "cantos:importar": "tsx scripts/importar-cantos-instagram.ts",
+    "cantos:limpar-links": "tsx scripts/limpar-links-duplicados.ts",
+    "cantos:auditar": "tsx scripts/auditar-cantos-similares.ts"
   },
   "dependencies": {
     "@nuxt/ui": "^2.18.0",
