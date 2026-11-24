@@ -1,0 +1,145 @@
+{
+  "slug": "tc-s22-qua",
+  "nome": "Quarta-feira da 22ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-09",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Cor 3, 1-9",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\n1Irmãos, não pude falar-vos como a pessoas espirituais. Tive que vos falar como a pessoas carnais, como a crianças na vida em Cristo. 2Pude oferecer-vos somente leite, não alimento sólido, pois ainda não éreis capazes de tomá-lo. E nem atualmente sois capazes de receber alimento sólido, 3visto que ainda sois carnais. As rivalidades e rixas que existem aí, no meio de vós, acaso não mostram que sois carnais e que procedeis de acordo com os impulsos naturais?\n\n4Quando um declara: “Eu sou de Paulo”, e outro: “Eu sou de Apolo”, não estais procedendo como pessoas simplesmente naturais? 5Pois, o que é Apolo? O que é Paulo? Não passam de servidores, pelos quais chegastes à fé. E cada um deles exerce seu serviço segundo o dom recebido de Deus. 6Eu plantei, Apolo regou, mas Deus é que fazia crescer. 7De modo que nem o que planta, nem o que rega são, propriamente, importantes. Quem é importante é aquele que faz crescer: Deus.\n\n8Aquele que planta e aquele que rega formam uma unidade, mas cada um receberá o seu próprio salário, proporcional ao seu trabalho. 9Com efeito, nós somos cooperadores de Deus, e vós sois lavoura de Deus, construção de Deus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-02"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Cl 1, 1-8",
+      "titulo": "Início da Carta de São Paulo aos Colossenses",
+      "refrao": "",
+      "texto": "Início da Carta de São Paulo aos Colossenses\n\n1Paulo, apóstolo de Cristo Jesus por vontade de Deus e o irmão Timóteo, 2aos santos e fiéis irmãos em Cristo que estão em Colossas: graça e paz da parte de Deus, nosso Pai. 3Damos graças a Deus, Pai de nosso Senhor Jesus Cristo, sempre rezando por vós, 4pois ouvimos acerca da vossa fé em Cristo Jesus e do amor que mostrais para com todos os santos, 5animados pela esperança na posse do céu. Disso já ouvistes falar no Evangelho, cuja palavra de verdade chegou até vós. 6E como no mundo inteiro, assim também entre vós ela está produzindo frutos e se desenvolve desde o dia em que ouvistes a graça divina e conhecestes verdadeiramente.\n\n7Assim aprendestes de Epafras, nosso estimado companheiro, que é junto de vós um autêntico mensageiro de Cristo. 8Foi ele quem nos deu notícia sobre o amor que o Espírito suscitou em vós.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-03"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 32(33), 12-13. 14-15. 20-21 (R. 12b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Feliz o povo que o Senhor escolheu por sua herança!",
+      "texto": "Feliz o povo cujo Deus é o Senhor, e a nação que escolheu por sua herança! Dos altos céus o Senhor olha e observa; ele se inclina para olhar todos os homens.\nEle contempla do lugar onde reside e vê a todos os que habitam sobre a terra. Ele formou o coração de cada um e por todos os seus atos se interessa.\nNo Senhor nós esperamos confiantes, porque ele é nosso auxílio e proteção! Por isso o nosso coração se alegra nele, seu santo nome é nossa única esperança.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/0jsCx867QGk?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-02"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 51(52), 10. 11 (R. 10b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Confio na clemência do meu Deus, agora e sempre!",
+      "texto": "Eu, porém, como oliveira verdejante na casa do Senhor, confio na clemência do meu Deus agora e para sempre!\nLouvarei a vossa graça eternamente, porque vós assim agistes; espero em vosso nome, porque é bom, perante os vossos santos!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/xk_N60xtSRk?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-03"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 4, 18",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "O Espírito do Senhor repousa sobre mim e enviou-me a anunciar aos pobres o Evangelho.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-03",
+        "2026-09-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 4, 38-44",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 38Jesus saiu da sinagoga e entrou na casa de Simão. A sogra de Simão estava sofrendo com febre alta, e pediram a Jesus em favor dela. 39Inclinando-se sobre ela, Jesus ameaçou a febre, e a febre a deixou. Imediatamente, ela se levantou e começou a servi-los.\n\n40Ao pôr-do-sol, todos os que tinham doentes atingidos por diversos males, os levaram a Jesus. Jesus colocava as mãos em cada um deles e os curava. 41De muitas pessoas também saíam demônios, gritando: “Tu és o Filho de Deus”. Jesus os ameaçava, e não os deixava falar, porque sabiam que ele era o Messias.\n\n42Ao raiar do dia, Jesus saiu, e foi para um lugar deserto. As multidões o procuravam e, indo até ele, tentavam impedi-lo que os deixasse. 43Mas Jesus disse: “Eu devo anunciar a Boa-nova do Reino de Deus também a outras cidades, porque para isso é que eu fui enviado”. 44E pregava nas sinagogas da Judeia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-03",
+        "2026-09-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Lc 6, 17b. 18. 19",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Muitos dos seus discípulos e uma grande multidão do povo vieram para ouvi-lo e serem curados de suas doenças. Também os atormentados por espíritos impuros eram curados. E toda a multidão tentava tocar nele, porque dele saía uma força que curava a todos.",
+      "textoLatim": "Multitúdo languéntium, et qui vexabántur a spirítibus immúndis, veniébant ad eum: quia virtus de illo exíbat, et sanábat omnes. (Lc. 6, 17. 18. 19; ℣. Ps. 33, 2. 6. 16. 18. 19. 20. 21. 23)",
+      "melodia": "https://gradualromano.com.br/a/22o-domingo-do-tempo-comum-comunhao-feria-4-custom-2",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-02"
+      ],
+      "observacao": "Gradual próprio da féria (4ª feira), distinto da antífona da comunhão do domingo."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-09-03",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Memória de São Gregório: antífonas/orações próprias no slug do santo; leituras ferais (Cl 1, 1-8 / Sl 51 / Lc 4, 18 / Lc 4, 38-44) atribuídas à féria tc-s22-qua (ferial I)."
+    }
+  ]
+}

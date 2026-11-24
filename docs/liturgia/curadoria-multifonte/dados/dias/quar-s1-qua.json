@@ -1,0 +1,246 @@
+{
+  "slug": "quar-s1-qua",
+  "nome": "Quarta-feira da 1ª Semana da Quaresma",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 24, 6. 2. 22",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Lembrai-vos, Senhor, de vossas misericórdias e de vosso amor, pois são eternos. Nunca dominem sobre nós os inimigos; libertai-nos, Deus de Israel, de todas as nossas angústias!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-12",
+        "2026-02-25"
+      ],
+      "observacao": "H1 do PT = “4ª feira da 1ª Semana da Quaresma”."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 24, 6. 2. 22; Cf. LH: Sl 24, 1-2a",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Lembrai-vos, Senhor, de vossas misericórdias e de vosso amor, pois são eternos. Nunca dominem sobre nós os inimigos; libertai-nos, Deus de Israel, de todas as nossas angústias! Sl. Senhor meu Deus, a vós elevo a minha alma, em vós confio: que eu não seja envergonhado.",
+      "textoLatim": "Reminíscere miseratiónum tuárum, Dómine, et misericórdiae tuae, quae a saéculo sunt: ne unquam dominéntur nobis inimíci nostri: líbera nos Deus Israel ex ómnibus angústiis nostris. Ps. Ad te Dómine levávi ánimam meam: Deus meus, in te confído, non erubéscam. (Ps. 24, 6. 3. 22 et 1-2)",
+      "melodia": "https://gradualromano.com.br/a/4a-feira-da-1a-semana-da-quaresma-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-12",
+        "2026-02-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Considerai, Senhor, com bondade o fervor do vosso povo, para que os que mortificam o corpo pela abstinência, pelo fruto de suas boas ações sejam fortalecidos no espírito. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-12",
+        "2026-02-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jn 3, 1-10",
+      "titulo": "Leitura da Profecia de Jonas",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Jonas\n\n1A palavra do Senhor foi dirigida a Jonas, pela segunda vez: 2“Levanta-te e põe-te a caminho da grande cidade de Nínive e anuncia-lhe a mensagem que eu te vou confiar”.\n\n3Jonas pôs-se a caminho de Nínive, conforme a ordem do Senhor. Ora, Nínive era uma cidade muito grande; eram necessários três dias para ser atravessada. 4Jonas entrou na cidade, percorrendo o caminho de um dia; pregava ao povo, dizendo: “Ainda quarenta dias, e Nínive será destruída”.\n\n5Os ninivitas acreditaram em Deus; aceitaram fazer jejum, e vestiram sacos, desde o superior ao inferior. 6A pregação chegara aos ouvidos do rei de Nínive; ele levantou-se do trono e pôs de lado o manto real, vestiu-se de saco e sentou-se em cima de cinza. 7Em seguida, fez proclamar, em Nínive, como decreto do rei e dos príncipes: “Homens e animais bovinos e ovinos não provarão nada! Não comerão e não beberão água. 8Homens e animais se cobrirão de sacos, e os homens rezarão a Deus com força; cada um deve afastar-se do mau caminho e de suas práticas perversas.\n\n9Deus talvez volte atrás, para perdoar-nos e aplacar sua ira, e assim não venhamos a perecer”. 10Vendo Deus as suas obras de conversão e que os ninivitas se afastavam do mau caminho, compadeceu-se e suspendeu o mal, que tinha ameaçado fazer-lhes, e não o fez.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-12",
+        "2026-02-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 50(51), 3-4. 12-13. 18-19 (R. 19b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Ó Senhor, não desprezeis um coração arrependido!",
+      "texto": "Tende piedade, ó meu Deus, misericórdia! Na imensidão de vosso amor, purificai-me! Lavai-me todo inteiro do pecado, e apagai completamente a minha culpa!\nCriai em mim um coração que seja puro, dai-me de novo um espírito decidido. Ó Senhor, não me afasteis de vossa face, nem retireis de mim o vosso Santo Espírito!\nPois não são de vosso agrado os sacrifícios, e, se oferto um holocausto, o rejeitais. Meu sacrifício é minha alma penitente, não desprezeis um coração arrependido!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/RG8Gf-kifXI?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-12",
+        "2026-02-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jl 2, 12-13",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Jesus Cristo, sois bendito, sois o Ungido de Deus Pai!",
+      "texto": "Voltai ao Senhor, vosso Deus, ele é bom, compassivo e clemente.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-12",
+        "2026-02-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 11, 29-32",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 29quando as multidões se reuniram em grande quantidade, Jesus começou a dizer: “Esta geração é uma geração má. Ela busca um sinal, mas nenhum sinal lhe será dado, a não ser o sinal de Jonas.\n\n30Com efeito, assim como Jonas foi um sinal para os ninivitas, assim também será o Filho do Homem para esta geração. 31No dia do julgamento, a rainha do Sul se levantará juntamente com os homens desta geração, e os condenará. Porque ela veio de uma terra distante para ouvir a sabedoria de Salomão. E aqui está quem é maior do que Salomão.\n\n32No dia do julgamento, os ninivitas se levantarão juntamente com esta geração e a condenarão. Porque eles se converteram quando ouviram a pregação de Jonas. E aqui está quem é maior do que Jonas”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-12",
+        "2026-02-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 118, 47. 48",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Muito me alegro com os vossos mandamentos, que eu amo, amo tanto, mais que tudo! Elevarei as minhas mãos para louvar-vos e com prazer meditarei vossa vontade.",
+      "textoLatim": "Meditábor in mandátis tuis, quae diléxi valde: et levábo manus meas ad mandáta tua, quae diléxi. (Ps. 118, 47. 48)",
+      "melodia": "https://gradualromano.com.br/a/4a-feira-da-1a-semana-da-quaresma-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-12",
+        "2026-02-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Apresentamos, Senhor, estes dons que nos destes para oferecer-vos. Assim como os tornais para nós sacramento, sejam também remédio para a vida eterna. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-12",
+        "2026-02-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 5, 12",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Hão de alegrar-se os que em vós esperam, Senhor, exultarão eternamente e neles habitareis.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-12",
+        "2026-02-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 5, 2. 3. 4a",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Escutai, ó Senhor Deus, minhas palavras, atendei o meu gemido! Ficai atento ao clamor da minha prece, ó meu Rei e meu Senhor! É a vós que eu dirijo a minha prece; de manhã já me escutais!",
+      "textoLatim": "Intéllege clamórem meum: inténde voci oratiónis meae, Rex meus, et Deus meus: quóniam ad te orábo, Dómine. (Ps. 5, 2. 3. 4a; ℣. Ps. 5, 4bc. 5-6. 7. 8. 12ab. 12bc. 13)",
+      "melodia": "https://gradualromano.com.br/a/4a-feira-da-1a-semana-da-quaresma-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-12",
+        "2026-02-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Ó Deus, que não cessais de nos alimentar com os vossos sacramentos, concedei que a força desta refeição nos conduza à vida eterna. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-12",
+        "2026-02-25"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-03-12",
+      "slot": "coleta",
+      "descricao": "PT-2025 com coleta truncada/agramatical (“concedei a força desta refeição nos conduza”); mantida a redação correta de 2026 (“concedei que a força...”). Resto idêntico."
+    }
+  ]
+}

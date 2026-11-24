@@ -1,0 +1,246 @@
+{
+  "slug": "quar-s5-qui",
+  "nome": "Quinta-feira da 5ª Semana da Quaresma",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Hb 9, 15",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Cristo é mediador de uma nova aliança. Pela sua morte, aqueles que são chamados recebem a promessa da herança eterna.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-10",
+        "2026-03-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Dn 3, 31. 29. 30. 43. 42; Cf. LH: Sl 118, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Tudo quanto nos fizestes, Senhor, com verdadeira justiça o fizestes, porque pecamos contra vós e não obedecemos a vossos mandamentos; mas dai glória ao vosso nome e tratai-nos conforme a grandeza da vossa misericórdia. Sl. Feliz o homem sem pecado em seu caminho, que na lei do Senhor Deus vai progredindo!",
+      "textoLatim": "Omnia quae fecísti nobis, Dómine, in vero iudício fecísti, quia peccávimus tibi, et mandátis tuis non obedívimus: sed da glóriam nómini tuo, et fac nobíscum secúndum multitúdinem misericórdiae tuae. Ps. Beáti immaculáti in via: qui ámbulant in lege Dómini. (Dan. 3, 31. 29. 30. 43. 42; Ps. 118)",
+      "melodia": "https://gradualromano.com.br/a/5a-feira-da-5a-semana-da-quaresma-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-10",
+        "2026-03-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Assisti, Senhor, aqueles que vos suplicam e guardai com solicitude os que esperam em vossa misericórdia, para que, purificados dos seus pecados, levem uma vida santa e mereçam tornar-se herdeiros das vossas promessas. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-10",
+        "2026-03-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Gn 17, 3-9",
+      "titulo": "Leitura do Livro do Gênesis",
+      "refrao": "",
+      "texto": "Leitura do Livro do Gênesis\n\nNaqueles dias, 3Abrão prostrou-se com o rosto por terra. 4E Deus lhe disse: “Eis a minha aliança contigo: tu serás pai de uma multidão de nações. 5Já não te chamarás Abrão, mas o teu nome será Abraão, porque farei de ti o pai de uma multidão de nações.\n\n6Farei crescer tua descendência infinitamente. Farei nascer de ti nações, e reis sairão de ti. 7Estabelecerei minha aliança entre mim e ti e teus descendentes para sempre; uma aliança eterna, para que eu seja teu Deus e o Deus de teus descendentes. 8A ti e aos teus descendentes darei a terra em que vives como estrangeiro, todo o país de Canaã como propriedade para sempre. E eu serei o Deus dos teus descendentes”. 9Deus disse a Abraão: “Guarda a minha aliança, tu e a tua descendência para sempre”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-10",
+        "2026-03-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 104(105), 4-5. 6-7. 8-9 (R. 8a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor se lembra sempre da Aliança!",
+      "texto": "Procurai o Senhor Deus e seu poder, buscai constantemente a sua face! Lembrai as maravilhas que ele fez, seus prodígios e as palavras de seus lábios!\nDescendentes de Abraão, seu servidor, e filhos de Jacó, seu escolhido, ele mesmo, o Senhor, é nosso Deus, vigoram suas leis em toda a terra.\nEle sempre se recorda da Aliança, promulgada a incontáveis gerações; da Aliança que ele fez com Abraão, e do seu santo juramento a Isaac.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/9FdzVkhv3Og?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-10",
+        "2026-03-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 94, 8ab",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Glória a Cristo, Palavra eterna do Pai, que é amor!",
+      "texto": "Oxalá ouvísseis hoje a sua voz. Não fecheis os corações como em Meriba!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-10",
+        "2026-03-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 8, 51-59",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\nNaquele tempo, disse Jesus aos judeus: 51“Em verdade, em verdade, eu vos digo: se alguém guardar a minha palavra, jamais verá a morte”. 52Disseram então os judeus: “Agora sabemos que tens um demônio. Abraão morreu e os profetas também, e tu dizes: ‘Se alguém guardar a minha palavra jamais verá a morte’. 53Acaso és maior do que nosso pai Abraão, que morreu, como também os profetas? Quem pretendes tu ser?”\n\n54Jesus respondeu: “Se me glorifico a mim mesmo, minha glória não vale nada. Quem me glorifica é o meu Pai, aquele que vós dizeis ser o vosso Deus. 55No entanto, não o conheceis. Mas eu o conheço e, se dissesse que não o conheço, seria um mentiroso, como vós! Mas eu o conheço e guardo a sua palavra. 56Vosso pai Abraão exultou, por ver o meu dia; ele o viu, e alegrou-se”. 57Os judeus disseram-lhe então: “Nem sequer cinquenta anos tens, e viste Abraão!?” 58Jesus respondeu: “Em verdade, em verdade vos digo, antes que Abraão existisse, eu sou”. 59Então eles pegaram em pedras para apedrejar Jesus, mas ele escondeu-se e saiu do Templo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-10",
+        "2026-03-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 136, 1",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Junto aos rios da Babilônia nos sentávamos chorando, com saudades de Sião.",
+      "textoLatim": "Super flúmina Babylónis, illic sédimus, et flévimus, dum recordarémur tui, Sion. (Ps. 136, 1)",
+      "melodia": "https://gradualromano.com.br/a/5a-feira-da-5a-semana-da-quaresma-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-10",
+        "2026-03-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Acolhei, Senhor, com bondade, este sacrifício, para que seja proveitoso à nossa conversão e à salvação do mundo inteiro. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-10",
+        "2026-03-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Rm 8, 32",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Deus não poupou seu próprio Filho, mas o entregou por todos nós: com ele nos concedeu todas as coisas.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-10",
+        "2026-03-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 118, 49. 50",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Lembrai-vos da promessa ao vosso servo, pela qual me cumulastes de esperança! O que me anima na aflição é a certeza: vossa palavra me dá a vida, ó Senhor.",
+      "textoLatim": "Meménto verbi tui servo tuo, Dómine in quo mihi spem dedísti: haec me consoláta est in humilitáte mea. (Ps. 118, 49. 50; ℣. Ps. 118, 1. 2. 25. 28. 41. 74. 76. 81. 82. 114)",
+      "melodia": "https://gradualromano.com.br/a/5a-feira-da-5a-semana-da-quaresma-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-10",
+        "2026-03-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Saciados pelo dom que nos salva, imploramos, Senhor, a vossa misericórdia, a fim de que, pelo mesmo sacramento que nos dais como alimento neste mundo, nos leveis a participar da vida eterna. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-10",
+        "2026-03-26"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-03-26",
+      "slot": "",
+      "descricao": "H1 do PT = “5ª feira da 5ª Semana da Quaresma” (dia-título do sistema = “Quinta-feira da 5ª Semana da Quaresma”)."
+    }
+  ]
+}

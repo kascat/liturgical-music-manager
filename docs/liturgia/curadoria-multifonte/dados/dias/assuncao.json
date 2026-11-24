@@ -1,0 +1,296 @@
+{
+  "slug": "assuncao",
+  "nome": "Assunção de Nossa Senhora",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Ap 12, 1",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Um grande sinal apareceu no céu: uma mulher vestida do sol, tendo a lua debaixo dos pés e na cabeça uma coroa de doze estrelas.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-16",
+        "2025-08-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Ap 12, 1; Cf. LH: Sl 97, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Um grande sinal apareceu no céu: uma mulher vestida do sol, tendo a lua debaixo dos pés e na cabeça uma coroa de doze estrelas. Sl. Cantai ao Senhor Deus um canto novo, porque ele fez prodígios!",
+      "textoLatim": "Signum magnum appáruit in caelo: múlier amícta sole, et luna sub pédibus eius, et in cápite eius coróna stellárum duódecim. Ps. Cantáte Dómino cánticum novum: quia mirabília fecit. (Apoc. 12, 1; Ps. 97)",
+      "melodia": "https://gradualromano.com.br/a/assuncao-de-nossa-senhora-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-16",
+        "2025-08-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR",
+      "titulo": "Antífona de entrada (opção 2, 'ad libitum')",
+      "refrao": "",
+      "texto": "Alegremo-nos todos no Senhor, celebrando este dia festivo em honra da Virgem Maria: os anjos se alegram pela sua Assunção e dão glória ao Filho de Deus. Sl. Transborda um poema do meu coração; vou cantar-vos, ó Rei, esta minha canção.",
+      "textoLatim": "Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre Maríae Vírginis: de cuius Assumptióne gaudent ángeli, et colláudant Fílium Dei. Ps. Eructávit cor meum verbum bonum: dico ego ópera mea regi. (Ps. 44)",
+      "melodia": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-16",
+        "2025-08-17"
+      ],
+      "observacao": "Segunda opção da antífona de entrada exibida pela fonte ('Ou:'/'Ad libitum'/'Opcional'). A fonte traz um único link de melodia para as duas opções.",
+      "opcao": 1
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Deus eterno e todo-poderoso, que elevastes à glória do céu em corpo e alma a imaculada Virgem Maria, Mãe do vosso Filho, dai-nos viver sempre atentos às coisas do alto para merecermos participar de sua glória. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-16",
+        "2025-08-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Ap 11, 19a; 12, 1. 3-6a. 10ab",
+      "titulo": "Leitura do Livro do Apocalipse de São João",
+      "refrao": "",
+      "texto": "Leitura do Livro do Apocalipse de São João\n\nAbriu-se o Templo de Deus que está no céu e apareceu no Templo a arca da Aliança. 12, 1Então apareceu no céu um grande sinal: uma mulher vestida de sol, tendo a lua debaixo dos pés e sobre a cabeça uma coroa de doze estrelas.\n\n3Então apareceu outro sinal no céu: um grande Dragão, cor de fogo. Tinha sete cabeças e dez chifres e, sobre as cabeças, sete coroas. 4Com a cauda, varria a terça parte das estrelas do céu, atirando-as sobre a terra. O Dragão parou diante da Mulher, que estava para dar à luz, pronto para devorar o seu Filho, logo que nascesse. 5E ela deu à luz um filho homem, que veio para governar todas as nações com cetro de ferro. Mas o Filho foi levado para junto de Deus e do seu trono. 6aA mulher fugiu para o deserto, onde Deus lhe tinha preparado um lugar.\n\n10abOuvi então uma voz forte no céu, proclamando: “Agora realizou-se a salvação, a força e a realeza do nosso Deus, e o poder do seu Cristo”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-16",
+        "2025-08-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 44(45), 10bc. 11. 12ab. 16 (R. 10b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "À vossa direita se encontra a rainha, com veste esplendente de ouro de Ofir.",
+      "texto": "As filhas de reis vêm ao vosso encontro, e à vossa direita se encontra a rainha com veste esplendente de ouro de Ofir.\nEscutai, minha filha, olhai, ouvi isto: “Esquecei vosso povo e a casa paterna! Que o Rei se encante com vossa beleza! Prestai-lhe homenagem: é vosso Senhor!\nEntre cantos de festa e com grande alegria, ingressam, então, no palácio real”.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/G7g5eWUpA2E?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-16",
+        "2025-08-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "1Cor 15, 20-27a",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\nIrmãos: 20Cristo ressuscitou dos mortos como primícias dos que morreram. 21Com efeito, por um homem veio a morte e é também por um homem que vem a ressurreição dos mortos. 22Como em Adão todos morrem, assim também em Cristo todos reviverão. 23Porém, cada qual segundo uma ordem determinada: Em primeiro lugar, Cristo, como primícias; depois, os que pertencem a Cristo, por ocasião da sua vinda.\n\n24A seguir, será o fim, quando ele entregar a realeza a Deus-Pai, depois de destruir todo principado e todo poder e força. 25Pois é preciso que ele reine até que todos os seus inimigos estejam debaixo de seus pés. 26O último inimigo a ser destruído é a morte. 27aCom efeito, “Deus pôs tudo debaixo de seus pés”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-16",
+        "2025-08-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Maria é elevada ao céu, alegram-se os coros dos anjos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-16",
+        "2025-08-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 1, 39-56",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaqueles dias, 39Maria partiu para a região montanhosa, dirigindo-se, apressadamente, a uma cidade da Judeia. 40Entrou na casa de Zacarias e cumprimentou Isabel. 41Quando Isabel ouviu a saudação de Maria, a criança pulou no seu ventre e Isabel ficou cheia do Espírito Santo. 42Com um grande grito, exclamou: “Bendita és tu entre as mulheres e bendito é o fruto do teu ventre! 43Como posso merecer que a mãe do meu Senhor me venha visitar? 44Logo que a tua saudação chegou aos meus ouvidos, a criança pulou de alegria no meu ventre. 45Bem-aventurada aquela que acreditou, porque será cumprido o que o Senhor lhe prometeu”.\n\n46Então Maria disse: “A minha alma engrandece o Senhor, 47e o meu espírito se alegra em Deus, meu Salvador, 48porque olhou para a humildade de sua serva. Doravante todas as gerações me chamarão bem-aventurada, 49porque o Todo-poderoso fez grandes coisas em meu favor. O seu nome é santo, 50e sua misericórdia se estende, de geração em geração, a todos os que o respeitam. 51Ele mostrou a força de seu braço: dispersou os soberbos de coração. 52Derrubou do trono os poderosos e elevou os humildes. 53Encheu de bens os famintos, e despediu os ricos de mãos vazias. 54Socorreu Israel, seu servo, lembrando-se de sua misericórdia, 55conforme prometera aos nossos pais, em favor de Abraão e de sua descendência, para sempre”. 56Maria ficou três meses com Isabel; depois voltou para casa.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-16",
+        "2025-08-17"
+      ],
+      "observacao": "A fonte exibe o Creio logo após o Evangelho; não incluído no texto (desmembrado)."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Maria é elevada ao céu: alegrem-se os anjos e louvando bendigam ao Senhor, aleluia.",
+      "textoLatim": "Assúmpta est María in caelum: gaudent ángeli, collaudántes benedícunt Dóminum, allelúia. (Graduale Romanum)",
+      "melodia": "https://gradualromano.com.br/a/assuncao-de-nossa-senhora-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-16",
+        "2025-08-17"
+      ],
+      "observacao": "Vernáculo conforme 'Trad. Direta' da fonte (sem referência bíblica)."
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Suba até vós, Senhor, a oferenda de nossa devoção e, pela intercessão da Santíssima Virgem Maria, elevada ao céu, os nossos corações, inflamados por vosso amor, se orientem continuamente para vós. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-16",
+        "2025-08-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Lc 1, 48-49",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Desde agora as gerações hão de chamar-me de bendita. O Poderoso fez por mim maravilhas.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-16",
+        "2025-08-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Lc 1, 48-49",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Desde agora as gerações hão de chamar-me de bendita. O Poderoso fez por mim maravilhas.",
+      "textoLatim": "Beátam me dicent omnes generatiónes, quia fecit mihi magna qui potens est. (Luc. 1, 48. 49; ℣. Cant. Magnificat: Luc. 1, 46-47. 50. 51. 52. 53. 54. 55)",
+      "melodia": "https://gradualromano.com.br/a/assuncao-de-nossa-senhora-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-16",
+        "2025-08-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor, que nos alimentastes com o sacramento da salvação, concedei-nos que, pela intercessão da Virgem Maria, elevada ao céu, sejamos conduzidos à glória da ressurreição. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-16",
+        "2025-08-17"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-08-16",
+      "slot": "formulario",
+      "descricao": "Em 2026 a Solenidade da Assunção (data fixa 15/08) caiu no sábado e foi transferida para o domingo 16/08, suprimindo o 20º Domingo do TC (tc-s20-dom fica sem conteúdo nesse ano). O dia-título do PT é a Missa do Dia da Assunção."
+    },
+    {
+      "data": "2026-08-16",
+      "slot": "assuncao-vigilia",
+      "descricao": "O motor lista também 'assuncao-vigilia' (Missa da Vigília), mas o PT não traz o formulário da Vigília (nem em 16/08, nem em 15/08) — não há conteúdo canônico disponível na fonte."
+    },
+    {
+      "data": "2025-08-17",
+      "slot": "formulario",
+      "descricao": "Em 2025 a Solenidade da Assunção (data fixa 15/08) caiu na sexta e foi transferida para o domingo 17/08, suprimindo o 20º Domingo do TC (tc-s20-dom sem conteúdo nesse ano). Férial de 15/08 (tc-s19-sex) processada como feria pura."
+    }
+  ]
+}

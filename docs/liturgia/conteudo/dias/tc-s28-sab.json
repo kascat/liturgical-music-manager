@@ -1,0 +1,124 @@
+{
+  "slug": "tc-s28-sab",
+  "nome": "Sábado da 28ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Rm 4, 13. 16-18",
+      "titulo": "Leitura da Carta de São Paulo aos Romanos",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Romanos\n\nIrmãos, 13não foi por causa da Lei, mas por causa da justiça que vem da fé, que Deus prometeu o mundo como herança a Abraão ou à sua descendência. 16É em virtude da fé que alguém se torna herdeiro. Logo, a condição de herdeiro é uma graça, um dom gratuito, e a promessa de Deus continua valendo para toda a descendência de Abraão, tanto para a descendência que se apega à Lei, quanto para a que se apoia somente na fé de Abraão, que é o pai de todos nós. 17Pois está escrito: “Eu fiz de ti pai de muitos povos”. Ele é pai diante de Deus, porque creu em Deus que vivifica os mortos e faz existir o que antes não existia. 18Contra toda a humana esperança, ele firmou-se na esperança e na fé. Assim, tornou-se pai de muitos povos, conforme lhe fora dito: “Assim será a tua posteridade”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-16",
+        "2023-10-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Ef 1, 15-23",
+      "titulo": "Leitura da Carta de São Paulo aos Efésios",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Efésios\n\nIrmãos, 15desde que soube da vossa fé no Senhor Jesus e do vosso amor para com todos os santos, 16não cesso de dar graças a vosso respeito, quando me lembro de vós em minhas orações. 17Que o Deus de nosso Senhor Jesus Cristo, o Pai a quem pertence a glória, vos dê um espírito de sabedoria que vo-lo revele e faça verdadeiramente conhecer. 18Que ele abra o vosso coração à sua luz, para que saibais qual a esperança que o seu chamamento vos dá, qual a riqueza da glória que está na vossa herança com os santos, 19e que imenso poder ele exerceu em favor de nós que cremos, de acordo com a sua ação e força onipotente. 20Ele manifestou sua força em Cristo, quando o ressuscitou dos mortos e o fez sentar-se à sua direita nos céus, 21bem acima de toda a autoridade, poder, potência, soberania ou qualquer título que se possa nomear não somente neste mundo, mas ainda no mundo futuro. 22Sim, ele pôs tudo sob os seus pés e fez dele, que está acima de tudo, a Cabeça da Igreja, 23que é o seu corpo, a plenitude daquele que possui a plenitude universal.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-10-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 104",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor se lembra sempre da Aliança.",
+      "texto": "Descendentes de Abraão, seu servidor, e filhos de Jacó, seu escolhido, ele mesmo, o Senhor, é nosso Deus, vigoram suas leis em toda a terra.\nEle sempre se recorda da Aliança, promulgada a incontáveis gerações; da Aliança que ele fez com Abraão, e do seu santo juramento a Isaac.\nEle lembrou-se de seu santo juramento, que fizera a Abraão, seu servidor. Fez sair com grande júbilo o seu povo, e seus eleitos, entre gritos de alegria.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/6RslTg-nhCI?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-16",
+        "2023-10-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 8, 2-3a. 4-7",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Vós destes o domínio ao vosso Filho sobre tudo o que criastes.",
+      "texto": "Ó Senhor nosso Deus, como é grande vosso nome por todo o universo! Desdobrastes nos céus vossa glória com grandeza, esplendor, majestade. O perfeito louvor vos é dado pelos lábios dos mais pequeninos.\nContemplando estes céus que plasmastes e formastes com dedos de artista; vendo a lua e estrelas brilhantes, perguntamos: “Senhor, que é o homem, para dele assim vos lembrardes e o tratardes com tanto carinho?”\nPouco abaixo de Deus o fizestes, coroando-o de glória e esplendor; vós lhe destes poder sobre tudo, vossas obras aos pés lhe pusestes.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/t-oIZY0kBrY?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-10-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 15, 26b. 27a",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "O Espírito Santo, a verdade, de mim irá testemunhar; e vós minhas testemunhas sereis em todo lugar.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-16",
+        "2023-10-21",
+        "2024-10-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 12, 8-12",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, disse Jesus aos seus discípulos: 8“Todo aquele que der testemunho de mim diante dos homens, o Filho do Homem também dará testemunho dele diante dos anjos de Deus. 9Mas aquele que me renegar diante dos homens, será negado diante dos anjos de Deus. 10Todo aquele que disser alguma coisa contra o Filho do Homem será perdoado. Mas quem blasfemar contra o Espírito Santo não será perdoado. 11Quando vos conduzirem diante das sinagogas, magistrados e autoridades, não fiqueis preocupados como ou com que vos defendereis, ou com o que direis. 12Pois, nessa hora, o Espírito Santo vos ensinará o que deveis dizer”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-16",
+        "2023-10-21",
+        "2024-10-19"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

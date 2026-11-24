@@ -1,0 +1,287 @@
+{
+  "slug": "santos-marta-maria-e-lazaro",
+  "nome": "Santos Marta, Maria e Lázaro",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Lc 10, 38",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Jesus entrou num povoado e uma mulher chamada Marta o acolheu em sua casa.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-29",
+        "2026-07-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Is 55, 1; Cf. LH: Sl 77, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Todos os que estais com sede vinde buscar água, diz o Senhor; quem não tem dinheiro venha também e beba com alegria. Sl. Escuta, ó meu povo, a minha Lei, ouve atento as palavras que eu te digo.",
+      "textoLatim": "Sitiéntes veníte ad aquas, dicit Dóminus: et qui non habétis prétium, veníte, bíbite cum laetítia. Ps. Atténdite pópule meus legem meam: inclináte aurem vestram in verba oris mei. (Cf. Is. 55, 1; Ps. 77)",
+      "melodia": "https://gradualromano.com.br/a/santos-marta-maria-e-lazaro-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-29",
+        "2026-07-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, vosso Filho chamou Lázaro do sepulcro à vida e quis hospedar-se na casa de Marta; concedei-nos que, servindo fielmente a Cristo em nossos irmãos, mereçamos com Maria ser nutridos pela meditação da Palavra. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-29",
+        "2026-07-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "1Jo 4, 7-16",
+      "titulo": "Leitura da Primeira Carta de São João",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São João\n\n7Caríssimos, amemo-nos uns aos outros, porque o amor vem de Deus e todo aquele que ama nasceu de Deus e conhece Deus. 8Quem não ama, não chegou a conhecer Deus, pois Deus é amor.\n\n9Foi assim que o amor de Deus se manifestou entre nós: Deus enviou o seu Filho único ao mundo, para que tenhamos vida por meio dele. 10Nisto consiste o amor: não fomos nós que amamos a Deus, mas foi ele que nos amou e enviou o seu Filho como vítima de reparação pelos nossos pecados. 11Caríssimos, se Deus nos amou assim, nós também devemos amar-nos uns aos outros. 12Ninguém jamais viu a Deus. Se nos amamos uns aos outros, Deus permanece conosco e seu amor é plenamente realizado entre nós. 13A prova de que permanecemos com ele, e ele conosco, é que ele nos deu o seu Espírito.\n\n14E nós vimos, e damos testemunho, que o Pai enviou o seu Filho como Salvador do mundo. 15Todo aquele que proclama que Jesus é o Filho de Deus, Deus permanece com ele, e ele com Deus. 16E nós conhecemos o amor que Deus tem para conosco, e acreditamos nele. Deus é amor: quem permanece no amor, permanece com Deus, e Deus permanece com ele.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-29",
+        "2026-07-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 33(34), 2-3. 4-5. 6-7. 8-9. 10-11 (R. 2a ou 9a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Bendirei o Senhor Deus em todo o tempo!",
+      "texto": "Bendirei o Senhor Deus em todo o tempo, seu louvor estará sempre em minha boca. Minha alma se gloria no Senhor; que ouçam os humildes e se alegrem!\nComigo engrandecei ao Senhor Deus, exaltemos todos juntos o seu nome! Todas as vezes que o busquei, ele me ouviu, e de todos os temores me livrou.\nContemplai a sua face e alegrai-vos, e vosso rosto não se cubra de vergonha! Este infeliz gritou a Deus, e foi ouvido, e o Senhor o libertou de toda angústia.\nO anjo do Senhor vem acampar ao redor dos que o temem, e os salva. Provai e vede quão suave é o Senhor! Feliz o homem que tem nele o seu refúgio!\nRespeitai o Senhor Deus, seus santos todos, porque nada faltará aos que o temem. Os ricos empobrecem, passam fome, mas aos que buscam o Senhor não falta nada.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/Sa_0-w07unc?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-29",
+        "2026-07-29"
+      ],
+      "observacao": "A fonte traz refrão alternativo: 'Provai e vede quão suave é o Senhor!' (R. 9a)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 8, 12",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Eu sou a luz do mundo; aquele que me segue não caminha entre as trevas, mas terá a luz da vida.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-29",
+        "2026-07-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 11, 19-27",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\nNaquele tempo, 19muitos judeus tinham vindo à casa de Marta e Maria para as consolar por causa do irmão. 20Quando Marta soube que Jesus tinha chegado, foi ao encontro dele. Maria ficou sentada em casa.\n\n21Então Marta disse a Jesus: “Senhor, se tivesses estado aqui, meu irmão não teria morrido. 22Mas mesmo assim, eu sei que o que pedires a Deus, ele to concederá”. 23Respondeu-lhe Jesus: “Teu irmão ressuscitará”. 24Disse Marta: “Eu sei que ele ressuscitará na ressurreição, no último dia”.\n\n25Então Jesus disse: “Eu sou a ressurreição e a vida. Quem crê em mim, mesmo que morra, viverá. 26E todo aquele que vive e crê em mim, não morrerá jamais. Crês isto?” 27Respondeu ela: “Sim, Senhor, eu creio firmemente que tu és o Messias, o Filho de Deus, que devia vir ao mundo”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-29",
+        "2026-07-29"
+      ],
+      "observacao": "Primeira opção de Evangelho (a fonte traz 'Ou (escolhe-se um dos Evangelhos)')."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 10, 38-42",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 38Jesus entrou num povoado, e certa mulher, de nome Marta, recebeu-o em sua casa. 39Sua irmã, chamada Maria, sentou-se aos pés do Senhor, e escutava a sua palavra. 40Marta, porém, estava ocupada com muitos afazeres. Ela aproximou-se e disse: “Senhor, não te importas que minha irmã me deixe sozinha, com todo o serviço? Manda que ela me venha ajudar!”.\n\n41O Senhor, porém, lhe respondeu: “Marta, Marta! Tu te preocupas e andas agitada por muitas coisas. 42Porém, uma só coisa é necessária. Maria escolheu a melhor parte e esta não lhe será tirada”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-29",
+        "2026-07-29"
+      ],
+      "observacao": "Segunda opção de Evangelho.",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 149, 5. 6",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Exultem os fiéis por sua glória, e cantando se levantem de seus leitos, com louvores do Senhor em sua boca e espadas de dois gumes em sua mão.",
+      "textoLatim": "Exsultábunt sancti in glória, laetabúntur in cubílibus suis: exaltatiónes Dei in fáucibus eórum. (Ps. 149, 5. 6)",
+      "melodia": "https://gradualromano.com.br/a/santos-marta-maria-e-lazaro-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-29",
+        "2026-07-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, ao proclamar-vos admirável nos Santos Marta, Maria e Lázaro, nós vos pedimos humildemente: assim como vos agradou a sua generosa hospitalidade, também vos agrade o serviço do nosso culto. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-29",
+        "2026-07-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Jo 11, 27",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Marta disse a Jesus: Tu és o Cristo, Filho do Deus vivo, que vieste a este mundo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-29",
+        "2026-07-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Jo 11, 33. 35. 43. 44. 39",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Quando Jesus a viu chorar, bem como aos que estavam com ela, chorou. Exclamou com voz forte: “Lázaro, vem para fora!”. O que estivera morto saiu, com as mãos e os pés atados.",
+      "textoLatim": "",
+      "melodia": "https://gradualromano.com.br/a/5o-domingo-da-quaresma-comunhao-quando-legitur-evangelium-de-lazaro-anno-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-29",
+        "2026-07-29"
+      ],
+      "observacao": "Segunda opção da antífona da comunhão (Missal).",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Lc 10, 42",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Uma só coisa é necessária. Maria escolheu a melhor parte, e esta não lhe será tirada.",
+      "textoLatim": "Optimam partem elégit sibi María, quae non auferétur ab ea in aetérnum. (Lc. 10, 42; ℣. Ps. 33)",
+      "melodia": "https://gradualromano.com.br/a/santos-marta-maria-e-lazaro-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-29",
+        "2026-07-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor, a comunhão do Corpo e Sangue do vosso Filho nos afaste de todas as coisas que passam para que, a exemplo dos Santos Marta, Maria e Lázaro, cresçamos no sincero amor por vós aqui na terra e nos alegremos eternamente no céu, contemplando a vossa face. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-29",
+        "2026-07-29"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-07-29",
+      "slot": "antifona_comunhao",
+      "descricao": "A fonte traz, além do gradual de Lc 10, 42, um gradual alternativo ('Vel'): Videns Dóminus flentes soróres Lázari... (Io. 11, 33. 35. 43. 44. 39; ℣. Ps. 129, 1-2a...)."
+    }
+  ]
+}

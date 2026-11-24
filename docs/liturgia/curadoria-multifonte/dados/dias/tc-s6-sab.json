@@ -1,0 +1,275 @@
+{
+  "slug": "tc-s6-sab",
+  "nome": "Sábado da 6ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 30, 3-4",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Sede o rochedo que me abriga, a casa bem defendida que me salva. Sois minha fortaleza e minha rocha; para honra do vosso nome, vós me conduzis e alimentais.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-02-19",
+        "2023-02-18"
+      ],
+      "observacao": "Extensão do 6º Domingo do Tempo Comum (féria); havia memória facultativa de Santa Maria no Sábado. O link de melodia aponta para as antífonas do 6º Domingo do TC."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 30, 3. 4; Cf. LH: Sl 30, 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Sede o rochedo que me abriga, a casa bem defendida que me salva. Sois minha fortaleza e minha rocha; para honra do vosso nome, vós me conduzis e alimentais. Sl. Senhor, eu ponho em vós minha esperança; que eu não fique envergonhado eternamente!",
+      "textoLatim": "Esto mihi in Deum protectórem, et in locum refúgii, ut salvum me fácias: quóniam firmaméntum meum, et refúgium meum es tu: et propter nomen tuum dux mihi eris, et enútries me. Ps. In te, Dómine, speravi, non confúndar in aeternum: in iustítia tua líbera me. (Ps. 30, 3. 4 et 2)",
+      "melodia": "https://gradualromano.com.br/a/6o-domingo-do-tempo-comum-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-02-19",
+        "2023-02-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, que prometestes permanecer nos corações sinceros e retos, dai-nos, por vossa graça, viver de tal modo, que possais habitar em nós. Por nosso Senhor Jesus Cristo, vosso Filho, na unidade do Espírito Santo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-02-19",
+        "2023-02-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Tg 3, 1-10",
+      "titulo": "Leitura da Carta de São Tiago",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Tiago\n\nMeus Irmãos, 1não haja muitos que queiram ser mestres! Sabeis que nós, os mestres, estamos sujeitos a julgamento mais severo, 2pois todos nós tropeçamos em muitas coisas. Aquele que não peca no uso da língua é um homem perfeito, capaz de refrear também o corpo todo. 3Se pomos um freio na boca do cavalo para que nos obedeça, conseguimos dirigir o seu corpo todo. 4Reparai também nos navios: por maiores que sejam, e impelidos por ventos impetuosos, são, entretanto, conduzidos por um pequeníssimo leme na direção que o timoneiro deseja. 5Assim também a língua, embora seja um membro pequeno, se gloria de grandes coisas. Comparai o tamanho da chama com o da floresta que ela incendia! 6Ora, também a língua é um fogo! É o universo da malícia! Fazendo parte dos nossos membros, a língua contamina o corpo todo e, atiçada como está pelo inferno, põe em chamas o ciclo de nossa existência! 7Com efeito, toda espécie de feras, de aves, de répteis e de animais marinhos pode ser domada e tem sido domada pela espécie humana. 8Mas a língua, nenhum homem consegue domá-la: ela é um mal que não desiste, e está cheia de veneno mortífero. 9Com ela bendizemos o Senhor e Pai, e com ela amaldiçoamos os homens, feitos à imagem de Deus. 10Da mesma boca saem bênção e maldição! Ora, meus irmãos, não convém que seja assim.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-02-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Hb 11, 1-7",
+      "titulo": "Leitura da Carta aos Hebreus",
+      "refrao": "",
+      "texto": "Leitura da Carta aos Hebreus\n\nIrmãos, 1a fé é um modo de já possuir o que ainda se espera, a convicção acerca de realidades que não se veem. 2Foi a fé que valeu aos antepassados um bom testemunho. 3Foi pela fé que compreendemos que o universo foi organizado por uma palavra de Deus. Assim, as coisas visíveis provêm daquilo que não se vê. 4Foi pela fé que Abel ofereceu a Deus um sacrifício melhor que o de Caim; e por causa dela, ele foi declarado justo, pois Deus aprovou a sua oferta. Graças a ela, mesmo depois de morto, Abel ainda fala! 5Foi pela fé que Henoc foi arrebatado, para não ver a morte; e não mais foi encontrado, porque Deus o arrebatou. Antes de ser arrebatado, porém, recebeu o testemunho de que foi agradável a Deus. 6Ora, sem a fé é impossível ser-lhe agradável, pois aquele que se aproxima de Deus deve crer que ele existe e que recompensa os que o procuram. 7Foi pela fé que Noé, avisado divinamente daquilo que ainda não se via, levou a sério o oráculo e construiu uma arca para salvar a sua família. Pela fé, ele se separou do mundo, tornando-se herdeiro da justiça que se obtém pela fé.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-02-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 11",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Com certeza, ó Senhor, nos guardareis!",
+      "texto": "Senhor, salvai-nos! Já não há um homem bom! Não há mais fidelidade em meio aos homens! Cada um só diz mentiras a seu próximo, com língua falsa e coração enganador.\nSenhor, calai todas as bocas mentirosas e a língua dos que falam com soberba, dos que dizem: \"Nossa língua é nossa força! Nossos lábios são por nós! - Quem nos domina?\"\nAs palavras do Senhor são verdadeiras, como a prata totalmente depurada, sete vezes depurada pelo fogo. Vós, porém, ó Senhor Deus, nos guardareis para sempre, nos livrando desta raça!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/V3mUgVI0XIQ?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-02-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 144",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Bendirei o vosso nome pelos séculos, Senhor!",
+      "texto": "Todos os dias haverei de bendizer-vos, hei de louvar o vosso nome para sempre. Grande é o Senhor e muito digno de louvores, e ninguém pode medir sua grandeza.\nUma idade conta à outra vossas obras e publica os vossos feitos poderosos; proclamam todos o esplendor de vossa glória e divulgam vossas obras portentosas!\nQue vossas obras, ó Senhor, vos glorifiquem, e os vossos santos com louvores vos bendigam! Narrem a glória e o esplendor do vosso reino e saibam proclamar vosso poder!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/2QdeOcnIHNs?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-02-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 9, 7",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Abriram-se os céus e fez-se ouvir a voz do Pai: Eis meu Filho muito amado, escutai-o, todos vós!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-02-19",
+        "2023-02-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 9, 2-13",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 2Jesus tomou consigo Pedro, Tiago e João, e os levou sozinhos a um lugar à parte sobre uma alta montanha. E transfigurou-se diante deles. 3Suas roupas ficaram brilhantes e tão brancas como nenhuma lavadeira sobre a terra poderia alvejar. 4Apareceram-lhe Elias e Moisés, e estavam conversando com Jesus. 5Então Pedro tomou a palavra e disse a Jesus: “Mestre, é bom ficarmos aqui. Vamos fazer três tendas: uma para ti, outra para Moisés e outra para Elias”. 6Pedro não sabia o que dizer, pois estavam todos com muito medo. 7Então desceu uma nuvem e os encobriu com sua sombra. E da nuvem saiu uma voz: “Este é o meu Filho amado. Escutai o que ele diz!” 8E, de repente, olhando em volta, não viram mais ninguém, a não ser somente Jesus com eles. 9Ao descerem da montanha, Jesus ordenou que não contassem a ninguém o que tinham visto, até que o Filho do Homem tivesse ressuscitado dos mortos. 10Eles observaram esta ordem, mas comentavam entre si o que queria dizer “ressuscitar dos mortos”. 11Os três discípulos perguntaram a Jesus: “Por que os mestres da Lei dizem que antes deve vir Elias?” 12Jesus respondeu: “De fato, antes vem Elias, para colocar tudo em ordem. Mas, como dizem as Escrituras, que o Filho do Homem deve sofrer muito e ser rejeitado? 13Eu, porém, vos digo: Elias já veio, e fizeram com ele tudo o que quiseram, exatamente como as Escrituras falaram a respeito dele”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-02-19",
+        "2023-02-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Ó Deus, que este sacrifício nos purifique e renove, e seja fonte de eterna recompensa para os que fazem a vossa vontade. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-02-19",
+        "2023-02-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 77, 29-30",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Eles comeram e beberam à vontade; o Senhor satisfizera os seus desejos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-02-19",
+        "2023-02-18"
+      ],
+      "observacao": "O Missal traz 2 opções para a comunhão ferial."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 3, 16",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Deus amou tanto o mundo, que lhe deu o seu Filho único; quem nele crê não perece, mas possui a vida eterna.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-02-19",
+        "2023-02-18"
+      ],
+      "observacao": "Segunda opção da antífona da comunhão.",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Mt 17, 9",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Ao descerem da montanha, Jesus ordenou-lhes: “Não faleis a ninguém desta visão, até que o Filho do Homem tenha ressuscitado dentre os mortos”.",
+      "textoLatim": "Visiónem quam vidístis, némini díxéritis, donec a mórtuis resúrgat Fílius hóminis. (Mt. 17, 9; ℣. Ps. 44, 2ab. 3. 4. 5. 6. 7. 8. 18ab. vel Ps. 96, 1. 2. 3. 4. 5. 6. 11. 12)",
+      "melodia": "https://gradualromano.com.br/a/6o-domingo-do-tempo-comum-comunhao-sabbato-custom-2",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-02-19",
+        "2023-02-18"
+      ],
+      "observacao": "Antífona da comunhão própria do sábado (gradual 'sabbato-custom-2'), ligada ao Evangelho da Transfiguração."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Ó Deus, que nos fizestes provar as alegrias do céu, dai-nos desejar sempre o alimento que nos traz a verdadeira vida. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-02-19",
+        "2023-02-18"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

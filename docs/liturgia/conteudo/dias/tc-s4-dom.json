@@ -1,0 +1,447 @@
+{
+  "slug": "tc-s4-dom",
+  "nome": "Domingo da 4ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 105, 47",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Salvai-nos, Senhor nosso Deus, e do meio das nações nos congregai, para ao vosso nome agradecer e para termos nossa glória em vos louvar!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-02-01"
+      ],
+      "observacao": "Base da extensão das férias da 4ª semana."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 104, 3. 4 e 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Gloriai-vos em seu nome que é santo, exulte o coração que busca a Deus! Procurai o Senhor Deus e seu poder, buscai constantemente a sua face! Sl. Dai graças ao Senhor, gritai seu nome, anunciai entre as nações seus grandes feitos!",
+      "textoLatim": "Laetétur cor quaeréntium Dóminum: quaérite Dóminum, et confirmámini: quaérite fáciem eius semper. Ps. Confitémini Dómino, et invocáte nomen eius: annuntiáte inter gentes ópera eius. (Ps. 104, 3. 4 et 1)",
+      "melodia": "https://gradualromano.com.br/a/4o-domingo-do-tempo-comum-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-02-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Concedei-nos, Senhor nosso Deus, adorar-vos de coração sincero e amar todas as pessoas com verdadeira caridade. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-02-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Sf 2, 3; 3, 12-13",
+      "titulo": "Leitura da Profecia de Sofonias",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Sofonias\n\nBuscai o Senhor, humildes da terra, que pondes em prática seus preceitos; praticai a justiça, procurai a humildade; achareis talvez um refúgio no dia da cólera do Senhor.\n\n3, 12E deixarei entre vós um punhado de homens humildes e pobres. E no nome do Senhor porá sua esperança o resto de Israel.\n\n13Eles não cometerão iniquidades nem falarão mentiras; não se encontrará em sua boca uma língua enganadora; serão apascentados e repousarão, e ninguém os molestará.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-02-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Sl 145(146), 7. 8-9a. 9bc-10 (R. Mt 5, 3)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Felizes os pobres em espírito, porque deles é o Reino dos Céus.",
+      "texto": "O Senhor é fiel para sempre, faz justiça aos que são oprimidos; ele dá alimento aos famintos, é o Senhor quem liberta os cativos.\nO Senhor abre os olhos aos cegos, o Senhor faz erguer-se o caído; o Senhor ama aquele que é justo. É o Senhor quem protege o estrangeiro.\nEle ampara a viúva e o órfão, mas confunde os caminhos dos maus. O Senhor reinará para sempre! Ó Sião, o teu Deus reinará para sempre e por todos os séculos!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/L-PKiD5JVrM?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-02-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "1Cor 1, 26-31",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\nConsiderai vós mesmos, irmãos, como fostes chamados por Deus. Pois entre vós não há muitos sábios de sabedoria humana nem muitos poderosos nem muitos nobres.\n\n27Na verdade, Deus escolheu o que o mundo considera como estúpido, para assim confundir os sábios; Deus escolheu o que o mundo considera como fraco, para assim confundir o que é forte; 28Deus escolheu o que para o mundo é sem importância e desprezado, o que não tem nenhuma serventia, para assim mostrar a inutilidade do que é considerado importante, 29para que ninguém possa gloriar-se diante dele.\n\n30É graças a ele que vós estais em Cristo Jesus, o qual se tornou para nós, da parte de Deus: sabedoria, justiça, santificação e libertação, 31para que, como está escrito, “quem se gloria, glorie-se no Senhor”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-02-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Mt 5, 12a",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Meus discípulos, alegrai-vos, exultai de alegria, pois bem grande é a recompensa que nos céus tereis um dia!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-02-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Mt 5, 1-12a",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo: 1vendo Jesus as multidões, subiu ao monte e sentou-se. Os discípulos aproximaram-se, 2e Jesus começou a ensiná-los:\n\n3“Bem-aventurados os pobres em espírito, porque deles é o Reino dos Céus.\n\n4Bem-aventurados os aflitos, porque serão consolados.\n\n5Bem-aventurados os mansos, porque possuirão a terra.\n\n6Bem-aventurados os que têm fome e sede de justiça, porque serão saciados.\n\n7Bem-aventurados os misericordiosos, porque alcançarão misericórdia.\n\n8Bem-aventurados os puros de coração, porque verão a Deus.\n\n9Bem-aventurados os que promovem a paz, porque serão chamados filhos de Deus.\n\n10Bem-aventurados os que são perseguidos por causa da justiça, porque deles é o Reino dos Céus.\n\n11Bem-aventurados sois vós, quando vos injuriarem e perseguirem, e, mentindo, disserem todo tipo de mal contra vós, por causa de mim. 12aAlegrai-vos e exultai, porque será grande a vossa recompensa nos céus”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-02-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 91, 2",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Como é bom agradecermos ao Senhor e cantar salmos de louvor ao Deus Altíssimo!",
+      "textoLatim": "Bonum est confiteri Domino, et psallere nomini tuo, altissime. (Ps. 91, 2)",
+      "melodia": "https://gradualromano.com.br/a/4o-domingo-do-tempo-comum-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-02-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Apresentamos, Senhor, no vosso altar os dons do nosso serviço. Acolhei-os com bondade e transformai-os em sacramento da nossa redenção. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-02-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 30, 17-18",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Mostrai serena a vossa face ao vosso servo e salvai-me pela vossa compaixão. Não serei confundido, Senhor, porque vos invoquei.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-02-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 5, 3. 5",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Bem-aventurados os pobres em espírito, porque deles é o reino dos céus. Bem-aventurados os mansos, porque possuirão a terra.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-02-01"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Mt 5, 8. 9. 10",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Bem-aventurados os puros no coração, pois eles verão a Deus. Bem-aventurados os que promovem a paz, pois eles serão chamados filhos de Deus. Bem-aventurados os perseguidos por causa da justiça, pois deles é o Reino dos Céus.",
+      "textoLatim": "Beáti mundo corde, quóniam ipsi Deum vidébunt: beáti pacífici, quóniam fílii Dei vocabúntur: beáti qui persecutiónem patiúntur propter iustítiam, quóniam ipsórum est regnum caelórum. (Mt. 5, 8. 9. 10; ℣. Ps. 33, vel Ps. 36, 1. 3. 16. 18. 19. 23. 27)",
+      "melodia": "https://gradualromano.com.br/a/4o-domingo-do-tempo-comum-comunhao-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-02-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Alimentados com o sacramento da nossa redenção, nós vos pedimos, Senhor, que, com este auxílio de salvação eterna, cresça sempre mais a verdadeira fé. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-02-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Dt 18, 15-20",
+      "titulo": "Leitura do Livro do Deuteronômio",
+      "refrao": "",
+      "texto": "Leitura do Livro do Deuteronômio\n\nMoisés falou ao povo dizendo: 15“O Senhor teu Deus fará surgir para ti, da tua nação e do meio de teus irmãos, um profeta como eu: a ele deverás escutar. 16Foi exatamente o que pediste ao Senhor teu Deus, no monte Horeb, quando todo o povo estava reunido, dizendo: ‘Não quero mais escutar a voz do Senhor meu Deus, nem ver este grande fogo, para não acabar morrendo’.\n\n17Então o Senhor me disse: ‘Está bem o que disseram. 18Farei surgir para eles, do meio de seus irmãos, um profeta semelhante a ti. Porei em sua boca as minhas palavras e ele lhes comunicará tudo o que eu lhe mandar. 19Eu mesmo pedirei contas a quem não escutar as minhas palavras que ele pronunciar em meu nome. 20Mas o profeta que tiver a ousadia de dizer em meu nome alguma coisa que não lhe mandei ou se falar em nome de outros deuses, esse profeta deverá morrer’”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-01-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Sl 94(95)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Não fecheis o coração, ouvi hoje a voz de Deus!",
+      "texto": "Vinde, exultemos de alegria no Senhor, aclamemos o Rochedo que nos salva! Ao seu encontro caminhemos com louvores, e com cantos de alegria o celebremos!\n\nVinde adoremos e prostremo-nos por terra, e ajoelhemos ante o Deus que nos criou! Porque ele é o nosso Deus, nosso Pastor, e nós somos o seu povo e seu rebanho, as ovelhas que conduz com sua mão.\n\nOxalá ouvísseis hoje a sua voz: “Não fecheis os corações como em Meriba, como em Massa, no deserto, aquele dia, em que outrora vossos pais me provocaram, apesar de terem visto as minhas obras”.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/vEWBohbJ12o?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-01-28"
+      ],
+      "observacao": "PT (HTML antigo) traz a referência abreviada 'Sl 94' (Vg = Sl 94(95))."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "1Cor 7, 32-35",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\nIrmãos: 32Eu gostaria que estivésseis livres de preocupações. O homem não casado é solícito pelas coisas do Senhor e procura agradar ao Senhor.\n\n33O casado preocupa-se com as coisas do mundo e procura agradar à sua mulher 34e, assim, está dividido. Do mesmo modo, a mulher não casada e a jovem solteira têm zelo pelas coisas do Senhor e procuram ser santas de corpo e espírito. Mas a que se casou preocupa-se com as coisas do mundo e procura agradar ao seu marido.\n\n35Digo isto para o vosso próprio bem e não para vos armar um laço. O que eu desejo é levar-vos ao que é melhor, permanecendo junto ao Senhor, sem outras preocupações.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-01-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Mc 4, 16",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "O povo que jazia nas trevas viu brilhar uma luz grandiosa; a luz despontou para aqueles que jaziam nas sombras da morte.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-01-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Mc 1, 21-28",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNa cidade de Cafarnaum, num dia de sábado, Jesus entrou na sinagoga e começou a ensinar.\n\n22Todos ficavam admirados com o seu ensinamento, pois ensinava como quem tem autoridade, não como os mestres da Lei.\n\n23Estava então na sinagoga um homem possuído por um espírito mau. Ele gritou: 24“Que queres de nós, Jesus Nazareno? Vieste para nos destruir? Eu sei quem tu és: tu és o Santo de Deus”.\n\n25Jesus o intimou: “Cala-te e sai dele!”\n\n26Então o espírito mau sacudiu o homem com violência, deu um grande grito e saiu. 27E todos ficaram muito espantados e perguntavam uns aos outros: “O que é isto? Um ensinamento novo dado com autoridade: Ele manda até nos espíritos maus, e eles obedecem!”\n\n28E a fama de Jesus logo se espalhou por toda a parte, em toda a região da Galileia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-01-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Jr 1, 4-5. 17-19",
+      "titulo": "Leitura do Livro do Profeta Jeremias",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Jeremias\n\nNos dias de Josias, rei de Judá, 4foi-me dirigida a palavra do Senhor, dizendo: 5“Antes de formar-te no ventre materno, eu te conheci; antes de saíres do seio de tua mãe, eu te consagrei e te fiz profeta das nações. 17Vamos, põe a roupa e o cinto, levanta-te e comunica-lhes tudo que eu te mandar dizer: não tenhas medo, senão, eu te farei tremer na presença deles.\n\n18Com efeito, eu te transformarei hoje numa cidade fortificada, numa coluna de ferro, num muro de bronze contra todo o mundo, frente aos reis de Judá e seus príncipes, aos sacerdotes e ao povo da terra; 19eles farão guerra contra ti, mas não prevalecerão, porque eu estou contigo para defender-te”, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-01-30"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Sl 70(71)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Minha boca anunciará todos os dias vossas graças incontáveis, ó Senhor.",
+      "texto": "Eu procuro meu refúgio em vós, Senhor: que eu não seja envergonhado para sempre! Porque sois justo, defendei-me e libertai-me! Escutai a minha voz, vinde salvar-me!\n\nSede uma rocha protetora para mim, um abrigo bem seguro que me salve! Porque sois a minha força e meu amparo, o meu refúgio, proteção e segurança! Libertai-me, ó meu Deus, das mãos do ímpio.\n\nPorque sois, ó Senhor Deus, minha esperança, em vós confio desde a minha juventude! Sois meu apoio desde antes que eu nascesse, desde o seio maternal, o meu amparo.\n\nMinha boca anunciará todos os dias vossa justiça e vossas graças incontáveis. Vós me ensinastes desde a minha juventude, e até hoje canto as vossas maravilhas.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/NAfkIqVyQ-g?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-01-30"
+      ],
+      "observacao": "PT (HTML antigo) traz a referência abreviada 'Sl 70' (Vg = Sl 70(71))."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "1Cor 12, 31-13, 13",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\nIrmãos: 31Aspirai aos dons mais elevados. Eu vou ainda mostrar-vos um caminho incomparavelmente superior. 13, 1Se eu falasse todas as línguas, as dos homens e as dos anjos, mas não tivesse caridade, eu seria como um bronze que soa ou um címbalo que retine.\n\n2Se eu tivesse o dom da profecia, se conhecesse todos os mistérios e toda a ciência, se tivesse toda a fé, a ponto de transportar montanhas, mas se não tivesse caridade, eu não seria nada.\n\n3Se eu gastasse todos os meus bens para sustento dos pobres, se entregasse o meu corpo às chamas, mas não tivesse caridade, isso de nada me serviria.\n\n4A caridade é paciente, é benigna; não é invejosa, não é vaidosa, não se ensoberbece; 5não faz nada de inconveniente, não é interesseira, não se encoleriza, não guarda rancor; 6não se alegra com a iniquidade, mas se regozija com a verdade. 7Suporta tudo, crê tudo, espera tudo, desculpa tudo.\n\n8A caridade não acabará nunca. As profecias desaparecerão, as línguas cessarão, a ciência desaparecerá. 9Com efeito, o nosso conhecimento é limitado e a nossa profecia é imperfeita. 10Mas, quando vier o que é perfeito, desaparecerá o que é imperfeito.\n\n11Quando eu era criança, falava como criança, pensava como criança, raciocinava como criança. Quando me tornei adulto, rejeitei o que era próprio de criança.\n\n12Agora nós vemos num espelho, confusamente, mas, então, veremos face a face. Agora, conheço apenas de modo imperfeito, mas, então, conhecerei como sou conhecido.\n\n13Atualmente permanecem estas três coisas: fé, esperança, caridade. Mas a maior delas é a caridade.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-01-30"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Lc 4, 18",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Foi o Senhor quem me mandou boas notícias anunciar; ao pobre, a quem está no cativeiro, libertação eu vou proclamar!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-01-30"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Lc 4, 21-30",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, estando Jesus na sinagoga, começou a dizer: 21“Hoje se cumpriu esta passagem da Escritura que acabastes de ouvir”.\n\n22Todos davam testemunho a seu respeito, admirados com as palavras cheias de encanto que saíam da sua boca. E diziam: “Não é este o filho de José?”\n\n23Jesus, porém, disse: “Sem dúvida, vós me repetireis o provérbio: Médico, cura-te a ti mesmo. Faze também aqui, em tua terra, tudo o que ouvimos dizer que fizeste em Cafarnaum”.\n\n24E acrescentou: “Em verdade eu vos digo que nenhum profeta é bem recebido em sua pátria.\n\n25De fato, eu vos digo: no tempo do profeta Elias, quando não choveu durante três anos e seis meses e houve grande fome em toda a região, havia muitas viúvas em Israel. 26No entanto, a nenhuma delas foi enviado Elias, senão a uma viúva que vivia em Sarepta, na Sidônia.\n\n27E no tempo do profeta Eliseu, havia muitos leprosos em Israel. Contudo, nenhum deles foi curado, mas sim Naamã, o sírio”.\n\n28Quando ouviram estas palavras de Jesus, todos na sinagoga ficaram furiosos. 29Levantaram-se e o expulsaram da cidade. Levaram-no até ao alto do monte sobre o qual a cidade estava construída, com a intenção de lançá-lo no precipício. 30Jesus, porém, passando pelo meio deles, continuou o seu caminho.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-01-30"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

@@ -1,0 +1,238 @@
+{
+  "slug": "sao-policarpo-bispo-e-martir",
+  "nome": "São Policarpo, bispo e mártir",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Ez 34, 11. 23-24",
+      "titulo": "Antífona de entrada (missal)",
+      "refrao": "",
+      "texto": "Velarei sobre as minhas ovelhas, diz o Senhor; chamarei um pastor que as conduza e serei o seu Deus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-02-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Dn 3, 84a. 87a. e 57",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Bendizei, sacerdotes do Senhor, ao Senhor; bendizei, santos e humildes de coração, ao Senhor. Cant. Bendizei ao Senhor, todas as obras do Senhor; aclamai e superexaltai-o pelos séculos!",
+      "textoLatim": "Sacerdótes Dei, benedícite Dóminum; sancti et húmiles corde, laudáte Deum. Cant. Benedícite ómnia ópera Dómini Dómino: laudáte et superexaltáte eum in saécula. (Dan. 3, 84. 87 et 57)",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-02-23"
+      ],
+      "observacao": "",
+      "melodia": "https://gradualromano.com.br/a/sao-policarpo-bispo-e-martir-entrada-abc"
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, criador de todas as coisas, que colocastes o bispo São Policarpo nas fileiras dos vossos mártires, concedei-nos, por sua intercessão, participar com ele do cálice de Cristo, e ressuscitar para a vida eterna. Por nosso Senhor Jesus Cristo, vosso Filho, na unidade do Espírito Santo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-02-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Tg 4, 13-17",
+      "titulo": "Leitura da Carta de São Tiago",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Tiago\n\n\r\nCaríssimos, 13e agora, vós que dizeis: “Hoje ou amanhã iremos a tal cidade, passaremos ali um ano, negociando e ganhando dinheiro”. 14No entanto, não sabeis nem mesmo o que será da vossa vida amanhã! Com efeito, não passais de uma neblina que se vê por um instante e logo desaparece.\n\r\n15Em vez de dizer: “Se o Senhor quiser, estaremos vivos e faremos isto ou aquilo”, 16vós vos gloriais de vossas fanfarronadas. Ora, toda a arrogância deste tipo é um mal. 17Assim, aquele que sabe fazer o bem e não o faz incorre em pecado.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-02-23"
+      ],
+      "observacao": "leituras aparentemente ferais (verificar roteamento)"
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 48",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Felizes os humildes de espírito porque deles é o Reino dos Céus!",
+      "texto": "Ouvi isto, povos todos do universo, muita atenção, ó habitantes deste mundo; poderosos e humildes, escutai-me, ricos e pobres, todos juntos, sede atentos!\nPor que temer os dias maus e infelizes, quando a malícia dos perversos me circunda? Por que temer os que confiam nas riquezas e se gloriam na abundância de seus bens?\nNinguém se livra de sua morte por dinheiro nem a Deus pode pagar o seu resgate. A isenção da própria morte não tem preço; não há riqueza que a possa adquirir, nem dar ao homem uma vida sem limites e garantir-lhe uma existência imortal.\nMorrem os sábios e os ricos igualmente; morrem os loucos e também os insensatos, e deixam tudo o que possuem aos estranhos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-02-23"
+      ],
+      "observacao": "leituras aparentemente ferais (verificar roteamento)",
+      "video": "https://www.youtube.com/embed/Fb9yuuL7yCM?rel=0"
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 14, 6",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Sou o Caminho, a Verdade e a Vida, ninguém vem ao Pai, senão por mim.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-02-23"
+      ],
+      "observacao": "leituras aparentemente ferais (verificar roteamento)"
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 9, 38-40",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 38João disse a Jesus: “Mestre, vimos um homem expulsar demônios em teu nome. Mas nós o proibimos, porque ele não nos segue”. 39Jesus disse: “Não o proibais, pois ninguém faz milagres em meu nome para depois falar mal de mim. 40Quem não é contra nós é a nosso favor”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-02-23"
+      ],
+      "observacao": "leituras aparentemente ferais (verificar roteamento)"
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 88, 21. 22",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Encontrei e escolhi a Davi, meu servidor, e o ungi, para ser rei, com meu óleo consagrado. Estará sempre com ele minha mão onipotente, e meu braço poderoso há de ser a sua força.",
+      "textoLatim": "Invéni David servum meum, óleo sancto unxi eum: manus enim mea auxiliábitur ei, et bráchium meum confortábit eum. (Ps. 88, 21. 22)",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-02-23"
+      ],
+      "observacao": "",
+      "melodia": "https://gradualromano.com.br/a/sao-policarpo-bispo-e-martir-ofertorio-abc"
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Olhai com bondade, ó Deus, o sacrifício que vamos oferecer em vosso altar na festa de são Policarpo, para que, alcançando-nos o perdão, glorifique o vosso nome. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-02-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 15, 16",
+      "titulo": "Antífona da Comunhão (missal)",
+      "refrao": "",
+      "texto": "Não fostes vós que me escolhestes, diz o Senhor. Fui eu que vos escolhi e vos enviei para produzirdes frutos, e o vosso fruto permaneça.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-02-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 20, 4",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Com bênção generosa o preparastes; de ouro puro coroastes sua fronte.",
+      "textoLatim": "Posuísti Dómine in cápite eius corónam de lápide pretióso. (Ps. 20, 4; ℣. Ps. 20, 2. 3. 5. 6. 7. 8. 14)",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-02-23"
+      ],
+      "observacao": "",
+      "melodia": "https://gradualromano.com.br/a/sao-policarpo-bispo-e-martir-comunhao-abc"
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Alimentados pela Eucaristia, nós vos pedimos, ó Deus, que, seguindo o exemplo de são Policarpo, procuremos proclamar a fé que abraçou e praticar a doutrina que ensinou. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-02-23"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2022-02-23",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras aparentemente ferais (do dia), não próprias do santo e variáveis por ano; registradas no slug do santo com ressalva para roteamento à féria."
+    }
+  ],
+  "categorias": [
+    "comum-martires",
+    "comum-pastores"
+  ]
+}

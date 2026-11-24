@@ -1,0 +1,126 @@
+{
+  "slug": "tc-s14-ter",
+  "nome": "Terça-feira da 14ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Os 8, 4-7. 11-13",
+      "titulo": "Leitura da Profecia de Oseias",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Oseias\n\nAssim fala o Senhor: 4“Eles constituíram reis sem minha vontade; constituíram príncipes sem meu conhecimento; sua prata e seu ouro serviram para fazer ídolos e para sua perdição.\n\n5Teu bezerro, ó Samaria, foi jogado ao chão; minha cólera inflamou-se contra eles. Até quando ficarão sem purificar-se? 6Esse bezerro provém de Israel; um artesão fabricou-o, isso não é um deus; será feito em pedaços esse bezerro de Samaria. 7Semeiam ventos, colherão tempestades; se não há espiga, o grão não dará farinha; e, mesmo que dê, estranhos a comerão.\n\n11Efraim ergueu muitos altares em expiação do pecado, mas seus altares resultaram-lhe em pecado. 12Eu lhes deixei, por escrito, grande número de preceitos, mas estes foram considerados coisa que não lhes toca. 13Gostam de oferecer sacrifícios, imolam carnes e comem; mas o Senhor não os recebe. Antes, o Senhor lembra seus pecados e castiga suas culpas: eles deverão voltar para o Egito”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-07"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Gn 32, 23-33",
+      "titulo": "Leitura do Livro do Gênesis",
+      "refrao": "",
+      "texto": "Leitura do Livro do Gênesis\n\nNaqueles dias, 23Jacó levantou-se ainda de noite, tomou suas duas mulheres, as duas escravas e os onze filhos, e passou o vau do Jaboc. 24Depois de tê-los ajudado a passar a torrente, e atravessar tudo o que lhe pertencia, 25Jacó ficou só. E eis que um homem se pôs a lutar com ele até o raiar da aurora.\n\n26Vendo que não podia vencê-lo, este tocou-lhe o nervo da coxa e logo o tendão da coxa de Jacó se deslocou, enquanto lutava com ele. 27O homem disse a Jacó: “Larga-me, pois já surge a aurora”. Mas Jacó respondeu: “Não te largarei, se não me abençoares”. 28O homem perguntou-lhe: “Qual é o teu nome?” Respondeu: “Jacó”. 29Ele lhe disse: “De modo algum te chamarás Jacó, mas Israel; porque lutaste com Deus e com os homens e venceste”. 30Perguntou-lhe Jacó: “Dize-me, por favor, o teu nome”. Ele respondeu: “Por que perguntas o meu nome?” E ali mesmo o abençoou. 31Jacó deu a esse lugar o nome de Fanuel, dizendo: “Vi Deus face a face e foi poupada a minha vida”.\n\n32Surgiu o sol quando ele atravessava Fanuel; e ia mancando por causa da coxa. 33Por isso os filhos de Israel não comem até hoje o nervo da articulação da coxa, pois Jacó foi ferido nesse nervo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-08"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 113B(115), 3-4. 5-6. 7ab-8. 9-10 (R. 9a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Confia, Israel, no Senhor!",
+      "texto": "É nos céus que está o nosso Deus, ele faz tudo aquilo que quer. São os deuses pagãos ouro e prata, todos eles são obras humanas.\nTêm boca e não podem falar, têm olhos e não podem ver; têm nariz e não podem cheirar, tendo ouvidos, não podem ouvir.\nTêm mãos e não podem pegar, têm pés e não podem andar. Como eles serão seus autores, que os fabricam e neles confiam.\nConfia, Israel, no Senhor. Ele é teu auxílio e escudo! Confia, Aarão, no Senhor. Ele é teu auxílio e escudo!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-07"
+      ],
+      "observacao": "Ferial II. Variante I pendente.",
+      "video": "https://www.youtube.com/embed/sAY62T64uIw?rel=0"
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 16(17), 1. 2-3. 6-7. 8b e 15 (R. 15a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Verei, justificado, vossa face, ó Senhor!",
+      "texto": "Ó Senhor, ouvi a minha justa causa, escutai-me e atendei o meu clamor! Inclinai o vosso ouvido à minha prece, pois não existe falsidade nos meus lábios!\nDe vossa face é que me venha o julgamento, pois vossos olhos sabem ver o que é justo. Provai meu coração durante a noite, visitai-o, examinai-o pelo fogo, mas em mim não achareis iniquidade.\nEu vos chamo, ó meu Deus, porque me ouvis, inclinai o vosso ouvido e escutai-me! Mostrai-me vosso amor maravilhoso, vós que salvais e libertais do inimigo quem procura a proteção junto de vós.\nProtegei-me qual dos olhos a pupila e guardai-me, à proteção de vossas asas. Mas eu verei, justificado, a vossa face e ao despertar me saciará vossa presença.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/ZyihpopHfHI?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-08"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 10, 14",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Eu sou o bom pastor, conheço minhas ovelhas e elas me conhecem, assim fala o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-07",
+        "2025-07-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 9, 32-38",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 32apresentaram a Jesus um homem mudo, que estava possuído pelo demônio. 33Quando o demônio foi expulso, o mudo começou a falar. As multidões ficaram admiradas e diziam: “Nunca se viu coisa igual em Israel”. 34Os fariseus, porém, diziam: “É pelo chefe dos demônios que ele expulsa os demônios”.\n\n35Jesus percorria todas as cidades e povoados, ensinando em suas sinagogas, pregando o Evangelho do Reino, e curando todo tipo de doença e enfermidade. 36Vendo Jesus as multidões, compadeceu-se delas, porque estavam cansadas e abatidas, como ovelhas que não têm pastor. Então disse a seus discípulos: 37“A messe é grande, mas os trabalhadores são poucos. 38Pedi pois ao dono da messe que envie trabalhadores para a sua colheita!”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-07",
+        "2025-07-08"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-07-08",
+      "slot": "—",
+      "descricao": "Memória facultativa de Santo Agostinho Zhao Rong e companheiros mártires apenas mencionada pela fonte, sem textos próprios; prevalece a liturgia ferial."
+    }
+  ]
+}

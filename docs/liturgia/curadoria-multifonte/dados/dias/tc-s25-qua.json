@@ -1,0 +1,124 @@
+{
+  "slug": "tc-s25-qua",
+  "nome": "Quarta-feira da 25ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Pr 30, 5-9",
+      "titulo": "Leitura do Livro dos Provérbios",
+      "refrao": "",
+      "texto": "Leitura do Livro dos Provérbios\n\n5A Palavra de Deus é comprovada. Ele é um escudo para os que nele se abrigam. 6Não acrescentes nada às suas palavras, para que ele não te repreenda e passes por mentiroso! 7Duas coisas eu te pedi; não mas recuses, antes de eu morrer: 8afasta de mim a falsidade e a mentira, não me dês pobreza nem riqueza, mas concede-me o pão que me é necessário. 9Não aconteça que, saciado, eu te renegue e diga: “Quem é o Senhor?” Ou que, empobrecido, eu me ponha a roubar e profane o nome de meu Deus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-09-25",
+        "2026-09-23"
+      ],
+      "observacao": "Ferial II — confirmada igual em 2024-09-25 (féria pura) e 2026-09-23 (memória de São Pio, leituras ferais). Ferial I: Esd 9, 5-9."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Esd 9, 5-9",
+      "titulo": "Leitura do Livro de Esdras",
+      "refrao": "",
+      "texto": "Leitura do Livro de Esdras\n\n5Na hora da oblação da tarde, eu, Esdras, levantei-me da minha prostração. E, com as vestes e o manto rasgados, caí de joelhos, estendi as mãos para o Senhor, meu Deus. 6E disse: “Meu Deus, estou coberto de vergonha e confusão ao levantar a minha face para ti, porque nossas iniquidades multiplicaram-se acima de nossas cabeças e nossas faltas se acumularam até ao céu. 7Desde os tempos de nossos pais até este dia, uma grande culpa pesa sobre nós: por causa de nossas iniquidades, nós, nossos reis e nossos sacerdotes, fomos entregues às mãos dos reis estrangeiros, à espada, ao cativeiro, à pilhagem e à vergonha, como acontece ainda hoje.\n\n8Mas agora, por um breve instante, o Senhor nosso Deus concedeu-nos a graça de preservar dentre nós um resto, e de permitir que nos fixemos em seu lugar santo. Assim o nosso Deus deu brilho aos nossos olhos e concedeu-nos um pouco de vida no meio de nossa servidão. 9Pois éramos escravos, mas em nossa servidão o nosso Deus não nos abandonou. Antes, conseguiu para nós o favor dos reis da Pérsia, deu-nos bastante vida para podermos reconstruir o templo do nosso Deus e restaurar suas ruínas, e concedeu-nos um abrigo seguro em Judá e em Jerusalém”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-24"
+      ],
+      "observacao": "Ferial I (ano ímpar)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 118(119), 29. 72. 89. 101. 104. 163 (R. 105a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Vossa palavra é uma luz para os meus passos!",
+      "texto": "Afastai-me do caminho da mentira e dai-me a vossa lei como um presente!\nA lei de vossa boca, para mim, vale mais do que milhões em ouro e prata.\nÉ eterna, ó Senhor, vossa palavra, ela é tão firme e estável como o céu.\nDe todo mau caminho afasto os passos, para que eu siga fielmente as vossas ordens.\nDe vossa lei eu recebi inteligência, por isso odeio os caminhos da mentira.\nEu odeio e detesto a falsidade, porém amo vossas leis e mandamentos!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/46tt6Ig3dEA?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-09-25",
+        "2026-09-23"
+      ],
+      "observacao": "Ferial II. Ferial I: Tb 13, 2. 3-4. 5. 8."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Tb 13, 2. 3-4. 5. 8 (R. 2a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Bendito seja Deus que vive eternamente!",
+      "texto": "Vós sois grande, Senhor, para sempre, e vosso reino se estende nos séculos! Porque vós castigais e salvais, fazeis descer aos abismos da terra, e de lá nos trazeis novamente: de vossa mão nada pode escapar.\nVós que sois de Israel, dai-lhe graças e por entre as nações celebrai-o! O Senhor dispersou-vos na terra para narrardes sua glória entre os povos, e fazê-los saber, para sempre, que não há outro Deus além dele.\nCastigou-nos por nossos pecados, seu amor haverá de salvar-nos. Compreendei o que fez para nós, dai-lhe graças, com todo o respeito!\nBendizei o Senhor, seus eleitos, fazei festa e alegres louvai-o!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/OBIBEYIKpBU?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-24"
+      ],
+      "observacao": "Ferial I (ano ímpar)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 1, 15",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Convertei-vos e crede no Evangelho, pois o Reino de Deus está chegando!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-09-25",
+        "2025-09-24",
+        "2026-09-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 9, 1-6",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 1Jesus convocou os Doze, deu-lhes poder e autoridade sobre todos os demônios e para curar doenças, 2e enviou-os a proclamar o Reino de Deus e a curar os enfermos. 3E disse-lhes: “Não leveis nada para o caminho: nem cajado nem sacola nem pão nem dinheiro nem mesmo duas túnicas. 4Em qualquer casa onde entrardes, ficai aí; e daí é que partireis de novo. 5Todos aqueles que não vos acolherem, ao sairdes daquela cidade, sacudi a poeira dos vossos pés, como protesto contra eles”. 6Os discípulos partiram e percorriam os povoados, anunciando a Boa Nova e fazendo curas em todos os lugares.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-09-25",
+        "2025-09-24",
+        "2026-09-23"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

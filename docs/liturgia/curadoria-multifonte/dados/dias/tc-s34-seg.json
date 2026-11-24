@@ -1,0 +1,290 @@
+{
+  "slug": "tc-s34-seg",
+  "nome": "Segunda-feira da 34ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 84, 9",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "É de paz que o Senhor vai falar a seu povo e seus fiéis, e aos que a ele se converterem.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-25"
+      ],
+      "observacao": "Férial da 34ª semana do TC (última do ano); antífonas/orações próprias da féria, distintas das da solenidade de Cristo Rei (o Gradual usa os cantos de Cristo Rei). Nesta data (24/11) o PT exibiu a memória de Santo André Dung-Lac; a extensão da féria foi conferida em 2024-11-25."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 84, 9; Cf. LH: Sl 84, 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "É de paz que o Senhor vai falar a seu povo e seus fiéis, e aos que a ele se converterem. Sl. Favorecestes, ó Senhor, a vossa terra, libertastes os cativos de Jacó.",
+      "textoLatim": "Loquétur Dóminus pacem in plebem suam: et super sanctos suos, et in eos qui convertúntur ad ipsum. Ps. Benedixísti, Dómine, terram tuam: avertísti captivitátem Iacob. (Ps. 84, 9 et 2)",
+      "melodia": "https://gradualromano.com.br/a/nosso-senhor-jesus-cristo-rei-do-universo-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Levantai, Senhor, nós vos pedimos, o ânimo dos vossos fiéis, para que, fazendo frutificar com solicitude a obra da salvação, recebam maiores auxílios de vossa paternal bondade. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Dn 1, 1-6. 8-20",
+      "titulo": "Início da Profecia de Daniel",
+      "refrao": "",
+      "texto": "Início da Profecia de Daniel\n\n1No terceiro ano do reinado de Joaquim, rei de Judá, Nabucodonosor, rei da Babilônia, avançou sobre Jerusalém e pôs-lhe cerco; 2o Senhor entregou em suas mãos Joaquim, rei de Judá, e parte dos vasos da casa de Deus, e ele os levou para a terra de Senaar, para o templo de seus deuses, depositando os vasos no tesouro dos deuses.\n\n3Então o rei ordenou ao chefe dos eunucos, Asfenez, para que trouxesse, dentre os filhos de Israel, alguns jovens de estirpe real ou de família nobre, 4sem defeito físico e de boa aparência, preparados com boa educação, experientes em alguma ciência e instruídos, e que pudessem estar no palácio real, onde lhes deveriam ser ensinadas as letras e a língua dos caldeus.\n\n5O rei fixou-lhes uma ração diária da comida e do vinho de sua mesa, de tal modo que, assim alimentados e educados durante três anos, eles pudessem no fim entrar para o seu serviço. 6Havia, entre esses moços, filhos de Judá, Daniel, Ananias, Misael e Azarias. 8Ora, Daniel decidiu secretamente não comer nem beber da mesa do rei por convicções religiosas, e pediu ao chefe dos eunucos que o deixasse abster-se para não se contaminar.\n\n9Deus concedera que Daniel obtivesse simpatia e benevolência por parte do mordomo. Este disse-lhes: “Tenho medo do rei, meu Senhor, que determinou alimentação e bebida para todos vós; 10se vier a perceber em vós um aspecto mais abatido que o dos outros moços da vossa idade, estareis condenando minha cabeça perante o rei”.\n\n11Mas disse Daniel ao guarda que o chefe dos eunucos tinha designado para tomar conta dele, de Ananias, Misael e Azarias: 12“Por favor, faze uma experiência com estes teus criados por dez dias, e nos sejam dados legumes para comer e água para beber; 13e que à tua frente seja examinada nossa aparência e a dos jovens que comem da mesa do rei, e, conforme achares, assim resolverás com estes teus criados”.\n\n14O homem, depois de ouvir esta proposta, experimentou-os por dez dias. 15Depois desses dez dias, eles apareceram com melhor aspecto e mais robustos do que todos os outros jovens que se alimentavam com a comida do rei.\n\n16O guarda, desde então, retirava a comida e bebida deles para dar-lhes legumes. 17A esses quatro jovens Deus concedeu inteligência e conhecimento das letras e das ciências, e a Daniel, o dom da interpretação de todos os sonhos e visões.\n\n18Terminado, pois, o prazo que o rei tinha fixado para a apresentação dos jovens, foram estes trazidos à presença de Nabucodonosor pelo chefe dos eunucos. 19Depois de o rei lhes ter falado, não se achou ninguém, dentre todos os presentes, que se igualasse a Daniel, Ananias, Misael e Azarias. E passaram à companhia do rei. 20Em todas as questões de sabedoria e entendimento que lhes dirigisse, achava o rei neles dez vezes mais valor do que em todos os adivinhos e magos que havia em todo o reino.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-24"
+      ],
+      "observacao": "Ferial I. Variante II pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Dn 3, 52. 53-54. 55. 56-57 (R. 52b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "A vós louvor, honra e glória eternamente!",
+      "texto": "Sede bendito, Senhor Deus de nossos pais. Sede bendito, nome santo e glorioso.\nNo templo santo onde refulge a vossa glória. E em vosso trono de poder vitorioso.\nSede bendito, que sondais as profundezas. E superior aos querubins vos assentais.\nSede bendito no celeste firmamento. Obras todas do Senhor, glorificai-o.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/lnbcbJvXXbI?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-24"
+      ],
+      "observacao": "Ferial I. Variante II pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Ap 14, 1-3. 4b-5",
+      "titulo": "Leitura do Livro do Apocalipse de São João",
+      "refrao": "",
+      "texto": "Leitura do Livro do Apocalipse de São João\n\nEu, João, 1tive esta visão: O Cordeiro estava de pé sobre o monte Sião. Com ele, os cento e quarenta e quatro mil que tinham a fronte marcada com o nome dele e o nome do seu Pai. 2Ouvi uma voz que vinha do céu; parecia o barulho de águas torrenciais e o estrondo de um forte trovão. O ruído que ouvi era como o som de músicos tocando harpa. 3Estavam diante do trono, diante dos quatro Seres vivos e dos Anciãos, e cantavam um cântico novo. Era um cântico que ninguém podia aprender; só os cento e quarenta e quatro mil marcados, que foram resgatados da terra. 4bEles seguem o Cordeiro aonde quer que vá. Foram resgatados do meio dos homens, como primeira oferta a Deus e ao Cordeiro. 5Na sua boca nunca foi encontrada mentira. São íntegros!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 23(24), 1-2. 3-4ab. 5-6 (R. cf. 6)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "É assim a geração dos que buscam vossa face, ó Senhor, Deus de Israel.",
+      "texto": "Ao Senhor pertence a terra e o que ela encerra, o mundo inteiro com os seres que o povoam; porque ele a tornou firme sobre os mares, e sobre as águas a mantém inabalável.\n“Quem subirá até o monte do Senhor, quem ficará em sua santa habitação?” “Quem tem mãos puras e inocente coração, quem não dirige sua mente para o crime.\nSobre este desce a bênção do Senhor e a recompensa de seu Deus e Salvador”. “É assim a geração dos que o procuram, e do Deus de Israel buscam a face”.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/BtPk0WHyJbg?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 24, 42a. 44",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Vigiai, diz Jesus, vigiai, pois, no dia em que não esperais, o vosso Senhor há de vir.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 21, 1-4",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Naquele tempo, 1Jesus ergueu os olhos e viu pessoas ricas depositando ofertas no tesouro do Templo. 2Viu também uma pobre viúva que depositou duas pequenas moedas. 3Diante disto, ele disse: “Em verdade vos digo que essa pobre viúva ofertou mais do que todos. 4Pois todos eles depositaram, como oferta feita a Deus, aquilo que lhes sobrava. Mas a viúva, na sua pobreza, ofertou tudo quanto tinha para viver”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 91, 2",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Como é bom agradecermos ao Senhor e cantar salmos de louvor ao Deus Altíssimo!",
+      "textoLatim": "Bonum est confitéri Dómino, et psállere nómini tuo, Altíssime. (Ps. 91, 2)",
+      "melodia": "https://gradualromano.com.br/a/nosso-senhor-jesus-cristo-rei-do-universo-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Acolhei, Senhor, os sagrados dons que mandastes oferecer ao vosso nome; e, para que eles nos tornem agradáveis aos olhos da vossa paternal bondade, fazei-nos sempre obedecer a vossos mandamentos. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 116, 1. 2",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Cantai louvores ao Senhor, todas as gentes, pois comprovado é seu amor para conosco.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 28, 20",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Eis que estarei convosco todos os dias até o fim do mundo, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-25"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 121, 3. 4",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Jerusalém, cidade bem edificada num conjunto harmonioso; para lá sobem as tribos de Israel, as tribos do Senhor.",
+      "textoLatim": "Ierúsalem, quae aedificátur ut cívitas, cuius participátio eius in idípsum: illuc enim ascendérunt tribus, tribus Dómini, ad confiténdum nómini tuo, Dómine. (Ps. 121, 3. 4; ℣. Ps. 121, 1. 2. 5. 6. 7. 8. 9)",
+      "melodia": "https://gradualromano.com.br/a/nosso-senhor-jesus-cristo-rei-do-universo-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Deus todo-poderoso, nós vos pedimos, não permitais que se separem de vós aqueles a quem concedeis a alegria de participar da vossa vida. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-25"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-11-24",
+      "slot": "antifonas/coleta/oferendas/apos_comunhao",
+      "descricao": "As férias da 34ª semana (última do ano) usam antífonas e orações próprias da féria, distintas das da solenidade de Cristo Rei; o Gradual (melodia) aponta para os cantos de Cristo Rei."
+    }
+  ]
+}

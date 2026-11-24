@@ -1,0 +1,124 @@
+{
+  "slug": "tc-s2-sab",
+  "nome": "Sábado da 2ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "2Sm 1, 1-4. 11-12. 19. 23-27",
+      "titulo": "Início do Segundo Livro de Samuel",
+      "refrao": "",
+      "texto": "Início do Segundo Livro de Samuel\n\nNaqueles dias, 1Davi regressou da derrota que infligiu aos amalecitas, e esteve dois dias em Siceleg. 2No terceiro dia, apareceu um homem, que vinha do acampamento de Saul, com as vestes rasgadas e a cabeça coberta de pó. Ao chegar perto de Davi, prostrou-se por terra e fez-lhe uma profunda reverência. 3Davi perguntou-lhe: “Donde vens?” Ele respondeu: “Salvei-me do acampamento de Israel”. 4“Que aconteceu?”, perguntou-lhe Davi. “Conta-me tudo!” Ele respondeu: “As tropas fugiram da batalha, e muitos do povo caíram mortos. Até Saul e o seu filho Jônatas pereceram!”\n\n11Então Davi tomou suas próprias vestes e rasgou-as, e todos os que estavam com ele fizeram o mesmo. 12Lamentaram-se, choraram e jejuaram até à tarde, por Saul e por seu filho Jônatas, e por causa do povo do Senhor e da casa de Israel, porque haviam tombado pela espada.\n\n19E Davi disse: “Tua glória, ó Israel, jaz ferida de morte sobre os teus montes. Como tombaram os fortes! 23Saul e Jônatas, amados e belos, nem vida nem morte os puderam separar, mais velozes que as águias, mais fortes que os leões.\n\n24Filhas de Israel, chorai sobre Saul. Ele vos vestia de púrpura suntuosa e ornava de ouro os vossos vestidos. 25Como tombaram os fortes em plena batalha! Jônatas foi morto sobre as tuas alturas. 26Choro por ti, meu irmão Jônatas. Tu me eras tão querido; tua amizade me era mais cara que o amor das mulheres. 27Como tombaram os fortes, como pereceram as armas de guerra!”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-24"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Hb 9, 2-3. 11-14",
+      "titulo": "Leitura da Carta aos Hebreus",
+      "refrao": "",
+      "texto": "Leitura da Carta aos Hebreus\n\nIrmãos, 2foi construída uma primeira tenda, chamada o Santo, onde se encontravam o candelabro, a mesa e os pães da proposição. 3Atrás da segunda cortina, havia outra tenda, chamada o Santo dos Santos. 11Cristo, porém, veio como sumo sacerdote dos bens futuros. Através de uma tenda maior e mais perfeita, que não é obra de mãos humanas, isto é, que não faz parte desta criação, 12e não com o sangue de bodes e bezerros, mas com o seu próprio sangue, ele entrou no Santuário uma vez por todas, obtendo uma redenção eterna. 13De fato, se o sangue de bodes e touros, e a cinza de novilhas espalhada sobre os seres impuros os santifica e realiza a pureza ritual dos corpos, 14quanto mais o Sangue de Cristo, purificará a nossa consciência das obras mortas, para servirmos ao Deus vivo, pois, em virtude do espírito eterno, Cristo se ofereceu a si mesmo a Deus como vítima sem mancha.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-01-23"
+      ],
+      "observacao": "Ferial I. Confirmado em 2023-01-21 e 2025-01-25 (ímpares)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 79(80), 2-3. 5-7 (R. 4b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Resplandecei a vossa face, e nós seremos salvos!",
+      "texto": "Ó Pastor de Israel, prestai ouvidos. Vós, que a José apascentais qual um rebanho! Vós, que sobre os querubins vos assentais, aparecei cheio de glória e esplendor ante Efraim e Benjamim e Manassés! Despertai vosso poder, ó nosso Deus, e vinde logo nos trazer a salvação!\nAté quando, ó Senhor, vos irritais, apesar da oração do vosso povo? Vós nos destes a comer o pão das lágrimas, e a beber destes um pranto copioso. Para os vizinhos somos causa de contenda, de zombaria para os nossos inimigos.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/1dVXr9Zir5Q?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 46(47), 2-3. 6-7. 8-9 (R. 6)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Por entre aclamações Deus se elevou, o Senhor subiu ao toque da trombeta.",
+      "texto": "Povos todos do universo, batei palmas, gritai a Deus aclamações de alegria! Porque sublime é o Senhor, o Deus Altíssimo, o soberano que domina toda a terra.\nPor entre aclamações Deus se elevou, o Senhor subiu ao toque da trombeta. Salmodiai ao nosso Deus ao som da harpa, salmodiai ao som da harpa ao nosso Rei!\nPorque Deus é o grande Rei de toda a terra, ao som da harpa acompanhai os seus louvores! Deus reina sobre todas as nações, está sentado no seu trono glorioso.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/-CeeZGudPRQ?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-01-23"
+      ],
+      "observacao": "Ferial I. Confirmado em 2023-01-21 e 2025-01-25 (ímpares)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. At 16, 14b",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Abri-nos, ó Senhor, o coração, para ouvirmos a palavra de Jesus!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 3, 20-21",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 20Jesus voltou para casa com os discípulos. E de novo se reuniu tanta gente que eles nem sequer podiam comer. 21Quando souberam disso, os parentes de Jesus saíram para agarrá-lo, porque diziam que estava fora de si.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-24"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-01-24",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras ferais atribuídas à féria; São Francisco de Sales (memória, ordemDestaque 40) tem antífonas/orações próprias. As antífonas/gradual da féria são a extensão do 2º Domingo (não visíveis no HTML de 2026, pois a memória as substituiu)."
+    }
+  ]
+}

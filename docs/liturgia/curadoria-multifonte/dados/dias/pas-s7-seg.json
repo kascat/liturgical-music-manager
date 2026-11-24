@@ -1,0 +1,240 @@
+{
+  "slug": "pas-s7-seg",
+  "nome": "Segunda-feira da 7ª Semana da Páscoa",
+  "atualizadoEm": "2026-10-09",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "At 1, 8",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Recebereis o poder do Espírito Santo que descerá sobre vós, para serdes minhas testemunhas até os confins da terra, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-02",
+        "2026-05-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: 4Esd 2, 36-37; Cf. LH: Sl 77, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Acolhei a alegria da vossa glória dando graças a Deus, que vos chamou ao seu reino celestial, aleluia. Sl. Escuta, ó meu povo, a minha Lei, ouve atento as palavras que eu te digo.",
+      "textoLatim": "Accípite iucunditátem glóriae vestrae, allelúia: grátias agéntes Deo, allelúia: qui vos ad caeléstia regna vocávit, allelúia, allelúia, allelúia. Ps. Atténdite pópule meus legem meam: inclináte aurem vestram in verba oris mei. (4 Esdr. 2, 36. 37; Ps. 77)",
+      "melodia": "https://gradualromano.com.br/a/7o-domingo-da-pascoa-entrada-segunda-feira-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-02",
+        "2026-05-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Senhor, venha sobre nós a força do Espírito Santo, para que, com firmeza de coração, possamos acolher vossa vontade e testemunhá-la por uma vida santa. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-02",
+        "2026-05-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "At 19, 1-8",
+      "titulo": "Leitura dos Atos dos Apóstolos",
+      "refrao": "",
+      "texto": "Leitura dos Atos dos Apóstolos\n\n1Enquanto Apolo estava em Corinto, Paulo atravessou as regiões montanhosas e chegou a Éfeso. Aí encontrou alguns discípulos e perguntou-lhes: 2“Vós recebestes o Espírito Santo quando abraçastes a fé?” Eles responderam: “Nem sequer ouvimos dizer que existe o Espírito Santo!”\n\n3Então Paulo perguntou: “Que batismo vós recebestes?” Eles responderam: “O batismo de João”. 4Paulo disse-lhes: “João administrava um batismo de conversão, dizendo ao povo que acreditasse naquele que viria depois dele, isto é, em Jesus”. 5Tendo ouvido isso, eles foram batizados no nome do Senhor Jesus.\n\n6Paulo impôs-lhes as mãos e sobre eles desceu o Espírito Santo. Começaram então a falar em línguas e a profetizar. 7Ao todo, eram uns doze homens. 8Paulo foi então à sinagoga e, durante três meses, falava com toda convicção, discutindo e procurando convencer os ouvintes sobre o Reino de Deus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-02",
+        "2026-05-18"
+      ],
+      "observacao": "Tempo Pascal: conteúdo fixo (idêntico em ano I/2025 e II/2026)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 67(68), 2-3. 4-5ac. 6-7ab (R. 33a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Reinos da terra, cantai ao Senhor.",
+      "texto": "Eis que Deus se põe de pé, e os inimigos se dispersam! Fogem longe de sua face os que odeiam o Senhor! Como a fumaça se dissipa, assim também os dissipais, como a cera se derrete, ao contato com o fogo, assim pereçam os iníquos ante a face do Senhor!\nMas os justos se alegram na presença do Senhor; rejubilam satisfeitos e exultam de alegria! Cantai a Deus, a Deus louvai, cantai um salmo a seu nome! O seu nome é Senhor: exultai diante dele!\nDos órfãos ele é pai, e das viúvas protetor; é assim o nosso Deus em sua santa habitação. É o Senhor quem dá abrigo, dá um lar aos deserdados, quem liberta os prisioneiros e os sacia com fartura.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/DQsgZ4QHgeY?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-02",
+        "2026-05-18"
+      ],
+      "observacao": "Tempo Pascal: conteúdo fixo (idêntico em ano I/2025 e II/2026)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cl 3, 1",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Se com Cristo ressurgistes, procurai o que é do alto, onde Cristo está sentado à direita de Deus Pai.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-02",
+        "2026-05-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 16, 29-33",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\nNaquele tempo, 29os discípulos disseram a Jesus: “Eis, agora falas claramente e não usas mais figuras. 30Agora sabemos que conheces tudo e que não precisas que alguém te interrogue. Por isto cremos que vieste da parte de Deus”. 31Jesus respondeu: “Credes agora? 32Eis que vem a hora – e já chegou – em que vos dispersareis, cada um para seu lado, e me deixareis só. Mas eu não estou só porque o Pai está comigo. 33Disse-vos estas coisas para que tenhais paz em mim. No mundo, tereis tribulações. Mas, tende coragem! Eu venci o mundo!”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-02",
+        "2026-05-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 145, 1-2",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Bendize, minh’alma, ao Senhor! Bendirei ao Senhor toda a vida, cantarei ao meu Deus sem cessar!",
+      "textoLatim": "Lauda ánima mea Dóminum: laudábo Dóminum in vita mea: psallam Deo meo, quámdiu ero, allelúia. (Ps. 145, 2)",
+      "melodia": "https://gradualromano.com.br/a/7o-domingo-da-pascoa-ofertorio-segunda-feira-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-02",
+        "2026-05-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, o sacrifício imaculado nos purifique, e dê aos nossos corações o vigor da graça do alto. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-02",
+        "2026-05-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Jo 14, 18; 16, 22",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Não vos deixarei órfãos, diz o Senhor: virei de novo a vós, e vosso coração se alegrará, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-02",
+        "2026-05-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Jo 15, 26",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "O Espírito que procede do Pai me glorificará, diz o Senhor.",
+      "textoLatim": "Spíritus qui a Patre procédit, allelúia: ille me clarificábit, allelúia, allelúia. (Io. 15, 26; 16, 14; 17, 1. 5; ℣. Ps. 77, 1. 2. 3-4a. 4bcd. 6b-7a. 7bc. 23. 24. 25. 29)",
+      "melodia": "https://gradualromano.com.br/a/7o-domingo-da-pascoa-comunhao-segunda-feira-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-02",
+        "2026-05-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor, nós vos pedimos, permanecei com misericórdia junto ao vosso povo e fazei passar da antiga para a nova vida aqueles que iniciastes nos mistérios celestes. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-02",
+        "2026-05-18"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

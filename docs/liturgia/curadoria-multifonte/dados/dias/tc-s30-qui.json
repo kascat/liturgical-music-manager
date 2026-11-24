@@ -1,0 +1,120 @@
+{
+  "slug": "tc-s30-qui",
+  "nome": "Quinta-feira da 30ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Rm 8, 31b-39",
+      "titulo": "Leitura da Carta de São Paulo aos Romanos",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Romanos\n\n31bIrmãos, se Deus é por nós, quem será contra nós? 32Deus, que não poupou seu próprio Filho, mas o entregou por todos nós, como não nos daria tudo junto com ele? 33Quem acusará os escolhidos de Deus? Deus, que os declara justos? 34Quem condenará? Jesus Cristo, que morreu, mais ainda, que ressuscitou, e está à direita de Deus, intercedendo por nós? 35Quem nos separará do amor de Cristo? Tribulação? Angústia? Perseguição? Fome? Nudez? Perigo? Espada? 36Pois é assim que está escrito: “Por tua causa somos entregues à morte, o dia todo; fomos tidos como ovelhas destinadas ao matadouro”. 37Mas, em tudo isso, somos mais que vencedores, graças àquele que nos amou! 38Tenho a certeza que nem a morte, nem a vida, nem os anjos, nem os poderes celestiais, nem o presente nem o futuro, nem as forças cósmicas, 39nem a altura, nem a profundeza, nem outra criatura qualquer será capaz de nos separar do amor de Deus por nós, manifestado em Cristo Jesus, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-30"
+      ],
+      "observacao": "Ferial I. Variante II pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 108(109), 21-22. 26-27. 30-31 (R. 26b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Salvai-me, Senhor, segundo a vossa bondade!",
+      "texto": "Agi a meu favor, ó Senhor Deus, por amor do vosso nome, libertai-me, pois, vossa lealdade é benfazeja! Necessitado e infeliz, eis o que sou, dentro de mim meu coração está ferido!\nSenhor, meu Deus, vinde ajudar-me e salvar-me, segundo vosso amor e compaixão. Para que nisso reconheçam vossa mão, e saibam que sois vós que o fizestes!\nCelebrarei o meu Senhor em alta voz, em meio à multidão hei de louvá-lo. Pois ele defende o indigente e o salva daqueles que condenam sua alma.",
+      "textoLatim": "",
+      "video": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-30"
+      ],
+      "observacao": "Ferial I. Variante II pendente. Fonte não trouxe vídeo do salmo."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 19, 38; 2, 14",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Bendito é o Rei que vem em nome do Senhor! Glória a Deus nos altos céus e na terra paz aos homens!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-30"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 13, 31-35",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\n31Naquela hora, alguns fariseus aproximaram-se e disseram a Jesus: “Tu deves ir embora daqui, porque Herodes quer te matar”. 32Jesus disse: “Ide dizer a essa raposa: eu expulso demônios e faço curas hoje e amanhã; e no terceiro dia terminarei o meu trabalho. 33Entretanto, preciso caminhar hoje, amanhã e depois de amanhã, porque não convém que um profeta morra fora de Jerusalém. 34Jerusalém, Jerusalém! Tu que matas os profetas e apedrejas os que te foram enviados! Quantas vezes eu quis reunir teus filhos, como a galinha reúne os pintainhos debaixo das asas, mas tu não quiseste! 35Eis que vossa casa ficará abandonada. Eu vos digo: não me vereis mais, até que chegue o tempo em que vós mesmos direis: ‘Bendito aquele que vem em nome do Senhor’”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-30"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Ef 6, 10-20",
+      "titulo": "Leitura da Carta de São Paulo aos Efésios",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Efésios\n\n10Para terminar, irmãos, confortai-vos no Senhor, e no domínio de sua força, 11revesti-vos da armadura de Deus, para estardes em condições de enfrentar as manobras do diabo. 12Pois não é a homens que enfrentamos, mas as autoridades, os poderes, as dominações deste mundo de trevas, os espíritos do mal que estão nos céus. 13Revesti, portanto, a armadura de Deus, a fim de que no dia mau possais resistir e permanecer firmes em tudo. 14De pé, portanto! Cingi os vossos rins com a verdade, revesti-vos com a couraça da justiça 15e calçai os vossos pés com a prontidão em anunciar o Evangelho da paz. 16Tomai o escudo da fé, o qual vos permitirá apagar todas as flechas ardentes do Maligno. 17Tomai, enfim, o capacete da salvação e o gládio do espírito, isto é, a Palavra de Deus. 18Com preces e súplicas de vária ordem, orai em todas as circunstâncias, no Espírito, e vigiai com toda a perseverança, intercedendo por todos os santos. 19Orai também por mim, para que a palavra seja colocada em minha boca para anunciar corajosamente o mistério do Evangelho, 20do qual sou embaixador acorrentado. Possa eu, como é minha obrigação, proclamá-lo com toda a ousadia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-10-27",
+        "2024-10-31"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 143(144), 1. 2. 9-10 (R. 1a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Bendito seja o Senhor, meu rochedo!",
+      "texto": "Bendito seja o Senhor, meu rochedo, que adestrou minhas mãos para a luta, e os meus dedos treinou para a guerra!\nEle é meu amor, meu refúgio, libertador, fortaleza e abrigo; é meu escudo: é nele que espero, ele submete as nações a meus pés.\nUm canto novo, meu Deus, vou cantar-vos, nas dez cordas da harpa louvar-vos, a vós que dais a vitória aos reis e salvais vosso servo Davi.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/sQbL9WyYbEg?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-10-27",
+        "2024-10-31"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

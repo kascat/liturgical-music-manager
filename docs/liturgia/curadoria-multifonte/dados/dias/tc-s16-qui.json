@@ -1,0 +1,166 @@
+{
+  "slug": "tc-s16-qui",
+  "nome": "Quinta-feira da 16ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-16",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Jr 2, 1-3. 7-8. 12-13",
+      "titulo": "Leitura do Livro do Profeta Jeremias",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Jeremias\n\n1A Palavra do Senhor foi-me dirigida, dizendo: 2“Vai e grita aos ouvidos de Jerusalém. Isto diz o Senhor: Lembro-me de ti, da afeição da jovem, do amor da noiva, de quando me seguias no deserto, numa terra inculta. 3Israel, consagrado ao Senhor, era como as primícias de sua colheita; todos os que dele comiam, pecavam; males caíam sobre eles”, diz o Senhor. 7“Eu vos introduzi numa terra de pomares, para que gozásseis de seus melhores produtos, mas, apenas chegados, contaminastes o país e tornastes abominável minha herança. 8Os sacerdotes nem perguntaram onde está o Senhor. Os versados na Lei não me reconheceram, e os chefes do povo voltaram-me as costas, os profetas profetizaram em nome de Baal e correram atrás de coisas que para nada servem. 12Ó céus, espantai-vos diante disso, enchei-vos de grande horror”, diz o Senhor. 13“Dois pecados cometeu meu povo: abandonou-me a mim, fonte de água viva, e preferiu cavar cisternas, cisternas defeituosas que não podem reter água”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-23"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Ex 19, 1-2. 9-11. 16-20b",
+      "titulo": "Leitura do Livro do Êxodo",
+      "refrao": "",
+      "texto": "Leitura do Livro do Êxodo\n\n1No dia em que se cumpriam três meses da saída do Egito, Israel chegou ao deserto do Sinai. 2Partindo de Rafidim, chegaram ao deserto do Sinai, onde acamparam. Israel armou ali suas tendas, defronte da montanha. 9E o Senhor falou a Moisés: “Virei a ti numa nuvem escura, para que o povo ouça quando falar contigo, e creia sempre em ti”. 10Tendo Moisés transmitido ao Senhor as palavras do povo, o Senhor lhe disse: “Vai ao povo e santifica-os hoje e amanhã. Eles devem lavar as suas vestes, 11e estar prontos para o terceiro dia, pois nesse dia o Senhor descerá diante de todo o povo sobre a montanha do Sinai”. 16Quando chegou o terceiro dia, ao raiar da manhã, houve trovões e relâmpagos. Uma nuvem espessa cobriu a montanha, e um fortíssimo som de trombetas se fez ouvir. No acampamento o povo se pôs a tremer. 17Moisés fez o povo sair do acampamento ao encontro de Deus, e eles pararam ao pé da montanha. 18Todo o monte Sinai fumegava, pois o Senhor descera sobre ele em meio ao fogo. A fumaça subia como de uma fornalha, e todo o monte tremia violentamente. 19O som da trombeta ia aumentando cada vez mais. Moisés falava e o Senhor lhe respondia através do trovão. 20bO Senhor desceu sobre o monte Sinai e chamou Moisés ao cume do monte. E Moisés subiu.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-24"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Dn 3, 52. 53-54. 55. 56-57 (R. 52b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "A vós louvor, honra e glória eternamente!",
+      "texto": "Sede bendito, Senhor Deus de nossos pais. A vós louvor, honra e glória eternamente! Sede bendito, nome santo e glorioso. A vós louvor, honra e glória eternamente!\nNo templo santo onde refulge a vossa glória. A vós louvor, honra e glória eternamente! E em vosso trono de poder vitorioso. A vós louvor, honra e glória eternamente!\nSede bendito, que sondais as profundezas. A vós louvor, honra e glória eternamente! E superior aos querubins vos assentais. A vós louvor, honra e glória eternamente!\nSede bendito no celeste firmamento. A vós louvor, honra e glória eternamente!\nObras todas do Senhor, glorificai-o. A ele louvor, honra e glória eternamente!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/6itB9pme05w?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-24"
+      ],
+      "observacao": "Ferial I. O PT usa o cântico de Dn 3 como salmo responsorial."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 35(36), 6-7ab. 8-9. 10-11 (R. 10a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Em vós está a fonte da vida, ó Senhor!",
+      "texto": "Vosso amor chega aos céus, ó Senhor, chega às nuvens a vossa verdade. Como as altas montanhas eternas é a vossa justiça, Senhor.\nQuão preciosa é, Senhor, vossa graça! Eis que os filhos dos homens se abrigam sob a sombra das asas de Deus. Na abundância de vossa morada, eles vêm saciar-se de bens. Vós lhes dais de beber água viva, na torrente das vossas delícias.\nPois em vós está a fonte da vida, e em vossa luz contemplamos a luz. Conservai aos fiéis vossa graça, e aos retos, a vossa justiça!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/7Z1OjUGyBT8?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-23"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Mt 11, 25",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Graças te dou, ó Pai, Senhor do céu e da terra, pois revelaste os mistérios do teu Reino aos pequeninos, escondendo-os aos doutores!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-24",
+        "2026-07-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 13, 10-17",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 10os discípulos aproximaram-se e disseram a Jesus: “Por que tu falas ao povo em parábolas?” 11Jesus respondeu: “Porque a vós foi dado o conhecimento dos mistérios do Reino dos Céus, mas a eles não é dado. 12Pois à pessoa que tem, será dado ainda mais, e terá em abundância; mas à pessoa que não tem, será tirado até o pouco que tem. 13É por isso que eu lhes falo em parábolas: porque olhando, eles não veem, e ouvindo, eles não escutam, nem compreendem. 14Deste modo se cumpre neles a profecia de Isaías: ‘Havereis de ouvir, sem nada entender. Havereis de olhar, sem nada ver. 15Porque o coração deste povo se tornou insensível. Eles ouviram com má vontade e fecharam seus olhos, para não ver com os olhos nem ouvir com os ouvidos, nem compreender com o coração, de modo que se convertam e eu os cure’. 16Felizes sois vós, porque vossos olhos veem e vossos ouvidos ouvem. 17Em verdade vos digo, muitos profetas e justos desejaram ver o que vedes, e não viram, desejaram ouvir o que ouvis, e não ouviram”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-24",
+        "2026-07-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 50, 21",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "E aceitareis o verdadeiro sacrifício, os holocaustos e oblações em vosso altar!",
+      "textoLatim": "Acceptábis sacrifícium iustítiae, oblatiónes et holocáusta, super altáre tuum, Dómine. (Ps. 50, 21; ℣. Ps. 50, 3a. 10. 12. 13. 14. 15. 17. 19. 20)",
+      "melodia": "https://gradualromano.com.br/a/16o-domingo-do-tempo-comum-comunhao-ab",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-07-27",
+        "2026-07-23"
+      ],
+      "observacao": "Gradual da comunhão no ciclo A; forma A/B (melodia \"comunhao-ab\")."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 50, 21",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "E aceitareis o verdadeiro sacrifício, os holocaustos e oblações em vosso altar!",
+      "textoLatim": "Acceptábis sacrifícium iustítiae, oblatiónes et holocáusta, super altáre tuum, Dómine. (Ps. 50, 21; ℣. Ps. 50, 3a. 10. 12. 13. 14. 15. 17. 19. 20)",
+      "melodia": "https://gradualromano.com.br/a/16o-domingo-do-tempo-comum-comunhao-ab",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-07-27",
+        "2026-07-23"
+      ],
+      "observacao": "Gradual da comunhão no ciclo B; forma A/B (melodia \"comunhao-ab\")."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-07-23",
+      "slot": "memoria",
+      "descricao": "Memória facultativa de Santa Brígida (ordemDestaque 8) comemorada sem texto próprio no PT; conteúdo todo na féria."
+    }
+  ]
+}

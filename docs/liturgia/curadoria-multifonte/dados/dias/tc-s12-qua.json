@@ -1,0 +1,165 @@
+{
+  "slug": "tc-s12-qua",
+  "nome": "Quarta-feira da 12ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Gn 15, 1-12. 17-18",
+      "titulo": "Leitura do Livro do Gênesis",
+      "refrao": "",
+      "texto": "Leitura do Livro do Gênesis\n\nNaqueles dias, 1o Senhor falou a Abrão, dizendo: “Não temas, Abrão! Eu sou o teu protetor e tua recompensa será muito grande”.\n\n2Abrão respondeu: “Senhor Deus, que me darás? Eu me vou desta vida sem filhos e o herdeiro de minha casa será Eliezer de Damasco”. 3E acrescentou: “Como não me deste descendência, um servo nascido em minha casa será meu herdeiro”. 4Então o Senhor falou-lhe nestes termos: “O teu herdeiro não será esse, mas um dos teus descendentes é que será o herdeiro”. 5E, conduzindo-o para fora, disse-lhe: “Olha para o céu e conta as estrelas, se fores capaz!” E acrescentou: “Assim será a tua descendência”.\n\n6Abrão teve fé no Senhor, que considerou isso como justiça. 7E lhe disse: “Eu sou o Senhor que te fez sair de Ur dos Caldeus, para te dar em possessão esta terra”. 8Abrão lhe perguntou: “Senhor Deus, como poderei saber que vou possuí-la?” 9E o Senhor lhe disse: “Traze-me uma novilha de três anos, uma cabra de três anos, um carneiro de três anos, além de uma rola e de uma pombinha”. 10Abrão trouxe tudo e dividiu os animais pelo meio, mas não as aves, colocando as respectivas partes uma frente à outra. 11Aves de rapina se precipitaram sobre os cadáveres, mas Abrão as enxotou. 12Quando o sol já se ia pondo, caiu um sono profundo sobre Abrão e ele foi tomado de grande e misterioso terror. 17Quando o sol se pôs e escureceu, apareceu um braseiro fumegante e uma tocha de fogo, que passaram por entre os animais divididos. 18Naquele dia o Senhor fez aliança com Abrão, dizendo: “Aos teus descendentes darei esta terra, desde o rio do Egito até o grande rio, o Eufrates”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-25"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 104(105), 1-2. 3-4. 6-7. 8-9 (R. 8a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor se lembra sempre da Aliança.",
+      "texto": "Dai graças ao Senhor, gritai seu nome, anunciai entre as nações seus grandes feitos! Cantai, entoai salmos para ele, publicai todas as suas maravilhas!\nGloriai-vos em seu nome que é santo, exulte o coração que busca a Deus! Procurai o Senhor Deus e seu poder, buscai constantemente a sua face!\nDescendentes de Abraão, seu servidor, e filhos de Jacó, seu escolhido, ele mesmo, o Senhor, é nosso Deus, vigoram suas leis em toda a terra.\nEle sempre se recorda da Aliança, promulgada a incontáveis gerações; da Aliança que ele fez com Abraão, e do seu santo juramento a Isaac.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/99XDpeh1D9o?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-25"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "2Rs 22, 8-13; 23, 1-3",
+      "titulo": "Leitura do Segundo Livro dos Reis",
+      "refrao": "",
+      "texto": "Leitura do Segundo Livro dos Reis\n\nNaqueles dias, 22, 8o sumo sacerdote Helcias disse ao secretário Safã: “Achei o livro da Lei na casa do Senhor!” Helcias deu o livro a Safã, que também o leu. 9Então o secretário Safã foi à presença do rei e fez-lhe um relatório nestes termos: “Os teus servos juntaram o dinheiro que se achou no templo e entregaram-no aos empreiteiros encarregados do templo do Senhor”.\n\n10Em seguida, o secretário Safã comunicou ao rei: “O sacerdote Helcias entregou-me um livro”. E Safã leu-o diante do rei. 11Ao ouvir as palavras do livro da Lei, o rei rasgou as suas vestes. 12E ordenou ao sacerdote Helcias, a Aicam, filho de Safã, a Acobor, filho de Miqueias, ao secretário Safã e a Asaías, ministro do rei: 13“Ide e consultai o Senhor a meu respeito, a respeito do povo e de todo o Judá, sobre as palavras deste livro que foi encontrado. Grande deve ser a ira do Senhor que se inflamou contra nós, porque nossos pais não obedeceram às palavras deste livro, nem puseram em prática tudo o que nos fora prescrito”.\n\n23, 1Então o rei mandou que se apresentassem diante dele todos os anciãos de Judá e de Jerusalém. 2E subiu ao templo do Senhor com todos os homens de Judá e todos os habitantes de Jerusalém, os sacerdotes, os profetas e todo o povo, do maior ao menor. Leu diante deles todo o conteúdo do livro da Aliança que tinha sido achado na casa do Senhor. 3De pé, sobre o seu estrado, o rei concluiu a aliança diante do Senhor, obrigando-se a seguir o Senhor e a observar seus mandamentos, preceitos e decretos, de todo o seu coração e de toda a sua alma, cumprindo as palavras da Aliança escritas naquele livro. E todo o povo aderiu à Aliança.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-06-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 118(119), 33. 34. 35. 36. 37. 40 (R. 33a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Ensinai-me a viver vossos preceitos, ó Senhor!",
+      "texto": "Ensinai-me a viver vossos preceitos; quero guardá-los fielmente até o fim!\nDai-me o saber, e cumprirei a vossa lei, e de todo o coração a guardarei.\nGuiai meus passos no caminho que traçastes, pois só nele encontrarei felicidade.\nInclinai meu coração às vossas leis, e nunca ao dinheiro e à avareza.\nDesviai o meu olhar das coisas vãs, dai-me a vida pelos vossos mandamentos!\nComo anseio pelos vossos mandamentos! Dai-me a vida, ó Senhor, porque sois justo!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/sg6dRRQxjMY?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-06-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 15, 4a. 5b",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Ficai em mim, e eu em vós ficarei, diz Jesus; quem em mim permanece, há de dar muito fruto.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 7, 15-20",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, disse Jesus aos seus discípulos: 15“Cuidado com os falsos profetas: Eles vêm até vós vestidos com peles de ovelha, mas por dentro são lobos ferozes. 16Vós os conhecereis pelos seus frutos. Por acaso se colhem uvas de espinheiros ou figos de urtigas? 17Assim, toda árvore boa produz frutos bons, e toda árvore má, produz frutos maus. 18Uma árvore boa não pode dar frutos maus, nem uma árvore má pode produzir frutos bons. 19Toda árvore que não dá bons frutos é cortada e jogada no fogo. 20Portanto, pelos seus frutos vós os conhecereis”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 10, 27",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "O que vos digo na escuridão, dizei-o à luz do dia; o que escutais ao pé do ouvido, proclamai-o sobre os telhados, diz o Senhor.",
+      "textoLatim": "Quod dico vobis in ténebris, dícite in lúmine, dicit Dóminus: et quod in aure audítis, predicáte super tecta. (Mt. 10, 27; ℣. Ps. 33)",
+      "melodia": "https://gradualromano.com.br/a/12o-domingo-do-tempo-comum-comunhao-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-06-26",
+        "2023-06-29",
+        "2026-06-22",
+        "2026-06-25"
+      ],
+      "observacao": "Ciclo A: gradual da comunhão do 12º Domingo do TC (extensão da féria). A quarta-feira do ciclo A foi suprimida em 2023 (Santo Irineu) e 2026 (Natividade de São João Batista)."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Sl 26, 6",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Ofertarei um sacrifício de alegria, no templo do Senhor. Cantarei salmos ao Senhor ao som da harpa.",
+      "textoLatim": "Circuíbo, et immolábo in tabernáculo eius hóstiam iubilatiónis: cantábo, et psalmum dicam Dómino. (Ps. 26, 6; ℣. Ps. 26, 1a. 1b. 2ab. 3ab. 4abc. 4de. 5)",
+      "melodia": "https://gradualromano.com.br/a/12o-domingo-do-tempo-comum-comunhao-b",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-06-26"
+      ],
+      "observacao": "Ciclo B: gradual da comunhão do 12º Domingo do TC (extensão da féria)."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-06-25",
+      "slot": "dia",
+      "descricao": "Férial criada a partir de 2025 (ciclo C, ferial I). Antífonas/orações = extensão do 12º Domingo do TC. A antífona da comunhão (Gradual) no ciclo C é Mt 16, 24 (\"...-comunhao-c\"); o ciclo A (Mt 10, 27) ainda não tem data-base neste slug."
+    }
+  ]
+}

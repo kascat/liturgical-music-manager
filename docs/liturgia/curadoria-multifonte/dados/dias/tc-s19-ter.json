@@ -1,0 +1,179 @@
+{
+  "slug": "tc-s19-ter",
+  "nome": "Terça-feira da 19ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Ez 2, 8-3, 4",
+      "titulo": "Leitura da Profecia de Ezequiel",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Ezequiel\n\nAssim fala o Senhor: 2, 8“Quanto a ti, Filho do homem, escuta o que eu te digo: Não sejas rebelde como esse bando de rebeldes. Abre a boca e come o que eu te vou dar”. 9Eu olhei e vi uma mão estendida para mim e, na mão, um livro enrolado. Desenrolou-o diante de mim; estava escrito na frente e no verso e nele havia cantos fúnebres, lamentações e ais.\n\n3, 1Ele me disse: “Filho do homem, come o que tens diante de ti! Come este rolo e vai falar aos filhos de Israel”. 2Eu abri a boca, e ele fez-me comer o rolo. 3Depois disse-me: “Filho do homem, alimenta teu ventre e sacia as entranhas com este rolo que eu te dou”. Eu o comi, e era doce como mel em minha boca. 4Ele disse-me então: “Filho do homem, vai! Dirige-te à casa de Israel e fala-lhes com as minhas palavras”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-11"
+      ],
+      "observacao": "Ferial II — confirmada ferial por 2024-08-13 (memória de Santa Dulce, leituras ferais) e 2025-08-12 (féria pura, variante I = Dt 31,1-8)."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Dt 31, 1-8",
+      "titulo": "Leitura do Livro do Deuteronômio",
+      "refrao": "",
+      "texto": "1Moisés dirigiu-se a todo Israel com as seguintes palavras: 2“Tenho hoje cento e vinte anos e já não posso deslocar-me. Além do mais, o Senhor me disse: ‘Não atravessarás este rio Jordão’. 3É o Senhor teu Deus que irá à tua frente; ele mesmo, à tua vista, destruirá todas essas nações, para que ocupes suas terras. Josué passará adiante de ti, como disse o Senhor. 4E o Senhor fará com esses povos o que fez com Seon e Og, reis dos amorreus, e com suas terras, que ele destruiu. 5Quando, pois, o Senhor os entregar a vós, fareis com eles exatamente o que vos ordenei. 6Sede fortes e valentes; não vos intimideis nem tenhais medo deles, pois o Senhor teu Deus é ele mesmo o teu guia, e não te deixará nem te abandonará”.\n\n7Depois Moisés chamou Josué e, diante de todo Israel, lhe disse: “Sê forte e corajoso, pois és tu que introduzirás este povo na terra que o Senhor sob juramento prometeu dar a seus pais, e és tu que lhe darás a posse dela. 8O Senhor, que é o teu guia, marchará à tua frente, estará contigo e não te deixará nem te abandonará. Por isso, não temas nem te acovardes”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-12"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 118(119), 14. 24. 72. 103. 111. 131 (R. 103a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Como é doce ao paladar vossa palavra, ó Senhor!",
+      "texto": "Seguindo vossa lei me rejubilo muito mais do que em todas as riquezas.\nMinha alegria é a vossa Aliança, meus conselheiros são os vossos mandamentos.\nA lei de vossa boca, para mim, vale mais do que milhões em ouro e prata.\nComo é doce ao paladar vossa palavra, muito mais doce do que o mel na minha boca!\nVossa palavra é minha herança para sempre, porque ela é que me alegra o coração!\nAbro a boca e aspiro largamente, pois estou ávido de vossos mandamentos.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/jQhJWkmLtWc?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-11"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Dt 32, 3-4a. 7. 8. 9 e 12 (R. 9a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "A porção do Senhor é o seu povo.",
+      "texto": "O nome do Senhor vou invocar; vinde todos e dai glória a nosso Deus! Ele é a Rocha: suas obras são perfeitas.\nRecorda-te dos dias do passado e relembra as antigas gerações; pergunta, e teu pai te contará; interroga, e teus avós te ensinarão.\nQuando o Altíssimo os povos dividiu e pela terra espalhou os filhos de Adão, as fronteiras das nações ele marcou de acordo com o número de seus filhos;\nmas a parte do Senhor foi o seu povo, e Jacó foi a porção de sua herança. O Senhor, somente ele, foi seu guia, e jamais um outro deus com ele estava.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/PvMmPN0_Xq4?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-12"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 11, 29ab",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Tomai meu jugo sobre vós e aprendei de mim, que sou de coração humilde e manso!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-11",
+        "2025-08-12"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 18, 1-5. 10. 12-14",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 1os discípulos aproximaram-se de Jesus e perguntaram: “Quem é o maior no Reino dos Céus?” 2Jesus chamou uma criança, colocou-a no meio deles 3e disse: “Em verdade vos digo, se não vos converterdes, e não vos tornardes como crianças, não entrareis no Reino dos Céus. 4Quem se faz pequeno como esta criança, esse é o maior no Reino dos Céus. 5E quem recebe em meu nome uma criança como esta, é a mim que recebe.\n\n10Não desprezeis nenhum desses pequeninos, pois eu vos digo que os seus anjos nos céus veem sem cessar a face do meu Pai que está nos céus. 12Que vos parece? Se um homem tem cem ovelhas, e uma delas se perde, não deixa ele as noventa e nove nas montanhas, para procurar aquela que se perdeu? 13Em verdade vos digo, se ele a encontrar, ficará mais feliz com ela, do que com as noventa e nove que não se perderam. 14Do mesmo modo, o Pai que está nos céus não deseja que se perca nenhum desses pequeninos”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-11",
+        "2025-08-12"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Cf. MR: Jo 6, 51",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "O pão que eu darei é a minha carne para a vida do mundo, diz o Senhor.",
+      "textoLatim": "Panis, quem ego dédero, caro mea est pro saéculi vita. (Io. 6, 52; ℣. Ps. 110, 1. 2. 3. 4. 5. 6-7a. 7b-8ab. 9ab. 9c-10a. 10bc)",
+      "melodia": "https://gradualromano.com.br/a/19o-domingo-do-tempo-comum-comunhao-ab",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-08-15"
+      ],
+      "observacao": "Gradual do domingo-base (19º Domingo do TC) nos ciclos A/B (melodia \"comunhao-ab\")."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Cf. MR: Jo 6, 51",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "O pão que eu darei é a minha carne para a vida do mundo, diz o Senhor.",
+      "textoLatim": "Panis, quem ego dédero, caro mea est pro saéculi vita. (Io. 6, 52; ℣. Ps. 110, 1. 2. 3. 4. 5. 6-7a. 7b-8ab. 9ab. 9c-10a. 10bc)",
+      "melodia": "https://gradualromano.com.br/a/19o-domingo-do-tempo-comum-comunhao-ab",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-08-13"
+      ],
+      "observacao": "Gradual do domingo-base (19º Domingo do TC) nos ciclos A/B (melodia \"comunhao-ab\"); adicionada variante de ciclo B. Em 2024-08-13 o PT exibiu as antífonas próprias de Santa Dulce (memória), de modo que a forma B foi herdada do domingo-base."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-08-11",
+      "slot": "antifona_entrada/coleta/ofertorio/sobre_oferendas/apos_comunhao",
+      "descricao": "Dia com memória de Santa Clara (ordem 40): antífonas/orações próprias foram gravadas em santa-clara-virgem; as de extensão (do 19º Domingo do TC) foram reconstruídas a partir do domingo-base (tc-s19-dom), pois o PT não as exibiu neste dia."
+    },
+    {
+      "data": "2025-08-12",
+      "slot": "leitura/salmo",
+      "descricao": "Memórias facultativas (Santa Joana Francisca de Chantal / Santos Ponciano e Hipólito) sem liturgia própria no PT; todo o conteúdo é ferial. Leituras ferais do ano ímpar (ferial I): Dt 31, 1-8 / Dt 32."
+    },
+    {
+      "data": "2025-08-12",
+      "slot": "antifona_comunhao",
+      "descricao": "Gradual da comunhão da féria (extensão do 19º Domingo) no ciclo C = \".../comunhao-c\" (Mt 24, 46, Beátus servus); distinto do ciclo A/B gravado em 2026 (\".../comunhao-ab\"). Adicionada variante com ciclo \"C\"."
+    },
+    {
+      "data": "2023-08-15",
+      "slot": "antifona_comunhao",
+      "descricao": "Adicionadas as variantes explícitas de ciclo A e B do gradual da comunhão (forma A/B, melodia \"comunhao-ab\"); a variante C (\"comunhao-c\") já existia."
+    }
+  ]
+}

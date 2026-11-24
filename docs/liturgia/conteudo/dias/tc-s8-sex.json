@@ -1,0 +1,175 @@
+{
+  "slug": "tc-s8-sex",
+  "nome": "Sexta-feira da 8ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Pd 4, 7-13",
+      "titulo": "Leitura da Primeira Carta de São Pedro",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Pedro\n\nCaríssimos, 7o fim de todas as coisas está próximo. Vivei com inteligência e vigiai, dados à oração. 8Sobretudo, cultivai o amor mútuo, com todo o ardor, porque o amor cobre uma multidão de pecados. 9Sede hospitaleiros uns com os outros, sem reclamações. 10Como bons administradores da multiforme graça de Deus, cada um coloque à disposição dos outros o dom que recebeu. 11Se alguém tem o dom de falar, proceda como com palavras de Deus. Se alguém tem o dom do serviço, exerça-o como capacidade proporcionada por Deus, a fim de que, em todas as coisas, Deus seja glorificado, em virtude de Jesus Cristo, a quem pertencem a glória e o poder, pelos séculos dos séculos. Amém. 12Caríssimos, não estranheis o fogo da provação que alastra entre vós, como se alguma coisa de estranho vos estivesse acontecendo. 13Alegrai-vos por participar dos sofrimentos de Cristo, para que possais também exultar de alegria na revelação da sua glória.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-29"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 95(96), 10. 11-12. 13 (R. 13b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor vem julgar nossa terra.",
+      "texto": "Publicai entre as nações: “Reina o Senhor!” Ele firmou o universo inabalável, e os povos ele julga com justiça.\nO céu se rejubile e exulte a terra, aplauda o mar com o que vive em suas águas; os campos com seus frutos rejubilem e exultem as florestas e as matas\nna presença do Senhor, pois ele vem, porque vem para julgar a terra inteira. Governará o mundo todo com justiça, e os povos julgará com lealdade.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-29"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Eclo 44, 1. 9-13",
+      "titulo": "Leitura do Livro do Eclesiástico",
+      "refrao": "",
+      "texto": "Leitura do Livro do Eclesiástico\n\n1Vamos fazer o elogio dos homens famosos, nossos antepassados através das gerações. 9Outros não deixaram lembrança alguma, desaparecendo como se não tivessem existido. Viveram como se não tivessem vivido, e seus filhos também, depois deles. 10Mas estes, ao contrário, são homens de misericórdia; seus gestos de bondade não serão esquecidos. 11Eles permanecem com seus descendentes; seus próprios netos são a sua melhor herança. 12A descendência deles mantém-se fiel às alianças, 13e, graças a eles, também os seus filhos. Sua descendência permanece para sempre, e sua glória jamais se apagará.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-05-28"
+      ],
+      "observacao": "Variante ferial I (ano ímpar)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 149",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor ama seu povo de verdade.",
+      "texto": "Cantai ao Senhor Deus um canto novo, e o seu louvor na assembleia dos fiéis! Alegre-se Israel em quem o fez, e Sião se rejubile no seu Rei!\nCom danças glorifiquem o seu nome, toquem harpa e tambor em sua honra! Porque, de fato, o Senhor ama seu povo e coroa com vitória os seus humildes.\nExultem os fiéis por sua glória, e cantando se levantem de seus leitos, com louvores do Senhor em sua boca. Eis a glória para todos os seus santos.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/cOI8XNUWdf8?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-05-28"
+      ],
+      "observacao": "Variante ferial I (ano ímpar)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Jo 15, 16",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Eu vos escolhi a fim de que deis no meio do mundo um fruto que dure.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 11, 11-26",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nTendo sido aclamado pela multidão, 11Jesus entrou, no Templo, em Jerusalém, e observou tudo. Mas, como já era tarde, saiu para Betânia com os doze. 12No dia seguinte, quando saíam de Betânia, Jesus teve fome. 13De longe, ele viu uma figueira coberta de folhas e foi até lá ver se encontrava algum fruto. Quando chegou perto, encontrou somente folhas, pois não era tempo de figos. 14Então Jesus disse à figueira: “Que ninguém mais coma de teus frutos”. E os discípulos escutaram o que ele disse.\n\n15Chegaram a Jerusalém. Jesus entrou no Templo e começou a expulsar os que vendiam e os que compravam no Templo. Derrubou as mesas dos cambistas e as cadeiras dos vendedores de pombas. 16Ele não deixava ninguém carregar nada através do Templo. 17E ensinava o povo, dizendo: “Não está escrito: ʽMinha casa será chamada casa de oração para todos os povosʼ? No entanto, vós fizestes dela uma toca de ladrões”. 18Os sumos sacerdotes e os mestres da Lei ouviram isso e começaram a procurar uma maneira de o matar. Mas tinham medo de Jesus, porque a multidão estava maravilhada com o ensinamento dele. 19Ao entardecer, Jesus e os discípulos saíram da cidade.\n\n20Na manhã seguinte, quando passavam, Jesus e os discípulos viram que a figueira tinha secado até a raiz. 21Pedro lembrou-se e disse a Jesus: “Olha, Mestre: a figueira que amaldiçoaste secou”. 22Jesus lhes disse: “Tende fé em Deus. 23Em verdade vos digo, se alguém disser a esta montanha: ʽLevanta-te e atira-te no marʼ, e não duvidar no seu coração, mas acreditar que isso vai acontecer, assim acontecerá. 24Por isso vos digo, tudo o que pedirdes na oração, acreditai que já o recebestes, e assim será. 25Quando estiverdes rezando, perdoai tudo o que tiverdes contra alguém, para que vosso Pai que está nos céus também perdoe os vossos pecados”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-29"
+      ],
+      "observacao": "O PT marcou o v. 26 entre colchetes ([26]), sem texto (versículo omitido)."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 6, 5",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Oh! voltai-vos a mim e poupai-me, e salvai-me por vossa bondade!",
+      "textoLatim": "Domine convértere, et éripe ánimam meam: salvum me fac propter misericórdiam tuam. (Ps. 6, 5)",
+      "melodia": "https://gradualromano.com.br/a/8o-domingo-do-tempo-comum-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-29"
+      ],
+      "observacao": "Extensão do 8º Domingo do TC (féria)."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 21, 13",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Minha casa será chamada casa de oração, diz o Senhor; nela todo aquele que pede, recebe; quem procura, encontra e a quem bate, a porta será aberta.",
+      "textoLatim": "Domus mea, domus oratiónis vocábitur, dicit Dóminus: in ea omnis, qui petit, áccipit: et qui quaerit, ínvenit, et pulsánti aperiétur. (Mt. 21, 13; ℣. Ps. 83, 2-3a. 3b. 4. 5. 9. 10. 11)",
+      "melodia": "https://gradualromano.com.br/a/8o-domingo-do-tempo-comum-comunhao-feria-6-custom-2",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-29"
+      ],
+      "observacao": "Gradual próprio da féria (6ª feira), distinto da antífona da comunhão do domingo."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Mc 11, 24",
+      "titulo": "Antífona da Comunhão (Gradual, opção 2)",
+      "refrao": "",
+      "texto": "Por isso, vos digo: tudo o que pedirdes na oração, crede que já o recebestes, e vos será concedido.",
+      "textoLatim": "Amen dico vobis, quidquid orántes pétitis, crédite quia accipiétis, et fiet vobis. (Mc. 11, 24; ℣. Ps. 60, 2. 3. 4. 5. 6. 7. 8. 9)",
+      "melodia": "https://gradualromano.com.br/a/33o-domingo-do-tempo-comum-comunhao-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-29"
+      ],
+      "observacao": "Segunda opção de gradual trazida pelo PT (após “Ou”).",
+      "opcao": 1
+    }
+  ],
+  "divergencias": []
+}

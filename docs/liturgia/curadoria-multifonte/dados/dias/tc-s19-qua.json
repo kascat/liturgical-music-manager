@@ -1,0 +1,126 @@
+{
+  "slug": "tc-s19-qua",
+  "nome": "Quarta-feira da 19ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Ez 9, 1-7; 10, 18-22",
+      "titulo": "Leitura da Profecia de Ezequiel",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Ezequiel\n\n9, 1O Senhor gritou a meus ouvidos, com voz forte: “Aproxima-se o castigo da cidade! Cada um tenha sua arma destruidora na mão!” 2Então, eu vi seis homens vindo da porta superior, voltada para o norte, cada qual empunhando uma arma de destruição. Entre eles havia um homem vestido de linho, que levava um estojo de escriba na cintura. Eles foram colocar-se junto do altar de bronze.\n\n3Então a glória do Deus de Israel elevou-se de cima do querubim sobre o qual estava, em direção à soleira do Templo. E chamou o homem vestido de linho, que levava um estojo de escriba à cintura. 4O Senhor disse-lhe: “Passa pelo meio da cidade, por Jerusalém, e marca com uma cruz na testa os homens que gemem e suspiram por causa de tantos horrores que nela se praticam”. 5E escutei o que ele dizia aos outros: “Percorrei a cidade atrás dele e matai sem dó nem piedade. 6Matai velhos, jovens e moças, mulheres e crianças, matai a todos, até ao extermínio. Mas não toqueis em nenhum homem sobre quem estiver a cruz. Começai pelo meu santuário”. E eles começaram pelos anciãos que estavam diante do Templo.\n\n7Ele disse-lhe: “Profanai o Templo, enchei os átrios de cadáveres. Ide”. E eles saíram para matar na cidade! 10, 18Então a glória do Senhor saiu da soleira do Templo e parou sobre os querubins. 19Os querubins levantaram suas asas e elevaram-se da terra à minha vista, partindo juntamente com eles as rodas. Eles pararam à entrada da porta oriental do Templo do Senhor, e a glória do Deus de Israel estava em cima deles.\n\n20Eram estes os seres vivos que eu tinha visto debaixo do Deus de Israel, nas margens do rio Cobar, e compreendi que eram querubins. 21Cada um tinha quatro faces e quatro asas, e debaixo das asas, uma forma de mão humana. 22Suas faces eram semelhantes às faces que eu tinha visto junto ao rio Cobar. Cada um seguia em sua frente.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-12"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Dt 34, 1-12",
+      "titulo": "Leitura do Livro do Deuteronômio",
+      "refrao": "",
+      "texto": "Naqueles dias, 1Moisés subiu das estepes de Moab ao monte Nebo, ao cume do Fasga que está defronte de Jericó. E o Senhor mostrou-lhe todo o país, desde Galaad até Dã, 2o território de Neftali, a terra de Efraim e Manassés, toda a terra de Judá até ao mar ocidental, 3o Negueb e a região do vale de Jericó, cidade das palmeiras, até Segor. 4O Senhor lhe disse: “Eis aí a terra pela qual jurei a Abraão, Isaac e Jacó, dizendo: Eu a darei à tua descendência. Tu a viste com teus olhos, mas nela não entrarás”.\n\n5E Moisés, servo do Senhor, morreu ali, na terra de Moab, conforme a vontade do Senhor. 6E ele o sepultou no vale, na terra de Moab, defronte de Bet-Fegor. E ninguém sabe até hoje onde fica a sua sepultura. 7Ao morrer, Moisés tinha cento e vinte anos. Sua vista não tinha enfraquecido, nem seu vigor se tinha esmorecido. 8Os filhos de Israel choraram Moisés nas estepes de Moab, durante trinta dias, até que terminou o luto por Moisés. 9Josué filho de Nun estava cheio do espírito de sabedoria, porque Moisés lhe tinha imposto as mãos. E os filhos de Israel lhe obedeceram e agiram, como o Senhor tinha ordenado a Moisés.\n\n10Em Israel nunca mais surgiu um profeta como Moisés, a quem o Senhor conhecesse face a face, 11nem quanto aos sinais e prodígios que o Senhor lhe mandou fazer na terra do Egito, contra o Faraó, os seus servidores e todo o seu país, 12nem quanto à mão poderosa e a tantos e tão terríveis prodígios, que Moisés fez à vista de todo Israel.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-13"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 112(113), 1-2. 3-4. 5-6 (R. 4b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "A glória do Senhor vai além dos altos céus.",
+      "texto": "Louvai, louvai, ó servos do Senhor, louvai, louvai o nome do Senhor! Bendito seja o nome do Senhor, agora e por toda a eternidade!\nDo nascer do sol até o seu ocaso, louvado seja o nome do Senhor! O Senhor está acima das nações, sua glória vai além dos altos céus.\nQuem pode comparar-se ao nosso Deus, ao Senhor, que no alto céu tem o seu trono e se inclina para olhar o céu e a terra?",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/4H1SpqM5Xnk?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-12"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 65(66), 1-3a. 5 e 16-17 (R. cf. 20a. 9a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Bendito seja o Senhor Deus que me escutou, é ele que dá vida à nossa vida.",
+      "texto": "Aclamai o Senhor Deus, ó terra inteira, cantai salmos a seu nome glorioso, dai a Deus a mais sublime louvação! Dizei a Deus: “Como são grandes vossas obras!”\nVinde ver todas as obras do Senhor: seus prodígios estupendos entre os homens! Todos vós que a Deus temeis, vinde escutar: vou contar-vos todo bem que ele me fez! Quando a ele o meu grito se elevou, já havia gratidão em minha boca!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/c9qljekqsEQ?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-13"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "2Cor 5, 19",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Em Cristo, Deus reconciliou consigo mesmo a humanidade; e a nós ele entregou esta reconciliação.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-12",
+        "2025-08-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 18, 15-20",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, disse Jesus aos seus discípulos: 15“Se o teu irmão pecar contra ti, vai corrigi-lo, mas em particular, a sós contigo! Se ele te ouvir, tu ganhaste o teu irmão. 16Se ele não te ouvir, toma contigo mais uma ou duas pessoas, para que toda a questão seja decidida sob a palavra de duas ou três testemunhas. 17Se ele não vos der ouvido, dize-o à Igreja. Se nem mesmo à Igreja ele ouvir, seja tratado como se fosse um pagão ou um pecador público. 18Em verdade vos digo, tudo o que ligardes na terra será ligado no céu, e tudo o que desligardes na terra será desligado no céu. 19De novo, eu vos digo: se dois de vós estiverem de acordo na terra sobre qualquer coisa que quiserem pedir, isto vos será concedido por meu Pai que está nos céus. 20Pois onde dois ou três estiverem reunidos em meu nome eu estou ali, no meio deles”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-12",
+        "2025-08-13"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-08-13",
+      "slot": "leitura/salmo",
+      "descricao": "Memória de Santa Dulce Lopes Pontes (próprias no slug do santo); leituras ferais do dia em ano ímpar (ferial I): Dt 34, 1-12 / Sl 65(66). Atribuídas à féria tc-s19-qua."
+    }
+  ]
+}

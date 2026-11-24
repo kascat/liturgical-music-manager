@@ -1,0 +1,124 @@
+{
+  "slug": "tc-s24-qua",
+  "nome": "Quarta-feira da 24ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Cor 12, 31-13, 13",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\nIrmãos, 31aspirai aos dons mais elevados. Eu vou ainda mostrar-vos um caminho incomparavelmente superior. 13, 1Se eu falasse todas as línguas, as dos homens e as dos anjos, mas não tivesse caridade, eu seria como um bronze que soa ou um címbalo que retine.\n\n2Se eu tivesse o dom da profecia, se conhecesse todos os mistérios e toda a ciência, se tivesse toda a fé, a ponto de transportar montanhas, mas se não tivesse caridade, eu não seria nada.\n\n3Se eu gastasse todos os meus bens para sustento dos pobres, se entregasse o meu corpo às chamas, mas não tivesse caridade, isso de nada me serviria.\n\n4A caridade é paciente, é benigna; não é invejosa, não é vaidosa, não se ensoberbece; 5não faz nada de inconveniente, não é interesseira, não se encoleriza, não guarda rancor; 6não se alegra com a iniquidade, mas regozija-se com a verdade. 7Suporta tudo, crê tudo, espera tudo, desculpa tudo.\n\n8A caridade não acabará nunca. As profecias desaparecerão, as línguas cessarão, a ciência desaparecerá. 9Com efeito, o nosso conhecimento é limitado e a nossa profecia é imperfeita. 10Mas, quando vier o que é perfeito, desaparecerá o que é imperfeito.\n\n11Quando eu era criança, falava como criança, pensava como criança, raciocinava como criança. Quando me tornei adulto, rejeitei o que era próprio de criança.\n\n12Agora nós vemos num espelho, confusamente, mas, então, veremos face a face. Agora, conheço apenas de modo imperfeito, mas, então, conhecerei como sou conhecido.\n\n13Atualmente permanecem estas três coisas: fé, esperança, caridade. Mas a maior delas é a caridade.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-09-18",
+        "2026-09-16"
+      ],
+      "observacao": "Ferial II — confirmada igual em 2024-09-18 (féria pura) e 2026-09-16 (memória de Cornélio/Cipriano). A fonte rotula como \"Segunda Leitura\" (peculiaridade do PT)."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "1Tm 3, 14-16",
+      "titulo": "Leitura da Primeira Carta de São Paulo a Timóteo",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo a Timóteo\n\nCaríssimo, 14escrevo com a esperança de ir ver-te em breve. 15Se tardar, porém, quero que saibas como proceder na casa de Deus, que é a Igreja de Deus vivo, coluna e fundamento da verdade. 16Não pode haver dúvida de que é grande o mistério da piedade: Ele foi manifestado na carne, foi justificado no espírito, contemplado pelos anjos, pregado às nações, acreditado no mundo, exaltado na glória!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-17"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 32(33), 2-3. 4-5. 12 e 22 (R. 12b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Feliz o povo que o Senhor escolheu por sua herança!",
+      "texto": "Dai graças ao Senhor ao som da harpa, na lira de dez cordas celebrai-o! Cantai para o Senhor um canto novo, com arte sustentai a louvação!\nPois reta é a palavra do Senhor, e tudo o que ele faz merece fé. Deus ama o direito e a justiça, transborda em toda a terra a sua graça.\nFeliz o povo cujo Deus é o Senhor, e a nação que escolheu por sua herança! Sobre nós venha, Senhor, a vossa graça, da mesma forma que em vós nós esperamos!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/AA8DLiktP3Q?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-09-18",
+        "2026-09-16"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 110(111), 1-2. 3-4. 5-6 (R. 2a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Grandiosas são as obras do Senhor!",
+      "texto": "Eu agradeço a Deus de todo o coração junto com todos os seus justos reunidos! Que grandiosas são as obras do Senhor, elas merecem todo o amor e admiração!\nQue beleza e esplendor são os seus feitos! Sua justiça permanece eternamente! O Senhor bom e clemente nos deixou a lembrança de suas grandes maravilhas.\nEle dá o alimento aos que o temem e jamais esquecerá sua Aliança. Ao seu povo manifesta seu poder, dando a ele a herança das nações.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/xX-UBwHfIjc?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-17"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 6, 63c. 68c",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Senhor, tuas palavras são espírito, são vida; só tu tens palavras de vida eterna.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-09-18",
+        "2025-09-17",
+        "2026-09-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 7, 31-35",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, disse Jesus: 31“Com quem hei de comparar os homens desta geração? Com quem eles se parecem? 32São como crianças que se sentam nas praças, e se dirigem aos colegas, dizendo: ‘Tocamos flauta para vós e não dançastes; fizemos lamentações e não chorastes!’\n\n33Pois veio João Batista, que não comia pão nem bebia vinho, e vós dissestes: ‘Ele está com um demônio!’ 34Veio o Filho do Homem, que come e bebe, e vós dizeis: ‘Ele é um comilão e beberrão, amigo dos publicanos e dos pecadores!’ 35Mas a sabedoria foi justificada por todos os seus filhos”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-09-18",
+        "2025-09-17",
+        "2026-09-16"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

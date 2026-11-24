@@ -1,0 +1,490 @@
+{
+  "slug": "tc-s12-dom",
+  "nome": "Domingo da 12ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 27, 8-9",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "O Senhor é a força do seu povo, é a fortaleza de salvação do seu Ungido. Salvai vosso povo, Senhor, abençoai vossa herança e governai-a pelos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-22",
+        "2026-06-21"
+      ],
+      "observacao": "Base da extensão das férias da 12ª semana."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 27, 8-9; Cf. LH: Sl 27, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "O Senhor é a força do seu povo, é a fortaleza de salvação do seu Ungido. Salvai vosso povo, Senhor, abençoai vossa herança e governai-a pelos séculos. Sl. A vós eu clamo, ó Senhor, ó meu rochedo, não fiqueis surdo à minha voz! Se não me ouvirdes, eu terei a triste sorte dos que descem ao sepulcro!",
+      "textoLatim": "Dóminus fortitúdo plebis suae, et protéctor salutárium Christi sui est: salvum fac pópulum tuum, Dómine, et bénedic hereditáti tuae, et rege eos usque in saéculum. Ps. Ad te Dómine clamábo, Deus meus ne síleas a me: nequándo táceas a me, et assimilábor descendéntibus in lacum. (Ps. 27, 8. 9 et 1)",
+      "melodia": "https://gradualromano.com.br/a/12o-domingo-do-tempo-comum-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-22",
+        "2026-06-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Concedei-nos, Senhor, a graça de sempre temer e amar vosso santo nome, pois nunca cessais de conduzir os que firmais solidamente no vosso amor. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-22",
+        "2026-06-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Jr 20, 10-13",
+      "titulo": "Leitura do Livro do Profeta Jeremias",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Jeremias\n\nJeremias disse: 10“Eu ouvi as injúrias de tantos homens e os vi espalhando o medo em redor: ‘Denunciai-o, denunciemo-lo’. Todos os amigos observavam minhas falhas: ‘Talvez ele cometa um engano e nós poderemos apanhá-lo e desforrar-nos dele’. 11Mas o Senhor está ao meu lado, como forte guerreiro; por isso, os que me perseguem cairão vencidos. Por não terem tido êxito, eles se cobrirão de vergonha. Eterna infâmia, que nunca se apaga!\n\n12Ó Senhor dos exércitos, que provas o homem justo e vês os sentimentos do coração, rogo-te me faças ver tua vingança sobre eles; pois eu te declarei a minha causa.\n\n13Cantai ao Senhor, louvai o Senhor, pois ele salvou a vida de um pobre homem das mãos dos maus”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Sl 68(69), 8-10. 14. 17. 33-35 (R. 14c)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Atendei-me, ó Senhor, pelo vosso imenso amor!",
+      "texto": "Por vossa causa é que sofri tantos insultos, e o meu rosto se cobriu de confusão; eu me tornei como um estranho a meus irmãos, como estrangeiro para os filhos de minha mãe. Pois meu zelo e meu amor por vossa casa me devoram como fogo abrasador.\nPor isso elevo para vós minha oração, neste tempo favorável, Senhor Deus! Respondei-me pelo vosso imenso amor, pela vossa salvação que nunca falha! Senhor, ouvi-me, pois suave é vossa graça, ponde os olhos sobre mim com grande amor!\nHumildes, vede isto e alegrai-vos: o vosso coração reviverá, se procurardes o Senhor continuamente! Pois nosso Deus atende à prece dos seus pobres, e não despreza o clamor de seus cativos. Que céus e terra glorifiquem o Senhor, com o mar e todo ser que neles vive!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/xKAhOfxJq6o?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Rm 5, 12-15",
+      "titulo": "Leitura da Carta de São Paulo aos Romanos",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Romanos\n\nIrmãos: 12O pecado entrou no mundo por um só homem. Através do pecado, entrou a morte. E a morte passou para todos os homens, porque todos pecaram.\n\n13Na realidade, antes de ser dada a Lei, já havia pecado no mundo. Mas o pecado não pode ser imputado, quando não há lei. 14No entanto, a morte reinou, desde Adão até Moisés, mesmo sobre os que não pecaram como Adão, o qual era a figura provisória daquele que devia vir. 15Mas isso não quer dizer que o dom da graça de Deus seja comparável à falta de Adão! A transgressão de um só levou a multidão humana à morte, mas foi de modo bem superior que a graça de Deus, ou seja, o dom gratuito concedido através de um só homem, Jesus Cristo, se derramou em abundância sobre todos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Jo 15, 26b. 27a",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "O Espírito Santo, a Verdade, de mim irá testemunhar, e vós minhas testemunhas sereis em todo lugar.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Mt 10, 26-33",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, disse Jesus a seus apóstolos: 26“Não tenhais medo dos homens, pois nada há de encoberto que não seja revelado, e nada há de escondido que não seja conhecido. 27O que vos digo na escuridão, dizei-o à luz do dia; o que escutais ao pé do ouvido, proclamai-o sobre os telhados!  28Não tenhais medo daqueles que matam o corpo, mas não podem matar a alma! Pelo contrário, temei aquele que pode destruir a alma e o corpo no inferno!\n\n29Não se vendem dois pardais por algumas moedas? No entanto, nenhum deles cai no chão sem o consentimento do vosso Pai. 30Quanto a vós, até os cabelos da vossa cabeça estão todos contados. 31Não tenhais medo! Vós valeis mais do que muitos pardais. 32Portanto, todo aquele que se declarar a meu favor diante dos homens, também eu me declararei em favor dele diante do meu Pai que está nos céus. 33Aquele, porém, que me negar diante dos homens, também eu o negarei diante do meu Pai que está nos céus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 16, 5. 6. 7",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Os meus passos eu firmei na vossa estrada, e por isso os meus pés não vacilaram. Eu vos chamo, ó meu Deus, porque me ouvis, inclinai o vosso ouvido e escutai-me! Mostrai-me vosso amor maravilhoso, vós que salvais e libertais do inimigo quem procura a proteção junto de vós.",
+      "textoLatim": "Perfice gressus meos in sémitis tuis, ut non moveántur vestígia mea: inclína aurem tuam, et exáudi verba mea: mirífica misericórdias tuas, qui salvos facis sperántes in te, Dómine. (Ps. 16, 5. 6. 7)",
+      "melodia": "https://gradualromano.com.br/a/12o-domingo-do-tempo-comum-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-22",
+        "2026-06-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Acolhei, Senhor, nós vos pedimos, este sacrifício de louvor e de reconciliação e fazei que, por ele purificados, vos ofereçamos o afeto de um coração que vos agrade. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-22",
+        "2026-06-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 144, 15",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Os olhos de todos esperam em vós, Senhor, e vós lhes dais alimento no tempo oportuno.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-22",
+        "2026-06-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 10, 11. 15",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Eu sou o bom Pastor. Eu dou minha vida pelas ovelhas, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-22",
+        "2026-06-21"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 10, 27",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "O que vos digo na escuridão, dizei-o à luz do dia; o que escutais ao pé do ouvido, proclamai-o sobre os telhados, diz o Senhor.",
+      "textoLatim": "Quod dico vobis in ténebris, dícite in lúmine, dicit Dóminus: et quod in aure audítis, predicáte super tecta. (Mt. 10, 27; ℣. Ps. 33)",
+      "melodia": "https://gradualromano.com.br/a/12o-domingo-do-tempo-comum-comunhao-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Renovados pelo alimento do precioso Corpo e Sangue do vosso Filho, imploramos vossa misericórdia, Senhor: dai-nos receber um dia, resgatados para sempre, a salvação que celebramos fielmente. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-22",
+        "2026-06-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Zc 12, 10-11; 13, 1",
+      "titulo": "Leitura da Profecia de Zacarias",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Zacarias\n\nAssim diz o Senhor: 10“Derramarei sobre a casa de Davi e sobre os habitantes de Jerusalém um espírito de graça e de oração; eles olharão para mim. Ao que eles feriram de morte, hão de chorá-lo, como se chora a perda de um filho único, e hão de sentir por ele a dor que se sente pela morte de um primogênito. 11Naquele dia, haverá um grande pranto em Jerusalém, como foi o de Adadremon, no campo de Magedo.\n\n13, 1Naquele dia, haverá uma fonte acessível à casa de Davi e aos habitantes de Jerusalém, para ablução e purificação”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Sl 62(63), 2abcd. 2e-4. 5-6. 8-9 (R. 2ce)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "A minh’alma tem sede de vós, como a terra sedenta, ó meu Deus!",
+      "texto": "Sois vós, ó Senhor, o meu Deus! Desde a aurora ansioso vos busco! A minh’alma tem sede de vós, minha carne também vos deseja.\nComo terra sedenta e sem água, venho, assim, contemplar-vos no templo, para ver vossa glória e poder. Vosso amor vale mais do que a vida: e por isso meus lábios vos louvam.\nQuero, pois, vos louvar pela vida, e elevar para vós minhas mãos! A minh’alma será saciada, como em grande banquete de festa; cantará a alegria em meus lábios, ao cantar para vós meu louvor!\nPara mim fostes sempre um socorro; de vossas asas à sombra eu exulto! Minha alma se agarra em vós; com poder vossa mão me sustenta.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/7SWzjvuwgKg?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Gl 3, 26-29",
+      "titulo": "Leitura da Carta de São Paulo aos Gálatas",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Gálatas\n\nIrmãos: 26Vós todos sois filhos de Deus pela fé em Jesus Cristo. 27Vós todos que fostes batizados em Cristo vos revestistes de Cristo.\n\n28O que vale não é mais ser judeu nem grego, nem escravo nem livre, nem homem nem mulher, pois todos vós sois um só, em Jesus Cristo.\n\n29Sendo de Cristo, sois então descendência de Abraão, herdeiros segundo a promessa.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Jo 10, 27",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Minhas ovelhas escutam minha voz, minha voz estão elas a escutar; eu conheço, então, minhas ovelhas, que me seguem, comigo a caminhar.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Lc 9, 18-24",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nCerto dia, 18Jesus estava rezando num lugar retirado, e os discípulos estavam com ele. Então Jesus perguntou-lhes: “Quem diz o povo que eu sou?”\n\n19Eles responderam: “Uns dizem que és João Batista; outros, que és Elias; mas outros acham que és algum dos antigos profetas que ressuscitou”.\n\n20Mas Jesus perguntou: “E vós, quem dizeis que eu sou?”\n\nPedro respondeu: “O Cristo de Deus”.\n\n21Mas Jesus proibiu-lhes severamente que contassem isso a alguém. 22E acrescentou: “O Filho do Homem deve sofrer muito, ser rejeitado pelos anciãos, pelos sumos sacerdotes e doutores da Lei, deve ser morto e ressuscitar no terceiro dia”.\n\n23Depois Jesus disse a todos: “Se alguém me quer seguir, renuncie a si mesmo, tome sua cruz cada dia, e siga-me. 24Pois quem quiser salvar a sua vida, vai perdê-la; e quem perder a sua vida por causa de mim, esse a salvará”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 16, 24",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Se alguém quer me seguir, renuncie a si mesmo, tome a sua cruz e me siga, diz o Senhor.",
+      "textoLatim": "Qui vult veníre post me, ábneget semetípsum: et tollat crucem suam, et sequátur me. (Mt. 16, 24; ℣. Ps. 33, 2. 6. 7. 15. 16. 17. 18. 19. 20. 21)",
+      "melodia": "https://gradualromano.com.br/a/12o-domingo-do-tempo-comum-comunhao-c",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-22"
+      ],
+      "observacao": "Antífona da comunhão do Gradual própria do ciclo C (o Missal traz a mesma opção 1/2 em todos os ciclos)."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Jó 38, 1. 8-11",
+      "titulo": "Leitura do Livro de Jó",
+      "refrao": "",
+      "texto": "Leitura do Livro de Jó\n\nO Senhor respondeu a Jó, do meio da tempestade, e disse: 8“Quem fechou o mar com portas, quando ele jorrou com ímpeto do seio materno, 9quando eu lhe dava nuvens por vestes e névoas espessas por faixas; 10quando marquei seus limites e coloquei portas e trancas, 11e disse: ʽAté aqui chegarás, e não além; aqui cessa a arrogância de tuas ondas?ʼ”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-06-23",
+        "2021-06-20"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Sl 106",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Dai graças ao Senhor, porque ele é bom, porque eterna é a sua misericórdia!",
+      "texto": "Os que sulcam o alto-mar com seus navios, para ir comerciar nas grandes águas, testemunharam os prodígios do Senhor e as suas maravilhas no alto-mar.\n\nEle ordenou, e levantou-se o furacão, arremessando grandes ondas para o alto; aos céus subiam e desciam aos abismos, seus corações desfaleciam de pavor.\n\nMas gritaram ao Senhor na aflição, e ele os libertou daquela angústia. Transformou a tempestade em bonança, e as ondas do oceano se calaram.\n\nAlegraram-se ao ver o mar tranquilo, e ao porto desejado os conduziu. Agradeçam ao Senhor por seu amor e por suas maravilhas entre os homens!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/UX78iW7t7yM?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-06-23",
+        "2021-06-20"
+      ],
+      "observacao": "Ciclo B. O PT oferece 'Aleluia, Aleluia, Aleluia.' como refrão alternativo."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "2Cor 5, 14-17",
+      "titulo": "Leitura da Segunda Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Segunda Carta de São Paulo aos Coríntios\n\nIrmãos: 14O amor de Cristo nos pressiona, pois julgamos que um só morreu por todos, e que, logo, todos morreram. 15De fato, Cristo morreu por todos, para que os vivos não vivam mais para si mesmos, mas para aquele que por eles morreu e ressuscitou. 16Assim, doravante, não conhecemos ninguém conforme a natureza humana. E, se uma vez conhecemos Cristo segundo a carne, agora já não o conhecemos assim. 17Portanto, se alguém está em Cristo, é uma criatura nova. O mundo velho desapareceu. Tudo agora é novo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-06-23",
+        "2021-06-20"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Lc 7, 16",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Um grande profeta surgiu, surgiu e entre nós se mostrou, é Deus que seu povo visita, seu povo, meu Deus visitou.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-06-23",
+        "2021-06-20"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Mc 4, 35-41",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele dia, ao cair da tarde, Jesus disse a seus discípulos: “Vamos para a outra margem!” 36Eles despediram a multidão e levaram Jesus consigo, assim como estava, na barca. Havia ainda outras barcas com ele. 37Começou a soprar uma ventania muito forte e as ondas se lançavam dentro da barca, de modo que a barca já começava a se encher. 38Jesus estava na parte de trás, dormindo sobre um travesseiro. Os discípulos o acordaram e disseram: “Mestre, estamos perecendo e tu não te importas?” 39Ele se levantou e ordenou ao vento e ao mar: “Silêncio! Cala-te!” O ventou cessou e houve uma grande calmaria. 40Então Jesus perguntou aos discípulos: “Por que sois tão medrosos? Ainda não tendes fé?” 41Eles sentiram um grande medo e diziam uns aos outros: “Quem é este, a quem até o vento e o mar obedecem?”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-06-23",
+        "2021-06-20"
+      ],
+      "observacao": "Ciclo B."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-06-22",
+      "slot": "antifona_comunhao",
+      "descricao": "A antífona da comunhão do Gradual varia por ciclo nesta semana: A = 'O que vos digo na escuridão...' (Mt 10, 27; link comunhao-a), B = 'Ofertarei um sacrifício de alegria...' (Sl 26, 6; link comunhao-b), C = 'Se alguém quer me seguir...' (Mt 16, 24; link comunhao-c). Registrado o item C; o item A permanece como universal no canônico."
+    },
+    {
+      "data": "2022-06-19",
+      "slot": "antifona_entrada/coleta/sobre_oferendas/apos_comunhao",
+      "descricao": "Ocorrência de 2022 (ciclo C) traz a redação antiga do Missal (tradução anterior à revisão de 2023); a partir de 2025 o PT usa a redação nova, que coincide com 2026. Mantida a redação mais recente."
+    }
+  ]
+}

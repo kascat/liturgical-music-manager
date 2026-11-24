@@ -1,0 +1,126 @@
+{
+  "slug": "tc-s14-sex",
+  "nome": "Sexta-feira da 14ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Os 14, 2-10",
+      "titulo": "Leitura da Profecia de Oseias",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Oseias\n\nAssim fala o Senhor: 2“Volta, Israel, para o Senhor, teu Deus, porque estavas caído em teu pecado. 3Vós todos, encontrai palavras e voltai para o Senhor; dizei-lhe: ʽLivra-nos de todo o mal e aceita este bem que oferecemos; o fruto de nossos lábios. 4A Assíria não nos salvará; não queremos montar nossos cavalos, não chamaremos mais ‘Deuses nossos’ a produtos de nossas mãos; em ti encontrará o órfão misericórdiaʼ. 5“Hei de curar sua perversidade e me será fácil amá-los, deles afastou-se a minha cólera. 6Serei como orvalho para Israel; ele florescerá como o lírio e lançará raízes como plantas do Líbano.\n\n7Seus ramos hão de estender-se; será seu esplendor como o da oliveira, e seu perfume como o do Líbano. 8Voltarão a sentar-se à minha sombra e a cultivar o trigo, e florescerão como a videira, cuja fama se iguala à do vinho do Líbano. 9Que tem ainda Efraim a ver com ídolos? Sou eu que o atendo e que olho por ele. Sou como o cipreste sempre verde: de mim procede o teu fruto. 10Compreenda estas palavras o homem sábio, reflita sobre elas o bom entendedor! São retos os caminhos do Senhor e, por eles, andarão os justos, enquanto os maus ali tropeçam e caem”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-10"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Gn 46, 1-7. 28-30",
+      "titulo": "Leitura do Livro do Gênesis",
+      "refrao": "",
+      "texto": "Leitura do Livro do Gênesis\n\nNaqueles dias, 1Israel partiu com tudo o que tinha. Ao chegar a Bersabeia, ofereceu sacrifícios ao Deus de seu pai, Isaac. 2Deus falou a Israel em visão noturna, dizendo-lhe: “Jacó! Jacó!” Ele respondeu: “Aqui estou!” 3E Deus lhe falou: “Eu sou Deus, o Deus de teu pai: não tenhas medo de descer ao Egito, pois lá farei de ti uma grande nação. 4Eu mesmo descerei contigo ao Egito e te reconduzirei de lá quando voltares; e é José que te fechará os olhos”.\n\n5Jacó levantou-se e deixou Bersabeia, e seus filhos o puseram, com as crianças e as mulheres, sobre os carros que o Faraó enviara para os transportar. 6Levaram, também, tudo o que possuíam na terra de Canaã; e foram para o Egito, Jacó com toda a sua família, 7com seus filhos e netos, suas filhas e toda a sua descendência.\n\n28Jacó enviou Judá na frente para avisar José e fazê-lo vir ao seu encontro em Gessen. E chegaram à terra de Gessen. 29José mandou atrelar seu carro e subiu a Gessen ao encontro do pai. Logo que o viu, lançou-se ao seu pescoço e, abraçado a ele, chorou longamente. 30Israel disse a José: “Agora, morrerei contente, porque vi a tua face e te deixo com vida”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-11"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 50(51), 3-4. 8-9. 12-13. 14 e 17 (R. 17b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Minha boca anunciará vosso louvor!",
+      "texto": "Tende piedade, ó meu Deus, misericórdia! Na imensidão de vosso amor, purificai-me! Lavai-me todo inteiro do pecado, e apagai completamente a minha culpa!\nMas vós amais os corações que são sinceros, na intimidade me ensinais sabedoria. Aspergi-me e serei puro do pecado, e mais branco do que a neve ficarei.\nCriai em mim um coração que seja puro, dai-me de novo um espírito decidido. Ó Senhor, não me afasteis de vossa face, nem retireis de mim o vosso Santo Espírito!\nDai-me de novo a alegria de ser salvo e confirmai-me com espírito generoso! Abri meus lábios, ó Senhor, para cantar, e minha boca anunciará vosso louvor!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-10"
+      ],
+      "observacao": "Ferial II. Variante I pendente.",
+      "video": "https://www.youtube.com/embed/ZCXCLP7Lgwc?rel=0"
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 36(37), 3-4. 18-19. 27-28. 39-40 (R. 39a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "A salvação vem de Deus!",
+      "texto": "Confia no Senhor e faze o bem, e sobre a terra habitarás em segurança. Coloca no Senhor tua alegria, e ele dará o que pedir teu coração.\nO Senhor cuida da vida dos honestos, e sua herança permanece eternamente. Não serão envergonhados nos maus dias, mas nos tempos de penúria, saciados.\nAfasta-te do mal e faze o bem, e terás tua morada para sempre. Porque o Senhor Deus ama a justiça, e jamais ele abandona os seus amigos. Os malfeitores hão de ser exterminados, e a descendência dos malvados destruída.\nA salvação dos piedosos vem de Deus; ele os protege nos momentos de aflição. O Senhor lhes dá ajuda e os liberta, defende-os e protege-os contra os ímpios, e os guarda porque nele confiaram.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/yrG-X50FvWY?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-11"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 16, 13a; 14, 26d",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Quando o Paráclito vier, o Espírito da verdade, ele vos conduzirá a toda a verdade, lembrar-vos-á de tudo o que eu tenho falado.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-10",
+        "2025-07-11"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 10, 16-23",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, disse Jesus aos seus discípulos: 16“Eis que eu vos envio como ovelhas no meio de lobos. Sede, portanto, prudentes como as serpentes e simples como as pombas. 17Cuidado com os homens, porque eles vos entregarão aos tribunais e vos açoitarão nas suas sinagogas.\n\n18Vós sereis levados diante de governadores e reis, por minha causa, para dar testemunho diante deles e das nações. 19Quando vos entregarem, não fiqueis preocupados como falar ou o que dizer. Então naquele momento vos será indicado o que deveis dizer. 20Com efeito, não sereis vós que havereis de falar, mas sim o Espírito do vosso Pai é que falará através de vós.\n\n21O irmão entregará à morte o próprio irmão; o pai entregará o filho; os filhos se levantarão contra seus pais, e os matarão. 22Vós sereis odiados por todos, por causa do meu nome. Mas quem perseverar até o fim, esse será salvo. 23Quando vos perseguirem numa cidade, fugi para outra. Em verdade vos digo, vós não acabareis de percorrer as cidades de Israel, antes que venha o Filho do Homem”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-10",
+        "2025-07-11"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-07-11",
+      "slot": "—",
+      "descricao": "Memória de São Bento com antífonas/orações próprias (em seu slug), mas leituras ferais (Gn 46 / Sl 36 / Jo 16,13a;14,26d / Mt 10,16-23), atribuídas a esta féria."
+    }
+  ]
+}

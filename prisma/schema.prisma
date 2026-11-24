@@ -33,9 +33,45 @@ model DiasLiturgicos {
   grau           String?
   cor            String?
   imagemUrl      String?
+  categorias     String         @default("[]")
+  nomeLiturgicoCurto String?
 
   cantos         CantoDia[]
   calendario     Calendario[]
+  conteudos      DiaConteudo[]
+}
+
+model DiaConteudo {
+  id            Int            @id @default(autoincrement())
+  diaId         Int
+  dia           DiasLiturgicos @relation(fields: [diaId], references: [id], onDelete: Cascade)
+  diaSlug       String
+  slot          String
+  tipo          String
+  ordem         Int            @default(0)
+  opcao         Int            @default(0)
+  variante      String         @default("")
+  uso           String         @default("")
+  forma         String         @default("")
+  contextoTempo String         @default("")
+  ciclo         String         @default("*")
+  ferial        String         @default("*")
+  referencia    String?
+  titulo        String?
+  refrao        String?
+  texto         String?
+  textoLatim    String?
+  fonte         String?
+  fonteId       String?
+  observacao    String?
+  createdAt     DateTime       @default(now())
+  updatedAt     DateTime       @updatedAt
+
+  cantos        CantoConteudo[]
+
+  @@unique([diaSlug, ciclo, ferial, slot, variante, ordem, opcao, forma, contextoTempo])
+  @@index([diaId])
+  @@index([diaSlug])
 }
 
 model Canto {
@@ -59,6 +95,7 @@ model Canto {
 
   links          Link[]
   dias           CantoDia[]
+  conteudos      CantoConteudo[]
 }
 
 model Link {
@@ -81,6 +118,16 @@ model CantoDia {
   dia       DiasLiturgicos @relation(fields: [diaId], references: [id], onDelete: Cascade)
 
   @@id([cantoId, diaId])
+}
+
+model CantoConteudo {
+  cantoId       Int
+  diaConteudoId Int
+  canto         Canto       @relation(fields: [cantoId], references: [id], onDelete: Cascade)
+  diaConteudo   DiaConteudo @relation(fields: [diaConteudoId], references: [id], onDelete: Cascade)
+  observacao    String?
+
+  @@id([cantoId, diaConteudoId])
 }
 
 model Calendario {

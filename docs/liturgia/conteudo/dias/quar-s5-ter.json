@@ -1,0 +1,246 @@
+{
+  "slug": "quar-s5-ter",
+  "nome": "Terça-feira da 5ª Semana da Quaresma",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 26, 14",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Espera no Senhor e tem coragem, espera no Senhor!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-08",
+        "2026-03-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 26, 14; Cf. LH: Sl 26, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Espera no Senhor e tem coragem, espera no Senhor! Sl. O Senhor é minha luz e salvação; de quem eu terei medo?",
+      "textoLatim": "Exspécta Dóminum, viríliter age: et confortétur cor tuum, et sústine Dóminum. Ps. Dóminus illuminátio mea, et salus mea, quem timébo? (Ps. 26, 14 et 1)",
+      "melodia": "https://gradualromano.com.br/a/3a-feira-da-5a-semana-da-quaresma-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-08",
+        "2026-03-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Concedei-nos, Senhor, perseverar na vossa vontade, para que, em nossos dias, cresça em número e santidade o povo que vos serve. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-08",
+        "2026-03-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Nm 21, 4-9",
+      "titulo": "Leitura do Livro dos Números",
+      "refrao": "",
+      "texto": "Leitura do Livro dos Números\n\nNaqueles dias, 4os filhos de Israel partiram do monte Hor, pelo caminho que leva ao mar Vermelho, para contornarem o país de Edom.\n\nDurante a viagem, o povo começou a impacientar-se, 5e se pôs a falar contra Deus e contra Moisés, dizendo: “Por que nos fizestes sair do Egito para morrermos no deserto? Não há pão, falta água, e já estamos com nojo desse alimento miserável”.\n\n6Então o Senhor mandou contra o povo serpentes venenosas, que os mordiam; e morreu muita gente em Israel. 7O povo foi ter com Moisés e disse: “Pecamos, falando contra o Senhor e contra ti. Roga ao Senhor que afaste de nós as serpentes”.\n\nMoisés intercedeu pelo povo, 8e o Senhor respondeu: “Faze uma serpente abrasadora e coloca-a como sinal sobre uma haste; aquele que for mordido e olhar para ela viverá”. 9Moisés fez, pois, uma serpente de bronze e colocou-a como sinal sobre uma haste. Quando alguém era mordido por uma serpente, e olhava para a serpente de bronze, ficava curado.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-08",
+        "2026-03-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 101(102), 2-3. 16-18. 19-21 (R. 2)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Ouvi, Senhor, e escutai minha oração e chegue até vós o meu clamor.",
+      "texto": "Ouvi, Senhor, e escutai minha oração, e chegue até vós o meu clamor! De mim não oculteis a vossa face no dia em que estou angustiado! Inclinai o vosso ouvido para mim, ao invocar-vos atendei-me sem demora!\nAs nações respeitarão o vosso nome, e os reis de toda a terra, a vossa glória; quando o Senhor reconstruir Jerusalém e aparecer com gloriosa majestade, ele ouvirá a oração dos oprimidos e não desprezará a sua prece.\nPara as futuras gerações se escreva isto, e um povo novo a ser criado louve a Deus. Ele inclinou-se de seu templo nas alturas, e o Senhor olhou a terra do alto céu, para os gemidos dos cativos escutar e da morte libertar os condenados.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/HKWdRA1Lt8o?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-08",
+        "2026-03-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Glória a Cristo, Palavra eterna do Pai, que é amor!",
+      "texto": "Semente é de Deus a Palavra, o Cristo é o semeador; todo aquele que o encontra, vida eterna encontrou.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-08",
+        "2026-03-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 8, 21-30",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\nNaquele tempo, disse Jesus aos fariseus: 21“Eu parto e vós me procurareis, mas morrereis no vosso pecado. Para onde eu vou, vós não podeis ir”. 22Os judeus comentavam: “Por acaso, vai-se matar? Pois ele diz: ‘Para onde eu vou, vós não podeis ir?’”\n\n23Jesus continuou: “Vós sois daqui de baixo, eu sou do alto. Vós sois deste mundo, eu não sou deste mundo. 24Disse-vos que morrereis nos vossos pecados, porque, se não acreditais que eu sou, morrereis nos vossos pecados”.\n\n25Perguntaram-lhe pois: “Quem és tu, então?” Jesus respondeu: “O que vos digo, desde o começo. 26Tenho muitas coisas a dizer a vosso respeito, e a julgar também. Mas aquele que me enviou é fidedigno, e o que ouvi da parte dele é o que falo para o mundo”. 27Eles não compreenderam que lhes estava falando do Pai. 28Por isso, Jesus continuou: “Quando tiverdes elevado o Filho do Homem, então sabereis que eu sou, e que nada faço por mim mesmo, mas apenas falo aquilo que o Pai me ensinou. 29Aquele que me enviou está comigo. Ele não me deixou sozinho, porque sempre faço o que é de seu agrado”. 30Enquanto Jesus assim falava, muitos acreditaram nele.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-08",
+        "2026-03-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MRQ",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Esperem, Senhor em Vós, os que conhecem o vosso nome, porque Vós não abandonais os que Vos procuram: Cantai ao Senhor, que mora em Sião, porque Ele não se esquece da súplica do necessitado.",
+      "textoLatim": "Sperent in te omnes, qui novérunt nomen tuum, Dómine: quóniam non derelínquis quaeréntes te: psállite Dómino, qui hábitat in Sion: quóniam non est oblítus oratiónem páuperum. (Ps. 9, 11. 12. 13)",
+      "melodia": "https://gradualromano.com.br/a/3a-feira-da-5a-semana-da-quaresma-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-08",
+        "2026-03-24"
+      ],
+      "observacao": "Sigla da fonte “MRQ” preservada como veio (sem referência completa)."
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Nós vos oferecemos, Senhor, o sacrifício que nos reconcilia convosco, para que perdoeis, em vossa misericórdia, os nossos pecados e orienteis os corações vacilantes. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-08",
+        "2026-03-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 12, 32",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Quando eu for elevado da terra, diz o Senhor, atrairei todos a mim.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-08",
+        "2026-03-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 24, 22",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Libertai, ó Senhor Deus, a Israel de toda sua angústia e aflição!",
+      "textoLatim": "Redime me, Deus Israel, ex ómnibus angústiis meis. (Ps. 24, 22; ℣. Ps. 24, 1-2a. 2b-3a. 7. 17. 18. 19. 20. 21)",
+      "melodia": "https://gradualromano.com.br/a/3a-feira-da-5a-semana-da-quaresma-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-08",
+        "2026-03-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Concedei-nos, ó Deus todo-poderoso, que participando assiduamente dos vossos mistérios, nos aproximemos sempre mais dos bens celestes. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-08",
+        "2026-03-24"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-03-24",
+      "slot": "",
+      "descricao": "H1 do PT = “3ª feira da 5ª Semana da Quaresma” (dia-título do sistema = “Terça-feira da 5ª Semana da Quaresma”)."
+    }
+  ]
+}

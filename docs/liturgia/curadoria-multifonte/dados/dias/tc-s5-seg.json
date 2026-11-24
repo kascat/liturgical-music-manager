@@ -1,0 +1,148 @@
+{
+  "slug": "tc-s5-seg",
+  "nome": "Segunda-feira da 5ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Rs 8, 1-7. 9-13",
+      "titulo": "Leitura do Primeiro Livro dos Reis",
+      "refrao": "",
+      "texto": "Leitura do Primeiro Livro dos Reis\n\nNaqueles dias, 1Salomão convocou, junto de si em Jerusalém, todos os anciãos de Israel, todos os chefes das tribos e príncipes das famílias dos filhos de Israel, a fim de transferir da cidade de Sião, que é Jerusalém, a arca da aliança do Senhor.\n\n2Todo o Israel reuniu-se em torno de Salomão, no mês de Etanim, ou seja, no sétimo mês, durante a festa. 3Vieram todos os anciãos de Israel, e os sacerdotes tomaram a arca 4e carregaram-na junto com a tenda da reunião, como também todos os objetos sagrados que nela estavam; quem os carregava eram os sacerdotes e os levitas. 5O rei Salomão e toda a comunidade de Israel, reunida em torno dele, imolavam diante da arca ovelhas e bois em tal quantidade, que não se podia contar nem calcular. 6E os sacerdotes conduziram a arca da aliança do Senhor ao seu lugar, no santuário do templo, ao Santo dos Santos, debaixo das asas dos querubins, 7pois os querubins estendiam suas asas sobre o lugar da arca, cobrindo a arca e seus varais por cima.\n\n9Dentro da arca só havia as duas tábuas de pedra, que Moisés ali tinha deposto no monte Horeb, quando o Senhor concluiu a aliança com os filhos de Israel, logo que saíram da terra do Egito. 10Ora, quando os sacerdotes deixaram o santuário, uma nuvem encheu o templo do Senhor, 11de modo que os sacerdotes não puderam continuar as funções porque a glória do Senhor tinha enchido o templo do Senhor. 12Então Salomão disse: “O Senhor disse que habitaria numa nuvem, 13e eu edifiquei uma casa para tua morada, um templo onde vivas para sempre”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-10",
+        "2026-02-09"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 131(132), 6-7. 8-10 (R. 8a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Subi, Senhor, para o lugar de vosso pouso!",
+      "texto": "Nós soubemos que a arca estava em Éfrata e nos campos de Iaar a encontramos: Entremos no lugar em que ele habita, ante o escabelo de seus pés o adoremos!\nSubi, Senhor, para o lugar de vosso pouso, subi vós, com vossa arca poderosa! Que se vistam de alegria os vossos santos, e os vossos sacerdotes, de justiça! Por causa de Davi, o vosso servo, não afasteis do vosso Ungido a vossa face!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/cQR6bGC4iBI?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-10",
+        "2026-02-09"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Gn 1, 1-19",
+      "titulo": "Leitura do Livro do Gênesis",
+      "refrao": "",
+      "texto": "Leitura do Livro do Gênesis\n\n1No princípio Deus criou o céu e a terra. 2A terra estava deserta e vazia, as trevas cobriam a face do abismo e o Espírito de Deus pairava sobre as águas. 3Deus disse: “Faça-se a luz!” E a luz se fez. 4Deus viu que a luz era boa e separou a luz das trevas. 5E à luz Deus chamou “dia” e às trevas, “noite”. Houve uma tarde e uma manhã: primeiro dia. 6Deus disse: “Faça-se um firmamento entre as águas, separando umas das outras”. 7E Deus fez o firmamento, e separou as águas que estavam embaixo, das que estavam em cima do firmamento. E assim se fez. 8Ao firmamento Deus chamou “céu”. Houve uma tarde e uma manhã: segundo dia. 9Deus disse: “Juntem-se as águas que estão debaixo do céu num só lugar e apareça o solo enxuto!” E assim se fez. 10Ao solo enxuto Deus chamou “terra” e ao ajuntamento das águas, “mar”. E Deus viu que era bom. 11Deus disse: “A terra faça brotar vegetação e plantas que deem semente, e árvores frutíferas que deem fruto segundo a sua espécie, que tenham nele sua semente sobre a terra”. E assim se fez. 12E a terra produziu vegetação e plantas que trazem semente segundo a sua espécie, e árvores que dão fruto tendo nele a semente da sua espécie. E Deus viu que era bom. 13Houve uma tarde e uma manhã: terceiro dia. 14Deus disse: “Façam-se luzeiros no firmamento do céu, para separar o dia da noite. Que sirvam de sinais para marcar as épocas, os dias e os anos, 15e que resplandeçam no firmamento do céu e iluminem a terra”. E assim se fez. 16Deus fez os dois grandes luzeiros: o luzeiro maior para presidir ao dia, e o luzeiro menor para presidir à noite, e as estrelas. 17Deus colocou-os no firmamento do céu para alumiar a terra, 18para presidir ao dia e à noite e separar a luz das trevas. E Deus viu que era bom. 19E houve uma tarde e uma manhã: quarto dia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-10"
+      ],
+      "observacao": "Variante ferial I (ano ímpar)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 103(104), 1-2a. 5-6. 10 e 12. 24 e 35c (R. 31b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Alegre-se o Senhor em suas obras!",
+      "texto": "Bendize, ó minha alma, ao Senhor! Ó meu Deus e meu Senhor, como sois grande! De majestade e esplendor vos revestis e de luz vos envolveis como num manto.\nA terra vós firmastes em suas bases, ficará firme pelos séculos sem fim; os mares a cobriam como um manto, e as águas envolviam as montanhas.\nFazeis brotar em meio aos vales as nascentes que passam serpeando entre as montanhas; às suas margens vêm morar os passarinhos, entre os ramos eles erguem o seu canto.\nQuão numerosas, ó Senhor, são vossas obras, e que sabedoria em todas elas! Encheu-se a terra com as vossas criaturas! Bendize, ó minha alma, ao Senhor!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/3VfAZN1Zbcw?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-10"
+      ],
+      "observacao": "Variante ferial I (ano ímpar)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 4, 23",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Jesus pregava a Boa nova, o Reino anunciando, e curava toda espécie de doenças entre o povo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-10",
+        "2026-02-09"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 6, 53-56",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 53tendo Jesus e seus discípulos acabado de atravessar o mar da Galileia, chegaram a Genesaré e amarraram a barca. 54Logo que desceram da barca, as pessoas imediatamente reconheceram Jesus. 55Percorrendo toda aquela região, levavam os doentes deitados em suas camas para o lugar onde ouviam falar que Jesus estava. 56E, nos povoados, cidades e campos onde chegavam, colocavam os doentes nas praças e pediam-lhe para tocar, ao menos, a barra de sua veste. E todos quantos o tocavam ficavam curados.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-10",
+        "2026-02-09"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Lv 23, 41b. 43",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Celebrareis a festa no sétimo mês, que eu fiz morar os israelitas em tendas, quando os fiz sair do Egito. Eu sou o Senhor, vosso Deus.",
+      "textoLatim": "Mense séptimo festa celebrábitis, cum in tabernáculis habitáre fécerim fílios Israel, cum edúcerem eos de terra Aegýpti, ego Dóminus Deus vester. (Levit. 23, 41. 43; ℣. Ps. 33)",
+      "melodia": "https://gradualromano.com.br/a/5o-domingo-do-tempo-comum-comunhao-feria-2-custom-2-2",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-10",
+        "2026-02-09"
+      ],
+      "observacao": "Gradual próprio da féria (2ª feira), distinto da antífona da comunhão do domingo."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-02-10",
+      "slot": "",
+      "descricao": "Memória de Santa Escolástica: antífonas/orações próprias no slug do santo; leituras FERAIS (Gn 1,1-19 / Sl 103 / Mc 6,53-56) → cá. Adicionada variante ferial I."
+    }
+  ]
+}

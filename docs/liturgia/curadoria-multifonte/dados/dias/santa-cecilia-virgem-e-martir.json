@@ -1,0 +1,184 @@
+{
+  "slug": "santa-cecilia-virgem-e-martir",
+  "nome": "Santa Cecília, virgem e mártir",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona de entrada (Missal, opção 1)",
+      "refrao": "",
+      "texto": "A virgem forte, oferta de pureza, oblação de castidade, agora segue o Cordeiro por nós crucificado.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona de entrada (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Feliz a virgem que, renunciando a si mesma e tomando sua cruz, imitou o Senhor, o esposo das virgens e príncipe dos mártires.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-22"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 118, 75. 120",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Sei que os vossos julgamentos são corretos, e com justiça me provastes, ó Senhor! Perante vós sinto tremer a minha carne, porque temo vosso justo julgamento! Sl. Feliz o homem sem pecado em seu caminho, que na lei do Senhor Deus vai progredindo!",
+      "textoLatim": "Loquébar de testimóniis tuis in conspéctu regum, et non confundébar: et meditábar in mandátis tuis, quae diléxi nimis. Ps. Beáti immaculáti in via: qui ámbulant in lege Dómini. (Ps. 118, 75. 120 et 1)",
+      "melodia": "https://gradualromano.com.br/a/santa-cecilia-virgem-e-martir-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, que nos alegrais cada ano com a comemoração de Santa Cecília, fazei que os testemunhos sobre esta vossa serva, piedosamente transmitidos, sejam para nós exemplos a serem imitados e proclamem as maravilhas de Cristo, vosso Filho, realizadas nos fiéis. Ele, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 44, 15. 16",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Em vestes vistosas ao Rei se dirige, e as virgens amigas lhe formam cortejo; entre cantos de festa e com grande alegria, ingressam, então, no palácio real.",
+      "textoLatim": "Afferéntur regi vírgines: próximae eius afferéntur tibi in laetítia et exsultatióne: adducéntur in templum regi Dómino. (Ps. 44, 15. 16)",
+      "melodia": "https://gradualromano.com.br/a/santa-cecilia-virgem-e-martir-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, os dons que vos apresentamos na celebração de Santa Cecília sejam do vosso agrado, como vos foi precioso o combate do vosso martírio. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Ap 7, 17",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "O Cordeiro, que está no meio do trono, os conduzirá às fontes da água da vida.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 118, 78. 80",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Humilhação para os soberbos que me oprimem! Eu, porém, meditarei vossos preceitos. Meu coração seja perfeito em vossa lei, e não serei, de modo algum, envergonhado!",
+      "textoLatim": "Confundántur supérbi, quia iniúste iniquitátem fecérunt in me: ego autem in mandátis tuis exercébor, in tuis iustificatiónibus, ut non confúndar. (Ps. 118, 78. 80; ℣. Ps. 118, 1. 41. 85. 87. 113. 123. 157. 161. 166. 174)",
+      "melodia": "https://gradualromano.com.br/a/santa-cecilia-virgem-e-martir-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Ó Deus, que coroastes Santa Cecília entre os santos pela dupla vitória da virgindade e do martírio, concedei-nos, pela força deste sacramento, superar com firmeza todo mal e alcançar a glória celeste. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-22"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-11-22",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Memória com antífonas e orações próprias; as leituras (1Mc 6, 1-13 / Sl 9 / 2Tm 1, 10 / Lc 20, 27-40) são ferais do sábado da 33ª semana e foram atribuídas à féria tc-s33-sab."
+    }
+  ],
+  "categorias": [
+    "comum-martires",
+    "comum-virgens"
+  ]
+}

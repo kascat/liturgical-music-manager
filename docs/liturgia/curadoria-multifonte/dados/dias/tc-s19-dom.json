@@ -1,0 +1,500 @@
+{
+  "slug": "tc-s19-dom",
+  "nome": "Domingo da 19ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 73, 20. 19. 22. 23",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Lembrai-vos, Senhor, da vossa aliança, e nunca esqueçais a vida dos vossos pobres. Levantai-vos Senhor, e julgai vossa causa, e não fecheis o ouvido ao clamor dos que vos procuram.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-10",
+        "2026-08-09"
+      ],
+      "observacao": "Base da extensão das férias da 19ª semana."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 73, 20. 19. 22. 23; Cf. LH: Sl 73, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Lembrai-vos, Senhor, da vossa aliança, e nunca esqueçais a vida dos vossos pobres. Levantai-vos Senhor, e julgai vossa causa, e não fecheis o ouvido ao clamor dos que vos procuram. Sl. Ó Senhor, por que razão nos rejeitastes para sempre e vos irais contra as ovelhas do rebanho que guiais?",
+      "textoLatim": "Respice, Dómine, in testaméntum tuum, et ánimas páuperum tuórum ne derelínquas in finem: exsúrge Dómine, et iúdica causam tuam: et ne obliviscáris voces quaeréntium te. Ps. Ut quid Deus repulísti in finem: irátus est furor tuus super oves páscuae tuae? (Ps. 73, 20. 19. 22. 23 et 1)",
+      "melodia": "https://gradualromano.com.br/a/19o-domingo-do-tempo-comum-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-10",
+        "2026-08-09"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Deus eterno e todo-poderoso, a quem, inspirados pelo Espírito Santo, ousamos chamar de Pai, fazei crescer em nossos corações o espírito de adoção filial, para merecermos entrar um dia na posse da herança prometida. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-10",
+        "2026-08-09"
+      ],
+      "observacao": "PT 2026 traz 'farei crescer' (typo); corrigido para 'fazei crescer' (cf. 2025-08-12)."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "1Rs 19, 9a. 11-13a",
+      "titulo": "Leitura do Primeiro Livro dos Reis",
+      "refrao": "",
+      "texto": "Leitura do Primeiro Livro dos Reis\n\nNaqueles dias, ao chegar a Horeb, o monte de Deus, 9ao profeta Elias entrou numa gruta, onde passou a noite. E eis que a palavra do Senhor lhe foi dirigida nestes termos: 11“Sai e permanece sobre o monte diante do Senhor, porque o Senhor vai passar”.\n\nAntes do Senhor, porém, veio um vento impetuoso e forte, que desfazia as montanhas e quebrava os rochedos. Mas o Senhor não estava no vento. Depois do vento, houve um terremoto. Mas o Senhor não estava no terremoto. 12Passado o terremoto, veio um fogo. Mas o Senhor não estava no fogo. E, depois do fogo, ouviu-se o murmúrio de uma leve brisa. 13aOuvindo isso, Elias cobriu o rosto com o manto, saiu e pôs-se à entrada da gruta.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-09",
+        "2023-08-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Sb 18, 6-9",
+      "titulo": "Leitura do Livro da Sabedoria",
+      "refrao": "",
+      "texto": "Leitura do Livro da Sabedoria\n\nA noite da libertação fora predita a nossos pais, para que, sabendo a que juramento tinham dado crédito, se conservassem intrépidos. 7Ela foi esperada por teu povo, como salvação para os justos e como perdição para os inimigos.\n\n8Com efeito, aquilo com que puniste nossos adversários, serviu também para glorificar-nos, chamando-nos a ti.\n\n9Os piedosos filhos dos bons ofereceram sacrifícios secretamente e, de comum acordo, fizeram este pacto divino: que os santos participariam solidariamente dos mesmos bens e dos mesmos perigos. Isso, enquanto entoavam antecipadamente os cânticos de seus pais.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Sl 84(85), 9ab-10. 11-12. 13-14 (R. 8)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei!",
+      "texto": "Quero ouvir o que o Senhor irá falar: é a paz que ele vai anunciar. Está perto a salvação dos que o temem, e a glória habitará em nossa terra.\nA verdade e o amor se encontrarão, a justiça e a paz se abraçarão; da terra brotará a fidelidade, e a justiça olhará dos altos céus.\nO Senhor nos dará tudo o que é bom, e a nossa terra nos dará suas colheitas; a justiça andará na sua frente e a salvação há de seguir os passos seus.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/Ekvb9wPn46g?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-09",
+        "2023-08-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Sl 32(33), 1. 12. 18-19. 20. 22 (R. 12b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Feliz o povo que o Senhor escolheu por sua herança!",
+      "texto": "Ó justos, alegrai-vos no Senhor! Aos retos fica bem glorificá-lo. Feliz o povo cujo Deus é o Senhor e a nação que escolheu por sua herança!\nMas o Senhor pousa o olhar sobre os que o temem, e que confiam esperando em seu amor, para da morte libertar as suas vidas e alimentá-los quando é tempo de penúria.\nNo Senhor nós esperamos confiantes, porque ele é nosso auxílio e proteção! Sobre nós venha, Senhor, a vossa graça, da mesma forma que em vós nós esperamos!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/t3L5L7ByEPg?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Rm 9, 1-5",
+      "titulo": "Leitura da Carta de São Paulo aos Romanos",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Romanos\n\nIrmãos: 1Não estou mentindo, mas, em Cristo, digo a verdade, apoiado no testemunho do Espírito Santo e da minha consciência.\n\n2Tenho no coração uma grande tristeza e uma dor contínua, 3a ponto de desejar ser eu mesmo segregado por Cristo em favor de meus irmãos, os de minha raça. 4Eles são israelitas. A eles pertencem a filiação adotiva, a glória, as alianças, as leis, o culto, as promessas 5e também os patriarcas. Deles é que descende, quanto à sua humanidade, Cristo, o qual está acima de todos, Deus bendito para sempre! Amém!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-09",
+        "2023-08-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Hb 11, 1-2. 8-19",
+      "titulo": "Leitura da Carta aos Hebreus",
+      "refrao": "",
+      "texto": "Leitura da Carta aos Hebreus\n\nIrmãos: 1A fé é um modo de já possuir o que ainda se espera, a convicção acerca de realidades que não se veem. 2Foi a fé que valeu aos antepassados um bom testemunho. [8Foi pela fé que Abraão obedeceu à ordem de partir para uma terra que devia receber como herança, e partiu, sem saber para onde ia.\n\n9Foi pela fé que ele residiu como estrangeiro na terra prometida, morando em tendas com Isaac e Jacó, os coerdeiros da mesma promessa. 10Pois esperava a cidade alicerçada que tem Deus mesmo por arquiteto e construtor. 11Foi pela fé também que Sara, embora estéril e já de idade avançada, se tornou capaz de ter filhos, porque considerou fidedigno o autor da promessa. 12É por isso também que de um só homem, já marcado pela morte, nasceu a multidão “comparável às estrelas do céu e inumerável como a areia das praias do mar”.]\n\n13Todos estes morreram na fé. Não receberam a realização da promessa, mas a puderam ver e saudar de longe e se declararam estrangeiros e migrantes nesta terra. 14Os que falam assim demonstram que estão buscando uma pátria, 15e se se lembrassem daquela que deixaram, até teriam tempo de voltar para lá. 16Mas agora, eles desejam uma pátria melhor, isto é, a pátria celeste. Por isto, Deus não se envergonha deles, ao ser chamado o seu Deus. Pois preparou mesmo uma cidade para eles. 17Foi pela fé que Abraão, posto à prova, ofereceu Isaac; ele, o depositário da promessa, sacrificava o seu filho único, 18do qual havia sido dito: “É em Isaac que uma descendência levará o teu nome”. 19Ele estava convencido de que Deus tem poder até de ressuscitar os mortos, e assim recuperou o filho - o que é também um símbolo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-10"
+      ],
+      "observacao": "Forma breve: Hb 11, 1-2. 8-12 (o trecho entre colchetes, vv. 8-12, corresponde à forma breve; os vv. 13-19 constam só na forma longa)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "cf. Sl 129, 5",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Eu confio em nosso Senhor, com fé, esperança e amor; eu espero em sua palavra, hosana, ó Senhor, vem, me salva!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-09",
+        "2023-08-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Mt 24, 42a. 44",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "É preciso vigiar e ficar de prontidão; em que dia o Senhor há de vir, não sabeis, não!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Mt 14, 22-33",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nDepois da multiplicação dos pães, 22Jesus mandou que os discípulos entrassem na barca e seguissem, à sua frente, para o outro lado do mar, enquanto ele despediria as multidões. 23Depois de despedi-las, Jesus subiu ao monte, para orar a sós. A noite chegou, e Jesus continuava ali, sozinho. 24A barca, porém, já longe da terra, era agitada pelas ondas, pois o vento era contrário. 25Pelas três horas da manhã, Jesus veio até os discípulos, andando sobre o mar. 26Quando os discípulos o avistaram, andando sobre o mar, ficaram apavorados, e disseram: “É um fantasma”. E gritaram de medo. 27Jesus, porém, logo lhes disse: “Coragem! Sou eu. Não tenhais medo!”\n\n28Então Pedro lhe disse: “Senhor, se és tu, manda-me ir ao teu encontro, caminhando sobre a água”. 29E Jesus respondeu: “Vem!” Pedro desceu da barca e começou a andar sobre a água, em direção a Jesus. 30Mas, quando sentiu o vento, ficou com medo e, começando a afundar, gritou: “Senhor, salva-me!” 31Jesus logo estendeu a mão, segurou Pedro, e lhe disse: “Homem fraco na fé, por que duvidaste?”\n\n32Assim que subiram no barco, o vento se acalmou. 33Os que estavam no barco prostraram-se diante dele, dizendo: “Verdadeiramente, tu és o Filho de Deus!”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-09",
+        "2023-08-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Lc 12, 32-48",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, disse Jesus a seus discípulos: 32“Não tenhais medo, pequenino rebanho, pois foi do agrado do Pai dar a vós o Reino. 33Vendei vossos bens e dai esmola. Fazei bolsas que não se estraguem, um tesouro no céu que não se acabe; ali o ladrão não chega nem a traça corrói. 34Porque onde está o vosso tesouro, aí estará também o vosso coração.\n\n[35Que vossos rins estejam cingidos e as lâmpadas acesas. 36Sede como homens que estão esperando seu senhor voltar de uma festa de casamento, para lhe abrirem, imediatamente, a porta, logo que ele chegar e bater.\n\n37Felizes os empregados que o senhor encontrar acordados quando chegar. Em verdade eu vos digo: Ele mesmo vai cingir-se, fazê-los sentar-se à mesa e, passando, os servirá. 38E caso ele chegue à meia-noite ou às três da madrugada, felizes serão, se assim os encontrar!\n\n39Mas ficai certos: se o dono da casa soubesse a hora em que o ladrão iria chegar, não deixaria que arrombasse a sua casa. 40Vós também, ficai preparados! Porque o Filho do Homem vai chegar na hora em que menos o esperardes”.]\n\n41Então Pedro disse: “Senhor, tu contas esta parábola para nós ou para todos?”\n\n42E o Senhor respondeu: “Quem é o administrador fiel e prudente que o senhor vai colocar à frente do pessoal de sua casa para dar comida a todos na hora certa? 43Feliz o empregado que o patrão, ao chegar, encontrar agindo assim! 44Em verdade eu vos digo: o senhor lhe confiará a administração de todos os seus bens. 45Porém, se aquele empregado pensar: ‘Meu patrão está demorando’, e começar a espancar os criados e as criadas, e a comer, a beber e a embriagar-se, 46o senhor daquele empregado chegará num dia inesperado e numa hora imprevista, ele o partirá ao meio e o fará participar do destino dos infiéis. 47Aquele empregado que, conhecendo a vontade do senhor, nada preparou, nem agiu conforme a sua vontade, será chicoteado muitas vezes. 48Porém, o empregado que não conhecia essa vontade e fez coisas que merecem castigo, será chicoteado poucas vezes. A quem muito foi dado, muito será pedido; a quem muito foi confiado, muito mais será exigido!”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-10"
+      ],
+      "observacao": "Forma breve: Lc 12, 35-40 (trecho entre colchetes); forma longa: Lc 12, 32-48."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 30, 15. 16",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "A vós, porém, ó meu Senhor, eu me confio, e afirmo que só vós sois o meu Deus! Eu entrego em vossas mãos o meu destino; libertai-me do inimigo e do opressor!",
+      "textoLatim": "In te sperávi, Dómine: dixi: tu es Deus meus, in mánibus tuis témpora mea. (Ps. 30, 15. 16)",
+      "melodia": "https://gradualromano.com.br/a/19o-domingo-do-tempo-comum-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-10",
+        "2026-08-09"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, acolhei com misericórdia os dons que concedestes à vossa Igreja e ela agora vos apresenta. Transformai-os por vosso poder em sacramento da nossa salvação. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-10",
+        "2026-08-09"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 147, 12. 14",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Glorifica o Senhor, Jerusalém, ele te dá como alimento a flor do trigo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-10",
+        "2026-08-09"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 6, 51",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "O pão que eu darei é a minha carne dada para a vida do mundo, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-10",
+        "2026-08-09"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Jo 6, 51",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "O pão que eu darei é a minha carne para a vida do mundo, diz o Senhor.",
+      "textoLatim": "Panis, quem ego dédero, caro mea est pro saéculi vita. (Io. 6, 52; ℣. Ps. 110, 1. 2. 3. 4. 5. 6-7a. 7b-8ab. 9ab. 9c-10a. 10bc)",
+      "melodia": "https://gradualromano.com.br/a/19o-domingo-do-tempo-comum-comunhao-ab",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-09"
+      ],
+      "observacao": "Corresponde à opção 2; forma dos ciclos A/B."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 24, 46-47",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Feliz o servo que o Senhor, ao chegar, encontrar acordado; em verdade vos digo: Ele lhe confiará a administração de todos os seus bens.",
+      "textoLatim": "Beátus servus, quem, cum vénerit Dóminus, invénerit vigilántem: amen dico vobis, super ómnia bona sua constítuet eum. (Mt. 24, 46. 47; ℣. Ps. 33)",
+      "melodia": "https://gradualromano.com.br/a/19o-domingo-do-tempo-comum-comunhao-c",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-10"
+      ],
+      "observacao": "Gradual na forma do ciclo C."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Ó Senhor, a comunhão do vosso sacramento, que acabamos de receber, nos salve e nos confirme na luz da vossa verdade. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-10",
+        "2026-08-09"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "1Rs 19, 4-8",
+      "titulo": "Leitura do Primeiro Livro dos Reis",
+      "refrao": "",
+      "texto": "Leitura do Primeiro Livro dos Reis\n\nNaqueles dias, 4Elias entrou deserto adentro e caminhou o dia todo. Sentou-se finalmente debaixo de um junípero e pediu para si a morte, dizendo: “Agora basta, Senhor! Tira a minha vida, pois não sou melhor que meus pais”. 5E, deitando-se no chão, adormeceu à sombra do junípero. De repente, um anjo tocou-o e disse: “Levanta-te e come!”\n\n6Ele abriu os olhos e viu junto à sua cabeça um pão assado debaixo da cinza e um jarro de água. Comeu, bebeu e tornou a dormir. 7Mas o anjo do Senhor veio pela segunda vez, tocou-o e disse: “Levanta-te e come! Ainda tens um caminho longo a percorrer”.\n\n8Elias levantou-se, comeu e bebeu, e, com a força desse alimento, andou quarenta dias e quarenta noites, até chegar ao Horeb, o monte de Deus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-08-11",
+        "2021-08-08"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Sl 33",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Provai e vede quão suave é o Senhor!",
+      "texto": "Bendirei o Senhor Deus em todo o tempo, seu louvor estará sempre em minha boca. Minha alma se gloria no Senhor; que ouçam os humildes e se alegrem!\n\nComigo engrandecei ao Senhor Deus, exaltemos todos juntos o seu nome! Todas as vezes que o busquei, ele me ouviu, e de todos os temores me livrou.\n\nContemplai a sua face e alegrai-vos, e vosso rosto não se cubra de vergonha! Este infeliz gritou a Deus, e foi ouvido, e o Senhor o libertou de toda angústia.\n\nO anjo do Senhor vem acampar ao redor dos que o temem, e os salva. Provai e vede quão suave é o Senhor! Feliz o homem que tem nele o seu refúgio!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/zYa4BdD-2iY?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-08-11",
+        "2021-08-08"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Ef 4, 30-5, 2",
+      "titulo": "Leitura da Carta de São Paulo aos Efésios",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Efésios\n\nIrmãos: 30Não contristeis o Espírito Santo com o qual Deus vos marcou como com um selo para o dia da libertação. 31Toda a amargura, irritação, cólera, gritaria, injúrias, tudo isso deve desaparecer do meio de vós, como toda espécie de maldade. 32Sede bons uns para com os outros, sede compassivos; perdoai-vos mutuamente, como Deus vos perdoou por meio de Cristo.\n\n5, 1Sede imitadores de Deus, como filhos que ele ama. 2Vivei no amor, como Cristo nos amou e se entregou a si mesmo a Deus por nós, em oblação e sacrifício de suave odor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-08-11",
+        "2021-08-08"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Jo 6, 51",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Eu sou o pão vivo descido do céu; quem deste pão come, sempre há de viver. Eu sou o pão vivo, descido do céu, amém, aleluia, aleluia!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-08-11",
+        "2021-08-08"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Jo 6, 41-51",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\nNaquele tempo, 41os judeus começaram a murmurar a respeito de Jesus, porque havia dito: “Eu sou o pão que desceu do céu”. 42Eles comentavam: “Não é este Jesus, o filho de José? Não conhecemos seu pai e sua mãe? Como então pode dizer que desceu do céu?”\n\n43Jesus respondeu: “Não murmureis entre vós. 44Ninguém pode vir a mim, se o Pai que me enviou não o atrai. E eu o ressuscitarei no último dia. 45Está escrito nos Profetas: ‘Todos serão discípulos de Deus’. Ora, todo aquele que escutou o Pai e por ele foi instruído, vem a mim. 46Não que alguém já tenha visto o Pai. Só aquele que vem de junto de Deus viu o Pai. 47Em verdade, em verdade vos digo, quem crê, possui a vida eterna.\n\n48Eu sou o pão da vida. 49Os vossos pais comeram o maná no deserto e, no entanto, morreram. 50Eis aqui o pão que desce do céu: quem dele comer, nunca morrerá. 51Eu sou o pão vivo descido do céu. Quem comer deste pão viverá eternamente. E o pão que eu darei é a minha carne dada para a vida do mundo”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-08-11",
+        "2021-08-08"
+      ],
+      "observacao": "Ciclo B."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2023-08-13",
+      "slot": "antifona_entrada/coleta/sobre_oferendas/apos_comunhao",
+      "descricao": "O PT de 2023 (mesmo 19º Domingo, ciclo A) trazia redação mais antiga das antífonas/orações (ex.: coleta '...a quem ousamos chamar de Pai, dai-nos cada vez mais um coração de filhos...'; entrada 'Considerai, Senhor, vossa aliança...'). Mantida a redação de 2026 (mais recente). Leituras/salmo/evangelho/aclamação idênticos entre 2023 e 2026."
+    },
+    {
+      "data": "2026-08-09",
+      "slot": "coleta",
+      "descricao": "PT 2026 traz 'farei crescer' (typo, também em 2026-08-12); corrigido para 'fazei crescer' (cf. 2025-08-12)."
+    },
+    {
+      "data": "2025-08-10",
+      "slot": "*, ciclo C",
+      "descricao": "Em 2025-08-10 o 19º Domingo (ordem 60) caiu no dia 10/08 e suprimiu a Festa de São Lourenço, diácono e mártir (ordem 45) — que nesse ano não recebe conteúdo (o PT exibiu o domingo). Acrescentadas as leituras/salmo/evangelho/aclamação do ciclo C (Sb 18 / Sl 32 / Hb 11 / Mt 24 / Lc 12) e a antífona da comunhão gradual do ciclo C ('comunhao-c', Mt 24, 46-47); a gradual A/B fica restrita aos ciclos A/B."
+    }
+  ]
+}

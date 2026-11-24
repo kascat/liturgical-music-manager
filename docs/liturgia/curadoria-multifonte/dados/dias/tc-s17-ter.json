@@ -1,0 +1,118 @@
+{
+  "slug": "tc-s17-ter",
+  "nome": "Terça-feira da 17ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-09",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Jr 14, 17-22",
+      "titulo": "Leitura do Livro do Profeta Jeremias",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Jeremias\n\n17“Derramem lágrimas meus olhos, noite e dia, sem parar, porque um grande desastre feriu a cidade, a jovem filha de meu povo, um golpe terrível e violento. 18Se eu sair ao campo, vejo cadáveres abatidos à espada; se entrar na cidade, deparo com gente consumida de fome; até os profetas e sacerdotes andam à toa pelo país”. 19Acaso terás rejeitado Judá inteiramente, ou te desgostaste deveras de Sião? Por que, então, nos feriste tanto, que não há meio para nos curarmos? Esperávamos a paz, e não veio a felicidade; contávamos com o tempo de cura, e não nos restou senão consternação. 20Reconhecemos, Senhor, a nossa impiedade, os pecados de nossos pais, porque todos pecamos contra ti. 21Mas, por teu nome, não nos faças sofrer a vergonha suprema de levarmos a desonra ao trono de tua glória; lembra-te, não quebres a tua aliança conosco. 22Acaso existem entre os ídolos dos povos os que podem fazer chover? Acaso podem os céus mandar-nos as águas? Não és tu o Senhor, nosso Deus, que estamos esperando? Tu realizas todas essas coisas.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-28"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Ex 33, 7-11; 34, 5b-9. 28",
+      "titulo": "Leitura do Livro do Êxodo",
+      "refrao": "",
+      "texto": "Leitura do Livro do Êxodo\n\nNaqueles dias, 7Moisés levantou a tenda e armou-a longe, fora do acampamento, e deu-lhe o nome de Tenda da Reunião. Assim, todo aquele que quisesse consultar o Senhor, saía para a Tenda da Reunião, que estava fora do acampamento. 8Quando Moisés se dirigia para lá, o povo se levantava e ficava de pé à entrada da própria tenda, seguindo Moisés com os olhos até ele entrar. 9Logo que Moisés entrava na Tenda, a coluna de nuvem baixava e ficava parada à entrada, enquanto o Senhor falava com Moisés. 10Ao ver a coluna de nuvem parada à entrada da Tenda, todo o povo se levantava e cada um se prostrava à entrada da própria tenda. 11O Senhor falava com Moisés face a face, como um homem fala com seu amigo. Depois, Moisés voltava para o acampamento, mas o seu jovem ajudante, Josué, filho de Nun, não se afastava do interior da Tenda.\n\n34, 5bMoisés permaneceu diante de Deus invocando o nome do Senhor. 6O Senhor passou diante de Moisés, proclamando: “O Senhor, o Senhor, Deus misericordioso e clemente, paciente, rico em bondade e fiel, 7que conserva a misericórdia por mil gerações, e perdoa culpas, rebeldias e pecados, mas não deixa nada impune, pois castiga a culpa dos pais nos filhos e netos, até à terceira e quarta geração!” 8Imediatamente, Moisés curvou-se até o chão 9e, prostrado por terra, disse: “Senhor, se é verdade que gozo de teu favor, peço-te, caminha conosco; embora este seja um povo de cabeça dura, perdoa nossas culpas e nossos pecados e acolhe-nos como propriedade tua”. 28Moisés esteve ali com o Senhor quarenta dias e quarenta noites, sem comer pão nem beber água, e escreveu nas tábuas as palavras da aliança, os dez mandamentos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-07-27"
+      ],
+      "observacao": "Ferial I. Confirmado em 2023-08-01 (ímpar)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 78(79), 8. 9. 11 e 13 (R. 9bc)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Por vosso nome e vossa glória, libertai-nos!",
+      "texto": "Não lembreis as nossas culpas do passado, mas venha logo sobre nós vossa bondade, pois estamos humilhados em extremo.\nAjudai-nos, nosso Deus e Salvador! Por vosso nome e vossa glória, libertai-nos! Por vosso nome, perdoai nossos pecados!\nAté vós chegue o gemido dos cativos: libertai com vosso braço poderoso os que foram condenados a morrer! Quanto a nós, vosso rebanho e vosso povo, celebraremos vosso nome para sempre, de geração em geração vos louvaremos.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/2Py9LqkegZQ?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-28"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 102(103), 6-7. 8-9. 10-11. 13-14 (R. 8a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor é indulgente, é favorável.",
+      "texto": "O Senhor realiza obras de justiça e garante o direito aos oprimidos; revelou os seus caminhos a Moisés, e aos filhos de Israel, seus grandes feitos.\nO Senhor é indulgente, é favorável, é paciente, é bondoso e compassivo. Não fica sempre repetindo as suas queixas, nem guarda eternamente o seu rancor.\nNão nos trata como exigem nossas faltas, nem nos pune em proporção às nossas culpas. Quanto os céus por sobre a terra se elevam, tanto é grande o seu amor aos que o temem;\nquanto dista o nascente do poente, tanto afasta para longe nossos crimes. Como um pai se compadece de seus filhos, o Senhor tem compaixão dos que o temem.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/wSHwj6GGJLU?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-07-27"
+      ],
+      "observacao": "Ferial I. Confirmado em 2023-08-01 (ímpar)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "A semente é de Deus a palavra, o Cristo é o semeador; todo aquele que o encontra, vida eterna encontrou.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-28"
+      ],
+      "observacao": "A fonte não traz referência bíblica para a aclamação."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 13, 36-43",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 36Jesus deixou as multidões e foi para casa. Seus discípulos aproximaram-se dele e disseram: “Explica-nos a parábola do joio!” 37Jesus respondeu: “Aquele que semeia a boa semente é o Filho do Homem. 38O campo é o mundo. A boa semente são os que pertencem ao Reino. O joio são os que pertencem ao Maligno. 39O inimigo que semeou o joio é o diabo. A colheita é o fim dos tempos. Os ceifadores são os anjos. 40Como o joio é recolhido e queimado ao fogo, assim também acontecerá no fim dos tempos: 41o Filho do Homem enviará os seus anjos e eles retirarão do seu Reino todos os que fazem outros pecar e os que praticam o mal; 42e depois os lançarão na fornalha de fogo. Ali haverá choro e ranger de dentes. 43Então os justos brilharão como o sol no Reino de seu Pai. Quem tem ouvidos, ouça”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-28"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

@@ -1,0 +1,271 @@
+{
+  "slug": "imaculada-conceicao",
+  "nome": "Imaculada Conceição de Nossa Senhora",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Is 61, 10",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Exulto de alegria no Senhor e minha alma regozija-se em meu Deus; ele me vestiu com as vestes da salvação, envolveu-me com o manto da justiça e adornou-me como uma noiva com suas joias.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-08",
+        "2024-12-08",
+        "2022-12-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Is 61, 10; Cf. LH: Sl 29, 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Exulto de alegria no Senhor e minha alma regozija-se em meu Deus; ele me vestiu com as vestes da salvação, envolveu-me com o manto da justiça e adornou-me como uma noiva com suas joias. Sl. Eu vos exalto, ó Senhor, pois me livrastes, e não deixastes rir de mim meus inimigos!",
+      "textoLatim": "Gaudens gaudébo in Dómino et exsultábit ánima mea in Deo meo: quia índuit me vestiméntis salútis, et induménto iustítiae circúmdedit me, quasi sponsam ornátam monílibus suis. Ps. Exaltábo te, Dómine, quóniam suscepísti me: nec delectásti inimícos meos super me. (Is. 61, 10; Ps. 29)",
+      "melodia": "https://gradualromano.com.br/a/imaculada-conceicao-de-nossa-senhora-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-08",
+        "2024-12-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, pela Imaculada Conceição da Virgem Maria, preparastes para o vosso Filho uma digna habitação e a preservastes de toda mancha de pecado em previsão da morte salvadora de Cristo; concedei-nos chegar até vós purificados também de toda culpa por sua materna intercessão. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-08",
+        "2024-12-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Gn 3, 9-15. 20",
+      "titulo": "Leitura do Livro do Gênesis",
+      "refrao": "",
+      "texto": "Leitura do Livro do Gênesis\n\nO Senhor Deus chamou Adão, dizendo: “Onde estás?” 10E ele respondeu: “Ouvi tua voz no jardim, e fiquei com medo porque estava nu; e me escondi”. 11Disse-lhe o Senhor Deus: “E quem te disse que estavas nu? Então comeste da árvore, de cujo fruto te proibi comer?”\n\n12Adão disse: “A mulher que tu me deste por companheira, foi ela que me deu do fruto da árvore, e eu comi”.\n\n13Disse o Senhor Deus à mulher: “Por que fizeste isso?” E a mulher respondeu: “A serpente enganou-me e eu comi”.\n\n14Então o Senhor Deus disse à serpente: “Porque fizeste isso, serás maldita entre todos os animais domésticos e todos os animais selvagens! Rastejarás sobre o ventre e comerás pó todos os dias da tua vida! 15Porei inimizade entre ti e a mulher, entre a tua descendência e a dela. Esta te ferirá a cabeça e tu lhe ferirás o calcanhar”. 20E Adão chamou à sua mulher “Eva”, porque ela é a mãe de todos os viventes.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-08",
+        "2024-12-08",
+        "2022-12-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 97(98), 1. 2-3ab. 3cd-4 (R. 1a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Cantai ao Senhor Deus um canto novo, porque ele fez prodígios!",
+      "texto": "Cantai ao Senhor Deus um canto novo, porque ele fez prodígios! Sua mão e o seu braço forte e santo alcançaram-lhe a vitória.\nO Senhor fez conhecer a salvação, e às nações, sua justiça; recordou o seu amor sempre fiel pela casa de Israel.\nOs confins do universo contemplaram a salvação do nosso Deus. Aclamai o Senhor Deus, ó terra inteira, alegrai-vos e exultai!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/LkuCPc3Mj-s?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-08",
+        "2024-12-08",
+        "2022-12-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Ef 1, 3-6. 11-12",
+      "titulo": "Leitura da Carta de São Paulo aos Efésios",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Efésios\n\nBendito seja Deus, Pai de nosso Senhor Jesus Cristo. Ele nos abençoou com toda a bênção do seu Espírito em virtude de nossa união com Cristo, no céu.\n\n4Em Cristo, ele nos escolheu, antes da fundação do mundo, para que sejamos santos e irrepreensíveis sob o seu olhar, no amor. 5Ele nos predestinou para sermos seus filhos adotivos por intermédio de Jesus Cristo, conforme a decisão da sua vontade, 6para o louvor da sua glória e da graça com que ele nos cumulou no seu Bem-amado.\n\n11Nele também nós recebemos a nossa parte. Segundo o projeto daquele que conduz tudo conforme a decisão de sua vontade, nós fomos predestinados 12a sermos, para o louvor de sua glória, os que de antemão colocaram a sua esperança em Cristo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-08",
+        "2024-12-08",
+        "2022-12-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Lc 1, 28",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Maria, alegra-te, ó cheia de graça, o Senhor é contigo!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-08",
+        "2024-12-08",
+        "2022-12-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 1, 26-38",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Naquele tempo, 26no sexto mês, o anjo Gabriel foi enviado por Deus a uma cidade da Galileia, chamada Nazaré, 27a uma virgem, prometida em casamento a um homem chamado José. Ele era descendente de Davi e o nome da Virgem era Maria.\n\n28O anjo entrou onde ela estava e disse: “Alegra-te, cheia de graça, o Senhor está contigo!” 29Maria ficou perturbada com estas palavras e começou a pensar qual seria o significado da saudação.\n\n30O anjo, então, disse-lhe: “Não tenhas medo, Maria, porque encontraste graça diante de Deus. 31Eis que conceberás e darás à luz um filho, a quem porás o nome de Jesus. 32Ele será grande, será chamado Filho do Altíssimo, e o Senhor Deus lhe dará o trono de seu pai Davi. 33Ele reinará para sempre sobre os descendentes de Jacó, e o seu reino não terá fim”.\n\n34Maria perguntou ao anjo: “Como acontecerá isso, se eu não conheço homem algum?”\n\n35O anjo respondeu: “O Espírito virá sobre ti, e o poder do Altíssimo te cobrirá com sua sombra. Por isso, o menino que vai nascer será chamado santo, Filho de Deus. 36Também Isabel, tua parenta, concebeu um filho na velhice. Este já é o sexto mês daquela que era considerada estéril, 37porque para Deus nada é impossível”.\n\n38Maria, então, disse: “Eis aqui a serva do Senhor; faça-se em mim segundo a tua palavra!” E o anjo retirou-se.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-08",
+        "2024-12-08",
+        "2022-12-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Oração Ave-Maria",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Ave Maria cheia de graça, o Senhor é convosco, bendita sois vós entre as mulheres, aleluia.",
+      "textoLatim": "Ave María, grátia plena: Dóminus tecum: benedícta tu in muliéribus, allelúia. (Luc. 1, 28)",
+      "melodia": "https://gradualromano.com.br/a/imaculada-conceicao-de-nossa-senhora-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-08",
+        "2024-12-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, dignai-vos aceitar o sacrifício de salvação que vos oferecemos na Solenidade da Imaculada Conceição da Bem-aventurada Virgem Maria; assim como proclamamos que ela, por vossa graça, foi preservada de toda mancha de pecado, sejamos também nós, por sua intercessão, libertos de toda a culpa. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-08",
+        "2024-12-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Coisas gloriosas dizem de vós, ó Virgem Maria, porque de vós nasceu o Sol da Justiça, o Cristo, nosso Deus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-08",
+        "2024-12-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Coisas gloriosas dizem de vós, ó Virgem Maria, porque de vós nasceu o Sol da Justiça, o Cristo, nosso Deus.",
+      "textoLatim": "Gloriósa dicta sunt de te, María: quia fecit tibi magna qui potens est. (Ps. 86, 3; Luc. 1, 49; ℣. Cant. Magníficat, Lc. 1, 46-47. 48. 50. 51. 52. 53. 54. 55)",
+      "melodia": "https://gradualromano.com.br/a/imaculada-conceicao-de-nossa-senhora-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-08",
+        "2024-12-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor nosso Deus, o sacramento que recebemos cure em nós as feridas daquela culpa, da qual preservastes de modo singular a concepção imaculada da Bem-aventurada Virgem Maria. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-08",
+        "2024-12-08"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2022-12-08",
+      "slot": "variante",
+      "descricao": "Edição anterior do PT (2021/2022) trazia redação distinta das orações/antífonas (ex.: coleta). Preservada a redação atual (2024/2025)."
+    }
+  ]
+}

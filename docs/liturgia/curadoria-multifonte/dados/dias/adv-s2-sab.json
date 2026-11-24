@@ -1,0 +1,81 @@
+{
+  "slug": "adv-s2-sab",
+  "nome": "Sábado da 2ª Semana do Advento",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Eclo 48, 1-4. 9-11",
+      "titulo": "Leitura do Livro do Eclesiástico",
+      "refrao": "",
+      "texto": "Leitura do Livro do Eclesiástico\n\nNaqueles dias, 1o profeta Elias surgiu como um fogo, e sua palavra queimava como uma tocha. 2Fez vir a fome sobre eles e, no seu zelo, reduziu-os a pouca gente. 3Pela palavra do Senhor fechou o céu e de lá fez cair fogo por três vezes. 4Ó Elias, como te tornaste glorioso por teus prodígios! Quem poderia gloriar-se de ser semelhante a ti?\n\n9Tu foste arrebatado num turbilhão de fogo, num carro de cavalos também de fogo, 10tu, nas ameaças para os tempos futuros, foste designado para acalmar a ira do Senhor antes do furor, para reconduzir o coração do pai ao filho, e restabelecer as tribos de Jacó. 11Felizes os que te viram, e os que adormeceram na tua amizade!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 79(80), 2ac e 3b. 15-16. 18-19 (R. 4)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Convertei-nos, ó Senhor, resplandecei a vossa face e nós seremos salvos!",
+      "texto": "Ó Pastor de Israel, prestai ouvidos. Vós que sobre os querubins vos assentais. Despertai vosso poder, ó nosso Deus e vinde logo nos trazer a salvação!\nVoltai-vos para nós, Deus do universo! Olhai dos altos céus e observai. Visitai a vossa vinha e protegei-a! Foi a vossa mão direita que a plantou; protegei-a, e ao rebento que firmastes!\nPousai a mão por sobre o vosso Protegido, o filho do homem que escolhestes para vós! E nunca mais vos deixaremos, Senhor Deus! Dai-nos vida, e louvaremos vosso nome!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/Txl8dZJ9T-E?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 3, 4. 6",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Preparai o caminho do Senhor, endireitai suas veredas! Toda carne há de ver a salvação que vem de Deus!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 17, 10-13",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nAo descerem do monte, 10os discípulos perguntaram a Jesus: “Por que os mestres da Lei dizem que Elias deve vir primeiro?” 11Jesus respondeu: “Elias vem e colocará tudo em ordem. 12Ora, eu vos digo: Elias já veio, mas eles não o reconheceram. Ao contrário, fizeram com ele tudo o que quiseram. Assim também o Filho do Homem será maltratado por eles”. 13Então os discípulos compreenderam que Jesus lhes falava de João Batista.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-13"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

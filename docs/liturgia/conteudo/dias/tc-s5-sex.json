@@ -1,0 +1,128 @@
+{
+  "slug": "tc-s5-sex",
+  "nome": "Sexta-feira da 5ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Rs 11, 29-32; 12, 19",
+      "titulo": "Leitura do Primeiro Livro dos Reis",
+      "refrao": "",
+      "texto": "Leitura do Primeiro Livro dos Reis\n\n11, 29Aconteceu, naquele tempo, que, tendo Jeroboão saído de Jerusalém, veio ao seu encontro o profeta Aías, de Silo, coberto com um manto novo. Os dois achavam-se sós no campo. 30Aías, tomando o manto novo que vestia, rasgou-o em doze pedaços 31e disse a Jeroboão: “Toma para ti dez pedaços. Pois assim fala o Senhor, Deus de Israel: Eis que vou arrancar o reino das mãos de Salomão e te darei dez tribos.\n\n32Mas ele ficará com uma tribo, por consideração para com meu servo Davi e para com Jerusalém, cidade que escolhi dentre todas as tribos de Israel”. 12, 19Israel rebelou-se contra a casa de Davi até ao dia de hoje.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "observacao": "Ferial II. Variante I pendente.",
+      "evidencias": [
+        "2025-02-14",
+        "2026-02-13"
+      ]
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 80(81), 10-11ab. 12-13. 14-15 (R. cf. 11a. 9a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Ouve, meu povo, porque eu sou o teu Deus!",
+      "texto": "Em teu meio não exista um deus estranho nem adores a um deus desconhecido! Porque eu sou o teu Deus e teu Senhor, que da terra do Egito te arranquei.\nMas meu povo não ouviu a minha voz, Israel não quis saber de obedecer-me. Deixei, então, que eles seguissem seus caprichos, abandonei-os ao seu duro coração.\nQuem me dera que meu povo me escutasse! Que Israel andasse sempre em meus caminhos! Seus inimigos, sem demora, humilharia e voltaria minha mão contra o opressor.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/Y-b-8heJfMI?rel=0",
+      "fonte": "pocketterco",
+      "observacao": "Ferial II. Variante I pendente.",
+      "evidencias": [
+        "2025-02-14",
+        "2026-02-13"
+      ]
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Gn 3, 1-8",
+      "titulo": "Leitura do Livro do Gênesis",
+      "refrao": "",
+      "texto": "Leitura do Livro do Gênesis\n\n1A serpente era o mais astuto de todos os animais dos campos que o Senhor Deus tinha feito. Ela disse à mulher: “É verdade que Deus vos disse: ‘Não comereis de nenhuma das árvores do jardim?’” 2E a mulher respondeu à serpente: “Do fruto das árvores do jardim, nós podemos comer. 3Mas do fruto da árvore que está no meio do jardim, Deus nos disse: ‘Não comais dele nem sequer o toqueis, do contrário, morrereis’”.\n\n4A serpente disse à mulher: “Não, vós não morrereis. 5Mas Deus sabe que, no dia em que dele comerdes, vossos olhos se abrirão e sereis como Deus, conhecendo o bem e o mal”. 6A mulher viu que seria bom comer da árvore, pois era atraente para os olhos e desejável para obter conhecimento. E colheu um fruto, comeu e deu também ao marido, que estava com ela, e ele comeu.\n\n7Então, os olhos dos dois se abriram; e, vendo que estavam nus, teceram tangas para si com folhas de figueira. 8Quando ouviram a voz do Senhor Deus, que passeava pelo jardim à brisa da tarde, Adão e sua mulher esconderam-se do Senhor Deus no meio das árvores do jardim.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-14"
+      ],
+      "observacao": "Variante ferial I (ano ímpar)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 31(32), 1-2. 5. 6. 7 (R. cf. 1a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Feliz aquele cuja falta é perdoada!",
+      "texto": "Feliz o homem que foi perdoado e cuja falta já foi encoberta! Feliz o homem a quem o Senhor não olha mais como sendo culpado, e em cuja alma não há falsidade!\nEu confessei, afinal, meu pecado, e minha falta vos fiz conhecer. Disse: “Eu irei confessar meu pecado!” E perdoastes, Senhor, minha falta.\nTodo fiel pode, assim, invocar-vos, durante o tempo da angústia e aflição, porque, ainda que irrompam as águas, não poderão atingi-lo jamais.\nSois para mim proteção e refúgio; na minha angústia me haveis de salvar, e envolvereis a minha alma no gozo da salvação que me vem só de vós.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/mmvTpmPZHZw?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-14"
+      ],
+      "observacao": "Variante ferial I (ano ímpar)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. At 16, 14b",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Abri-nos, ó Senhor, o coração, para ouvirmos a palavra de Jesus!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "observacao": "",
+      "evidencias": [
+        "2025-02-14",
+        "2026-02-13"
+      ]
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 7, 31-37",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 31Jesus saiu de novo da região de Tiro, passou por Sidônia e continuou até o mar da Galileia, atravessando a região da Decápole. 32Trouxeram então um homem surdo, que falava com dificuldade, e pediram que Jesus lhe impusesse a mão. 33Jesus afastou-se com o homem, para fora da multidão; em seguida, colocou os dedos nos seus ouvidos, cuspiu e com a saliva tocou a língua dele. 34Olhando para o céu, suspirou e disse: “Efatá!”, que quer dizer: “Abre-te!” 35Imediatamente seus ouvidos se abriram, sua língua se soltou e ele começou a falar sem dificuldade.\n\n36Jesus recomendou com insistência que não contassem a ninguém. Mas, quanto mais ele recomendava, mais eles divulgavam. 37Muito impressionados, diziam: “Ele tem feito bem todas as coisas: Aos surdos faz ouvir e aos mudos falar”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "observacao": "",
+      "evidencias": [
+        "2025-02-14",
+        "2026-02-13"
+      ]
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-02-14",
+      "slot": "",
+      "descricao": "Memória dos Ss. Cirilo e Metódio: antífonas/orações próprias vão para o slug do santo; leituras FERAIS (Gn 3 / Sl 31 / Mc 7,31-37) ficam nesta féria. Adicionada variante ferial I."
+    }
+  ]
+}

@@ -1,0 +1,374 @@
+{
+  "slug": "tc-s13-dom",
+  "nome": "Domingo da 13ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 46, 2",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Povos todos, aplaudi e aclamai a Deus com brados de alegria.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-06-27",
+        "2022-06-26"
+      ],
+      "observacao": "O HTML de 2021-06-27 traz apenas a linha vernácula; latim e melodia vêm de 2022-06-26."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 46, 2; Cf. LH: Sl 46, 3",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Povos todos, aplaudi e aclamai a Deus com brados de alegria. Sl. Porque sublime é o Senhor, o Deus Altíssimo, o soberano que domina toda a terra.",
+      "textoLatim": "Omnes gentes pláudite mánibus: iubiláte Deo in voce exsultationis. Ps. Quóniam Dóminus excélsus, terríbilis: Rex magnus super omnem terram. (Ps. 46, 2. 3)",
+      "melodia": "https://gradualromano.com.br/a/13o-domingo-do-tempo-comum-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-06-27",
+        "2022-06-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, pela vossa graça, nos fizestes filhos da luz. Concedei que não sejamos envolvidos pelas trevas do erro, mas brilhe em nossas vidas a luz da vossa verdade. Por nosso Senhor Jesus Cristo, vosso Filho, na unidade do Espírito Santo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-06-27",
+        "2022-06-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Sb 1, 13-15; 2, 23-24",
+      "titulo": "Leitura do Livro da Sabedoria",
+      "refrao": "",
+      "texto": "Leitura do Livro da Sabedoria\n\n13Deus não fez a morte, nem tem prazer com a destruição dos vivos.\n14Ele criou todas as coisas para existirem, e as criaturas do mundo são saudáveis: nelas não há nenhum veneno de morte, nem é a morte que reina sobre a terra:\n15pois a justiça é imortal.\n\n2, 23Deus criou o homem para a imortalidade e o fez à imagem de sua própria natureza;\n24foi por inveja do diabo que a morte entrou no mundo, e experimentam-na os que a ele pertencem.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-06-27"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Sl 29(30)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Eu vos exalto, ó Senhor, pois me livrastes e preservastes minha vida da morte.",
+      "texto": "Eu vos exalto, ó Senhor, pois me livrastes, e não deixastes rir de mim meus inimigos! Vós tirastes minha alma dos abismos e me salvastes, quando estava já morrendo!\n\nCantai salmos ao Senhor, povo fiel, dai-lhe graças e invocai seu santo nome! Pois sua ira dura apenas um momento, mas sua bondade permanece a vida inteira; se à tarde vem o pranto visitar-nos, de manhã vem saudar-nos a alegria.\n\nEscutai-me, Senhor Deus, tende piedade! Sede, Senhor, o meu abrigo protetor! Transformastes o meu pranto em uma festa, Senhor meu Deus, eternamente hei de louvar-vos!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/b4hZFMCT6vg?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-06-27"
+      ],
+      "observacao": "Ciclo B. O PT traz a referência abreviada (Sl 29)."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "2Cor 8, 7. 9. 13-15",
+      "titulo": "Leitura da Segunda Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Segunda Carta de São Paulo aos Coríntios\n\nIrmãos: 7Como tendes tudo em abundância – fé, eloquência, ciência, zelo para tudo, e a caridade de que vos demos o exemplo – assim também procurai ser abundantes nesta obra de generosidade.\n\n9Na verdade, conheceis a generosidade de nosso Senhor Jesus Cristo: de rico que era, tornou-se pobre por causa de vós, para que vos torneis ricos, por sua pobreza.\n\n13Não se trata de vos colocar numa situação aflitiva para aliviar os outros; o que se deseja é que haja igualdade.\n\n14Nas atuais circunstâncias, a vossa fartura supra a penúria deles e, por outro lado, o que eles têm em abundância venha suprir a vossa carência. Assim haverá igualdade, como está escrito:\n\n15“Quem recolheu muito não teve de sobra e quem recolheu pouco não teve falta”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-06-27"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "2Tm 1, 10",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Jesus Cristo, Salvador, destruiu o mal e a morte; fez brilhar, pelo Evangelho, a luz e a vida imperecíveis.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-06-27"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Mc 5, 21-43",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo,\n\n21Jesus atravessou de novo, numa barca, para a outra margem. Uma numerosa multidão se reuniu junto dele, e Jesus ficou na praia.\n\n22Aproximou-se, então, um dos chefes da sinagoga, chamado Jairo. Quando viu Jesus, caiu a seus pés,\n23e pediu com insistência: “Minha filhinha está nas últimas. Vem e põe as mãos sobre ela, para que ela sare e viva!”\n\n24Jesus então o acompanhou. Uma numerosa multidão o seguia e o comprimia.\n\n25Ora, achava-se ali uma mulher que, há doze anos, estava com uma hemorragia;\n26tinha sofrido nas mãos de muitos médicos, gastou tudo o que possuía, e, em vez de melhorar, piorava cada vez mais.\n\n27Tendo ouvido falar de Jesus, aproximou-se dele por detrás, no meio da multidão, e tocou na sua roupa.\n28Ela pensava: “Se eu ao menos tocar na roupa dele, ficarei curada”.\n29A hemorragia parou imediatamente, e a mulher sentiu dentro de si que estava curada da doença.\n\n30Jesus logo percebeu que uma força tinha saído dele. E, voltando-se no meio da multidão, perguntou: “Quem tocou na minha roupa?”\n31Os discípulos disseram: “Estás vendo a multidão que te comprime e ainda perguntas: ʽQuem me tocou?ʼ”\n32Ele, porém, olhava ao redor para ver quem havia feito aquilo.\n33A mulher, cheia de medo e tremendo, percebendo o que lhe havia acontecido, veio e caiu aos pés de Jesus, e contou-lhe toda a verdade.\n34Ele lhe disse: “Filha, a tua fé te curou. Vai em paz e fica curada dessa doença”.\n\n35Ele estava ainda falando, quando chegaram alguns da casa do chefe da sinagoga, e disseram a Jairo: “Tua filha morreu. Por que ainda incomodar o mestre?”\n36Jesus ouviu a notícia e disse ao chefe da sinagoga: “Não tenhas medo. Basta ter fé!”\n37E não deixou que ninguém o acompanhasse, a não ser Pedro, Tiago e seu irmão João.\n38Quando chegaram à casa do chefe da sinagoga, Jesus viu a confusão e como estavam chorando e gritando.\n39Então, ele entrou e disse: “Por que essa confusão e esse choro? A criança não morreu, mas está dormindo”.\n40Começaram então a caçoar dele. Mas, ele mandou que todos saíssem, menos o pai e a mãe da menina, e os três discípulos que o acompanhavam. Depois entraram no quarto onde estava a criança.\n41Jesus pegou na mão da menina e disse: “Talitá cum” – que quer dizer: “Menina, levanta-te!”\n42Ela levantou-se imediatamente e começou a andar, pois tinha doze anos. E todos ficaram admirados.\n43Ele recomendou com insistência que ninguém ficasse sabendo daquilo. E mandou dar de comer à menina.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-06-27"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "1Rs 19, 16b. 19-21",
+      "titulo": "Leitura do Primeiro Livro dos Reis",
+      "refrao": "",
+      "texto": "Leitura do Primeiro Livro dos Reis\n\nNaqueles dias, disse o Senhor a Elias: 16bvai e unge a Eliseu, filho de Safat, de Abel-Meula, como profeta em teu lugar.\n\n19Elias partiu dali e encontrou Eliseu, filho de Safat, lavrando a terra com doze juntas de bois; e ele mesmo conduzia a última. Elias, ao passar perto de Eliseu, lançou sobre ele o seu manto.\n\n20Então Eliseu deixou os bois e correu atrás de Elias, dizendo: “Deixa-me primeiro ir beijar meu pai e minha mãe, depois te seguirei”.\n\nElias respondeu: “Vai e volta! Pois o que te fiz eu?”\n\n21Ele retirou-se, tomou a junta de bois e os imolou. Com a madeira do arado e da canga assou a carne e deu de comer à sua gente. Depois levantou-se, seguiu Elias e pôs-se ao seu serviço.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-06-26"
+      ],
+      "observacao": "Ciclo C."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Sl 15(16)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Ó Senhor, sois minha herança para sempre!",
+      "texto": "Guardai-me, ó Deus, porque em vós me refugio! Digo ao Senhor: “Somente vós sois meu Senhor: nenhum bem eu posso achar fora de vós!” Ó Senhor, sois minha herança e minha taça, meu destino está seguro em vossas mãos!\n\nEu bendigo o Senhor, que me aconselha, e até de noite me adverte o coração. Tenho sempre o Senhor ante meus olhos, pois se o tenho a meu lado não vacilo.\n\nEis por que meu coração está em festa, minha alma rejubila de alegria, e até meu corpo no repouso está tranquilo; pois não haveis de me deixar entregue à morte, nem vosso amigo conhecer a corrupção.\n\nVós me ensinais vosso caminho para a vida; junto a vós, felicidade sem limites, delícia eterna e alegria ao vosso lado!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/2cSpuIfh4-U?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-06-26"
+      ],
+      "observacao": "Ciclo C. O PT traz a referência abreviada (Sl 15)."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Gl 5, 1. 13-18",
+      "titulo": "Leitura da Carta de São Paulo aos Gálatas",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Gálatas\n\nIrmãos: 1É para a liberdade que Cristo nos libertou. Ficai pois firmes e não vos deixeis amarrar de novo ao jugo da escravidão.\n\n13Sim, irmãos, fostes chamados para a liberdade. Porém, não façais dessa liberdade um pretexto para servirdes à carne. Pelo contrário, fazei-vos escravos uns dos outros, pela caridade.\n\n14Com efeito, toda a Lei se resume neste único mandamento: “Amarás o teu próximo como a ti mesmo”.\n\n15Mas, se vos mordeis e vos devorais uns aos outros, cuidado para não serdes consumidos uns pelos outros.\n\n16Eu vos ordeno: Procedei segundo o Espírito. Assim, não satisfareis aos desejos da carne. 17Pois a carne tem desejos contra o espírito, e o espírito tem desejos contra a carne. Há uma oposição entre carne e espírito, de modo que nem sempre fazeis o que gostaríeis de fazer.\n\n18Se, porém, sois conduzidos pelo Espírito, então não estais sob o jugo da Lei.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-06-26"
+      ],
+      "observacao": "Ciclo C."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "1Sm 3, 9; Jo 6, 68c",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Fala, Senhor, que te escuta teu servo! Tu tens palavras de vida eterna!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-06-26"
+      ],
+      "observacao": "Ciclo C."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Lc 9, 51-62",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nEstava chegando o tempo de Jesus ser levado para o céu. Então ele tomou a firme decisão de partir para Jerusalém\n52e enviou mensageiros à sua frente.\n\nEstes puseram-se a caminho e entraram num povoado de samaritanos, para preparar hospedagem para Jesus.\n53Mas os samaritanos não o receberam, pois Jesus dava a impressão de que ia a Jerusalém.\n\n54Vendo isso, os discípulos Tiago e João disseram: “Senhor, queres que mandemos descer fogo do céu para destruí-los?”\n\n55Jesus, porém, voltou-se e repreendeu-os.\n56E partiram para outro povoado.\n\n57Enquanto estavam caminhando, alguém na estrada disse a Jesus: “Eu te seguirei para onde quer que fores”.\n\n58Jesus lhe respondeu: “As raposas têm tocas e os pássaros têm ninhos; mas o Filho do Homem não tem onde repousar a cabeça”.\n\n59Jesus disse a outro: “Segue-me”.\n\nEste respondeu: “Deixa-me primeiro ir enterrar meu pai”.\n\n60Jesus respondeu: “Deixa que os mortos enterrem os seus mortos; mas tu, vai anunciar o Reino de Deus”.\n\n61Um outro ainda lhe disse: “Eu te seguirei, Senhor, mas deixa-me primeiro despedir-me dos meus familiares”.\n\n62Jesus, porém, respondeu-lhe: “Quem põe a mão no arado e olha para trás não está apto para o Reino de Deus”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-06-26"
+      ],
+      "observacao": "Ciclo C."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Dn 3, 39. 40",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Como em holocaustos de carneiros e de touros, como milhares de gordos cordeiros. Seja este o sacrifício na tua presença, hoje, pois para os que confiam em ti não há desilusão.",
+      "textoLatim": "Sicut in holocáusto aríetum et taurórum, et sicut in míllibus agnórum pínguium: sic fiat sacrifícium nostrum in conspéctu tuo hódie, ut pláceat tibi: quia non est confúsio confidéntibus in te Dómine. (Dan. 3, 40)",
+      "melodia": "https://gradualromano.com.br/a/13o-domingo-do-tempo-comum-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-06-26"
+      ],
+      "observacao": "Não consta no HTML de 2021-06-27."
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Ó Deus, que nos assegurais os frutos dos vossos sacramentos, concedei que o povo reunido para vos servir corresponda à santidade dos vossos dons. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-06-27",
+        "2022-06-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 102, 1",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Bendize, ó minha alma, ao Senhor e todo meu ser, seu santo nome!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-06-27",
+        "2022-06-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 17, 20-21",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Pai, eu vos rogo por eles, para que sejam um em nós, a fim de que o mundo creia que me enviastes, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-06-27",
+        "2022-06-26"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 30, 3ab",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Inclinai o vosso ouvido para mim; apressai-vos, ó Senhor, em socorrer-me!",
+      "textoLatim": "Inclína aurem tuam, accélera, ut éruas nos. (Ps. 30, 3ab; ℣. Ps. 30, 2. 3cd. 6. 7. 8ab. 8c-9. 20ab. 20cd. 21ab. 21cd. 24. 25)",
+      "melodia": "https://gradualromano.com.br/a/13o-domingo-do-tempo-comum-comunhao-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-06-26"
+      ],
+      "observacao": "Gradual próprio do ciclo C (prova na féria irmã tc-s13-qua, ev. 2025-07-02, ciclo C). O HTML de 2021-06-27 (ciclo B) não traz o gradual da comunhão. A URL do Gradual está rotulada “-a” (possível imprecisão do site)."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Ó Deus, o Corpo e o Sangue de Jesus Cristo, que oferecemos em sacrifício e recebemos em comunhão, nos transmitam uma vida nova, para que, unidos a vós pela caridade que não passa, possamos produzir frutos que permaneçam. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-06-27",
+        "2022-06-26"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2022-06-26",
+      "slot": "antifona_comunhao",
+      "descricao": "Antífona da comunhão (gradual) é própria do ciclo C (Sl 30, 3ab); registrada com ciclo C. O HTML de 2021 (ciclo B) não a traz."
+    },
+    {
+      "data": "2024-06-30",
+      "slot": "",
+      "descricao": "Nas ocorrências com HTML (2021–2026) o dia é dia-título em ciclo B (2021) e C (2022); nos anos de ciclo A a 13ª Semana do Tempo Comum não é dia-título (dia suprimido). Criados apenas os ciclos B e C."
+    }
+  ]
+}

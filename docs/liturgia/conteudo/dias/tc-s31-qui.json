@@ -1,0 +1,267 @@
+{
+  "slug": "tc-s31-qui",
+  "nome": "Quinta-feira da 31ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 37, 22-23",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Não me abandoneis, Senhor, meu Deus, nem fiqueis longe de mim! Vinde em meu auxílio, ó Senhor, força da minha salvação!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-06"
+      ],
+      "observacao": "Extensão do 31º Domingo do TC (féria); base da extensão da 31ª semana."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 37, 22-23; Cf. LH: Sl 37, 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Não me abandoneis, Senhor, meu Deus, nem fiqueis longe de mim! Vinde em meu auxílio, ó Senhor, força da minha salvação! Sl. Repreendei-me, Senhor, mas sem ira; corrigi-me, mas não com furor!",
+      "textoLatim": "Ne derelínquas me, Dómine, Deus meus, ne discédas a me: inténde in adiutórium meum, Dómine virtus salútis meae. Ps. Dómine, ne in furóre tuo árguas me: neque in ira tua corrípias me. (Ps. 37, 22. 23 et 2)",
+      "melodia": "https://gradualromano.com.br/a/31o-domingo-do-tempo-comum-entrada-c",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus de poder e misericórdia, que concedeis a vossos filhos e filhas o dom de vos servir como devem, fazei que corramos livremente ao encontro das vossas promessas. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Rm 14, 7-12",
+      "titulo": "Leitura da Carta de São Paulo aos Romanos",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Romanos\n\nIrmãos, 7ninguém dentre nós vive para si mesmo ou morre para si mesmo. 8Se estamos vivos, é para o Senhor que vivemos; se morremos, é para o Senhor que morremos. Portanto, vivos ou mortos, pertencemos ao Senhor. 9Cristo morreu e ressuscitou exatamente para isto, para ser o Senhor dos mortos e dos vivos. 10E tu, por que julgas o teu irmão? Ou, mesmo, por que desprezas o teu irmão? Pois é diante do tribunal de Deus que todos compareceremos. 11Com efeito, está escrito: “Por minha vida, diz o Senhor, todo joelho se dobrará diante de mim e toda língua glorificará a Deus”. 12Assim, cada um de nós prestará contas de si mesmo a Deus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-06"
+      ],
+      "observacao": "Ferial I. Variante II pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 26(27), 1. 4. 13-14 (R. 13)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Sei que a bondade do Senhor eu hei de ver, na terra dos viventes.",
+      "texto": "O Senhor é minha luz e salvação; de quem eu terei medo? O Senhor é a proteção da minha vida; perante quem eu tremerei?\nAo Senhor eu peço apenas uma coisa, e é só isto que eu desejo: habitar no santuário do Senhor por toda a minha vida; saborear a suavidade do Senhor e contemplá-lo no seu templo.\nSei que a bondade do Senhor eu hei de ver na terra dos viventes. Espera no Senhor e tem coragem, espera no Senhor!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/ByZjoTKM-7w?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-06"
+      ],
+      "observacao": "Ferial I. Variante II pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Fl 3, 3-8a",
+      "titulo": "Leitura da Carta de São Paulo aos Filipenses",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Filipenses\n\nIrmãos, 3os verdadeiros circuncidados somos nós, que prestamos culto pelo Espírito de Deus, colocamos a nossa glória em Cristo Jesus e não pomos confiança na carne. 4Aliás, também eu poderia pôr minha confiança na carne. Pois, se algum outro pensa que pode confiar na carne, eu mais ainda. 5Fui circuncidado no oitavo dia, sou da raça de Israel, da tribo de Benjamim, hebreu filho de hebreus. Em relação à Lei, fariseu, 6pelo zelo, perseguidor da Igreja de Deus; quanto à justiça que vem da Lei, sempre irrepreensível. 7Mas essas coisas, que eram vantagens para mim, considerei-as como perda, por causa de Cristo. 8aNa verdade, considero tudo como perda diante da vantagem suprema que consiste em conhecer a Cristo Jesus, meu Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-07",
+        "2022-11-03"
+      ],
+      "observacao": "Ferial II. Confirmado em 2022-11-03 (memória facultativa de São Martinho de Lima; leituras ferais)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 104(105), 2-3. 4-5. 6-7 (R. 3b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Exulte o coração dos que buscam o Senhor!",
+      "texto": "Cantai, entoai salmos para ele, publicai todas as suas maravilhas! Gloriai-vos em seu nome que é santo, exulte o coração que busca a Deus!\nProcurai o Senhor Deus e seu poder, buscai constantemente a sua face! Lembrai as maravilhas que ele fez, seus prodígios e as palavras de seus lábios!\nDescendentes de Abraão, seu servidor, e filhos de Jacó, seu escolhido, ele mesmo, o Senhor, é nosso Deus, vigoram suas leis em toda a terra.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/eo5ZOG-C0H4?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-07",
+        "2022-11-03"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 11, 28",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Vinde a mim, todos vós que estais cansados, e descanso eu vos darei, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 15, 1-10",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 1os publicanos e pecadores aproximavam-se de Jesus para o escutar. 2Os fariseus, porém, e os mestres da Lei criticavam Jesus. “Este homem acolhe os pecadores e faz refeição com eles”.\n\n3Então Jesus contou-lhes esta parábola: 4“Se um de vós tem cem ovelhas e perde uma, não deixa as noventa e nove no deserto, e vai atrás daquela que se perdeu, até encontrá-la? 5Quando a encontra, coloca-a nos ombros com alegria, 6e, chegando a casa, reúne os amigos e vizinhos, e diz: ‘Alegrai-vos comigo! Encontrei a minha ovelha que estava perdida!’ 7Eu vos digo: Assim haverá no céu mais alegria por um só pecador que se converte, do que por noventa e nove justos que não precisam de conversão.\n\n8E se uma mulher tem dez moedas de prata e perde uma, não acende uma lâmpada, varre a casa e a procura cuidadosamente, até encontrá-la? 9Quando a encontra, reúne as amigas e vizinhas, e diz: ‘Alegrai-vos comigo! Encontrei a moeda que tinha perdido!’ 10Por isso, eu vos digo, haverá alegria entre os anjos de Deus por um só pecador que se converte”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Seja este sacrifício para vós, Senhor, uma oferenda pura e, para nós, fonte generosa de vossa santa misericórdia. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 15, 11",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Vós me ensinastes o caminho para a vida, junto a vós, Senhor, felicidade sem limites.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Jo 6, 57",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Como o Pai, que vive, me enviou, e eu vivo pelo Pai, assim também quem de mim se alimenta viverá por mim, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-06"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Lc 15, 10",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Haverá alegria entre os Anjos de Deus por um só pecador que se converte.",
+      "textoLatim": "Dico vobis, gáudium est ángelis Dei super uno peccatóre paeniténtiam agénte. (Lc. 15, 10; ℣. Ps. 31, 1. 2. 5ab. 5cd. 7. 8. 10. 11)",
+      "melodia": "https://gradualromano.com.br/a/31o-domingo-do-tempo-comum-comunhao-feria-5-custom-2",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-06"
+      ],
+      "observacao": "Gradual próprio da féria (5ª feira), distinto da antífona da comunhão do domingo."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Cresça em nós, Senhor, a ação da vossa graça, para que, refeitos pelos vossos sacramentos, sejamos preparados para alcançar o que prometem. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-06"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

@@ -1,0 +1,79 @@
+{
+  "slug": "pas-s4-qua",
+  "nome": "Quarta-feira da 4ª Semana da Páscoa",
+  "atualizadoEm": "2026-10-09",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "At 12, 24-13, 5a",
+      "titulo": "Leitura dos Atos dos Apóstolos",
+      "refrao": "",
+      "texto": "Leitura dos Atos dos Apóstolos\n\nNaqueles dias, 24a palavra do Senhor crescia e se espalhava cada vez mais. 25Barnabé e Saulo, tendo concluído seu ministério, voltaram de Jerusalém, trazendo consigo João, chamado Marcos.\n\n13, 1Na Igreja de Antioquia, havia profetas e doutores. Eram eles: Barnabé, Simeão, chamado o Negro, Lúcio de Cirene, Manaém, que fora criado junto com Herodes, e Saulo.\n\n2Um dia, enquanto celebravam a liturgia, em honra do Senhor, e jejuavam, o Espírito Santo disse: “Separai para mim Barnabé e Saulo, a fim de fazerem o trabalho para o qual eu os chamei”. 3Então eles jejuaram e rezaram, impuseram as mãos sobre Barnabé e Saulo, e deixaram-nos partir.\n\n4Enviados pelo Espírito Santo, Barnabé e Saulo desceram a Selêucia e daí navegaram para Chipre. 5aQuando chegaram a Salamina, começaram a anunciar a Palavra de Deus nas sinagogas dos judeus. Eles tinham João como ajudante.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": ["2026-04-29"],
+      "observacao": "Leitura ferial da Quarta-feira da 4ª Semana da Páscoa (memória de Santa Catarina de Sena assume as antífonas/orações)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 66(67), 2-3. 5. 6 e 8 (R. 4)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Que as nações vos glorifiquem ó Senhor, que todas as nações vos glorifiquem.",
+      "texto": "Que Deus nos dê a sua graça e sua bênção, e sua face resplandeça sobre nós! Que na terra se conheça o seu caminho e a sua salvação por entre os povos.\nExulte de alegria a terra inteira, pois julgais o universo com justiça; os povos governais com retidão, e guiais, em toda a terra, as nações.\nQue as nações vos glorifiquem, ó Senhor, que todas as nações vos glorifiquem! Que o Senhor e nosso Deus nos abençoe, e o respeitem os confins de toda a terra!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/QdHn7lLh6rU?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": ["2026-04-29"],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 8, 12",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Eu sou a luz do mundo; aquele que me segue não caminha entre as trevas, mas terá a luz da vida.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": ["2026-04-29"],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 12, 44-50",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\nNaquele tempo, 44Jesus exclamou em alta voz: “Quem crê em mim não é em mim que crê, mas naquele que me enviou. 45Quem me vê, vê aquele que me enviou. 46Eu vim ao mundo como luz, para que todo aquele que crê em mim não permaneça nas trevas. 47Se alguém ouvir as minhas palavras e não as observar, eu não o julgo, porque eu não vim para julgar o mundo, mas para salvá-lo. 48Quem me rejeita e não aceita as minhas palavras já tem o seu juiz: a palavra que eu falei o julgará no último dia. 49Porque eu não falei por mim mesmo, mas o Pai, que me enviou, ele é quem me ordenou o que eu devia dizer e falar. 50Eu sei que o seu mandamento é vida eterna. Portanto, o que eu digo, eu o digo conforme o Pai me falou”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": ["2026-04-29"],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-04-29",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras ferais (At 12,24-13,5a / Sl 66 / Jo 8,12 / Jo 12,44-50) atribuídas à féria pas-s4-qua; a memória de Santa Catarina de Sena tem antífonas/orações próprias."
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "slug": "santos-paulo-miki-e-companheiros-martires",
+  "nome": "Santos Paulo Miki e Companheiros, mártires",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona de entrada (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Alegram-se nos céus os santos que seguiram os passos de Cristo. Por seu amor derramaram o próprio sangue; por isso, com ele exultam eternamente.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-06",
+        "2026-02-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona de entrada (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Por causa do Senhor homens santos derramaram seu sangue glorioso, amaram Cristo em sua vida e, na sua morte, o imitaram; por isso, mereceram coroas de vitória.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-06",
+        "2026-02-06"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 67, 4 e 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Mas os justos se alegram na presença do Senhor rejubilam satisfeitos e exultam de alegria! Sl. Eis que Deus se põe de pé, e os inimigos se dispersam! Fogem longe de sua face os que odeiam o Senhor!",
+      "textoLatim": "Iusti epuléntur, et exsúltent in conspéctu Dei: delecténtur in laetítia. Ps. Exsúrgat Deus, et dissipéntur inimíci eius: et fúgiant qui odérunt eum, a fácie eius. (Ps. 67, 4 et 2)",
+      "melodia": "https://gradualromano.com.br/a/sao-paulo-miki-e-companheiros-martires-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-06",
+        "2026-02-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, força de todos os santos, que, pelo martírio da cruz, chamastes à verdadeira vida São Paulo Miki e seus companheiros, concedei-nos, por sua intercessão, perseverar até a morte firmes na fé que professamos. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-06",
+        "2026-02-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 123, 7",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Nossa alma como um pássaro escapou do laço que lhe armara o caçador; o laço arrebentou-se de repente, e assim nós conseguimos libertar-nos.",
+      "textoLatim": "Anima nostra, sicut passer, erépta est de láqueo venántium: láqueus contrítus est, et nos liberáti sumus. (Ps. 123, 7)",
+      "melodia": "https://gradualromano.com.br/a/sao-paulo-miki-e-companheiros-martires-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-06",
+        "2026-02-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Pai santo, aceitai as oferendas que vos apresentamos na comemoração dos santos mártires e a nós, vossos servos e servas, concedei a graça de permanecer firmes na confissão do vosso nome. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-06",
+        "2026-02-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 22, 28-30",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Vós ficastes comigo em minhas provações. Por isso vos confio o reino. Vós havereis de comer e beber à minha mesa no meu reino, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-06",
+        "2026-02-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Como é grande a recompensa dos santos junto de Deus: eles morreram por Cristo, e vivem eternamente.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-06",
+        "2026-02-06"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Lc 12, 4",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "A vós, meus amigos, eu digo: não tenhais medo dos que vos perseguem.",
+      "textoLatim": "Dico autem vobis amícis meis: ne terreámini ab his, qui vos persequúntur. (Lc. 12, 4; ℣. Ps. 33, 2. 6. 16. 18. 19. 20. 21. 23)",
+      "melodia": "https://gradualromano.com.br/a/sao-paulo-miki-e-companheiros-martires-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-06",
+        "2026-02-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Ó Deus, manifestastes de modo admirável o mistério da cruz em vossos mártires, concedei-nos benigno que, fortalecidos por este sacrifício, permaneçamos fielmente unidos a Cristo e trabalhemos na Igreja para a salvação de todos. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-06",
+        "2026-02-06"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-02-06",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras ferais do dia (Eclo 47,2-13 / Sl 17 / Lc 8,15 / Mc 6,14-29) atribuídas à féria tc-s4-sex; o santo tem só antífonas/orações próprias. Confirmado por 2022-02-04 (féria pura, mesmas leituras)."
+    },
+    {
+      "data": "2025-02-06",
+      "slot": "",
+      "descricao": "Memória celebrada também em 2025 (ferial I); antífonas/orações próprias conferem. Leituras são FERAIS (Hb 12 / Mc 6,7-13) → féria tc-s4-qui."
+    }
+  ]
+}

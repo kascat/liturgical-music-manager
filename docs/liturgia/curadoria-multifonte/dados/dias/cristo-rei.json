@@ -1,0 +1,439 @@
+{
+  "slug": "cristo-rei",
+  "nome": "Nosso Senhor Jesus Cristo, Rei do Universo",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Ap 5, 12; 1, 6",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "O Cordeiro imolado é digno de receber o poder, a riqueza, a sabedoria e a força, a honra, a glória e o louvor, a ele glória e poder, pelos séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Ap 5, 12; 1, 6; Cf. LH: Sl 71, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "O Cordeiro imolado é digno de receber o poder, a riqueza, a sabedoria e a força, a honra, a glória e o louvor, a ele glória e poder, pelos séculos dos séculos. Sl. Dai ao Rei vossos poderes, Senhor Deus, vossa justiça ao descendente da realeza!",
+      "textoLatim": "Dignus est Agnus, qui occísus est, accípere virtútem, et divinitátem, et sapiéntiam, et fortitúdinem, et honórem. Ipsi glória et impérium in saécula saeculórum. Ps. Deus, iudícium tuum regi da: et iustítiam tuam Fílio Regis. (Apoc. 5, 12 et 1, 6; Ps. 71)",
+      "melodia": "https://gradualromano.com.br/antifona?celebracao=Nosso%20Senhor%20Jesus%20Cristo%2C%20Rei%20do%20Universo%2C%20Solenidade&tipo=entrada&origem=romano&incipit=Dignus%20est%20Agnus%2C%20qui%20occ%C3%ADsus%20est%2C",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Deus eterno e todo-poderoso, que quisestes restaurar todas as coisas em vosso amado Filho, Rei do universo, concedei benigno que todas as criaturas, libertas da escravidão, sirvam à vossa majestade e vos glorifiquem sem cessar. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "2Sm 5, 1-3",
+      "titulo": "Leitura do Segundo Livro de Samuel",
+      "refrao": "",
+      "texto": "Leitura do Segundo Livro de Samuel\n\nNaqueles dias, 1todas as tribos de Israel vieram encontrar-se com Davi em Hebron e disseram-lhe: “Aqui estamos. Somos teus ossos e tua carne. 2Tempo atrás, quando Saul era nosso rei, eras tu que dirigias os negócios de Israel. E o Senhor te disse: ‘Tu apascentarás o meu povo Israel e serás o seu chefe’”.\n\n3Vieram, pois, todos os anciãos de Israel até ao rei em Hebron. O rei Davi fez com eles uma aliança em Hebron, na presença do Senhor, e eles o ungiram rei de Israel.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-23"
+      ],
+      "observacao": "Ciclo A/B/C: registrado o C (2025). Anos A (Ez 34) e B (Dn 7) pendentes."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Sl 121(122), 1-2. 4-5 (R. cf. 1)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Quanta alegria e felicidade: vamos à casa do Senhor!",
+      "texto": "Que alegria, quando ouvi que me disseram: “Vamos à casa do Senhor!” E agora nossos pés já se detêm, Jerusalém, em tuas portas.\nPara lá sobem as tribos de Israel, as tribos do Senhor. Para louvar, segundo a lei de Israel, o nome do Senhor. A sede da justiça lá está e o trono de Davi.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/J8DuS3xdybE?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Cl 1, 12-20",
+      "titulo": "Leitura da Carta de São Paulo aos Colossenses",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Colossenses\n\nIrmãos: 12Com alegria dai graças ao Pai, que vos tornou capazes de participar da luz, que é a herança dos santos. 13Ele nos libertou do poder das trevas e nos recebeu no reino de seu Filho amado, 14por quem temos a redenção, o perdão dos pecados. 15Ele é a imagem do Deus invisível, o primogênito de toda a criação, 16pois por causa dele foram criadas todas as coisas no céu e na terra, as visíveis e as invisíveis, tronos e dominações, soberanias e poderes. Tudo foi criado por meio dele e para ele.\n\n17Ele existe antes de todas as coisas e todas têm nele a sua consistência. 18Ele é a Cabeça do Corpo, isto é, da Igreja. Ele é o Princípio, o Primogênito dentre os mortos; de sorte que em tudo ele tem a primazia, 19porque Deus quis habitar nele com toda a sua plenitude 20e por ele reconciliar consigo todos os seres, os que estão na terra e no céu, realizando a paz pelo sangue da sua cruz.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Mc 11, 9. 10",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "É bendito aquele que vem vindo, que vem vindo em nome do Senhor; e o Reino que vem seja bendito; ao que vem e a seu Reino, o louvor!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Lc 23, 35-43",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Naquele tempo, 35os chefes zombavam de Jesus dizendo: “A outros ele salvou. Salve-se a si mesmo, se, de fato, é o Cristo de Deus, o Escolhido!”\n\n36Os soldados também caçoavam dele; aproximavam-se, ofereciam-lhe vinagre, 37e diziam: “Se és o rei dos judeus, salva-te a ti mesmo!”\n\n38Acima dele havia um letreiro: “Este é o Rei dos Judeus”.\n\n39Um dos malfeitores crucificados o insultava, dizendo: “Tu não és o Cristo? Salva-te a ti mesmo e a nós!”\n\n40Mas o outro o repreendeu, dizendo: “Nem sequer temes a Deus, tu que sofres a mesma condenação? 41Para nós, é justo, porque estamos recebendo o que merecemos; mas ele não fez nada de mal”. 42E acrescentou: “Jesus, lembra-te de mim, quando entrares no teu reinado”. 43Jesus lhe respondeu: “Em verdade eu te digo: ainda hoje estarás comigo no Paraíso”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-23"
+      ],
+      "observacao": "Ciclo A/B/C: registrado o C (2025)."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 2, 8",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Podes pedir-me, e em resposta eu te darei por tua herança os povos todos e as nações, e há de ser a terra inteira o teu domínio.",
+      "textoLatim": "Postula a me, et dabo tibi Gentes hereditátem tuam, et possessiónem tuam términos terrae. (Ps. 2, 8)",
+      "melodia": "https://gradualromano.com.br/antifona?celebracao=Nosso%20Senhor%20Jesus%20Cristo%2C%20Rei%20do%20Universo%2C%20Solenidade&tipo=ofertorio&origem=romano&incipit=Postula%20a%20me%2C%20et%20dabo%20tibi",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Oferecendo-vos, Senhor, o sacrifício que reconcilia a humanidade convosco, pedimos humildemente que vosso Filho conceda a todos os povos os dons da unidade e da paz. Ele, que vive e reina pelos séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 28, 10-11",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "O Senhor em seu trono reinará para sempre; o Senhor abençoará o seu povo na paz.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-23"
+      ],
+      "observacao": "Referência da fonte trazia 'SI 28, 10-11' (typo de 'Sl'); corrigida."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 28, 10-11",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Senhor em seu trono reinará para sempre; o Senhor abençoará o seu povo na paz.",
+      "textoLatim": "Sedébit Dóminus Rex in aetérnum: Dóminus benedícet pópulo suo in pace. (Ps. 28, 10b. 11b; ℣. Ps. 28, 1. 2. 3. 4. 5. 7. 8a-9c. 10a-11a)",
+      "melodia": "https://gradualromano.com.br/antifona?celebracao=Nosso%20Senhor%20Jesus%20Cristo%2C%20Rei%20do%20Universo%2C%20Solenidade&tipo=comunhao&origem=romano&incipit=Sed%C3%A9bit%20D%C3%B3minus%20Rex%20in%20aet%C3%A9rnum%3A%20D%C3%B3minus",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Saciados com o alimento da imortalidade, nós vos pedimos, Senhor, que, gloriando-nos de obedecer aos mandamentos de Cristo, Rei do universo, possamos viver com ele eternamente no reino dos céus. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Ez 34, 11-12. 15-17",
+      "titulo": "Leitura da Profecia de Ezequiel",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Ezequiel\n\nAssim diz o Senhor Deus: “Vede! Eu mesmo vou procurar minhas ovelhas e tomar conta delas. 12Como o pastor toma conta do rebanho, de dia, quando se encontra no meio das ovelhas dispersas, assim vou cuidar de minhas ovelhas e vou resgatá-las de todos os lugares em que foram dispersadas num dia de nuvens e escuridão.\n\n15Eu mesmo vou apascentar as minhas ovelhas e fazê-las repousar — oráculo do Senhor Deus — . 16Vou procurar a ovelha perdida, reconduzir a extraviada, enfaixar a da perna quebrada, fortalecer a doente, e vigiar a ovelha gorda e forte. Vou apascentá-las conforme o direito. 17Quanto a vós, minhas ovelhas, — assim diz o Senhor Deus — eu farei justiça entre uma ovelha e outra, entre carneiros e bodes”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-11-26"
+      ],
+      "observacao": "Ciclo A."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Sl 22",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor é o pastor que me conduz; não me falta coisa alguma.",
+      "texto": "Pelos prados e campinas verdejantes ele me leva a descansar. Para as águas repousantes me encaminha, e restaura as minhas forças.\nPreparais à minha frente uma mesa, bem à vista do inimigo, e com óleo vós ungis minha cabeça; o meu cálice transborda.\nFelicidade e todo bem hão de seguir-me por toda a minha vida; e, na casa do Senhor, habitarei pelos tempos infinitos.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/w9vNxJDfHfg?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-11-26"
+      ],
+      "observacao": "Ciclo A."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "1Cor 15, 20-26. 28",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\nIrmãos: 20Na realidade, Cristo ressuscitou dos mortos como primícias dos que morreram. 21Com efeito, por um homem veio a morte, e é também por um homem que vem a ressurreição dos mortos.\n\n22Como em Adão todos morrem, assim também em Cristo todos reviverão. 23Porém, cada qual segundo uma ordem determinada: Em primeiro lugar, Cristo, como primícias; depois, os que pertencem a Cristo, por ocasião da sua vinda. 24A seguir, será o fim, quando ele entregar a realeza a Deus-Pai, depois de destruir todo principado e todo poder e força. 25Pois é preciso que ele reine, até que todos os seus inimigos estejam debaixo de seus pés. 26O último inimigo a ser destruído é a morte. 28E, quando todas as coisas estiverem submetidas a ele, então o próprio Filho se submeterá àquele que lhe submeteu todas as coisas, para que Deus seja tudo em todos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-11-26"
+      ],
+      "observacao": "Ciclo A."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Mc 11, 9. 10",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "É bendito aquele que vem vindo, que vem vindo em nome do Senhor; e o Reino que vem seja bendito; ao que vem e a seu Reino, o louvor!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-11-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Mt 25, 31-46",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Naquele tempo, disse Jesus a seus discípulos: 31“Quando o Filho do Homem vier em sua glória, acompanhado de todos os anjos, então se assentará em seu trono glorioso.\n\n32Todos os povos da terra serão reunidos diante dele, e ele separará uns dos outros, assim como o pastor separa as ovelhas dos cabritos. 33E colocará as ovelhas à sua direita e os cabritos à sua esquerda.\n\n34Então o Rei dirá aos que estiverem à sua direita: ‘Vinde, benditos de meu Pai! Recebei como herança o Reino que meu Pai vos preparou desde a criação do mundo! 35Pois eu estava com fome e me destes de comer; eu estava com sede e me destes de beber; eu era estrangeiro e me recebestes em casa; 36eu estava nu e me vestistes; eu estava doente e cuidastes de mim; eu estava na prisão e fostes me visitar’.\n\n37Então os justos lhe perguntarão: ‘Senhor, quando foi que te vimos com fome e te demos de comer? Com sede e te demos de beber? 38Quando foi que te vimos como estrangeiro e te recebemos em casa, e sem roupa e te vestimos? 39Quando foi que te vimos doente ou preso e fomos te visitar?’\n\n40Então o Rei lhes responderá: ‘Em verdade eu vos digo que todas as vezes que fizestes isso a um dos menores de meus irmãos, foi a mim que o fizestes!’\n\n41Depois o Rei dirá aos que estiverem à sua esquerda: ‘Afastai-vos de mim, malditos! Ide para o fogo eterno, preparado para o diabo e para os seus anjos. 42Pois eu estava com fome e não me destes de comer; eu estava com sede e não me destes de beber; 43eu era estrangeiro e não me recebestes em casa; eu estava nu e não me vestistes; eu estava doente e na prisão e não me fostes visitar’.\n\n44E responderão também eles: ‘Senhor, quando foi que te vimos com fome, ou com sede, como estrangeiro, ou nu, doente ou preso, e não te servimos?’\n\n45Então o Rei lhes responderá: ‘Em verdade eu vos digo: todas as vezes que não fizestes isso a um desses pequeninos, foi a mim que não o fizestes!’46Portanto, estes irão para o castigo eterno, enquanto os justos irão para a vida eterna”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-11-26"
+      ],
+      "observacao": "Ciclo A."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Dn 7, 13-14",
+      "titulo": "Leitura da Profecia de Daniel",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Daniel\n\n“Continuei insistindo na visão noturna, e eis que, entre as nuvens do céu, vinha um como filho de homem, aproximando-se do Ancião de muitos dias, e foi conduzido à sua presença.\n\n14Foram-lhe dados poder, glória e realeza, e todos os povos, nações e línguas o serviam: seu poder é um poder eterno que não lhe será tirado, e seu reino, um reino que não se dissolverá”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-11-21",
+        "2024-11-24"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Sl 92(93), 1ab. 1c-2. 5 (R. 1a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Deus é Rei e se vestiu de majestade, glória ao Senhor!",
+      "texto": "Deus é Rei e se vestiu de majestade, revestiu-se de poder e de esplendor!\nVós firmastes o universo inabalável, vós firmastes vosso trono desde a origem, desde sempre, ó Senhor, vós existis!\nVerdadeiros são os vossos testemunhos, refulge a santidade em vossa casa, pelos séculos dos séculos, Senhor!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/4puar65aCxU?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-11-21",
+        "2024-11-24"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Ap 1, 5-8",
+      "titulo": "Leitura do Livro do Apocalipse",
+      "refrao": "",
+      "texto": "Leitura do Livro do Apocalipse\n\nJesus Cristo é a testemunha fiel, o primeiro a ressuscitar dentre os mortos, o soberano dos reis da terra. A Jesus, que nos ama, que por seu sangue nos libertou dos nossos pecados 6e que fez de nós um reino, sacerdotes para seu Deus e Pai, a ele a glória e o poder, em eternidade. Amém. 7Olhai! Ele vem com as nuvens, e todos os olhos o verão, também aqueles que o traspassaram. Todas as tribos da terra baterão no peito por causa dele. Sim. Amém! 8“Eu sou o Alfa e o Ômega”, diz o Senhor Deus, “aquele que é, que era e que vem, o Todo-poderoso”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-11-21",
+        "2024-11-24"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Mc 11, 9. 10",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "É bendito aquele que vem vindo, que vem vindo em nome do Senhor; e o Reino que vem seja bendito; ao que vem e a seu Reino, o louvor!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-11-21",
+        "2024-11-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Jo 18, 33b-37",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Naquele tempo, 33bPilatos chamou Jesus e perguntou-lhe: “Tu és o rei dos judeus?” 34Jesus respondeu: “Estás dizendo isto por ti mesmo ou outros te disseram isto de mim?”\n\n35Pilatos falou: “Por acaso, sou judeu? O teu povo e os sumos sacerdotes te entregaram a mim. Que fizeste?” 36Jesus respondeu: “O meu reino não é deste mundo. Se o meu reino fosse deste mundo, os meus guardas lutariam para que eu não fosse entregue aos judeus. Mas o meu reino não é daqui”. 37Pilatos disse a Jesus: “Então tu és rei?”\n\nJesus respondeu: “Tu o dizes: eu sou rei. Eu nasci e vim ao mundo para isto: para dar testemunho da verdade. Todo aquele que é da verdade escuta a minha voz”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-11-21",
+        "2024-11-24"
+      ],
+      "observacao": "Ciclo B."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-11-23",
+      "slot": "primeira_leitura/salmo_1/segunda_leitura/aclamacao/evangelho",
+      "descricao": "Solenidade de Cristo Rei assume o dia e suprime o Domingo da 34ª Semana do TC (tc-s34-dom), que nesta data fica sem conteúdo."
+    }
+  ]
+}

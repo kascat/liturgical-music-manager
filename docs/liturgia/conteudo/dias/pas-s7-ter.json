@@ -1,0 +1,232 @@
+{
+  "slug": "pas-s7-ter",
+  "nome": "Terça-feira da 7ª Semana da Páscoa",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Ap 1, 17-18",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Eu sou o Primeiro e o Último, aquele que vive. Estive morto, mas agora estou vivo para sempre, aleluia!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 67, 8-9. 20; Cf. LH: Sl 67, 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Ó Deus, quando saístes com o povo caminhando à sua frente, habitando no meio deles, a terra estremeceu e orvalhou o próprio céu, aleluia. Sl. Eis que Deus se põe de pé, e os inimigos se dispersam! Fogem longe de sua face os que odeiam o Senhor!",
+      "textoLatim": "Deus, dum egrederéris coram pópulo tuo, allelúia, iter fáciens eis, allelúia: hábitans in illis, allelúia, allelúia. Ps. Exsúrgat Deus, et dissipéntur inimíci eius: et fúgiant, qui odérunt eum, a fácie eius. (Cf. Ps. 67, 8-9. 20 et 2)",
+      "melodia": "https://gradualromano.com.br/a/7o-domingo-da-pascoa-entrada-sexta-feira-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-19"
+      ],
+      "observacao": "O link de melodia aponta para a entrada da sexta-feira, embora seja a antífona da terça (provável reúso no Gradual Romano)."
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Deus de poder e misericórdia, nós vos pedimos que o Espírito Santo, vindo habitar em nossos corações, nos transforme em templo de sua glória. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "At 20, 17-27",
+      "titulo": "Leitura dos Atos dos Apóstolos",
+      "refrao": "",
+      "texto": "Leitura dos Atos dos Apóstolos\n\nNaqueles dias, 17de Mileto, Paulo mandou um recado a Éfeso, convocando os anciãos da Igreja. 18Quando os anciãos chegaram, Paulo disse-lhes: “Vós bem sabeis de que modo me comportei em relação a vós, durante todo o tempo, desde o primeiro dia em que cheguei à Ásia. 19Servi ao Senhor com toda a humildade, com lágrimas e no meio das provações que sofri por causa das ciladas dos judeus. 20Nunca deixei de anunciar aquilo que pudesse ser de proveito para vós, nem de vos ensinar publicamente e também de casa em casa. 21Insisti, com judeus e gregos, para que se convertessem a Deus e acreditassem em Jesus nosso Senhor.\n\n22E agora, prisioneiro do Espírito, vou para Jerusalém sem saber o que aí me acontecerá. 23Sei apenas que, de cidade em cidade, o Espírito Santo me adverte, dizendo que me aguardam cadeias e tribulações. 24Mas, de modo nenhum, considero a minha vida preciosa para mim mesmo, contanto que eu leve a bom termo a minha carreira e realize o serviço que recebi do Senhor Jesus, ou seja, testemunhar o Evangelho da graça de Deus. 25Agora, porém, tenho a certeza de que vós não vereis mais o meu rosto, todos vós entre os quais passei anunciando o Reino. 26Portanto, hoje dou testemunho diante de todos vós: eu não sou responsável se algum de vós se perder, 27pois não deixei de vos anunciar todo o projeto de Deus a vosso respeito”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-03",
+        "2026-05-19"
+      ],
+      "observacao": "Tempo Pascal: conteúdo fixo (sem variação I/II)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 67(68), 10-11. 20-21 (R. 33a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Reinos da terra, cantai ao Senhor.",
+      "texto": "Derramastes lá do alto uma chuva generosa, e vossa terra, vossa herança, já cansada, renovastes; e ali vosso rebanho encontrou sua morada; com carinho preparastes essa terra para o pobre.\nBendito seja Deus, bendito seja cada dia, o Deus da nossa salvação, que carrega os nossos fardos! Nosso Deus é um Deus que salva, é um Deus libertador; o Senhor, só o Senhor, nos poderá livrar da morte!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/4Inb3Q07pWQ?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-03",
+        "2026-05-19"
+      ],
+      "observacao": "Tempo Pascal: conteúdo fixo (sem variação I/II)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 14, 16",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Rogarei ao meu Pai e ele há de enviar-vos um outro Paráclito, que há de permanecer eternamente convosco.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-03",
+        "2026-05-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 17, 1-11a",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\nNaquele tempo, 1Jesus ergueu os olhos ao céu e disse: “Pai, chegou a hora. Glorifica o teu Filho, para que o teu Filho te glorifique a ti, 2e, porque lhe deste poder sobre todo homem, ele dê a vida eterna a todos aqueles que lhe confiaste.\n\n3Ora, a vida eterna é esta: que eles te conheçam a ti, o único Deus verdadeiro, e àquele que tu enviaste, Jesus Cristo. 4Eu te glorifiquei na terra e levei a termo a obra que me deste para fazer. 5E agora, Pai, glorifica-me junto de ti, com a glória que eu tinha junto de ti antes que o mundo existisse.\n\n6Manifestei o teu nome aos homens que tu me deste do meio do mundo. Eram teus, e tu os confiaste a mim, e eles guardaram a tua palavra. 7Agora eles sabem que tudo quanto me deste vem de ti, 8pois dei-lhes as palavras que tu me deste, e eles as acolheram, e reconheceram verdadeiramente que eu saí de ti e acreditaram que tu me enviaste.\n\n9Eu te rogo por eles. Não te rogo pelo mundo, mas por aqueles que me deste, porque são teus. 10Tudo o que é meu é teu e tudo o que é teu é meu. E eu sou glorificado neles. 11aJá não estou no mundo, mas eles permanecem no mundo, enquanto eu vou para junto de ti”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-03",
+        "2026-05-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 118, 47. 48",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Muito me alegro com os vossos mandamentos, que eu amo, amo tanto, mais que tudo! Elevarei as minhas mãos para louvar-vos e com prazer meditarei vossa vontade, aleluia.",
+      "textoLatim": "Meditábor in mandátis tuis, quae diléxi valde: et levábo manus meas ad mandáta tua, quae diléxi, allelúia. (Ps. 118, 47. 48)",
+      "melodia": "https://gradualromano.com.br/a/7o-domingo-da-pascoa-ofertorio-sexta-feira-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-19"
+      ],
+      "observacao": "O link de melodia aponta para o ofertório da sexta-feira (provável reúso no Gradual Romano)."
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Acolhei, Senhor, as preces dos fiéis com a oblação do sacrifício, para que possamos, por este serviço da nossa piedosa devoção, alcançar a glória do céu. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 14, 26",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "O Espírito Santo, que o Pai enviará em meu nome, ele vos ensinará tudo e vos recordará tudo o que vos tenho dito, diz o Senhor, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Jo 14, 26",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "O Espírito Santo, que o Pai enviará em meu nome, ele vos ensinará tudo e vos recordará tudo o que vos tenho dito, diz o Senhor, aleluia.",
+      "textoLatim": "Spíritus Sanctus docébit vos, allelúia: quaecúmque díxero vobis, allelúia, allelúia. (Io. 14, 26; ℣. Ps. 50, 3a. 9. 10. 12. 13. 15. 17. 20)",
+      "melodia": "https://gradualromano.com.br/a/6o-domingo-da-pascoa-comunhao-c",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-19"
+      ],
+      "observacao": "O link de melodia aponta para o 6º Domingo da Páscoa (ciclo C)."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Alimentados, Senhor, com os dons deste sagrado mistério, nós vos pedimos humildemente que nos faça crescer na caridade a Eucaristia que vosso Filho nos mandou celebrar em sua memória. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-19"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

@@ -1,0 +1,126 @@
+{
+  "slug": "tc-s19-seg",
+  "nome": "Segunda-feira da 19ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Ez 1, 2-5. 24-28c",
+      "titulo": "Leitura da Profecia de Ezequiel",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Ezequiel\n\n2No dia cinco do mês — esse era o quinto ano do exílio do rei Joaquim —, 3a palavra do Senhor foi dirigida a Ezequiel, filho do sacerdote Buzi, na terra dos caldeus, junto ao rio Cobar. Foi ali que a mão do Senhor esteve sobre ele. 4Eu vi que um vento impetuoso vinha do norte, uma grande nuvem envolta em claridade e relâmpagos; no meio brilhava algo como se fosse ouro incandescente. 5No centro aparecia a figura de quatro seres vivos. Este era o seu aspecto: cada um tinha a figura de homem. 24E eu ouvi o rumor de suas asas: Era como um estrondo de muitas águas, como a voz do Poderoso. Quando se moviam, o seu ruído era como o barulho de um acampamento; quando paravam, eles deixavam pender as asas. 25O ruído vinha de cima do firmamento, que estava sobre suas cabeças. 26Acima do firmamento que estava sobre as cabeças, havia algo parecido com safira, uma espécie de trono, e sobre essa espécie de trono, bem no alto, uma figura com aparência humana.\n\n27E eu vi como que um brilho de ouro incandescente, envolvendo essa figura como se fosse fogo, acima daquilo que parecia ser a cintura; abaixo daquilo que parecia ser a cintura vi algo como fogo e, em sua volta, um círculo luminoso. 28cEsse círculo luminoso tinha o mesmo aspecto do arco-íris, que se forma nas nuvens em dia de chuva. Tal era a aparência visível da glória do Senhor. Ao vê-la, caí com o rosto no chão.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-08-12"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Dt 10, 12-22",
+      "titulo": "Leitura do Livro do Deuteronômio",
+      "refrao": "",
+      "texto": "Leitura do Livro do Deuteronômio\n\nMoisés falou ao povo, dizendo: 12“E agora, Israel, o que é que o Senhor teu Deus te pede? Apenas que o temas e andes em seus caminhos; que ames e sirvas ao Senhor teu Deus, com todo o teu coração e com toda a tua alma, 13e que guardes os mandamentos e preceitos do Senhor, que hoje te prescrevo para que sejas feliz. 14Vê: é ao Senhor teu Deus que pertencem os céus, o mais alto dos céus, a terra e tudo o que nela existe. 15No entanto, foi a teus pais que o Senhor se afeiçoou e amou; e, depois deles, foi à sua descendência, isto é, a vós, que ele escolheu entre todos os povos, como hoje está provado.\n\n16Abri, pois, o vosso coração, e não endureçais mais vossa cerviz, 17porque o vosso Deus é o Deus dos deuses e o Senhor dos senhores, o Deus grande, poderoso e terrível, que não faz acepção de pessoas nem aceita suborno. 18Ele faz justiça ao órfão e à viúva, ama o estrangeiro e lhe dá alimento e roupa. 19Portanto, amai os estrangeiros, porque vós também fostes estrangeiros na terra do Egito. 20Temerás o Senhor teu Deus e só a ele servirás; a ele te apegarás e jurarás por seu nome. 21Ele é o teu louvor, ele é o teu Deus, que fez por ti essas coisas grandes e terríveis que viste com teus próprios olhos.\n\n22Ao descerem para o Egito, teus pais eram apenas setenta pessoas, e agora o Senhor teu Deus te fez tão numeroso como as estrelas do céu”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-11"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 148",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Da vossa glória estão cheios o céu e a terra.",
+      "texto": "Louvai o Senhor Deus nos altos céus, louvai-o no excelso firmamento! Louvai-o, anjos seus, todos louvai-o, louvai-o, legiões celestiais!\nReis da terra, povos todos, bendizei-o, e vós, príncipes e todos os juízes; e vós, jovens, e vós, moças e rapazes, anciãos e criancinhas, bendizei-o!\nLouvem o nome do Senhor, louvem-no todos, porque somente o seu nome é excelso! A majestade e esplendor de sua glória ultrapassam em grandeza o céu e a terra.\nEle exaltou seu povo eleito em poderio, ele é o motivo de louvor para os seus santos. É um hino para os filhos de Israel, este povo que ele ama e lhe pertence.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/CYK6RRshRTM?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-08-12"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 147(147B), 12-13. 14-15. 19-20 (R. 12a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Glorifica o Senhor, Jerusalém!",
+      "texto": "Glorifica o Senhor, Jerusalém! Ó Sião, canta louvores ao teu Deus! Pois reforçou com segurança as tuas portas, e os teus filhos em teu seio abençoou.\nA paz em teus limites garantiu e te dá como alimento a flor do trigo. Ele envia suas ordens para a terra, e a palavra que ele diz corre veloz.\nAnuncia a Jacó sua palavra, seus preceitos, suas leis a Israel. Nenhum povo recebeu tanto carinho, a nenhum outro revelou os seus preceitos.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/wHmoh7L7Vhk?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-11"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "2Ts 2, 14",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Pelo Evangelho o Pai nos chamou, a fim de alcançarmos a glória de Nosso Senhor Jesus Cristo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-08-12",
+        "2025-08-11"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 17, 22-27",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 22quando Jesus e os seus discípulos estavam reunidos na Galileia, ele lhes disse: “O Filho do Homem vai ser entregue nas mãos dos homens. 23Eles o matarão, mas no terceiro dia ele ressuscitará”. E os discípulos ficaram muito tristes. 24Quando chegaram a Cafarnaum, os cobradores do imposto do Templo aproximaram-se de Pedro e perguntaram: “O vosso mestre não paga o imposto do Templo?”\n\n25Pedro respondeu: “Sim, paga”. Ao entrar em casa, Jesus adiantou-se, e perguntou: “Simão, que te parece: Os reis da terra cobram impostos ou taxas de quem: dos filhos ou dos estranhos?” 26Pedro respondeu: “Dos estranhos!” Então Jesus disse: “Logo os filhos são livres. 27Mas, para não escandalizar essa gente, vai ao mar, lança o anzol, e abre a boca do primeiro peixe que pescares. Ali encontrarás uma moeda; pega então a moeda e vai entregá-la a eles, por mim e por ti”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-08-12",
+        "2025-08-11"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-08-11",
+      "slot": "antifona_entrada/coleta/ofertorio/sobre_oferendas/apos_comunhao",
+      "descricao": "Dia com memória de Santa Clara (ordem 40): o PT exibiu as antífonas/orações próprias da santa (gravadas em santa-clara-virgem); as de extensão (do 19º Domingo do TC) foram ancoradas na féria a partir do domingo-base (tc-s19-dom) e confirmadas por 2024-08-12 (memória facultativa, PT exibiu a féria)."
+    }
+  ]
+}

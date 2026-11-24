@@ -1,0 +1,202 @@
+{
+  "slug": "tc-s18-qui",
+  "nome": "Quinta-feira da 18ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-16",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Jr 31, 31-34",
+      "titulo": "Leitura do Livro do Profeta Jeremias",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Jeremias\n\n31“Eis que virão dias, diz o Senhor, em que concluirei com a casa de Israel e a casa de Judá uma nova aliança; 32não como a aliança que fiz com seus pais, quando os tomei pela mão para retirá-los da terra do Egito, e que eles violaram, mas eu fiz valer a força sobre eles, diz o Senhor.\n\n33Esta será a aliança que concluirei com a casa de Israel, depois desses dias, diz o Senhor: imprimirei minha lei em suas entranhas, e hei de inscrevê-la em seu coração; serei seu Deus e eles serão meu povo. 34Não será mais necessário ensinar seu próximo ou seu irmão, dizendo: ‘Conhece o Senhor!’; todos me reconhecerão, do menor ao maior deles, diz o Senhor, pois perdoarei sua maldade, e não mais lembrarei o seu pecado”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-08-08"
+      ],
+      "observacao": "Ferial II (memória de São Domingos, leituras ferais)."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Nm 20, 1-13",
+      "titulo": "Leitura do Livro dos Números",
+      "refrao": "",
+      "texto": "Leitura do Livro dos Números\n\nNaqueles dias, 1toda a comunidade dos filhos de Israel chegou ao deserto de Sin, no primeiro mês, e o povo permaneceu em Cades. Ali morreu Maria e ali mesmo foi sepultada. 2Como não havia água para o povo, este juntou-se contra Moisés e Aarão, 3e, levantando-se em motim, disseram: “Antes tivéssemos morrido, quando morreram nossos irmãos diante do Senhor! 4Para que trouxestes a comunidade do Senhor a este deserto, a fim de que morrêssemos, nós e nossos animais? 5Por que nos fizestes sair do Egito e nos trouxestes a este lugar detestável, em que não se pode semear, e que não produz figueiras, nem vinhas nem romãzeiras, e, além disso, não tem água para beber?”\n\n6Deixando a comunidade, Moisés e Aarão foram até a entrada da Tenda da Reunião, e prostraram-se com a face em terra. E a glória do Senhor apareceu sobre eles. 7O Senhor falou, então, a Moisés, dizendo: 8“Toma a tua vara e reúne o povo, tu e teu irmão Aarão; na presença deles ordenai à pedra e ela dará água. Quando fizeres sair água da pedra, dá de beber à comunidade e aos seus animais”.\n\n9Moisés tomou, então, a vara que estava diante do Senhor, como lhe fora ordenado. 10Depois, Moisés e Aarão reuniram a assembleia diante do rochedo, e Moisés lhes disse: “Ouvi, rebeldes! Poderemos, acaso, fazer sair água desta pedra para vós?”\n\n11E, levantando a mão, Moisés feriu duas vezes a rocha com a vara, e jorrou água em abundância, de modo que o povo e os animais puderam beber. 12Então o Senhor disse a Moisés e a Aarão: “Visto que não acreditastes em mim, para manifestar a minha santidade aos olhos dos filhos de Israel, não introduzireis este povo na terra que lhe vou dar”.\n\n13Estas são as águas de Meriba, onde os filhos de Israel disputaram contra o Senhor, e ele lhes manifestou a sua santidade.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-07"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 50",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Ó Senhor, criai em mim um coração que seja puro!",
+      "texto": "Criai em mim um coração que seja puro, dai-me de novo um espírito decidido. Ó Senhor, não me afasteis de vossa face, nem retireis de mim o vosso Santo Espírito!\nDai-me de novo a alegria de ser salvo e confirmai-me com espírito generoso! Ensinarei vosso caminho aos pecadores, e para vós se voltarão os transviados.\nPois não são de vosso agrado os sacrifícios, e, se oferto um holocausto, o rejeitais. Meu sacrifício é minha alma penitente, não desprezeis um coração arrependido!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/5RZmcrXsAFs?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-08-08"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 94(95), 1-2. 6-7. 8-9 (R. 8ab)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Oxalá ouvísseis hoje a sua voz: Não fecheis os corações como em Meriba.",
+      "texto": "Vinde, exultemos de alegria no Senhor, aclamemos o Rochedo que nos salva! Ao seu encontro caminhemos com louvores, e com cantos de alegria o celebremos!\nVinde adoremos e prostremo-nos por terra, e ajoelhemos ante o Deus que nos criou! Porque ele é o nosso Deus, nosso Pastor, e nós somos o seu povo e seu rebanho, as ovelhas que conduz com sua mão.\nOxalá ouvísseis hoje a sua voz: “Não fecheis os corações como em Meriba, como em Massa, no deserto, aquele dia, em que outrora vossos pais me provocaram, apesar de terem visto as minhas obras”.",
+      "textoLatim": "",
+      "video": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-07"
+      ],
+      "observacao": "Ferial I. O PT não traz vídeo do salmo neste dia."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 16, 18",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Tu és Pedro e sobre esta pedra eu irei construir minha Igreja. E as portas do inferno não irão derrotá-la!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-08-08",
+        "2025-08-07"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 16, 13-23",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 13Jesus foi à região de Cesareia de Filipe e ali perguntou aos seus discípulos: “Quem dizem os homens ser o Filho do Homem?” 14Eles responderam: “Alguns dizem que é João Batista; outros que é Elias; outros ainda, que é Jeremias ou algum dos profetas”.\n\n15Então Jesus lhes perguntou: “E vós, quem dizeis que eu sou?” 16Simão Pedro respondeu: “Tu és o Messias, o Filho do Deus vivo”. 17Respondendo, Jesus lhe disse: “Feliz és tu, Simão, filho de Jonas, porque não foi um ser humano que te revelou isso, mas o meu Pai que está no céu.\n\n18Por isso eu te digo que tu és Pedro, e sobre esta pedra construirei a minha Igreja, e o poder do inferno nunca poderá vencê-la. 19Eu te darei as chaves do Reino dos Céus: tudo o que tu ligares na terra será ligado nos céus; tudo o que tu desligares na terra será desligado nos céus”. 20Jesus, então, ordenou aos discípulos que não dissessem a ninguém que ele era o Messias. 21Jesus começou a mostrar aos seus discípulos que devia ir a Jerusalém e sofrer muito da parte dos anciãos, dos sumos sacerdotes e dos mestres da Lei, e que devia ser morto e ressuscitar no terceiro dia.\n\n22Então Pedro tomou Jesus à parte e começou a repreendê-lo, dizendo: “Deus não permita tal coisa, Senhor! Que isto nunca te aconteça!” 23Jesus, porém, voltou-se para Pedro, e disse: “Vai para longe, Satanás! Tu és para mim uma pedra de tropeço, porque não pensas as coisas de Deus, mas sim as coisas dos homens!”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-08-08",
+        "2025-08-07"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Cf. MR: Is 55, 1; Cf. LH: Sl 77, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Todos os que estais com sede vinde buscar água, diz o Senhor; quem não tem dinheiro venha também e beba com alegria. Sl. Escuta, ó meu povo, a minha Lei, ouve atento as palavras que eu te digo.",
+      "textoLatim": "Sitiéntes veníte ad aquas, dicit Dóminus: et qui non habétis prétium, veníte, et bíbite cum laetítia. Ps. Atténdite pópule meus legem meam: inclináte aurem vestram in verba oris mei. (Cf. Is. 55, 1; Ps. 77)",
+      "melodia": "https://gradualromano.com.br/a/18o-domingo-do-tempo-comum-entrada-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-08-12"
+      ],
+      "observacao": "Extensão do 18º Domingo (féria). Forma do ciclo A (melodia \"entrada-a\"); forma A provada no sábado 2023-08-12 (mesmo domingo)."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 69, 2. 3. 4; Cf. LH: Sl 65, 2. 3ab. e 3cd",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Vinde, ó Deus, em meu auxílio, sem demora, apressai-vos, ó Senhor, em socorrer-me! Que sejam confundidos e humilhados os que procuram acabar com minha vida! Sl. Que voltem para trás envergonhados os que se alegram com os males que eu padeço!",
+      "textoLatim": "Deus in adiutórium meum intende: Dómine ad adiuvándum me festína: confundántur et revereántur inimíci mei, qui quaerunt ánimam meam. Ps. Avertántur retrórsum et erubéscant, qui volunt mihi mala. (Ps. 69, 2. 3. 4)",
+      "melodia": "https://gradualromano.com.br/a/18o-domingo-do-tempo-comum-entrada-bc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-08-05"
+      ],
+      "observacao": "Extensão do 18º Domingo (féria). Forma dos ciclos B/C (melodia \"entrada-bc\"); o PT de 2021 não exibe o latim. 2021-08-05 (B)."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Ex. 32, 11. 12. 13",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Moisés, porém, suplicou ao Senhor, seu Deus, dizendo: Por que se inflama, ó Senhor, tua ira contra teu povo? Desiste do ardor de tua ira, e abandona a ameaça contra teu povo. Lembra-te de Abraão, Isaac e Israel, teus servos, aos quais juraste por ti mesmo toda esta terra. E o Senhor desistiu do mal que prometeu fazer a seu povo.",
+      "textoLatim": "Precátus est Móyses in conspéctu Dómini Dei sui, et dixit. Precátus est Móyses in conspéctu Dómini Dei sui, et dixit: quare, Dómine, irásceris in pópulo tuo? Parce irae ánimae tuae: meménto Abraham, Isaac et Iacob, quibus iurásti dare terram fluéntem lac et mel. Et placátus factus est Dóminus de malignitáte, quam dixit fácere pópulo suo. (Cf. Ex. 32, 11. 12. 13. 14)",
+      "melodia": "https://gradualromano.com.br/a/18o-domingo-do-tempo-comum-ofertorio-ab",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-08-12"
+      ],
+      "observacao": "Extensão do 18º Domingo (féria). Forma dos ciclos A/B (melodia \"ofertorio-ab\"); forma A provada no sábado 2023-08-12."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Ex. 32, 11. 12. 13",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Moisés, porém, suplicou ao Senhor, seu Deus, dizendo: Por que se inflama, ó Senhor, tua ira contra teu povo? Desiste do ardor de tua ira, e abandona a ameaça contra teu povo. Lembra-te de Abraão, Isaac e Israel, teus servos, aos quais juraste por ti mesmo toda esta terra. E o Senhor desistiu do mal que prometeu fazer a seu povo.",
+      "textoLatim": "Precátus est Móyses in conspéctu Dómini Dei sui, et dixit. Precátus est Móyses in conspéctu Dómini Dei sui, et dixit: quare, Dómine, irásceris in pópulo tuo? Parce irae ánimae tuae: meménto Abraham, Isaac et Iacob, quibus iurásti dare terram fluéntem lac et mel. Et placátus factus est Dóminus de malignitáte, quam dixit fácere pópulo suo. (Cf. Ex. 32, 11. 12. 13. 14)",
+      "melodia": "https://gradualromano.com.br/a/18o-domingo-do-tempo-comum-ofertorio-ab",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-08-05"
+      ],
+      "observacao": "Extensão do 18º Domingo (féria). Forma dos ciclos A/B (melodia \"ofertorio-ab\"). 2021-08-05 (B)."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-08-07",
+      "slot": "antifona_entrada/antifona_ofertorio",
+      "descricao": "Férial celebrada (memórias facultativas de São Sisto II e São Caetano não assumem o dia). Extensão do 18º Domingo nas formas do ciclo C: entrada 'entrada-bc' (Sl 69/65) e ofertório 'ofertorio-c' (Ex 24, 4-5). As formas dos ciclos A/B estão em tc-s18-sab/tc-s18-dom."
+    }
+  ]
+}

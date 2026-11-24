@@ -1,0 +1,399 @@
+{
+  "slug": "tc-s32-dom",
+  "nome": "Domingo da 32ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 87, 3",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Chegue à vossa presença, Senhor, a minha oração; inclinai vosso ouvido à minha prece.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-11-12",
+        "2024-11-10"
+      ],
+      "observacao": "Texto conforme a redação mais recente (2024). O HTML de 2023 traz redação anterior (“Chegue até vós a minha súplica; inclinai vosso ouvido à minha prece.”)."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 87, 3; Cf. LH: Sl 87, 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Chegue à vossa presença, Senhor, a minha oração; inclinai vosso ouvido à minha prece. Sl. A vós clamo, Senhor, sem cessar, todo o dia, e de noite se eleva até vós meu gemido.",
+      "textoLatim": "Intret orátio mea in conspéctu tuo: inclína aurem tuam ad precem meam Dómine. Ps. Dómine Deus salútis meae: in die clamávi, et nocte coram te. (Ps. 87, 3 et 2)",
+      "melodia": "https://gradualromano.com.br/a/32o-domingo-do-tempo-comum-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-11-12",
+        "2024-11-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Deus de poder e misericórdia, dignai-vos afastar de nós toda adversidade, para que, sem impedimento do corpo e do espírito, nos dediquemos com plena disposição ao vosso serviço. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-11-12",
+        "2024-11-10"
+      ],
+      "observacao": "Texto conforme a redação mais recente (2024). O HTML de 2023 traz redação anterior."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Sb 6, 12-16",
+      "titulo": "Leitura do Livro da Sabedoria",
+      "refrao": "",
+      "texto": "Leitura do Livro da Sabedoria\n\nA Sabedoria é resplandecente e sempre viçosa. Ela é facilmente contemplada por aqueles que a amam, e é encontrada por aqueles que a procuram. 13Ela até se antecipa, dando-se a conhecer aos que a desejam. 14Quem por ela madruga não se cansará, pois a encontrará sentada à sua porta. 15Meditar sobre ela é a perfeição da prudência; e quem ficar acordado por causa dela, em breve há de viver despreocupado.\n\n16Pois ela mesma sai à procura dos que a merecem, cheia de bondade, aparece-lhes nas estradas e vai ao seu encontro em todos os seus projetos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-11-12"
+      ],
+      "observacao": "Ciclo A."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Sl 62(63)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "A minh'alma tem sede de vós e vos deseja, ó Senhor!",
+      "texto": "Sois vós, ó Senhor, o meu Deus! Desde a aurora ansioso vos busco! A minh'alma tem sede de vós, minha carne também vos deseja, como terra sedenta e sem água!\n\nVenho, assim, contemplar-vos no templo, para ver vossa glória e poder. Vosso amor vale mais do que a vida: e por isso meus lábios vos louvam.\n\nQuero, pois, vos louvar pela vida, e elevar para vós minhas mãos! A minh'alma será saciada, como em grande banquete de festa; cantará a alegria em meus lábios.\n\nPenso em vós no meu leito, de noite, nas vigílias suspiro por vós! Para mim fostes sempre um socorro; de vossas asas à sombra eu exulto!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/zGq3-x_IH6w?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-11-12"
+      ],
+      "observacao": "Ciclo A. O PT traz a referência abreviada (Sl 62)."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "1Ts 4, 13-18",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Tessalonicenses",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Tessalonicenses\n\nIrmãos: não queremos deixar-vos na incerteza a respeito dos mortos, para que não fiqueis tristes como os outros, que não têm esperança. 14Se Jesus morreu e ressuscitou — e esta é nossa fé — de modo semelhante Deus trará de volta, com Cristo, os que através dele entraram no sono da morte. 15Isto vos declaramos, segundo a palavra do Senhor: nós que formos deixados com vida para a vinda do Senhor, não levaremos vantagem em relação aos que morreram.\n\n16Pois o Senhor mesmo, quando for dada a ordem, à voz do arcanjo e ao som da trombeta, descerá do céu, e os que morreram em Cristo ressuscitarão primeiro. 17Em seguida, nós, que formos deixados com vida, seremos arrebatados com eles nas nuvens, para o encontro com o Senhor, nos ares. E assim estaremos sempre com o Senhor. 18Exortai-vos, pois, uns aos outros, com essas palavras.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-11-12"
+      ],
+      "observacao": "Ciclo A."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Mt 24, 42a. 44",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "É preciso vigiar e ficar de prontidão; em que dia o Senhor há de vir, não sabeis, não!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-11-12"
+      ],
+      "observacao": "Ciclo A."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Mt 25, 1-13",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, disse Jesus a seus discípulos esta parábola: 1“O Reino dos Céus é como a história das dez jovens que pegaram suas lâmpadas de óleo e saíram ao encontro do noivo. 2Cinco delas eram imprevidentes e as outras cinco eram previdentes. 3As imprevidentes pegaram as suas lâmpadas, mas não levaram óleo consigo. 4As previdentes, porém, levaram vasilhas com óleo junto com as lâmpadas. 5O noivo estava demorando, e todas elas acabaram cochilando e dormindo. 6No meio da noite, ouviu-se um grito: ‘O noivo está chegando. Ide ao seu encontro!’ 7Então as dez jovens se levantaram e prepararam as lâmpadas.\n\n8As imprevidentes disseram às previdentes: ‘Dai-nos um pouco de óleo, porque nossas lâmpadas estão se apagando’. 9As previdentes responderam: ‘De modo nenhum, porque o óleo pode ser insuficiente para nós e para vós. É melhor irdes comprar dos vendedores’. 10Enquanto elas foram comprar óleo, o noivo chegou, e as que estavam preparadas entraram com ele para a festa de casamento. E a porta se fechou.\n\n11Por fim, chegaram também as outras jovens e disseram: ‘Senhor! Senhor! Abre-nos a porta!’ 12Ele, porém, respondeu: ‘Em verdade eu vos digo: Não vos conheço!’ 13Portanto, ficai vigiando, pois não sabeis qual será o dia, nem a hora”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-11-12"
+      ],
+      "observacao": "Ciclo A."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "1Rs 17, 10-16",
+      "titulo": "Leitura do Primeiro Livro dos Reis",
+      "refrao": "",
+      "texto": "Leitura do Primeiro Livro dos Reis\n\nNaqueles dias, 10Elias pôs-se a caminho e foi para Sarepta. Ao chegar à porta da cidade, viu uma viúva apanhando lenha. Ele chamou-a e disse: “Por favor, traze-me um pouco de água numa vasilha para eu beber”.\n\n11Quando ela ia buscar água, Elias gritou-lhe: “Por favor, traze-me também um pedaço de pão em tua mão”.\n\n12Ela respondeu: “Pela vida do Senhor, teu Deus, não tenho pão. Só tenho um punhado de farinha numa vasilha e um pouco de azeite na jarra. Eu estava apanhando dois pedaços de lenha, a fim de preparar esse resto para mim e meu filho, para comermos e depois esperar a morte”.\n\n13Elias replicou-lhe: “Não te preocupes! Vai e faze como disseste. Mas, primeiro, prepara-me com isso um pãozinho, e traze-o. Depois farás o mesmo para ti e teu filho.\n\n14Porque assim fala o Senhor, Deus de Israel: ‘A vasilha de farinha não acabará e a jarra de azeite não diminuirá, até ao dia em que o Senhor enviar a chuva sobre a face da terra’”.\n\n15A mulher foi e fez como Elias lhe tinha dito. E comeram, ele e ela e sua casa, durante muito tempo.\n\n16A farinha da vasilha não acabou nem diminuiu o óleo da jarra, conforme o que o Senhor tinha dito por intermédio de Elias.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-10"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Sl 145(146)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Bendize, minh'alma, bendize ao Senhor!",
+      "texto": "O Senhor é fiel para sempre, faz justiça aos que são oprimidos; ele dá alimento aos famintos, é o Senhor quem liberta os cativos.\n\nO Senhor abre os olhos aos cegos, o Senhor faz erguer-se o caído; o Senhor ama aquele que é justo. É o Senhor quem protege o estrangeiro. Quem ampara a viúva e o órfão mas confunde os caminhos dos maus.\n\nO Senhor reinará para sempre! Ó Sião, o teu Deus reinará para sempre e por todos os séculos!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/vtRNUfIFx7c?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-10"
+      ],
+      "observacao": "Ciclo B. O PT traz a referência abreviada (Sl 145)."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Hb 9, 24-28",
+      "titulo": "Leitura da Carta aos Hebreus",
+      "refrao": "",
+      "texto": "Leitura da Carta aos Hebreus\n\nCristo não entrou num santuário feito por mão humana, imagem do verdadeiro, mas no próprio céu, a fim de comparecer, agora, na presença de Deus, em nosso favor.\n\n25E não foi para se oferecer a si muitas vezes, como o sumo sacerdote que, cada ano, entra no Santuário com sangue alheio.\n\n26Porque, se assim fosse, deveria ter sofrido muitas vezes, desde a fundação do mundo. Mas foi agora, na plenitude dos tempos, que, uma vez por todas, ele se manifestou para destruir o pecado pelo sacrifício de si mesmo.\n\n27O destino de todo homem é morrer uma só vez, e depois vem o julgamento.\n\n28Do mesmo modo, também Cristo, oferecido uma vez por todas, para tirar os pecados da multidão, aparecerá uma segunda vez, fora do pecado, para salvar aqueles que o esperam.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-10"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Mt 5, 3",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Felizes os pobres em espírito, porque deles é o Reino dos Céus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-10"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Mc 12, 38-44",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 38Jesus dizia, no seu ensinamento, à multidão: “Tomai cuidado com os doutores da Lei! Eles gostam de andar com roupas vistosas, de ser cumprimentados nas praças públicas; 39gostam das primeiras cadeiras nas sinagogas e dos melhores lugares nos banquetes. 40Eles devoram as casas das viúvas, fingindo fazer longas orações. Por isso eles receberão a pior condenação”. 41Jesus estava sentado no Templo, diante do cofre das esmolas, e observava como a multidão depositava suas moedas no cofre. Muitos ricos depositavam grandes quantias. 42Então chegou uma pobre viúva que deu duas pequenas moedas, que não valiam quase nada. 43Jesus chamou os discípulos e disse: “Em verdade vos digo, esta pobre viúva deu mais do que todos os outros que ofereceram esmolas. 44Todos deram do que tinham de sobra, enquanto ela, na sua pobreza, ofereceu tudo aquilo que possuía para viver”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-10"
+      ],
+      "observacao": "Ciclo B. O PT indica forma mais breve: Mc 12, 41-44 (vv. 41-44 entre colchetes na fonte)."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 118, 133",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Conforme a vossa lei firmai meus passos, para que não domine em mim a iniquidade!",
+      "textoLatim": "Gressus meos dírige Dómine secúndum elóquium tuum: ut non dominétur omnis iniustítia, Dómine. (Ps. 118, 133)",
+      "melodia": "https://gradualromano.com.br/a/32o-domingo-do-tempo-comum-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-11-12",
+        "2024-11-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, olhai com benevolência para o sacrifício que apresentamos, a fim de que participemos com amor do mistério da paixão do vosso Filho. Que vive e reina pelos séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-11-12",
+        "2024-11-10"
+      ],
+      "observacao": "Texto conforme a redação mais recente (2024). O HTML de 2023 traz redação anterior."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 22, 1-2",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "O Senhor é o pastor que me conduz; não me falta coisa alguma. Pelos prados e campinas verdejantes ele me leva a descansar. Para as águas repousantes me encaminha.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-11-12",
+        "2024-11-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Lc 24, 35",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Os discípulos reconheceram o Senhor Jesus na fração do pão.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-11-12",
+        "2024-11-10"
+      ],
+      "observacao": "Texto conforme a redação mais recente (2024). O HTML de 2023 traz “ao partir o pão”.",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Mt 25, 4. 6; Cf. MR: Mt 25, 6",
+      "titulo": "Antífona da Comunhão (Gradual, ciclo A)",
+      "refrao": "",
+      "texto": "As prudentes, porém, além das suas lamparinas, levaram óleo nas vasilhas. No meio da noite, ouviu-se um alvoroço: Eis que vem o esposo, ide ao encontro do Cristo, o Senhor!",
+      "textoLatim": "Quinque prudéntes vírgines accepérunt óleum in vasis suis cum lampádibus: média autem nocte clamor factus est: Ecce sponsus venit: exíte óbviam Christo Dómino. (Mt. 25, 4. 6; ℣. Ps. 33)",
+      "melodia": "https://gradualromano.com.br/a/32o-domingo-do-tempo-comum-comunhao-a-2",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-11-12"
+      ],
+      "observacao": "Gradual próprio do ciclo A (distinto do ciclo B)."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 22, 1-2",
+      "titulo": "Antífona da Comunhão (Gradual, ciclo B)",
+      "refrao": "",
+      "texto": "O Senhor é o pastor que me conduz; não me falta coisa alguma. Pelos prados e campinas verdejantes ele me leva a descansar. Para as águas repousantes me encaminha.",
+      "textoLatim": "Dominus regit me, et nihil mihi déerit: in loco páscuae ibi me collocávit: super aquam refectiónis educávit me. (Ps. 22, 1. 2; ℣. Ps. 22, 3b. 4ab. 4cd. 5ab. 5cd. 6ab. 6cd)",
+      "melodia": "https://gradualromano.com.br/a/32o-domingo-do-tempo-comum-comunhao-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-10"
+      ],
+      "observacao": "Gradual próprio do ciclo B (distinto do ciclo A)."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Fortalecidos por este alimento sagrado nós vos damos graças, Senhor, e imploramos vossa clemência para que, pelo dom do Espírito Santo, perdure a graça da santidade naqueles que receberam a força do alto. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-11-12",
+        "2024-11-10"
+      ],
+      "observacao": "Texto conforme a redação mais recente (2024). O HTML de 2023 traz redação anterior."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2023-11-12",
+      "slot": "antifona_comunhao",
+      "descricao": "O gradual da comunhão difere entre os ciclos: ciclo A (Mt 25, 4. 6) e ciclo B (Sl 22, 1-2). Criados dois itens graduais (ciclo A e ciclo B)."
+    },
+    {
+      "data": "2024-11-10",
+      "slot": "",
+      "descricao": "Antífonas/orações comuns (ciclo *) apresentam revisão de redação entre 2023 e 2024: adotada a redação mais recente (2024), anotada a anterior em observacao."
+    },
+    {
+      "data": "2024-11-10",
+      "slot": "",
+      "descricao": "Nas ocorrências com HTML (2021–2026) o dia é dia-título em ciclo A (2023) e B (2024); não há ciclo C como dia-título. Criados os ciclos A e B."
+    }
+  ]
+}

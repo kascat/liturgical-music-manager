@@ -1,0 +1,271 @@
+{
+  "slug": "tc-s20-sex",
+  "nome": "Sexta-feira da 20ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 83, 10-11",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Olhai, ó Deus, que sois a nossa proteção, vede a face do eleito, vosso Ungido! Na verdade, um só dia em vosso templo vale mais do que milhares fora dele!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-21"
+      ],
+      "observacao": "Extensão do 20º Domingo do TC (féria). A memória de São Pio X assumiu as antífonas na fonte; item tomado da extensão do domingo (visível nas demais férias da semana)."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 83, 10-11; Cf. LH: Sl 83, 2. 3ab",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Olhai, ó Deus, que sois a nossa proteção, vede a face do eleito, vosso Ungido! Na verdade, um só dia em vosso templo vale mais do que milhares fora dele! Sl. Quão amável, ó Senhor, é vossa casa, quanto a amo, Senhor Deus do universo! Minha alma desfalece de saudades e anseia pelos átrios do Senhor!",
+      "textoLatim": "Protéctor noster áspice, Deus, et réspice in fáciem Christi tui: quia mélior est dies una in átriis tuis super míllia. Ps. Quam dilécta tabernácula tua, Dómine virtútum! Concupíscit, et déficit ánima mea in átria Dómini. (Ps. 83, 10. 11 et 2. 3)",
+      "melodia": "https://gradualromano.com.br/a/20o-domingo-do-tempo-comum-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-21"
+      ],
+      "observacao": "Extensão do 20º Domingo do TC (féria). Item tomado da extensão do domingo (visível nas demais férias da semana)."
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, preparastes para quem vos ama bens que nossos olhos não podem ver; acendei em nossos corações a chama da caridade para que, amando-vos em tudo e acima de tudo, corramos ao encontro das vossas promessas que superam todo desejo. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-21"
+      ],
+      "observacao": "Extensão do 20º Domingo do TC (féria). Item tomado da extensão do domingo (visível nas demais férias da semana)."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Rt 1, 1. 3-6. 14b-16. 22",
+      "titulo": "Início do Livro de Rute",
+      "refrao": "",
+      "texto": "Início do Livro de Rute\n\n1No tempo em que os juízes governavam, houve uma fome no país e um homem de Belém de Judá foi morar nos campos de Moab com sua mulher e seus dois filhos. 3Entretanto, morreu Elimelec, marido de Noemi, e esta ficou sozinha com seus dois filhos. 4Eles casaram-se com mulheres moabitas, uma das quais se chamava Orfa, a outra, Rute. E ali permaneceram uns dez anos. 5Depois morreram também os dois, Maalon e Quelion e a mulher ficou só, sem os dois filhos e sem o marido. 6Então ela se dispôs a voltar do campo de Moab para a sua pátria com as duas noras, porque tinha ouvido dizer que o Senhor havia olhado para o seu povo, e lhe tinha dado alimentos.\n\n14bOrfa beijou sua sogra e partiu. Rute, porém, ficou com Noemi. 15Esta disse-lhe: “Olha, tua cunhada voltou para o seu povo e para os seus deuses. Vai com ela”. 16Mas Rute respondeu: “Não insistas comigo para que te deixe e me afaste de ti. Porque para onde fores irei contigo, onde pousares, lá pousarei eu também. Teu povo será o meu povo, e o teu Deus será o meu Deus”. 22Assim Noemi voltou dos campos de Moab, acompanhada de sua nora Rute, a moabita. Regressaram a Belém, quando começava a colheita da cevada.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-08-25"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 145",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Bendize, ó minha alma, ao Senhor!",
+      "texto": "É feliz todo homem que busca seu auxílio no Deus de Jacó, e que põe no Senhor a esperança. O Senhor fez o céu e a terra, fez o mar e o que neles existe.\nFaz justiça aos que são oprimidos; ele dá alimento aos famintos, é o Senhor quem liberta os cativos.\nO Senhor abre os olhos aos cegos, o Senhor faz erguer-se o caído; o Senhor ama aquele que é justo. É o Senhor quem protege o estrangeiro.\nEle ampara a viúva e o órfão mas confunde os caminhos dos maus. O Senhor reinará para sempre! Ó Sião, o teu Deus reinará para sempre e por todos os séculos!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/UVwNEse0Azk?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-08-25"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Ez 37, 1-14",
+      "titulo": "Leitura da Profecia de Ezequiel",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Ezequiel\n\nNaqueles dias, 1a mão do Senhor estava sobre mim e, por seu espírito, ele me levou para fora e me deixou no meio de uma planície cheia de ossos, 2e me fez andar no meio deles em todas as direções. Havia muitíssimos ossos na planície e estavam ressequidos. 3Ele me perguntou: “Filho do homem, será que estes ossos podem voltar à vida?” E eu respondi: “Senhor Deus, só tu o sabes”. 4E ele me disse: “Profetiza sobre estes ossos e dize: Ossos ressequidos, escutai a palavra do Senhor! 5Assim diz o Senhor Deus a estes ossos: Eu mesmo vou fazer entrar um espírito em vós e voltareis à vida. 6Porei nervos em vós, farei crescer carne e estenderei a pele por cima. Porei em vós um espírito, para que possais voltar à vida. Assim sabereis que eu sou o Senhor”. 7Profetizei como me foi ordenado. Enquanto eu profetizava, ouviu-se primeiro um rumor e, logo, um estrondo quando os ossos se aproximaram uns dos outros. 8Olhei e vi nervos e carne crescendo sobre os ossos e, por cima, a pele que se estendia. Mas não tinham nenhum sopro de vida. 9Ele me disse: “Profetiza para o espírito, profetiza, filho do homem! Dirás ao espírito: Assim diz o Senhor Deus: Vem dos quatro ventos, ó espírito, vem soprar sobre estes mortos, para que eles possam voltar à vida”. 10Profetizei como me foi ordenado, e o espírito entrou neles. Eles voltaram à vida e puseram-se de pé: era uma imensa multidão! 11Então ele me disse: “Filho do homem, estes ossos são toda a casa de Israel. É isto que eles dizem: ‘Nossos ossos estão secos, nossa esperança acabou, estamos perdidos!’ 12Por isso, profetiza e dize-lhes: Assim fala o Senhor Deus: Ó meu povo, vou abrir as vossas sepulturas e conduzir-vos para a terra de Israel; 13e quando eu abrir as vossas sepulturas e vos fizer sair delas, sabereis que eu sou o Senhor. 14Porei em vós o meu espírito, para que vivais, e vos colocarei em vossa terra. Então sabereis que eu, o Senhor, digo e faço – oráculo do Senhor”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-21"
+      ],
+      "observacao": "Ferial II (leitura ferial, não própria do santo). Variante I pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 106(107), 2-3. 4-5. 6-7. 8-9 (R. 1)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Dai graças ao Senhor, porque ele é bom, porque eterna é a sua misericórdia!",
+      "texto": "Que o digam os libertos do Senhor, que da mão dos opressores os salvou e de todas as nações os reuniu, do Oriente, Ocidente, Norte e Sul.\nUns vagavam, no deserto, extraviados, sem acharem o caminho da cidade. Sofriam fome e também sofriam sede, e sua vida ia aos poucos definhando.\nMas gritaram ao Senhor na aflição, e ele os libertou daquela angústia. Pelo caminho bem seguro os conduziu para chegarem à cidade onde morar.\nAgradeçam ao Senhor por seu amor e por suas maravilhas entre os homens! Deu de beber aos que sofriam tanta sede e os famintos saciou com muitos bens!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/j9tsmymOUJ8?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-21"
+      ],
+      "observacao": "Ferial II (salmo ferial, não próprio do santo). Variante I pendente."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 24, 4b. 5a",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Fazei-me conhecer vossa estrada, vossa verdade me oriente e me conduza!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 22, 34-40",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 34os fariseus ouviram dizer que Jesus tinha feito calar os saduceus. Então eles se reuniram em grupo, 35e um deles perguntou a Jesus, para experimentá-lo: 36“Mestre, qual é o maior mandamento da Lei?”\n\n37Jesus respondeu: “ʽAmarás o Senhor teu Deus de todo o teu coração, de toda a tua alma, e de todo o teu entendimento!’ 38Esse é o maior e o primeiro mandamento. 39O segundo é semelhante a esse: ‘Amarás ao teu próximo como a ti mesmo’. 40Toda a Lei e os profetas dependem desses dois mandamentos”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Ó Deus, nós vos apresentamos as nossas oferendas e trocamos convosco os nossos dons: oferecendo-vos o que nos destes, esperamos receber-vos em nós. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-21"
+      ],
+      "observacao": "Extensão do 20º Domingo do TC (féria). Item tomado da extensão do domingo (visível nas demais férias da semana)."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 129, 7",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "No Senhor se encontra toda graça e copiosa redenção.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-21"
+      ],
+      "observacao": "Extensão do 20º Domingo do TC (féria)."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 6, 51",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Eu sou o pão vivo descido do céu, diz o Senhor. Quem comer deste pão viverá eternamente.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-21"
+      ],
+      "observacao": "Extensão do 20º Domingo do TC (féria).",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 21, 13",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Minha casa será chamada casa de oração, diz o Senhor; nela todo aquele que pede, recebe; quem procura, encontra e a quem bate, a porta será aberta.",
+      "textoLatim": "Domus mea, domus oratiónis vocábitur, dicit Dóminus: in ea omnis, qui petit, áccipit: et qui quaerit, ínvenit, et pulsánti aperiétur. (Mt. 21, 13; ℣. Ps. 83, 2-3a. 3b. 4. 5. 9. 10. 11)",
+      "melodia": "https://gradualromano.com.br/a/20o-domingo-do-tempo-comum-comunhao-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-21"
+      ],
+      "observacao": "Extensão do 20º Domingo do TC (féria). A fonte (dia da memória) não exibiu o gradual da comunhão da féria; assumido o do domingo, conforme padrão das férias."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Unidos a Cristo por este sacramento, humildemente imploramos vossa clemência, Senhor, para que, a ele configurados na terra, mereçamos participar de sua glória no céu. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-21"
+      ],
+      "observacao": "Extensão do 20º Domingo do TC (féria)."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-08-21",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras ferais do dia (Ez 37, 1-14 / Sl 106 / Sl 24, 4b.5a / Mt 22, 34-40) atribuídas à féria tc-s20-sex; a memória São Pio X tem só antífonas/orações próprias."
+    }
+  ]
+}

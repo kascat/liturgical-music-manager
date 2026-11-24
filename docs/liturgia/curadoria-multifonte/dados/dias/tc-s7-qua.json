@@ -1,0 +1,124 @@
+{
+  "slug": "tc-s7-qua",
+  "nome": "Quarta-feira da 7ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Eclo 4, 12-22",
+      "titulo": "Leitura do Livro do Eclesiástico",
+      "refrao": "",
+      "texto": "Leitura do Livro do Eclesiástico\n\n12A sabedoria comunica a vida a seus filhos e acolhe os que a procuram. 13Os que a amam, amam a vida; os que a procuram desde manhã cedo, serão repletos de alegria pelo Senhor. 14Quem a ela se apega, herdará a glória; para onde for, Deus o abençoará. 15Os que a veneram, prestam culto ao Santo; pois Deus ama os que a amam. 16Quem a escutar, julgará as nações; quem a ela se dedicar, viverá em segurança. 17Se alguém confiar nela, vai recebê-la em herança; e na sua posse continuarão seus descendentes.\n\n18No começo, ela o acompanha por caminhos contrários, 19trazendo-lhe temor e tremor; começa a prová-lo com a sua disciplina, até que ele a tenha em seus pensamentos e nela deponha sua confiança. 20Então voltará a ele em linha reta, o confirmará e lhe dará alegria, 21lhe revelará os seus segredos e lhe dará o tesouro da ciência e da compreensão da justiça. 22Se, porém, se desviar, ela o abandonará e o entregará às mãos de seu inimigo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-26"
+      ],
+      "observacao": "Variante ferial I (ano ímpar). Ferial II pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 118(119), 165. 168. 171. 174. 175 (R. 165a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Os que amam vossa lei têm grande paz!",
+      "texto": "Os que amam vossa lei têm grande paz, e não há nada que os faça tropeçar.\nSerei fiel à vossa lei, vossa Aliança; os meus caminhos estão todos ante vós.\nQue prorrompam os meus lábios em canções, pois me fizestes conhecer vossa vontade!\nDesejo a vossa salvação ardentemente e encontro em vossa lei minhas delícias!\nPossa eu viver e para sempre vos louvar; e que me ajudem, ó Senhor, vossos conselhos!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/dWdeqFLee2M?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-26"
+      ],
+      "observacao": "Variante ferial I (ano ímpar). Ferial II pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Tg 4, 13-17",
+      "titulo": "Leitura da Carta de São Tiago",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Tiago\n\nCaríssimos, 13e agora, vós que dizeis: “Hoje ou amanhã iremos a tal cidade, passaremos ali um ano, negociando e ganhando dinheiro”. 14No entanto, não sabeis nem mesmo o que será da vossa vida amanhã! Com efeito, não passais de uma neblina que se vê por um instante e logo desaparece.\n\n15Em vez de dizer: “Se o Senhor quiser, estaremos vivos e faremos isto ou aquilo”, 16vós vos gloriais de vossas fanfarronadas. Ora, toda a arrogância deste tipo é um mal. 17Assim, aquele que sabe fazer o bem e não o faz incorre em pecado.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-05-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 48",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Felizes os humildes de espírito porque deles é o Reino dos Céus!",
+      "texto": "Ouvi isto, povos todos do universo, muita atenção, ó habitantes deste mundo; poderosos e humildes, escutai-me, ricos e pobres, todos juntos, sede atentos!\nPor que temer os dias maus e infelizes, quando a malícia dos perversos me circunda? Por que temer os que confiam nas riquezas e se gloriam na abundância de seus bens?\nNinguém se livra de sua morte por dinheiro nem a Deus pode pagar o seu resgate. A isenção da própria morte não tem preço; não há riqueza que a possa adquirir, nem dar ao homem uma vida sem limites e garantir-lhe uma existência imortal.\nMorrem os sábios e os ricos igualmente; morrem os loucos e também os insensatos, e deixam tudo o que possuem aos estranhos.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/Fb9yuuL7yCM?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-05-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 14, 6",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Sou o Caminho, a Verdade e a Vida, ninguém vem ao Pai, senão por mim.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 9, 38-40",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 38João disse a Jesus: “Mestre, vimos um homem expulsar demônios em teu nome. Mas nós o proibimos, porque ele não nos segue”. 39Jesus disse: “Não o proibais, pois ninguém faz milagres em meu nome para depois falar mal de mim. 40Quem não é contra nós é a nosso favor”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-26"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-02-26",
+      "slot": "",
+      "descricao": "Canônico criado do zero (em 2026 a quarta da 7ª semana do TC foi suprimida pela Quaresma). Féria ferial I: Eclo 4, 12-22 / Sl 118; falta o ferial II. H1 do PT = “4ª feira da 7ª Semana do Tempo Comum”."
+    }
+  ]
+}

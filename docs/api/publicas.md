@@ -98,6 +98,35 @@ Resposta:
 `dias` traz apenas os campos usados pela tela; os demais (cantos do dia/semana, semana, dataFixa)
 são usados só no servidor para montar `grupos`.
 
+### `GET /api/dia/conteudo?data=YYYY-MM-DD[&dia=slug][&usarComum=slug][&variante=missal|gradual|gradual_simplex]`
+Liturgia do dia (conteúdo do BD `DiaConteudo`).
+- Garante o ano gerado (lazy) e resolve os dias da data em `Calendario`.
+- `dia` escolhe um dia específico (senão o de maior `ordemDestaque`).
+- Regras: **próprio do dia > Comum (`categorias`) > herança féria→domingo** (só antífonas/orações).
+- `usarComum` troca o Comum padrão (validado contra `categorias`).
+- Filtra `ciclo` (A/B/C), `ferial` (I/II) e `contextoTempo` (ex.: pascal) da data.
+- Ordena por `slot` (inclui Vigília Pascal: 7 leituras/salmos/orações, Epístola, Evangelho e extras).
+- **Não** retorna mídia (`video`/`melodia`/`partitura`); isso é do cadastro de cantos.
+- Itens mesclados trazem `origem` (`proprio|comum|domingo|principal|ad_libitum`) e
+  `fonte_reaproveitada_slug`; textos de Comum têm `(Nome)`/`(N.)` substituídos.
+- Quando o `dia` selecionado não é o de maior prioridade, os itens faltantes (leituras,
+  salmos etc.) são preenchidos pelo **dia principal** (`origem='principal'`).
+- `dimensoes.ciclo`/`dimensoes.ferial` indicam se o dia realmente varia em A/B/C e/ou
+  Par/Ímpar (para a UI exibir só o badge cabível).
+
+Resposta:
+```ts
+{
+  data, ciclo, ferial, tempo, diaPrincipal, principal, principalNome,
+  dimensoes: { ciclo: boolean, ferial: boolean },
+  dias: [{ slug, nome, tipo, ordemDestaque, categorias, comumPadrao, nomeCurto }],
+  mesclado: [{ slot, tipo, ordem, opcao, variante, uso, forma, contextoTempo, ciclo, ferial,
+               referencia, titulo, refrao, texto, textoLatim, fonte,
+               diaSlug, diaNome, origem, fonte_reaproveitada_slug }],
+  alternativas: { outrosComuns: string[], adLibitum: [] }
+}
+```
+
 ## Calendário
 
 ### `GET /api/calendario/proximos?inicio=YYYY-MM-DD&fim=YYYY-MM-DD`

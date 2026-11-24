@@ -1,0 +1,137 @@
+{
+  "slug": "tc-s32-qui",
+  "nome": "Quinta-feira da 32ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sb 7, 22–8, 1",
+      "titulo": "Leitura do Livro da Sabedoria",
+      "refrao": "",
+      "texto": "Leitura do Livro da Sabedoria\n\n7, 22Na Sabedoria há um espírito inteligente, santo, único, múltiplo, sutil, móvel, perspicaz, imaculado, lúcido, invulnerável, amante do bem, penetrante, 23desimpedido, benfazejo, amigo dos homens, constante, seguro, sem inquietação, que tudo pode, que tudo supervisiona, que penetra todos os espíritos, os inteligentes, os puros, os mais sutis.\n\n24Pois a Sabedoria é mais ágil que qualquer movimento, e atravessa e penetra tudo por causa da sua pureza. 25Ela é um sopro do poder de Deus, uma emanação pura da glória do Todo-poderoso; por isso, nada de impuro pode introduzir-se nela: 26ela é um reflexo da luz eterna, espelho sem mancha da atividade de Deus e imagem da sua bondade. 27Sendo única, tudo pode; permanecendo imutável, renova tudo; e comunicando-se às almas santas de geração em geração, forma os amigos de Deus e os profetas. 28Pois Deus ama tão somente aquele que vive com a Sabedoria. 29De fato, ela é mais bela que o sol e supera todas as constelações; comparada à luz, ela tem a primazia: 30pois a luz cede lugar à noite, ao passo que, contra a Sabedoria, o mal não prevalece. 8, 1Ela se estende com vigor de uma extremidade à outra da terra e com suavidade governa todas as coisas.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-13"
+      ],
+      "observacao": "Ferial I. Variante II pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 118(119), 89. 90. 91. 130. 135. 175 (R. 89a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "É eterna, ó Senhor, vossa palavra!",
+      "texto": "É eterna, ó Senhor, vossa palavra, ela é tão firme e estável como o céu.\nDe geração em geração, vossa verdade permanece como a terra que firmastes.\nPorque mandastes, tudo existe até agora; todas as coisas, ó Senhor, vos obedecem!\nVossa palavra, ao revelar-se, me ilumina, ela dá sabedoria aos pequeninos.\nFazei brilhar vosso semblante ao vosso servo, e ensinai-me vossas leis e mandamentos!\nPossa eu viver e para sempre vos louvar; e que me ajudem, ó Senhor, vossos conselhos!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/-d4f68YOQ68?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-13"
+      ],
+      "observacao": "Ferial I. Variante II pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Fm 1, 7-20",
+      "titulo": "Leitura da Carta de São Paulo a Filêmon",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo a Filêmon\n\nCaríssimo, 7grande alegria e consolo tive por causa de tua caridade. Os corações dos santos foram reanimados por ti, irmão. 8Por este motivo, se bem que tenha plena autoridade em Cristo para prescrever-te tua obrigação, 9prefiro fazer apenas um apelo à tua caridade.\n\nEu, Paulo, velho como estou e agora também prisioneiro de Cristo Jesus, 10faço-te um pedido em favor do meu filho que fiz nascer para Cristo na prisão, Onésimo. 11Antes, ele era inútil para ti; agora, ele é valioso para ti e para mim. 12Eu o estou mandando de volta para ti. Ele é como se fosse o meu próprio coração. 13Gostaria de tê-lo comigo, a fim de que fosse teu representante para cuidar de mim nesta prisão, que eu devo ao evangelho. 14Mas, eu não quis fazer nada sem o teu parecer, para que a tua bondade não seja forçada, mas espontânea.\n\n15Se ele te foi retirado por algum tempo, talvez seja para que o tenhas de volta para sempre, 16já não como escravo, mas, muito mais do que isso, como um irmão querido, muitíssimo querido para mim quanto mais o for para ti, tanto como pessoa humana quanto como irmão no Senhor. 17Assim, se estás em comunhão de fé comigo, recebe-o como se fosse a mim mesmo. 18Se em alguma coisa te prejudicou ou se alguma coisa te deve, põe em minha conta. 19Eu, Paulo, de meu punho o escrevo; eu o pagarei, para não dizer que tu mesmo me deves a própria vida. 20Sim, irmão, deixa que eu te explore no Senhor. Conforta em Cristo meu coração.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-14"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 145(146), 7. 8-9a. 9bc-10 (R. 5a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Feliz quem se apoia no Deus de Jacó!",
+      "texto": "O Senhor faz justiça aos que são oprimidos; ele dá alimento aos famintos, é o Senhor quem liberta os cativos.\nO Senhor abre os olhos aos cegos, o Senhor faz erguer-se o caído, o Senhor ama aquele que é justo. É o Senhor quem protege o estrangeiro;\nquem ampara a viúva e o órfão, mas confunde os caminhos dos maus. O Senhor reinará para sempre! Ó Sião, o teu Deus reinará para sempre e por todos os séculos!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/SMdWbPL0yiE?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-14"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 15, 5",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Eu sou a videira e vós sois os ramos; um fruto abundante vós haveis de dar.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 17, 20-25",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 20os fariseus perguntaram a Jesus sobre o momento em que chegaria o Reino de Deus. Jesus respondeu: “O Reino de Deus não vem ostensivamente. 21Nem se poderá dizer: ‘Está aqui’ ou ‘Está ali’, porque o Reino de Deus está entre vós”. 22E Jesus disse aos discípulos: “Dias virão em que desejareis ver um só dia do Filho do Homem e não podereis ver. 23As pessoas vos dirão: ‘Ele está ali’ ou ‘Ele está aqui’. Não deveis ir, nem correr atrás. 24Pois, como o relâmpago brilha de um lado até ao outro do céu, assim também será o Filho do Homem, no seu dia. 25Antes, porém, ele deverá sofrer muito e ser rejeitado por esta geração”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 22, 1-2",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "O Senhor é o pastor que me conduz; não me falta coisa alguma. Pelos prados e campinas verdejantes ele me leva a descansar. Para as águas repousantes me encaminha.",
+      "textoLatim": "Dominus regit me, et nihil mihi déerit: in loco páscuae ibi me collocávit: super aquam refectiónis educávit me. (Ps. 22, 1. 2; ℣. Ps. 22, 3b. 4ab. 4cd. 5ab. 5cd. 6ab. 6cd)",
+      "melodia": "https://gradualromano.com.br/a/32o-domingo-do-tempo-comum-comunhao-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-13"
+      ],
+      "observacao": "Corresponde à opção 1."
+    }
+  ],
+  "divergencias": []
+}

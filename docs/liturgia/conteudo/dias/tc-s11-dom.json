@@ -1,0 +1,367 @@
+{
+  "slug": "tc-s11-dom",
+  "nome": "Domingo da 11ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 26, 7. 9",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Escutai, Senhor, a voz do meu apelo. Sede meu amparo; não me rejeiteis, nem me abandoneis, ó Deus meu Salvador.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 26, 7. 9; Cf. LH: Sl 26, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Escutai, Senhor, a voz do meu apelo. Sede meu amparo; não me rejeiteis, nem me abandoneis, ó Deus meu Salvador. Sl. O Senhor é minha luz e salvação; de quem eu terei medo?",
+      "textoLatim": "Exáudi, Dómine, vocem meam, qua clamávi ad te: adiútor meus esto, ne derelínquas me, neque despícias me, Deus salutáris meus. Ps. Dóminus illuminátio mea, et salus mea: quem timébo? (Ps. 26, 7. 9 et 1)",
+      "melodia": "https://gradualromano.com.br/a/11o-domingo-do-tempo-comum-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, força daqueles que em vós esperam, sede favorável ao nosso apelo e, como nada podemos em nossa fraqueza, dai-nos sempre o socorro da vossa graça, para que possamos querer e agir conforme a vossa vontade, seguindo os vossos mandamentos. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Ex 19, 2-6a",
+      "titulo": "Leitura do Livro do Êxodo",
+      "refrao": "",
+      "texto": "Leitura do Livro do Êxodo\n\nNaqueles dias, os israelitas, 2partindo de Rafidim, chegaram ao deserto do Sinai, onde acamparam. Israel armou aí suas tendas, defronte da montanha. 3Moisés, então, subiu ao encontro de Deus. O Senhor chamou-o do alto da montanha, e disse: “Assim deverás falar à casa de Jacó e anunciar aos filhos de Israel: 4Vistes o que fiz aos egípcios, e como vos levei sobre asas de águia e vos trouxe a mim. 5Portanto, se ouvirdes a minha voz e guardardes a minha aliança, sereis para mim a porção escolhida dentre todos os povos, porque minha é toda a terra. 6aE vós sereis para mim um reino de sacerdotes e uma nação santa”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-14"
+      ],
+      "observacao": "1ª leitura do ciclo A."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Sl 99(100), 2. 3. 5 (R. 3c)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Nós somos o povo e o rebanho do Senhor.",
+      "texto": "Aclamai o Senhor, ó terra inteira, servi ao Senhor com alegria, ide a ele cantando jubilosos!\nSabei que o Senhor, só ele, é Deus, Ele mesmo nos fez, e somos seus, nós somos seu povo e seu rebanho.\nSim, é bom o Senhor e nosso Deus, sua bondade perdura para sempre, seu amor é fiel eternamente!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/OySA7ZrC88I?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-14"
+      ],
+      "observacao": "Salmo do ciclo A."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Rm 5, 6-11",
+      "titulo": "Leitura da Carta de São Paulo aos Romanos",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Romanos\n\nIrmãos: 6Quando éramos ainda fracos, Cristo morreu pelos ímpios, no tempo  marcado. 7Dificilmente alguém morrerá por um justo; por uma pessoa muito boa, talvez alguém se anime a morrer. 8Pois bem, a prova de que Deus nos ama é que Cristo morreu por nós, quando éramos ainda pecadores. 9Muito mais agora, que já estamos justificados pelo sangue de Cristo, seremos salvos da ira por ele.10Quando éramos inimigos de Deus, fomos reconciliados com ele pela morte do seu Filho; quanto mais agora, estando já reconciliados, seremos salvos por sua vida!\n\n11Ainda mais: Nós nos gloriamos em Deus, por nosso Senhor Jesus Cristo. É por ele que, já desde o tempo presente, recebemos a reconciliação.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-14"
+      ],
+      "observacao": "2ª leitura do ciclo A."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Mc 1, 15",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "O Reino do céu está perto! Convertei-vos, irmãos, é preciso! Crede todos no Evangelho!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-14"
+      ],
+      "observacao": "Aclamação do ciclo A."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Mt 9, 36-10, 8",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 36vendo Jesus as multidões, compadeceu-se delas, porque estavam cansadas e abatidas, como ovelhas que não têm pastor. Então disse a seus discípulos: 37”A messe é grande, mas os trabalhadores são poucos. 38Pedi pois ao dono da messe que envie trabalhadores para a sua colheita!”\n\n10, 1Jesus chamou os doze discípulos e deu-lhes poder para expulsarem os espíritos maus e para curarem todo tipo de doença e enfermidade. 2Estes são os nomes dos doze apóstolos: primeiro, Simão chamado Pedro, e André, seu irmão; Tiago, filho de Zebedeu, e seu irmão João; 3Filipe e Bartolomeu; Tomé e Mateus, o cobrador de impostos; Tiago, filho de Alfeu, e Tadeu; 4Simão, o Zelota, e Judas Iscariotes, que foi o traidor de Jesus. 5Jesus enviou estes Doze, com as seguintes recomendações: “Não deveis ir aonde moram os pagãos, nem entrar nas cidades dos samaritanos! 6Ide, antes, às ovelhas perdidas da casa de Israel! 7Em vosso caminho, anunciai: ‘O Reino dos Céus está próximo’. 8Curai os doentes, ressuscitai os mortos, purificai os leprosos, expulsai os demônios. De graça recebestes, de graça deveis dar!”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-14"
+      ],
+      "observacao": "Evangelho do ciclo A."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Ez 17, 22-24",
+      "titulo": "Leitura da Profecia de Ezequiel",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Ezequiel\n\nAssim diz o Senhor Deus: “Eu mesmo tirarei um galho da copa do cedro, do mais alto de seus ramos arrancarei um broto e o plantarei sobre um monte alto e elevado. 23Vou plantá-lo sobre o alto monte de Israel. Ele produzirá folhagem, dará frutos e se tornará um cedro majestoso. Debaixo dele pousarão todos os pássaros, à sombra de sua ramagem as aves farão ninhos. 24E todas as árvores do campo saberão que eu sou o Senhor, que abaixo a árvore alta e elevo a árvore baixa; faço secar a árvore verde e brotar a árvore seca. Eu, o Senhor, digo e faço”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-06-16",
+        "2021-06-13"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Sl 91(92)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Como é bom agradecermos ao Senhor.",
+      "texto": "Como é bom agradecermos ao Senhor e cantar salmos de louvor ao Deus Altíssimo! Anunciar pela manhã vossa bondade, e o vosso amor fiel, a noite inteira.\n\nO justo crescerá como a palmeira, florirá igual ao cedro que há no Líbano; na casa do Senhor estão plantados, nos átrios de meu Deus florescerão.\n\nMesmo no tempo da velhice darão frutos, cheios de seiva e de folhas verdejantes; e dirão: “É justo mesmo o Senhor Deus: meu Rochedo, não existe nele o mal!”",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/cWKXfoStg68?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-06-16",
+        "2021-06-13"
+      ],
+      "observacao": "Ciclo B. O PT traz a referência abreviada (Sl 91)."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "2Cor 5, 6-10",
+      "titulo": "Leitura da Segunda Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Segunda Carta de São Paulo aos Coríntios\n\nIrmãos: 6Estamos sempre cheios de confiança e bem lembrados de que, enquanto moramos no corpo, somos peregrinos longe do Senhor; 7pois caminhamos na fé e não na visão clara. 8Mas estamos cheios de confiança e preferimos deixar a moradia do nosso corpo, para ir morar junto do Senhor. 9Por isso, também nos empenhamos em ser agradáveis a ele, quer estejamos no corpo, quer já tenhamos deixado essa morada. 10Aliás, todos nós temos de comparecer às claras perante o tribunal de Cristo, para cada um receber a devida recompensa – prêmio ou castigo – do que tiver feito ao longo de sua vida corporal.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-06-16",
+        "2021-06-13"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "cf. Lc 8, 11",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Semente é de Deus a Palavra, o Cristo é o semeador; todo aquele que o encontra, vida eterna encontrou.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-06-16",
+        "2021-06-13"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Mc 4, 26-34",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 26Jesus disse à multidão: “O Reino de Deus é como quando alguém espalha a semente na terra. 27Ele vai dormir e acorda, noite e dia, e a semente vai germinando e crescendo, mas ele não sabe como isso acontece. 28A terra, por si mesma, produz o fruto: primeiro aparecem as folhas, depois vem a espiga e, por fim, os grãos que enchem a espiga. 29Quando as espigas estão maduras, o homem mete logo a foice, porque o tempo da colheita chegou”.\n\n30E Jesus continuou: “Com que mais poderemos comparar o Reino de Deus? Que parábola usaremos para representá-lo? 31O Reino de Deus é como um grão de mostarda que, ao ser semeado na terra, é a menor de todas as sementes da terra. 32Quando é semeado, cresce e se torna maior do que todas as hortaliças, e estende ramos tão grandes, que os pássaros do céu podem abrigar-se à sua sombra”.\n\n33Jesus anunciava a Palavra usando muitas parábolas como estas, conforme eles podiam compreender. 34E só lhes falava por meio de parábolas, mas, quando estava sozinho com os discípulos, explicava tudo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-06-16",
+        "2021-06-13"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 15, 7. 8",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Eu bendigo o Senhor, que me aconselha, e até de noite me adverte o coração. Tenho sempre o Senhor ante meus olhos, pois se o tenho a meu lado não vacilo.",
+      "textoLatim": "Benedícam Dóminum, qui mihi tríbuit intelléctum: providébam Deum in conspéctu meo semper: quóniam a dextris est mihi, ne commóvear. (Ps. 15, 7. 8)",
+      "melodia": "https://gradualromano.com.br/a/11o-domingo-do-tempo-comum-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Ó Deus, com estes dons alimentais nossa vida e a renovais pelo sacramento. Concedei, nós vos pedimos, que nunca falte este auxílio ao nosso corpo e à nossa alma. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 26, 4",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Ao Senhor eu peço apenas uma coisa, e é só isto que eu desejo: habitar no santuário do Senhor por toda a minha vida.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Jo 17, 11",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Pai santo, guarda-os em teu nome, aqueles que me deste, para que sejam um como nós, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-14"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 26, 4",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Ao Senhor eu peço apenas uma coisa, e é só isto que eu desejo: habitar no santuário do Senhor por toda a minha vida.",
+      "textoLatim": "Unam pétii a Dómino, hanc requíram: ut inhábitem in domo Dómini ómnibus diébus vitae meae. (Ps. 26, 4; ℣. Ps. 26, 1a. 1b. 2ab. 3ab. 9ab. 9cd. 11. 13. 14)",
+      "melodia": "https://gradualromano.com.br/a/11o-domingo-do-tempo-comum-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-14"
+      ],
+      "observacao": "Corresponde à opção 1."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Fazei, Senhor, que a sagrada comunhão nos vossos mistérios, sinal da nossa união convosco, realize a unidade na vossa Igreja. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-14"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2024-06-16",
+      "slot": "",
+      "descricao": "Dimensão 'ciclo C' sem conteúdo próprio: nas ocorrências de ciclo C (2022-06-12 e 2025-06-15) o dia é suprimido pela Solenidade da Santíssima Trindade (H1 do PT = 'Santíssima Trindade, Solenidade'), que assume o dia. Por isso não há textos próprios do 11º Domingo do TC em ciclo C a extrair. Ciclo B preenchido."
+    }
+  ]
+}

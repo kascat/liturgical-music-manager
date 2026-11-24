@@ -1,0 +1,214 @@
+{
+  "slug": "sao-joao-bosco-presbitero",
+  "nome": "São João Bosco, presbítero",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Mc 10, 14",
+      "titulo": "Antífona de entrada (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Deixai as crianças virem a mim, e não as impeçais; porque o reino de Deus pertence aos que se parecem com elas, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-31",
+        "2026-01-31"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Mt 5, 19",
+      "titulo": "Antífona de entrada (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Quem praticar e ensinar os mandamentos do Senhor, esse será grande no reino dos céus, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-31",
+        "2026-01-31"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 111, 9 e 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Ele reparte com os pobres os seus bens, permanece para sempre o bem que fez, e crescerão a sua glória e seu poder. Sl. Feliz o homem que respeita o Senhor, e que ama com carinho a sua lei!",
+      "textoLatim": "Dispérsit, dedit paupéribus: iustítia eius manet in saéculum saéculi: cornu eius exaltábitur in glória. Ps. Beátus vir qui timet Dóminum: in mandátis eius volet nimis. (Ps. 111, 9 et 1)",
+      "melodia": "https://gradualromano.com.br/a/sao-joao-bosco-presbitero-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-31",
+        "2026-01-31"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, que suscitastes o presbítero São João Bosco como pai e mestre dos jovens, concedei que, inflamados pelo mesmo fogo da caridade, possamos procurar a salvação de nossos irmãos e irmãs e colocar-nos inteiramente ao vosso serviço. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-31",
+        "2026-01-31"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 17, 3",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Ó meu Deus, sois o rochedo que me abriga, minha força e poderosa salvação, sois meu escudo e proteção: em vós espero!",
+      "textoLatim": "Factus est Dóminus firmaméntum meum, et refúgium meum, et liberátor meus: sperábo in eum. (Ps. 17, 3)",
+      "melodia": "https://gradualromano.com.br/a/sao-joao-bosco-presbitero-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-31",
+        "2026-01-31"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Na comemoração de São João Bosco, aceitai, Senhor, a oblação do vosso povo eleito e concedei que, pela participação neste mistério, nos tornemos testemunhas da vossa caridade. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-31",
+        "2026-01-31"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 18, 3",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Se não vos converterdes, e não vos tornardes como crianças, não entrareis no reino dos céus, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-31",
+        "2026-01-31"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 8, 12",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Quem me segue não andará nas trevas, mas terá a luz da vida, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-31",
+        "2026-01-31"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 25, 40. 34",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Em verdade eu vos digo: tudo o que fizestes a um destes meus irmãos mais pequeninos, foi a mim que o fizestes, diz o Senhor. Vinde, benditos do meu Pai: tomai posse do reino preparado para vós desde a origem do mundo.",
+      "textoLatim": "Amen dico vobis: quod uni ex mínimis meis fecístis, mihi fecístis: veníte benedícti Patris mei, possidéte praeparátum vobis regnum ab inítio saéculi. (Mt. 25, 40. 34; ℣. Ps. 144, 1. 5. 10. 11. 12. 13ab. 15. 16)",
+      "melodia": "https://gradualromano.com.br/a/sao-joao-bosco-presbitero-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-31",
+        "2026-01-31"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Deus todo-poderoso, esta santa refeição nos ajude para que, a exemplo de São João Bosco, manifestemos no coração e nas obras a caridade fraterna e a luz da verdade. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-01-31",
+        "2026-01-31"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-01-31",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras ferais do dia (2Sm 12,1-7a. 10-17 / Sl 50 / Jo 3,16 / Mc 4,35-41) atribuídas à féria tc-s3-sab; o santo tem só antífonas/orações próprias. Confirmado por 2022-01-29 (féria pura, mesmas leituras)."
+    },
+    {
+      "data": "2025-01-31",
+      "slot": "",
+      "descricao": "Memória celebrada também em 2025 (ferial I); antífonas/orações próprias conferem. Leituras são FERAIS (Hb 10 / Mc 4,26-34) → féria tc-s3-sex."
+    }
+  ]
+}

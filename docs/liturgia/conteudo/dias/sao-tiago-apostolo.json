@@ -1,0 +1,251 @@
+{
+  "slug": "sao-tiago-apostolo",
+  "nome": "São Tiago, apóstolo",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Mt 4, 18. 21",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Andando ao longo do mar da Galileia, Jesus viu Tiago, filho de Zebedeu, e João, seu irmão, consertando suas redes, e os chamou.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-25",
+        "2026-07-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MRQ; Cf. LH: Sl 138, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Fizestes-me conhecer, Senhor, quão grandes honras reservais aos vossos amigos, e a solidez do seu poder. Sl. Senhor, vós me sondais e conheceis, sabeis quando me sento ou me levanto.",
+      "textoLatim": "Mihi autem nimis honoráti sunt amíci tui, Deus: nimis confortátus est principátus eórum. Ps. Dómine probásti me, et cognovísti me: tu cognovísti sessiónem meam, et resurrectiónem meam. (Ps. 138, 17 et 1)",
+      "melodia": "https://gradualromano.com.br/a/sao-tiago-maior-apostolo-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-25",
+        "2026-07-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Deus eterno e todo-poderoso, que pelo sangue de São Tiago consagrastes as primícias da missão dos Apóstolos, concedei que a vossa Igreja seja confirmada pelo seu testemunho e sustentada com o auxílio da sua proteção. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-25",
+        "2026-07-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "2Cor 4, 7-15",
+      "titulo": "Leitura da Segunda Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Segunda Carta de São Paulo aos Coríntios\n\nIrmãos, 7trazemos esse tesouro em vasos de barro, para que todos reconheçam que este poder extraordinário vem de Deus e não de nós.\n\n8Somos afligidos de todos os lados, mas não vencidos pela angústia; postos entre os maiores apuros, mas sem perder a esperança; 9perseguidos, mas não desamparados; derrubados, mas não aniquilados; 10por toda parte e sempre levamos em nós mesmos os sofrimentos mortais de Jesus, para que também a vida de Jesus seja manifestada em nossos corpos. 11De fato, nós, os vivos, somos continuamente entregues à morte, por causa de Jesus, para que também a vida de Jesus seja manifestada em nossa natureza mortal. 12Assim, a morte age em nós, enquanto a vida age em vós. 13Mas, sustentados pelo mesmo espírito de fé, conforme o que está escrito: “Eu creio e, por isso, falei”, nós também cremos e, por isso, falamos, 14certos de que aquele que ressuscitou o Senhor Jesus nos ressuscitará também com Jesus e nos colocará ao seu lado, juntamente convosco. 15E tudo isso é por causa de vós, para que a abundância da graça em um número maior de pessoas faça crescer a ação de graças para a glória de Deus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-25",
+        "2026-07-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 125(126), 1-2ab. 2cd-3. 4-5. 6 (R. 5)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Os que lançam as sementes entre lágrimas, ceifarão com alegria.",
+      "texto": "Quando o Senhor reconduziu nossos cativos, parecíamos sonhar; encheu-se de sorriso nossa boca, nossos lábios, de canções.\nEntre os gentios se dizia: “Maravilhas fez com eles o Senhor!” Sim, maravilhas fez conosco o Senhor, exultemos de alegria!\nMudai a nossa sorte, ó Senhor, como torrentes no deserto. Os que lançam as sementes entre lágrimas, ceifarão com alegria.\nChorando de tristeza sairão, espalhando suas sementes; cantando de alegria voltarão, carregando os seus feixes!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/SDoWtKfxolA?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-25",
+        "2026-07-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 15, 16",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Eu vos designei para que vades e deis frutos, e o vosso fruto permaneça, assim disse o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-25",
+        "2026-07-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 20, 20-28",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 20a mãe dos filhos de Zebedeu aproximou-se de Jesus com seus filhos e ajoelhou-se com a intenção de fazer um pedido. 21Jesus perguntou: “O que tu queres?” Ela respondeu: “Manda que estes meus dois filhos se sentem, no teu Reino, um à tua direita e outro à tua esquerda”. 22Jesus, então, respondeu-lhes: “Não sabeis o que estais pedindo. Por acaso podeis beber o cálice que eu vou beber?” Eles responderam: “Podemos”. 23Então Jesus lhes disse: “De fato, vós bebereis do meu cálice, mas não depende de mim conceder o lugar à minha direita ou à minha esquerda. Meu Pai é quem dará esses lugares àqueles para os quais ele os preparou”.\n\n24Quando os outros dez discípulos ouviram isso, ficaram irritados contra os dois irmãos. 25Jesus, porém, chamou-os, e disse: “Vós sabeis que os chefes das nações têm poder sobre elas e os grandes as oprimem. 26Entre vós não deverá ser assim. Quem quiser tornar-se grande, torne-se vosso servidor; 27quem quiser ser o primeiro, seja vosso servo. 28Pois, o Filho do Homem não veio para ser servido, mas para servir e dar a sua vida como resgate em favor de muitos”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-25",
+        "2026-07-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 18, 5",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Seu som ressoa e se espalha em toda a terra, chega aos confins do universo a sua voz.",
+      "textoLatim": "In omnem terram exívit sonus eórum: et in fines orbis terrae verba eórum. (Ps. 18, 5)",
+      "melodia": "https://gradualromano.com.br/a/sao-tiago-maior-apostolo-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-25",
+        "2026-07-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, purificai-nos, pelo Batismo de sangue da paixão do vosso Filho, para que, na festa de São Tiago, o primeiro dos Apóstolos a beber o cálice do Senhor, ofereçamos um sacrifício que vos agrade. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-25",
+        "2026-07-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Beberam o cálice do Senhor e se tornaram amigos de Deus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-25",
+        "2026-07-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Jo 15, 16",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Não fostes vós que me escolhestes, diz o Senhor, mas fui eu que vos escolhi e vos designei, para irdes e para que produzais fruto e o vosso fruto permaneça.",
+      "textoLatim": "Ego vos elégi de mundo, ut eátis, et fructum afferátis: et fructus vester máneat. (Io. 15, 16; ℣. Ps. 88, 2. 4. 6. 20. 21. 22. 25. 29)",
+      "melodia": "https://gradualromano.com.br/a/sao-tiago-maior-apostolo-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-25",
+        "2026-07-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor, ajudai-nos pela intercessão do apóstolo São Tiago, em cuja festa recebemos com alegria os vossos dons sagrados. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-25",
+        "2026-07-25"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-07-25",
+      "slot": "feria",
+      "descricao": "Festa (ordemDestaque 45) assume o dia; a féria estrutural tc-s16-sab (ordem 10) fica suprimida neste ano (sem conteúdo)."
+    },
+    {
+      "data": "2025-07-25",
+      "slot": "feria",
+      "descricao": "Festa (ordemDestaque 45) assume o dia; a féria estrutural tc-s16-sex (ordem 10) fica suprimida neste ano (sem conteúdo)."
+    }
+  ]
+}

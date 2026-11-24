@@ -43,10 +43,48 @@ para corrigir o sistema. Fonte de verdade para a tabela `DiasLiturgicos` e as re
 
 ## Futuro (anotado)
 
-Percorrer todos os dias de um ano no `pocketterco` para capturar **antífonas, leituras e
-orações** (conteúdo por dia), repetindo em mais anos para datas que variam/omitidas.
+Capturar **antífonas, leituras, aclamação, salmo e orações** (conteúdo por dia), repetindo
+em mais anos para datas que variam/omitem celebrações. Fonte definida: **API
+`liturgia-diaria` v3** (estruturada; cobre 2024+ ⇒ ciclos A/B/C) + **Pocket Terço** para
+aclamação/ofertório — ver `verificacao-cnbb-pocketterco.md` e o plano
+[`../plans/conteudo-liturgico-por-dia.md`](../plans/conteudo-liturgico-por-dia.md).
 
-**A estrutura suporta esse conteúdo:** a tabela `DiaConteudo` (ciclo **A/B/C**, ferial
-**I/II**, tipo, variante) fica ligada ao dia por slug/id — ver §15 do plano
+**Dataset-base planejado:** `docs/liturgia/dias-conteudo.csv` (commitado, **sem** o campo
+`texto`) com `dia_slug,ciclo,ferial,tipo,ordem,variante,referencia,titulo,refrao,fonte,observacao`,
+em paridade com o `dias-liturgicos.csv`. Os **textos completos** (© CNBB) ficam **fora do
+git** (`data/liturgia/conteudo/textos.json` + `.db`).
+
+**A estrutura suporta esse conteúdo:** no experimento (hoje descartado) a tabela
+`DiaConteudo` (ciclo **A/B/C**, ferial **I/II**, tipo, variante) ficava ligada ao dia por
+**`diaId` (leitura/GET) + `diaSlug` (sync/paridade)** — ver §15 do plano
 `docs/plans/concluidos/dias-liturgicos-slugs-e-normalizacao.md` e o plano de execução
-`docs/plans/conteudo-liturgico-por-dia.md`. É aditivo: não muda o modelo de dias.
+`docs/plans/conteudo-liturgico-por-dia.md`. No código ativo atual (branch
+`liturgia-vinculada-ao-dia` = `main` + docs), essa tabela **não existe**; a implementação
+limpa deve recriá-la.
+
+**Abordagem vigente (09/10/2026):** a extração/associação passou a ser **100% feita pela IA,
+dia a dia, do HTML do Pocket Terço** (do mais recente ao mais antigo), gravando **um JSON
+canônico por dia litúrgico** em `docs/liturgia/conteudo/dias/<slug>.json`, com **ledger** de
+retomada. O schema ganhou **`DiaConteudo.slot`** (identificador semântico: `primeira_leitura`,
+`salmo_1`, `oracao_1`…) e os tipos **`canto`** e **`oracao`** (cânticos/orações da Vigília
+Pascal). **Processo completo:** [`conteudo/INSTRUCOES.md`](conteudo/INSTRUCOES.md) +
+[`conteudo/PROGRESSO.md`](conteudo/PROGRESSO.md).
+
+**Módulo de Liturgia (arquitetura alvo) — 2026-10-16:** a modelagem do conteúdo (dias +
+Missal/Gradual/Leccionário + **Comuns**) e o motor que resolve a liturgia por data estão
+especificados em **[`arquitetura-conteudo-liturgico.md`](arquitetura-conteudo-liturgico.md)**
+(fonte de verdade das decisões; inclui §0 de retomada). Estado da extração/import:
+[`conteudo/HANDOFF-GAPFILL.md`](conteudo/HANDOFF-GAPFILL.md).
+
+**Estado do código (2026-11-05):** o código experimental do módulo de liturgia
+(schema `DiaConteudo`, migrations, API, motor, pages, scripts) foi **descartado do working
+tree**; a branch voltou ao código da `main` (`5b750a3`). As cópias de referência estão em
+**[`referencia-codigo/`](referencia-codigo/README.md)** e o plano de reconstrução em
+**[`NOTAS-REFAZER-CODIGO.md`](NOTAS-REFAZER-CODIGO.md)**. Docs/referências seguem
+**untracked**; não rode `git clean -fd` antes de commitar/mover.
+
+**Curadoria multifonte (nova abordagem — em preparação, 2026-10-29):** staging independente para
+recurar todo o conteúdo por `slug` a partir de **várias fontes**, com JSON padronizado (proveniência,
+evidências, lacunas, conflitos) antes do import. Ponto de entrada:
+**[`curadoria-multifonte/README.md`](curadoria-multifonte/README.md)**. Não altera o canônico
+vigente até a validação/importação.

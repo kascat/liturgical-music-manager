@@ -1,0 +1,228 @@
+{
+  "slug": "adv-d19",
+  "nome": "Féria do Advento (19 de dezembro)",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Hb 10, 37",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Aquele que há de vir, chegará sem demora, e já não haverá mais temor entre nós, porque ele é o nosso Salvador.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 79, 4. 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Convertei-nos, ó Senhor Deus do universo, e sobre nós iluminai a vossa face! Se voltardes para nós, seremos salvos! Sl. Ó Pastor de Israel, prestai ouvidos. Vós, que a José apascentais qual um rebanho! Vós, que sobre os querubins vos assentais, aparecei cheio de glória e esplendor.",
+      "textoLatim": "Veni, et osténde nobis fáciem tuam, Dómine, qui sedes super Chérubim: et salvi érimus. Ps. Qui regis Israel, inténde: qui dedúcis velut ovem Ioseph. (Ps. 79, 4. 2)",
+      "melodia": "https://gradualromano.com.br/a/4o-domingo-do-advento-entrada-terca-feira-abc-entre-17-e-24-de-dezembro",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, pelo parto virginal de Maria revelastes ao mundo o esplendor da vossa glória; concedei-nos venerar com fé pura e celebrar com devoção e amor o mistério tão profundo da encarnação. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jz 13, 2-7. 24-25a",
+      "titulo": "Leitura do Livro dos Juízes",
+      "refrao": "",
+      "texto": "Leitura do Livro dos Juízes\n\nNaqueles dias, 2havia um homem de Saraá, da tribo de Dã, chamado Manué, cuja mulher era estéril. 3O anjo do Senhor apareceu à mulher e disse-lhe: “Tu és estéril e não tiveste filhos, mas conceberás e darás à luz um filho. 4Toma cuidado de não beberes vinho nem licor, de não comeres coisa alguma impura,5pois conceberás e darás à luz um filho. Sua cabeça não será tocada por navalha, porque ele será consagrado ao Senhor desde o ventre materno, e começará a libertar Israel das mãos dos filisteus”. 6A mulher foi dizer ao seu marido: “Veio visitar-me um homem de Deus, cujo aspecto era terrível como o de um anjo do Senhor. Não lhe perguntei de onde vinha nem ele me revelou o seu nome. 7Ele disse-me: ‘Conceberás e darás à luz um filho. De hoje em diante, toma cuidado para não beberes vinho nem licor, e não comeres nada de impuro, pois o menino será consagrado a Deus, desde o ventre materno até ao dia da sua morte’”. 24Ela deu à luz um filho e deu-lhe o nome de Sansão. O menino cresceu e o Senhor o abençoou. 25aO espírito do Senhor começou a agir nele no Campo de Dã.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Minha boca se encha de louvor, para que eu cante vossa glória.",
+      "texto": "Sede uma rocha protetora para mim, um abrigo bem seguro que me salve! Porque sois a minha força e meu amparo, o meu refúgio, proteção e segurança! Libertai-me, ó meu Deus, das mãos do ímpio.\nPorque sois, ó Senhor Deus, minha esperança, em vós confio desde a minha juventude! Sois meu apoio desde antes que eu nascesse, desde o seio maternal, o meu amparo.\nCantarei vossos portentos, ó Senhor, lembrarei vossa justiça sem igual! Vós me ensinastes desde a minha juventude, e até hoje canto as vossas maravilhas.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/E5aoov5MLz8?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Ó Raiz de Jessé, sinal das nações: oh, vinde livrar-nos e não tardeis mais!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 1, 5-25",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\n5Nos dias de Herodes, rei da Judeia, vivia um sacerdote chamado Zacarias, do grupo de Abia. Sua esposa era descendente de Aarão e chamava-se Isabel. 6Ambos eram justos diante de Deus e obedeciam fielmente a todos os mandamentos e ordens do Senhor. 7Não tinham filhos, porque Isabel era estéril, e os dois já eram de idade avançada.\n\n8Em certa ocasião, Zacarias estava exercendo as funções sacerdotais no Templo, pois era a vez do seu grupo. 9Conforme o costume dos sacerdotes, ele foi sorteado para entrar no Santuário, e fazer a oferta do incenso. 10Toda a assembleia do povo estava do lado de fora rezando, enquanto o incenso estava sendo oferecido.\n\n11Então apareceu-lhe o anjo do Senhor, de pé, à direita do altar do incenso. 12Ao vê-lo, Zacarias ficou perturbado e o temor apoderou-se dele. 13Mas o anjo disse: “Não tenhas medo, Zacarias, porque Deus ouviu tua súplica. Tua esposa, Isabel, vai ter um filho, e tu lhe darás o nome de João. 14Tu ficarás alegre e feliz, e muita gente se alegrará com o nascimento do menino, 15porque ele vai ser grande diante do Senhor. Não beberá vinho nem bebida fermentada e, desde o ventre materno, ficará repleto do Espírito Santo. 16Ele reconduzirá muitos do povo de Israel ao Senhor seu Deus. 17E há de caminhar à frente deles, com o espírito e o poder de Elias, a fim de converter os corações dos pais aos filhos, e os rebeldes à sabedoria dos justos, preparando para o Senhor um povo bem disposto”.\n\n18Então Zacarias perguntou ao anjo: “Como terei certeza disto? Sou velho e minha mulher é de idade avançada”. 19O anjo respondeu-lhe: “Eu sou Gabriel. Estou sempre na presença de Deus, e fui enviado para dar-te esta boa notícia. 20Eis que ficarás mudo e não poderás falar, até ao dia em que essas coisas acontecerem, porque tu não acreditaste nas minhas palavras, que hão de se cumprir no tempo certo”.\n\n21O povo estava esperando Zacarias, e admirava-se com a sua demora no Santuário. 22Quando saiu, não podia falar-lhes. E compreenderam que ele tinha tido uma visão no Santuário. Zacarias falava com sinais e continuava mudo.\n\n23Depois que terminou seus dias de serviço no Santuário, Zacarias voltou para casa. 24Algum tempo depois, sua esposa Isabel ficou grávida, e escondeu-se durante cinco meses. 25Ela dizia: “Eis o que o Senhor fez por mim, nos dias em que ele se dignou tirar-me da humilhação pública!”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Zc 9, 9a",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Enche-te de grande júbilo, filha de Sião, prorrompe em gritos, filha de Jerusalém! Eis que teu rei vem a ti; ele é justo e salvador.",
+      "textoLatim": "Exsúlta satis fília Sion, praédica fília Ierúsalem: ecce Rex tuus venit tibi sanctus, et salvátor. (Zach. 9, 9)",
+      "melodia": "https://gradualromano.com.br/a/4o-domingo-do-advento-ofertorio-terca-feira-abc-entre-17-e-24-de-dezembro",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Olhai com bondade, Senhor, os dons que trazemos ao vosso altar, e consagrai com o vosso poder o que em nossa fragilidade apresentamos. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Lc 1, 78-79",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "O Sol nascente nos veio visitar, para guiar os nossos passos no caminho da paz.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 18, 6. 7",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Armou no alto uma tenda para o sol; ele desponta no céu e se levanta como um esposo do quarto nupcial, como um herói exultante em seu caminho. De um extremo do céu põe-se a correr e vai traçando o seu rastro luminoso, até que possa chegar ao outro extremo, e nada pode fugir ao seu calor.",
+      "textoLatim": "Exsultávit ut gigas ad curréndam viam: a summo caelo egréssio eius, et occúrsus eius usque ad summum eius. (Ps. 18, 6. 7; ℣. Ps. 18, 2. 3. 4. 5. 6ab)",
+      "melodia": "https://gradualromano.com.br/a/4o-domingo-do-advento-comunhao-terca-feira-abc-entre-17-e-24-de-dezembro",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Graças vos damos, Deus todo-poderoso, pelos dons que recebemos; infundi em nós o desejo da salvação que há de vir, para que possamos celebrar de coração purificado o nascimento do nosso Salvador. Que vive e reina pelos séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-19"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

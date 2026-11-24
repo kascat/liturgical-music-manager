@@ -1,0 +1,198 @@
+{
+  "slug": "santa-agueda-virgem-e-martir",
+  "nome": "Santa Águeda, virgem e mártir",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona de entrada (Missal, opção 1)",
+      "refrao": "",
+      "texto": "A virgem forte, oferta de pureza, oblação de castidade, agora segue o Cordeiro por nós crucificado.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-05",
+        "2026-02-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona de entrada (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Feliz a virgem que, renunciando a si mesma e tomando sua cruz, imitou o Senhor, o esposo das virgens e príncipe dos mártires.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-05",
+        "2026-02-05"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR; Cf. LH: Sl 44",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Alegremo-nos todos no Senhor, celebrando este dia festivo em honra de Santa Águeda mártir; os Anjos se alegram conosco e dão glória ao Filho de Deus. Sl. Transborda um poema do meu coração; vou cantar-vos, ó Rei, esta minha canção.",
+      "textoLatim": "Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre Agathae mártyris: de cuius passióne gaudent ángeli, et colláudant Fílium Dei. Ps. Eructávit cor meum verbum bonum: dico ego ópera mea regi. (Ps. 44)",
+      "melodia": "https://gradualromano.com.br/a/santa-agueda-virgem-e-martir-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-05",
+        "2026-02-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Concedei-nos, Senhor, o vosso perdão, por intercessão de Santa Águeda, que sempre vos agradou pelo mérito da castidade e pela força no martírio. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-05",
+        "2026-02-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 44, 15",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Em vestes vistosas ao Rei se dirige, e as virgens amigas lhe formam cortejo.",
+      "textoLatim": "Afferéntur regi vírgines post eam: próximae eius afferéntur tibi. (Ps. 44, 15)",
+      "melodia": "https://gradualromano.com.br/a/santa-agueda-virgem-e-martir-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-05",
+        "2026-02-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, os dons que vos apresentamos na celebração de Santa Águeda sejam do vosso agrado, como vos foi precioso o combate do vosso martírio. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-05",
+        "2026-02-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Ap 7, 17",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "O Cordeiro, que está no meio do trono, os conduzirá às fontes da água da vida.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-05",
+        "2026-02-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 118, 121. 122. 128",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Pratiquei a equidade e a justiça; não permitais que me oprimam os soberbos! Por isso eu sigo bem direito as vossas leis, detesto todos os caminhos da mentira.",
+      "textoLatim": "Feci iudícium et iustítiam, Dómine, non calumniéntur mihi supérbi: ad ómnia mandáta tua dirigébar, omnem viam iniquitátis ódio hábui. (Ps. 118, 121. 122. 128; ℣. Ps. 118, 1. 78. 81. 113. 115. 120. 163. 166)",
+      "melodia": "https://gradualromano.com.br/a/santa-agueda-virgem-e-martir-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-05",
+        "2026-02-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Ó Deus, que coroastes Santa Águeda entre os santos pela dupla vitória da virgindade e do martírio, concedei-nos, pela força deste sacramento, superar com firmeza todo mal e alcançar a glória celeste. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-05",
+        "2026-02-05"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-02-05",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras ferais do dia (1Rs 2,1-4. 10-12 / 1Cr 29 / Mc 1,15 / Mc 6,7-13) atribuídas à féria tc-s4-qui; o santo tem só antífonas/orações próprias. Confirmado por 2022-02-03 (féria pura, mesmas leituras)."
+    },
+    {
+      "data": "2025-02-05",
+      "slot": "",
+      "descricao": "Memória celebrada também em 2025 (ferial I); antífonas/orações próprias conferem. Leituras são FERAIS (Hb 12 / Mc 6,1-6) → féria tc-s4-qua."
+    }
+  ],
+  "categorias": [
+    "comum-martires",
+    "comum-virgens"
+  ]
+}

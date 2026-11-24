@@ -1,0 +1,126 @@
+{
+  "slug": "tc-s14-qui",
+  "nome": "Quinta-feira da 14ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Os 11, 1-4. 8c-9",
+      "titulo": "Leitura da Profecia de Oseias",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Oseias\n\nAssim fala o Senhor: 1“Quando Israel era criança, eu já o amava, e desde o Egito chamei meu filho. 2Quanto mais eu os chamava tanto mais eles se afastavam de mim; imolavam aos Baals e sacrificavam aos ídolos.\n\n3Ensinei Efraim a dar os primeiros passos, tomei-o em meus braços, mas eles não reconheceram que eu cuidava deles. 4Eu os atraía com laços de humanidade, com laços de amor; era para eles como quem leva uma criança ao colo, e rebaixava-me a dar-lhes de comer. 8cMeu coração comove-se no íntimo e arde de compaixão. 9Não darei largas à minha ira, não voltarei a destruir Efraim, eu sou Deus, e não homem; o santo no meio de vós, e não me servirei do terror”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-09"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Gn 44, 18-21. 23b-29; 45, 1-5",
+      "titulo": "Leitura do Livro do Gênesis",
+      "refrao": "",
+      "texto": "Leitura do Livro do Gênesis\n\nNaqueles dias, 44, 18Judá aproximou-se de José e, cheio de ânimo, disse: “Perdão, meu Senhor, permite ao teu servo falar com toda a franqueza, sem que se acenda a tua cólera contra mim. Afinal, tu és como um faraó! 19Foi meu senhor quem perguntou a seus servos: ‘Ainda tendes pai ou algum outro irmão?’ 20E nós respondemos ao meu senhor: ‘Temos um pai já velho e um menino nascido em sua velhice, cujo irmão morreu; é o único filho de sua mãe que resta, e seu pai o ama com muita ternura’. 21E tu disseste a teus servos: ‘Trazei-o a mim, para que eu possa vê-lo. 23bSe não vier convosco o vosso irmão mais novo, não vereis mais a minha face’.\n\n24Quando, pois, voltamos para junto de teu servo, nosso pai, contamos tudo o que o meu senhor tinha dito. 25Mais tarde disse-nos nosso pai: ‘Voltai e comprai para nós algum trigo’. 26E nós lhe respondemos: ‘Não podemos ir, a não ser que o nosso irmão mais novo vá conosco. De outra maneira, sem ele, não nos podemos apresentar àquele homem’. 27E o teu servo, nosso pai, respondeu: ‘Bem sabeis que minha mulher me deu apenas dois filhos. 28Um deles saiu de casa e eu disse: um animal feroz o devorou! E até agora não apareceu. 29Se me levardes também este, e lhe acontecer alguma desgraça no caminho, fareis descer de desgosto meus cabelos brancos à morada dos mortos’”.\n\n45, 1Então José não pôde mais conter-se diante de todos os que o rodeavam, e gritou: “Mandai sair toda a gente!” E, assim, não ficou mais ninguém com ele, quando se deu a conhecer aos irmãos. 2José rompeu num choro tão forte, que os egípcios ouviram e toda a casa do Faraó. 3E José disse a seus irmãos: “Eu sou José! Meu pai ainda vive?” Mas os irmãos não podiam responder-lhe nada, pois foram tomados de um enorme terror. 4Ele, porém, cheio de clemência, lhes disse: “Aproximai-vos de mim”. Tendo-se eles aproximado, disse: “Eu sou José, vosso irmão, a quem vendestes para o Egito. 5Entretanto, não vos aflijais, nem vos atormenteis, por me terdes vendido a este país. Porque foi para a vossa salvação que Deus me mandou adiante de vós, para o Egito”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-10"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 79(80), 2ac e 3b. 15-16 (R. 4b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Sobre nós iluminai a vossa face e, então, seremos salvos, ó Senhor!",
+      "texto": "Ó Pastor de Israel, prestai ouvidos. Vós, que sobre os querubins vos assentais, despertai vosso poder, ó nosso Deus, e vinde logo nos trazer a salvação!\nVoltai-vos para nós, Deus do universo! Olhai dos altos céus e observai. Visitai a vossa vinha e protegei-a! Foi a vossa mão direita que a plantou; protegei-a, e ao rebento que firmastes!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-09"
+      ],
+      "observacao": "Ferial II. Variante I pendente.",
+      "video": "https://www.youtube.com/embed/I6fH3Rjt3Ko?rel=0"
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 104(105), 16-17. 18-19. 20-21 (R. 5a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Lembrai as maravilhas do Senhor!",
+      "texto": "Mandou vir, então, a fome sobre a terra e os privou de todo pão que os sustentava; um homem enviara à sua frente, José que foi vendido como escravo.\nApertaram os seus pés entre grilhões e amarraram seu pescoço com correntes, até que se cumprisse o que previra, e a palavra do Senhor lhe deu razão.\nOrdenou, então, o rei que o libertassem, o soberano das nações mandou soltá-lo; fez dele o senhor de sua casa, e de todos os seus bens o despenseiro.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/0DV52AXup6E?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-10"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 1, 15",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Convertei-vos e crede no Evangelho, pois o Reino de Deus está chegando!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-09",
+        "2025-07-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 10, 7-15",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, disse Jesus aos seus discípulos: 7“Em vosso caminho, anunciai: ‘O Reino dos Céus está próximo’. 8Curai os doentes, ressuscitai os mortos, purificai os leprosos, expulsai os demônios. De graça recebestes, de graça deveis dar!\n\n9Não leveis ouro nem prata nem dinheiro nos vossos cintos; 10nem sacola para o caminho, nem duas túnicas nem sandálias nem bastão, porque o operário tem direito ao seu sustento. 11Em qualquer cidade ou povoado onde entrardes, informai-vos para saber quem ali seja digno. Hospedai-vos com ele até a vossa partida.\n\n12Ao entrardes numa casa, saudai-a. 13Se a casa for digna, desça sobre ela a vossa paz; se ela não for digna, volte para vós a vossa paz. 14Se alguém não vos receber, nem escutar vossa palavra, saí daquela casa ou daquela cidade, e sacudi a poeira dos vossos pés. 15Em verdade vos digo, as cidades de Sodoma e Gomorra serão tratadas com menos dureza do que aquela cidade, no dia do juízo”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-09",
+        "2025-07-10"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-07-09",
+      "slot": "—",
+      "descricao": "Memória de Santa Paulina do Coração Agonizante de Jesus com antífonas/orações próprias (em seu slug), mas leituras ferais (Os 11 / Sl 79 / Mc 1,15 / Mt 10,7-15), atribuídas a esta féria."
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "slug": "tc-s3-sab",
+  "nome": "Sábado da 3ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-16",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 4, 18-19",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Às margens do mar da Galileia, o Senhor viu dois irmãos: Pedro e André, e os chamou, dizendo: Vinde e segui-me, farei de vós pescadores de homens.",
+      "textoLatim": "Dominus secus mare Galilaéae vidit duos fratres, Petrum et Andréam, et vocávit eos: veníte post me: fáciam vos fíeri piscatóres hóminum. Ps. Caeli enárrant glóriam Dei: et ópera mánuum eius annúntiat firmaméntum. (Mt. 4, 18. 19; Ps. 18)",
+      "melodia": "https://gradualromano.com.br/a/3o-domingo-do-tempo-comum-entrada-ab",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-31"
+      ],
+      "observacao": "Ciclo A."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 4, 18-19",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Às margens do mar da Galileia, o Senhor viu dois irmãos: Pedro e André, e os chamou, dizendo: Vinde e segui-me, farei de vós pescadores de homens.",
+      "textoLatim": "Dominus secus mare Galilaéae vidit duos fratres, Petrum et Andréam, et vocávit eos: veníte post me: fáciam vos fíeri piscatóres hóminum. Ps. Caeli enárrant glóriam Dei: et ópera mánuum eius annúntiat firmaméntum. (Mt. 4, 18. 19; Ps. 18)",
+      "melodia": "https://gradualromano.com.br/a/3o-domingo-do-tempo-comum-entrada-ab",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-01-27"
+      ],
+      "observacao": "Ciclo B: A/B compartilham o gradual de entrada Mt 4,18-19 (só C diverge: Sl 96,7.8)."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Cf. MRQ: Sl 96, 7. 8 e 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Anjos de Deus, adorai todos o Senhor: Sião ouviu isto, e alegrou-se; e as filhas de Judá estremeceram de alegria. Sl. O Senhor é o rei. Que a Terra rejubile, e todas as ilhas do mar se alegrem.",
+      "textoLatim": "Adoráte Deum omnes ángeli eius: audívit, et laetáta est Sion: et exsultavérunt fíliae Iudae. Ps. Dóminus regnávit, exsúltet terra: laeténtur ínsulae multae. (Ps. 96, 7. 8 et 1)",
+      "melodia": "https://gradualromano.com.br/a/3o-domingo-do-tempo-comum-entrada-c",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-01"
+      ],
+      "observacao": "Ciclo C: gradual de entrada varia por ciclo (A/B: Mt 4,18-19; C: Sl 96,7.8)."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "2Sm 12, 1-7a. 10-17",
+      "titulo": "Leitura do Segundo Livro de Samuel",
+      "refrao": "",
+      "texto": "Leitura do Segundo Livro de Samuel\n\nNaqueles dias, 1o Senhor mandou o profeta Natã a Davi. Ele foi ter com o rei e lhe disse: “Numa cidade havia dois homens, um rico e outro pobre. 2O rico possuía ovelhas e bois em grande número. 3O pobre só possuía uma ovelhinha pequenina, que tinha comprado e criado. Ela crescera em sua casa junto com seus filhos, comendo do seu pão, bebendo do mesmo copo, dormindo no seu regaço. Era para ele como uma filha. 4Veio um hóspede à casa do homem rico, e este não quis tomar uma das suas ovelhas ou um dos seus bois para preparar um banquete e dar de comer ao hóspede que chegara. Mas foi, apoderou-se da ovelhinha do pobre e preparou-a para o visitante”. 5Davi ficou indignado contra esse homem e disse a Natã: “Pela vida do Senhor, o homem que fez isso merece a morte! 6Pagará quatro vezes o valor da ovelha, por ter feito o que fez e não ter tido compaixão”. 7aNatã disse a Davi: “Esse homem és tu! Assim diz o Senhor, o Deus de Israel: 10ʽPor isso, a espada jamais se afastará de tua casa, porque me desprezaste e tomaste a mulher do hitita Urias para fazer dela a tua esposaʼ. 11Assim diz o Senhor: ʽDa tua própria casa farei surgir o mal contra ti e tomarei as tuas mulheres, sob os teus olhos, e as darei a um outro, e ele se aproximará das tuas mulheres à luz deste sol. 12Tu fizeste tudo às escondidas. Eu, porém, farei o que digo diante de todo o Israel e à luz do solʼ”. 13Davi disse a Natã: “Pequei contra o Senhor”. Natã respondeu-lhe: “De sua parte, o Senhor perdoou o teu pecado, de modo que não morrerás! 14Entretanto, por teres ultrajado o Senhor com teu procedimento o filho que te nasceu morrerá”. 15E Natã voltou para a sua casa. O Senhor feriu o filho que a mulher de Urias tinha dado a Davi e ele adoeceu gravemente. 16Davi implorou a Deus pelo menino e fez um grande jejum. E, voltando para casa, passou a noite deitado no chão. 17Os anciãos do palácio insistiam com ele para que se levantasse do chão; mas ele não o quis fazer nem tomar com eles alimento algum.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-01",
+        "2026-01-31"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 50(51), 12-13. 14-15. 16-17 (R. 12a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Criai em mim um coração que seja puro!",
+      "texto": "Criai em mim um coração que seja puro, dai-me de novo um espírito decidido. Ó Senhor, não me afasteis de vossa face, nem retireis de mim o vosso Santo Espírito!\nDai-me de novo a alegria de ser salvo e confirmai-me com espírito generoso! Ensinarei vosso caminho aos pecadores, e para vós se voltarão os transviados.\nDa morte como pena, libertai-me, e minha língua exaltará vossa justiça! Abri meus lábios, ó Senhor, para cantar, e minha boca anunciará vosso louvor!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/42kDvd0xhH8?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-01",
+        "2026-01-31"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Hb 11, 1-2. 8-19",
+      "titulo": "Leitura da Carta aos Hebreus",
+      "refrao": "",
+      "texto": "Leitura da Carta aos Hebreus\n\nIrmãos, 1a fé é um modo de já possuir o que ainda se espera, a convicção acerca de realidades que não se veem. 2Foi a fé que valeu aos antepassados um bom testemunho. 8Foi pela fé que Abraão obedeceu à ordem de partir para uma terra que devia receber como herança, e partiu, sem saber para onde ia. 9Foi pela fé que ele residiu como estrangeiro na terra prometida, morando em tendas com Isaac e Jacó, os coerdeiros da mesma promessa. 10Pois esperava a cidade alicerçada que tem Deus mesmo por arquiteto e construtor. 11Foi pela fé também que Sara, embora estéril e já de idade avançada, se tornou capaz de ter filhos, porque considerou fidedigno o autor da promessa. 12É por isso também que de um só homem, já marcado pela morte, nasceu a multidão “comparável às estrelas do céu e inumerável como a areia das praias do mar”. 13Todos estes morreram na fé. Não receberam a realização da promessa, mas a puderam ver e saudar de longe e se declararam estrangeiros e migrantes nesta terra. 14Os que falam assim demonstram que estão buscando uma pátria, 15e se se lembrassem daquela que deixaram, até teriam tempo de voltar para lá. 16Mas agora, eles desejam uma pátria melhor, isto é, a pátria celeste. Por isto, Deus não se envergonha deles, ao ser chamado o seu Deus. Pois preparou mesmo uma cidade para eles. 17Foi pela fé que Abraão, posto à prova, ofereceu Isaac; ele, o depositário da promessa, sacrificava o seu filho único, 18do qual havia sido dito: “É em Isaac que uma descendência levará o teu nome”. 19Ele estava convencido de que Deus tem poder até de ressuscitar os mortos, e assim recuperou o filho — o que é também um símbolo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-01"
+      ],
+      "observacao": "Variante ferial I (ano ímpar)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Lc 1, 69-70. 71-72. 73-75 (R. cf. 68)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Bendito seja o Senhor Deus de Israel, porque a seu povo visitou e libertou!",
+      "texto": "Fez surgir um poderoso Salvador na casa de Davi, seu servidor, como falara pela boca de seus santos, os profetas desde os tempos mais antigos.\nPara salvar-nos do poder dos inimigos e da mão de todos quantos nos odeiam. Assim mostrou misericórdia a nossos pais, recordando a sua santa Aliança,\ne o juramento a Abraão, o nosso pai, de conceder-nos que, libertos do inimigo, a ele nós sirvamos sem temor em santidade e em justiça diante dele, enquanto perdurarem nossos dias.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/jAYmnq_66wg?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-01"
+      ],
+      "observacao": "Variante ferial I (ano ímpar)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 3, 16",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Deus o mundo tanto amou, que lhe deu seu próprio Filho, para todo o que nele crer, encontre vida eterna.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-01",
+        "2026-01-31"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 4, 35-41",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\n35Naquele dia, ao cair da tarde, Jesus disse a seus discípulos: “Vamos para a outra margem!” 36Eles despediram a multidão e levaram Jesus consigo, assim como estava na barca. Havia ainda outras barcas com ele. 37Começou a soprar uma ventania muito forte e as ondas se lançavam dentro da barca, de modo que a barca já começava a se encher. 38Jesus estava na parte de trás, dormindo sobre um travesseiro. Os discípulos o acordaram e disseram: “Mestre, estamos perecendo e tu não te importas?” 39Ele se levantou e ordenou ao vento e ao mar: “Silêncio! Cala-te!” O vento cessou e houve uma grande calmaria. 40Então Jesus perguntou aos discípulos: “Por que sois tão medrosos? Ainda não tendes fé?” 41Eles sentiram um grande medo e diziam uns aos outros: “Quem é este, a quem até o vento e o mar obedecem?”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-01",
+        "2026-01-31"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-01-31",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras ferais do dia (2Sm 12,1-7a. 10-17 / Sl 50 / Jo 3,16 / Mc 4,35-41) na féria; o memorial São João Bosco tem só antífonas/orações próprias. Estas antífonas de extensão (do 3º Domingo) foram obtidas do 3º Domingo (2026-01-25) porque o PT de 31/01 mostra o próprio do santo."
+    },
+    {
+      "data": "2025-02-01",
+      "slot": "antifona_entrada",
+      "descricao": "Gradual da entrada varia por ciclo (A/B: Mt 4,18-19; C: Sl 96,7.8). Variante C adicionada. Memória facultativa Santa Maria no Sábado (sem textos próprios)."
+    }
+  ]
+}

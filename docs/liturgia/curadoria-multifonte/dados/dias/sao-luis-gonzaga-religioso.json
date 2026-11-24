@@ -1,0 +1,181 @@
+{
+  "slug": "sao-luis-gonzaga-religioso",
+  "nome": "São Luís Gonzaga, religioso",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 23, 4. 3",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Quem tem mãos limpas e coração puro subirá à montanha do Senhor e permanecerá em seu santuário.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-21"
+      ],
+      "observacao": "Antífona provavelmente do Comum dos Santos (não própria)."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MRQ: Sl 18, 15 e 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Os pensamentos que me ocupam, Senhor, estão sempre diante de Vós. Senhor, Vós sois o meu auxílio e o meu Redentor. Sl. Os Céus proclamam a glória de Deus, e o firmamento anuncia a grandeza das suas obras.",
+      "textoLatim": "Meditátio cordis mei in conspéctu tuo semper: Dómine adiútor meus, et redémptor meus. (Ps. 18, 15 et 2)",
+      "melodia": "https://gradualromano.com.br/a/sao-luis-gonzaga-religioso-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-21"
+      ],
+      "observacao": "Antífona provavelmente do Comum dos Santos (não própria)."
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, fonte dos dons celestes, reunistes em São Luís Gonzaga a prática da penitência e uma admirável pureza de vida, concedei-nos, por seus méritos e preces, que, se não soubemos imitá-lo em sua vida inocente, sigamos fielmente seus exemplos na penitência. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 18, 9. 11. 12",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Os preceitos do Senhor são precisos, alegria ao coração. Suas palavras são mais doces que o mel, que o mel que sai dos favos. E vosso servo, instruído por elas, se empenha em guardá-las.",
+      "textoLatim": "Iustítiae Dómini rectae, laetificántes corda, et dulcióra super mel et favum: nam et servus tuus custódiet ea. (Ps. 18, 9. 11. 12)",
+      "melodia": "https://gradualromano.com.br/a/sao-luis-gonzaga-religioso-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-21"
+      ],
+      "observacao": "Antífona provavelmente do Comum dos Santos (não própria)."
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Fazei, Senhor, que, seguindo o exemplo de São Luís Gonzaga, nos sentemos à mesa do banquete celeste revestidos da veste nupcial, a fim de que, pela participação neste mistério, nos tornemos ricos da vossa graça. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 77, 24-25",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "O Senhor deu ao seu povo o alimento do céu, e o ser humano se nutriu com o pão dos Anjos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-21"
+      ],
+      "observacao": "Antífona provavelmente do Comum dos Santos (não própria)."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 14, 1. 2a",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Senhor, quem morará em vossa casa e em vosso Monte santo habitará? É aquele que caminha sem pecado e pratica a justiça fielmente.",
+      "textoLatim": "Domine, quis habitábit in tabernáculo tuo? aut quis requiéscet in monte sancto tuo? Qui ingréditur sine mácula, et operátur iustítiam. (Ps. 14, 1. 2a; ℣. Ps. 14, 2b-3a. 3bc. 4ab. 4c-5ab)",
+      "melodia": "https://gradualromano.com.br/a/sao-luis-gonzaga-religioso-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-21"
+      ],
+      "observacao": "Antífona provavelmente do Comum dos Santos (não própria)."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sb 16, 20",
+      "titulo": "Antífona da Comunhão (Gradual, opção alternativa)",
+      "refrao": "",
+      "texto": "Um pão preparado, de graça, do céu enviastes. Ele toda delícia continha, ao gosto de todos.",
+      "textoLatim": "Panem de caelo dedísti nobis, Dómine, habéntem omne delectaméntum, et omnem sapórem suavitátis. (Sap. 16, 20; ℣. Ps. 77, 1. 2. 3-4a. 4bcd. 23. 24. 25. 27. 28. 29)",
+      "melodia": "https://gradualromano.com.br/a/sao-luis-gonzaga-religioso-comunhao-abc-opcional",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-21"
+      ],
+      "observacao": "Segunda antífona do Gradual, introduzida por “Ou:”.",
+      "opcao": 1
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor nosso Deus, fazei que, nutridos com o alimento dos anjos, nós vos sirvamos por uma vida pura, a exemplo daquele que hoje veneramos, e permaneçamos sempre em ação de graças. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-21"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-06-21",
+      "slot": "primeira_leitura/salmo_1/aclamacao/evangelho",
+      "descricao": "Memória de São Luís Gonzaga: antífonas e orações próprias no slug do santo; leituras ferais (2Cor 12, 1-10 / Sl 33(34) / 2Cor 8, 9 / Mt 6, 24-34) atribuídas à féria tc-s11-sab (ferial I)."
+    }
+  ]
+}

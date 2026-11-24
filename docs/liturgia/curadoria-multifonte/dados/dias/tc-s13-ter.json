@@ -1,0 +1,320 @@
+{
+  "slug": "tc-s13-ter",
+  "nome": "Terça-feira da 13ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-16",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 46, 2",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Povos todos do universo, batei palmas, gritai a Deus aclamações de alegria.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-01",
+        "2026-06-30"
+      ],
+      "observacao": "Extensão do 13º Domingo do TC (féria)."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 46, 2; Cf. LH: Sl 46, 3",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Povos todos do universo, batei palmas, gritai a Deus aclamações de alegria. Sl. Porque sublime é o Senhor, o Deus Altíssimo, o soberano que domina toda a terra.",
+      "textoLatim": "Omnes gentes pláudite mánibus: iubiláte Deo in voce exsultatiónis. Ps. Quóniam Dóminus excélsus, terríbilis: Rex magnus super omnem terram. (Ps. 46, 2. 3)",
+      "melodia": "https://gradualromano.com.br/a/13o-domingo-do-tempo-comum-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-01",
+        "2026-06-30"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, pela graça da adoção nos tornastes filhos da luz; concedei que não sejamos envolvidos pelas trevas do erro, mas permaneçamos sempre no esplendor da verdade. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-01",
+        "2026-06-30"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Am 3, 1-8; 4, 11-12",
+      "titulo": "Leitura da Profecia de Amós",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Amós\n\n3, 1Ouvi, filhos de Israel, a palavra que disse o Senhor para vós e para todas as tribos que eu retirei do Egito: 2“Dentre todas as nações da terra, somente a vós reconheci; por isso usarei o castigo por todas as vossas iniquidades. 3Se duas pessoas caminham juntas, não é porque estão de acordo? 4Se o leão ruge na selva, não é porque encontrou a presa? Se no covil rosna o filhote do leão, não é porque agarrou sua parte?\n\n5Acaso, sem armadilha, se prende uma ave no chão? Acaso dispara a armadilha, antes de capturar a presa? 6Se ressoa na cidade o toque da trombeta, não fica a população apavorada? Se acontece uma desgraça na cidade, não foi o Senhor que fez? 7Pois nada fará o Senhor Deus, que não revele o plano a seus servos, os profetas. 8Ruge o leão, quem não terá medo? Falou o Senhor Deus, quem não será seu profeta?”\n\n4, 11“Eu arrasei-vos, como arrasei Sodoma e Gomorra, e ficastes como um tição, retirado da fogueira; e, contudo, não voltastes para mim”, diz o Senhor. 12“Por isso, assim te tratarei, Israel; e, porque sabes como te vou tratar, prepara-te, Israel, para ajustar contas com o teu Deus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-30"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 5, 5-6. 7. 8 (R. 9a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Na vossa justiça, guiai-me, Senhor!",
+      "texto": "Não sois um Deus a quem agrade a iniquidade, não pode o mau morar convosco; nem os ímpios poderão permanecer perante os vossos olhos.\nDetestais o que pratica a iniquidade e destruís o mentiroso. Ó Senhor, abominais o sanguinário, o perverso e enganador.\nEu, porém, por vossa graça generosa, posso entrar em vossa casa. E, voltado reverente ao vosso templo, com respeito vos adoro.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/G-qYNGgWztY?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-30"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Gn 19, 15-29",
+      "titulo": "Leitura do Livro do Gênesis",
+      "refrao": "",
+      "texto": "Leitura do Livro do Gênesis\n\nNaqueles dias, 15os anjos insistiram com Ló, dizendo: “Levanta-te, toma tua mulher e tuas duas filhas, e sai, para não morreres também por causa das iniquidades da cidade”. 16Como ele hesitasse, os homens tomaram-no pela mão, a ele, à mulher e às duas filhas – pois o Senhor tivera compaixão dele –, fizeram-nos sair e deixaram-nos fora da cidade.\n\n17Uma vez fora, disseram: “Trata de salvar a tua vida. Não olhes para trás, nem te detenhas em parte alguma desta região. Mas foge para a montanha, se não quiseres morrer”.\n\n18Ló respondeu: “Não, meu Senhor, eu te peço! 19O teu servo encontrou teu favor e foi grande a tua bondade, salvando-me a vida. Mas receio não poder salvar-me na montanha, antes que a calamidade me atinja e eu morra. 20Eis aí perto uma cidade onde poderei refugiar-me; é pequena, mas aí salvarei a minha vida”.\n\nE ele lhe disse: 21“Pois bem, concedo-te também este favor: não destruirei a cidade de que falas. 22Refugia-te lá depressa, pois nada posso fazer enquanto não tiveres entrado na cidade”. Por isso foi dado àquela cidade o nome de Segor. 23O sol estava nascendo, quando Ló entrou em Segor. 24O Senhor fez então chover do céu enxofre e fogo sobre Sodoma e Gomorra. 25Destruiu as cidades e toda a região, todos os habitantes das cidades e até a vegetação do solo. 26Ora, a mulher de Ló olhou para trás e tornou-se uma estátua de sal.\n\n27Abraão levantou-se bem cedo e foi até o lugar onde antes tinha estado com o Senhor. 28Olhando para Sodoma e Gomorra, e para toda a região, viu levantar-se da terra uma densa fumaça, como a fumaça de uma fornalha.\n\n29Mas, ao destruir as cidades da região, Deus lembrou-se de Abraão e salvou Ló da catástrofe que arrasou as cidades onde Ló havia morado.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-01"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 25(26), 2-3. 9-10. 11-12 (R. 3a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Tenho sempre vosso amor ante meus olhos.",
+      "texto": "Provai-me, ó Senhor, e examinai-me, sondai meu coração e o meu íntimo! Pois tenho sempre vosso amor ante meus olhos; vossa verdade escolhi por meu caminho.\nNão junteis a minha alma à dos malvados, nem minha vida à dos homens sanguinários; eles têm as suas mãos cheias de crime; sua direita está repleta de suborno.\nEu, porém, vou caminhando na inocência; libertai-me, ó Senhor, tende piedade! Está firme o meu pé na estrada certa; ao Senhor eu bendirei nas assembleias.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/H2T_wq3-1PM?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-01"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 129, 5",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "No Senhor ponho a minha esperança, espero em sua palavra.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-01",
+        "2026-06-30"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 8, 23-27",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 23Jesus entrou na barca, e seus discípulos o acompanharam. 24E eis que houve uma grande tempestade no mar, de modo que a barca estava sendo coberta pelas ondas. Jesus, porém, dormia.\n\n25Os discípulos aproximaram-se e o acordaram, dizendo: “Senhor, salva-nos, pois estamos perecendo!” 26Jesus respondeu: “Por que tendes tanto medo, homens fracos na fé?” Então, levantando-se, ameaçou os ventos e o mar, e fez-se uma grande calmaria. 27Os homens ficaram admirados e diziam: “Quem é este homem, que até os ventos e o mar lhe obedecem?”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-01",
+        "2026-06-30"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Dn 3, 40",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Como em holocausto de carneiros e de touros, como milhares de gordos cordeiros. Seja este o sacrifício na tua presença, hoje, e leva à perfeição os que te seguem, pois para os que confiam em ti não há desilusão.",
+      "textoLatim": "Sicut in holocáusto aríetum et taurórum, et sicut in míllibus agnórum pínguium: sic fiat sacrifícium nostrum in conspéctu tuo hódie, ut pláceat tibi: quia non est confúsio confidéntibus in te Dómine. (Dan. 3, 40)",
+      "melodia": "https://gradualromano.com.br/a/13o-domingo-do-tempo-comum-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-01",
+        "2026-06-30"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Ó Deus, que nos assegurais os frutos dos vossos mistérios, fazei que nosso serviço corresponda à santidade dos vossos dons. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-01",
+        "2026-06-30"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 102, 1",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Bendize, ó minha alma, ao Senhor, não te esqueças de nenhum de seus favores!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-01",
+        "2026-06-30"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Jo 17, 20-21",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Pai, rogo por eles, para que sejam um em nós, a fim de que o mundo creia que tu me enviaste, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-01",
+        "2026-06-30"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Rm 6, 9",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Sabemos que Cristo, ressuscitado dos mortos, não morre mais. A morte não tem mais poder sobre ele.",
+      "textoLatim": "Christus resúrgens ex mórtuis, iam non móritur, allelúia: mors illi ultra non dominábitur, allelúia, allelúia. (Rom. 6, 9; ℣. Ps. 95, 1. 2. 3. 4. 7-8a. 8b-9a)",
+      "melodia": "https://gradualromano.com.br/a/13o-domingo-do-tempo-comum-comunhao-a-2",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-30"
+      ],
+      "observacao": "Gradual do 13º Domingo do TC (extensão da féria); sem variante própria da féria."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Rm 6, 9",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Sabemos que Cristo, ressuscitado dos mortos, não morre mais. A morte não tem mais poder sobre ele.",
+      "textoLatim": "Christus resúrgens ex mórtuis, iam non móritur, allelúia: mors illi ultra non dominábitur, allelúia, allelúia. (Rom. 6, 9; ℣. Ps. 95, 1. 2. 3. 4. 7-8a. 8b-9a)",
+      "melodia": "https://gradualromano.com.br/a/13o-domingo-do-tempo-comum-comunhao-a-2",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-07-04",
+        "2026-06-30"
+      ],
+      "observacao": "Gradual da comunhão no ciclo A (Rm 6, 9); extensão do 13º Domingo (féria). Confirmado em 2023-07-04 e 2026-06-30."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 30, 3ab",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Inclinai o vosso ouvido para mim; apressai-vos, ó Senhor, em socorrer-me!",
+      "textoLatim": "Inclína aurem tuam, accélera, ut éruas nos. (Ps. 30, 3ab; ℣. Ps. 30, 2. 3cd. 6. 7. 8ab. 8c-9. 20ab. 20cd. 21ab. 21cd. 24. 25)",
+      "melodia": "https://gradualromano.com.br/a/13o-domingo-do-tempo-comum-comunhao-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-07-02"
+      ],
+      "observacao": "Gradual da comunhão no ciclo B (Sl 30, 3ab); forma igual à do ciclo C. 2024-07-02 (B)."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-07-01",
+      "slot": "antifona_comunhao",
+      "descricao": "Antífona da comunhão (Gradual) da féria varia por ciclo (A = Rm 6, 9; C = Sl 30, 3ab). Adicionada variante ciclo C."
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "slug": "tc-s21-qui",
+  "nome": "Quinta-feira da 21ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Cor 1, 1-9",
+      "titulo": "Início da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Início da Primeira Carta de São Paulo aos Coríntios\n\n1Paulo, chamado a ser apóstolo de Jesus Cristo, por vontade de Deus, e o irmão Sóstenes, 2à Igreja de Deus que está em Corinto: aos que foram santificados em Cristo Jesus, chamados a ser santos junto com todos que, em qualquer lugar, invocam o nome de nosso Senhor Jesus Cristo, Senhor deles e nosso. 3Para vós, graça e paz, da parte de Deus, nosso Pai, e do Senhor Jesus Cristo.\n\n4Dou graças a Deus sempre a vosso respeito, por causa da graça que Deus vos concedeu em Cristo Jesus: 5Nele fostes enriquecidos em tudo, em toda palavra e em todo conhecimento, 6à medida que o testemunho sobre Cristo se confirmou entre vós. 7Assim, não tendes falta de nenhum dom, vós que aguardais a revelação do Senhor nosso, Jesus Cristo. 8É ele também que vos dará perseverança em vosso procedimento irrepreensível, até ao fim, até ao dia de nosso Senhor, Jesus Cristo. 9Deus é fiel; por ele fostes chamados à comunhão com seu Filho, Jesus Cristo, Senhor nosso.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-27"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "1Ts 3, 7-13",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Tessalonicenses",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Tessalonicenses\n\nIrmãos, 7ficamos confortados, em meio a toda angústia e tribulação, pela notícia acerca de vossa fé. 8Agora sentimo-nos reviver, porque vós estais firmes no Senhor. 9Como podemos agradecer a Deus por toda a alegria que nos invade diante do nosso Deus, por causa de vós? 10Noite e dia rezamos efusivamente para vos rever e completar o que ainda falta na vossa fé.\n\n11Que o próprio Deus e nosso Pai, e nosso Senhor Jesus dirijam os nossos passos até a vós. 12O Senhor vos conceda que o amor entre vós e para com todos aumente e transborde sempre mais, a exemplo do amor que temos por vós. 13Que assim ele confirme os vossos corações numa santidade sem defeito aos olhos de Deus, nosso Pai, no dia da vinda de nosso Senhor Jesus, com todos os seus santos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-08-26",
+        "2023-08-31",
+        "2025-08-28"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 144(145), 2-3. 4-5. 6-7 (R. cf. 1b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Bendirei o vosso nome, pelos séculos, Senhor!",
+      "texto": "Todos os dias haverei de bendizer-vos, hei de louvar o vosso nome para sempre. Grande é o Senhor e muito digno de louvores, e ninguém pode medir sua grandeza.\nUma idade conta à outra vossas obras e publica os vossos feitos poderosos; proclamam todos o esplendor de vossa glória e divulgam vossas obras portentosas!\nNarram todos vossas obras poderosas, e de vossa imensidade todos falam. Eles recordam vosso amor tão grandioso e exaltam, ó Senhor, vossa justiça.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/OD8id_5sz1M?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-27"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 89(90), 3-4. 12-13. 14 e 17 (R. 14)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Saciai-nos de manhã com vosso amor!",
+      "texto": "Vós fazeis voltar ao pó todo mortal, quando dizeis: “Voltai ao pó, filhos de Adão!” Pois mil anos para vós são como ontem, qual vigília de uma noite que passou.\nEnsinai-nos a contar os nossos dias, e dai ao nosso coração sabedoria! Senhor, voltai-vos! Até quando tardareis? Tende piedade e compaixão de vossos servos!\nSaciai-nos de manhã com vosso amor, e exultaremos de alegria todo o dia! Que a bondade do Senhor e nosso Deus repouse sobre nós e nos conduza! Tornai fecundo, ó Senhor, nosso trabalho, fazei dar frutos o labor de nossas mãos!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/DLXlz3YX068?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-08-26",
+        "2023-08-31",
+        "2025-08-28"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 24, 42a. 44",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Vigiai, diz Jesus, vigiai, pois, no dia em que não esperais, o vosso Senhor há de vir.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-27",
+        "2025-08-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 24, 42-51",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, disse Jesus aos seus discípulos: 42“Ficai atentos, porque não sabeis em que dia virá o Senhor. 43Compreendei bem isso: se o dono da casa soubesse a que horas viria o ladrão, certamente vigiaria e não deixaria que a sua casa fosse arrombada.\n\n44Por isso, também vós ficai preparados! Porque na hora em que menos pensais, o Filho do Homem virá. 45Qual é o empregado fiel e prudente, que o senhor colocou como responsável pelos demais empregados, para lhes dar alimento na hora certa? 46Feliz o empregado, cujo senhor o encontrar agindo assim, quando voltar.\n\n47Em verdade vos digo, ele lhe confiará a administração de todos os seus bens. 48Mas, se o empregado mau pensar: ‘Meu senhor está demorando’, 49e começar a bater nos companheiros, a comer e a beber com os bêbados; 50então o senhor desse empregado virá no dia em que ele não espera, e na hora que ele não sabe. 51Ele o partirá ao meio e lhe imporá a sorte dos hipócritas. Ali haverá choro e ranger de dentes”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-27",
+        "2025-08-28"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

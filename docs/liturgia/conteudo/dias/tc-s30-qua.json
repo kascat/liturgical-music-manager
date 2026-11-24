@@ -1,0 +1,120 @@
+{
+  "slug": "tc-s30-qua",
+  "nome": "Quarta-feira da 30ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Rm 8, 26-30",
+      "titulo": "Leitura da Carta de São Paulo aos Romanos",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Romanos\n\nIrmãos, 26o Espírito vem em socorro da nossa fraqueza. Pois nós não sabemos o que pedir, nem como pedir; é o próprio Espírito que intercede em nosso favor, com gemidos inefáveis.\n\n27E aquele que penetra o íntimo dos corações sabe qual é a intenção do Espírito. Pois é sempre segundo Deus que o Espírito intercede em favor dos santos. 28Sabemos que tudo contribui para o bem daqueles que amam a Deus, daqueles que são chamados para a salvação, de acordo com o projeto de Deus. 29Pois aqueles que Deus contemplou com seu amor desde sempre, a esses ele predestinou a serem conformes à imagem de seu Filho, para que este seja o primogênito numa multidão de irmãos. 30E aqueles que Deus predestinou, também os chamou. E aos que chamou, também os tornou justos; e aos que tornou justos, também os glorificou.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-29"
+      ],
+      "observacao": "Ferial I. Variante II pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 12(13), 4-5. 6 (R. 6a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Senhor, eu confiei na vossa graça!",
+      "texto": "Olhai, Senhor, meu Deus, e respondei-me! Não deixeis que se me apague a luz dos olhos e se fechem, pela morte, adormecidos! Que o inimigo não me diga: “Eu triunfei!” Nem exulte o opressor por minha queda.\nUma vez que confiei no vosso amor! Meu coração, por vosso auxílio, rejubile, e que eu vos cante pelo bem que me fizestes!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/W1Tod0XVzaE?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-29"
+      ],
+      "observacao": "Ferial I. Variante II pendente."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "2Ts 2, 14",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Pelo Evangelho o Pai nos chamou, a fim de alcançarmos a glória de nosso Senhor Jesus Cristo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 13, 22-30",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 22Jesus atravessava cidades e povoados, ensinando e prosseguindo o caminho para Jerusalém. 23Alguém lhe perguntou: “Senhor, é verdade que são poucos os que se salvam?”\n\nJesus respondeu: 24“Fazei todo esforço possível para entrar pela porta estreita. Porque eu vos digo que muitos tentarão entrar e não conseguirão. 25Uma vez que o dono da casa se levantar e fechar a porta, vós, do lado de fora, começareis a bater, dizendo: ‘Senhor, abre-nos a porta!’ Ele responderá: ‘Não sei de onde sois’.\n\n26Então começareis a dizer: ‘Nós comemos e bebemos diante de ti, e tu ensinaste em nossas praças!’ 27Ele, porém, responderá: ‘Não sei de onde sois. Afastai-vos de mim todos vós que praticais a injustiça!’ 28Ali haverá choro e ranger de dentes, quando virdes Abraão, Isaac e Jacó, junto com todos os profetas no Reino de Deus, e vós, porém, sendo lançados fora. 29Virão homens do oriente e do ocidente, do norte e do sul, e tomarão lugar à mesa no Reino de Deus. 30E assim há últimos que serão primeiros, e primeiros que serão últimos”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Ef 6, 1-9",
+      "titulo": "Leitura da Carta de São Paulo aos Efésios",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Efésios\n\n1Filhos, obedecei aos vossos pais, no Senhor, pois isto é que é justo. 2“Honra teu pai e tua mãe” – é o primeiro mandamento – que vem acompanhado de uma promessa: 3“a fim de que tenhas felicidade e longa vida sobre a terra”. 4Vós, pais, não revolteis os vossos filhos contra vós, mas, para educá-los, recorrei à disciplina e aos conselhos que vêm do Senhor. 5Escravos, obedecei aos vossos senhores deste mundo com respeito e tremor, de coração sincero, como a Cristo, 6não para servir aos olhos, como quem busca agradar aos homens, mas como escravos de Cristo, que se apressam em fazer a vontade de Deus. 7Servi de boa vontade, como se estivésseis servindo ao Senhor, e não a homens. 8Vós o sabeis: o bem que cada um tiver feito, seja ele escravo ou livre, ele tornará a recebê-lo do Senhor. 9E vós, senhores, fazei o mesmo com os escravos. Deixai de lado a ameaça; vós sabeis que o Senhor deles e vosso está nos céus e diante dele não há acepção de pessoas.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-10-26",
+        "2024-10-30"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 144(145), 10-11. 12-13ab. 13cd-14 (R. cf. 13b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor cumpre sempre suas promessas!",
+      "texto": "Que vossas obras, ó Senhor, vos glorifiquem, e os vossos santos com louvores vos bendigam! Narrem a glória e o esplendor do vosso reino e saibam proclamar vosso poder!\nPara espalhar vossos prodígios entre os homens e o fulgor de vosso reino esplendoroso. O vosso reino é um reino para sempre, vosso poder, de geração em geração.\nO Senhor é amor fiel em sua palavra, é santidade em toda obra que ele faz. Ele sustenta todo aquele que vacila e levanta todo aquele que tombou.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/0udBPrffAHk?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-10-26",
+        "2024-10-30"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

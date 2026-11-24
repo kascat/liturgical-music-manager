@@ -1,0 +1,124 @@
+{
+  "slug": "tc-s7-seg",
+  "nome": "Segunda-feira da 7ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Eclo 1, 1-10",
+      "titulo": "Início do Livro do Eclesiástico",
+      "refrao": "",
+      "texto": "Início do Livro do Eclesiástico\n\n1Toda a sabedoria vem do Senhor Deus. Ela esteve e está sempre com Ele. 2Quem pode contar a areia do mar, as gotas de chuva, os dias do tempo? 3Quem poderá medir a altura do céu, a extensão da terra, a profundeza do abismo? 4Antes de todas as coisas foi criada a sabedoria, a inteligência prudente vem da eternidade. 5Fonte da sabedoria é a palavra de Deus no mais alto dos céus e seus caminhos são os mandamentos eternos.\n\n6A quem foi revelada a raiz da sabedoria? Quem conheceu as capacidades do seu engenho? 7A ciência da sabedoria, a quem foi revelada? E quem compreendeu sua grande experiência? 8Só um é o altíssimo, criador onipotente, rei poderoso e a quem muito se deve temer, assentado em seu trono e dominando tudo, Deus. 9Ele é quem a criou no espírito santo: Ele a viu, a enumerou e mediu; 10ele a derramou sobre todas as suas obras e em cada ser humano, segundo a sua bondade. Ele a concede àqueles que o temem.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-24"
+      ],
+      "observacao": "Variante ferial I (ano ímpar). Ferial II pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 92(93), 1ab. 1c-2. 5 (R. 1a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Reina o Senhor, revestiu-se de esplendor!",
+      "texto": "Deus é Rei e se vestiu de majestade, revestiu-se de poder e de esplendor!\nVós firmastes o universo inabalável, vós firmastes vosso trono desde a origem, desde sempre, ó Senhor, vós existis!\nVerdadeiros são os vossos testemunhos, refulge a santidade em vossa casa, pelos séculos dos séculos, Senhor!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/7L-Jfs5ZSoo?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-24"
+      ],
+      "observacao": "Variante ferial I (ano ímpar). Ferial II pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Tg 3, 13-18",
+      "titulo": "Leitura da Carta de São Tiago",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Tiago\n\nCaríssimos, 13quem dentre vós é sábio e inteligente? Que ele mostre, por seu reto modo de proceder, a sua prática em sábia mansidão. 14Mas se fomentais, no coração, amargo ciúme e rivalidade, não vos glorieis nem procedais em contradição com a verdade. 15Essa não é a sabedoria que vem do alto. Ao contrário, é terrena, materialista, diabólica! 16Onde há inveja e rivalidade, aí estão as desordens e toda espécie de obras más. 17Por outra parte, a sabedoria que vem do alto é, antes de tudo, pura, depois pacífica, modesta, conciliadora, cheia de misericórdia e de bons frutos, sem parcialidade e sem fingimento. 18O fruto da justiça é semeado na paz, para aqueles que promovem a paz.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-02-21"
+      ],
+      "observacao": "Variante ferial II (ano par)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 18",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Os ensinos do Senhor são sempre retos, alegria ao coração!",
+      "texto": "A lei do Senhor Deus é perfeita, conforto para a alma! O testemunho do Senhor é fiel, sabedoria dos humildes.\nOs preceitos do Senhor são precisos, alegria ao coração. O mandamento do Senhor é brilhante, para os olhos é uma luz.\nÉ puro o temor do Senhor, imutável para sempre. Os julgamentos do Senhor são corretos e justos igualmente.\nQue vos agrade o cantar dos meus lábios e a voz da minha alma; que ela chegue até vós, ó Senhor, meu Rochedo e Redentor!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/f-zKYVVgru0?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-02-21"
+      ],
+      "observacao": "Variante ferial II (ano par)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. 2Tm 1, 10",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Jesus Cristo Salvador destruiu o mal e a morte; fez brilhar, pelo Evangelho, a luz e a vida imperecíveis.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 9, 14-29",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 14descendo Jesus do monte com Pedro, Tiago e João e chegando perto dos outros discípulos, viram que estavam rodeados por uma grande multidão. Alguns mestres da Lei estavam discutindo com eles.\n\n15Logo que a multidão viu Jesus, ficou surpresa e correu para saudá-lo. 16Jesus perguntou aos discípulos: “O que discutis com eles?” 17Alguém da multidão respondeu: “Mestre, eu trouxe a ti meu filho que tem um espírito mudo. 18Cada vez que o espírito o ataca, joga-o no chão e ele começa a espumar, range os dentes e fica completamente rijo. Eu pedi aos teus discípulos para expulsarem o espírito. Mas eles não conseguiram”.\n\n19Jesus disse: “Ó geração incrédula! Até quando estarei convosco? Até quando terei que suportar-vos? Trazei aqui o menino”. 20E levaram-lhe o menino. Quando o espírito viu Jesus, sacudiu violentamente o menino, que caiu no chão e começou a rolar e a espumar pela boca.\n\n21Jesus perguntou ao pai: “Desde quando ele está assim?” O pai respondeu: “Desde criança. 22E muitas vezes, o espírito já o lançou no fogo e na água para matá-lo. Se podes fazer alguma coisa, tem piedade de nós e ajuda-nos”.\n\n23Jesus disse: “Se podes!... Tudo é possível para quem tem fé”. 24O pai do menino disse em alta voz: “Eu tenho fé, mas ajuda a minha falta de fé”. 25Jesus viu que a multidão acorria para junto dele. Então ordenou ao espírito impuro: “Espírito mudo e surdo, eu te ordeno que saias do menino e nunca mais entres nele”.\n\n26O espírito sacudiu o menino com violência, deu um grito e saiu. O menino ficou como morto, e por isso todos diziam: “Ele morreu!” 27Mas Jesus pegou a mão do menino, levantou-o e o menino ficou de pé.\n\n28Depois que Jesus entrou em casa, os discípulos lhe perguntaram a sós: “Por que nós não conseguimos expulsar o espírito?” 29Jesus respondeu: “Essa espécie de demônios não pode ser expulsa de nenhum modo, a não ser pela oração”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-24"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-02-24",
+      "slot": "",
+      "descricao": "Canônico criado do zero (em 2026 a segunda da 7ª semana do TC foi suprimida pela Quaresma). Féria ferial I: Eclo 1, 1-10 / Sl 92; falta o ferial II. H1 do PT = “2ª feira da 7ª Semana do Tempo Comum”."
+    }
+  ]
+}

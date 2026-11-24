@@ -1,0 +1,283 @@
+{
+  "slug": "apresentacao-de-nossa-senhora",
+  "nome": "Apresentação de Nossa Senhora",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Salve, Santa Mãe, vós destes à luz o Rei que governa o céu e a terra pelos séculos eternos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-21",
+        "2025-11-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 44, 13b. 15b. 16a e 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Os grandes do povo vos pedem favores. As virgens amigas lhe formam cortejo entre cantos de festa e com grande alegria. Sl. Transborda um poema do meu coração; vou cantar-vos, ó Rei, esta minha canção.",
+      "textoLatim": "Vultum tuum deprecabúntur omnes dívites plebis: adducéntur regi vírgines post eam: próximae eius adducéntur tibi in laetítia et exsultatióne. Ps. Eructávit cor meum verbum bonum: dico ego ópera mea regi. (Ps. 44, 13. 15. 16 et 2)",
+      "melodia": "https://gradualromano.com.br/a/apresentacao-de-nossa-senhora-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-21",
+        "2025-11-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ao celebrarmos a gloriosa memória da Santíssima Virgem Maria, nós vos pedimos, Senhor, que, por sua intercessão, também nós mereçamos receber a plenitude da vossa graça. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-21",
+        "2025-11-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Zc 2, 14-17",
+      "titulo": "Leitura da Profecia de Zacarias",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Zacarias\n\n14“Rejubila, alegra-te, cidade de Sião, eis que venho para habitar no meio de ti, diz o Senhor. 15Muitas nações se aproximarão do Senhor, naquele dia, e serão o seu povo. Habitarei no meio de ti, e saberás que o Senhor dos exércitos me enviou a ti. 16O Senhor entrará em posse de Judá, como sua porção na terra santa, e escolherá de novo Jerusalém. 17Emudeça todo mortal diante do Senhor, ele acaba de levantar-se de sua santa habitação”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-21",
+        "2025-11-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 1, 46-47. 48-49. 50-51. 52-53. 54-55 (R. 49)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Poderoso fez por mim maravilhas, e Santo é o seu nome.",
+      "texto": "A minh’alma engrandece ao Senhor, e se alegrou o meu espírito em Deus, meu Salvador.\npois ele viu a pequenez de sua serva, desde agora as gerações hão de chamar-me de bendita. O Poderoso fez por mim maravilhas e Santo é o seu nome!\nSeu amor, de geração em geração, chega a todos que o respeitam. Demonstrou o poder de seu braço, dispersou os orgulhosos.\nDerrubou os poderosos de seus tronos e os humildes exaltou. De bens saciou os famintos e despediu, sem nada, os ricos.\nAcolheu Israel, seu servidor, fiel ao seu amor, como havia prometido aos nossos pais, em favor de Abraão e de seus filhos, para sempre.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/iqHaIdjptWE?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-21",
+        "2025-11-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 1, 46-55 (R. 49 ou)",
+      "titulo": "Salmo Responsorial (refrão alternativo)",
+      "refrao": "Bendita sejais, ó Virgem Maria; trouxestes no ventre a Palavra eterna!",
+      "texto": "A minh’alma engrandece ao Senhor, e se alegrou o meu espírito em Deus, meu Salvador.\npois ele viu a pequenez de sua serva, desde agora as gerações hão de chamar-me de bendita. O Poderoso fez por mim maravilhas e Santo é o seu nome!\nSeu amor, de geração em geração, chega a todos que o respeitam. Demonstrou o poder de seu braço, dispersou os orgulhosos.\nDerrubou os poderosos de seus tronos e os humildes exaltou. De bens saciou os famintos e despediu, sem nada, os ricos.\nAcolheu Israel, seu servidor, fiel ao seu amor, como havia prometido aos nossos pais, em favor de Abraão e de seus filhos, para sempre.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/iqHaIdjptWE?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-21"
+      ],
+      "observacao": "Refrão alternativo exibido pelo PT em 2024-11-21; não exibido em 2025-11-21.",
+      "opcao": 1
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 11, 28",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Feliz quem ouve e observa a palavra de Deus!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-21",
+        "2025-11-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 12, 46-50",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 46enquanto Jesus estava falando às multidões, sua mãe e seus irmãos ficaram do lado de fora, procurando falar com ele. 47Alguém disse a Jesus: “Olha! Tua mãe e teus irmãos estão aí fora, e querem falar contigo”. 48Jesus perguntou àquele que tinha falado: “Quem é minha mãe, e quem são meus irmãos?” 49E, estendendo a mão para os discípulos, Jesus disse: “Eis minha mãe e meus irmãos. 50Pois todo aquele que faz a vontade de meu Pai, que está nos céus, esse é meu irmão, minha irmã e minha mãe”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-21",
+        "2025-11-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 44, 15",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Em vestes vistosas ao Rei se dirige, e as virgens amigas lhe formam cortejo.",
+      "textoLatim": "Afferéntur regi vírgines post eam: próximae eius afferéntur tibi. (Ps. 44, 15)",
+      "melodia": "https://gradualromano.com.br/a/apresentacao-de-nossa-senhora-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-21",
+        "2025-11-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas (opção 1)",
+      "refrao": "",
+      "texto": "Acolhei, Senhor, as orações do vosso povo com a oblação deste sacrifício, para que, por intercessão da Bem-aventurada Virgem Maria, Mãe do vosso Filho, todos sejam atendidos em suas preces e confirmados em suas súplicas. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-21",
+        "2025-11-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas (opção 2)",
+      "refrao": "",
+      "texto": "Senhor, socorra-nos a humanidade do vosso Unigênito que, ao nascer da Virgem, não diminuiu, mas consagrou a integridade da Mãe. Fazei que ele, apagando os nossos pecados, vos torne aceitável a nossa oferenda. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-21",
+        "2025-11-21"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Lc 11, 27",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Feliz o ventre da Virgem Maria que trouxe o Filho do Pai eterno.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-21",
+        "2025-11-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 44, 3",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Vossos lábios espalham a graça, o encanto, porque Deus, para sempre, vos deu sua bênção.",
+      "textoLatim": "Diffúsa est grátia in lábiis tuis: proptérea benedíxit te Deus in aetérnum. (Ps. 44, 3; ℣. Ps 44, 2ab. 11. 12. 13. 14. 15. 16)",
+      "melodia": "https://gradualromano.com.br/a/apresentacao-de-nossa-senhora-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-21",
+        "2025-11-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor, ao receber os sacramentos celestes, pedimos vossa clemência para que, alegrando-nos com a comemoração da Bem-aventurada Virgem Maria, imitemos as suas virtudes e colaboremos generosamente no mistério da nossa redenção. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-21",
+        "2025-11-21"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [],
+  "categorias": [
+    "comum-nossa-senhora"
+  ]
+}

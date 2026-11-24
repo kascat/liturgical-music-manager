@@ -1,0 +1,249 @@
+{
+  "slug": "adv-s1-qua",
+  "nome": "Quarta-feira da 1ª Semana do Advento",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Hab 2, 3; 1Cor 4, 5",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "O Senhor vai chegar e não tardará: há de iluminar o que as trevas ocultam e se manifestará a todos os povos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 24, 1-3; Cf. LH: Sl 24, 4",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "A vós, meu Deus, elevo a minha alma, e confio em vós. Que eu não seja envergonhado, nem se riam de mim os meus inimigos! Pois não será desiludido quem em vós espera. (Cf. MR: Sl 24, 1-3) ℣. Mostrai-me, ó Senhor, vossos caminhos, e fazei-me conhecer a vossa estrada! (Cf. LH: Sl 24, 4)",
+      "textoLatim": "Ad te levávi ánimam meam: Deus meus in te confído, non erubéscam: neque irrídeant me inimíci mei: étenim univérsi qui te exspéctant, non confundéntur. ℣. Vias tuas, Dómine, demónstra mihi: et sémitas tuas édoce me (Ps. 24, 1-4)",
+      "melodia": "https://gradualromano.com.br/a/1o-domingo-do-advento-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Senhor Deus, preparai os nossos corações com a vossa força, para que o vosso Filho, o Cristo que vem, nos encontre dignos do banquete da vida eterna e mereçamos receber o alimento celeste, por ele mesmo servido. Ele, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Is 25, 6-10a",
+      "titulo": "Leitura do Livro do Profeta Isaías",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Isaías\n\nNaquele dia, 6o Senhor dos exércitos dará neste monte, para todos os povos, um banquete de ricas iguarias, regado com vinho puro, servido de pratos deliciosos e dos mais finos vinhos.\n\n7Ele removerá, neste monte, a ponta da cadeia que ligava todos os povos, a teia em que tinha envolvido todas as nações. 8O Senhor Deus eliminará para sempre a morte e enxugará as lágrimas de todas as faces e acabará com a desonra do seu povo em toda a terra; o Senhor o disse.\n\n9Naquele dia, se dirá: “Este é o nosso Deus, esperamos nele, até que nos salvou; este é o Senhor, nele temos confiado: vamos alegrar-nos e exultar por nos ter salvo”. 10aE a mão do Senhor repousará sobre este monte.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-03",
+        "2024-12-04",
+        "2023-12-06",
+        "2021-12-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 22(23), 1-3a. 3b-4. 5. 6 (R. 6cd)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Na casa do Senhor habitarei pelos tempos infinitos.",
+      "texto": "O Senhor é o pastor que me conduz; não me falta coisa alguma. Pelos prados e campinas verdejantes ele me leva a descansar. Para as águas repousantes me encaminha, e restaura as minhas forças.\nEle me guia no caminho mais seguro, pela honra do seu nome. Mesmo que eu passe pelo vale tenebroso, nenhum mal eu temerei. Estais comigo com bastão e com cajado, eles me dão a segurança!\nPreparais à minha frente uma mesa, bem à vista do inimigo; com óleo vós ungis minha cabeça, e o meu cálice transborda.\nFelicidade e todo bem hão de seguir-me, por toda a minha vida; e, na casa do Senhor, habitarei pelos tempos infinitos.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/hHHotCPMtWo?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-03",
+        "2024-12-04",
+        "2023-12-06",
+        "2021-12-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Eis que o Senhor há de vir a fim de salvar o seu povo; felizes são todos aqueles que estão prontos para ir-lhe ao encontro.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-03",
+        "2024-12-04",
+        "2023-12-06",
+        "2021-12-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 15, 29-37",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Naquele tempo, 29Jesus foi para as margens do mar da Galileia, subiu a montanha, e sentou-se. 30Numerosas multidões aproximaram-se dele, levando consigo coxos, aleijados, cegos, mudos, e muitos outros doentes. Então os colocaram aos pés de Jesus. E ele os curou. 31O povo ficou admirado, quando viu os mudos falando, os aleijados sendo curados, os coxos andando e os cegos enxergando. E glorificaram o Deus de Israel.\n\n32Jesus chamou seus discípulos e disse: “Tenho compaixão da multidão, porque já faz três dias que está comigo, e nada tem para comer. Não quero mandá-los embora com fome, para que não desmaiem pelo caminho”.\n\n33Os discípulos disseram: “Onde vamos buscar, neste deserto, tantos pães para saciar tão grande multidão?” 34Jesus perguntou: “Quantos pães tendes?” Eles responderam: “Sete, e alguns peixinhos”. 35E Jesus mandou que a multidão se sentasse pelo chão. 36Depois pegou os sete pães e os peixes, deu graças, partiu-os, e os dava aos discípulos, e os discípulos, às multidões. 37Todos comeram, e ficaram satisfeitos; e encheram sete cestos com os pedaços que sobraram.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-03",
+        "2024-12-04",
+        "2023-12-06",
+        "2021-12-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 24,1-3",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "A vós, meu Deus, elevo a minha alma, e confio em vós. Que eu não seja envergonhado, nem se riam de mim os meus inimigos! Pois não será desiludido quem em vós espera. (Cf. MR: Sl 24,1-3)",
+      "textoLatim": "Ad te Dómine levávi ánimam meam: Deus meus, in te confído, non erubéscam: neque irrídeant me inimíci mei: étenim univérsi qui te exspéctant, non confundéntur. (Ps. 24, 1-3)",
+      "melodia": "https://gradualromano.com.br/a/1o-domingo-do-advento-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-04",
+        "2021-12-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Possamos, Senhor, oferecer-vos sem cessar este nosso sacrifício, para que, ao celebrarmos o sacramento que nos destes, realizem-se em nós as maravilhas da salvação. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Is 40, 10; 35, 5",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Eis que vem o Senhor com seu poder e iluminará os olhos de seus servos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-04",
+        "2021-12-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 77, 29",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Eles comeram e beberam à vontade; o Senhor satisfizera os seus desejos.",
+      "textoLatim": "Manducavérunt, et saturáti sunt nimis, et desidérium eórum áttulit eis Dóminus: non sunt fraudáti a desidério suo. (Ps. 77, 29. 30; ℣. Ps. 77, 1. 3-4a. 4bcd. 23. 24. 25. 27. 28)",
+      "melodia": "https://gradualromano.com.br/a/1o-domingo-do-advento-comunhao-quarta-feira-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-04",
+        "2021-12-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Imploramos, Senhor, vossa clemência, para que estes divinos auxílios nos purifiquem dos pecados e nos preparem para as festas que se aproximam. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-04"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-12-03",
+      "slot": "(dia)",
+      "descricao": "São Francisco Xavier (Memória) assumiu o dia (ordem 40); as leituras são ferais → gravadas em adv-s1-qua; antífonas/orações próprias do santo em sao-francisco-xavier-presbitero."
+    }
+  ]
+}

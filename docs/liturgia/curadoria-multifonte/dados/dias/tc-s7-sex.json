@@ -1,0 +1,123 @@
+{
+  "slug": "tc-s7-sex",
+  "nome": "Sexta-feira da 7ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Eclo 6, 5-17",
+      "titulo": "Leitura do Livro do Eclesiástico",
+      "refrao": "",
+      "texto": "Leitura do Livro do Eclesiástico\n\n5Uma palavra amena multiplica os amigos e acalma os inimigos; uma língua afável multiplica as saudações. 6Sejam numerosos os que te saúdam, mas teus conselheiros, um entre mil. 7Se queres adquirir um amigo, adquire-o na provação; e não te apresses em confiar nele. 8Porque há amigo de ocasião, que não persevera no dia da aflição. 9Há amigo que passa para a inimizade, e que revela as desavenças para te envergonhar. 10Há amigo que é companheiro de mesa e que não persevera no dia da necessidade. 11Quando fores bem sucedido, ele será como teu igual e, sem cerimônia, dará ordens a teus criados. 12Mas, se fores humilhado, ele estará contra ti e se esconderá da tua presença. 13Afasta-te dos teus inimigos e toma cuidado com os amigos. 14Um amigo fiel é poderosa proteção: quem o encontrou, encontrou um tesouro. 15Ao amigo fiel não há nada que se compare, é um bem inestimável. 16Um amigo fiel é um bálsamo de vida; os que temem o Senhor vão encontrá-lo. 17Quem teme o Senhor, conduz bem a sua amizade: como ele é, tal será o seu amigo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-28"
+      ],
+      "observacao": "Variante ferial I (ano ímpar). Ferial II pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 118(119), 12. 16. 18. 27. 34. 35 (R. 35a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Guiai-me pela estrada do vosso ensinamento!",
+      "texto": "Ó Senhor, vós sois bendito para sempre; os vossos mandamentos ensinai-me!\nMinha alegria é fazer vossa vontade; eu não posso esquecer vossa palavra.\nAbri meus olhos, e então contemplarei as maravilhas que encerra a vossa lei!\nFazei-me conhecer vossos caminhos, e então meditarei vossos prodígios!\nDai-me o saber, e cumprirei a vossa lei, e de todo o coração a guardarei.\nGuiai meus passos no caminho que traçastes, pois só nele encontrarei felicidade.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-28"
+      ],
+      "observacao": "Variante ferial I (ano ímpar). PT-2025 não trouxe vídeo do salmo. Ferial II pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Tg 5, 9-12",
+      "titulo": "Leitura da Carta de São Tiago",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Tiago\n\n9Irmãos, não vos queixeis uns dos outros, para que não sejais julgados. Eis que o juiz está às portas. 10Irmãos, tomai por modelo de sofrimento e firmeza os profetas, que falaram em nome do Senhor. 11Reparai que consideramos como bem-aventurados os que perseveraram. Ouvistes falar da perseverança de Jó e conheceis o êxito que o Senhor lhe deu — pois o Senhor é rico em misericórdia e compassivo. 12Sobretudo, meus irmãos, não jureis, nem pelo céu, nem pela terra, nem por qualquer outra forma de juramento. Antes, que o vosso sim seja sim, e o vosso não, não. Então não estareis sujeitos a julgamento.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-02-25"
+      ],
+      "observacao": "Variante ferial II (ano par)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 102",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor é indulgente, é favorável.",
+      "texto": "Bendize, ó minha alma, ao Senhor, e todo o meu ser, seu santo nome! Bendize, ó minha alma, ao Senhor, não te esqueças de nenhum de seus favores!\nPois ele te perdoa toda culpa, e cura toda a tua enfermidade; da sepultura ele salva a tua vida e te cerca de carinho e compaixão.\nO Senhor é indulgente, é favorável, é paciente, é bondoso e compassivo. Não fica sempre repetindo as suas queixas, nem guarda eternamente o seu rancor.\nQuanto os céus por sobre a terra se elevam, tanto é grande o seu amor aos que o temem; quanto dista o nascente do poente, tanto afasta para longe nossos crimes.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/u1Y7MxBzDHM?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-02-25"
+      ],
+      "observacao": "Variante ferial II (ano par)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Jo 17, 17ba",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Vossa palavra é a verdade; santificai-nos na verdade!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 10, 1-12",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 1Jesus foi para o território da Judeia, do outro lado do rio Jordão. As multidões se reuniram de novo, em torno de Jesus. E ele, como de costume, as ensinava. 2Alguns fariseus se aproximaram de Jesus. Para pô-lo à prova, perguntaram se era permitido ao homem divorciar-se de sua mulher. 3Jesus perguntou: “O que Moisés vos ordenou?” 4Os fariseus responderam: “Moisés permitiu escrever uma certidão de divórcio e despedi-la”. 5Jesus então disse: “Foi por causa da dureza do vosso coração que Moisés vos escreveu este mandamento. 6No entanto, desde o começo da criação, Deus os fez homem e mulher. 7Por isso, o homem deixará seu pai e sua mãe e os dois serão uma só carne. 8Assim, já não são dois, mas uma só carne. 9Portanto, o que Deus uniu, o homem não separe!”\n\n10Em casa, os discípulos fizeram, novamente, perguntas sobre o mesmo assunto. 11Jesus respondeu: “Quem se divorciar de sua mulher e casar com outra, cometerá adultério contra a primeira. 12E se a mulher se divorciar de seu marido e casar com outro, cometerá adultério”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-28"
+      ],
+      "observacao": "Bloco de UI “Abstinência de carne” ignorado."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-02-28",
+      "slot": "",
+      "descricao": "Canônico criado do zero (em 2026 a sexta da 7ª semana do TC foi suprimida pela Quaresma). Féria ferial I: Eclo 6, 5-17 / Sl 118; falta o ferial II. H1 do PT = “6ª feira da 7ª Semana do Tempo Comum”."
+    }
+  ]
+}

@@ -1,0 +1,517 @@
+{
+  "slug": "tc-s15-dom",
+  "nome": "Domingo da 15ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 16, 15",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Contemplarei, justificado, a vossa face; e ficarei saciado quando se manifestar vossa glória.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-12",
+        "2025-07-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 54, 17. 18. 19. 20. 23 e 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Eu, porém, clamo a Deus em meu pranto, e o Senhor me haverá de salvar! Deus me ouve e haverá de humilhá-los, porque é Rei e Senhor desde sempre. Lança sobre o Senhor teus cuidados, porque ele há de ser teu sustento. Sl. Ó meu Deus, escutai minha prece, não fujais desta minha oração!",
+      "textoLatim": "Dum clamárem ad Dóminum, exaudívit vocem meam, ab his qui appropínquant mihi: et humiliávit eos, qui est ante saécula, et manet in aetérnum: iacta cogitátum tuum in Dómino, et ipse te enútriet. Ps. Exáudi Deus oratiónem meam, et ne despéxeris deprecatiónem meam: inténde mihi, et exáudi me. (Ps. 54, 17. 18. 19. 20. 23 et 2)",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-12",
+        "2025-07-13"
+      ],
+      "observacao": "A fonte apresenta \"Vel ad libitum\" com a antífona \"Ego autem cum iustítia\" (Contemplarei...), registrada na variante \"opção 2\".",
+      "melodia": "https://gradualromano.com.br/a/15o-domingo-do-tempo-comum-entrada-abc"
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 16, 15; Cf. LH: Sl 16, 1",
+      "titulo": "Antífona de entrada (opção 2, 'ad libitum')",
+      "refrao": "",
+      "texto": "Contemplarei, justificado, a vossa face; e ficarei saciado quando se manifestar vossa glória. Sl. Ó Senhor, ouvi a minha justa causa, escutai-me e atendei o meu clamor!",
+      "textoLatim": "Ego autem cum iustítia apparébo in conspéctu tuo: satiábor, dum manifestábitur glória tua. Ps. Exáudi Dómine iustítiam meam: inténde deprecatiónem meam. (Ps. 16, 15 et 1)",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-12",
+        "2025-07-13"
+      ],
+      "observacao": "",
+      "melodia": "https://gradualromano.com.br/a/15o-domingo-do-tempo-comum-entrada-abc-opcional",
+      "opcao": 1
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, que mostrais a luz da vossa verdade aos que erram, para retornarem ao bom caminho, dai aos que professam a fé, rejeitar o que não convém ao cristão e abraçar tudo o que é digno deste nome. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-12",
+        "2025-07-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Is 55, 10-11",
+      "titulo": "Leitura do Livro do Profeta Isaías",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Isaías\n\nIsto diz o Senhor: 10“Assim como a chuva e a neve descem do céu e para lá não voltam mais, mas vêm irrigar e fecundar a terra, e fazê-la germinar e dar semente, para o plantio e para a alimentação, 11assim a palavra que sair de minha boca: não voltará para mim vazia; antes, realizará tudo que for de minha vontade e produzirá os efeitos que pretendi, ao enviá-la”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-12",
+        "2023-07-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Dt 30, 10-14",
+      "titulo": "Leitura do Livro do Deuteronômio",
+      "refrao": "",
+      "texto": "Leitura do Livro do Deuteronômio\n\nMoisés falou ao povo, dizendo: 10Ouve a voz do Senhor, teu Deus, e observa todos os seus mandamentos e preceitos, que estão escritos nesta lei. Converte-te para o Senhor teu Deus com todo o teu coração e com toda a tua alma.\n\n11Na verdade, este mandamento que hoje te dou não é difícil demais, nem está fora do teu alcance. 12Não está no céu, para que possas dizer: ‘Quem subirá ao céu por nós para apanhá-lo? Quem no-lo ensinará para que o possamos cumprir?’\n\n13Nem está do outro lado do mar, para que possas alegar: ‘Quem atravessará o mar por nós para apanhá-lo? Quem no-lo ensinará para que o possamos cumprir?’\n\n14Ao contrário, esta palavra está bem ao teu alcance, está em tua boca e em teu coração, para que a possas cumprir.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Sl 64(65), 10. 11. 12-13. 14 (R. Lc 8, 8)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "A semente caiu em terra boa e deu fruto.",
+      "texto": "Visitais a nossa terra com as chuvas, e transborda de fartura. Rios de Deus que vêm do céu derramam águas, e preparais o nosso trigo.\nÉ assim que preparais a nossa terra: vós a regais e aplainais, os seus sulcos com a chuva amoleceis e abençoais as sementeiras.\nO ano todo coroais com vossos dons, os vossos passos são fecundos; transborda a fartura onde passais, brotam pastos no deserto.\nAs colinas se enfeitam de alegria, e os campos, de rebanhos; nossos vales se revestem de trigais: tudo canta de alegria!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-12",
+        "2023-07-16"
+      ],
+      "observacao": "",
+      "video": "https://www.youtube.com/embed/L5rWbYWqBTg?rel=0"
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Sl 68(69), 14. 17. 30-31. 33-34. 36ab. 37 (R. cf. 33)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Humildes, buscai a Deus e alegrai-vos: o vosso coração reviverá!",
+      "texto": "Por isso elevo para vós minha oração, neste tempo favorável, Senhor Deus! Respondei-me pelo vosso imenso amor, pela vossa salvação que nunca falha! Senhor, ouvi-me pois suave é vossa graça, ponde os olhos sobre mim com grande amor!\nPobre de mim, sou infeliz e sofredor! Que vosso auxílio me levante, Senhor Deus! Cantando eu louvarei o vosso nome e agradecido exultarei de alegria!\nHumildes, vede isto e alegrai-vos: o vosso coração reviverá, se procurardes o Senhor continuamente! Pois nosso Deus atende à prece dos seus pobres, e não despreza o clamor de seus cativos.\nSim, Deus virá e salvará Jerusalém, reconstruindo as cidades de Judá. A descendência de seus servos há de herdá-las, e os que amam o santo nome do Senhor dentro delas fixarão sua morada!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/76LNHWX-owM?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-13"
+      ],
+      "observacao": "A fonte também oferece o Sl 18B(19) como alternativa (variante 'opção 2')."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Sl 18B(19), 8. 9. 10. 11 (R. 9a)",
+      "titulo": "Salmo Responsorial (opção 2)",
+      "refrao": "Os preceitos do Senhor são precisos, alegria ao coração.",
+      "texto": "A lei do Senhor Deus é perfeita, conforto para a alma! O testemunho do Senhor é fiel, sabedoria dos humildes.\nOs preceitos do Senhor são precisos, alegria ao coração. O mandamento do Senhor é brilhante, para os olhos é uma luz.\nÉ puro o temor do Senhor, imutável para sempre. Os julgamentos do Senhor são corretos e justos igualmente.\nMais desejáveis do que o ouro são eles, do que o ouro refinado. Suas palavras são mais doces que o mel, que o mel que sai dos favos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-13"
+      ],
+      "observacao": "Salmo alternativo oferecido pela fonte ('Ou:').",
+      "opcao": 1
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Rm 8, 18-23",
+      "titulo": "Leitura da Carta de São Paulo aos Romanos",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Romanos\n\nIrmãos: 18Eu entendo que os sofrimentos do tempo presente nem merecem ser comparados com a glória que deve ser revelada em nós. 19De fato, toda a criação está esperando ansiosamente o momento de se revelarem os filhos de Deus. 20Pois a criação ficou sujeita à vaidade, não por sua livre vontade, mas por sua dependência daquele que a sujeitou; 21também ela espera ser libertada da escravidão da corrupção e, assim, participar da liberdade e da glória dos filhos de Deus.\n\n22Com efeito, sabemos que toda a criação, até ao tempo presente, está gemendo como que em dores de parto. 23E não somente ela, mas nós também, que temos os primeiros frutos do Espírito, estamos interiormente gemendo, aguardando a adoção filial e a libertação para o nosso corpo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-12",
+        "2023-07-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Cl 1, 15-20",
+      "titulo": "Leitura da Carta de São Paulo aos Colossenses",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Colossenses\n\nCristo é a imagem do Deus invisível, o primogênito de toda a criação, 16pois, por causa dele, foram criadas todas as coisas, no céu e na terra, as visíveis e as invisíveis, tronos e dominações, soberanias e poderes. Tudo foi criado por meio dele e para ele. 17Ele existe antes de todas as coisas e todas têm nele a sua consistência.\n\n18Ele é a Cabeça do corpo, isto é, da Igreja. Ele é o Princípio, o Primogênito dentre os mortos; de sorte que em tudo ele tem a primazia, 19porque Deus quis habitar nele com toda a sua plenitude 20e por ele reconciliar consigo todos os seres, os que estão na terra e no céu, realizando a paz pelo sangue da sua cruz.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Lc 8, 11",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Semente é de Deus a Palavra, o Cristo é o semeador; todo aquele que o encontra, vida eterna encontrou!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-12",
+        "2023-07-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "cf. Jo 6, 63c. 68c",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Ó Senhor, vossas palavras são espírito e vida; as palavras que dizeis bem que são de eterna vida!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Mt 13, 1-23",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele dia, Jesus saiu de casa e foi sentar-se às margens do mar da Galileia. 2Uma grande multidão reuniu-se em volta dele. Por isso, Jesus entrou numa barca e sentou-se, enquanto a multidão ficava de pé, na praia. 3E disse-lhes muitas coisas em parábolas: “O semeador saiu para semear. 4Enquanto semeava, algumas sementes caíram à beira do caminho, e os pássaros vieram e as comeram. 5Outras sementes caíram em terreno pedregoso, onde não havia muita terra. As sementes logo brotaram, porque a terra não era profunda. 6Mas, quando o sol apareceu, as plantas ficaram queimadas e secaram, porque não tinham raiz.\n\n7Outras sementes caíram no meio dos espinhos. Os espinhos cresceram e sufocaram as plantas.\n\n8Outras sementes, porém, caíram em terra boa, e produziram à base de cem, de sessenta e de trinta frutos por semente. 9Quem tem ouvidos, ouça!”\n\n10Os discípulos aproximaram-se e disseram a Jesus: “Por que falas ao povo em parábolas?” 11Jesus respondeu: “Porque a vós foi dado o conhecimento dos mistérios do Reino dos Céus, mas a eles não é dado. 12Pois à pessoa que tem será dado ainda mais, e terá em abundância; mas à pessoa que não tem será tirado até o pouco que tem. 13É por isso que eu lhes falo em parábolas: porque olhando, eles não veem, e ouvindo, eles não escutam nem, compreendem. 14Desse modo se cumpre neles a profecia de Isaías: ‘Havereis de ouvir, sem nada entender. Havereis de olhar, sem nada ver. 15Porque o coração deste povo se tornou insensível. Eles ouviram com má vontade e fecharam seus olhos, para não ver com os olhos, nem ouvir com os ouvidos, nem compreender com o coração, de modo que se convertam e eu os cure’.\n\n16Felizes sois vós, porque vossos olhos veem e vossos ouvidos ouvem. 17Em verdade vos digo, muitos profetas e justos desejaram ver o que vedes, e não viram, desejaram ouvir o que ouvis, e não ouviram.\n\n18Ouvi, portanto, a parábola do semeador: 19Todo aquele que ouve a palavra do Reino e não a compreende, vem o Maligno e rouba o que foi semeado em seu coração. Este é o que foi semeado à beira do caminho.\n\n20A semente que caiu em terreno pedregoso é aquele que ouve a palavra e logo a recebe com alegria; 21mas ele não tem raiz em si mesmo, é de momento: quando chega o sofrimento ou a perseguição, por causa da palavra, ele desiste logo. 22A semente que caiu no meio dos espinhos é aquele que ouve a palavra, mas as preocupações do mundo e a ilusão da riqueza sufocam a palavra, e ele não dá fruto.\n\n23A semente que caiu em boa terra é aquele que ouve a palavra e a compreende. Esse produz fruto. Um dá cem, outro sessenta e outro trinta”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-12",
+        "2023-07-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Lc 10, 25-37",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 25um mestre da Lei se levantou e, querendo pôr Jesus em dificuldade, perguntou: “Mestre, que devo fazer para receber em herança a vida eterna?”\n\n26Jesus lhe disse: “O que está escrito na Lei? Como lês?” 27Ele então respondeu: “Amarás o Senhor, teu Deus, de todo o teu coração e com toda a tua alma, com toda a tua força e com toda a tua inteligência; e ao teu próximo como a ti mesmo!”\n\n28Jesus lhe disse: “Tu respondeste corretamente. Faze isso e viverás”.\n\n29Ele, porém, querendo justificar-se, disse a Jesus: “E quem é o meu próximo?” 30Jesus respondeu: “Certo homem descia de Jerusalém para Jericó e caiu nas mãos de assaltantes. Estes arrancaram-lhe tudo, espancaram-no, e foram-se embora, deixando-o quase morto.\n\n31Por acaso, um sacerdote estava descendo por aquele caminho. Quando viu o homem, seguiu adiante, pelo outro lado. 32O mesmo aconteceu com um levita: chegou ao lugar, viu o homem e seguiu adiante, pelo outro lado.\n\n33Mas um samaritano que estava viajando, chegou perto dele, viu e sentiu compaixão. 34Aproximou-se dele e fez curativos, derramando óleo e vinho nas feridas. Depois colocou o homem em seu próprio animal e levou-o a uma pensão, onde cuidou dele. 35No dia seguinte, pegou duas moedas de prata e entregou-as ao dono da pensão, recomendando: ‘Toma conta dele! Quando eu voltar, vou pagar o que tiveres gasto a mais’”.\n\nE Jesus perguntou:  36“Na tua opinião, qual dos três foi o próximo do homem que caiu nas mãos dos assaltantes?” 37Ele respondeu: “Aquele que usou de misericórdia para com ele”. Então Jesus lhe disse: “Vai e faze a mesma coisa”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 24, 1-3",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "A vós, meu Deus, elevo a minha alma, e confio em vós. Que eu não seja envergonhado, nem se riam de mim os meus inimigos! Pois não será desiludido quem em vós espera.",
+      "textoLatim": "Ad te Dómine levávi ánimam meam: Deus meus, in te confído, non erubéscam: neque irrídeant me inimíci mei: étenim univérsi qui te expéctant, non confundéntur. (Ps. 24, 1-3)",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-12",
+        "2025-07-13"
+      ],
+      "observacao": "",
+      "melodia": "https://gradualromano.com.br/a/15o-domingo-do-tempo-comum-ofertorio-abc"
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Olhai, Senhor, os dons da Igreja em oração e concedei que os fiéis que os recebem possam crescer em santidade. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-12",
+        "2025-07-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 83, 4-5",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "O pássaro encontra abrigo e a andorinha um ninho para pôr os seus filhotes: os vossos altares, Senhor do universo, meu rei e meu Deus! Felizes os que habitam em vossa casa: sem cessar vos louvarão.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-12",
+        "2025-07-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 6, 56",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Quem come a minha carne e bebe o meu sangue, permanece em mim e eu nele, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-12",
+        "2025-07-13"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 83, 4-5",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "O pássaro encontra abrigo e a andorinha um ninho para pôr os seus filhotes: os vossos altares, Senhor do universo, meu rei e meu Deus! Felizes os que habitam em vossa casa: sem cessar vos louvarão.",
+      "textoLatim": "Passer invénit sibi domum, et turtur nidum, ubi repónat pullos suos: altária tua Dómine virtútum, Rex meus, et Deus meus: beáti qui hábitant in domo tua, in saéculum saéculi laudábunt te. (Ps. 83, 4. 5; ℣. Ps. 83, 2-3a. 3b. 9. 10. 11. 12. 13)",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-12",
+        "2025-07-13"
+      ],
+      "observacao": "Corresponde à opção 1.",
+      "melodia": "https://gradualromano.com.br/a/15o-domingo-do-tempo-comum-comunhao-abc"
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Alimentados pelos vossos dons, nós vos pedimos, Senhor, que cresçam em nós os frutos da nossa salvação cada vez que celebramos este mistério. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-12",
+        "2025-07-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Am 7, 12-15",
+      "titulo": "Leitura da Profecia de Amós",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Amós\n\nNaqueles dias, 12disse Amasias, sacerdote de Betel, a Amós: “Vidente, sai e procura refúgio em Judá, onde possas ganhar teu pão e exercer a profecia; 13mas em Betel não deverás insistir em profetizar, porque aí fica o santuário do rei e a corte do reino”.\n\n14Respondeu Amós a Amasias, dizendo: “Não sou profeta nem sou filho de profeta; sou pastor de gado e cultivo sicômoros. 15O Senhor chamou-me, quando eu tangia o rebanho, e o Senhor me disse: ‘Vai profetizar para Israel, meu povo’”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-07-14",
+        "2021-07-11"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Sl 84",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei!",
+      "texto": "Quero ouvir o que o Senhor irá falar: é a paz que ele vai anunciar. Está perto a salvação dos que o temem, e a glória habitará em nossa terra.\n\nA verdade e o amor se encontrarão, a justiça e a paz se abraçarão; da terra brotará a fidelidade, e a justiça olhará dos altos céus.\n\nO Senhor nos dará tudo o que é bom, e a nossa terra nos dará suas colheitas; a justiça andará na sua frente e a salvação há de seguir os passos seus.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/L-iqJfzZsug?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-07-14",
+        "2021-07-11"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Ef 1, 3-14 ou mais breve Ef 1, 3-10",
+      "titulo": "Leitura da Carta de São Paulo aos Efésios",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Efésios\n\nBendito seja Deus, Pai de nosso Senhor Jesus Cristo. Ele nos abençoou com toda a bênção do seu Espírito em virtude de nossa união com Cristo, no céu. 4Em Cristo, ele nos escolheu, antes da fundação do mundo, para que sejamos santos e irrepreensíveis sob o seu olhar, no amor. 5Ele nos predestinou para sermos seus filhos adotivos por intermédio de Jesus Cristo, conforme a decisão da sua vontade, 6para o louvor da sua glória e da graça com que ele nos cumulou no seu Bem-amado.\n\n7Pelo seu sangue, nós somos libertados. Nele, as nossas faltas são perdoadas, segundo a riqueza da sua graça, 8que Deus derramou profusamente sobre nós, abrindo-nos a toda a sabedoria e prudência. 9Ele nos fez conhecer o mistério da sua vontade, o desígnio benevolente que de antemão determinou em si mesmo, 10para levar à plenitude o tempo estabelecido e recapitular, em Cristo, o universo inteiro: tudo o que está nos céus e tudo o que está sobre a terra. [11Nele também nós recebemos a nossa parte. Segundo o projeto daquele que conduz tudo conforme a decisão de sua vontade, nós fomos predestinados 12a sermos, para o louvor de sua glória, os que de antemão colocaram a sua esperança em Cristo. 13Nele também vós ouvistes a palavra da verdade, o evangelho que vos salva. Nele, ainda, acreditastes e fostes marcados com o selo do Espírito prometido, o Espírito Santo, 14que é o penhor da nossa herança para a redenção do povo que ele adquiriu, para o louvor da sua glória.]",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-07-14",
+        "2021-07-11"
+      ],
+      "observacao": "Ciclo B. Forma breve: Ef 1, 3-10 (trecho entre colchetes omitido)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Ef 1, 17-18",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Que o Pai do Senhor Jesus Cristo nos dê do saber o Espírito; conheçamos, assim, a esperança à qual nos chamou como herança.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-07-14",
+        "2021-07-11"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Mc 6, 7-13",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 7Jesus chamou os doze, e começou a enviá-los dois a dois, dando-lhes poder sobre os espíritos impuros.\n\n8Recomendou-lhes que não levassem nada para o caminho, a não ser um cajado; nem pão, nem sacola, nem dinheiro na cintura. 9Mandou que andassem de sandálias e que não levassem duas túnicas.\n\n10E Jesus disse ainda: “Quando entrardes numa casa, ficai ali até vossa partida. 11Se em algum lugar não vos receberem, nem quiserem vos escutar, quando sairdes, sacudi a poeira dos pés, como testemunho contra eles!” 12Então os doze partiram e pregaram que todos se convertessem. 13Expulsavam muitos demônios e curavam numerosos doentes, ungindo-os com óleo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-07-14",
+        "2021-07-11"
+      ],
+      "observacao": "Ciclo B."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2023-07-16",
+      "slot": "antifonas/coleta/ofertorio/apos_comunhao",
+      "descricao": "O PT de 2023 (mesmo ciclo A) trazia redação mais antiga/abreviada das antífonas e orações (ex.: entrada \"Contemplarei... e serei saciado\"; coleta \"Ó Deus, que mostrais a luz da verdade...\"). Mantida a redação de 2026 (Missal atual). As leituras, o salmo, a aclamação e o evangelho conferem integralmente com 2023."
+    },
+    {
+      "data": "2025-07-13",
+      "slot": "memoria",
+      "descricao": "Memória facultativa de Santo Henrique (ordemDestaque 8), ofuscada pelo Domingo; o PT não a traz. Conteúdo todo no domingo."
+    }
+  ]
+}

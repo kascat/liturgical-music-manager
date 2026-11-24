@@ -50,8 +50,10 @@ Vínculos: `DiasLiturgicos.semanaSlug` (string) e `Canto.semanas` (JSON-string d
 | grau | String? | grau do dia (`Solenidade`, `Festa`, `Memória`, `Memória facultativa`); `null` = sem grau (férias, oitavas, Semana Santa, Cinzas). Alimenta a regra de Glória/Creio |
 | cor | String? | cor própria da celebração (`branco`, `vermelho`, ...); `null` = usar a cor do tempo. O override de estação é aplicado na exibição (`corEfetiva`) |
 | imagemUrl | String? | imagem do dia (home/dia) |
+| categorias | String | JSON-string `string[]` de slugs de **Comuns** aplicáveis (ex.: `["comum-pastores","comum-martires"]`); vazio = nenhum |
+| nomeLiturgicoCurto | String? | nome curto para substituir `(Nome)`/`(N.)` nos textos de Comum em runtime |
 
-Relações: `cantos → CantoDia[]`, `calendario → Calendario[]`.
+Relações: `cantos → CantoDia[]`, `calendario → Calendario[]`, `conteudos → DiaConteudo[]`.
 Índice: `slug` único.
 
 ### Canto
@@ -99,6 +101,39 @@ Relações: `links`, `dias → CantoDia[]`.
 | anos | String | JSON-string `string[]` (`A`/`B`/`C`); **vazio ou todos = todos os anos** |
 | paridades | String | JSON-string `string[]` (`Par`/`Ímpar`); **vazio ou ambos = todos**. Aplicado em conjunto com `anos` (AND) |
 
+### DiaConteudo (conteúdo litúrgico por dia/Comum)
+`@@unique([diaSlug,ciclo,ferial,slot,variante,ordem,opcao,forma,contextoTempo])`; FKs para
+`DiasLiturgicos` (cascade) e índices `diaId`/`diaSlug`.
+
+| Campo | Tipo | Obs |
+|---|---|---|
+| id | Int PK | |
+| diaId / diaSlug | Int / String | dia real **ou** Comum sintético (`DiasLiturgicos.tipo='comum'`) |
+| slot | String | papel litúrgico (`antifona_entrada`, `primeira_leitura`, `salmo_1`, `oracao_1`, `extra_exulte`, …) |
+| tipo | String | classe (`leitura`, `salmo`, `canto`, `evangelho`, `aclamacao`, `sequencia`, `oracao`, `antifona_*`, `coleta`, `sobre_ofertas`, `apos_comunhao`, `extra`) |
+| ordem | Int | ordinal litúrgico (1..7 leituras/salmos/orações; 8 Epístola; 0 antífonas) |
+| opcao | Int | alternativa dentro do `slot`/fonte/ordem (0 = principal) |
+| variante | String | **fonte**: `missal` \| `gradual` \| `gradual_simplex` \| `''` |
+| uso | String | `''` \| `ad_libitum` |
+| forma | String | `''` \| `longa` \| `breve` |
+| contextoTempo | String | `''` \| `pascal` (formulários que mudam por tempo) |
+| ciclo / ferial | String | `A/B/C/*` e `I/II/*` (sentinela `*` = serve a todos) |
+| referencia/titulo/refrao/texto/textoLatim | String? | conteúdo litúrgico |
+| fonte/fonteId/observacao | String? | proveniência/nota |
+| createdAt / updatedAt | DateTime | |
+
+> **Mídia não fica aqui:** `video`/`melodia`/`partitura` são informações de canto e vão para
+> `data/liturgia/midia/<slug>.json` (gitignored), processadas pelo pipeline de cantos.
+
+### CantoConteudo (N:N — Canto ⇄ DiaConteudo)
+`@@id([cantoId, diaConteudoId])`, cascade.
+
+| Campo | Tipo | Obs |
+|---|---|---|
+| cantoId | Int | PK composta |
+| diaConteudoId | Int | PK composta |
+| observacao | String? | nota do vínculo (ex.: “canto desta antífona”) |
+
 ### Calendario (associação data → dia litúrgico)
 | Campo | Tipo | Obs |
 |---|---|---|
@@ -111,6 +146,13 @@ Relações: `links`, `dias → CantoDia[]`.
 - **Gerada pelo algoritmo (lazy)**: na primeira consulta de um ano, o gerador popula
   o ano inteiro (`server/api/dia/cantos.get.ts`).
 - Para regenerar: reset do ano em `/admin/calendario`.
+
+### Comuns (dias sintéticos)
+Os 7 Comuns são registros de `DiasLiturgicos` com `tipo='comum'` (não entram no `Calendario`):
+`comum-nossa-senhora`, `comum-martires`, `comum-pastores`, `comum-doutores`,
+`comum-virgens`, `comum-santos-santas`, `comum-geral-tempo-comum`. O conteúdo fica em
+`DiaConteudo` ligado ao dia sintético; um santo real aponta para eles via `categorias`.
+O padrão é calculado em runtime pela hierarquia (`comumPadrao`).
 
 ### ListaCantos
 | Campo | Tipo | Obs |
@@ -140,6 +182,7 @@ Relações: `links`, `dias → CantoDia[]`.
 | `20260925233000_dias_slug_tipo_regra` | `DiasLiturgicos.slug`/`tipo`/`regra` (slug único, backfill) |
 | `20260925234500_dias_slug_unico_remove_identificador` | `slug` NOT NULL/único; remove `identificador` |
 | `20261120000702_canto_nao_listar_e_paridades` | `Canto.naoListar` + `CantoDia.paridades` |
+| `20261124170000_add_liturgia_conteudo_comuns` | `DiasLiturgicos.categorias`/`nomeLiturgicoCurto`; tabelas `DiaConteudo` e `CantoConteudo` |
 
 > A migration `20260616221123_auto` acompanha o trabalho v2 do gerador. Quando a v2
 > for concluída, ela é aplicada via `prisma migrate deploy`.

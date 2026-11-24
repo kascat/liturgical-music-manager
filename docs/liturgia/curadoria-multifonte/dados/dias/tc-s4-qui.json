@@ -1,0 +1,189 @@
+{
+  "slug": "tc-s4-qui",
+  "nome": "Quinta-feira da 4ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-16",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Rs 2, 1-4. 10-12",
+      "titulo": "Leitura do Primeiro Livro dos Reis",
+      "refrao": "",
+      "texto": "Leitura do Primeiro Livro dos Reis\n\n1Aproximando-se o fim da sua vida, Davi deu estas instruções a seu filho Salomão: 2“Vou seguir o caminho de todos os mortais. Sê corajoso e porta-te como um homem. 3Observa os preceitos do Senhor, teu Deus, andando em seus caminhos, observando seus estatutos, seus mandamentos, seus preceitos e seus ensinamentos, como estão escritos na lei de Moisés. E assim serás bem-sucedido em tudo o que fizeres e em todos os teus projetos. 4Então o Senhor cumprirá a promessa que me fez, dizendo: ‘Se teus filhos conservarem uma boa conduta, caminhando com lealdade diante de mim, com todo o seu coração e com toda a sua alma, jamais te faltará um sucessor no trono de Israel”’.\n\n10E Davi adormeceu com seus pais e foi sepultado na cidade de Davi. 11O tempo que Davi reinou em Israel foi de quarenta anos: sete anos em Hebron e trinta e três em Jerusalém. 12Salomão sucedeu no trono a seu pai Davi e seu reino ficou solidamente estabelecido.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-06",
+        "2026-02-05"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Cr 29, 10. 11ab. 11d-12a. 12bcd (R. 12b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Dominais todos os povos, ó Senhor.",
+      "texto": "Bendito sejais vós, ó Senhor Deus, Senhor Deus de Israel, o nosso pai. Desde sempre e por toda a eternidade!\nA vós pertencem a grandeza e o poder, toda a glória, esplendor e majestade.\nA vós, Senhor, também pertence a realeza, pois sobre a terra, como rei, vos elevais! Toda glória e riqueza vêm de vós!\nSois o Senhor e dominais o universo, em vossa mão se encontra a força e o poder, em vossa mão tudo se afirma e tudo cresce!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/ubWdsC1V2zU?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-06",
+        "2026-02-05"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Hb 12, 18-19. 21-24",
+      "titulo": "Leitura da Carta aos Hebreus",
+      "refrao": "",
+      "texto": "Leitura da Carta aos Hebreus\n\nIrmãos, 18vós não vos aproximastes de uma realidade palpável: “fogo ardente e escuridão, trevas e tempestade, 19som da trombeta e voz poderosa”, que os ouvintes suplicaram não continuasse. 21Eles ficaram tão espantados com esse espetáculo, que Moisés disse: “Estou apavorado e com medo”.\n\n22Mas vós vos aproximastes do monte Sião e da cidade do Deus vivo, a Jerusalém celeste; da reunião festiva de milhões de anjos; 23da assembleia dos primogênitos, cujos nomes estão escritos nos céus; de Deus, o Juiz de todos; dos espíritos dos justos, que chegaram à perfeição; 24de Jesus, mediador da nova aliança, e da aspersão do sangue mais eloquente que o de Abel.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-06"
+      ],
+      "observacao": "Variante ferial I (ano ímpar)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 47(48), 2-3a. 3b-4. 9. 10-11 (R. cf. 10)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Recordamos, ó Senhor, vossa bondade em meio ao vosso templo.",
+      "texto": "Grande é o Senhor e muito digno de louvores na cidade onde ele mora; seu Monte santo, esta colina encantadora, é a alegria do universo.\nMonte Sião, no extremo norte situado, és a mansão do grande Rei! Deus revelou-se em suas fortes cidadelas um refúgio poderoso.\nComo ouvimos dos antigos, contemplamos: Deus habita esta cidade, a cidade do Senhor onipotente, que ele a guarde eternamente!\nRecordamos, Senhor Deus, vossa bondade em meio ao vosso templo; com vosso nome vai também vosso louvor aos confins de toda a terra.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-06"
+      ],
+      "observacao": "Variante ferial I (ano ímpar). PT-2025 não trouxe vídeo do salmo."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 1, 15",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Convertei-vos e crede no Evangelho, pois o Reino de Deus está chegado!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-06",
+        "2026-02-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 6, 7-13",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 7Jesus chamou os doze e começou a enviá-los dois a dois, dando-lhes poder sobre os espíritos impuros. 8Recomendou-lhes que não levassem nada para o caminho, a não ser um cajado; nem pão, nem sacola, nem dinheiro na cintura. 9Mandou que andassem de sandálias e que não levassem duas túnicas. 10E Jesus disse ainda: “Quando entrardes numa casa, ficai ali até vossa partida. 11Se em algum lugar não vos receberem, nem quiserem vos escutar, quando sairdes, sacudi a poeira dos pés, como testemunho contra eles!”\n\n12Então os doze partiram e pregaram que todos se convertessem. 13Expulsavam muitos demônios e curavam numerosos doentes, ungindo-os com óleo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-06",
+        "2026-02-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Mt 5, 8. 9. 10",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Bem-aventurados os puros no coração, pois eles verão a Deus. Bem-aventurados os que promovem a paz, pois eles serão chamados filhos de Deus. Bem-aventurados os perseguidos por causa da justiça, pois deles é o Reino dos Céus.",
+      "textoLatim": "Beáti mundo corde, quóniam ipsi Deum vidébunt: beáti pacífici, quóniam fílii Dei vocabúntur: beáti qui persecutiónem patiúntur propter iustítiam, quóniam ipsórum est regnum caelórum. (Mt. 5, 8. 9. 10; ℣. Ps. 33, vel Ps. 36, 1. 3. 16. 18. 19. 23. 27)",
+      "melodia": "https://gradualromano.com.br/a/4o-domingo-do-tempo-comum-comunhao-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-02-05"
+      ],
+      "observacao": "Ciclo A: gradual da comunhão = Mt 5, 8.9.10."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 30, 17-18",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Mostrai serena a vossa face ao vosso servo e salvai-me pela vossa compaixão. Não serei confundido, Senhor, porque vos invoquei.",
+      "textoLatim": "Illúmina fáciem tuam super servum tuum, et salvum me fac in tua misericórdia: Dómine, non confúndar, quóniam invocávi te. (Ps. 30, 17. 18; ℣. Ps. 30, 2. 3ab. 3cd. 4. 5. 6. 8ab. 15-16a)",
+      "melodia": "https://gradualromano.com.br/a/4o-domingo-do-tempo-comum-comunhao-bc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-02-01"
+      ],
+      "observacao": "Ciclo B: B/C compartilham o gradual da comunhão Sl 30,17-18 (`comunhao-bc`); só A diverge (Mt 5,8.9.10)."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 30, 17-18",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Mostrai serena a vossa face ao vosso servo e salvai-me pela vossa compaixão. Não serei confundido, Senhor, porque vos invoquei.",
+      "textoLatim": "Illúmina fáciem tuam super servum tuum, et salvum me fac in tua misericórdia: Dómine, non confúndar, quóniam invocávi te. (Ps. 30, 17. 18; ℣. Ps. 30, 2. 3ab. 3cd. 4. 5. 6. 8ab. 15-16a)",
+      "melodia": "https://gradualromano.com.br/a/4o-domingo-do-tempo-comum-comunhao-bc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-06"
+      ],
+      "observacao": "Ciclo B/C: gradual da comunhão = Sl 30, 17-18 (varia por ciclo na 4ª semana do TC)."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-02-06",
+      "slot": "",
+      "descricao": "Memória dos Ss. Paulo Miki e companheiros: antífonas/orações próprias no slug do santo; leituras FERAIS (Hb 12,18-19.21-24 / Sl 47 / Mc 6,7-13) → cá. Adicionada variante ferial I."
+    },
+    {
+      "data": "2025-02-06",
+      "slot": "antifona_comunhao",
+      "descricao": "Gradual da comunhão da 4ª semana varia por CICLO: A = Mt 5,8.9.10 (comunhao-a); B/C = Sl 30,17-18 (comunhao-bc). Variante C adicionada; base convertida em ciclo A."
+    }
+  ]
+}

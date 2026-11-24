@@ -1,0 +1,120 @@
+{
+  "slug": "tc-s24-sab",
+  "nome": "Sábado da 24ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Cor 15, 35-37. 42-49",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\nIrmãos, 35alguém perguntará? Como ressuscitam os mortos? 36Insensato! O que semeias não nasce sem antes morrer. 37E, quando semeias, não semeias o corpo da planta, que há de nascer, mas o simples grão, como o de trigo, ou de alguma outra planta.\n\n42Pois assim será também a ressurreição dos mortos. Semeia-se em corrupção e ressuscita-se em incorrupção. 43Semeia-se em ignomínia, e ressuscita-se em glória. Semeia-se em fraqueza, e ressuscita-se em vigor. 44Semeia-se um corpo animal, e ressuscita-se um corpo espiritual. Se há um corpo animal, há também um espiritual.\n\n45Por isso está escrito: o primeiro homem, Adão, “foi um ser vivo”. O segundo Adão é um espírito vivificante. 46Veio primeiro não o homem espiritual, mas o homem natural; depois é que veio o homem espiritual. 47O primeiro homem, tirado da terra, é terrestre; o segundo homem vem do céu. 48Como foi o homem terrestre, assim também são as pessoas terrestres; e como é o homem celeste, assim também vão ser as pessoas celestes. 49E como já refletimos a imagem do homem terrestre, assim também refletiremos a imagem do homem celeste.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-19"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "1Tm 6, 13-16",
+      "titulo": "Leitura da Primeira Carta de São Paulo a Timóteo",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo a Timóteo\n\nCaríssimo, 13diante de Deus, que dá a vida a todas as coisas, e de Cristo Jesus, que deu o bom testemunho da verdade perante Pôncio Pilatos, eu te ordeno: 14guarda o teu mandato íntegro e sem mancha até à manifestação gloriosa de nosso Senhor Jesus Cristo.\n\n15Esta manifestação será feita no tempo oportuno pelo bendito e único Soberano, o Rei dos reis e Senhor dos senhores, 16o único que possui a imortalidade e que habita numa luz inacessível, que nenhum homem viu, nem pode ver. A ele, honra e poder eterno. Amém.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-20"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 55(56), 10. 11-12. 13-14 (R. cf. 14c)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Na presença do Senhor, andarei na luz da vida.",
+      "texto": "Meus inimigos haverão de recuar em qualquer dia em que eu vos invocar; tenho certeza: o Senhor está comigo.\nConfio em Deus e louvarei sua promessa; é no Senhor que eu confio e nada temo: que poderia contra mim um ser mortal?\nDevo cumprir, ó Deus, os votos que vos fiz, e vos oferto um sacrifício de louvor, porque da morte arrancastes minha vida e não deixastes os meus pés escorregarem, para que eu ande na presença do Senhor, na presença do Senhor na luz da vida.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/Tk7r7dFeohE?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-19"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 99(100), 2. 3. 4. 5 (R. 2c)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Com canto apresentai-vos diante do Senhor!",
+      "texto": "Aclamai o Senhor, ó terra inteira, servi ao Senhor com alegria, ide a ele cantando jubilosos!\nSabei que o Senhor, só ele, é Deus. Ele mesmo nos fez, e somos seus, nós somos seu povo e seu rebanho.\nEntrai por suas portas dando graças, e em seus átrios com hinos de louvor; dai-lhe graças, seu nome bendizei!\nSim, é bom o Senhor e nosso Deus, sua bondade perdura para sempre, seu amor é fiel eternamente!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/MKtHILqlInI?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-20"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 8, 15",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Felizes os que observam a palavra do Senhor de reto coração e que produzem muitos frutos, até o fim perseverantes!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-20",
+        "2026-09-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 8, 4-15",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 4reuniu-se uma grande multidão, e de todas as cidades iam ter com Jesus. Então ele contou esta parábola:\n\n5“O semeador saiu para semear a sua semente. Enquanto semeava, uma parte caiu à beira do caminho; foi pisada e os pássaros do céu a comeram. 6Outra parte caiu sobre pedras; brotou e secou, porque não havia umidade. 7Outra parte caiu no meio de espinhos; os espinhos cresceram juntos, e a sufocaram. 8Outra parte caiu em terra boa; brotou e deu fruto, cem por um”. Dizendo isso, Jesus exclamou: “Quem tem ouvidos para ouvir, ouça”.\n\n9Os discípulos lhe perguntaram o significado dessa parábola. 10Jesus respondeu: “A vós foi dado conhecer os mistérios do Reino de Deus. Mas aos outros, só por meio de parábolas, para que olhando não vejam, e ouvindo não compreendam. 11A parábola quer dizer o seguinte: A semente é a Palavra de Deus. 12Os que estão à beira do caminho são aqueles que ouviram, mas, depois, vem o diabo e tira a Palavra do coração deles, para que não acreditem e não se salvem. 13Os que estão sobre a pedra são aqueles que, ouvindo, acolhem a Palavra com alegria. Mas eles não têm raiz: por um momento acreditam; mas na hora da tentação voltam atrás. 14Aquilo que caiu entre os espinhos são os que ouvem, mas, com o passar do tempo, são sufocados pelas preocupações, pela riqueza e pelos prazeres da vida, e não chegam a amadurecer. 15E o que caiu em terra boa são aqueles que, ouvindo com um coração bom e generoso, conservam a Palavra, e dão fruto na perseverança”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-20",
+        "2026-09-19"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

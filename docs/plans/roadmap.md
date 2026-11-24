@@ -71,6 +71,8 @@ marque-o como ✅ e mova o arquivo para `docs/plans/concluidos/`.
       **vínculo por ano par/ímpar** (ferial I/II), análogos ao A/B/C de `CantoDia`. Ver
       [`conteudo-liturgico-por-dia.md`](conteudo-liturgico-por-dia.md) §7/§8 e a modelagem
       provisória em [`cadastro-automatico-cantos/`](cadastro-automatico-cantos/README.md) §6.
+      **🔶 parcial**: `CantoConteudo` + Comuns sintéticos + `categorias` criados; falta
+      importar cantos de Comum e consolidar a UI.
 
 - [x] **Regra automática de Glória e Creio na lista do dia**: o Glória só aparece em
       **domingos, festas e solenidades**; o Creio só em **domingos e solenidades** — a
@@ -86,8 +88,15 @@ marque-o como ✅ e mova o arquivo para `docs/plans/concluidos/`.
       casamento com a playlist, enriquecimento por descrições e cadastro como
       `rascunho`+`sugestao`+`naoListar`. Primeira importação (33º Domingo do TC): 95
       criados + 4 enriquecidos. Scripts, runbook e análise em
-      [`cadastro-automatico-cantos/`](cadastro-automatico-cantos/README.md) (inclui a
-      necessidade de Comuns — ver §6 do README). Próximo: revisão humana e cifras.
+      [`cadastro-automatico-cantos/`](cadastro-automatico-cantos/README.md).
+- [x] **Estrutura de liturgia, Comuns e conteúdo por dia**: `DiaConteudo`,
+      `CantoConteudo`, Comuns, motor/resolver, API `/api/dia/conteudo`, UI de seleção,
+      importador/validador v3; amostra de 17 dias + 7 Comuns (272 itens). Conteúdo
+      completo ainda não importado. Ver [`liturgia-comuns-e-vinculos.md`](liturgia-comuns-e-vinculos.md).
+- [ ] **Revisão completa dos cantos das duas importações (33º + Cristo Rei)**: 205 cantos
+      únicos — liturgia, título, autores, momento, descrição, letra/cifra, links,
+      ano/paridade e flags; 10 incertos, 11 sem vídeo e 186 com vídeo e cifra vazia.
+      Handoff: [`cadastro-automatico-cantos/revisao-completa-33-cristo-rei.md`](cadastro-automatico-cantos/revisao-completa-33-cristo-rei.md).
 - [ ] Importação de cantos via `.docx`.
 - [ ] Editor rich text para cifras (mantendo monospace do Word) — hoje é `contenteditable`
       com negrito apenas.
@@ -167,10 +176,12 @@ marque-o como ✅ e mova o arquivo para `docs/plans/concluidos/`.
 - [ ] **Liturgia do dia** na coluna lateral (leituras A/B/C e ferial **par/ímpar**, salmo,
       aclamação, evangelho, antífonas, orações) + **Comum dos santos/Mártires/Pastores/
       Virgens** (dias referenciam Comuns) + **vínculo do canto ao Comum** e **vínculo por
-      ano par/ímpar** — **próxima etapa**: conteúdo por dia via tabela aditiva
-      `DiaConteudo` (+ `Comum`/`DiaComum`/`CantoComum`). Design na §15 de
-      [`concluidos/dias-liturgicos-slugs-e-normalizacao.md`](concluidos/dias-liturgicos-slugs-e-normalizacao.md)
-      e plano de execução em [`conteudo-liturgico-por-dia.md`](conteudo-liturgico-por-dia.md).
+      ano par/ímpar** — **🔶 parcial (2026-11-24)**: schema `DiaConteudo`/`CantoConteudo`/
+      `categorias`, importador/validador, API `GET /api/dia/conteudo` e bloco inicial na tela
+      do dia implementados e testados com **8 dias + 7 Comuns = 199 itens** (Vigília Pascal,
+      Natal, Comum, herança féria→domingo). Falta **revisar/importar todo o conteúdo** e a
+      UI completa. Plano: [`liturgia-comuns-e-vinculos.md`](liturgia-comuns-e-vinculos.md) e
+      [`liturgia-conteudo-local.md`](liturgia-conteudo-local.md).
       Inclui **antífonas** (regras em [`calendario-liturgico-brasil.md`](../calendario-liturgico-brasil.md) §8)
       e o vínculo de **17–24/12** por **data fixa** (dias `adv-d17..d24`), além dos
       **formulários de Missa** (Vigília/Noite/Dia — §9 das regras) separados em dias

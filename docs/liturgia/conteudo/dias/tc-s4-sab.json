@@ -1,0 +1,190 @@
+{
+  "slug": "tc-s4-sab",
+  "nome": "Sábado da 4ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-16",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Rs 3, 4-13",
+      "titulo": "Leitura do Primeiro Livro dos Reis",
+      "refrao": "",
+      "texto": "Leitura do Primeiro Livro dos Reis\n\nNaqueles dias, 4o rei Salomão foi a Gabaon para oferecer um sacrifício, porque esse era o lugar alto mais importante. Salomão ofereceu mil holocaustos naquele altar.\n\n5Em Gabaon o Senhor apareceu a Salomão, em sonho, durante a noite, e lhe disse: “Pede o que desejas e eu to darei”. 6Salomão respondeu: “Tu mostraste grande benevolência para com teu servo Davi, meu pai, porque ele andou na tua presença com sinceridade, justiça e retidão de coração para contigo. Tu lhe conservaste esta grande benevolência, e lhe deste um filho que hoje ocupa o seu trono.\n\n7Portanto, Senhor meu Deus, tu fizeste reinar o teu servo em lugar de Davi, meu pai. Mas eu não passo de um adolescente, que não sabe ainda como governar. 8Além disso, teu servo está no meio do teu povo eleito, povo tão numeroso que não se pode contar ou calcular. 9Dá, pois, ao teu servo, um coração compreensivo, capaz de governar o teu povo e de discernir entre o bem e o mal. Do contrário, quem poderá governar este teu povo tão numeroso?” 10Esta oração de Salomão agradou ao Senhor. 11E Deus disse a Salomão: “Já que pediste estes dons e não pediste para ti longos anos de vida, nem riquezas, nem a morte de teus inimigos, mas sim sabedoria para praticar a justiça, 12vou satisfazer o teu pedido; dou-te um coração sábio e inteligente, como nunca houve outro igual antes de ti, nem haverá depois de ti. 13Mas dou-te também o que não pediste, tanta riqueza e tanta glória como jamais haverá entre os reis, durante toda a tua vida”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-08",
+        "2026-02-07"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 118(119), 9. 10. 11. 12. 13. 14 (R. 12b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Ó Senhor, ensinai-me os vossos mandamentos!",
+      "texto": "Como um jovem poderá ter vida pura? Observando, ó Senhor, vossa palavra.\nDe todo o coração eu vos procuro, não deixeis que eu abandone a vossa lei!\nConservei no coração vossas palavras, a fim de que eu não peque contra vós.\nÓ Senhor, vós sois bendito para sempre; os vossos mandamentos ensinai-me!\nCom meus lábios, ó Senhor, eu enumero os decretos que ditou a vossa boca.\nSeguindo vossa lei me rejubilo muito mais do que em todas as riquezas.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/kRTxsKhzTPc?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-08",
+        "2026-02-07"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Hb 13, 15-17. 20-21",
+      "titulo": "Leitura da Carta aos Hebreus",
+      "refrao": "",
+      "texto": "Leitura da Carta aos Hebreus\n\nIrmãos, 15por meio de Jesus, ofereçamos a Deus um perene sacrifício de louvor, isto é, o fruto dos lábios que celebram o seu nome. 16Não vos esqueçais das boas ações e da comunhão, pois estes são os sacrifícios que agradam a Deus.\n\n17Obedecei aos vossos líderes e segui suas orientações, porque eles cuidam de vós como quem há de prestar contas. Que possam fazê-lo com alegria, e não com queixas, que não seriam coisa boa para vós. 20O Deus da paz, que fez subir dentre os mortos aquele que se tornou, pelo sangue de uma aliança eterna, o grande pastor das ovelhas, nosso Senhor Jesus, 21vos torne aptos a todo bem, para fazerdes a sua vontade; que ele realize em nós o que lhe é agradável, por Jesus Cristo, ao qual seja dada a glória pelos séculos dos séculos. Amém!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-08"
+      ],
+      "observacao": "Variante ferial I (ano ímpar)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 22(23), 1-3a. 3b-4. 5. 6 (R. 1)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor é o pastor que me conduz, não me falta coisa alguma.",
+      "texto": "O Senhor é o pastor que me conduz; não me falta coisa alguma. Pelos prados e campinas verdejantes ele me leva a descansar. Para as águas repousantes me encaminha, e restaura as minhas forças.\nEle me guia no caminho mais seguro, pela honra do seu nome. Mesmo que eu passe pelo vale tenebroso, nenhum mal eu temerei. Estais comigo com bastão e com cajado, eles me dão a segurança!\nPreparais à minha frente uma mesa, bem à vista do inimigo; com óleo vós ungis minha cabeça, e o meu cálice transborda.\nFelicidade e todo bem hão de seguir-me, por toda a minha vida; e, na casa do Senhor, habitarei pelos tempos infinitos.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/WUZuV65ayLU?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-08"
+      ],
+      "observacao": "Variante ferial I (ano ímpar)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 10, 27",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Minhas ovelhas escutam minha voz, eu as conheço e elas me seguem.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-08",
+        "2026-02-07"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 6, 30-34",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 30os apóstolos reuniram-se com Jesus e contaram tudo o que haviam feito e ensinado. 31Ele lhes disse: “Vinde sozinhos para um lugar deserto e descansai um pouco”. Havia, de fato, tanta gente chegando e saindo que não tinham tempo nem para comer. 32Então foram sozinhos, de barco, para um lugar deserto e afastado. 33Muitos os viram partir e reconheceram que eram eles. Saindo de todas as cidades, correram a pé, e chegaram lá antes deles. 34Ao desembarcar, Jesus viu uma numerosa multidão e teve compaixão, porque eram como ovelhas sem pastor. Começou, pois, a ensinar-lhes muitas coisas.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-08",
+        "2026-02-07"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Mt 5, 8. 9. 10",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Bem-aventurados os puros no coração, pois eles verão a Deus. Bem-aventurados os que promovem a paz, pois eles serão chamados filhos de Deus. Bem-aventurados os perseguidos por causa da justiça, pois deles é o Reino dos Céus.",
+      "textoLatim": "Beáti mundo corde, quóniam ipsi Deum vidébunt: beáti pacífici, quóniam fílii Dei vocabúntur: beáti qui persecutiónem patiúntur propter iustítiam, quóniam ipsórum est regnum caelórum. (Mt. 5, 8. 9. 10; ℣. Ps. 33, vel Ps. 36, 1. 3. 16. 18. 19. 23. 27)",
+      "melodia": "https://gradualromano.com.br/a/4o-domingo-do-tempo-comum-comunhao-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-02-07"
+      ],
+      "observacao": "Ciclo A: gradual da comunhão = Mt 5, 8.9.10."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 30, 17-18",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Mostrai serena a vossa face ao vosso servo e salvai-me pela vossa compaixão. Não serei confundido, Senhor, porque vos invoquei.",
+      "textoLatim": "Illúmina fáciem tuam super servum tuum, et salvum me fac in tua misericórdia: Dómine, non confúndar, quóniam invocávi te. (Ps. 30, 17. 18; ℣. Ps. 30, 2. 3ab. 3cd. 4. 5. 6. 8ab. 15-16a)",
+      "melodia": "https://gradualromano.com.br/a/4o-domingo-do-tempo-comum-comunhao-bc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-02-03"
+      ],
+      "observacao": "Ciclo B: B/C compartilham o gradual da comunhão Sl 30,17-18 (`comunhao-bc`); só A diverge (Mt 5,8.9.10)."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 30, 17-18",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Mostrai serena a vossa face ao vosso servo e salvai-me pela vossa compaixão. Não serei confundido, Senhor, porque vos invoquei.",
+      "textoLatim": "Illúmina fáciem tuam super servum tuum, et salvum me fac in tua misericórdia: Dómine, non confúndar, quóniam invocávi te. (Ps. 30, 17. 18; ℣. Ps. 30, 2. 3ab. 3cd. 4. 5. 6. 8ab. 15-16a)",
+      "melodia": "https://gradualromano.com.br/a/4o-domingo-do-tempo-comum-comunhao-bc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-08"
+      ],
+      "observacao": "Ciclo B/C: gradual da comunhão = Sl 30, 17-18 (varia por ciclo na 4ª semana do TC)."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-02-08",
+      "slot": "",
+      "descricao": "Adicionada a variante ferial I (Hb 13, 15-17.20-21 / Sl 22)."
+    },
+    {
+      "data": "2025-02-08",
+      "slot": "antifona_comunhao",
+      "descricao": "Gradual da comunhão da 4ª semana varia por CICLO: A = Mt 5,8.9.10 (comunhao-a); B/C = Sl 30,17-18 (comunhao-bc). Variante C adicionada; base convertida em ciclo A."
+    }
+  ]
+}

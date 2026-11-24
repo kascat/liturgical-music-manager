@@ -1,0 +1,124 @@
+{
+  "slug": "tc-s24-ter",
+  "nome": "Terça-feira da 24ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "1Tm 3, 1-13",
+      "titulo": "Leitura da Primeira Carta de São Paulo a Timóteo",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo a Timóteo\n\nCaríssimo, 1eis uma palavra verdadeira: quem aspira ao episcopado, saiba que está desejando uma função sublime. 2Porque o bispo tem o dever de ser irrepreensível, marido de uma só mulher, sóbrio, prudente, modesto, hospitaleiro, capaz de ensinar. 3Não deve ser dado a bebidas nem violento, mas condescendente, pacífico, desinteressado. 4Deve saber governar bem sua casa, educar os filhos na obediência e castidade. 5Pois, quem não sabe governar a própria casa, como governará a Igreja de Deus? 6Não pode ser um recém-convertido para não acontecer que, ofuscado pela vaidade, venha a cair na mesma condenação que o demônio. 7Importa também que goze de boa consideração da parte dos de fora para que não se exponha à infâmia e caia nas armadilhas do diabo. 8Do mesmo modo os diáconos devem ser pessoas de respeito, homens de palavra, não inclinados à bebida, nem a lucro vergonhoso. 9Possuam o mistério da fé junto com uma consciência limpa. 10Antes de receber o cargo sejam examinados; se forem considerados dignos, poderão exercer o ministério. 11Também as mulheres devem ser honradas sem difamação mas sóbrias e fiéis em tudo. 12Os diáconos sejam maridos de uma só mulher, e saibam dirigir bem os seus filhos e a sua própria casa. 13Pois os que exercem bem o ministério, recebem uma posição de estima e muita liberdade para falar da fé em Cristo Jesus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-16"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 100(101), 1-2ab. 2cd-3ab. 5. 6 (R. 2c)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Viverei na pureza do meu coração!",
+      "texto": "Eu quero cantar o amor e a justiça, cantar os meus hinos a vós, ó Senhor! Desejo trilhar o caminho do bem, mas quando vireis até mim, ó Senhor?\nViverei na pureza do meu coração, no meio de toda a minha família. Diante dos olhos eu nunca terei qualquer coisa má, injustiça ou pecado.\nFarei que se cale diante de mim quem é falso e às ocultas difama seu próximo; o coração orgulhoso, o olhar arrogante não vou suportar e não quero nem ver.\nAos fiéis desta terra eu volto meus olhos; que eles estejam bem perto de mim! Aquele que vive fazendo o bem será meu ministro, será meu amigo.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/i6RNiq9RjhY?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-16"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Cor 12, 12-14. 27-31a",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\nIrmãos, 12como o corpo é um, embora tenha muitos membros, e como todos os membros do corpo, embora sejam muitos, formam um só corpo, assim também acontece com Cristo. 13De fato, todos nós, judeus ou gregos, escravos ou livres, fomos batizados num único Espírito, para formarmos um único corpo, e todos nós bebemos de um único Espírito. 14Com efeito, o corpo não é feito de um membro apenas, mas de muitos membros.\n\n27Vós, todos juntos, sois o corpo de Cristo e, individualmente, sois membros desse corpo. 28E, na Igreja, Deus colocou, em primeiro lugar, os apóstolos; em segundo lugar, os profetas; em terceiro lugar, os que têm o dom e a missão de ensinar; depois, outras pessoas com dons diversos, a saber: dom de milagres, dom de curas, dom para obras de misericórdia, dom de governo e direção, dom de línguas. 29Acaso todos são apóstolos? Todos são profetas? Todos ensinam? Todos realizam milagres? 30Todos têm o dom das curas? Todos falam em línguas? Todos as interpretam? 31aAspirai aos dons mais elevados.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-09-17"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 99",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Nós somos o seu povo e seu rebanho.",
+      "texto": "Aclamai o Senhor, ó terra inteira, servi ao Senhor com alegria, ide a ele cantando jubilosos!\nSabei que o Senhor, só ele, é Deus, Ele mesmo nos fez, e somos seus, nós somos seu povo e seu rebanho.\nEntrai por suas portas dando graças, e em seus átrios com hinos de louvor; dai-lhe graças, seu nome bendizei!\nSim, é bom o Senhor e nosso Deus, sua bondade perdura para sempre, seu amor é fiel eternamente!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/M7yP6btw73M?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-09-17"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 7, 16",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Um grande profeta surgiu entre nós, e Deus visitou o seu povo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 7, 11-17",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 11Jesus dirigiu-se a uma cidade chamada Naim. Com ele iam seus discípulos e uma grande multidão. 12Quando chegou à porta da cidade, eis que levavam um defunto, filho único; e sua mãe era viúva. Grande multidão da cidade a acompanhava. 13Ao vê-la, o Senhor sentiu compaixão para com ela e lhe disse: “Não chores!”\n\n14Aproximou-se, tocou o caixão, e os que o carregavam pararam. Então, Jesus disse: “Jovem, eu te ordeno, levanta-te!” 15O que estava morto sentou-se e começou a falar. E Jesus o entregou à sua mãe. 16Todos ficaram com muito medo e glorificavam a Deus, dizendo: “Um grande profeta apareceu entre nós e Deus veio visitar o seu povo”. 17E a notícia do fato espalhou-se pela Judeia inteira, e por toda a redondeza.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-16"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-09-16",
+      "slot": "primeira_leitura/salmo_1",
+      "descricao": "Férial I exibida no dia, embora a memória de Santos Cornélio e Cipriano tenha tomado o dia (antífonas/orações próprias no slug do santo)."
+    }
+  ]
+}

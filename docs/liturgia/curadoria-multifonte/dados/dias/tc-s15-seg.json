@@ -1,0 +1,130 @@
+{
+  "slug": "tc-s15-seg",
+  "nome": "Segunda-feira da 15ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Is 1, 10-17",
+      "titulo": "Leitura do Livro do Profeta Isaías",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Isaías\n\n10Ouvi a palavra do Senhor, magistrados de Sodoma, prestai ouvidos ao ensinamento do nosso Deus, povo de Gomorra. 11Que me importa a abundância de vossos sacrifícios? — diz o Senhor. Estou farto de holocaustos de carneiros e de gordura de animais cevados; do sangue de touros, de cordeiros e de bodes, não me agrado.\n\n12Quando entrais para vos apresentar diante de mim, quem vos pediu para pisardes os meus átrios? 13Não continueis a trazer oferendas vazias! O incenso é para mim uma abominação! Não suporto lua nova, sábado, convocação de assembleia: iniquidade com reunião solene! 14Vossas luas novas e vossas solenidades, eu as detesto! Elas são para mim um peso, estou cansado de suportá-las.\n\n15Quando estendeis as vossas mãos, escondo de vós os meus olhos. Ainda que multipliqueis a oração, eu não ouço: Vossas mãos estão cheias de sangue! 16Lavai-vos, purificai-vos. Tirai a maldade de vossas ações de minha frente. Deixai de fazer o mal! 17Aprendei a fazer o bem! Procurai o direito, corrigi o opressor. Julgai a causa do órfão, defendei a viúva.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-07-11",
+        "2026-07-13"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Ex 1, 8-14. 22",
+      "titulo": "Leitura do Livro do Êxodo",
+      "refrao": "",
+      "texto": "Leitura do Livro do Êxodo\n\nNaqueles dias, 8surgiu um novo rei no Egito, que não tinha conhecido José, 9e disse ao seu povo: “Olhai como o povo dos filhos de Israel é mais numeroso e mais forte do que nós. 10Vamos agir com prudência em relação a ele, para impedir que continue crescendo e, em caso de guerra, se una aos nossos inimigos, combata contra nós e acabe por sair do país”.\n\n11Estabeleceram inspetores de obras, para que o oprimissem com trabalhos penosos; e foi assim que ele construiu para o Faraó as cidades-entrepostos de Pitom e Ramsés. 12Mas, quanto mais o oprimiam, tanto mais se multiplicava e crescia.\n\n13Obcecados pelo medo dos filhos de Israel, os egípcios impuseram-lhes uma dura escravidão. 14E tornaram-lhes a vida amarga pelo pesado trabalho da preparação do barro e dos tijolos, com toda espécie de trabalhos dos campos e outros serviços que os levavam a fazer à força.\n\n22O Faraó deu esta ordem a todo o seu povo: “Lançai ao rio Nilo todos os meninos hebreus recém-nascidos, mas poupai a vida das meninas”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-14"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 49(50), 8-9. 16bc-17. 21 e 23 (R. 23b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "A todo homem que procede retamente, eu mostrarei a salvação que vem de Deus.",
+      "texto": "Eu não venho censurar teus sacrifícios, pois sempre estão perante mim teus holocaustos; não preciso dos novilhos de tua casa nem dos carneiros que estão nos teus rebanhos.\nComo ousas repetir os meus preceitos e trazer minha Aliança em tua boca? Tu que odiaste minhas leis e meus conselhos e deste as costas às palavras dos meus lábios!\nDiante disso que fizeste, eu calarei? Acaso pensas que eu sou igual a ti? É disso que te acuso e repreendo e manifesto essas coisas aos teus olhos.\nQuem me oferece um sacrifício de louvor, este sim é que honra de verdade. A todo homem que procede retamente eu mostrarei a salvação que vem de Deus.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/2HfxOb5LF1E?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-07-11",
+        "2026-07-13"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 123(124), 1-3. 4-6. 7-8 (R. 8a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Nosso auxílio está no nome do Senhor.",
+      "texto": "Se o Senhor não estivesse ao nosso lado, que o diga Israel neste momento; se o Senhor não estivesse ao nosso lado, quando os homens investiram contra nós, com certeza nos teriam devorado no furor de sua ira contra nós.\nEntão as águas nos teriam submergido, a correnteza nos teria arrastado, e então, por sobre nós teriam passado essas águas sempre mais impetuosas. Bendito seja o Senhor, que não deixou cairmos como presa de seus dentes!\nNossa alma como um pássaro escapou do laço que lhe armara o caçador; o laço arrebentou-se de repente, e assim nós conseguimos libertar-nos. O nosso auxílio está no nome do Senhor, do Senhor que fez o céu e fez a terra!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/Db_9GkBWj6E?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-14"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 5, 10",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Felizes os que são perseguidos por causa da justiça do Senhor, porque o reino dos céus há de ser deles!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-07-11",
+        "2026-07-13",
+        "2025-07-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 10, 34 – 11, 1",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, disse Jesus aos seus discípulos: 10, 34“Não penseis que vim trazer paz à terra; não vim trazer a paz, mas sim a espada. 35De fato, vim separar o filho de seu pai, a filha de sua mãe, a nora de sua sogra. 36E os inimigos do homem serão os seus próprios familiares. 37Quem ama seu pai ou sua mãe mais do que a mim, não é digno de mim. Quem ama seu filho ou sua filha mais do que a mim, não é digno de mim. 38Quem não toma a sua cruz e não me segue, não é digno de mim.\n\n39Quem procura conservar a sua vida vai perdê-la. E quem perde a sua vida por causa de mim vai encontrá-la. 40Quem vos recebe, a mim recebe; e quem me recebe, recebe aquele que me enviou. 41Quem recebe um profeta, por ser profeta, receberá a recompensa de profeta. E quem recebe um justo, por ser justo, receberá a recompensa de justo. 42Quem der, ainda que seja apenas um copo de água fresca, a um desses pequeninos, por ser meu discípulo, em verdade vos digo: não perderá a sua recompensa”. 11, 1Quando Jesus acabou de dar essas instruções aos doze discípulos, partiu daí, a fim de ensinar e pregar nas cidades deles.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-07-11",
+        "2026-07-13",
+        "2025-07-14"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-07-14",
+      "slot": "memoria",
+      "descricao": "Memória facultativa de São Camilo de Lellis, presbítero (ordemDestaque 8) comemorada sem texto próprio no PT; conteúdo todo na féria."
+    }
+  ]
+}

@@ -36,6 +36,7 @@ export default defineEventHandler(async (event) => {
       diaLiturgico: {
         select: {
           id: true,
+          slug: true,
           nome: true,
           imagemUrl: true,
           ordemDestaque: true,
@@ -44,6 +45,7 @@ export default defineEventHandler(async (event) => {
           grau: true,
           cor: true,
           semanaSlug: true,
+          categorias: true,
           cantos: {
             select: {
               anos: true,
@@ -145,6 +147,69 @@ export default defineEventHandler(async (event) => {
     },
   })
 
+  // Cantos dos Comuns (dias sintéticos) referenciados por `categorias`
+  const commonSlugs = Array.from(
+    new Set(diasRaw.flatMap((d: any) => parseArray(d.categorias)).filter(Boolean))
+  ) as string[]
+  const comunsRaw = commonSlugs.length
+    ? await prisma.diasLiturgicos.findMany({
+        where: { slug: { in: commonSlugs }, tipo: 'comum' },
+        select: {
+          id: true,
+          slug: true,
+          nome: true,
+          cantos: {
+            select: {
+              anos: true,
+              paridades: true,
+              canto: {
+                select: {
+                  id: true,
+                  nome: true,
+                  artistas: true,
+                  fonteBiblica: true,
+                  momentos: true,
+                  sugestao: true,
+                  naoListar: true,
+                  links: {
+                    where: { tipo: { in: ['Audio', 'Video'] } },
+                    select: { id: true, url: true, tipo: true, descricao: true, exibirVisualizacao: true },
+                  },
+                },
+              },
+            },
+          },
+        },
+      })
+    : []
+
+  // Cantos ligados a um item de conteúdo (antífona/salmo/etc.)
+  const conteudoSlugs = Array.from(new Set([...diasRaw.map((d: any) => d.slug), ...commonSlugs]))
+  const cantosConteudo = conteudoSlugs.length
+    ? await prisma.cantoConteudo.findMany({
+        where: { diaConteudo: { diaSlug: { in: conteudoSlugs } } },
+        select: {
+          observacao: true,
+          diaConteudo: { select: { diaSlug: true, slot: true, titulo: true, tipo: true, ordem: true } },
+          canto: {
+            select: {
+              id: true,
+              nome: true,
+              artistas: true,
+              fonteBiblica: true,
+              momentos: true,
+              sugestao: true,
+              naoListar: true,
+              links: {
+                where: { tipo: { in: ['Audio', 'Video'] } },
+                select: { id: true, url: true, tipo: true, descricao: true, exibirVisualizacao: true },
+              },
+            },
+          },
+        },
+      })
+    : []
+
   // Montar dias com campos mínimos + nome da semana
   const dias = diasRaw.map((dia: any) => ({
     id: dia.id,
@@ -155,6 +220,7 @@ export default defineEventHandler(async (event) => {
     dataFixa: dia.dataFixa,
     grau: dia.grau,
     cor: corEfetiva(dia.cor, q.tempo, dia.grau),
+    categorias: parseArray(dia.categorias),
     semanaSlug: dia.semanaSlug,
     semanaNome: semanaLabel(dia.semanaSlug) || undefined,
     cantos: (dia.cantos || [])
@@ -180,7 +246,7 @@ export default defineEventHandler(async (event) => {
     return 0
   })
 
-  // Agrupar por momento com prioridade: 0 = dia, 1 = semana, 2 = genérico
+  // Agrupar por momento com prioridade: 0 = dia/conteúdo, 1 = Comum, 2 = semana, 3 = genérico
   type Item = { canto: any; prioridade: number; tags: string[] }
   const grupos: Record<string, { nome: string; cantos: Item[] }> = {}
   const multiDia = diasOrdenados.length > 1
@@ -223,11 +289,29 @@ export default defineEventHandler(async (event) => {
   // 2) Cantos da(s) semana(s)
   for (const dia of diasOrdenados) {
     const semanaTag = dia.semanaNome ? dia.semanaNome : 'da semana'
-    for (const item of dia.cantosSemana || []) adicionar(item.canto, 1, semanaTag)
+    for (const item of dia.cantosSemana || []) adicionar(item.canto, 2, semanaTag)
   }
 
-  // 3) Genéricos do tempo
-  for (const canto of cantosGenericos) adicionar(canto, 2)
+  // 2) Cantos dos Comuns (prioridade 1, acima da semana)
+  for (const comum of comunsRaw) {
+    for (const item of comum.cantos || []) {
+      if (!item.canto || item.canto.naoListar) continue
+      const anos = parseArray(item.anos)
+      const paridades = parseArray(item.paridades)
+      if (!anosPermitem(anos, anoData) || !paridadesPermitem(paridades, paridadeData)) continue
+      adicionar(item.canto, 1, `Comum: ${comum.nome}`)
+    }
+  }
+
+  // 3) Cantos ligados a conteúdo específico (antífona/salmo) — prioridade 0
+  for (const item of cantosConteudo) {
+    if (!item.canto || item.canto.naoListar) continue
+    const rotulo = item.diaConteudo?.titulo || item.diaConteudo?.slot || 'conteúdo'
+    adicionar(item.canto, 0, `Conteúdo: ${rotulo}`)
+  }
+
+  // 4) Genéricos do tempo
+  for (const canto of cantosGenericos) adicionar(canto, 3)
 
   // Ordenações
   const gruposOrdenados = Object.values(grupos)
@@ -253,6 +337,8 @@ export default defineEventHandler(async (event) => {
       diaSemana: d.diaSemana,
       grau: d.grau,
       cor: d.cor,
+      categorias: d.categorias,
+      slug: d.slug,
     })),
     grupos: gruposOrdenados,
   }

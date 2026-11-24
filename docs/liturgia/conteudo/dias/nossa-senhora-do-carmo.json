@@ -1,0 +1,255 @@
+{
+  "slug": "nossa-senhora-do-carmo",
+  "nome": "Nossa Senhora do Carmo",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 65, 16",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Todos vós que a Deus temeis, vinde escutar: vou contar-vos todo o bem que ele me fez!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-16",
+        "2025-07-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 44, 13. 15. 16 e 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Os grandes do povo vos pedem favores. As virgens amigas lhe formam cortejo entre cantos de festa e com grande alegria. Sl. Transborda um poema do meu coração; vou cantar-vos, ó Rei, esta minha canção.",
+      "textoLatim": "Vultum tuum deprecabúntur omnes dívites plebis: adducéntur regi vírgines post eam: próximae eius adducéntur tibi in laetítia et exsultatióne. Ps. Eructávit cor meum verbum bonum: dico ego ópera mea regi. (Ps. 44, 13. 15. 16 et 2)",
+      "melodia": "https://gradualromano.com.br/a/nossa-senhora-do-carmo-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-16",
+        "2025-07-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Senhor, nós vos pedimos: venha em nosso auxílio a venerável intercessão da gloriosa Virgem Maria, para que, por sua proteção, possamos chegar ao monte que é Cristo, nosso Senhor. Ele, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-16",
+        "2025-07-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Zc 2, 14-17",
+      "titulo": "Leitura da Profecia de Zacarias",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Zacarias\n\n14“Rejubila, alegra-te, cidade de Sião, eis que venho para habitar no meio de ti, diz o Senhor. 15Muitas nações se aproximarão do Senhor, naquele dia, e serão o seu povo. Habitarei no meio de ti, e saberás que o Senhor dos exércitos me enviou a ti. 16O Senhor entrará em posse de Judá, como sua porção na terra santa, e escolherá de novo Jerusalém. 17Emudeça todo mortal diante do Senhor, ele acaba de levantar-se de sua santa habitação”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-07-16",
+        "2026-07-16",
+        "2025-07-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 1, 46-47. 48-49. 50-51. 52-53. 54-55 (R. Cf. 54b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Poderoso fez por mim maravilhas, e Santo é o seu nome.",
+      "texto": "A minh’alma engrandece ao Senhor, e se alegrou o meu espírito em Deus, meu Salvador,\npois, ele viu a pequenez de sua serva, desde agora as gerações hão de chamar-me de bendita. O Poderoso fez por mim maravilhas e Santo é o seu nome!\nSeu amor, de geração em geração, chega a todos que o respeitam. Demonstrou o poder de seu braço, dispersou os orgulhosos.\nDerrubou os poderosos de seus tronos e os humildes exaltou. De bens saciou os famintos e despediu, sem nada, os ricos.\nAcolheu Israel, seu servidor, fiel ao seu amor, como havia prometido aos nossos pais, em favor de Abraão e de seus filhos, para sempre.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/fj3Px8Ya_Kg?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-07-16",
+        "2026-07-16",
+        "2025-07-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 11, 28",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Feliz quem ouve e observa a palavra de Deus!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-07-16",
+        "2026-07-16",
+        "2025-07-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 12, 46-50",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 46enquanto Jesus estava falando às multidões, sua mãe e seus irmãos ficaram do lado de fora, procurando falar com ele. 47Alguém disse a Jesus: “Olha! Tua mãe e teus irmãos estão aí fora, e querem falar contigo”. 48Jesus perguntou àquele que tinha falado: “Quem é minha mãe, e quem são meus irmãos?” 49E, estendendo a mão para os discípulos, Jesus disse: “Eis minha mãe e meus irmãos. 50Pois todo aquele que faz a vontade do meu Pai, que está nos céus, esse é meu irmão, minha irmã e minha mãe”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-07-16",
+        "2026-07-16",
+        "2025-07-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Jr 18, 20",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Lembra-te de que me apresentava de ti para falar bem em favor deles e afastar deles o teu furor.",
+      "textoLatim": "Recordáre, Virgo Mater, in conspéctu Dei, ut loquáris pro nobis bona et ut avértat indignatiónem suam a nobis. (Ier. 18, 20)",
+      "melodia": "https://gradualromano.com.br/a/nossa-senhora-do-carmo-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-16",
+        "2025-07-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Acolhei, Senhor, as orações e oferendas dos vossos fiéis, que vos apresentamos na festa da Bem-aventurada Virgem Maria, Mãe de Deus; que elas vos sejam agradáveis e nos tragam o auxilio da vossa misericórdia. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-16",
+        "2025-07-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Lc 1, 48-49",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Desde agora as gerações hão de chamar-me de bendita. O poderoso fez em mim maravilhas e Santo é o seu nome!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-16",
+        "2025-07-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 44, 3",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Vossos lábios espalham a graça, o encanto, porque Deus, para sempre, vos deu sua bênção.",
+      "textoLatim": "Diffúsa est grátia in lábiis tuis: proptérea benedíxit te Deus in aetérnum. (Ps. 44, 3; ℣. Ps 44, 2ab. 11. 12. 13. 14. 15. 16)",
+      "melodia": "https://gradualromano.com.br/a/nossa-senhora-do-carmo-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-16",
+        "2025-07-16"
+      ],
+      "observacao": "Corresponde à opção 1."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor, vós nos fizestes participantes dos frutos da redenção eterna; concedei a nós, que celebramos a festa da Mãe do vosso Filho, que nos gloriemos da plenitude da vossa graça e que sintamos crescer sempre mais a salvação. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-16",
+        "2025-07-16"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2022-07-16",
+      "slot": "antifonas/oracoes",
+      "descricao": "O PT de 2022 (Festa, mesmo dia) trazia redação mais antiga da coleta, sobre as oferendas, depois da comunhão e da antífona da comunhão Missal (Lc 11, 27, distinta da de 2026: Lc 1, 48-49). Mantida a redação de 2026. As leituras, o salmo (Magnificat), a aclamação e o evangelho conferem integralmente com 2022."
+    },
+    {
+      "data": "2025-07-16",
+      "slot": "salmo_1",
+      "descricao": "O PT de 2025 traz, na referência do salmo (Magnificat), \"(R. Cf. 49)\"; os anos gravados (2022/2026) traziam \"(R. Cf. 54b)\". Mantida a forma já registrada; confirmar em outra fonte."
+    }
+  ]
+}

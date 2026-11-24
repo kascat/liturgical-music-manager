@@ -1,0 +1,171 @@
+{
+  "slug": "tc-s12-seg",
+  "nome": "Segunda-feira da 12ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "2Rs 17, 5-8. 13-15a. 18",
+      "titulo": "Leitura do Segundo Livro dos Reis",
+      "refrao": "",
+      "texto": "Leitura do Segundo Livro dos Reis\n\nNaqueles dias, 5Salmanasar, rei da Assíria, invadiu todo o país. E, chegando a Samaria, sitiou-a durante três anos. 6No nono ano de Oseias, o rei da Assíria tomou Samaria e deportou os habitantes de Israel para a Assíria, estabelecendo-os em Hala e nas margens do Habor, rio de Gozã, e nas cidades da Média. 7Isto aconteceu porque os filhos de Israel pecaram contra o Senhor, seu Deus, que os tinha tirado do Egito, libertando-os da opressão do Faraó, rei do Egito, porque tinham adorado outros deuses.\n\n8Eles seguiram os costumes dos povos que o Senhor havia expulsado diante deles, e as leis introduzidas pelos reis de Israel. 13O Senhor tinha advertido seriamente Israel e Judá por meio de todos os profetas e videntes, dizendo: “Voltai dos vossos maus caminhos e observai meus mandamentos e preceitos, conforme todas as leis que prescrevi a vossos pais e que vos comuniquei por intermédio de meus servos, os profetas”.\n\n14Eles, porém, não prestaram ouvidos, mostrando-se tão obstinados como seus pais, que não tinham acreditado no Senhor, seu Deus. 15aDesprezaram as suas leis e a aliança que tinham feito com seus pais, e os testemunhos com que os havia garantido. 18O Senhor indignou-se profundamente contra os filhos de Israel e rejeitou-os para longe da sua face, restando apenas a tribo de Judá.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-22"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 59(60), 3. 4-5. 11-12a. 12b-13 (R. 7b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Vossa mão nos ajude, ouvi-nos Senhor!",
+      "texto": "Rejeitastes, ó Deus, vosso povo e arrasastes as nossas fileiras; vós estáveis irado: voltai-vos!\nAbalastes, partistes a terra, reparai suas brechas, pois treme. Duramente provastes o povo, e um vinho atordoante nos destes.\nQuem me leva à cidade segura, e a Edom quem me vai conduzir, se vós, Deus, rejeitais vosso povo e não mais conduzis nossas tropas?\nDai-nos, Deus, vosso auxílio na angústia; nada vale o socorro dos homens! Mas com Deus nós faremos proezas, e ele vai esmagar o opressor.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/XOE68r2DiEw?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-22"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Gn 12, 1-9",
+      "titulo": "Leitura do Livro do Gênesis",
+      "refrao": "",
+      "texto": "Leitura do Livro do Gênesis\n\nNaqueles dias, 1o Senhor disse a Abrão: “Sai da tua terra, da tua família e da casa do teu pai, e vai para a terra que eu te vou mostrar. 2Farei de ti um grande povo e te abençoarei: engrandecerei o teu nome, de modo que ele se torne uma bênção. 3Abençoarei os que te abençoarem e amaldiçoarei os que te amaldiçoarem; em ti serão abençoadas todas as famílias da terra!”\n\n4E Abrão partiu, como o Senhor lhe havia dito, e Ló foi com ele. Tinha Abrão setenta e cinco anos, quando partiu de Harã. 5Ele levou consigo sua mulher Sarai, seu sobrinho Ló e todos os bens que possuíam, bem como todos os escravos que haviam adquirido em Harã. Partiram rumo à terra de Canaã e ali chegaram.\n\n6Abrão atravessou o país até o santuário de Siquém, até o carvalho de Moré. Os cananeus estavam então naquela terra. 7O Senhor apareceu a Abrão e lhe disse: “Darei esta terra à tua descendência”. Abrão ergueu ali um altar ao Senhor, que lhe tinha aparecido.\n\n8De lá, deslocou-se em direção ao monte que estava a oriente de Betel, onde armou sua tenda, com Betel a ocidente e Hai a oriente. Ali construiu também um altar ao Senhor, e invocou o seu nome. 9Depois, de acampamento em acampamento, Abrão foi até o Negueb.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-23"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 32(33), 12-13. 18-19. 20 e 22 (R. 12b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Feliz o povo que o Senhor escolheu por sua herança!",
+      "texto": "Feliz o povo cujo Deus é o Senhor, e a nação que escolheu por sua herança! Dos altos céus o Senhor olha e observa; ele se inclina para olhar todos os homens.\nMas o Senhor pousa o olhar sobre os que o temem, e que confiam esperando em seu amor, para da morte libertar as suas vidas e alimentá-los quando é tempo de penúria.\nNo Senhor nós esperamos confiantes, porque ele é nosso auxílio e proteção! Sobre nós venha, Senhor, a vossa graça, da mesma forma que em vós nós esperamos!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/5WoOQLuvqcc?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-23"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Hb 4, 12",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "A palavra do Senhor é viva e eficaz: ela julga os pensamentos e as intenções do coração.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-23",
+        "2026-06-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 7, 1-5",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, disse Jesus aos seus discípulos: 1“Não julgueis, e não sereis julgados. 2Pois, vós sereis julgados com o mesmo julgamento com que julgardes; e sereis medidos, com a mesma medida com que medirdes. 3Por que observas o cisco no olho do teu irmão, e não prestas atenção à trave que está no teu próprio olho? 4Ou, como podes dizer a teu irmão: ‘deixa-me tirar o cisco do teu olho’, quando tu mesmo tens uma trave no teu? 5Hipócrita, tira primeiro a trave do teu próprio olho, e então enxergarás bem para tirar o cisco do olho do teu irmão”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-23",
+        "2026-06-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 10, 27",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "O que vos digo na escuridão, dizei-o à luz do dia; o que escutais ao pé do ouvido, proclamai-o sobre os telhados, diz o Senhor.",
+      "textoLatim": "Quod dico vobis in ténebris, dícite in lúmine, dicit Dóminus: et quod in aure audítis, predicáte super tecta. (Mt. 10, 27; ℣. Ps. 33)",
+      "melodia": "https://gradualromano.com.br/a/12o-domingo-do-tempo-comum-comunhao-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-06-26",
+        "2026-06-22"
+      ],
+      "observacao": "Ciclo A: gradual da comunhão do 12º Domingo do TC (extensão da féria)."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Sl 26, 6",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Ofertarei um sacrifício de alegria, no templo do Senhor. Cantarei salmos ao Senhor ao som da harpa.",
+      "textoLatim": "Circuíbo, et immolábo in tabernáculo eius hóstiam iubilatiónis: cantábo, et psalmum dicam Dómino. (Ps. 26, 6; ℣. Ps. 26, 1a. 1b. 2ab. 3ab. 4abc. 4de. 5)",
+      "melodia": "https://gradualromano.com.br/a/12o-domingo-do-tempo-comum-comunhao-b",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-06-26",
+        "2024-06-27"
+      ],
+      "observacao": "Ciclo B: gradual da comunhão do 12º Domingo do TC (extensão da féria)."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-06-23",
+      "slot": "antifona_comunhao",
+      "descricao": "Antífona da comunhão (Gradual) da féria da 12ª semana varia por ciclo: ciclo A = Mt 10, 27 (\"...-comunhao-a\"); ciclo C = Mt 16, 24 (\"...-comunhao-c\"). Adicionada variante ciclo C."
+    },
+    {
+      "data": "2026-06-22",
+      "slot": "antifona_comunhao",
+      "descricao": "Gradual da comunhão da féria da 12ª semana varia por ciclo (A = Mt 10, 27; B = Sl 26, 6; C = Mt 16, 24). Adicionadas as variantes A e B (o item de ciclo * registrava a forma do ciclo A)."
+    }
+  ]
+}

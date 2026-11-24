@@ -1,0 +1,120 @@
+{
+  "slug": "tc-s21-ter",
+  "nome": "Terça-feira da 21ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "2Ts 2, 1-3a. 14-17",
+      "titulo": "Leitura da Segunda Carta de São Paulo aos Tessalonicenses",
+      "refrao": "",
+      "texto": "Leitura da Segunda Carta de São Paulo aos Tessalonicenses\n\n1No que se refere à vinda de nosso Senhor Jesus Cristo e à nossa união com ele, nós vos pedimos, irmãos: 2não deixeis tão facilmente transtornar a vossa cabeça, nem vos alarmeis por causa de alguma revelação, ou carta atribuída a nós, afirmando que o Dia do Senhor está próximo. 3aQue ninguém vos engane de modo algum. 14Deus vos chamou para que, por meio do nosso evangelho, alcanceis a glória de nosso Senhor Jesus Cristo.\n\n15Assim, portanto, irmãos, ficai firmes e conservai firmemente as tradições que vos ensinamos, de viva voz ou por carta. 16Nosso Senhor Jesus Cristo e Deus nosso Pai, que nos amou em sua graça e nos proporcionou uma consolação eterna e feliz esperança, 17animem os vossos corações e vos confirmem em toda boa ação e palavra.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-25"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "1Ts 2, 1-8",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Tessalonicenses",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Tessalonicenses\n\n1Bem sabeis, irmãos, que nossa vinda até vós não foi em vão. 2Apesar de maltratados e ultrajados em Filipos, como sabeis, encontramos em Deus a coragem de vos anunciar o evangelho, em meio a grandes lutas. 3A nossa exortação não se baseia no erro, na ambiguidade ou no desejo de enganar. 4Ao contrário, uma vez que Deus nos achou dignos para que nos confiasse o evangelho, falamos não para agradar aos homens, mas a Deus, que examina os nossos corações. 5Bem sabeis que nunca usamos palavras de adulação, nem procedemos movidos por disfarçada ganância. Deus é testemunha disso. 6E também não procuramos elogios humanos, nem da parte de vós, nem de outros, 7embora pudéssemos fazer valer a nossa autoridade de apóstolos de Cristo. Foi com muita ternura que nos apresentamos a vós, como uma mãe que acalenta os seus filhinhos. 8Tanto bem vos queríamos, que desejávamos dar-vos não somente o evangelho de Deus, mas até, a própria vida; a tal ponto chegou a nossa afeição por vós.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-26"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 95(96), 10. 11-12a. 12b-13 (R. 13b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor vem julgar nossa terra.",
+      "texto": "Publicai entre as nações: “Reina o Senhor!” Ele firmou o universo inabalável, e os povos ele julga com justiça.\nO céu se rejubile e exulte a terra, aplauda o mar com o que vive em suas águas; os campos com seus frutos rejubilem.\nE exultem as florestas e as matas na presença do Senhor, pois ele vem, porque vem para julgar a terra inteira. Governará o mundo todo com justiça, e os povos julgará com lealdade.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/lqF6bkVN5YQ?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-25"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 138(139), 1-3. 4-6 (R. 1)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Senhor, vós me sondais e conheceis.",
+      "texto": "Senhor, vós me sondais e conheceis, sabeis quando me sento ou me levanto; de longe penetrais meus pensamentos, percebeis quando me deito e quando eu ando, os meus caminhos vos são todos conhecidos.\nA palavra nem chegou à minha língua, e já, Senhor, a conheceis inteiramente. Por detrás e pela frente me envolveis; pusestes sobre mim a vossa mão. Esta Verdade é por demais maravilhosa, é tão sublime que não posso compreendê-la.",
+      "textoLatim": "",
+      "video": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-26"
+      ],
+      "observacao": "Ferial I. O PT não exibiu vídeo para este salmo."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Hb 4, 12",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "A palavra do Senhor, é viva e eficaz: ela julga os pensamentos e as intenções do coração.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-25",
+        "2025-08-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 23, 23-26",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, disse Jesus: 23“Ai de vós, mestres da Lei e fariseus hipócritas! Vós pagais o dízimo da hortelã, da erva-doce e do cominho, e deixais de lado os ensinamentos mais importantes da Lei, como a justiça, a misericórdia e a fidelidade. Vós deveríeis praticar isto, sem contudo deixar aquilo.\n\n24Guias cegos! Vós filtrais o mosquito, mas engolis o camelo. 25Ai de vós, mestres da Lei e fariseus hipócritas! Vós limpais o copo e o prato por fora, mas, por dentro, estais cheios de roubo e cobiça. 26Fariseu cego! Limpa primeiro o copo por dentro, para que também por fora fique limpo”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-25",
+        "2025-08-26"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

@@ -1,0 +1,120 @@
+{
+  "slug": "tc-s33-seg",
+  "nome": "Segunda-feira da 33ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "1Mc 1, 10-15. 41-43. 54-57. 62-64",
+      "titulo": "Leitura do Primeiro Livro dos Macabeus",
+      "refrao": "",
+      "texto": "Leitura do Primeiro Livro dos Macabeus\n\nNaqueles dias, 10brotou uma raiz iníqua, Antíoco Epífanes, filho do rei Antíoco. Estivera em Roma, como refém, e subiu ao trono no ano cento e trinta e sete da era dos gregos. 11Naqueles dias, apareceram em Israel pessoas ímpias, que seduziram a muitos, dizendo: “Vamos fazer uma aliança com as nações vizinhas, pois, desde que nos isolamos delas, muitas desgraças nos aconteceram”. 12Estas palavras agradaram, 13e alguns do povo entusiasmaram-se e foram procurar o rei, que os autorizou a seguir os costumes pagãos. 14Edificaram em Jerusalém um ginásio, de acordo com as normas dos gentios. 15Aboliram o uso da circuncisão e renunciaram à aliança sagrada. Associaram-se com os pagãos e venderam-se para fazer o mal. 41Então o rei Antíoco publicou um decreto para todo o reino, ordenando que todos formassem um só povo, obrigando cada um a abandonar seus costumes particulares. 42Todos os pagãos acataram a ordem do rei 43e inclusive muitos israelitas adotaram sua religião, sacrificando aos ídolos e profanando o sábado. 54No dia quinze do mês de Casleu, no ano cento e quarenta e cinco, Antíoco fez erigir sobre o altar dos sacrifícios a Abominação da desolação. E pelas cidades circunvizinhas de Judá construíram altares. 55Queimavam incenso junto às portas das casas e nas ruas. 56Os livros da Lei, que lhes caíam nas mãos, eram atirados ao fogo, depois de rasgados. 57Em virtude do decreto real, era condenado à morte todo aquele em cuja casa fosse encontrado um livro da Aliança, assim como qualquer pessoa que continuasse a observar a Lei. 62Mas muitos israelitas resistiram e decidiram firmemente não comer alimentos impuros. 63Preferiram a morte a contaminar-se com aqueles alimentos. E, não querendo violar a aliança sagrada, esses foram trucidados. 64Uma cólera terrível se abateu sobre Israel.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-17"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 118(119), 53. 61. 134. 150. 155. 158 (R. cf. 88)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Vivificai-me, ó Senhor, e guardarei vossa Aliança!",
+      "texto": "Apodera-se de mim a indignação, vendo que os ímpios abandonam vossa lei.\nMesmo que os ímpios me amarrem com seus laços, nem assim hei de esquecer a vossa lei.\nLibertai-me da opressão e da calúnia, para que eu possa observar vossos preceitos!\nMeus opressores se aproximam com maldade; como estão longe, ó Senhor, de vossa lei!\nComo estão longe de salvar-se os pecadores, pois não procuram, ó Senhor, vossa vontade!\nQuando vejo os renegados, sinto nojo, porque foram infiéis à vossa lei.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/mK9zZgJq9c8?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-17"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Ap 1, 1-4; 2, 1-5a",
+      "titulo": "Início do Livro do Apocalipse de São João",
+      "refrao": "",
+      "texto": "Início do Livro do Apocalipse de São João\n\n1, 1Revelação que Deus confiou a Jesus Cristo, para que mostre aos seus servos as coisas que devem acontecer em breve. Jesus as deu a conhecer, através do seu anjo, ao seu servo João. 2Este dá testemunho que tudo quanto viu é palavra de Deus e testemunho de Jesus Cristo. 3Feliz aquele que lê e aqueles que escutam as palavras desta profecia e também praticam o que nela está escrito. Pois o momento está chegando. 4João às sete Igrejas que estão na região da Ásia: A vós, graça e paz, da parte daquele que é, que era e que vem; da parte dos sete espíritos que estão diante do trono de Deus. 2, 1Ouvi o Senhor que me dizia: Escreve ao anjo da Igreja que está em Éfeso: Assim fala aquele que tem na mão direita as sete estrelas, aquele que está andando no meio dos sete candelabros de ouro: 2Conheço a tua conduta, o teu esforço e a tua perseverança. Sei que não suportas os maus. Colocaste à prova alguns que se diziam apóstolos e descobriste que não eram apóstolos, mas mentirosos. 3És perseverante. Sofreste por causa do meu nome e não desanimaste. 4Todavia, há uma coisa que eu reprovo: abandonaste o teu primeiro amor. 5aLembra-te de onde caíste! Converte-te e volta à tua prática inicial. Se, pelo contrário, não te converteres, virei depressa e arrancarei o teu candelabro do seu lugar.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-11-14",
+        "2024-11-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 1, 1-2. 3. 4 e 6 (R. Ap 2, 7b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Ao vencedor concederei comer da Árvore da Vida.",
+      "texto": "Feliz é todo aquele que não anda conforme os conselhos dos perversos; que não entra no caminho dos malvados, nem junto aos zombadores vai sentar-se; mas encontra seu prazer na lei de Deus e a medita, dia e noite, sem cessar.\nEis que ele é semelhante a uma árvore, que à beira da torrente está plantada; ela sempre dá seus frutos a seu tempo, e jamais as suas folhas vão murchar. Eis que tudo o que ele faz vai prosperar.\nMas bem outra é a sorte dos perversos. Ao contrário, são iguais à palha seca espalhada e dispersada pelo vento. Pois Deus vigia o caminho dos eleitos, mas a estrada dos malvados leva à morte.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/imEue5hI9EU?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-11-14",
+        "2024-11-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 8, 12",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Eu sou a luz do mundo; aquele que me segue não caminha entre as trevas, mas terá a luz da vida.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 18, 35-43",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\n35Quando Jesus se aproximava de Jericó, um cego estava sentado à beira do caminho, pedindo esmolas. 36Ouvindo a multidão passar, ele perguntou o que estava acontecendo. 37Disseram-lhe que Jesus Nazareno estava passando por ali. 38Então o cego gritou: “Jesus, filho de Davi, tem piedade de mim!” 39As pessoas que iam na frente mandavam que ele ficasse calado. Mas ele gritava mais ainda: “Filho de Davi, tem piedade de mim!” 40Jesus parou e mandou que levassem o cego até ele. Quando o cego chegou perto, Jesus perguntou: 41“O que queres que eu faça por ti?” O cego respondeu: “Senhor, eu quero enxergar de novo”. 42Jesus disse: “Enxerga, pois, de novo. A tua fé te salvou”. 43No mesmo instante, o cego começou a ver de novo e seguia Jesus, glorificando a Deus. Vendo isso, todo o povo deu louvores a Deus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-17"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

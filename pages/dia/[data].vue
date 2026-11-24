@@ -86,16 +86,56 @@
 
         <!-- ── COLUNA LATERAL ── -->
         <aside class="dia-side">
-          <!-- Liturgia do dia (provisório: badges + Pocket Terço) -->
+          <!-- Liturgia do dia (conteúdo do BD) -->
           <div class="side-card">
             <h3 class="side-titulo">Liturgia do dia</h3>
             <div class="liturgia-badges">
               <span class="tempo-badge" :class="classeTempo">{{ tempoLabel(dados.tempo) }}</span>
-              <span class="badge-ano">Ano {{ anoLiturgico(data) }}</span>
-              <span class="badge-ano">Ano {{ anoParImpar(data) }}</span>
+              <span v-if="liturgia?.dimensoes?.ciclo" class="badge-ano">Ano {{ anoLiturgico(data) }}</span>
+              <span v-if="liturgia?.dimensoes?.ferial" class="badge-ano">Ano {{ anoParImpar(data) }}</span>
             </div>
+
+            <div v-if="liturgia?.dias?.length > 1" class="liturgia-seletor">
+              <label class="liturgia-seletor-label">Celebração</label>
+              <select :value="diaSelecionado" @change="trocarDia(($event.target as HTMLSelectElement).value)">
+                <option value="">Principal: {{ liturgia.principalNome || diaAtual?.nome || '' }}</option>
+                <option v-for="d in liturgia.dias" :key="d.slug" :value="d.slug">{{ d.nome }}</option>
+              </select>
+            </div>
+
+            <div v-if="comunsDisponiveis.length" class="liturgia-seletor">
+              <label class="liturgia-seletor-label">Comum</label>
+              <select :value="comumSelecionado" @change="trocarComum(($event.target as HTMLSelectElement).value)">
+                <option value="">Padrão{{ diaAtual?.comumPadrao ? `: ${rotuloComum(diaAtual.comumPadrao)}` : '' }}</option>
+                <option v-for="c in comunsDisponiveis" :key="c" :value="c">{{ rotuloComum(c) }}</option>
+              </select>
+            </div>
+
+            <div v-if="liturgia?.mesclado?.length" class="liturgia-conteudo">
+              <details v-for="(item, i) in liturgia.mesclado" :key="`${item.slot}-${i}`" class="liturgia-item">
+                <summary>
+                  <span class="liturgia-slot">{{ rotuloLiturgia(item) }}</span>
+                  <span v-if="item.referencia" class="liturgia-ref">{{ item.referencia }}</span>
+                  <span v-if="item.origem !== 'proprio'" class="liturgia-origem">{{ item.origem }}</span>
+                  <button
+                    v-if="item.textoLatim"
+                    type="button"
+                    class="btn-latim"
+                    :title="mostrarLatim[i] ? 'Mostrar vernáculo' : 'Mostrar latim'"
+                    @click.stop.prevent="alternarLatim(i)"
+                  >
+                    {{ mostrarLatim[i] ? 'Vernáculo' : 'Latim' }}
+                  </button>
+                </summary>
+                <div v-if="item.refrao && !mostrarLatim[i]" class="liturgia-refrao">{{ item.refrao }}</div>
+                <div v-if="mostrarLatim[i] && item.textoLatim" class="liturgia-texto liturgia-latim">{{ item.textoLatim }}</div>
+                <div v-else-if="item.texto" class="liturgia-texto">{{ item.texto }}</div>
+                <div v-else-if="item.textoLatim" class="liturgia-texto liturgia-latim">{{ item.textoLatim }}</div>
+              </details>
+            </div>
+            <p v-else class="side-vazio">Conteúdo litúrgico ainda não importado para este dia.</p>
             <a :href="linkPocketTerco" target="_blank" rel="noopener" class="btn btn-ghost btn-ghost-primary btn-sm btn-lista">
-              <Icon name="mdi:book-open-variant" /> Ver liturgia do dia (Pocket Terço)
+              <Icon name="mdi:book-open-variant" /> Conferir no Pocket Terço
             </a>
           </div>
 
@@ -153,6 +193,81 @@ const nomesSelecionados = ref<Record<number, string>>({})
 
 // Rota unificada otimizada para a tela do dia
 const { data: dados, pending } = await useFetch<any>(`/api/dia/cantos`, { query: { data } })
+const { data: liturgia } = await useFetch<any>(`/api/dia/conteudo`, { query: { data } })
+const diaSelecionado = ref('')
+const comumSelecionado = ref('')
+const mostrarLatim = ref<Record<number, boolean>>({})
+
+const COMUM_LABELS: Record<string, string> = {
+  'comum-nossa-senhora': 'Comum de Nossa Senhora',
+  'comum-martires': 'Comum dos Mártires',
+  'comum-pastores': 'Comum dos Pastores',
+  'comum-doutores': 'Comum dos Doutores',
+  'comum-virgens': 'Comum das Virgens',
+  'comum-santos-santas': 'Comum dos Santos e Santas',
+  'comum-geral-tempo-comum': 'Comum Geral do Tempo Comum',
+}
+function rotuloComum(slug: string): string {
+  return COMUM_LABELS[slug] || slug
+}
+const diaAtual = computed<any>(() => {
+  const lista = liturgia.value?.dias || []
+  const slug = diaSelecionado.value || liturgia.value?.diaPrincipal
+  return lista.find((d: any) => d.slug === slug) || lista[0] || null
+})
+const comunsDisponiveis = computed<string[]>(() => diaAtual.value?.categorias || [])
+
+async function recarregarLiturgia() {
+  const query: any = { data }
+  if (diaSelecionado.value) query.dia = diaSelecionado.value
+  if (comumSelecionado.value) query.usarComum = comumSelecionado.value
+  liturgia.value = await $fetch('/api/dia/conteudo', { query })
+  mostrarLatim.value = {}
+}
+function trocarDia(slug: string) {
+  diaSelecionado.value = slug
+  comumSelecionado.value = ''
+  recarregarLiturgia()
+}
+function trocarComum(slug: string) {
+  comumSelecionado.value = slug
+  recarregarLiturgia()
+}
+function alternarLatim(i: number) {
+  mostrarLatim.value = { ...mostrarLatim.value, [i]: !mostrarLatim.value[i] }
+}
+
+const ROTULOS_LITURGIA: Record<string, string> = {
+  antifona_entrada: 'Antífona de entrada',
+  coleta: 'Oração coleta',
+  primeira_leitura: '1ª leitura',
+  segunda_leitura: '2ª leitura',
+  terceira_leitura: '3ª leitura',
+  quarta_leitura: '4ª leitura',
+  quinta_leitura: '5ª leitura',
+  sexta_leitura: '6ª leitura',
+  setima_leitura: '7ª leitura',
+  epistola: 'Epístola',
+  sequencia: 'Sequência',
+  aclamacao: 'Aclamação ao Evangelho',
+  evangelho: 'Evangelho',
+  antifona_ofertorio: 'Antífona de ofertório',
+  sobre_ofertas: 'Sobre as oferendas',
+  antifona_comunhao: 'Antífona de comunhão',
+  apos_comunhao: 'Depois da comunhão',
+}
+function rotuloLiturgia(item: any): string {
+  if (item?.titulo) return item.titulo
+  const m = String(item?.slot || '').match(/^(salmo|canto|oracao)_(\d+)$/)
+  if (m) {
+    if (m[1] === 'salmo') return `Salmo ${m[2]}`
+    if (m[1] === 'canto') return `Cântico ${m[2]}`
+    return `Oração ${m[2]}`
+  }
+  if (item?.slot === 'extra_exulte') return 'Exulte'
+  if (item?.slot === 'extra_bencao_do_fogo') return 'Bênção do fogo'
+  return ROTULOS_LITURGIA[item?.slot] || item?.slot || 'Liturgia'
+}
 
 const dataFormatada = computed(() => {
   if (!data) return ''
@@ -345,6 +460,19 @@ useHead({ title: `${dataFormatada.value} — Cantos Litúrgicos` })
 .side-titulo { font-family: var(--font-display); font-size: 1rem; margin: 0 0 0.5rem; color: var(--text-secondary); }
 .side-instrucao { font-size: 0.76rem; color: var(--text-muted); margin: 0 0 0.75rem; line-height: 1.4; }
 .liturgia-badges { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-bottom: 0.75rem; }
+.liturgia-seletor { display: flex; flex-direction: column; gap: 0.2rem; margin-bottom: 0.6rem; }
+.liturgia-seletor-label { font-size: 0.72rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.04em; }
+.liturgia-seletor select { width: 100%; padding: 0.35rem 0.45rem; border: 1px solid var(--border-color); border-radius: var(--radius-sm); background: var(--bg-card); color: var(--text); font-size: 0.8rem; }
+.btn-latim { margin-left: auto; font-size: 0.65rem; padding: 0.1rem 0.4rem; border: 1px solid var(--border-color); border-radius: 999px; background: transparent; color: var(--text-muted); cursor: pointer; }
+.liturgia-latim { font-style: italic; }
+.liturgia-conteudo { display: flex; flex-direction: column; gap: 0.35rem; margin-bottom: 0.75rem; }
+.liturgia-item { border-bottom: 1px solid var(--border-color); padding: 0.25rem 0; }
+.liturgia-item summary { cursor: pointer; display: flex; flex-wrap: wrap; gap: 0.35rem; align-items: baseline; }
+.liturgia-slot { font-weight: 600; font-size: 0.8rem; }
+.liturgia-ref { color: var(--text-muted); font-size: 0.75rem; }
+.liturgia-origem { font-size: 0.65rem; text-transform: uppercase; color: var(--text-muted); border: 1px solid var(--border-color); border-radius: 999px; padding: 0 0.35rem; }
+.liturgia-refrao { font-weight: 600; font-size: 0.8rem; margin-top: 0.35rem; }
+.liturgia-texto { white-space: pre-wrap; font-size: 0.78rem; line-height: 1.45; margin-top: 0.25rem; }
 .badge-ano { display: inline-flex; align-items: center; padding: 0.2rem 0.55rem; border-radius: 999px; font-size: 0.68rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; background: var(--bg-hover); color: var(--text-secondary); }
 .selecionados-lista { display: flex; flex-direction: column; gap: 0.35rem; margin-bottom: 0.75rem; }
 .selecionado-item { display: flex; align-items: center; gap: 0.4rem; padding: 0.3rem 0.4rem 0.3rem 0.55rem; background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: var(--radius-sm); }

@@ -1,0 +1,171 @@
+{
+  "slug": "tc-s4-sex",
+  "nome": "Sexta-feira da 4ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Eclo 47, 2-13",
+      "titulo": "Leitura do Livro do Eclesiástico",
+      "refrao": "",
+      "texto": "Leitura do Livro do Eclesiástico\n\n2Como a gordura, que se separa do sacrifício pacífico, assim também sobressai Davi, entre os israelitas. 3Brincou com leões como se fossem cabritos e com ursos, como se fossem cordeiros. 4Não foi ele que, ainda jovem, matou o gigante e retirou do seu povo a desonra? 5Ao levantar a mão com a pedra na funda, ele abateu o orgulho de Golias. 6Pois invocou o Senhor, o Altíssimo, e este deu força a seu braço direito e ele acabou com um poderoso guerreiro e reergueu o poder do seu povo.\n\n7Assim foi que o glorificaram por dez mil e o louvaram pelas bênçãos do Senhor, oferecendo-lhe uma coroa de glória. 8Pois esmagou os inimigos por toda a parte, e aniquilou os Filisteus, seus adversários, abatendo até hoje o seu poder. 9Em todas as suas obras dava graças ao Santo Altíssimo, com palavras de louvor: 10de todo o coração louvava o Senhor, mostrando que amava a Deus, seu Criador. 11Diante do altar colocou cantores, que deviam acompanhar suavemente as melodias. 12Deu grande esplendor às festas e ordenou com perfeição as solenidades até o fim do ano: fez com que louvassem o santo Nome do Senhor, enchendo o santuário de harmonia desde a aurora.\n\n13O Senhor lhe perdoou os seus pecados, e exaltou para sempre o seu poder; concedeu-lhe a aliança real e um trono glorioso em Israel.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-07",
+        "2026-02-06"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 17(18), 31. 47 e 50. 51 (R. cf. 47b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Louvado seja Deus, meu Salvador!",
+      "texto": "São perfeitos os caminhos do Senhor, sua palavra é provada pelo fogo; nosso Deus é um escudo poderoso para aqueles que a ele se confiam.\nViva o Senhor! Bendito seja o meu Rochedo! E louvado seja Deus, meu Salvador! Por isso, entre as nações, vos louvarei, cantarei salmos, ó Senhor, ao vosso nome.\nConcedeis ao vosso rei grandes vitórias e mostrais misericórdia ao vosso Ungido, a Davi e à sua casa para sempre.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/L9-7XNDRqGQ?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-07",
+        "2026-02-06"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Hb 13, 1-8",
+      "titulo": "Leitura da Carta aos Hebreus",
+      "refrao": "",
+      "texto": "Leitura da Carta aos Hebreus\n\nIrmãos, 1perseverai no amor fraterno. 2Não esqueçais a hospitalidade; pois, graças a ela, alguns hospedaram anjos, sem o perceber. 3Lembrai-vos dos prisioneiros, como se estivésseis presos com eles, e dos que são maltratados, pois também vós tendes um corpo! 4O matrimônio seja honrado por todos e o leito conjugal, sem mancha; porque Deus julgará os imorais e adúlteros. 5Que o amor ao dinheiro não inspire a vossa conduta. Contentai-vos com o que tendes, porque ele próprio disse: “Eu nunca te deixarei, jamais te abandonarei”. 6De modo que podemos dizer, com ousadia: “O Senhor é meu auxílio, jamais temerei; que poderá fazer-me o homem?” 7Lembrai-vos de vossos dirigentes, que vos pregaram a palavra de Deus, e considerando o fim de sua vida, imitai-lhes a fé. 8Jesus Cristo é o mesmo, ontem e hoje e por toda a eternidade.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-07"
+      ],
+      "observacao": "Variante ferial I (ano ímpar)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 26(27), 1. 3. 5. 8b-9abc (R. 1a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor é minha luz e salvação!",
+      "texto": "O Senhor é minha luz e salvação; de quem eu terei medo? O Senhor é a proteção da minha vida; perante quem eu tremerei?\nSe contra mim um exército se armar, não temerá meu coração; se contra mim uma batalha estourar, mesmo assim confiarei.\nPois um abrigo me dará sob o seu teto nos dias da desgraça; no interior de sua tenda há de esconder-me e proteger-me sobre a rocha.\nSenhor, é vossa face que eu procuro; não me escondais a vossa face! Não afasteis em vossa ira o vosso servo, sois vós o meu auxílio! Não me esqueçais nem me deixeis abandonado.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/0ogJwYA7n5c?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-07"
+      ],
+      "observacao": "Variante ferial I (ano ímpar)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 8, 15",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Felizes os que observam a palavra do Senhor, de reto coração, e que produzem muitos frutos, até o fim perseverantes!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-07",
+        "2026-02-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 6, 14-29",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 14o rei Herodes ouviu falar de Jesus, cujo nome se tinha tornado muito conhecido. Alguns diziam: “João Batista ressuscitou dos mortos. Por isso os poderes agem nesse homem”. 15Outros diziam: “É Elias”. Outros ainda diziam: “É um profeta como um dos profetas”. 16Ouvindo isto, Herodes disse: “Ele é João Batista. Eu mandei cortar a cabeça dele, mas ele ressuscitou!” 17Herodes tinha mandado prender João, e colocá-lo acorrentado na prisão. Fez isso por causa de Herodíades, mulher do seu irmão Filipe, com quem se tinha casado.\n\n18João dizia a Herodes: “Não te é permitido ficar com a mulher do teu irmão”. 19Por isso Herodíades o odiava e queria matá-lo, mas não podia. 20Com efeito, Herodes tinha medo de João, pois sabia que ele era justo e santo, e por isso o protegia. Gostava de ouvi-lo, embora ficasse embaraçado quando o escutava.\n\n21Finalmente, chegou o dia oportuno. Era o aniversário de Herodes, e ele fez um grande banquete para os grandes da corte, os oficiais e os cidadãos importantes da Galileia. 22A filha de Herodíades entrou e dançou, agradando a Herodes e seus convidados. Então o rei disse à moça: “Pede-me o que quiseres e eu to darei”. 23E lhe jurou dizendo: “Eu te darei qualquer coisa que me pedires, ainda que seja a metade do meu reino”. 24Ela saiu e perguntou à mãe: “O que vou pedir?” A mãe respondeu: “A cabeça de João Batista”. 25E, voltando depressa para junto do rei, pediu: “Quero que me dês agora, num prato, a cabeça de João Batista”. 26O rei ficou muito triste, mas não pôde recusar. Ele tinha feito o juramento diante dos convidados. 27Imediatamente, o rei mandou que um soldado fosse buscar a cabeça de João. O soldado saiu, degolou-o na prisão, 28trouxe a cabeça num prato e a deu à moça. Ela a entregou à sua mãe. 29Ao saberem disso, os discípulos de João foram lá, levaram o cadáver e o sepultaram.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-07",
+        "2026-02-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Mt 5, 8. 9. 10",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Bem-aventurados os puros no coração, pois eles verão a Deus. Bem-aventurados os que promovem a paz, pois eles serão chamados filhos de Deus. Bem-aventurados os perseguidos por causa da justiça, pois deles é o Reino dos Céus.",
+      "textoLatim": "Beáti mundo corde, quóniam ipsi Deum vidébunt: beáti pacífici, quóniam fílii Dei vocabúntur: beáti qui persecutiónem patiúntur propter iustítiam, quóniam ipsórum est regnum caelórum. (Mt. 5, 8. 9. 10; ℣. Ps. 33, vel Ps. 36, 1. 3. 16. 18. 19. 23. 27)",
+      "melodia": "https://gradualromano.com.br/a/4o-domingo-do-tempo-comum-comunhao-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-02-06"
+      ],
+      "observacao": "Ciclo A: gradual da comunhão = Mt 5, 8.9.10."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 30, 17-18",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Mostrai serena a vossa face ao vosso servo e salvai-me pela vossa compaixão. Não serei confundido, Senhor, porque vos invoquei.",
+      "textoLatim": "Illúmina fáciem tuam super servum tuum, et salvum me fac in tua misericórdia: Dómine, non confúndar, quóniam invocávi te. (Ps. 30, 17. 18; ℣. Ps. 30, 2. 3ab. 3cd. 4. 5. 6. 8ab. 15-16a)",
+      "melodia": "https://gradualromano.com.br/a/4o-domingo-do-tempo-comum-comunhao-bc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-07"
+      ],
+      "observacao": "Ciclo B/C: gradual da comunhão = Sl 30, 17-18 (varia por ciclo na 4ª semana do TC)."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-02-07",
+      "slot": "",
+      "descricao": "Adicionada a variante ferial I (Hb 13, 1-8 / Sl 26)."
+    },
+    {
+      "data": "2025-02-07",
+      "slot": "antifona_comunhao",
+      "descricao": "Gradual da comunhão da 4ª semana varia por CICLO: A = Mt 5,8.9.10 (comunhao-a); B/C = Sl 30,17-18 (comunhao-bc). Variante C adicionada; base convertida em ciclo A."
+    }
+  ]
+}

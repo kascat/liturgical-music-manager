@@ -1,0 +1,228 @@
+{
+  "slug": "adv-d18",
+  "nome": "Féria do Advento (18 de dezembro)",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Está chegando o nosso Rei, Cristo que João anunciou como Cordeiro que há de vir.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 118, 151-152 e 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Vós estais perto, ó Senhor, perto de mim; todos os vossos mandamentos são verdade! Desde criança aprendi vossa Aliança que firmastes para sempre, eternamente. Sl. Feliz o homem sem pecado em seu caminho, que na lei do Senhor Deus vai progredindo!",
+      "textoLatim": "Prope es tu Dómine, et omnes viae tuae véritas: inítio cognóvi de testimóniis tuis, quia in aetérnum tu es. Ps. Beáti immaculáti in via: qui ámbulant in lege Dómini. (Cf. Ps. 118, 151-152 et 1)",
+      "melodia": "https://gradualromano.com.br/antifona?celebracao=5%C2%AA%20feira%20da%203%C2%AA%20Semana%20do%20Advento&tipo=entrada&origem=romano&incipit=Prope%20es%20tu%20D%C3%B3mine%2C%20et%20omnes",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Nós vos pedimos, Deus todo-poderoso: concedei, aos que sofremos na antiga escravidão sob o jugo do pecado, sejamos libertados pelo novo nascimento do vosso Filho que esperamos. Ele, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jr 23, 5-8",
+      "titulo": "Leitura do Livro do Profeta Jeremias",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Jeremias\n\n5“Eis que virão dias, diz o Senhor, em que farei nascer um descendente de Davi; reinará como rei e será sábio, fará valer a justiça e a retidão na terra. 6Naqueles dias, Judá será salvo e Israel viverá tranquilo; este é o nome com que o chamarão: ‘Senhor, nossa Justiça’. 7Eis que virão dias, diz o Senhor, em que já não se usará jurar ‘Pela vida do Senhor que tirou os filhos de Israel do Egito’ 8— mas sim: ‘Pela vida do Senhor que tirou e reconduziu os descendentes da casa de Israel desde o país do norte e todos os outros países, para onde os expulsara; eles então irão habitar em sua terraʼ”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 71(72), 1-2. 12-13. 18-19 (R. cf. 7)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Nos seus dias a justiça florirá e paz em abundância, para sempre.",
+      "texto": "Dai ao Rei vossos poderes, Senhor Deus, vossa justiça ao descendente da realeza! Com justiça ele governe o vosso povo, com equidade ele julgue os vossos pobres.\nLibertará o indigente que suplica, e o pobre ao qual ninguém quer ajudar. Terá pena do indigente e do infeliz, e a vida dos humildes salvará.\nBendito seja o Senhor Deus de Israel, porque só ele realiza maravilhas! Bendito seja o seu nome glorioso! Bendito seja eternamente! Amém, amém!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/SV4ubde-LLA?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Ó Guia de Israel, que no monte do Sinai orientastes a Moisés, oh, vinde redimir-nos com braço estendido!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 1, 18-24",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\n18A origem de Jesus Cristo foi assim: Maria, sua mãe, estava prometida em casamento a José, e, antes de viverem juntos, ela ficou grávida pela ação do Espírito Santo. 19José, seu marido, era justo e, não querendo denunciá-la, resolveu abandonar Maria, em segredo. 20Enquanto José pensava nisso, eis que o anjo do Senhor apareceu-lhe, em sonho, e lhe disse: “José, Filho de Davi, não tenhas medo de receber Maria como tua esposa, porque ela concebeu pela ação do Espírito Santo. 21Ela dará à luz um filho, e tu lhe darás o nome de Jesus, pois ele vai salvar o seu povo dos seus pecados”. 22Tudo isso aconteceu para se cumprir o que o Senhor havia dito pelo profeta: 23“Eis que a virgem conceberá e dará à luz um filho. Ele será chamado pelo nome de Emanuel, que significa: Deus está conosco”.\n\n24Quando acordou, José fez conforme o anjo do Senhor havia mandado, e aceitou sua esposa.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Is 35, 4",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Coragem, não temais; eis que chega o nosso Deus, ele mesmo nos salvará.",
+      "textoLatim": "Confortámini, et iam nolíte timére: ecce enim Deus noster retríbuet iudícium: ipse véniet, et salvos nos fáciet. (Is. 35, 4)",
+      "melodia": "https://gradualromano.com.br/a/2o-domingo-do-advento-ofertorio-segunda-feira-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "O sacrifício que celebramos em vossa honra nos torne agradáveis a vós, Senhor, para que possamos participar da eternidade do vosso Filho que, ao fazer-se mortal, nos libertou da morte. Ele, que convosco vive e reina para sempre.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Mt 1, 23",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "O seu nome será Emanuel, que significa Deus conosco.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Zc 14, 5b. 7",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Então virá o Senhor, meu Deus, e todos os santos com ele. Será um dia único. Não haverá dia nem noite. E acontecerá que no tempo da tarde haverá luz.",
+      "textoLatim": "Ecce Dóminus véniet, et omnes sancti eius cum eo: et erit in die illa lux magna. (Cf. Zach. 14, 5. 7; ℣. Ps. 49, 1. 2-3a. 3bc. 4. 5. 6)",
+      "melodia": "https://gradualromano.com.br/a/4o-domingo-do-advento-comunhao-segunda-feira-abc-entre-17-e-24-de-dezembro",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Concedei-nos, Senhor, a vossa misericórdia no meio do vosso templo, para que possamos preparar dignamente a festa da redenção que se aproxima. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-18"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

@@ -1,0 +1,264 @@
+{
+  "slug": "santos-inocentes-martires",
+  "nome": "Santos Inocentes, mártires",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona de entrada (missal)",
+      "refrao": "",
+      "texto": "Inocentes, as crianças foram mortas por causa de Cristo, seguem o Cordeiro sem mancha, e cantam sem cessar: Glória a vós, Senhor!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-12-28",
+        "2022-12-28",
+        "2023-12-28",
+        "2024-12-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 8, 3 e 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "O perfeito louvor vos é dado pelos lábios dos mais pequeninos, de crianças que a mãe amamenta. Sl. Ó Senhor nosso Deus, como é grande vosso nome por todo o universo!",
+      "textoLatim": "Ex ore infántium, Deus, et lacténtium perfecísti laudem propter inimícos tuos. Ps. Dómine Dóminus noster: quam admirábile est nomen tuum in univérsa terra! (Ps. 8, 3 et 2)",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-12-28",
+        "2022-12-28",
+        "2023-12-28",
+        "2024-12-28"
+      ],
+      "observacao": "",
+      "melodia": "https://gradualromano.com.br/a/santos-inocentes-martires-entrada-abc"
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, hoje os mártires Inocentes proclamaram o vosso louvor, não por palavras, mas pela morte; concedei que também nossa vida testemunhe a fé que nossos lábios professam. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-12-28",
+        "2022-12-28",
+        "2023-12-28",
+        "2024-12-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "1Jo 1, 5–2, 2",
+      "titulo": "Leitura da Primeira Carta de São João",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São João\n\n5Caríssimos, a mensagem, que ouvimos de Jesus Cristo e vos anunciamos, é esta: Deus é luz e nele não há trevas. 6Se dissermos que estamos em comunhão com ele, mas andamos nas trevas, estamos mentindo e não nos guiamos pela verdade. 7Mas, se andamos na luz, como ele está na luz, então estamos em comunhão uns com os outros, e o sangue de seu Filho Jesus nos purifica de todo pecado.\n\n8Se dissermos que não temos pecado, estamo-nos enganando a nós mesmos, e a verdade não está dentro de nós. 9Se reconhecermos nossos pecados, então Deus se mostra fiel e justo, para nos perdoar os pecados e nos purificar de toda culpa. 10Se dissermos que nunca pecamos, fazemos dele um mentiroso e sua palavra não está dentro de nós. 2, 1Meus filhinhos, escrevo isto para que não pequeis. No entanto, se alguém pecar, temos junto do Pai um Defensor: Jesus Cristo, o Justo. 2Ele é a vítima de expiação pelos nossos pecados, e não só pelos nossos, mas também pelos pecados do mundo inteiro.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-12-28",
+        "2022-12-28",
+        "2023-12-28",
+        "2024-12-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 123(124), 2-3. 4-5. 7b-8 (R. 7a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Nossa alma como um pássaro escapou do laço que lhe armara o caçador.",
+      "texto": "Se o Senhor não estivesse ao nosso lado, quando os homens investiram contra nós, com certeza nos teriam devorado no furor de sua ira contra nós.\nEntão as águas nos teriam submergido, a correnteza nos teria arrastado, e então, por sobre nós teriam passado essas águas sempre mais impetuosas.\nO laço arrebentou-se de repente, e assim nós conseguimos libertar-nos. O nosso auxílio está no nome do Senhor, do Senhor que fez o céu e fez a terra.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-12-28",
+        "2022-12-28",
+        "2023-12-28",
+        "2024-12-28"
+      ],
+      "observacao": "",
+      "video": "https://www.youtube.com/embed/I33nD29emaQ?rel=0"
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "A vós, ó Deus, louvamos, a vós, Senhor, cantamos, vos louva o exército dos vossos Santos Mártires!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-12-28",
+        "2022-12-28",
+        "2023-12-28",
+        "2024-12-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 2, 13-18",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\n13Depois que os magos partiram, o Anjo do Senhor apareceu em sonho a José e lhe disse: “Levanta-te, pega o menino e sua mãe e foge para o Egito! Fica lá até que eu te avise! Porque Herodes vai procurar o menino para matá-lo”. 14José levantou-se de noite, pegou o menino e sua mãe, e partiu para o Egito. 15Ali ficou até a morte de Herodes, para se cumprir o que o Senhor havia dito pelo profeta: “Do Egito chamei o meu Filho”. 16Quando Herodes percebeu que os magos o haviam enganado, ficou muito furioso. Mandou matar todos os meninos de Belém e de todo o território vizinho, de dois anos para baixo, exatamente conforme o tempo indicado pelos magos. 17Então se cumpriu o que foi dito pelo profeta Jeremias: 18“Ouviu-se um grito em Ramá, choro e grande lamento: é Raquel que chora seus filhos, e não quer ser consolada, porque eles não existem mais”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-12-28",
+        "2022-12-28",
+        "2023-12-28",
+        "2024-12-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 123, 7",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Nossa alma como um pássaro escapou do laço que lhe armara o caçador; o laço arrebentou-se de repente, e assim nós conseguimos libertar-nos.",
+      "textoLatim": "Anima nostra, sicut passer, erépta est de láqueo venántium: láqueus contrítus est, et nos liberáti sumus. (Ps. 123, 7)",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-12-28",
+        "2022-12-28",
+        "2023-12-28",
+        "2024-12-28"
+      ],
+      "observacao": "",
+      "melodia": "https://gradualromano.com.br/a/santos-inocentes-martires-ofertorio-abc"
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Aceitai, Senhor, nós vos pedimos, os dons da devoção dos vossos fiéis, e purificai os que, com piedade, servem aos vossos mistérios, pelos quais são salvos também os que não vos conhecem. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-12-28",
+        "2022-12-28",
+        "2023-12-28",
+        "2024-12-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Ap 14, 4",
+      "titulo": "Antífona da Comunhão (missal)",
+      "refrao": "",
+      "texto": "Estes são os que foram resgatados do meio da humanidade como primeira oferta a Deus e ao Cordeiro. Eles seguem o Cordeiro aonde quer que vá.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-12-28",
+        "2022-12-28",
+        "2023-12-28",
+        "2024-12-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Mt 2, 18",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Uma voz foi ouvida em Ramá, choro e grande lamento: é Raquel que chora seus filhos e não quer ser consolada, porque já não existem.",
+      "textoLatim": "Vox in Rama audíta est, plorátus et ululátus: Rachel plorans fílios suos, nóluit consolári, quia non sunt. (Mt. 2, 18; ℣. Ps. 78, 1. 2. 3. 4. 5. 13ab. 13c)",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-12-28",
+        "2022-12-28",
+        "2023-12-28",
+        "2024-12-28"
+      ],
+      "observacao": "",
+      "melodia": "https://gradualromano.com.br/a/santos-inocentes-martires-comunhao-abc"
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Concedei, Senhor, a plenitude da salvação aos fiéis que se alimentaram dos vossos mistérios na festa dos que, ainda sem falar, professaram a fé e foram glorificados pela graça do nascimento do vosso Filho. Que vive e reina pelos séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-12-28",
+        "2022-12-28",
+        "2023-12-28",
+        "2024-12-28"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

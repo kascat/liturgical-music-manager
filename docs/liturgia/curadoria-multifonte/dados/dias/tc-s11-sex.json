@@ -1,0 +1,120 @@
+{
+  "slug": "tc-s11-sex",
+  "nome": "Sexta-feira da 11ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "2Rs 11, 1-4. 9-18. 20",
+      "titulo": "Leitura do Segundo Livro dos Reis",
+      "refrao": "",
+      "texto": "Leitura do Segundo Livro dos Reis\n\nNaqueles dias, 1quando Atália, mãe de Ocozias, soube que o filho estava morto, pôs-se a exterminar toda a família real. 2Mas Josaba, filha do rei Jorão e irmã de Ocozias, raptou o filho dele, Joás, do meio dos filhos do rei, que iriam ser massacrados, e colocou-o, com sua ama, no quarto de dormir. Assim, escondeu-o de Atália e ele não foi morto. 3E ele ficou seis anos com ela, escondido no templo do Senhor, enquanto Atália reinava no país.\n\n4No sétimo ano, Joiada mandou chamar os centuriões dos quereteus e da escolta, e introduziu-os consigo no templo do Senhor. Fez com eles um contrato, mandou que prestassem juramento no templo do Senhor e mostrou-lhes o filho do rei.\n\n9Os centuriões fizeram tudo o que o sacerdote Joiada lhes tinha ordenado. Cada um reuniu seus homens, tanto os que entravam de serviço no sábado, como os que saíam. Vieram para junto do sacerdote Joiada, 10e este entregou aos centuriões as lanças e os escudos de Davi, que estavam no templo do Senhor.\n\n11Em seguida, os homens da escolta, de armas na mão, tomaram posição a partir do lado direito do templo até ao esquerdo, entre o altar e o templo, em torno do rei. 12Então Joiada apresentou o filho do rei, cingiu-o com o diadema e entregou-lhe o documento da Aliança. E proclamaram-no rei, deram-lhe a unção e, batendo palmas, aclamaram: “Viva o rei!”\n\n13Ouvindo os gritos do povo, Atália veio em direção da multidão no templo do Senhor. 14Quando viu o rei de pé sobre o estrado, segundo o costume, os chefes e os trombeteiros do rei junto dele, e todo o povo do país exultando de alegria e tocando as trombetas, Atália rasgou suas vestes e bradou: “Traição! Traição!” 15Então o sacerdote Joiada ordenou aos centuriões que comandavam a tropa: “Levai-a para fora do recinto do templo e, se alguém a seguir, seja morto à espada”. Pois o sacerdote havia dito: “Não seja morta dentro do templo do Senhor”.\n\n16Agarraram-na e levaram-na aos empurrões pelo caminho da porta dos Cavalos até ao palácio, e ali foi morta. 17Em seguida, Joiada fez uma aliança entre o Senhor, o rei e o povo, pela qual este se comprometia a ser o povo do Senhor. Fez também uma aliança entre o rei e o povo. 18Todo o povo do país dirigiu-se depois ao Templo de Baal e demoliu-o. Destruíram totalmente os altares e as imagens e mataram Matã, sacerdote de Baal, diante dos altares. E o sacerdote Joiada pôs guardas na casa do Senhor. 20Todo o povo do país o festejou e a cidade manteve-se calma.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-19"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 131(132), 11. 12. 13-14. 17-18 (R. 13)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor preferiu Jerusalém por sua morada.",
+      "texto": "O Senhor fez a Davi um juramento, uma promessa que jamais renegará: “Um herdeiro que é fruto do teu ventre colocarei sobre o trono em teu lugar!\nSe teus filhos conservarem minha Aliança e os preceitos que lhes dei a conhecer, os filhos deles igualmente hão de sentar-se eternamente sobre o trono que te dei!”\nPois o Senhor quis para si Jerusalém e a desejou para que fosse sua morada: “Eis o lugar do meu repouso para sempre, eu fico aqui: este é o lugar que preferi!”\n“De Davi farei brotar um forte Herdeiro, acenderei ao meu Ungido uma lâmpada. Cobrirei de confusão seus inimigos, mas sobre ele brilhará minha coroa!”",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/pcgGiXrnoAs?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-19"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 5, 3",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Felizes os humildes de espírito, porque deles é o Reino dos Céus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-20",
+        "2026-06-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 6, 19-23",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, disse Jesus aos seus discípulos: 19“Não junteis tesouros aqui na terra, onde a traça e a ferrugem destroem, e os ladrões assaltam e roubam. 20Ao contrário, juntai para vós tesouros no céu, onde nem a traça e a ferrugem destroem, nem os ladrões assaltam e roubam. 21Porque, onde está o teu tesouro, aí estará também o teu coração.\n\n22O olho é a lâmpada do corpo. Se o teu olho é sadio, todo o teu corpo ficará iluminado. 23Se o teu olho está doente, todo o corpo ficará na escuridão. Ora, se a luz que existe em ti é escuridão, como será grande a escuridão”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-20",
+        "2026-06-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "2Cor 11, 18. 21b-30",
+      "titulo": "Leitura da Segunda Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Segunda Carta de São Paulo aos Coríntios\n\nIrmãos, 18já que muitos se gloriam segundo a carne, eu também me gloriarei. 21bO que outros ousam dizer em vantagem própria, eu também o digo a meu respeito, embora fale como insensato.\n\n22São hebreus? Eu também. São israelitas? Eu também. São da descendência de Abraão? Eu também. 23São servos de Cristo? Como menos sensato digo: Eu ainda mais. De fato, muito mais do que eles: pelos trabalhos, pelas prisões, pelos açoites sem conta.\n\nMuitas vezes, vi-me em perigo de morte. 24Cinco vezes, recebi dos judeus quarenta açoites menos um. 25Três vezes, fui batido com varas. Uma vez, fui apedrejado. Três vezes, naufraguei. Passei uma noite e um dia no alto-mar. 26Fiz inúmeras viagens, com inúmeros perigos: perigos de rios, perigos de ladrões, perigos da parte de meus compatriotas, perigos da parte dos pagãos, perigos na cidade, perigos em lugares desertos, perigos no mar, perigos por parte de falsos irmãos.\n\n27Trabalhos e fadigas, inúmeras vigílias, fome e sede, frequentes jejuns, frio e nudez! 28E, sem falar de outras coisas, a minha preocupação de cada dia, a solicitude por todas as igrejas! 29Quem é fraco, que eu também não seja fraco com ele? Quem é escandalizado, que eu não fique ardendo de indignação? 30Se é preciso gloriar-se, é de minhas fraquezas que me gloriarei!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-20"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 33(34), 2-3. 4-5. 6-7 (R. cf. 18b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor liberta os justos de todas as angústias!",
+      "texto": "Bendirei o Senhor Deus em todo o tempo, seu louvor estará sempre em minha boca. Minha alma se gloria no Senhor; que ouçam os humildes e se alegrem!\nComigo engrandecei ao Senhor Deus, exaltemos todos juntos o seu nome! Todas as vezes que o busquei, ele me ouviu, e de todos os temores me livrou.\nContemplai a sua face e alegrai-vos, e vosso rosto não se cubra de vergonha! Este infeliz gritou a Deus, e foi ouvido, e o Senhor o libertou de toda angústia.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/EJnLBnFv31w?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-20"
+      ],
+      "observacao": "Ferial I."
+    }
+  ],
+  "divergencias": []
+}

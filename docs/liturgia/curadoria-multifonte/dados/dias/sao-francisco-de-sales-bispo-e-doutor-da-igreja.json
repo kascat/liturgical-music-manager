@@ -1,0 +1,199 @@
+{
+  "slug": "sao-francisco-de-sales-bispo-e-doutor-da-igreja",
+  "nome": "São Francisco de Sales, bispo e doutor da Igreja",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Eclo 15, 5",
+      "titulo": "Antífona de entrada (Missal, opção 1)",
+      "refrao": "",
+      "texto": "No meio da Igreja o Senhor abriu os seus lábios, encheu-o com o espírito de sabedoria e inteligência e o revestiu com um manto de glória.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-24"
+      ],
+      "observacao": "Antífona do Comum dos Doutores."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 36, 30-31",
+      "titulo": "Antífona de entrada (Missal, opção 2)",
+      "refrao": "",
+      "texto": "O justo tem nos lábios o que é sábio, sua língua tem palavras de justiça; traz a aliança do seu Deus no coração.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-24"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 131, 9. 10 e 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Que se vistam de alegria os vossos santos, e os vossos sacerdotes, de justiça! Por causa de Davi, o vosso servo, não afasteis do vosso Ungido a vossa face! Sl. Recordai-vos, ó Senhor, do rei Davi e de quanto vos foi ele dedicado.",
+      "textoLatim": "Sacerdótes tui, Dómine, índuant iustítiam, et sancti tui exsúltent: propter David servum tuum, non avértas fáciem Christi tui. Ps. Meménto Dómine David: et omnis mansuetúdinis eius. (Ps. 131, 9. 10 et 1)",
+      "melodia": "https://gradualromano.com.br/a/sao-francisco-de-sales-bispo-e-doutor-da-igreja-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, quisestes que na caridade apostólica o bispo São Francisco de Sales se fizesse tudo para todos; concedei-nos benigno que, a seu exemplo, manifestemos sempre a mansidão do vosso amor no serviço aos irmãos. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 91, 13",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "O justo crescerá como a palmeira, florirá igual ao cedro que há no Líbano.",
+      "textoLatim": "Iustus ut palma florébit: sicut cedrus, quae in Líbano est, multiplicábitur. (Ps. 91, 13)",
+      "melodia": "https://gradualromano.com.br/a/sao-francisco-de-sales-bispo-e-doutor-da-igreja-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, por este sacrifício salutar que vos oferecemos, acendei em nós aquele fogo do Espírito Santo, que abrasava de modo admirável o coração manso e humilde de São Francisco de Sales. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Lc 12, 42",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Servo fiel e prudente, a quem o Senhor confiou a sua família para dar-lhe alimento no tempo oportuno.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 1, 2-3",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Quem medita dia e noite na lei do Senhor dará seu fruto no devido tempo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-24"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Lc 12, 42",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Servo fiel e prudente, a quem o Senhor confiou a sua família para dar-lhe alimento no tempo oportuno.",
+      "textoLatim": "Fidélis servus et prudens, quem constítuit Dóminus super famíliam suam: ut det illis in témpore trítici mensúram. (Lc. 12, 42; ℣. Ps. 111, 1. 2. 3. 4. 5-6a. 6b-7a. 7b-8. 9 vel Ps. 118, 1. 2. 14. 24. 30. 48. 99. 100. 129. 130 vel Ps. 131, 1. 9. 10. 11ab. 11cd. 12ab. 12cd. 13. 15. 16)",
+      "melodia": "https://gradualromano.com.br/a/sao-francisco-de-sales-bispo-e-doutor-da-igreja-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-24"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Ó Deus todo-poderoso, concedei-nos, pelo sacramento que recebemos, que, imitando na terra a bondade e a mansidão de São Francisco de Sales, alcancemos também a glória no céu. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-24"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-01-24",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras ferais (2Sm 1,1-4.11-12.19.23-27 / Sl 79 / Mc 3,20-21) atribuídas à féria tc-s2-sab; a memória tem só antífonas/orações próprias."
+    }
+  ]
+}

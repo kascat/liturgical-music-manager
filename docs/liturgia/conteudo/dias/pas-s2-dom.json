@@ -1,0 +1,433 @@
+{
+  "slug": "pas-s2-dom",
+  "nome": "Domingo da 2ª Semana da Páscoa",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "1Pd 2, 2",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Como criancinhas recém-nascidas, desejai o leite legítimo e puro, que vos vai fazer crescer na salvação, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-04-12",
+        "2025-04-27"
+      ],
+      "observacao": "PT: \"2º Domingo da Páscoa — Domingo da Divina Misericórdia\". Traz 2 opções de antífona de entrada (Missal)."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. 4Esd 2, 36-37",
+      "titulo": "Antífona de entrada (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Acolhei a alegria da vossa glória dando graças a Deus, que vos chamou ao seu reino celestial, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-04-12",
+        "2025-04-27"
+      ],
+      "observacao": "Segunda opção do Missal, introduzida por \"Ou:\".",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: 1Pd 2, 2; Cf. LH: Sl 80, 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Como criancinhas recém-nascidas, desejai o leite legítimo e puro, que vos vai fazer crescer na salvação, aleluia. Sl. Exultai no Senhor, nossa força, e ao Deus de Jacó aclamai!",
+      "textoLatim": "Quasi modo géniti infántes, allelúia: rationábiles, sine dolo lac concupíscite, allelúia, allelúia, allelúia. Ps. Exsultáte Deo adiutóri nostro: iubiláte Deo Iacob. (1 Petr. 2, 2; Ps. 80, 2)",
+      "melodia": "https://gradualromano.com.br/a/2o-domingo-da-pascoa-domingo-da-divina-misericordia-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-04-12",
+        "2025-04-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus de eterna misericórdia, na festa anual da Páscoa reacendeis a fé do povo a vós consagrado. Aumentai a graça que destes, para que todos compreendam melhor o Batismo que os lavou, o Espírito que os regenerou, e o sangue que os redimiu. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-04-12",
+        "2025-04-27"
+      ],
+      "observacao": "A fonte não traz o ponto final após \"dos séculos\"; normalizado."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "At 2, 42-47",
+      "titulo": "Leitura dos Atos dos Apóstolos",
+      "refrao": "",
+      "texto": "Leitura dos Atos dos Apóstolos\n\nOs que haviam se convertido 42eram perseverantes em ouvir o ensinamento dos apóstolos, na comunhão fraterna, na fração do pão e nas orações. 43E todos estavam cheios de temor por causa dos numerosos prodígios e sinais que os apóstolos realizavam. 44Todos os que abraçavam a fé viviam unidos e colocavam tudo em comum; 45vendiam suas propriedades e seus bens e repartiam o dinheiro entre todos, conforme a necessidade de cada um.\n\n46Diariamente, todos frequentavam o Templo, partiam o pão pelas casas e, unidos, tomavam a refeição com alegria e simplicidade de coração.\n\n47Louvavam a Deus e eram estimados por todo o povo. E, cada dia, o Senhor acrescentava ao seu número mais pessoas que seriam salvas.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-04-12"
+      ],
+      "observacao": "Ciclo A (2026). Variantes B/C pendentes."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "At 5, 12-16",
+      "titulo": "Leitura dos Atos dos Apóstolos",
+      "refrao": "",
+      "texto": "Leitura dos Atos dos Apóstolos\n\nMuitos sinais e maravilhas eram realizados entre o povo pelas mãos dos apóstolos. Todos os fiéis se reuniam, com muita união, no Pórtico de Salomão.\n\n13Nenhum dos outros ousava juntar-se a eles, mas o povo estimava-os muito.\n\n14Crescia sempre mais o número dos que aderiam ao Senhor pela fé; era uma multidão de homens e mulheres. 15Chegavam a transportar para as praças os doentes em camas e macas, a fim de que, quando Pedro passasse, pelo menos a sua sombra tocasse alguns deles.\n\n16A multidão vinha até das cidades vizinhas de Jerusalém, trazendo doentes e pessoas atormentadas por maus espíritos. E todos eram curados.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-27"
+      ],
+      "observacao": "Ciclo C (2025)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Sl 117(118), 2-4. 13-15. 22-24 (R. 1)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Dai graças ao Senhor, porque Ele é bom; eterna é a sua misericórdia!",
+      "texto": "A casa de Israel agora o diga: “Eterna é a sua misericórdia!” A casa de Aarão agora o diga: “Eterna é a sua misericórdia!” Os que temem o Senhor agora o digam: “Eterna é a sua misericórdia!”\nEmpurraram-me, tentando derrubar-me, mas veio o Senhor em meu socorro. O Senhor é minha força e o meu canto, e tornou-se para mim o Salvador. “Clamores de alegria e de vitória ressoem pelas tendas dos fiéis”.\n“A pedra que os pedreiros rejeitaram tornou-se agora a pedra angular”. Pelo Senhor é que foi feito tudo isso: Que maravilhas ele fez a nossos olhos! Este é o dia que o Senhor fez para nós, alegremo-nos e nele exultemos!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/_N6mk6UbR_0?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-04-12"
+      ],
+      "observacao": "Ciclo A (2026). Variantes B/C pendentes."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Sl 117(118), 2-4. 22-24. 25-27a (R. 1)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Dai graças ao Senhor, porque Ele é bom! “Eterna é a sua misericórdia!”",
+      "texto": "A casa de Israel agora o diga: “Eterna é a sua misericórdia!” A casa de Aarão agora o diga: “Eterna é a sua misericórdia!” Os que temem o Senhor agora o digam: “Eterna é a sua misericórdia!”\n“A pedra que os pedreiros rejeitaram, tornou-se agora a pedra angular. Pelo Senhor é que foi feito tudo isso: Que maravilhas ele fez a nossos olhos! Este é o dia que o Senhor fez para nós, alegremo-nos e nele exultemos!\n“Ó Senhor, dai-nos a vossa salvação, ó Senhor, dai-nos também prosperidade!” Bendito seja, em nome do Senhor, aquele que em seus átrios vai entrando! Desta casa do Senhor vos bendizemos. Que o Senhor e nosso Deus nos ilumine!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/nDvkxp8llas?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-27"
+      ],
+      "observacao": "Ciclo C (2025)."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "1Pd 1, 3-9",
+      "titulo": "Leitura da Primeira Carta de São Pedro",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Pedro\n\nBendito seja Deus, Pai de nosso Senhor Jesus Cristo. Em sua grande misericórdia, pela ressurreição de Jesus Cristo dentre os mortos, ele nos fez nascer de novo, para uma esperança viva, 4para uma herança incorruptível, que não se mancha nem murcha, e que é reservada para vós nos céus.\n\n5Graças à fé, e pelo poder de Deus, vós fostes guardados para a salvação que deve manifestar-se nos últimos tempos. 6Isto é motivo de alegria para vós, embora seja necessário que agora fiqueis por algum tempo aflitos, por causa de várias provações.\n\n7Deste modo, a vossa fé será provada como sendo verdadeira — mais preciosa que o ouro perecível, que é provado no fogo — e alcançará louvor, honra e glória no dia da manifestação de Jesus Cristo.\n\n8Sem ter visto o Senhor, vós o amais. Sem o ver ainda, nele acreditais. Isso será para vós fonte de alegria indizível e gloriosa, 9pois obtereis aquilo em que acreditais: a vossa salvação.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-04-12"
+      ],
+      "observacao": "Ciclo A (2026). Variantes B/C pendentes."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Ap 1, 9-11a. 12-13. 17-19",
+      "titulo": "Leitura do Livro do Apocalipse de São João",
+      "refrao": "",
+      "texto": "Leitura do Livro do Apocalipse de São João\n\nEu, João, vosso irmão e companheiro na tribulação, e também no reino e na perseverança em Jesus, fui levado à ilha de Patmos, por causa da Palavra de Deus e do testemunho que eu dava de Jesus.\n\n10No dia do Senhor, fui arrebatado pelo Espírito e ouvi atrás de mim uma voz forte, como de trombeta, 11aa qual dizia: “O que vais ver, escreve-o num livro”.\n\n12Então voltei-me para ver quem estava falando; e ao voltar-me, vi sete candelabros de ouro. 13No meio dos candelabros havia alguém semelhante a um “filho de homem”, vestido com uma túnica comprida e com uma faixa de ouro em volta do peito.\n\n17Ao vê-lo, caí como morto a seus pés, mas ele colocou sobre mim sua mão direita e disse: “Não tenhas medo. Eu sou o Primeiro e o Último, 18aquele que vive. Estive morto, mas agora estou vivo para sempre. Eu tenho a chave da morte e da região dos mortos.\n\n19Escreve pois o que viste, aquilo que está acontecendo e que vai acontecer depois”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-27"
+      ],
+      "observacao": "Ciclo C (2025)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Jo 20, 29",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Acreditaste, Tomé, porque me viste. Felizes os que creram sem ter visto!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-04-12",
+        "2025-04-27"
+      ],
+      "observacao": "Ciclo A. O versículo é o mesmo nos três ciclos (Jo 20, 29) — verificado em 2023 (A), 2024 (B) e 2025 (C)."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Jo 20, 19-31",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\nAo anoitecer daquele dia, o primeiro da semana, estando fechadas, por medo dos judeus, as portas do lugar onde os discípulos se encontravam, Jesus entrou e, pondo-se no meio deles, disse: “A paz esteja convosco”.\n\n20Depois dessas palavras, mostrou-lhes as mãos e o lado. Então os discípulos se alegraram por verem o Senhor.\n\n21Novamente, Jesus disse: “A paz esteja convosco. Como o Pai me enviou, também eu vos envio”. 22E, depois de ter dito isso, soprou sobre eles e disse: “Recebei o Espírito Santo. 23A quem perdoardes os pecados, eles lhes serão perdoados; a quem os não perdoardes, eles lhes serão retidos”.\n\n24Tomé, chamado Dídimo, que era um dos doze, não estava com eles quando Jesus veio. 25Os outros discípulos contaram-lhe depois: “Vimos o Senhor!” Mas Tomé disse-lhes: “Se eu não vir a marca dos pregos em suas mãos, se eu não puser o dedo nas marcas dos pregos e não puser a mão no seu lado, não acreditarei”.\n\n26Oito dias depois, encontravam-se os discípulos novamente reunidos em casa, e Tomé estava com eles. Estando fechadas as portas, Jesus entrou, pôs-se no meio deles e disse: “A paz esteja convosco”.\n\n27Depois disse a Tomé: “Põe o teu dedo aqui e olha as minhas mãos. Estende a tua mão e coloca-a no meu lado. E não sejas incrédulo, mas fiel”. 28Tomé respondeu: “Meu Senhor e meu Deus!” 29Jesus lhe disse: “Acreditaste, porque me viste? Bem-aventurados os que creram sem terem visto!”\n\n30Jesus realizou muitos outros sinais diante dos discípulos, que não estão escritos neste livro. 31Mas estes foram escritos para que acrediteis que Jesus é o Cristo, o Filho de Deus, e, para que, crendo, tenhais a vida em seu nome.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-04-12",
+        "2025-04-27"
+      ],
+      "observacao": "Ciclo A. O texto é o mesmo nos três ciclos (Jo 20, 19-31)."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "At 4, 32-35",
+      "titulo": "Leitura dos Atos dos Apóstolos",
+      "refrao": "",
+      "texto": "Leitura dos Atos dos Apóstolos\n\nA multidão dos fiéis era um só coração e uma só alma. Ninguém considerava como próprias as coisas que possuía, mas tudo entre eles era posto em comum.\n\n33Com grandes sinais de poder, os apóstolos davam testemunho da ressurreição do Senhor Jesus. E os fiéis eram estimados por todos.\n\n34Entre eles ninguém passava necessidade, pois aqueles que possuíam terras ou casas vendiam-nas, levavam o dinheiro, 35e o colocavam aos pés dos apóstolos. Depois, era distribuído conforme a necessidade de cada um.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-07",
+        "2021-04-11"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Sl 117(118)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Dai graças ao Senhor, porque ele é bom; “eterna é a sua misericórdia!”",
+      "texto": "A casa de Israel agora o diga: “Eterna é a sua misericórdia!” A casa de Aarão agora o diga: “Eterna é a sua misericórdia!” Os que temem o Senhor agora o digam: “Eterna é a sua misericórdia!”\n\nA mão direita do Senhor fez maravilhas, a mão direita do Senhor me levantou, a mão direita do Senhor fez maravilhas! Não morrerei, mas, ao contrário, viverei para cantar as grandes obras do Senhor! O Senhor severamente me provou, mas não me abandonou às mãos da morte.\n\nA pedra que os pedreiros rejeitaram tornou-se agora a pedra angular. Pelo Senhor é que foi feito tudo isso: que maravilhas ele fez a nossos olhos! Este é o dia que o Senhor fez para nós, alegremo-nos e nele exultemos!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/BbZFCUGaoVc?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-07",
+        "2021-04-11"
+      ],
+      "observacao": "Ciclo B. O PT traz a referência abreviada (Sl 117)."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "1Jo 5, 1-6",
+      "titulo": "Leitura da Primeira Carta de São João",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São João\n\nCaríssimos: 1Todo o que crê que Jesus é o Cristo, nasceu de Deus, e quem ama aquele que gerou alguém, amará também aquele que dele nasceu. 2Podemos saber que amamos os filhos de Deus, quando amamos a Deus e guardamos os seus mandamentos. 3Pois isto é amar a Deus: observar os seus mandamentos. E os seus mandamentos não são pesados, 4pois todo o que nasceu de Deus vence o mundo. E esta é a vitória que venceu o mundo: a nossa fé. 5Quem é o vencedor do mundo, senão aquele que crê que Jesus é o Filho de Deus? 6Este é o que veio pela água e pelo sangue: Jesus Cristo. (Não veio somente com a água, mas com a água e o sangue.) E o Espírito é que dá testemunho, porque o Espírito é a Verdade.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-07",
+        "2021-04-11"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Jo 20, 29",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Acreditaste, Tomé, porque me viste. Felizes os que creram sem ter visto!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-07",
+        "2021-04-11"
+      ],
+      "observacao": "Ciclo B. O versículo é o mesmo nos três ciclos (Jo 20, 29)."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Jo 20, 19-31",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\nAo anoitecer daquele dia, o primeiro da semana, estando fechadas, por medo dos judeus, as portas do lugar onde os discípulos se encontravam, Jesus entrou e, pondo-se no meio deles, disse: “A paz esteja convosco”.\n\n20Depois dessas palavras, mostrou-lhes as mãos e o lado. Então os discípulos se alegraram por verem o Senhor.\n\n21Novamente, Jesus disse: “A paz esteja convosco. Como o Pai me enviou, também eu vos envio”. 22E, depois de ter dito isso, soprou sobre eles e disse: “Recebei o Espírito Santo. 23A quem perdoardes os pecados, eles lhes serão perdoados; a quem os não perdoardes, eles lhes serão retidos”.\n\n24Tomé, chamado Dídimo, que era um dos doze, não estava com eles quando Jesus veio. 25Os outros discípulos contaram-lhe depois: “Vimos o Senhor!” Mas Tomé disse-lhes: “Se eu não vir a marca dos pregos em suas mãos, se eu não puser o dedo nas marcas dos pregos e não puser a mão no seu lado, não acreditarei”.\n\n26Oito dias depois, encontravam-se os discípulos novamente reunidos em casa, e Tomé estava com eles. Estando fechadas as portas, Jesus entrou, pôs-se no meio deles e disse: “A paz esteja convosco”.\n\n27Depois disse a Tomé: “Põe o teu dedo aqui e olha as minhas mãos. Estende a tua mão e coloca-a no meu lado. E não sejas incrédulo, mas fiel”. 28Tomé respondeu: “Meu Senhor e meu Deus!” 29Jesus lhe disse: “Acreditaste, porque me viste? Bem-aventurados os que creram sem terem visto!”\n\n30Jesus realizou muitos outros sinais diante dos discípulos, que não estão escritos neste livro. 31Mas estes foram escritos para que acrediteis que Jesus é o Cristo, o Filho de Deus, e, para que, crendo, tenhais a vida em seu nome.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-07",
+        "2021-04-11"
+      ],
+      "observacao": "Ciclo B. O texto é o mesmo nos três ciclos (Jo 20, 19-31)."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Mt 28, 2. 5. 6",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Um anjo do Senhor desceu do céu. Então o anjo falou às mulheres: Ele não está aqui! Ressuscitou, como havia dito!",
+      "textoLatim": "Angelus Dómini descéndit de caelo, et dixit muliéribus: quem quaéritis, surréxit, sicut dixit, allelúia. (Mt. 28, 2. 5. 6)",
+      "melodia": "https://gradualromano.com.br/a/2o-domingo-da-pascoa-domingo-da-divina-misericordia-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-04-12",
+        "2025-04-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, nós vos pedimos: aceitai as oferendas do vosso povo (e dos que renasceram nesta Páscoa), para que, renovado(s) pela confissão do vosso nome e pelo Batismo, alcance(m) a felicidade eterna. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-04-12",
+        "2025-04-27"
+      ],
+      "observacao": "Parênteses da fonte preservados (forma com/sem os neobatizados)."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Jo 20, 27",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Coloca aqui a tua mão e reconhece o lugar dos cravos, e não sejas incrédulo, mas fiel, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-04-12",
+        "2025-04-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Jo 20, 27",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Coloca aqui a tua mão e reconhece o lugar dos cravos, e não sejas incrédulo, mas fiel, aleluia.",
+      "textoLatim": "Mitte manum tuam, et cognósce loca clavórum, allelúia: et noli esse incrédulus, sed fidélis, allelúia, allelúia. (Io. 20, 27; ℣. Ps. 117, 1. 2. 5. 8. 10. 11. 13. 14. 15. 16. 17. 21. 22. 23. 24. 25. 26. 28. 29)",
+      "melodia": "https://gradualromano.com.br/a/2o-domingo-da-pascoa-domingo-da-divina-misericordia-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-04-12",
+        "2025-04-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Nós vos pedimos, Deus todo-poderoso: concedei que permaneça sempre em nossos corações o sacramento pascal que recebemos. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-04-12",
+        "2025-04-27"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-04-12",
+      "slot": "evangelho",
+      "descricao": "O PT traz o Creio logo após o Evangelho; desmembrado (não incluído no texto do Evangelho)."
+    }
+  ]
+}

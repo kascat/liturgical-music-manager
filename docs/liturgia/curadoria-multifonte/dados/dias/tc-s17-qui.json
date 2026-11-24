@@ -1,0 +1,120 @@
+{
+  "slug": "tc-s17-qui",
+  "nome": "Quinta-feira da 17ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Jr 18, 1-6",
+      "titulo": "Leitura do Livro do Profeta Jeremias",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Jeremias\n\n1Palavra dirigida a Jeremias, da parte do Senhor: 2“Levanta-te e vai à casa do oleiro, e ali te farei ouvir minhas palavras”. 3Fui à casa do oleiro, e eis que ele estava trabalhando ao torno; 4quando o vaso que moldava com barro se avariava em suas mãos, ei-lo de novo a fazer com esse material um outro vaso, conforme melhor lhe parecesse aos olhos.\n\n5Fez-se em mim a palavra do Senhor: 6“Acaso não posso fazer convosco como este oleiro, casa de Israel? diz o Senhor. Como é o barro na mão do oleiro, assim sois vós em minha mão, casa de Israel”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-30"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Ex 40, 16-21. 34-38",
+      "titulo": "Leitura do Livro do Êxodo",
+      "refrao": "",
+      "texto": "Leitura do Livro do Êxodo\n\nNaqueles dias, 16Moisés fez tudo o que o Senhor lhe havia ordenado. 17No primeiro mês do segundo ano, no primeiro dia do mês, o santuário foi levantado. 18Moisés levantou o santuário, colocou as bases e as tábuas, assentou as vigas e ergueu as colunas. 19Estendeu a tenda sobre o santuário, pondo em cima a cobertura da tenda, como o Senhor lhe havia mandado. 20Depois, tomando o documento da aliança, depositou-o dentro da arca e colocou sobre ela o propiciatório. 21E, introduzindo a arca no santuário, pendurou diante dela o véu de proteção, como o Senhor tinha prescrito a Moisés.\n\n34Então a nuvem cobriu a Tenda da Reunião e a glória do Senhor encheu o santuário. 35Moisés não podia entrar na Tenda da Reunião, porque a nuvem permanecia sobre ela, e a glória do Senhor tomava todo o santuário. 36Em todas as etapas da viagem, sempre que a nuvem se elevava de cima do santuário, os filhos de Israel punham-se a caminho; 37e nunca partiam antes que a nuvem se levantasse. 38Pois, de dia, a nuvem do Senhor repousava sobre o santuário, e de noite aparecia sobre ela um fogo, que todos os filhos de Israel viam, em todas as suas etapas.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-31"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 83(84), 3. 4. 5-6a e 8a. 11 (R. 2)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Quão amável, ó Senhor, é vossa casa!",
+      "texto": "Minha alma desfalece de saudades e anseia pelos átrios do Senhor! Meu coração e minha carne rejubilam e exultam de alegria no Deus vivo!\nMesmo o pardal encontra abrigo em vossa casa, e a andorinha ali prepara o seu ninho, para nele seus filhotes colocar; vossos altares, ó Senhor Deus do universo! Vossos altares, ó meu Rei e meu Senhor!\nFelizes os que habitam vossa casa; para sempre haverão de vos louvar! Felizes os que em vós têm sua força, caminharão com um ardor sempre crescente.\nNa verdade, um só dia em vosso templo vale mais do que milhares fora dele! Prefiro estar no limiar de vossa casa, a hospedar-me na mansão dos pecadores!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/XeQDCo4ojeg?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-31"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 145(146), 1-2. 3-4. 5-6 (R. 5a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Feliz quem se apoia no Deus de Jacó!",
+      "texto": "Bendize, minh’alma, ao Senhor! Bendirei ao Senhor toda a vida, cantarei ao meu Deus sem cessar!\nNão ponhais vossa fé nos que mandam, não há homem que possa salvar. Ao faltar-lhe o respiro ele volta para a terra de onde saiu; nesse dia seus planos perecem.\nÉ feliz todo homem que busca seu auxílio no Deus de Jacó, e que põe no Senhor a esperança. O Senhor fez o céu e a terra, fez o mar e o que neles existe.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/o28BftcNd30?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-30"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. At 16, 14b",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Abre-nos, ó Senhor, o coração, para ouvirmos a palavra de Jesus!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-31",
+        "2026-07-30"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 13, 47-53",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, disse Jesus à multidão: 47“O Reino dos Céus é ainda como uma rede lançada ao mar e que apanha peixes de todo tipo. 48Quando está cheia, os pescadores puxam a rede para a praia, sentam-se e recolhem os peixes bons em cestos e jogam fora os que não prestam. 49Assim acontecerá no fim dos tempos: os anjos virão para separar os homens maus dos que são justos, 50e lançarão os maus na fornalha de fogo. E aí, haverá choro e ranger de dentes. 51Compreendestes tudo isso?” Eles responderam: “Sim”. 52Então Jesus acrescentou: “Assim, pois, todo mestre da Lei, que se torna discípulo do Reino dos Céus, é como um pai de família que tira do seu tesouro coisas novas e velhas”. 53Quando Jesus terminou de contar essas parábolas, partiu dali.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-31",
+        "2026-07-30"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

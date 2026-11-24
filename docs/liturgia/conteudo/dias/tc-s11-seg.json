@@ -1,0 +1,120 @@
+{
+  "slug": "tc-s11-seg",
+  "nome": "Segunda-feira da 11ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Rs 21, 1-16",
+      "titulo": "Leitura do Primeiro Livro dos Reis",
+      "refrao": "",
+      "texto": "Leitura do Primeiro Livro dos Reis\n\nNaquele tempo, 1Nabot de Jezrael possuía uma vinha em Jezrael, ao lado do palácio de Acab, rei de Samaria. 2Acab falou a Nabot: “Cede-me a tua vinha, para que eu a transforme numa horta, pois está perto da minha casa. Em troca eu te darei uma vinha melhor, ou, se preferires, pagarei em dinheiro o seu valor”.\n\n3Mas Nabot respondeu a Acab: “O Senhor me livre de te ceder a herança de meus pais”. 4Acab voltou para casa aborrecido e irritado por causa desta resposta que lhe deu Nabot de Jezrael: “Não te cederei a herança de meus pais”. Deitou-se na cama, com o rosto voltado para a parede, e não quis comer nada.  5Sua mulher Jezabel aproximou-se dele e disse-lhe: “Por que estás triste e não queres comer?” 6Ele respondeu: “Porque eu conversei com Nabot de Jezrael e lhe fiz a proposta de me ceder a sua vinha pelo seu preço em dinheiro, ou, se preferisse, eu lhe daria em troca outra vinha. Mas ele respondeu que não me cede a vinha”.\n\n7Então sua mulher Jezabel disse-lhe: “Bela figura de rei de Israel estás fazendo! Levanta-te, toma alimento e fica de bom humor, pois eu te darei a vinha de Nabot de Jezrael”.\n\n8Ela escreveu então cartas em nome de Acab, selou-as com o selo real, e enviou-as aos anciãos e nobres da cidade de Nabot. 9Nas cartas estava escrito o seguinte: “Proclamai um jejum e fazei Nabot sentar-se entre os primeiros do povo, 10e subornai dois homens perversos contra ele, que deem este testemunho: ‘Tu amaldiçoaste a Deus e ao rei!’ Levai-o depois para fora e apedrejai-o até que morra”.\n\n11Os homens da cidade, anciãos e nobres concidadãos de Nabot, fizeram conforme a ordem recebida de Jezabel, como estava escrito nas cartas que lhes tinha enviado. 12Proclamaram um jejum e fizeram Nabot sentar-se entre os primeiros do povo. 13Chegaram os dois homens perversos, sentaram-se diante dele e testemunharam contra Nabot diante de toda a assembleia, dizendo: “Nabot amaldiçoou a Deus e ao rei”. Em virtude disto, levaram-no para fora da cidade e mataram-no a pedradas. 14Depois mandaram a notícia a Jezabel: “Nabot foi apedrejado e morto”. 15Ao saber que Nabot tinha sido apedrejado e estava morto, Jezabel disse a Acab: “Levanta-te e toma posse da vinha que Nabot de Jezrael não te quis ceder por seu preço em dinheiro; pois Nabot já não vive; está morto”. 16Quando Acab soube que Nabot estava morto, levantou-se para descer até a vinha de Nabot de Jezrael e dela tomar posse.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-15"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 5, 2-3. 5-6. 7 (R. 2b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Atendei o meu gemido, ó Senhor!",
+      "texto": "Escutai, ó Senhor Deus, minhas palavras, atendei o meu gemido! Ficai atento ao clamor da minha prece, ó meu Rei e meu Senhor!\nNão sois um Deus a quem agrade a iniquidade, não pode o mau morar convosco; nem os ímpios poderão permanecer perante os vossos olhos.\nDetestais o que pratica a iniquidade e destruís o mentiroso. Ó Senhor, abominais o sanguinário, o perverso e enganador.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/cB-KnCH2K08?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-15"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 118(119), 105",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Vossa palavra é uma luz para os meus passos, e uma lâmpada luzente em meu caminho.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-16",
+        "2026-06-15"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 5, 38-42",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, disse Jesus aos seus discípulos: 38“Ouvistes o que foi dito: ‘Olho por olho e dente por dente!’ 39Eu, porém, vos digo: Não enfrenteis quem é malvado! Pelo contrário, se alguém te dá um tapa na face direita, oferece-lhe também a esquerda! 40Se alguém quiser abrir um processo para tomar a tua túnica, dá-lhe também o manto! 41Se alguém te forçar a andar um quilômetro, caminha dois com ele! 42Dá a quem te pedir e não vires as costas a quem te pede emprestado”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-16",
+        "2026-06-15"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "2Cor 6, 1-10",
+      "titulo": "Leitura da Segunda Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Segunda Carta de São Paulo aos Coríntios\n\nIrmãos, 1como colaboradores de Cristo, nós vos exortamos a não receberdes em vão a graça de Deus, 2pois ele diz: “No momento favorável, eu te ouvi e no dia da salvação, eu te socorri”. É agora o momento favorável, é agora o dia da salvação.\n\n3Não damos a ninguém nenhum motivo de escândalo, para que o nosso ministério não seja desacreditado. 4Mas em tudo nos recomendamos como ministros de Deus, com muita paciência, em tribulações, em necessidades, em angústias, 5em açoites, em prisões, em tumultos, em fadigas, em insônias, em jejuns, 6em castidade, em compreensão, em longanimidade, em bondade, no Espírito Santo, em amor sincero, 7em palavras verdadeiras, no poder de Deus, em armas de justiça, ofensivas e defensivas, 8em honra e desonra, em má ou boa fama; considerados sedutores, sendo, porém, verazes; 9como desconhecidos, sendo porém, bem conhecidos; como moribundos, embora vivamos; como castigados, mas não mortos; 10como aflitos, mas sempre alegres; como pobres, mas enriquecendo muitos; como quem nada possui, mas tendo tudo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-16"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 97(98), 1. 2-3ab. 3cd-4 (R. 2a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor fez conhecer a salvação.",
+      "texto": "Cantai ao Senhor Deus um canto novo, porque ele fez prodígios! Sua mão e o seu braço forte e santo alcançaram-lhe a vitória.\nO Senhor fez conhecer a salvação, e às nações, sua justiça; recordou o seu amor sempre fiel pela casa de Israel.\nOs confins do universo contemplaram a salvação do nosso Deus. Aclamai o Senhor Deus, ó terra inteira, alegrai-vos e exultai!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/rggzPjrGrF0?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-16"
+      ],
+      "observacao": "Ferial I."
+    }
+  ],
+  "divergencias": []
+}

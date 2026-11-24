@@ -1,0 +1,271 @@
+{
+  "slug": "tc-s8-dom",
+  "nome": "Domingo da 8ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 17, 19-20",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "O Senhor tornou-se meu protetor e me conduziu para um lugar espaçoso; ele me salvou, porque me ama.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 17, 19-20; Cf. LH: Sl 17, 2-3a",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "O Senhor tornou-se meu protetor e me conduziu para um lugar espaçoso; ele me salvou, porque me ama. Sl. Eu vos amo, ó Senhor! Sois minha força, minha rocha, meu refúgio e Salvador!",
+      "textoLatim": "Factus est Dóminus protéctor meus, et edúxit me in latitúdinem: salvum me fecit, quóniam vóluit me. Ps. Díligam te Dómine fortitúdo mea: Dóminus firmaméntum meum, et refúgium meum, et liberátor meus. (Ps. 17, 19. 20 e 2-3)",
+      "melodia": "https://gradualromano.com.br/a/8o-domingo-do-tempo-comum-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Fazei, Senhor, que os acontecimentos deste mundo decorram na paz que desejais, e vossa Igreja vos possa servir alegre e tranquila. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-02"
+      ],
+      "observacao": "PT-2025 traz “vossa Igreja voz possa servir” (typo); corrigido para “vos”."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Eclo 27, 5-8",
+      "titulo": "Leitura do Livro do Eclesiástico",
+      "refrao": "",
+      "texto": "Leitura do Livro do Eclesiástico\n\nQuando a gente sacode a peneira, ficam nela só os refugos; assim os defeitos de um homem aparecem no seu falar.\n\n6Como o forno prova os vasos do oleiro, assim o homem é provado em sua conversa. 7O fruto revela como foi cultivada a árvore; assim, a palavra mostra o coração do homem. 8Não elogies a ninguém, antes de ouvi-lo falar: pois é no falar que o homem se revela.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-02"
+      ],
+      "observacao": "Ciclo C. Falta ciclo A (Eclo 27) e B (Eclo 27)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Sl 91(92), 2-3. 13-14. 15-16 (R. cf. 2a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Como é bom agradecermos ao Senhor.",
+      "texto": "Como é bom agradecermos ao Senhor e cantar salmos de louvor ao Deus Altíssimo! Anunciar pela manhã vossa bondade, e o vosso amor fiel, a noite inteira.\nO justo crescerá como a palmeira, florirá igual ao cedro que há no Líbano; na casa do Senhor estão plantados, nos átrios de meu Deus florescerão.\nMesmo no tempo da velhice darão frutos, cheios de seiva e de folhas verdejantes; e dirão: “É justo mesmo o Senhor Deus: meu Rochedo, não existe nele o mal!”",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/uBZrTxEB7N0?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-02"
+      ],
+      "observacao": "Ciclo C."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "1Cor 15, 54-58",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\nIrmãos: 54Quando este ser corruptível estiver vestido de incorruptibilidade e este ser mortal estiver vestido de imortalidade, então estará cumprida a palavra da Escritura: “A morte foi tragada pela vitória; 55Ó morte, onde está a tua vitória? Onde está o teu aguilhão?” 56O aguilhão da morte é o pecado, e a força do pecado é a Lei. 57Graças sejam dadas a Deus, que nos dá a vitória pelo Senhor nosso, Jesus Cristo. 58Portanto, meus amados irmãos, sede firmes e inabaláveis, empenhando-vos cada vez mais na obra do Senhor, certos de que vossas fadigas não são em vão, no Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-02"
+      ],
+      "observacao": "Ciclo C."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Fl 2, 15d. 16a",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Como astros no mundo vós resplandeceis, mensagem de vida ao mundo anunciando; da vida a Palavra, com fé, proclamais, quais astros luzentes no mundo brilhais!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-02"
+      ],
+      "observacao": "Ciclo C."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Lc 6, 39-45",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 39Jesus contou uma parábola aos discípulos: “Pode um cego guiar outro cego? Não cairão os dois num buraco?\n\n40Um discípulo não é maior do que o mestre; todo discípulo bem formado será como o mestre.\n\n41Por que vês tu o cisco no olho do teu irmão, e não percebes a trave que há no teu próprio olho?\n\n42Como podes dizer a teu irmão: irmão, deixa-me tirar o cisco do teu olho, quando tu não vês a trave no teu próprio olho? Hipócrita! Tira primeiro a trave do teu olho, e então poderás enxergar bem para tirar o cisco do olho do teu irmão.\n\n43Não existe árvore boa que dê frutos ruins, nem árvore ruim que dê frutos bons. 44Toda árvore é reconhecida pelos seus frutos. Não se colhem figos de espinheiros, nem uvas de plantas espinhosas.\n\n45O homem bom tira coisas boas do bom tesouro do seu coração. Mas o homem mau tira coisas más do seu mau tesouro, pois sua boca fala do que o coração está cheio”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-02"
+      ],
+      "observacao": "Ciclo C. PT omitiu o Creio (não incluído)."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 6, 5",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Oh! voltai-vos a mim e poupai-me, e salvai-me por vossa bondade!",
+      "textoLatim": "Domine convértere, et éripe ánimam meam: salvum me fac propter misericórdiam tuam. (Ps. 6, 5)",
+      "melodia": "https://gradualromano.com.br/a/8o-domingo-do-tempo-comum-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Ó Deus, que nos dais o que oferecemos, e aceitais nossa oferta como um gesto de amor, fazei que os vossos dons, nossa única riqueza, frutifiquem para nós em prêmio eterno. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 12, 6",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Cantarei ao Senhor pelo bem que ele me fez, entoarei salmos ao nome do Senhor, o Altíssimo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 28, 20",
+      "titulo": "Antífona da Comunhão (opção 2)",
+      "refrao": "",
+      "texto": "Eis que estarei convosco todos os dias até o fim do mundo, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-02"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 12, 6",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Cantarei ao Senhor pelo bem que ele me fez, entoarei salmos ao nome do Senhor, o Altíssimo.",
+      "textoLatim": "Cantábo Dómino, qui bona tríbuit mihi: et psallam nómini Dómini altíssimi. (Ps. 12, 6; ℣. Ps. 12, 2. 3. 4. 5. 6ab)",
+      "melodia": "https://gradualromano.com.br/a/8o-domingo-do-tempo-comum-comunhao-bc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-02"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Saciados pelo dom que nos salva, imploramos, Senhor, a vossa misericórdia, e pedimos que, pelo mesmo sacramento no qual nos alimentais neste mundo, nos leveis benigno a participar da vida eterna. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-02"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-03-02",
+      "slot": "",
+      "descricao": "Canônico criado do zero (não havia; em 2026 a 8ª semana do TC foi suprimida pela Quaresma). Registrado o ciclo C (2025): Eclo 27 / Sl 91 / 1Cor 15 / Lc 6. Faltam os ciclos A e B. H1 do PT = “8º Domingo do Tempo Comum”."
+    }
+  ]
+}

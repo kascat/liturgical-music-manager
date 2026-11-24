@@ -1,0 +1,255 @@
+{
+  "slug": "tc-s24-seg",
+  "nome": "Segunda-feira da 24ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Eclo 36, 18",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Ouvi, Senhor, as preces do vosso servo e do vosso povo eleito: dai a paz àqueles que esperam em vós, para que os vossos profetas sejam verdadeiros.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-09-12",
+        "2023-09-18"
+      ],
+      "observacao": "Extensão do 24º Domingo do Tempo Comum (féria); havia memória facultativa do Santíssimo Nome de Maria. Melodia aponta para o 24º Domingo do TC."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Eclo 36, 18; Cf. LH: Sl 121, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Ouvi, Senhor, as preces do vosso servo e do vosso povo eleito: dai a paz àqueles que esperam em vós, para que os vossos profetas sejam verdadeiros. Sl. Que alegria, quando ouvi que me disseram: \"Vamos à casa do Senhor!\"",
+      "textoLatim": "Da pacem, Dómine, sustinéntibus te, ut prophétae tui fidéles inveniántur: exáudi preces servi tui, et plebis tuae Israel. Ps. Laetátus sum in his quae dicta sunt mihi: in domum Dómini íbimus. (Sir. 36, 18; Ps. 121)",
+      "melodia": "https://gradualromano.com.br/a/24o-domingo-do-tempo-comum-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-09-12",
+        "2023-09-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, criador de todas as coisas, volvei para nós o vosso olhar e, para sentirmos em nós a ação do vosso amor, fazei que vos sirvamos de todo o coração. Por nosso Senhor Jesus Cristo, vosso Filho, na unidade do Espírito Santo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-09-12",
+        "2023-09-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Cor 11, 17-26. 33",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\nIrmãos, 17no que tenho a dizer-vos, eu não vos louvo, pois vossas reuniões não têm sido para o vosso bem, mas para o mal. 18Com efeito, e em primeiro lugar, ouço dizer que, quando vos reunis em assembleia, têm surgido divisões entre vós. E, em parte, acredito.\n19Na verdade, convém que haja até cisões entre vós, para que também se tornem bem conhecidos aqueles dentre vós que resistem à prova. 20De fato, não é para comer a Ceia do Senhor que vos reunis em comum. 21Pois cada um se apressa a comer a sua própria ceia; e enquanto um passa fome o outro se embriaga.\n22Não tendes casas onde comer e beber? Ou desprezais a Igreja de Deus e quereis envergonhar aqueles que nada têm? Que vos direi? Hei de elogiar-vos? Neste ponto, não posso elogiar-vos.\n23O que eu recebi do Senhor foi isso que eu vos transmiti: Na noite em que foi entregue, o Senhor Jesus tomou o pão 24e, depois de dar graças, partiu-o e disse: “Isto é o meu corpo que é dado por vós. Fazei-o em memória de mim”.\n25Do mesmo modo, depois da ceia, tomou também o cálice e disse: “Este cálice é a nova aliança, em meu sangue. Todas as vezes que dele beberdes, fazei isto em minha memória”.\n26Todas as vezes, de fato, que comerdes deste pão e beberdes deste cálice, estareis proclamando a morte do Senhor, até que ele venha. 33Portanto, meus irmãos, quando vos reunirdes para a Ceia, esperai uns pelos outros.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-09-12"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "1Tm 2, 1-8",
+      "titulo": "Leitura da Primeira Carta de São Paulo a Timóteo",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo a Timóteo\n\nCaríssimo, 1antes de tudo, recomendo que se façam preces e orações, súplicas e ações de graças, por todos os homens; 2pelos que governam e por todos que ocupam altos cargos, a fim de que possamos levar uma vida tranquila e serena, com toda a piedade e dignidade. 3Isto é bom e agradável a Deus, nosso Salvador; 4ele quer que todos os homens sejam salvos e cheguem ao conhecimento da verdade. 5Pois há um só Deus, e um só mediador entre Deus e os homens: o homem Cristo Jesus, 6que se entregou em resgate por todos. Este é o testemunho dado no tempo estabelecido por Deus, 7e para este testemunho eu fui designado pregador e apóstolo e – falo a verdade, não minto –, mestre das nações pagãs na fé e na verdade. 8 Quero, portanto, que em todo o lugar os homens façam a oração, erguendo mãos santas, sem ira e sem discussões.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-09-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 39",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Irmãos, anunciai a morte do Senhor, até que ele venha!",
+      "texto": "Sacrifício e oblação não quisestes, mas abristes, Senhor, meus ouvidos; não pedistes ofertas nem vítimas, holocaustos por nossos pecados, e então eu vos disse: “Eis que venho”.\nSobre mim está escrito no livro: “Com prazer faço a vossa vontade, guardo em meu coração vossa lei!”\nBoas novas de vossa justiça anunciei numa grande assembleia; vós sabeis: não fechei os meus lábios.\nMas se alegre e em vós rejubile todo ser que vos busca, Senhor. Digam sempre: “É grande o Senhor!” os que buscam em vós seu auxílio.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/52RCrP3aF0M?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-09-12"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 27",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Bendito seja o Senhor, porque ouviu o clamor da minha súplica!",
+      "texto": "Escutai o meu clamor, a minha súplica, quando eu grito para vós; quando eu elevo, ó Senhor, as minhas mãos para o vosso santuário.\nMinha força e escudo é o Senhor, meu coração nele confia. Ele ajudou-me e alegrou meu coração; eu canto em festa o seu louvor.\nO Senhor é a fortaleza do seu povo e a salvação do seu Ungido. Salvai o vosso povo e libertai-o; abençoai a vossa herança! Sede vós o seu pastor e o seu guia pelos séculos eternos!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/KWbruEQF_5g?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-09-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 3, 16",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Deus o mundo tanto amou, que lhe deu seu próprio Filho, para que todo o que nele crer, encontre vida eterna.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-09-12",
+        "2023-09-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 7, 1-10",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 1quando acabou de falar ao povo que o escutava, Jesus entrou em Cafarnaum. 2Havia lá um oficial romano que tinha um empregado a quem estimava muito, e que estava doente, à beira da morte. 3O oficial ouviu falar de Jesus e enviou alguns anciãos dos judeus, para pedirem que Jesus viesse salvar seu empregado. 4Chegando onde Jesus estava, pediram-lhe com insistência: “O oficial merece que lhe faças este favor, 5porque ele estima o nosso povo. Ele até nos construiu uma sinagoga”.\n6Então Jesus pôs-se a caminho com eles. Porém, quando já estava perto da casa, o oficial mandou alguns amigos dizerem a Jesus: “Senhor, não te incomodes, pois não sou digno de que entres em minha casa. 7Nem mesmo me achei digno de ir pessoalmente ao teu encontro. Mas ordena com a tua palavra, e o meu empregado ficará curado. 8Eu também estou debaixo de autoridade, mas tenho soldados que obedecem às minhas ordens. Se ordeno a um: ‘Vai!’, ele vai; e a outro: ‘Vem!’, ele vem; e ao meu empregado ‘Faze isto!’, e ele o faz’”.\n9Ouvindo isso, Jesus ficou admirado. Virou-se para a multidão que o seguia, e disse: “Eu vos declaro que nem mesmo em Israel encontrei tamanha fé”. 10Os mensageiros voltaram para a casa do oficial e encontraram o empregado em perfeita saúde.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-09-12",
+        "2023-09-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Sede propício, ó Deus, às nossas súplicas, e acolhei com bondade as oferendas dos vossos servos e servas, para que aproveite à salvação de todos o que cada um trouxe em vossa honra. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-09-12",
+        "2023-09-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 35, 18",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Quão preciosa é, Senhor, vossa graça! Eis que os filhos dos homens se abrigam sob a sombra das asas de Deus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-09-12",
+        "2023-09-18"
+      ],
+      "observacao": "O Missal traz 2 opções para a comunhão ferial."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. 1Cor 10, 16",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "O cálice de bênção pelo qual damos graças é a comunhão no Sangue de Cristo; e o pão que partimos é a comunhão no Corpo do Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-09-12",
+        "2023-09-18"
+      ],
+      "observacao": "Segunda opção da antífona da comunhão.",
+      "opcao": 1
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Ó Deus, que a ação da vossa Eucaristia penetre todo o nosso ser para que não sejamos movidos por nossos impulsos, mas pela graça do vosso sacramento. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-09-12",
+        "2023-09-18"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

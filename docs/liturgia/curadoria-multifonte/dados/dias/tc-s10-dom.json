@@ -1,0 +1,372 @@
+{
+  "slug": "tc-s10-dom",
+  "nome": "Domingo da 10ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 26, 1-2",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "O Senhor é minha luz e minha salvação, de quem eu terei medo? O Senhor é a proteção da minha vida; perante quem eu tremerei? São eles, inimigos e opressores, que tropeçam e sucumbem.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-07"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 26, 1-2; Cf. LH: Sl 26, 3",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "O Senhor é minha luz e minha salvação, de quem eu terei medo? O Senhor é a proteção da minha vida; perante quem eu tremerei? São eles, inimigos e opressores, que tropeçam e sucumbem. Sl. Se os inimigos se acamparem contra mim, não temerá meu coração.",
+      "textoLatim": "Dominus illuminátio mea, et salus mea, quem timébo? Dóminus defénsor vitae meae, a quo trepidábo? qui tríbulant me inimíci mei, infirmáti sunt, et cecidérunt. Ps. Si consístant advérsum me castra: non timébit cor meum. (Ps. 26, 1. 2. 3)",
+      "melodia": "https://gradualromano.com.br/a/10o-domingo-do-tempo-comum-entrada-ac",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-07"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, fonte de todo o bem, atendei ao nosso apelo e fazei-nos, por vossa inspiração, pensar o que é certo e realizá-lo com vossa ajuda. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-07"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Os 6, 3-6",
+      "titulo": "Leitura da Profecia de Oseias",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Oseias\n\nÉ preciso saber segui-lo para reconhecer o Senhor. Certa como a aurora é a sua vinda, ele virá até nós como as primeiras chuvas, como as chuvas tardias que regam o solo.\n\n4Como vou tratar-te, Efraim? Como vou tratar-te, Judá? O vosso amor é como nuvem pela manhã, como orvalho que cedo se desfaz. 5Eu os desbastei por meio dos profetas, arrasei-os com as palavras de minha boca, como luz, expandem-se meus juízos; 5quero amor, e não sacrifícios, conhecimento de Deus, mais do que holocaustos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-07"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Sl 49(50), 1. 8. 12-13. 14-15 (R. 23b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "A todo homem que procede retamente, eu mostrarei a salvação que vem de Deus.",
+      "texto": "Falou o Senhor Deus, chamou a terra, do sol nascente ao sol poente a convocou. Eu não venho censurar teus sacrifícios, pois sempre estão perantemim teus holocaustos.\nNão te diria, se com fome eu estivesse, porque é meu o universo e todo ser. Porventura comerei carne de touros? Beberei, acaso, o sangue de carneiros?\nImola a Deus um sacrifício de louvor e cumpre os votos que fizeste ao Altíssimo. Invoca-me no dia da angústia, e então te livrarei e hás de louvar-me.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/thlyOr1oqpQ?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-07"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Rm 4, 18-25",
+      "titulo": "Leitura da Carta de São Paulo aos Romanos",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Romanos\n\nIrmãos: 18Abraão, contra toda a humana esperança, ele firmou-se na esperança e na fé. Assim, tornou-se pai de muitos povos, conforme lhe fora dito: “Assim será a tua posteridade”.\n\n19Não fraquejou na fé, à vista de seu físico desvigorado pela idade – cerca de cem anos – ou considerando o útero de Sara já incapaz de conceber. 20Diante da promessa divina, não duvidou por falta de fé, mas revigorou-se na fé e deu glória a Deus, 21convencido de que Deus tem poder para cumprir o que prometeu.\n\n22Esta sua atitude de fé lhe foi creditada como justiça. 23Afirmando que a fé lhe foi creditada como justiça, a Escritura visa não só à pessoa de Abraão, 24mas também a nós, pois a fé será creditada tambémpara nós que cremos naquele que ressuscitou dos mortos Jesus, nosso Senhor\n\n25Ele, Jesus, foi entregue por causa de nossos pecados e foi ressuscitado para nossa justificação.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-07"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Lc 4, 18",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Foi o Senhor quem me mandou boas notícias anunciar; ao pobre, a quem está no cativeiro, libertação eu vou proclamar!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-07"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Mt 9, 9-13",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo: 9partindo dali, Jesus viu um homem chamado Mateus, sentado na coletoria de impostos, e disse-lhe: “Segue-me!” Ele se levantou e seguiu a Jesus.\n\n10Enquanto Jesus estava à mesa, em casa de Mateus, vieram muitos cobradores de impostos e pecadores e sentaram-se à mesa com Jesus e seus discípulos. 11Alguns fariseus viram isso e perguntaram aos discípulos: “Por que vosso mestre come com os cobradores de impostos e pecadores?”\n\n12Jesus ouviu a pergunta e respondeu: “Aqueles que têm saúde não precisam de médico, mas sim os doentes. 13Aprendei, pois, o que significa: ‘Quero misericórdia e não sacrifício’. De fato, eu não vim para chamar os justos, mas os pecadores”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-07"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Gn 3, 9-15",
+      "titulo": "Leitura do Livro do Gênesis",
+      "refrao": "",
+      "texto": "Leitura do Livro do Gênesis\n\nDepois que o homem comeu da fruta da árvore, 9o Senhor Deus chamou Adão, dizendo: “Onde estás?” 10E ele respondeu: “Ouvi tua voz no jardim, e fiquei com medo, porque estava nu; e me escondi”. 11Disse-lhe o Senhor Deus: “E quem te disse que estavas nu? Então comeste da árvore, de cujo fruto te proibi comer?” 12Adão disse: “A mulher que tu me deste por companheira, foi ela que me deu do fruto da árvore, e eu comi”. 13Disse o Senhor Deus à mulher: “Por que fizeste isso?” E a mulher respondeu: “A serpente enganou-me e eu comi”. 14Então o Senhor Deus disse à serpente: “Porque fizeste isso, serás maldita entre todos os animais domésticos e todos os animais selvagens! Rastejarás sobre o ventre e comerás pó todos os dias da tua vida! 15Porei inimizade entre ti e a mulher, entre a tua descendência e a dela. Esta te ferirá a cabeça e tu lhe ferirás o calcanhar”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-06-09",
+        "2021-06-06"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Sl 129(130)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "No Senhor toda graça e redenção!",
+      "texto": "Das profundezas eu clamo a vós, Senhor, escutai a minha voz! Vossos ouvidos estejam bem atentos ao clamor da minha prece!\n\nSe levardes em conta nossas faltas, quem haverá de subsistir? Mas em vós se encontra o perdão, eu vos temo e em vós espero.\n\nNo Senhor ponho a minha esperança, espero em sua palavra. A minh’alma espera no Senhor mais que o vigia pela aurora.\n\nEspere Israel pelo Senhor, mais que o vigia pela aurora! Pois no Senhor se encontra toda graça e copiosa redenção. Ele vem libertar a Israel de toda a sua culpa.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/RKfevHfa_4k?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-06-09",
+        "2021-06-06"
+      ],
+      "observacao": "Ciclo B. O PT traz a referência abreviada (Sl 129)."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "2Cor 4, 13-18; 5, 1",
+      "titulo": "Leitura da Segunda Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Segunda Carta de São Paulo aos Coríntios\n\nIrmãos: 13Sustentados pelo mesmo espírito de fé, conforme o que está escrito: “Eu creio e, por isso, falei”, nós também cremos e, por isso, falamos, 14certos de que aquele que ressuscitou o Senhor Jesus nos ressuscitará também com Jesus e nos colocará ao seu lado, juntamente convosco. 15E tudo isso é por causa de vós, para que a abundância da graça em um número maior de pessoas faça crescer a ação de graças para a glória de Deus. 16Por isso, não desanimamos. Mesmo se o nosso homem exterior se vai arruinando, o nosso homem interior, pelo contrário, vai-se renovando, dia a dia.\n\n17Com efeito, o volume insignificante de uma tribulação momentânea acarreta para nós uma glória eterna e incomensurável. 18E isso acontece, porque voltamos os nossos olhares para as coisas invisíveis e não para as coisas visíveis. Pois o que é visível é passageiro, mas o que é invisível é eterno. 5, 1De fato, sabemos que, se a tenda em que moramos neste mundo for destruída, Deus nos dá uma outra moradia no céu que não é obra de mãos humanas, mas que é eterna.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-06-09",
+        "2021-06-06"
+      ],
+      "observacao": "Ciclo B. O PT referencia como “2Cor 4, 13-18-5, 1”; normalizado para “2Cor 4, 13-18; 5, 1”."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Jo 12, 31b-32",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "O príncipe deste mundo agora será expulso; e eu, da terra levantado, atrairei todos a mim mesmo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-06-09",
+        "2021-06-06"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Mc 3, 20-35",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 20Jesus voltou para casa com os seus discípulos. E de novo se reuniu tanta gente que eles nem sequer podiam comer. 21Quando souberam disso, os parentes de Jesus saíram para agarrá-lo, porque diziam que estava fora de si.\n\n22Os mestres da Lei, que tinham vindo de Jerusalém, diziam que ele estava possuído por Belzebu, e que pelo príncipe dos demônios ele expulsava os demônios. 23Então Jesus os chamou e falou-lhes em parábolas: “Como é que Satanás pode expulsar a Satanás? 24Se um reino se divide contra si mesmo, ele não poderá manter-se. 25Se uma família se divide contra si mesma, ela não poderá manter-se. 26Assim, se Satanás se levanta contra si mesmo e se divide, não poderá sobreviver, mas será destruído.\n\n27Ninguém pode entrar na casa de um homem forte para roubar seus bens, sem antes o amarrar. Só depois poderá saquear sua casa. 28Em verdade vos digo: tudo será perdoado aos homens, tanto os pecados, como qualquer blasfêmia que tiverem dito. 29Mas quem blasfemar contra o Espírito Santo, nunca será perdoado, mas será culpado de um pecado eterno”.\n\n30Jesus falou isso, porque diziam: “Ele está possuído por um espírito mau”. 31Nisso chegaram sua mãe e seus irmãos. Eles ficaram do lado de fora e mandaram chamá-lo. 32Havia uma multidão sentada ao redor dele. Então lhe disseram: “Tua mãe e teus irmãos estão lá fora à tua procura”. 33Ele respondeu: “Quem é minha mãe, e quem são meus irmãos?” 34E olhando para os que estavam sentados ao seu redor, disse: “Aqui estão minha mãe e meus irmãos. 35Quem faz a vontade de Deus, esse é meu irmão, minha irmã e minha mãe”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-06-09",
+        "2021-06-06"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 12, 4. 5",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Não deixeis que se me apague a luz dos olhos e se fechem, pela morte, adormecidos! Que o inimigo não me diga: Eu triunfei!",
+      "textoLatim": "Illúmina óculos meos, nequándo obdórmiam in morte: nequándo dicat inimícus meus: praeválui advérsus eum. (Ps. 12, 4. 5)",
+      "melodia": "https://gradualromano.com.br/a/10o-domingo-do-tempo-comum-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-07"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Olhai, Senhor, com bondade nossa disposição em vos servir, para que nossa oferenda vos seja agradável e nos faça crescer no amor. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-07"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 17, 3",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Ó meu Deus, sois o rochedo que me abriga, minha força e poderosa salvação, sois meu escudo e proteção, em vós espero!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-07"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "1Jo 4, 16",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Deus é amor: quem permanece no amor, permanece com Deus, e Deus permanece come ele.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-07"
+      ],
+      "observacao": "Fonte: “permanece come ele” (sic).",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 17, 3",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Ó meu Deus, sois o rochedo que me abriga, minha força e poderosa salvação, sois meu escudo e proteção, em vós espero!",
+      "textoLatim": "Dominus firmaméntum meum, et refúgium meum, et liberátor meus: Deus meus adiútor meus. (Ps. 17, 3; ℣. Ps. 17, 4. 7ab. 7cd. 28. 29. 32. 33. 36)",
+      "melodia": "https://gradualromano.com.br/a/10o-domingo-do-tempo-comum-comunhao-ac",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-07"
+      ],
+      "observacao": "Corresponde à opção 1."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor de bondade, a vossa força salvadora nos liberte das más inclinações e nos conduza pelo caminho do bem. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-07"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-06-07",
+      "slot": "primeira_leitura",
+      "descricao": "A fonte numera dois trechos como “5” (Os 6, 5-6); texto preservado como veio."
+    },
+    {
+      "data": "2024-06-09",
+      "slot": "",
+      "descricao": "Dimensão 'ciclo C' sem data candidata: nas ocorrências com HTML (2021-2026) o dia só aparece em ciclo A (2023, 2026) e B (2021, 2024); não há HTML de ciclo C para tc-s10-dom. Ciclo B preenchido; ciclo C permanece em falta."
+    }
+  ]
+}

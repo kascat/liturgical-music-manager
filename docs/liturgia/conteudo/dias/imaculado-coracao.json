@@ -1,0 +1,252 @@
+{
+  "slug": "imaculado-coracao",
+  "nome": "Imaculado Coração da Virgem Santa Maria",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 12, 6",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Meu coração, por vosso auxílio, rejubile, e que eu vos cante pelo bem que me fizestes!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-28",
+        "2026-06-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MRQ: Sl 18, 15 e 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Os pensamentos que me ocupam, Senhor, estão sempre diante de Vós. Senhor, Vós sois o meu auxílio e o meu Redentor. Sl. Os Céus proclamam a glória de Deus, e o firmamento anuncia a grandeza das suas obras.",
+      "textoLatim": "Meditátio cordis mei in conspéctu tuo semper: Dómine adiútor meus, et redémptor meus. Ps. Caeli enárrant glóriam Dei: et ópera mánuum eius annúntiat firmaméntum. (Ps. 18, 15 et 2)",
+      "melodia": "https://gradualromano.com.br/a/imaculado-coracao-de-maria-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-28",
+        "2026-06-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, que preparastes morada digna do Espírito Santo no Coração da Virgem Maria, concedei benigno que, por sua intercessão, nos tornemos templo da vossa glória. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-28",
+        "2026-06-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Is 61, 9-11",
+      "titulo": "Leitura do Livro do Profeta Isaías",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Isaías\n\n9A descendência do meu povo será conhecida entre as nações, e seus filhos se fixarão no meio dos povos; quem os vir há de reconhecê-los como descendentes abençoados por Deus. 10Exulto de alegria no Senhor e minha alma regozija-se em meu Deus; ele me vestiu com as vestes da salvação, envolveu-me com o manto da justiça e adornou-me como um noivo com sua coroa, ou uma noiva com suas joias. 11Assim como a terra faz brotar a planta e o jardim faz germinar a semente, assim o Senhor Deus fará germinar a justiça e a sua glória diante de todas as nações.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-06-12",
+        "2024-06-08",
+        "2025-06-28",
+        "2026-06-13"
+      ],
+      "observacao": "Leitura própria da Memória (não varia por ciclo); confirmada igual em 2024-06-08 (ciclo B) e 2021-06-12 (ciclo B)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "1Sm 2, 1. 4-5. 6-7. 8abcd (R. cf. 1a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Meu coração se regozija no Senhor.",
+      "texto": "Exulta no Senhor meu coração, e se eleva a minha fronte no meu Deus; minha boca desafia os meus rivais porque me alegro com a vossa salvação.\nO arco dos fortes foi dobrado, foi quebrado, mas os fracos se vestiram de vigor. Os saciados se empregaram por um pão, mas os pobres e os famintos se fartaram. Muitas vezes deu à luz a que era estéril, mas a mãe de muitos filhos definhou.\nÉ o Senhor quem dá a morte e dá a vida, faz descer à sepultura e faz voltar; é o Senhor quem faz o pobre e faz o rico, é o Senhor quem nos humilha e nos exalta.\nO Senhor ergue do pó o homem fraco, do lixo ele retira o indigente, para fazê-los assentar-se com os nobres num lugar de muita honra e distinção.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/qv8LRrvSjGQ?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-06-12",
+        "2024-06-08",
+        "2025-06-28",
+        "2026-06-13"
+      ],
+      "observacao": "Salmo próprio da Memória; confirmado em 2024-06-08 e 2021-06-12 (referência '1Sm 2, 1. 4-8')."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 2, 19",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Bendita é a Virgem Maria, que guardava a Palavra de Deus, meditando-a no seu coração.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-28",
+        "2026-06-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 2, 41-51",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\n41Os pais de Jesus iam todos os anos a Jerusalém, para a festa da Páscoa. 42Quando ele completou doze anos, subiram para a festa, como de costume. 43Passados os dias da Páscoa, começaram a viagem de volta, mas o menino Jesus ficou em Jerusalém, sem que seus pais o notassem.\n\n44Pensando que ele estivesse na caravana, caminharam um dia inteiro. Depois começaram a procurá-lo entre os parentes e conhecidos. 45Não o tendo encontrado, voltaram para Jerusalém à sua procura. 46Três dias depois, o encontraram no Templo. Estava sentado no meio dos mestres, escutando e fazendo perguntas.\n\n47Todos os que ouviam o menino estavam maravilhados com sua inteligência e suas respostas. 48Ao vê-lo, seus pais ficaram muito admirados e sua mãe lhe disse: “Meu filho, por que agiste assim conosco? Olha que teu pai e eu estávamos, angustiados, à tua procura”. 49Jesus respondeu: “Por que me procuráveis? Não sabeis que devo estar na casa de meu Pai?” 50Eles, porém, não compreenderam as palavras que lhes dissera. 51Jesus desceu então com seus pais para Nazaré, e era-lhes obediente. Sua mãe, porém, conservava no coração todas estas coisas.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-06-12",
+        "2024-06-08",
+        "2025-06-28",
+        "2026-06-13"
+      ],
+      "observacao": "Evangelho próprio da Memória (não varia por ciclo); confirmado igual em 2024-06-08 e 2021-06-12."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 118, 47. 48",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Muito me alegro com os vossos mandamentos, que eu amo, amo tanto, mais que tudo! Elevarei as minhas mãos para louvar-vos e com prazer meditarei vossa vontade.",
+      "textoLatim": "Meditábor in mandátis tuis, quae diléxi valde: et levábo manus meas ad mandáta tua, quae diléxi. (Ps. 118, 47. 48)",
+      "melodia": "https://gradualromano.com.br/a/imaculado-coracao-de-maria-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-28",
+        "2026-06-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Acolhei, Senhor, as orações e oferendas dos vossos fiéis que vos apresentamos na comemoração da Bem-aventurada Virgem Maria, Mãe de Deus; que elas vos sejam agradáveis e nos tragam o auxílio da vossa misericórdia. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-28",
+        "2026-06-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 2, 19",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Maria guardava todos estes fatos e meditava sobre eles em seu coração.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-28",
+        "2026-06-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 9, 2-3",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Senhor, de coração vos darei graças, as vossas maravilhas cantarei! Em vós exultarei de alegria, cantarei ao vosso nome, Deus Altíssimo!",
+      "textoLatim": "Narrábo ómnia mirabília tua: laetábor, et exsultábo in te: psallam nómini tuo, Altíssime. (Ps. 9, 2. 3; ℣. Ps. 9. 4. 5. 10. 11. 12. 13. 14. 15)",
+      "melodia": "https://gradualromano.com.br/a/imaculado-coracao-de-maria-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-28",
+        "2026-06-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor, vós nos fizestes participantes dos frutos da redenção eterna; concedei, a nós que celebramos a memória da Mãe do vosso Filho, que nos gloriemos na plenitude da vossa graça e sintamos crescer sempre mais a salvação. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-28",
+        "2026-06-13"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-06-13",
+      "slot": "dia",
+      "descricao": "Memória do Imaculado Coração (móvel, sábado após o Sagrado Coração) assume o dia com liturgia própria; também constava Santo Antônio de Pádua (fixo, 13/06), suprimido neste ano. A féria tc-s10-sab não recebe conteúdo em 2026."
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "slug": "quarta-feira-de-cinzas",
+  "nome": "Quarta-feira de Cinzas",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sb 11, 23. 24. 26",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Ó Deus, vós tendes compaixão de todos e não rejeitais nada que criastes; fechais os olhos aos seus pecados por causa da penitência e os perdoais, porque sois o Senhor nosso Deus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-05",
+        "2026-02-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sb 11, 23. 24. 26; Cf. LH: Sl 56, 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Ó Deus, vós tendes compaixão de todos e não rejeitais nada que criastes; fechais os olhos aos seus pecados por causa da penitência e os perdoais, porque sois o Senhor nosso Deus. Sl. Piedade, Senhor, piedade, pois em vós se abriga a minh'alma!",
+      "textoLatim": "Miseréris ómnium, Dómine, et nihil odísti eórum quae fecísti, dissímulans peccáta hóminum propter paeniténtiam, et parcens illis: quia tu es Dóminus Deus noster. Ps. Miserére mei Deus, miserére mei: quóniam in te confídit ánima mea. (Sap. 11, 24-25. 27; Ps. 56)",
+      "melodia": "https://gradualromano.com.br/a/quarta-feira-de-cinzas-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-05",
+        "2026-02-18"
+      ],
+      "observacao": "Verso do salmo (Sl 56) acrescentado a partir do PT de 2025 (o PT de 2026 trouxe só a antífona)."
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Senhor, concedei-nos iniciar com o santo jejum este tempo de conversão para que, auxiliados pela penitência, sejamos fortalecidos no combate contra o espírito do mal. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-05",
+        "2026-02-18"
+      ],
+      "observacao": "Em 2024-02-14 a fonte grafou \"esse tempo de conversão\" (revisão de redação)."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jl 2, 12-18",
+      "titulo": "Leitura da Profecia de Joel",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Joel\n\n“Agora, diz o Senhor, voltai para mim com todo o vosso coração, com jejuns, lágrimas e gemidos; 13rasgai o coração, e não as vestes; e voltai para o Senhor, vosso Deus; ele é benigno e compassivo, paciente e cheio de misericórdia, inclinado a perdoar o castigo”.\n\n14Quem sabe, se ele se volta para vós e vos perdoa, e deixa atrás de si a bênção, oblação e libação para o Senhor, vosso Deus?\n\n15Tocai trombeta em Sião, prescrevei o jejum sagrado, convocai a assembleia; 16congregai o povo, realizai cerimônias de culto, reuni anciãos, ajuntai crianças e lactentes; deixe o esposo seu aposento, e a esposa, seu leito.\n\n17Chorem, postos entre o vestíbulo e o altar, os ministros sagrados do Senhor, e digam: “Perdoa, Senhor, a teu povo, e não deixes que esta tua herança sofra infâmia e que as nações a dominem”. Por que se haveria de dizer entre os povos: “Onde está o Deus deles?”\n\n18Então o Senhor encheu-se de zelo por sua terra e perdoou ao seu povo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-05",
+        "2026-02-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 50(51), 3-4. 5-6a. 12-13. 14 e 17 (R. cf. 3a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Misericórdia, ó Senhor, pois pecamos.",
+      "texto": "Tende piedade, ó meu Deus, misericórdia! Na imensidão de vosso amor, purificai-me! Lavai-me todo inteiro do pecado, e apagai completamente a minha culpa!\nEu reconheço toda a minha iniquidade, o meu pecado está sempre à minha frente. Foi contra vós, só contra vós, que eu pequei, pratiquei o que é mau aos vossos olhos!\nCriai em mim um coração que seja puro, dai-me de novo um espírito decidido. Ó Senhor, não me afasteis de vossa face, nem retireis de mim o vosso Santo Espírito!\nDai-me de novo a alegria de ser salvo e confirmai-me com espírito generoso! Abri meus lábios, ó Senhor, para cantar, e minha boca anunciará vosso louvor!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/6MsN7vgYn_A?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-05",
+        "2026-02-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "2Cor 5, 20-6, 2",
+      "titulo": "Leitura da Segunda Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Segunda Carta de São Paulo aos Coríntios\n\nIrmãos: 20Somos embaixadores de Cristo, e é Deus mesmo que exorta através de nós. Em nome de Cristo, nós vos suplicamos: deixai-vos reconciliar com Deus. 21Aquele que não cometeu nenhum pecado, Deus o fez pecado por nós, para que nele nós nos tornemos justiça de Deus.\n\n6, 1Como colaboradores de Cristo, nós vos exortamos a não receberdes em vão a graça de Deus, 2pois ele diz: “No momento favorável, eu te ouvi e no dia da salvação, eu te socorri”. É agora o momento favorável, é agora o dia da salvação.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-05",
+        "2026-02-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 94, 8ab",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Jesus Cristo, sois bendito, sois o Ungido de Deus Pai!",
+      "texto": "Oxalá ouvísseis hoje a sua voz: não fecheis os corações como em Meriba!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-05",
+        "2026-02-18"
+      ],
+      "observacao": "Sem Aleluia (Quaresma)."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 6, 1-6. 16-18",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, disse Jesus aos seus discípulos: 1“Ficai atentos para não praticar a vossa justiça na frente dos homens, só para serdes vistos por eles. Caso contrário, não recebereis a recompensa do vosso Pai que está nos céus.\n\n2Por isso, quando deres esmola, não toques a trombeta diante de ti, como fazem os hipócritas nas sinagogas e nas ruas, para serem elogiados pelos homens. Em verdade vos digo: eles já receberam a sua recompensa. 3Ao contrário, quando deres esmola, que a tua mão esquerda não saiba o que faz a tua mão direita, 4de modo que a tua esmola fique oculta. E o teu Pai, que vê o que está oculto, te dará a recompensa.\n\n5Quando orardes, não sejais como os hipócritas, que gostam de rezar em pé, nas sinagogas e nas esquinas das praças, para serem vistos pelos homens. Em verdade vos digo: eles já receberam a sua recompensa. 6Ao contrário, quando tu orares, entra no teu quarto, fecha a porta, e reza ao teu Pai que está oculto. E o teu Pai, que vê o que está escondido, te dará a recompensa. 16Quando jejuardes, não fiqueis com o rosto triste como os hipócritas. Eles desfiguram o rosto, para que os homens vejam que estão jejuando. Em verdade vos digo: eles já receberam a sua recompensa. 17Tu, porém, quando jejuares, perfuma a cabeça e lava o rosto, 18para que os homens não vejam que tu estás jejuando, mas somente teu Pai, que está oculto. E o teu Pai, que vê o que está escondido, te dará a recompensa”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-05",
+        "2026-02-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 29, 2. 3",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Eu vos exalto, ó Senhor, pois me livrastes, e não deixastes rir de mim meus inimigos! Senhor, clamei por vós, pedindo ajuda, e vós, meu Deus, me devolvestes a saúde!",
+      "textoLatim": "Exaltábo te Dómine, quóniam suscepísti me, nec delectásti inimícos meos super me: Dómine, clamávi ad te, et sanásti me. (Ps. 29, 2. 3)",
+      "melodia": "https://gradualromano.com.br/a/quarta-feira-de-cinzas-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-05",
+        "2026-02-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Ao oferecer-vos solenemente este sacrifício no início da Quaresma, nós vos suplicamos, Senhor, a graça de dominar nossos maus desejos pelas obras de penitência e caridade, para que, purificados de nossos pecados, possamos celebrar com fervor a paixão do vosso Filho. Que vive e reina pelos séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-05",
+        "2026-02-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 1, 2-3",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Quem medita dia e noite na lei do Senhor dará seu fruto no devido tempo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-05",
+        "2026-02-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 1, 2-3",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Quem medita dia e noite na lei do Senhor dará seu fruto no devido tempo.",
+      "textoLatim": "Qui meditábitur in lege Dómini die ac nocte, dabit fructum suum in témpore suo. (Ps. 1, 2b. 3b; ℣. Ps. 1, 1. 2. 3ab. 3cd. 4. 5. 6)",
+      "melodia": "https://gradualromano.com.br/a/quarta-feira-de-cinzas-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-05",
+        "2026-02-18"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor, fazei que sejamos ajudados pelo sacramento que acabamos de receber, para que o nosso jejum vos seja agradável e nos sirva de remédio. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-05",
+        "2026-02-18"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-03-05",
+      "slot": "antifona_entrada",
+      "descricao": "PT-2026 trouxe a antífona de entrada (gradual) sem o verso do salmo; completado com o texto de 2025. Demais itens conferem (diferenças menores de pontuação/parágrafos). Bloco de UI “Jejum e abstinência de carne obrigatórios” ignorado."
+    }
+  ]
+}

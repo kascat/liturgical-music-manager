@@ -1,0 +1,303 @@
+{
+  "slug": "nat-oitava-d7",
+  "nome": "7º Dia na Oitava do Natal",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Is 9, 5",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Nasceu para nós um menino, foi-nos dado um filho; ele traz aos ombros a marca da realeza; o nome que lhe foi dado é: Conselheiro admirável.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-31",
+        "2025-12-31"
+      ],
+      "observacao": "Memória facultativa de São Silvestre I, papa (sem textos próprios no PT)."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Is 9, 2. 6; Lc 1, 33; Cf. LH: Sl 92",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Hoje a luz brilhará sobre nós, porque nasceu para nós o Senhor; ele será chamado Admirável, Deus, Príncipe da paz, Pai do mundo novo, o seu reino não terá fim. Sl. Deus é Rei e se vestiu de majestade, revestiu-se de poder e de esplendor!",
+      "textoLatim": "Lux fulgébit hódie super nos: quia natus est nobis Dóminus: et vocábitur Admirábilis, Deus, Princeps pacis, Pater futúri saéculi: cuius regni non erit finis. Ps. Dóminus regnávit, decórem indútus est: indútus est Dóminus fortitúdinem, et praecínxit se. (Cf. Is. 9, 2. 6; Lc. 1, 33; Ps. 92)",
+      "melodia": "https://gradualromano.com.br/a/7o-dia-na-oitava-do-natal-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-31",
+        "2025-12-31"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Is 9, 5; Cf. LH: Sl 97",
+      "titulo": "Antífona de entrada (Gradual, opção 2)",
+      "refrao": "",
+      "texto": "Nasceu para nós um menino, foi nos dado um filho; ele traz aos ombros a marca da realeza; o nome que lhe foi dado é: Conselheiro admirável. Sl. Cantai ao Senhor Deus um canto novo, porque ele fez prodígios!",
+      "textoLatim": "",
+      "melodia": "https://gradualromano.com.br/a/natal-de-nosso-senhor-jesus-cristo-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-31",
+        "2025-12-31"
+      ],
+      "observacao": "Alternativa do PT (Gradual do Natal do Senhor).",
+      "opcao": 1
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Deus eterno e todo-poderoso, que estabelecestes o princípio e a perfeição de toda religião no nascimento do vosso Filho, concedei que sejamos contados entre os discípulos daquele que é a plenitude da salvação da humanidade. Ele, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-31",
+        "2025-12-31"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "1Jo 2, 18-21",
+      "titulo": "Leitura da Primeira Carta de São João",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São João\n\n18Filhinhos, esta é a última hora. Ouvistes dizer que o Anticristo virá. Com efeito, muitos anticristos já apareceram. Por isso, sabemos que chegou a última hora. 19Eles saíram do nosso meio, mas não eram dos nossos, pois se fossem realmente dos nossos, teriam permanecido conosco.\n\nMas era necessário ficar claro que nem todos são dos nossos. 20Vós já recebestes a unção do Santo, e todos tendes conhecimento. 21Se eu vos escrevi, não é porque ignorais a verdade, mas porque a conheceis, e porque nenhuma mentira provém da verdade.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-31",
+        "2025-12-31"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 95(96), 1-2. 11-12. 13 (R. 11a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O céu se rejubile e exulte a terra!",
+      "texto": "Cantai ao Senhor Deus um canto novo, cantai ao Senhor Deus, ó terra inteira! Cantai e bendizei seu santo nome! Dia após dia anunciai sua salvação.\nO céu se rejubile e exulte a terra, aplauda o mar com o que vive em suas águas; os campos com seus frutos rejubilem e exultem as florestas e as matas\nna presença do Senhor, pois ele vem, porque vem para julgar a terra inteira. Governará o mundo todo com justiça, e os povos julgará com lealdade.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/xwLe17v71Ao?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-31",
+        "2025-12-31"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 1, 14a. 12a",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "A Palavra se fez carne, entre nós ela habitou; e todos os que a acolheram, de Deus filhos se tornaram.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-31",
+        "2025-12-31"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 1, 1-18",
+      "titulo": "Início do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Início do Evangelho de Jesus Cristo segundo João\n\n1No princípio era a Palavra, e a Palavra estava com Deus; e a Palavra era Deus. 2No princípio, estava ela com Deus. 3Tudo foi feito por ela e sem ela nada se fez de tudo que foi feito. 4Nela estava a vida, e a vida era a luz dos homens. 5E a luz brilha nas trevas, e as trevas não conseguiram dominá-la.\n\n6Surgiu um homem enviado por Deus; seu nome era João. 7Ele veio como testemunha, para dar testemunho da luz, para que todos chegassem à fé por meio dele. 8Ele não era a luz, mas veio para dar testemunho da luz: 9daquele que era a luz de verdade, que, vindo ao mundo, ilumina todo ser humano.\n\n10A Palavra estava no mundo – e o mundo foi feito por meio dela – mas o mundo não quis conhecê-la. 11Veio para o que era seu, e os seus não a acolheram. 12Mas, a todos que a receberam, deu-lhes capacidade de se tornarem filhos de Deus, isto é, aos que acreditam em seu nome, 13pois estes não nasceram do sangue, nem da vontade da carne, nem da vontade do varão, mas de Deus mesmo.\n\n14E a Palavra se fez carne e habitou entre nós. E nós contemplamos a sua glória, glória que recebe do Pai como Filho unigênito, cheio de graça e de verdade. 15Dele, João dá testemunho, clamando: “Este é aquele de quem eu disse: ʽO que vem depois de mim passou à minha frente, porque ele existia antes de mimʼ”. 16De sua plenitude todos nós recebemos graça por graça. 17Pois por meio de Moisés foi dada a Lei, mas a graça e a verdade nos chegaram através de Jesus Cristo. 18A Deus, ninguém jamais viu. Mas o Unigênito de Deus, que está na intimidade do Pai, ele no-lo deu a conhecer.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-31",
+        "2025-12-31"
+      ],
+      "observacao": "O PT abre com 'Início do Evangelho'. O Creio não foi incluído."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 92, 1c. 2",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Vós firmastes o universo inabalável, vós firmastes vosso trono desde a origem, desde sempre, ó Senhor, vós existis!",
+      "textoLatim": "Deus enim firmávit orbem terrae, qui non commovébitur: paráta sedes tua, Deus, ex tunc, a saéculo tues. (Ps. 92, 1c. 2)",
+      "melodia": "https://gradualromano.com.br/a/7o-dia-na-oitava-do-natal-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-31",
+        "2025-12-31"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 88, 12 e 15a",
+      "titulo": "Antífona do Ofertório (opção 2)",
+      "refrao": "",
+      "texto": "É a vós que os céus pertencem, e a terra é também vossa! Vós fundastes o universo e tudo aquilo que contém. Vosso trono se baseia na justiça e no direito.",
+      "textoLatim": "Tui sunt caeli, et tua est terra: orbem terrárum, et plenitúdinem eius tu fundásti: iustítia et iudícium praeparátio sedis tuae. (Sl. 88, 12 et 15a)",
+      "melodia": "https://gradualromano.com.br/a/natal-de-nosso-senhor-jesus-cristo-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-31",
+        "2025-12-31"
+      ],
+      "observacao": "Alternativa do PT.",
+      "opcao": 1
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Ó Deus, fonte da verdadeira devoção e da paz, concedei que vos honremos dignamente com esta oferenda e, pela fiel participação nos sagrados mistérios, sejam reforçados os laços que nos unem. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-31",
+        "2025-12-31"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "1Jo 4, 9",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Deus enviou o seu Filho único ao mundo, para que tenhamos vida por meio dele.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-31",
+        "2025-12-31"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Zc 9, 9a",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Enche-te de grande júbilo, filha de Sião, prorrompe em gritos, filha de Jerusalém! Eis que teu rei vem a ti; ele é justo e salvador.",
+      "textoLatim": "Exsúlta fília Sion, lauda fília Ierúsalem: ecce Rex tuus venit sanctus, et Salvátor mundi. (Zach. 9, 9; ℣. Ps. 33)",
+      "melodia": "https://gradualromano.com.br/a/7o-dia-na-oitava-do-natal-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-31",
+        "2025-12-31"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 97, 3",
+      "titulo": "Antífona da Comunhão (Gradual, opção 2)",
+      "refrao": "",
+      "texto": "Os confins do universo contemplaram a salvação do nosso Deus.",
+      "textoLatim": "Vidérunt omnes fines terrae salutáre Dei nostri. (Ps. 97, 3cd; ℣. Ps 97, 1ab. 1cd. 2. 3ab. 4. 5. 6. 7. 8-9a. 9bc)",
+      "melodia": "https://gradualromano.com.br/a/7o-dia-na-oitava-do-natal-comunhao-vel",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-31",
+        "2025-12-31"
+      ],
+      "observacao": "Alternativa 'Vel:' do PT.",
+      "opcao": 1
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor, que o vosso povo, sustentado com tantas graças, possa receber hoje e sempre os dons do vosso amor, para que, confortado pelos bens transitórios, busque com mais confiança os bens eternos. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-12-31",
+        "2025-12-31"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

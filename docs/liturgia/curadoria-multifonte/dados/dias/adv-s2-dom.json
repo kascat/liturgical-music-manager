@@ -1,0 +1,415 @@
+{
+  "slug": "adv-s2-dom",
+  "nome": "Domingo da 2ª Semana do Advento",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Is 30, 19. 30",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Povo de Sião, o Senhor vem para salvar as nações; e, na alegria do vosso coração, soará majestosa a sua voz.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-07"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Is 30, 19. 30; Cf. LH: Sl 79, 2ab",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Povo de Sião, o Senhor vem para salvar as nações; e, na alegria do vosso coração, soará majestosa a sua voz. (Cf. MR: Is 30, 19. 30) Sl. Ó Pastor de Israel, prestai ouvidos. Vós, que a José apascentais qual um rebanho! (Cf. LH: Sl 79, 2ab)",
+      "textoLatim": "Populus Sion, ecce Dóminus véniet ad salvándas gentes: et audítam fáciet Dóminus glóriam vocis suae, in laetítia cordis vestri. Ps. Qui regis Israel, inténde: qui dedúcis velut ovem Ioseph. (Cf. Is. 30, 19. 30; Ps. 79)",
+      "melodia": "https://gradualromano.com.br/a/2o-domingo-do-advento-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-07",
+        "2023-12-10",
+        "2022-12-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus todo-poderoso e cheio de misericórdia, que nenhuma atividade terrena nos impeça de correr ao encontro do vosso Filho, mas, instruídos pela celeste sabedoria, participemos da vida daquele que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-07",
+        "2023-12-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Is 11, 1-10",
+      "titulo": "Leitura do Livro do Profeta Isaías",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Isaías\n\nNaqueles dias, 1nascerá uma haste do tronco de Jessé e, a partir da raiz, surgirá o rebento de uma flor; 2sobre ele repousará o espírito do Senhor: espírito de sabedoria e discernimento, espírito de conselho e fortaleza, espírito de ciência e temor de Deus; 3no temor do Senhor, encontra ele seu prazer. Ele não julgará pelas aparências que vê nem decidirá somente por ouvir dizer; 4mas trará justiça para os humildes e uma ordem justa para os homens pacíficos; fustigará a terra com a força da sua palavra e destruirá o mau com o sopro dos lábios. 5Cingirá a cintura com a correia da justiça e as costas com a faixa da fidelidade. 6O lobo e o cordeiro viverão juntos, e o leopardo deitar-se-á ao lado do cabrito; o bezerro e o leão comerão juntos, e até mesmo uma criança poderá tangê-los. 7A vaca e o urso pastarão lado a lado, enquanto suas crias descansam juntas; o leão comerá palha com o boi; 8a criança de peito vai brincar em cima do buraco da cobra venenosa; e o menino desmamado não temerá pôr a mão na toca da serpente. 9Não haverá danos nem mortes por todo o meu santo monte: a terra estará tão repleta do saber do Senhor quanto às águas que cobrem o mar. 10Naquele dia, a raiz de Jessé se erguerá como um sinal entre os povos; hão de buscá-la as nações, e gloriosa será a sua morada.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-07",
+        "2022-12-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Is 40, 1-5. 9-11",
+      "titulo": "Leitura do Livro do Profeta Isaías",
+      "refrao": "",
+      "texto": "Leitura do Livro do profeta Isaías\n\n1“Consolai o meu povo, consolai-o! — diz o vosso Deus —. 2Falai ao coração de Jerusalém e dizei em alta voz que sua servidão acabou e a expiação de suas culpas foi cumprida; ela recebeu das mãos do Senhor o dobro por todos os seus pecados”. 3Grita uma voz: “Preparai no deserto o caminho do Senhor, aplainai na solidão a estrada de nosso Deus. 4Nivelem-se todos os vales, rebaixem-se todos os montes e colinas; endireite-se o que é torto e alisem-se as asperezas: 5a glória do Senhor então se manifestará, e todos os homens verão juntamente o que a boca do Senhor falou.\n\n9Sobe a um alto monte, tu, que trazes a boa-nova a Sião; levanta com força a tua voz, tu, que trazes a boa-nova a Jerusalém, ergue a voz, não temas; dize às cidades de Judá: ‘Eis o vosso Deus, 10eis que o Senhor Deus vem com poder, seu braço tudo domina: eis, com ele, sua conquista, eis à sua frente a vitória. 11Como um pastor, ele apascenta o rebanho, reúne, com a força dos braços, os cordeiros e carrega-os ao colo; ele mesmo tange as ovelhas-mães’”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-12-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Br 5, 1-9",
+      "titulo": "Leitura do Livro do Profeta Baruc",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Baruc\n\nDespe, ó Jerusalém, a veste de luto e de aflição, e reveste, para sempre, os adornos da glória vinda de Deus. 2Cobre-te com o manto da justiça que vem de Deus e põe na cabeça o diadema da glória do Eterno.\n\n3Deus mostrará teu esplendor, ó Jerusalém, a todos os que estão debaixo do céu. 4Receberás de Deus este nome para sempre: “Paz-da-justiça e glória-da-piedade”.\n\n5Levanta-te, Jerusalém, põe-te no alto e olha para o Oriente! Vê teus filhos reunidos pela voz do Santo, desde o poente até o levante, jubilosos por Deus ter-se lembrado deles. 6Saíram de ti, caminhando a pé, levados pelos inimigos. Deus os devolve a ti, conduzidos com honras, como príncipes reais.\n\n7Deus ordenou que se abaixassem todos os altos montes e as colinas eternas, e se enchessem os vales, para aplainar a terra, a fim de que Israel caminhe com segurança, sob a glória de Deus. 8As florestas e todas as árvores odoríferas darão sombra a Israel, por ordem de Deus. 9Sim, Deus guiará Israel, com alegria, à luz de sua glória, manifestando a misericórdia e a justiça que dele procedem.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-12-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Sl 71(72), 1-2. 7-8. 12-13. 17 (R. cf. 7)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Nos seus dias a justiça florirá.",
+      "texto": "Dai ao Rei vossos poderes, Senhor Deus, vossa justiça ao descendente da realeza! Com justiça ele governe o vosso povo, com equidade ele julgue os vossos pobres.\nNos seus dias a justiça florirá e grande paz, até que a lua perca o brilho! De mar a mar estenderá o seu domínio, e desde o rio até os confins de toda a terra!\nLibertará o indigente que suplica, e o pobre ao qual ninguém quer ajudar. Terá pena do indigente e do infeliz, e a vida dos humildes salvará.\nSeja bendito o seu nome para sempre! E que dure como o sol sua memória! Todos os povos serão nele abençoados, todas as gentes cantarão o seu louvor!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/6tyKGSKYwOk?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-07",
+        "2022-12-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Sl 84(85), 9ab-10. 11-12. 13-14 (R. 8)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei!",
+      "texto": "Quero ouvir o que o Senhor irá falar: é a paz que ele vai anunciar; a paz para o seu povo e seus amigos, para os que voltam ao Senhor seu coração. Está perto a salvação dos que o temem, e a glória habitará em nossa terra.\nA verdade e o amor se encontrarão, a justiça e a paz se abraçarão; da terra brotará a fidelidade, e a justiça olhará dos altos céus.\nO Senhor nos dará tudo o que é bom, e a nossa terra nos dará suas colheitas; a justiça andará na sua frente e a salvação há de seguir os passos seus.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/sWhmwIVZG10?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-12-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Sl 125(126), 1-2ab. 2cd-3. 4-5. 6 (R. 3)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Maravilhas fez conosco o Senhor, exultemos de alegria!",
+      "texto": "Quando o Senhor reconduziu nossos cativos, parecíamos sonhar; encheu-se de sorriso nossa boca, nossos lábios, de canções.\nEntre os gentios se dizia: “Maravilhas fez com eles o Senhor!” Sim, maravilhas fez conosco o Senhor, exultemos de alegria!\nMudai a nossa sorte, ó Senhor, como torrentes no deserto. Os que lançam as sementes entre lágrimas, ceifarão com alegria.\nChorando de tristeza sairão, espalhando suas sementes; cantando de alegria voltarão, carregando os seus feixes!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/0l-V7LFGt3k?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-12-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Rm 15, 4-9",
+      "titulo": "Leitura da Carta de São Paulo aos Romanos",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Romanos\n\nIrmãos: 4Tudo o que outrora foi escrito, foi escrito para nossa instrução, para que, pela nossa constância e pelo conforto espiritual das Escrituras, tenhamos firme esperança.\n\n5O Deus, que dá constância e conforto, vos dê a graça da harmonia e concórdia, uns com os outros, como ensina Cristo Jesus. 6Assim, tendo como que um só coração e a uma só voz, glorificareis o Deus e Pai do Senhor nosso, Jesus Cristo.\n\n7Por isso, acolhei-vos uns aos outros, como também Cristo vos acolheu, para a glória de Deus.\n\n8Pois eu digo: Cristo tornou-se servo dos que praticam a circuncisão, para honrar a veracidade de Deus, confirmando as promessas feitas aos pais.\n\n9Quanto aos pagãos, eles glorificam a Deus, em razão da sua misericórdia, como está escrito: “Por isso, eu vos glorificarei entre os pagãos e cantarei louvores ao vosso nome”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-07",
+        "2022-12-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "2Pd 3, 8-14",
+      "titulo": "Leitura da Segunda Carta de São Pedro",
+      "refrao": "",
+      "texto": "Leitura da Segunda Carta de São Pedro\n\n8Uma coisa vós não podeis desconhecer, caríssimos: para o Senhor, um dia é como mil anos e mil anos como um dia. 9O Senhor não tarda a cumprir sua promessa, como pensam alguns, achando que demora. Ele está usando de paciência para convosco. Pois não deseja que alguém se perca. Ao contrário, quer que todos venham a converter-se.\n\n10O dia do Senhor chegará como um ladrão, e então os céus acabarão com barulho espantoso; os elementos, devorados pelas chamas, se dissolverão, e a terra será consumida com tudo o que nela se fez. 11Se desse modo tudo se vai desintegrar, qual não deve ser o vosso empenho numa vida santa e piedosa, 12enquanto esperais com anseio a vinda do Dia de Deus, quando os céus em chama se vão derreter, e os elementos, consumidos pelo fogo, se fundirão?\n\n13O que nós esperamos, de acordo com a sua promessa, são novos céus e uma nova terra, onde habitará a justiça. 14Caríssimos, vivendo nessa esperança, esforçai-vos para que ele vos encontre numa vida pura e sem mancha e em paz.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-12-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Fl 1, 4-6. 8-11",
+      "titulo": "Leitura da Carta de São Paulo aos Filipenses",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Filipenses\n\nIrmãos: 4Sempre em todas as minhas orações rezo por vós, com alegria, 5por causa da vossa comunhão conosco na divulgação do Evangelho, desde o primeiro dia até agora.\n\n6Tenho a certeza de que aquele que começou em vós uma boa obra há de levá-la à perfeição até ao dia de Cristo Jesus.\n\n8Deus é testemunha de que tenho saudade de todos vós, com a ternura de Cristo Jesus.\n\n9E isto eu peço a Deus: que o vosso amor cresça sempre mais, em todo o conhecimento e experiência, 10para discernirdes o que é o melhor. E assim ficareis puros e sem defeito para o dia de Cristo, 11cheios do fruto da justiça que nos vem por Jesus Cristo, para a glória e o louvor de Deus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-12-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 3, 4. 6",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Preparai o caminho do Senhor, endireitai suas veredas! Toda a carne há de ver a salvação do nosso Deus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-07",
+        "2023-12-10",
+        "2022-12-04",
+        "2021-12-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Mt 3, 1-12",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Naqueles dias, apareceu João Batista, pregando no deserto da Judeia:\n\n2“Convertei-vos, porque o Reino dos Céus está próximo”.\n\n3João foi anunciado pelo profeta Isaías, que disse: “Esta é a voz daquele que grita no deserto: preparai o caminho do Senhor, endireitai suas veredas!”\n\n4João usava uma roupa feita de pelos de camelo e um cinturão de couro em torno dos rins; comia gafanhotos e mel do campo.\n\n5Os moradores de Jerusalém, de toda a Judeia e de todos os lugares em volta do rio Jordão vinham ao encontro de João. 6Confessavam seus pecados e João os batizava no rio Jordão. 7Quando viu muitos fariseus e saduceus vindo para o batismo, João disse-lhes: “Raça de cobras venenosas, quem vos ensinou a fugir da ira que vai chegar? 8Produzi frutos que provem a vossa conversão. 9Não penseis que basta dizer: ‘Abraão é nosso pai’, porque eu vos digo: até mesmo destas pedras Deus pode fazer nascer filhos de Abraão.\n\n10O machado já está na raiz das árvores, e toda árvore que não der bom fruto será cortada e jogada no fogo.\n\n11Eu vos batizo com água para a conversão, mas aquele que vem depois de mim é mais forte do que eu. Eu nem sou digno de carregar suas sandálias. Ele vos batizará com o Espírito Santo e com fogo.\n\n12Ele está com a pá na mão; ele vai limpar sua eira e recolher seu trigo no celeiro; mas a palha ele a queimará no fogo que não se apaga”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-07",
+        "2022-12-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Mc 1, 1-8",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Início do Evangelho de Jesus Cristo, Filho de Deus.\n\n2Está escrito no livro do profeta Isaías: “Eis que envio meu mensageiro à tua frente, para preparar o teu caminho. 3Esta é a voz daquele que grita no deserto: ‘Preparai o caminho do Senhor, endireitai suas estradas!’”\n\n4Foi assim que João Batista apareceu no deserto, pregando um batismo de conversão para o perdão dos pecados. 5Toda a região da Judeia e todos os moradores de Jerusalém iam ao seu encontro. Confessavam os seus pecados e João os batizava no rio Jordão.\n\n6João se vestia com uma pele de camelo e comia gafanhotos e mel do campo. 7E pregava, dizendo: “Depois de mim virá alguém mais forte do que eu. Eu nem sou digno de me abaixar para desamarrar suas sandálias. 8Eu vos batizei com água, mas ele vos batizará com o Espírito Santo”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-12-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Lc 3, 1-6",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "No décimo quinto ano do império de Tibério César, quando Pôncio Pilatos era governador da Judeia, Herodes administrava a Galileia, seu irmão Filipe, as regiões da Ituréia e Traconítide, e Lisânias a Abilene; 2quando Anás e Caifás eram sumos sacerdotes, foi então que a palavra de Deus foi dirigida a João, o filho de Zacarias, no deserto.\n\n3E ele percorreu toda a região do Jordão, pregando um batismo de conversão para o perdão dos pecados, 4como está escrito no Livro das palavras do profeta Isaías: “Esta é a voz daquele que grita no deserto: ‘preparai o caminho do Senhor, endireitai suas veredas. 5Todo vale será aterrado, toda montanha e colina serão rebaixadas; as passagens tortuosas ficarão retas e os caminhos acidentados serão aplainados. 6E todas as pessoas verão a salvação de Deus’”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-12-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 84, 7-8",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Não vireis restituir a nossa vida, para que em vós se rejubile o vosso povo? Mostrai-nos, ó Senhor, vossa bondade, concedei-nos também vossa salvação! (Cf. LH: Sl 84, 7-8)",
+      "textoLatim": "Deus tu convértens vivificábis nos, et plebs tua laetábitur in te: osténde nobis, Dómine, misericórdiam tuam, et salutáre tuum da nobis. (Ps. 84, 7-8)",
+      "melodia": "https://gradualromano.com.br/a/2o-domingo-do-advento-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-07",
+        "2023-12-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Aceitai, Senhor, com bondade as nossas humildes preces e oferendas; e como não podemos invocar os nossos méritos, socorrei-nos com o remédio da vossa misericórdia. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-07",
+        "2023-12-10"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Br 5, 5; 4, 36",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Levanta-te, Jerusalém, põe-te no alto e vê: vem a ti a alegria do teu Deus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-07",
+        "2023-12-10",
+        "2021-12-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Br 5, 5; 4, 36",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Levanta-te, Jerusalém, põe-te no alto e vê: vem a ti a alegria do teu Deus. (Cf. MR: Br 5, 5; 4, 36)",
+      "textoLatim": "Ierúsalem surge, et sta in excélso: et vide iucunditátem, quae véniet tibi a Deo tuo. (Bar. 5, 5; 4, 36; ℣. Ps. 147, 12. 13. 14. 15. 17. 18. 19. 20)",
+      "melodia": "https://gradualromano.com.br/a/2o-domingo-do-advento-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-07",
+        "2023-12-10",
+        "2021-12-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Nós vos suplicamos, Senhor, que saciados com o alimento espiritual, pela participação nestes santos mistérios, nos ensineis a apreciar com sabedoria as coisas terrenas e colocar nossas esperanças nos bens eternos. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-07",
+        "2023-12-10"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2022-12-04",
+      "slot": "coleta",
+      "descricao": "Edição anterior do PT com redação distinta da coleta/orações; preservada a redação atual (2025)."
+    }
+  ]
+}

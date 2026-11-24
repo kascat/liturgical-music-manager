@@ -1,0 +1,211 @@
+{
+  "slug": "tc-s18-ter",
+  "nome": "Terça-feira da 18ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Jr 30, 1-2. 12-15. 18-22",
+      "titulo": "Leitura do Livro do Profeta Jeremias",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Jeremias\n\n1Palavra que foi dirigida a Jeremias, da parte do Senhor: 2“Isto diz o Senhor, Deus de Israel: Escreve para ti, num livro, todas as palavras que te falei. 12Isto diz o Senhor: Incurável é tua ferida, maligna tua chaga; 13não há quem conheça teu diagnóstico; uma úlcera tem remédio, mas em ti não se produz cicatrização.\n\n14Todos os teus amigos te esqueceram, não te procuram mais; eu te causei uma ferida, como se fosses inimigo, como um castigo cruel: por causa do grande número de maldades que te fez endurecer no pecado.\n\n15Por que gritas em teu sofrimento? É insanável a tua dor. Eu te tratei com rudeza por causa das tuas inúmeras maldades e por causa do teu endurecimento no pecado. 18Isto diz o Senhor: Eis que eu mudarei a sorte das tendas de Jacó e terei compaixão de suas moradias, a cidade ressurgirá das suas ruínas e a fortaleza terá lugar para suas fundações; 19de lá sairão cânticos de louvor e sons festivos. Hei de multiplicá-los, eles não diminuirão, hei de glorificá-los, eles não serão humilhados.\n\n20Teus filhos serão felizes como outrora, e sua comunidade, estável na minha presença; e agirei contra todos os que os molestarem.\n\n21Para chefe será escolhido um dos seus, e o soberano sairá do seu meio; eu o incitarei, e ele se aproximará de mim. Quem dará a vida em penhor da sua aproximação de mim? — diz o Senhor. 22Sereis meu povo e eu serei vosso Deus”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-04"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Nm 12, 1-13",
+      "titulo": "Leitura do Livro dos Números",
+      "refrao": "",
+      "texto": "Leitura do Livro dos Números\n\nNaqueles dias, 1Maria e Aarão criticaram Moisés por causa de sua mulher etíope. 2E disseram: “Acaso o Senhor falou só através de Moisés? Não falou, também, por meio de nós?” E o Senhor ouviu isto.\n\n3Moisés era um homem muito humilde, mais do que qualquer outro sobre a terra. 4Então o Senhor disse a Moisés, Aarão e Maria: “Ide todos os três à Tenda da Reunião”. E eles foram.\n\n5O Senhor desceu na coluna de nuvem, parou à entrada da Tenda, e chamou Aarão e Maria. Quando se aproximaram, ele lhes disse: 6“Escutai minhas palavras! Se houver entre vós um profeta do Senhor, eu me revelarei a ele em visões e falarei com ele em sonhos.\n\n7O mesmo, porém, não acontece com o meu servo Moisés, que é o mais fiel em toda a minha casa! 8Porque a ele eu falo face a face; é às claras, e não por figuras, que ele vê o Senhor! Como, pois, vos atreveis a rebaixar o meu servo Moisés?” 9E, indignado contra eles, o Senhor retirou-se.\n\n10A nuvem que estava sobre a Tenda afastou-se, e no mesmo instante, Maria se achou coberta de lepra, branca como a neve. Quando Aarão olhou para ela e a viu toda coberta de lepra, 11disse a Moisés: “Rogo-te, meu Senhor! Não nos faças pagar pelo pecado que tivemos a insensatez de cometer. 12Que Maria não fique como morta, como um aborto que é lançado fora do ventre de sua mãe, já com metade da carne consumida pela lepra”. 13Então Moisés clamou ao Senhor, dizendo: “Ó Deus, eu te suplico, dá-lhe a cura!”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-05"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 101(102), 16-18. 19-21. 29 e 22-23 (R. 20b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor olhou a terra do alto céu.",
+      "texto": "As nações respeitarão o vosso nome, e os reis de toda a terra, a vossa glória; quando o Senhor reconstruir Jerusalém e aparecer com gloriosa majestade, ele ouvirá a oração dos oprimidos e não desprezará a sua prece.\nPara as futuras gerações se escreva isto, e um povo novo a ser criado louve a Deus. Ele inclinou-se de seu templo nas alturas, e o Senhor olhou a terra do alto céu, para os gemidos dos cativos escutar e da morte libertar os condenados.\nAssim também a geração dos vossos servos terá casa e viverá em segurança, e ante vós se firmará sua descendência. Para que cantem o seu nome em Sião e louve ao Senhor Jerusalém, quando os povos e as nações se reunirem e todos os impérios o servirem.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/prZjD76e-7A?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-04"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 50(51), 3-4. 5-6a. 6bc-7. 12-13 (R. cf. 3a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Misericórdia, ó Senhor, porque pecamos!",
+      "texto": "Tende piedade, ó meu Deus, misericórdia! Na imensidão de vosso amor, purificai-me! Lavai-me todo inteiro do pecado, e apagai completamente a minha culpa!\nEu reconheço toda a minha iniquidade, o meu pecado está sempre à minha frente. Foi contra vós, só contra vós, que eu pequei, e pratiquei o que é mau aos vossos olhos!\nMostrais assim quanto sois justo na sentença, e quanto é reto o julgamento que fazeis. Vede, Senhor, que eu nasci na iniquidade e pecador já minha mãe me concebeu.\nCriai em mim um coração que seja puro, dai-me de novo um espírito decidido. Ó Senhor, não me afasteis de vossa face, nem retireis de mim o vosso Santo Espírito!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/0hmQX6q1HlI?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-05"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 1, 49b",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Mestre, tu és o Filho de Deus, és Rei de Israel!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-05",
+        "2026-08-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 15, 1-2. 10-14",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 1alguns fariseus e mestres da Lei, vindos de Jerusalém, aproximaram-se de Jesus e perguntaram:\n\n2“Por que os teus discípulos não observam a tradição dos antigos? Pois não lavam as mãos quando comem o pão!”\n\n10Jesus chamou a multidão para perto de si e disse: “Escutai e compreendei.\n\n11Não é o que entra pela boca que torna o homem impuro, mas o que sai da boca, isso é que torna o homem impuro”.\n\n12Então os discípulos se aproximaram e disseram a Jesus: “Sabes que os fariseus ficaram escandalizados ao ouvir as tuas palavras?”\n\n13Jesus respondeu: “Toda planta que não foi plantada pelo meu Pai celeste será arrancada.\n\n14Deixai-os! São cegos guiando cegos. Ora, se um cego guia outro cego, os dois cairão no buraco”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-04"
+      ],
+      "observacao": "DIVERGÊNCIA: o PT de 2026 traz Mt 15, 1-2. 10-14, mas as demais ocorrências desta féria trazem Mt 14, 22-36 (2021-08-03, 2023-08-08, 2025-08-05 ano I; 2022-08-02 ano II). O evangelho ferial deveria coincidir entre anos. Ver 'divergencias'."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Cf. MR: Is 55, 1; Cf. LH: Sl 77, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Todos os que estais com sede vinde buscar água, diz o Senhor; quem não tem dinheiro venha também e beba com alegria. Sl. Escuta, ó meu povo, a minha Lei, ouve atento as palavras que eu te digo.",
+      "textoLatim": "Sitiéntes veníte ad aquas, dicit Dóminus: et qui non habétis prétium, veníte, et bíbite cum laetítia. Ps. Atténdite pópule meus legem meam: inclináte aurem vestram in verba oris mei. (Cf. Is. 55, 1; Ps. 77)",
+      "melodia": "https://gradualromano.com.br/a/18o-domingo-do-tempo-comum-entrada-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-04"
+      ],
+      "observacao": "Gradual do domingo-base (18º Domingo do TC) no ciclo A (melodia \"entrada-a\")."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 69, 2. 3. 4; Cf. LH: Sl 65, 2. 3ab. e 3cd",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Vinde, ó Deus, em meu auxílio, sem demora, apressai-vos, ó Senhor, em socorrer-me! Que sejam confundidos e humilhados os que procuram acabar com minha vida! Sl. Que voltem para trás envergonhados os que se alegram com os males que eu padeço!",
+      "textoLatim": "Deus in adiutórium meum intende: Dómine ad adiuvándum me festína: confundántur et revereántur inimíci mei, qui quaerunt ánimam meam. Ps. Avertántur retrórsum et erubéscant, qui volunt mihi mala. (Ps. 69, 2. 3. 4)",
+      "melodia": "https://gradualromano.com.br/a/18o-domingo-do-tempo-comum-entrada-bc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-08-03"
+      ],
+      "observacao": "Gradual do domingo-base (18º Domingo do TC) nos ciclos B/C (melodia \"entrada-bc\"); adicionada variante de ciclo B."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Ex. 32, 11. 12. 13",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Moisés, porém, suplicou ao Senhor, seu Deus, dizendo: Por que se inflama, ó Senhor, tua ira contra teu povo? Desiste do ardor de tua ira, e abandona a ameaça contra teu povo. Lembra-te de Abraão, Isaac e Israel, teus servos, aos quais juraste por ti mesmo toda esta terra. E o Senhor desistiu do mal que prometeu fazer a seu povo.",
+      "textoLatim": "Precátus est Móyses in conspéctu Dómini Dei sui, et dixit. Precátus est Móyses in conspéctu Dómini Dei sui, et dixit: quare, Dómine, irásceris in pópulo tuo? Parce irae ánimae tuae: meménto Abraham, Isaac et Iacob, quibus iurásti dare terram fluéntem lac et mel. Et placátus factus est Dóminus de malignitáte, quam dixit fácere pópulo suo. (Cf. Ex. 32, 11. 12. 13. 14)",
+      "melodia": "https://gradualromano.com.br/a/18o-domingo-do-tempo-comum-ofertorio-ab",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-04"
+      ],
+      "observacao": "Gradual do domingo-base (18º Domingo do TC) nos ciclos A/B (melodia \"ofertorio-ab\")."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Ex. 32, 11. 12. 13",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Moisés, porém, suplicou ao Senhor, seu Deus, dizendo: Por que se inflama, ó Senhor, tua ira contra teu povo? Desiste do ardor de tua ira, e abandona a ameaça contra teu povo. Lembra-te de Abraão, Isaac e Israel, teus servos, aos quais juraste por ti mesmo toda esta terra. E o Senhor desistiu do mal que prometeu fazer a seu povo.",
+      "textoLatim": "Precátus est Móyses in conspéctu Dómini Dei sui, et dixit. Precátus est Móyses in conspéctu Dómini Dei sui, et dixit: quare, Dómine, irásceris in pópulo tuo? Parce irae ánimae tuae: meménto Abraham, Isaac et Iacob, quibus iurásti dare terram fluéntem lac et mel. Et placátus factus est Dóminus de malignitáte, quam dixit fácere pópulo suo. (Cf. Ex. 32, 11. 12. 13. 14)",
+      "melodia": "https://gradualromano.com.br/a/18o-domingo-do-tempo-comum-ofertorio-ab",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-08-03"
+      ],
+      "observacao": "Gradual do domingo-base (18º Domingo do TC) nos ciclos A/B (melodia \"ofertorio-ab\"); adicionada variante de ciclo B."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-08-04",
+      "slot": "evangelho",
+      "descricao": "PT 2026 traz Mt 15, 1-2. 10-14; porém 2021-08-03, 2023-08-08, 2025-08-05 (ano I) e 2022-08-02 (ano II) trazem Mt 14, 22-36 (caminhar sobre as águas) para esta féria. Possível erro do PT de 2026 (o evangelho ferial deveria ser fixo entre anos). Pendente de curadoria."
+    },
+    {
+      "data": "2025-08-05",
+      "slot": "antifona_entrada/antifona_ofertorio",
+      "descricao": "Férial celebrada (memória facultativa da Dedicação da Basílica de Santa Maria não assume o dia). Extensão do 18º Domingo nas formas do ciclo C: entrada 'entrada-bc' (Sl 69/65) e ofertório 'ofertorio-c' (Ex 24, 4-5). Evangelho trazido foi Mt 14, 22-36 (ver divergência de 2026-08-04)."
+    },
+    {
+      "data": "2026-08-04",
+      "slot": "antifona_entrada/antifona_ofertorio",
+      "descricao": "Adicionadas as variantes explícitas de ciclo A e B do Gradual herdado do domingo-base (18º Domingo do TC): entrada A=\"entrada-a\", entrada B=\"entrada-bc\"; ofertório A/B=\"ofertorio-ab\". O item de ciclo * mantém-se como fallback."
+    }
+  ]
+}

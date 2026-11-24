@@ -1,0 +1,118 @@
+{
+  "slug": "tc-s25-seg",
+  "nome": "Segunda-feira da 25ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Esd 1, 1-6",
+      "titulo": "Início do Livro de Esdras",
+      "refrao": "",
+      "texto": "Início do Livro de Esdras\n\n1No primeiro ano do reinado de Ciro, rei da Pérsia, para que se cumprisse a palavra do Senhor pronunciada pela boca de Jeremias, o Senhor moveu o espírito de Ciro, rei da Pérsia, que mandou publicar em todo o seu reino, de viva voz e por escrito, a seguinte proclamação:\n\n2“Assim fala Ciro, rei da Pérsia: O Senhor, Deus do Céu, me deu todos os reinos da terra e me encarregou de lhe construir um templo em Jerusalém, na terra de Judá. 3Quem, dentre vós todos, pertence ao seu povo? Que o Senhor, seu Deus, esteja com ele, e que se ponha a caminho e suba a Jerusalém, e construa o templo do Senhor, Deus de Israel, o Deus que está em Jerusalém. 4E a todos os sobreviventes, onde quer que residam, as pessoas do lugar proporcionem prata, ouro, bens e animais, além de donativos espontâneos para o templo de Deus, que está em Jerusalém”. 5Então se levantaram os chefes de família de Judá e de Benjamim, os sacerdotes e os levitas, todos aqueles que se sentiram inspirados por Deus para ir edificar o templo do Senhor, que está em Jerusalém. 6E todos os seus vizinhos lhes trouxeram toda espécie de ajuda em prata, ouro, bens, animais e objetos preciosos, sem falar em todas as doações espontâneas.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-22"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 125(126), 1-2ab. 2cd-3. 4-5. 6 (R. 3a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Maravilhas fez conosco o Senhor!",
+      "texto": "Quando o Senhor reconduziu nossos cativos, parecíamos sonhar; encheu-se de sorriso nossa boca, nossos lábios, de canções.\nEntre os gentios se dizia: “Maravilhas fez com eles o Senhor!” Sim, maravilhas fez conosco o Senhor, exultemos de alegria!\nMudai a nossa sorte, ó Senhor, como torrentes no deserto. Os que lançam as sementes entre lágrimas, ceifarão com alegria.\nChorando de tristeza sairão, espalhando suas sementes; cantando de alegria voltarão, carregando os seus feixes!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/Rs_4kC1w4IM?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-22"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Pr 3, 27-34",
+      "titulo": "Leitura do Livro dos Provérbios",
+      "refrao": "",
+      "texto": "Leitura do Livro dos Provérbios\n\nMeu filho, 27não recuses um favor a quem dele necessita, se tu podes fazê-lo. 28Não digas ao próximo: “Vai embora, volta amanhã, então te darei”, quando podes dar logo! 29Não trames o mal contra o próximo, quando ele vive contigo cheio de confiança. 30Não abras processo contra alguém sem motivo, se não te fez mal algum! 31Não invejes o homem violento, e não escolhas nenhum de seus caminhos, 32porque o Senhor detesta o perverso, mas reserva sua amizade aos íntegros. 33O Senhor amaldiçoa a casa do ímpio, mas abençoa a morada dos justos. 34Ele zomba dos zombadores, mas concede o seu favor aos humildes.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-09-19"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 14",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O justo habitará no monte santo do Senhor.",
+      "texto": "“Senhor quem entrará em vossa casa?” Aquele que caminha sem pecado e pratica a justiça fielmente; que pensa a verdade no seu íntimo e não solta em calúnias sua língua.\nQue em nada prejudica o seu irmão, nem cobre de insultos seu vizinho; que não dá valor algum ao homem ímpio, mas honra os que respeitam o Senhor.\nNão empresta o seu dinheiro com usura, nem se deixa subornar contra o inocente. Jamais vacilará quem vive assim!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/HlA0voWMo0U?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-09-19"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 5, 16",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Vós sois a luz do mundo; brilhe a todos vossa luz. Vendo eles vossas obras, deem glória ao Pai celeste!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-22"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 8, 16-18",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, disse Jesus à multidão: 16“Ninguém acende uma lâmpada para cobri-la com uma vasilha ou colocá-la debaixo da cama; ao contrário, coloca-a no candeeiro, a fim de que todos os que entram, vejam a luz. 17Com efeito, tudo o que está escondido deverá tornar-se manifesto; e tudo o que está em segredo deverá tornar-se conhecido e claramente manifesto. 18Portanto, prestai atenção à maneira como vós ouvis! Pois a quem tem alguma coisa, será dado ainda mais; e àquele que não tem, será tirado até mesmo o que ele pensa ter”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-22"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

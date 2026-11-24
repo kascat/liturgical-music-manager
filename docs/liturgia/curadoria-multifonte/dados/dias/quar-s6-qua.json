@@ -1,0 +1,246 @@
+{
+  "slug": "quar-s6-qua",
+  "nome": "Quarta-feira Santa",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Fl 2, 10. 8. 11",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Ao nome de Jesus todo joelho se dobre no céu, na terra e abaixo da terra, pois o Senhor se fez obediente até a morte e morte de cruz. E por isso Jesus Cristo é Senhor para a glória de Deus Pai.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-16",
+        "2026-04-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Fl 2, 10. 8. 11; Cf. LH: Sl 101, 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Ao nome de Jesus todo joelho se dôbre no céu, na terra e abaixo da terra, pois o Senhor se fez obediente até a morte e morte de cruz. E por isso Jesus Cristo é Senhor para a glória de Deus Pai. Sl. Ouvi, Senhor, e escutai minha oração, e chegue até vós o meu clamor!",
+      "textoLatim": "In nómine Dómini omne genu flectátur, caeléstium, terréstrium et infernórum: quia Dóminus factus obédiens usque ad mortem, mortem autem crucis: ídeo Dóminus Iesus Christus in glória est Dei Patris. Ps. Dómine exáudi oratiónem meam: et clamor meus ad te véniat. (Phil. 2, 10. 8. 11; Ps. 101, 2)",
+      "melodia": "https://gradualromano.com.br/a/26o-domingo-do-tempo-comum-entrada-a-2",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-16",
+        "2026-04-01"
+      ],
+      "observacao": "Link de melodia do PT aponta para o 26º Domingo do Tempo Comum (improvável para a Quarta-feira Santa), preservado como veio da fonte."
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, para nos livrar do poder do inimigo, quisestes que vosso Filho padecesse o suplício da cruz; concedei aos vossos fiéis alcançar a graça da ressurreição. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-16",
+        "2026-04-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Is 50, 4-9a",
+      "titulo": "Leitura do Livro do Profeta Isaías",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Isaías\n\n4O Senhor Deus deu-me língua adestrada, para que eu saiba dizer palavras de conforto à pessoa abatida; ele me desperta cada manhã e me excita o ouvido, para prestar atenção como um discípulo.\n\n5O Senhor abriu-me os ouvidos; não lhe resisti nem voltei atrás. 6Ofereci as costas para me baterem e as faces para me arrancarem a barba: não desviei o rosto de bofetões e cusparadas. 7Mas o Senhor Deus é meu Auxiliador, por isso não me deixei abater o ânimo, conservei o rosto impassível como pedra, porque sei que não sairei humilhado. 8A meu lado está quem me justifica; alguém me fará objeções? Vejamos. Quem é meu adversário? Aproxime-se. 9aSim, o Senhor Deus é meu Auxiliador; quem é que me vai condenar?",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-16",
+        "2026-04-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 68(69), 8-10. 21bcd-22. 31 e 33-34 (R. 14cb)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Respondei-me pelo vosso imenso amor, neste tempo favorável, Senhor Deus.",
+      "texto": "Por vossa causa é que sofri tantos insultos, e o meu rosto se cobriu de confusão; eu me tornei como um estranho a meus irmãos, como estrangeiro para os filhos de minha mãe. Pois meu zelo e meu amor por vossa casa me devoram como fogo abrasador; e os insultos de infiéis que vos ultrajam recaíram todos eles sobre mim!\nO insulto me partiu o coração. Eu esperei que alguém de mim tivesse pena; procurei quem me aliviasse e não achei! Deram-me fel como se fosse um alimento, em minha sede ofereceram-me vinagre!\nCantando eu louvarei o vosso nome e agradecido exultarei de alegria! Humildes, vede isto e alegrai-vos: o vosso coração reviverá, se procurardes o Senhor continuamente! Pois nosso Deus atende à prece dos seus pobres, e não despreza o clamor de seus cativos.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/sZ6Qvg87JkE?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-16",
+        "2026-04-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Salve, Cristo, Luz da vida, companheiro na partilha!",
+      "texto": "Salve, nosso Rei, somente vós tendes compaixão dos nossos erros.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-16",
+        "2026-04-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 26, 14-25",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 14um dos doze discípulos, chamado Judas Iscariotes, foi ter com os sumos sacerdotes 15e disse: “O que me dareis se vos entregar Jesus?” Combinaram, então, trinta moedas de prata. 16E daí em diante, Judas procurava uma oportunidade para entregar Jesus.\n\n17No primeiro dia da festa dos Ázimos, os discípulos aproximaram-se de Jesus e perguntaram: “Onde queres que façamos os preparativos para comer a Páscoa?” 18Jesus respondeu: “Ide à cidade, procurai certo homem e dizei-lhe: ‘O Mestre manda dizer: o meu tempo está próximo, vou celebrar a Páscoa em tua casa, junto com meus discípulos’”.\n\n19Os discípulos fizeram como Jesus mandou e prepararam a Páscoa. 20Ao cair da tarde, Jesus pôs-se à mesa com os doze discípulos. 21Enquanto comiam, Jesus disse: “Em verdade eu vos digo, um de vós vai me trair”. 22Eles ficaram muito tristes e, um por um, começaram a lhe perguntar: “Senhor, será que sou eu?”\n\n23Jesus respondeu: “Quem vai me trair é aquele que comigo põe a mão no prato. 24O Filho do Homem vai morrer, conforme diz a Escritura a respeito dele. Contudo, ai daquele que trair o Filho do Homem! Seria melhor que nunca tivesse nascido!” 25Então Judas, o traidor, perguntou: “Mestre, serei eu?” Jesus lhe respondeu: “Tu o dizes”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-16",
+        "2026-04-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 101, 2. 3",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Ouvi, Senhor, e escutai minha oração, e chegue até vós o meu clamor! De mim não oculteis a vossa face no dia em que estou angustiado!",
+      "textoLatim": "Domine, exáudi oratiónem meam, et clamor meus ad te pervéniat: né avértas fáciem tuam a me. (Ps. 101, 2. 3)",
+      "melodia": "https://gradualromano.com.br/antifona?celebracao=4%C2%AA%20feira%20da%20Semana%20Santa&tipo=ofertorio&origem=romano&incipit=Domine%2C%20ex%C3%A1udi%20orati%C3%B3nem%20meam%2C%20et%20clamor",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-16",
+        "2026-04-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Acolhei, Senhor, nossa oferenda, e deixai agir vossa misericórdia, para que, ao celebrarmos o mistério da paixão do vosso Filho, alcancemos a plenitude dos seus frutos. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-16",
+        "2026-04-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 20, 28",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "O Filho do homem não veio para ser servido, mas para servir e dar a sua vida como resgate em favor de muitos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-16",
+        "2026-04-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 101, 10. 13. 14",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "É cinza em vez de pão minha comida, minha bebida eu misturo com as lágrimas. Mas vós, Senhor, permaneceis eternamente, de geração em geração sereis lembrado! Levantai-vos, tende pena de Sião, já é tempo de mostrar misericórdia!",
+      "textoLatim": "Potum meum cum fletu temperábam: quia élevans allisísti me: et ego sicut fenum árui: tu autem, Dómine, in aetérnum pérmanes: tu exsúrgens miseréberis Sion, quia venit tempus miseréndi eius. (Ps. 101, 10. 13. 14; ℣. Ps. 101, 2. 3abc. 3de. 18)",
+      "melodia": "https://gradualromano.com.br/antifona?celebracao=4%C2%AA%20feira%20da%20Semana%20Santa&tipo=comunhao&origem=romano&incipit=Potum%20meum%20cum%20fletu%20temper%C3%A1bam%3A%20quia",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-16",
+        "2026-04-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Deus todo-poderoso, pela morte de vosso Filho na Cruz, proclamada nestes santos mistérios, concedei-nos crer profundamente que nos destes a vida eterna. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-04-16",
+        "2026-04-01"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-04-01",
+      "slot": "",
+      "descricao": "H1 do PT = “4ª feira da Semana Santa” (dia-título do sistema = “Quarta-feira Santa”)."
+    }
+  ]
+}

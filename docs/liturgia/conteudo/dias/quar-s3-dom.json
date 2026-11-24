@@ -1,0 +1,586 @@
+{
+  "slug": "quar-s3-dom",
+  "nome": "Domingo da 3ª Semana da Quaresma",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 24, 15-16",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Tenho os olhos sempre fitos no Senhor, pois ele tira os meus pés das armadilhas. Voltai-vos para mim, tende piedade, porque sou pobre, estou sozinho e infeliz!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-03-08",
+        "2025-03-23",
+        "2024-03-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Ez 36, 23-26",
+      "titulo": "Antífona de entrada (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Quando, por meio de vós, mostrar minha santidade, eu vos tomarei dentre as nações. Haverei de derramar sobre vós uma água pura, e de vossas imundices sereis purificados; dar-vos-ei um novo espírito e um novo coração, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-03-08",
+        "2025-03-23",
+        "2024-03-03"
+      ],
+      "observacao": "Segunda opção do Missal, introduzida por “Ou:”.",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 24, 15. 16; Cf. LH: Sl 24, 1-2a",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Tenho os olhos sempre fitos no Senhor, pois ele tira os meus pés das armadilhas. Voltai-vos para mim, tende piedade, porque sou pobre, estou sozinho e infeliz! Sl. Senhor meu Deus, a vós elevo a minha alma, em vós confio: que eu não seja envergonhado.",
+      "textoLatim": "Oculi mei semper ad Dóminum, quia ipse evéllet de láqueo pedes meos: réspice in me, et miserére mei, quóniam únicus et pauper sum ego. Ps. Ad te Dómine levávi ánimam meam: Deus meus, in te confído, non erubéscam. (Ps. 24, 15. 16 et 1-2)",
+      "melodia": "https://gradualromano.com.br/a/3o-domingo-da-quaresma-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-03-08",
+        "2025-03-23",
+        "2024-03-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Ez 36, 23-26; Cf. LH: Sl 33, 2",
+      "titulo": "Antífona de entrada (Gradual, opção 2)",
+      "refrao": "",
+      "texto": "Quando, por meio de vós, mostrar minha santidade, eu vos tomarei dentre as nações. Haverei de derramar sobre vós uma água pura, e de vossas imundices sereis purificados; dar-vos-ei um novo espírito e um novo coração, diz o Senhor. Sl. Bendirei o Senhor Deus em todo o tempo, seu louvor estará sempre em minha boca.",
+      "textoLatim": "Dum sanctificátus fúero in vobis, congregábo vos de univérsis terris: et effúndam super vos aquam mundam, et mundabímini ab ómnibus inquinaméntis vestris: et dabo vobis spíritum novum. Ps. Benedícam Dóminum in omni témpore: semper laus eius in ore meo. (Ezech. 36, 23. 24. 25. 26; Ps. 33)",
+      "melodia": "https://gradualromano.com.br/a/3o-domingo-da-quaresma-entrada-abc-2",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-03-08",
+        "2025-03-23",
+        "2024-03-03"
+      ],
+      "observacao": "Segunda opção do Gradual (introduzida por “Vel:”).",
+      "opcao": 1
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, autor de toda misericórdia e bondade, que indicastes o jejum, a oração e a esmola como remédio contra o pecado, acolhei benigno esta confissão da nossa humildade, para que, reconhecendo as nossas faltas, sejamos sempre regenerados pela vossa misericórdia. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-03-08",
+        "2025-03-23",
+        "2024-03-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Ex 17, 3-7",
+      "titulo": "Leitura do Livro do Êxodo",
+      "refrao": "",
+      "texto": "Leitura do Livro do Êxodo\n\nNaqueles dias, 3o povo, sedento de água, murmurava contra Moisés e dizia: “Por que nos fizeste sair do Egito? Foi para nos fazer morrer de sede, a nós, nossos filhos e nosso gado?”\n\n4Moisés clamou ao Senhor, dizendo: “Que farei por este povo? Por pouco não me apedrejam!”\n\n5O Senhor disse a Moisés: “Passa adiante do povo e leva contigo alguns anciãos de Israel. Toma a tua vara com que feriste o rio Nilo e vai. 6Eu estarei lá, diante de ti, sobre o rochedo, no monte Horeb. Ferirás a pedra e dela sairá água para o povo beber”. Moisés assim fez na presença dos anciãos de Israel. 7E deu àquele lugar o nome de Massa e Meriba, por causa da disputa dos filhos de Israel e porque tentaram o Senhor, dizendo: “O Senhor está no meio de nós ou não?”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-03-08"
+      ],
+      "observacao": "Ciclo A."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Ex 20, 1-17",
+      "titulo": "Leitura do Livro do Êxodo",
+      "refrao": "",
+      "texto": "Leitura do Livro do Êxodo\n\nNaqueles dias, 1Deus pronunciou todas estas palavras: 2“Eu sou o Senhor teu Deus que te tirou do Egito, da casa da escravidão. 3Não terás outros deuses além de mim. 4Não farás para ti imagem esculpida, nem figura alguma do que existe em cima, nos céus, ou embaixo, na terra, ou do que existe nas águas, debaixo da terra. 5Não te prostrarás diante desses deuses nem lhes prestarás culto, pois eu sou o Senhor teu Deus, um Deus ciumento. Castigo a culpa dos pais nos filhos até à terceira e quarta geração dos que me odeiam, 6mas uso da misericórdia por mil gerações com aqueles que me amam e guardam os meus mandamentos. 7Não pronunciarás o nome do Senhor teu Deus em vão, porque o Senhor não deixará sem castigo quem pronunciar seu nome em vão. 8Lembra-te de santificar o dia de sábado. 9Trabalharás durante seis dias e farás todos os teus trabalhos, 10mas o sétimo dia é sábado dedicado ao Senhor teu Deus. Não farás trabalho algum, nem tu, nem teu filho, nem tua filha, nem teu escravo, nem tua escrava, nem teu gado, nem o estrangeiro que vive em tuas cidades. 11Porque o Senhor fez em seis dias o céu e a terra, o mar e tudo o que eles contêm; mas no sétimo dia descansou. Por isso o Senhor abençoou o dia do sábado e o santificou.\n\n12Honra teu pai e tua mãe, para que vivas longos anos na terra que o Senhor teu Deus te dará. 13Não matarás. 14Não cometerás adultério. 15Não furtarás. 16Não levantarás falso testemunho contra o teu próximo. 17Não cobiçarás a casa do teu próximo. Não cobiçarás a mulher do teu próximo, nem seu escravo, nem sua escrava, nem seu boi, nem seu jumento, nem coisa alguma que lhe pertença”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-03-03"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Ex 3, 1-8a. 13-15",
+      "titulo": "Leitura do Livro do Êxodo",
+      "refrao": "",
+      "texto": "Leitura do Livro do Êxodo\n\nNaqueles dias, 1Moisés apascentava o rebanho de Jetro, seu sogro, sacerdote de Madiã. Levou, um dia, o rebanho deserto adentro e chegou ao monte de Deus, o Horeb.\n\n2Apareceu-lhe o anjo do Senhor numa chama de fogo, do meio de uma sarça. Moisés notou que a sarça estava em chamas, mas não se consumia, e disse consigo: 3“Vou aproximar-me desta visão extraordinária, para ver por que a sarça não se consome”.\n\n4O Senhor viu que Moisés se aproximava para observar e chamou-o do meio da sarça, dizendo: “Moisés! Moisés!” Ele respondeu: “Aqui estou”. 5E Deus disse: “Não te aproximes! Tira as sandálias dos pés, porque o lugar onde estás é uma terra santa”.\n\n6E acrescentou: “Eu sou o Deus de teus pais, o Deus de Abraão, o Deus de Isaac e o Deus de Jacó”.\n\nMoisés cobriu o rosto, pois temia olhar para Deus.\n\n7E o Senhor lhe disse: “Eu vi a aflição do meu povo que está no Egito e ouvi o seu clamor por causa da dureza de seus opressores. Sim, conheço os seus sofrimentos. 8aDesci para libertá-los das mãos dos egípcios, e fazê-los sair daquele país para uma terra boa e espaçosa, uma terra onde corre leite e mel”.\n\n13Moisés disse a Deus: “Sim, eu irei aos filhos de Israel e lhes direi: ‘O Deus de vossos pais enviou-me a vós’. Mas, se eles perguntarem: ‘Qual é o seu nome?’, o que lhes devo responder?”\n\n14Deus disse a Moisés: “Eu Sou aquele que sou”. E acrescentou: “Assim responderás aos filhos de Israel: ‘Eu Sou’ enviou-me a vós’”.\n\n15E Deus disse ainda a Moisés: “Assim dirás aos filhos de Israel: ‘O Senhor, o Deus de vossos pais, o Deus de Abraão, o Deus de Isaac e o Deus de Jacó enviou-me a vós’. Este é o meu nome para sempre, e assim serei lembrado de geração em geração”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-23"
+      ],
+      "observacao": "Ciclo C."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Sl 94(95), 1-2. 6-7. 8-9 (R. 8)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Hoje não fecheis o vosso coração, mas ouvi a voz do Senhor!",
+      "texto": "Vinde, exultemos de alegria no Senhor, aclamemos o Rochedo que nos salva! Ao seu encontro caminhemos com louvores, e com cantos de alegria o celebremos!\nVinde, adoremos e prostremo-nos por terra, e ajoelhemos ante o Deus que nos criou! Porque ele é o nosso Deus, nosso Pastor, e nós somos o seu povo e seu rebanho, as ovelhas que conduz com sua mão.\nOxalá ouvísseis hoje a sua voz: “Não fecheis os corações como em Meriba, como em Massa, no deserto, aquele dia, em que outrora vossos pais me provocaram, apesar de terem visto as minhas obras”.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/9vCub0eDjaA?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-03-08"
+      ],
+      "observacao": "Ciclo A."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Sl 18",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Senhor, tens palavras de vida eterna.",
+      "texto": "A lei do Senhor Deus é perfeita, conforto para a alma! O testemunho do Senhor é fiel, sabedoria dos humildes.\nOs preceitos do Senhor são precisos, alegria ao coração. O mandamento do Senhor é brilhante, para os olhos é uma luz.\nÉ puro o temor do Senhor, imutável para sempre. Os julgamentos do Senhor são corretos e justos igualmente.\nMais desejáveis do que o ouro são eles, do que o ouro refinado. Suas palavras são mais doces que o mel, que o mel que sai dos favos.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/tGPwgBRbjHQ?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-03-03"
+      ],
+      "observacao": "Ciclo B. Referência da fonte: apenas “Sl 18” (sem versículos)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Sl 102(103), 1-2. 3-4. 8. 11 (R. 8a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor é bondoso e compassivo.",
+      "texto": "Bendize, ó minha alma, ao Senhor, e todo o meu ser, seu santo nome! Bendize, ó minha alma, ao Senhor, não te esqueças de nenhum de seus favores!\nPois ele te perdoa toda culpa, e cura toda a tua enfermidade; da sepultura ele salva a tua vida e te cerca de carinho e compaixão.\nO Senhor é indulgente, é favorável, é paciente, é bondoso e compassivo. Quanto os céus por sobre a terra se elevam, tanto é grande o seu amor aos que o temem.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/KNODu20gY1k?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-23"
+      ],
+      "observacao": "Ciclo C."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Rm 5, 1-2. 5-8",
+      "titulo": "Leitura da Carta de São Paulo aos Romanos",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Romanos\n\nIrmãos: 1Justificados pela fé, estamos em paz com Deus, pela mediação do Senhor nosso, Jesus Cristo. 2Por ele tivemos acesso, pela fé, a esta graça, na qual estamos firmes e nos gloriamos, na esperança da glória de Deus.\n\n5E a esperança não decepciona, porque o amor de Deus foi derramado em nossos corações pelo Espírito Santo que nos foi dado.\n\n6Com efeito, quando éramos ainda fracos, Cristo morreu pelos ímpios, no tempo marcado. 7Dificilmente alguém morrerá por um justo; por uma pessoa muito boa talvez alguém se anime a morrer. 8Pois bem, a prova de que Deus nos ama é que Cristo morreu por nós, quando éramos ainda pecadores.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-03-08"
+      ],
+      "observacao": "Ciclo A."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "1Cor 1, 22-25",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\nIrmãos: 22Os judeus pedem sinais milagrosos, os gregos procuram sabedoria; 23nós, porém, pregamos Cristo crucificado, escândalo para os judeus e insensatez para os pagãos.\n\n24Mas, para os que são chamados, tanto judeus como gregos, esse Cristo é poder de Deus e sabedoria de Deus.\n\n25Pois o que é dito insensatez de Deus é mais sábio do que os homens, e o que é dito fraqueza de Deus é mais forte do que os homens.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-03-03"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "1Cor 10, 1-6. 10-12",
+      "titulo": "Leitura da Primeira Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo aos Coríntios\n\nIrmãos, não quero que ignoreis o seguinte: Os nossos pais estiveram todos debaixo da nuvem e todos passaram pelo mar; 2todos foram batizados em Moisés, sob a nuvem e pelo mar; 3e todos comeram do mesmo alimento espiritual, 4e todos beberam da mesma bebida espiritual; de fato, bebiam de um rochedo espiritual que os acompanhava — e esse rochedo era Cristo —.\n\n5No entanto, a maior parte deles desagradou a Deus, pois morreram e ficaram no deserto. 6Esses fatos aconteceram para serem exemplos para nós, a fim de que não desejemos coisas más, como fizeram aqueles no deserto. 10Não murmureis, como alguns deles murmuraram, e, por isso, foram mortos pelo anjo exterminador. 12Portanto, quem julga estar de pé tome cuidado para não cair.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-23"
+      ],
+      "observacao": "Ciclo C."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Cf. Jo 4, 42. 15",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Glória e louvor a vós, ó Cristo.",
+      "texto": "Na verdade, sois, Senhor, o Salvador do mundo. Senhor, dai-me água viva a fim de eu não ter sede!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-03-08"
+      ],
+      "observacao": "Ciclo A."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Jo 3, 16",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Glória e louvor a vós, ó Cristo.",
+      "texto": "Tanto Deus amou o mundo, que lhe deu seu Filho único; todo aquele que crer nele há de ter a vida eterna.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-03-03"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Mt 4, 17",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Glória e louvor a vós, ó Cristo.",
+      "texto": "Convertei-vos, nos diz o Senhor, porque o Reino dos céus está perto.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-23"
+      ],
+      "observacao": "Ciclo C."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "longa",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Jo 4, 5-42",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\nNaquele tempo, 5Jesus chegou a uma cidade da Samaria, chamada Sicar, perto do terreno que Jacó tinha dado ao seu filho José. 6Era aí que ficava o poço de Jacó. Cansado da viagem, Jesus sentou-se junto ao poço. Era por volta do meio-dia. 7Chegou uma mulher da Samaria para tirar água. Jesus lhe disse: “Dá-me de beber”. 8Os discípulos tinham ido à cidade para comprar alimentos. 9A mulher samaritana disse então a Jesus: “Como é que tu, sendo judeu, pedes de beber a mim, que sou uma mulher samaritana?” De fato, os judeus não se dão com os samaritanos. 10Respondeu-lhe Jesus: “Se tu conhecesses o dom de Deus e quem é que te pede: ‘Dá-me de beber’, tu mesma lhe pedirias a ele, e ele te daria água viva”. 11A mulher disse a Jesus: “Senhor, nem sequer tens balde e o poço é fundo. De onde vais tirar a água viva? 12Por acaso, és maior que nosso pai Jacó, que nos deu o poço e que dele bebeu, como também seus filhos e seus animais?” 13Respondeu Jesus: “Todo aquele que bebe desta água terá sede de novo. 14Mas quem beber da água que eu lhe der, esse nunca mais terá sede. E a água que eu lhe der se tornará nele uma fonte de água que jorra para a vida eterna”. 15A mulher disse a Jesus: “Senhor, dá-me dessa água, para que eu não tenha mais sede e nem tenha de vir aqui para tirá-la”. 16Disse-lhe Jesus: ‘Vai chamar teu marido e volta aqui’. 17A mulher respondeu: ‘Eu não tenho marido”. Jesus disse: “Disseste bem, que não tens marido, 18pois tiveste cinco maridos, e o que tens agora não é o teu marido. Nisso falaste a verdade.” 19A mulher disse a Jesus: “Senhor, vejo que és um profeta! 20Os nossos pais adoraram neste monte, mas vós dizeis que em Jerusalém é que se deve adorar”.\n\n21Disse-lhe Jesus: “Acredita-me, mulher: está chegando a hora em que nem neste monte, nem em Jerusalém adorareis o Pai. 22Vós adorais o que não conheceis. Nós adoramos o que conhecemos, pois a salvação vem dos judeus.\n\n23Mas está chegando a hora, e é agora, em que os verdadeiros adoradores adorarão o Pai em espírito e verdade. De fato, estes são os adoradores que o Pai procura. 24Deus é espírito, e aqueles que o adoram devem adorá-lo em espírito e verdade”. 25A mulher disse a Jesus: “Sei que o Messias (que se chama Cristo) vai chegar. Quando ele vier, vai nos fazer conhecer todas as coisas”. 26Disse-lhe Jesus: “Sou eu, que estou falando contigo”.\n\n27Nesse momento, chegaram os discípulos e ficaram admirados de ver Jesus falando com a mulher. Mas ninguém perguntou: “Que desejas?” ou: “Por que falas com ela?” 28Então a mulher deixou o seu cântaro e foi à cidade, dizendo ao povo: 29“Vinde ver um homem que me disse tudo o que eu fiz. Será que ele não é o Cristo?” 30O povo saiu da cidade e foi ao encontro de Jesus. 31Enquanto isso, os discípulos insistiam com Jesus, dizendo: “Mestre, come”. 32Jesus, porém disse-lhes: “Eu tenho um alimento para comer que vós não conheceis”. 33Os discípulos comentavam entre si: “Será que alguém trouxe alguma coisa para ele comer?” 34Disse-lhes Jesus: “O meu alimento é fazer a vontade daquele que me enviou e realizar a sua obra. 35Não dizeis vós: ‘Ainda quatro meses, e aí vem a colheita!’ Pois eu vos digo: Levantai os olhos e vede os campos: eles estão dourados para a colheita! 36O ceifeiro já está recebendo o salário, e recolhe fruto para a vida eterna. Assim, o que semeia se alegra junto com o que colhe’. 37Pois é verdade o provérbio que diz: ‘Um é o que semeia e outro o que colhe’. 38Eu vos enviei para colher aquilo que não trabalhastes. Outros trabalharam e vós entrastes no trabalho deles.”\n\n39Muitos samaritanos daquela cidade abraçaram a fé em Jesus, por causa da palavra da mulher que testemunhava: “Ele me disse tudo o que eu fiz.” 40Por isso, os samaritanos vieram ao encontro de Jesus e pediram que permanecesse com eles. Jesus permaneceu aí dois dias. 41E muitos outros creram por causa da sua palavra. 42E disseram à mulher: “Já não cremos por causa das tuas palavras, pois nós mesmos ouvimos e sabemos que este é verdadeiramente o salvador do mundo”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-03-08"
+      ],
+      "observacao": "Ciclo A. Forma longa (padrão)."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "breve",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Jo 4, 5-15. 19b-26. 39a. 40-42",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\nNaquele tempo, 5Jesus chegou a uma cidade da Samaria, chamada Sicar, perto do terreno que Jacó tinha dado ao seu filho José. 6Era aí que ficava o poço de Jacó. Cansado da viagem, Jesus sentou-se junto ao poço. Era por volta do meio-dia. 7Chegou uma mulher da Samaria para tirar água. Jesus lhe disse: “Dá-me de beber”.\n\n8Os discípulos tinham ido à cidade para comprar alimentos. 9A mulher samaritana disse então a Jesus: “Como é que tu, sendo judeu, pedes de beber a mim, que sou uma mulher samaritana?” De fato, os judeus não se dão com os samaritanos.\n\n10Respondeu-lhe Jesus: “Se tu conhecesses o dom de Deus e quem é que te pede: ‘Dá-me de beber’, tu mesma lhe pedirias a ele, e ele te daria água viva”. 11A mulher disse a Jesus: “Senhor, nem sequer tens balde e o poço é fundo. De onde vais tirar a água viva? 12Por acaso, és maior que nosso pai Jacó, que nos deu o poço e que dele bebeu, como também seus filhos e seus animais?”\n\n13Respondeu Jesus: “Todo aquele que bebe desta água terá sede de novo. 14Mas quem beber da água que eu lhe der, esse nunca mais terá sede. E a água que eu lhe der se tornará nele uma fonte de água que jorra para a vida eterna”.\n\n15A mulher disse a Jesus: “Senhor, dá-me dessa água, para que eu não tenha mais sede e nem tenha de vir aqui para tirá-la”. 19b“Senhor, vejo que és um profeta! 20Os nossos pais adoraram neste monte, mas vós dizeis que em Jerusalém é que se deve adorar”.\n\n21Disse-lhe Jesus: “Acredita-me, mulher: está chegando a hora em que nem neste monte, nem em Jerusalém adorareis o Pai. 22Vós adorais o que não conheceis. Nós adoramos o que conhecemos, pois a salvação vem dos judeus.\n\n23Mas está chegando a hora, e é agora, em que os verdadeiros adoradores adorarão o Pai em espírito e verdade. De fato, estes são os adoradores que o Pai procura. 24Deus é espírito, e aqueles que o adoram devem adorá-lo em espírito e verdade”. 25A mulher disse a Jesus: “Sei que o Messias (que se chama Cristo) vai chegar. Quando ele vier, vai nos fazer conhecer todas as coisas”.\n\n26Disse-lhe Jesus: “Sou eu, que estou falando contigo”.\n\n39aMuitos samaritanos daquela cidade abraçaram a fé em Jesus. 40Por isso, os samaritanos vieram ao encontro de Jesus e pediram que permanecesse com eles. Jesus permaneceu aí dois dias. 41E muitos outros creram por causa da sua palavra. 42E disseram à mulher: “Já não cremos por causa das tuas palavras, pois nós mesmos ouvimos e sabemos que este é verdadeiramente o salvador do mundo”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-03-08"
+      ],
+      "observacao": "Ciclo A. Forma breve (apresentada pelo PT antes da forma longa)."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Jo 2, 13-25",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\nEstava próxima a Páscoa dos judeus e Jesus subiu a Jerusalém. 14No Templo, encontrou os vendedores de bois, ovelhas e pombas e os cambistas que estavam aí sentados. 15Fez então um chicote de cordas e expulsou todos do Templo, junto com as ovelhas e os bois; espalhou as moedas e derrubou as mesas dos cambistas. 16E disse aos que vendiam pombas: “Tirai isso daqui! Não façais da casa de meu Pai uma casa de comércio!”\n\n17Seus discípulos lembraram-se, mais tarde, que a Escritura diz: “O zelo por tua casa me consumirá”.\n\n18Então os judeus perguntaram a Jesus: “Que sinal nos mostras para agir assim?”\n\n19Ele respondeu: “Destruí este Templo, e em três dias eu o levantarei”.\n\n20Os judeus disseram: “Quarenta e seis anos foram precisos para a construção deste santuário e tu o levantarás em três dias?”\n\n21Mas Jesus estava falando do Templo do seu corpo. 22Quando Jesus ressuscitou, os discípulos lembraram-se do que ele tinha dito e acreditaram na Escritura e na palavra dele.\n\n23Jesus estava em Jerusalém durante a festa da Páscoa. Vendo os sinais que realizava, muitos creram no seu nome. 24Mas Jesus não lhes dava crédito, pois ele conhecia a todos; 25e não precisava do testemunho de ninguém acerca do ser humano, porque ele conhecia o homem por dentro.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-03-03"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Lc 13, 1-9",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, vieram algumas pessoas trazendo notícias a Jesus a respeito dos galileus que Pilatos tinha matado, misturando seu sangue com o dos sacrifícios que ofereciam. 2Jesus lhes respondeu: “Vós pensais que esses galileus eram mais pecadores do que todos os outros galileus, por terem sofrido tal coisa? 3Eu vos digo que não. Mas se vós não vos converterdes, ireis morrer todos do mesmo modo.\n\n4E aqueles dezoito que morreram, quando a torre de Siloé caiu sobre eles? Pensais que eram mais culpados do que todos os outros moradores de Jerusalém? 5Eu vos digo que não. Mas, se não vos converterdes, ireis morrer todos do mesmo modo”. 6E Jesus contou esta parábola: “Certo homem tinha uma figueira plantada na sua vinha. Foi até ela procurar figos e não encontrou. 7Então disse ao vinhateiro: ‘Já faz três anos que venho procurando figos nesta figueira e nada encontro. Corta-a! Por que está ela inutilizando a terra?’\n\n8Ele, porém, respondeu: ‘Senhor, deixa a figueira ainda este ano. Vou cavar em volta dela e colocar adubo. 9Pode ser que venha a dar fruto. Se não der, então tu a cortarás’”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-23"
+      ],
+      "observacao": "Ciclo C."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 18, 9a. 11b. 12a",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Os preceitos do Senhor são precisos, alegria ao coração. Suas palavras são mais doces que o mel, que o mel que sai dos favos. E vosso servo, instruído por elas, se empenha em guardá-las.",
+      "textoLatim": "Iustítiae Dómini rectae, laetificántes corda, et dulcióra super mel et favum: nam et servus tuus custódiet ea. (Ps. 18, 9. 11. 12)",
+      "melodia": "https://gradualromano.com.br/a/3o-domingo-da-quaresma-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-03-08",
+        "2025-03-23",
+        "2024-03-03"
+      ],
+      "observacao": "A referência da fonte varia entre anos (2025: “Cf. LH: Sl 18, 9ab. 11cd. 12ab”)."
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor de bondade, concedei-nos por este sacrifício que, pedindo perdão de nossos pecados, saibamos perdoar os nossos irmãos. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-03-08",
+        "2025-03-23",
+        "2024-03-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Cf. Jo 4, 14",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Daquele que beber da água que eu darei, diz o Senhor, brotará uma fonte que jorra para a vida eterna.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-03-08"
+      ],
+      "observacao": "Ciclo A."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Cf. MR: Jo 4, 13",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Daquele que beber da água que eu darei, diz o Senhor, brotará uma fonte que jorra para a vida eterna.",
+      "textoLatim": "Qui biberit aquam, quam ego do, dicit Dominus Samaritanae, fiet in eo fons aquae salientis in vitam aeternam. (Io. 4, 13. 14; ℣. Cant. Isaiae 12, 1. 2ab. 2cd. 3. 4ab. 4cd. 5. 6)",
+      "melodia": "https://gradualromano.com.br/antifona?celebracao=3%C2%BA%20Domingo%20da%20Quaresma&tipo=comunhao&origem=romano&incipit=Qui%20biberit%20aquam%2C%20quam%20ego%20do%2C",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-03-08"
+      ],
+      "observacao": "Ciclo A (antífona própria do ano A, Evangelho da Samaritana)."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Cf. Sl 83, 4-5",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "O pássaro encontra abrigo e a andorinha um ninho para pôr os seus filhotes: os vossos altares, Senhor do universo, meu rei e meu Deus! Felizes os que habitam em vossa casa: sem cessar vos louvarão.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-03-03"
+      ],
+      "observacao": "Ciclo B (comunhão prevista “quando se lê outro Evangelho, anos B e C”)."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 83, 4-5",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "O pássaro encontra abrigo e a andorinha um ninho para pôr os seus filhotes: os vossos altares, Senhor do universo, meu rei e meu Deus! Felizes os que habitam em vossa casa: sem cessar vos louvarão.",
+      "textoLatim": "Passer invénit sibi domum, et turtur nidum, ubi repónat pullos suos: altária tua Dómine virtútum, Rex meus, et Deus meus: beáti qui hábitant in domo tua, in saéculum saéculi laudábunt te. (Ps. 83, 4. 5; ℣. Ps. 83, 2-3a. 3b. 9. 10. 11. 12. 13)",
+      "melodia": "https://gradualromano.com.br/a/3o-domingo-da-quaresma-comunhao-quando-legitur-aliud-evangelium-annis-b-et-c",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-03-03"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Cf. Sl 83, 4-5",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "O pássaro encontra abrigo e a andorinha um ninho para pôr os seus filhotes: os vossos altares, Senhor do universo, meu rei e meu Deus! Felizes os que habitam em vossa casa: sem cessar vos louvarão.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-23"
+      ],
+      "observacao": "Ciclo C (comunhão prevista “quando se lê outro Evangelho, anos B e C”)."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 83, 4-5",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "O pássaro encontra abrigo e a andorinha um ninho para pôr os seus filhotes: os vossos altares, Senhor do universo, meu rei e meu Deus! Felizes os que habitam em vossa casa: sem cessar vos louvarão.",
+      "textoLatim": "Passer invénit sibi domum, et turtur nidum, ubi repónat pullos suos: altária tua Dómine virtútum, Rex meus, et Deus meus: beáti qui hábitant in domo tua, in saéculum saéculi laudábunt te. (Ps. 83, 4. 5; ℣. Ps. 83, 2-3a. 3b. 9. 10. 11. 12. 13)",
+      "melodia": "https://gradualromano.com.br/a/3o-domingo-da-quaresma-comunhao-quando-legitur-aliud-evangelium-annis-b-et-c",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-23"
+      ],
+      "observacao": "Ciclo C."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor, tendo recebido o penhor do mistério celeste, e já saciados na terra com o pão do céu, nós vos pedimos humildemente que se manifeste em nossa vida o que o sacramento realizou em nós. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-03-08",
+        "2025-03-23",
+        "2024-03-03"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-03-08",
+      "slot": "evangelho",
+      "descricao": "O PT traz o Creio logo após o Evangelho; desmembrado (não incluído no texto do Evangelho)."
+    },
+    {
+      "data": "2026-03-08",
+      "slot": "evangelho",
+      "descricao": "Ciclo A traz duas formas do Evangelho (breve e longa) — preservadas como variantes “breve” e “longa”. Erros de digitação da fonte (“insistiamcom”, “trabalhastes.Outros”) foram corrigidos para “insistiam com” e “trabalhastes. Outros”."
+    }
+  ]
+}

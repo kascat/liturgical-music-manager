@@ -1,0 +1,182 @@
+{
+  "slug": "sao-bento-abade",
+  "nome": "São Bento, abade",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Houve um homem de vida venerável, Bento pela graça e pelo nome; desejando agradar somente a Deus, deixou a casa do pai e seus bens e procurou um novo estilo de vida e santidade.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-11",
+        "2025-07-11",
+        "2024-07-11"
+      ],
+      "observacao": "A fonte de 2023-07-11 exibiu a opção \"Senhor, porção de minha herança e minha taça, tendes em mãos o meu destino; coube-me por sorte a boa parte; sim, é bela a herança que me cabe!\" (Sl 15, 5-6); mantida a redação das ocorrências mais recentes."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 36, 30. 31 e 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "O justo tem nos lábios o que é sábio, sua língua tem palavras de justiça; traz a Aliança do seu Deus no coração, e seus passos não vacilam no caminho. Sl. Não te irrites com as obras dos malvados nem invejes as pessoas desonestas;",
+      "textoLatim": "Os iusti meditábitur sapiéntiam, et lingua eius loquétur iudícium: lex Dei eius in corde ipsíus. Ps. Noli aemulári in malignántibus: neque zeláveris faciéntes iniquitátem. (Ps. 36, 30. 31 et 1)",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-11",
+        "2025-07-11",
+        "2024-07-11"
+      ],
+      "observacao": "",
+      "melodia": "https://gradualromano.com.br/a/sao-bento-abade-entrada-abc"
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, que constituístes o abade São Bento preclaro mestre na escola do serviço divino, concedei, nós vos pedimos, que, nada antepondo ao vosso amor, corramos de coração alegre e generoso no caminho dos vossos mandamentos. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-11",
+        "2025-07-11",
+        "2024-07-11"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 20, 3. 4",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "O que sonhou seu coração, lhe concedestes; não recusastes os pedidos de seus lábios. Com bênção generosa o preparastes; de ouro puro coroastes sua fronte.",
+      "textoLatim": "Desidérium ánimae eius tribuísti ei, Dómine, et voluntáte labiórum eius non fraudásti eum: posuísti in cápite eius corónam de lápide pretióso. (Ps. 20, 3. 4)",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-11",
+        "2025-07-11",
+        "2024-07-11"
+      ],
+      "observacao": "",
+      "melodia": "https://gradualromano.com.br/a/sao-bento-abade-ofertorio-abc"
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, olhai com bondade as oferendas que vos apresentamos na festa de São Bento; concedei que, imitando seu exemplo, busquemos somente a vós e, no vosso serviço, mereçamos alcançar os dons da unidade e da paz. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-11",
+        "2025-07-11",
+        "2024-07-11"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Lc 12, 42",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Eis o servo fiel e prudente, a quem o Senhor confiou a sua família para dar-lhe alimento no tempo oportuno.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-11",
+        "2025-07-11",
+        "2024-07-11"
+      ],
+      "observacao": "A fonte de 2023-07-11 exibiu outra opção: \"Em verdade vos digo: vós, que deixastes tudo e me seguistes, recebereis cem vezes mais e tereis como herança a vida eterna.\" (Mt 19, 27-29)."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Lc 12, 42",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Eis o servo fiel e prudente, a quem o Senhor confiou a sua família para dar-lhe alimento no tempo oportuno.",
+      "textoLatim": "Fidélis servus et prudens, quem constítuit Dóminus super famíliam suam: ut det illis in témpore trítici mensúram. (Lc. 12, 42; ℣. Ps. 111, 1. 2. 3. 4. 5-6a. 6b-7a. 7b-8. 9)",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-11",
+        "2025-07-11",
+        "2024-07-11"
+      ],
+      "observacao": "",
+      "melodia": "https://gradualromano.com.br/a/sao-bento-abade-comunhao-abc"
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Tendo recebido o penhor da vida eterna, nós vos pedimos humildemente, Senhor, que, seguindo os ensinamentos de São Bento, permaneçamos fiéis em vosso serviço e amemos os irmãos com caridade ardente. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-11",
+        "2025-07-11",
+        "2024-07-11"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-07-11",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras ferais (Is 6, 1-8 / Sl 92 / 1Pd 4, 14 / Mt 10, 24-33) atribuídas à féria tc-s14-sab. Confirmado: em 2024-07-11 (quinta) e 2023-07-11 (terça) a fonte trouxe as leituras ferais do respectivo dia, não leituras próprias do santo."
+    },
+    {
+      "data": "2025-07-11",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Em 2025-07-11 (sexta) as leituras ferais (Gn 46, 1-7. 28-30 / Sl 36 / Jo 16,13a;14,26d / Mt 10,16-23) foram atribuídas à féria tc-s14-sex. São Bento com só antífonas/orações próprias."
+    }
+  ]
+}

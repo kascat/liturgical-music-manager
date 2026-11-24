@@ -1,0 +1,232 @@
+{
+  "slug": "pas-s7-qui",
+  "nome": "Quinta-feira da 7ª Semana da Páscoa",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Hb 4, 16",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Aproximemo-nos, com toda a confiança, do trono da graça, para conseguirmos misericórdia e alcançarmos a graça de um auxílio no momento oportuno, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: 4Esd 2, 36-37; Cf. LH: Sl 77, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Acolhei a alegria da vossa glória dando graças a Deus, que vos chamou ao seu reino celestial, aleluia. Sl. Escuta, ó meu povo, a minha Lei, ouve atento as palavras que eu te digo.",
+      "textoLatim": "Accípite iucunditátem glóriae vestrae, allelúia: grátias agéntes Deo, allelúia: qui vos ad caeléstia regna vocávit, allelúia, allelúia, allelúia. Ps. Atténdite pópule meus legem meam: inclináte aurem vestram in verba oris mei. (4 Esdr. 2, 36. 37; Ps. 77)",
+      "melodia": "https://gradualromano.com.br/a/7o-domingo-da-pascoa-entrada-quinta-feira-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-21"
+      ],
+      "observacao": "Antífona gradual idêntica à de pas-s7-seg (mesmo texto latino/vernáculo), variando apenas o link de melodia por dia da semana."
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "O vosso Espírito, Senhor, infunda em nós a riqueza dos seus dons e nos dê um coração que vos agrade, tornando-nos, em sua misericórdia, sempre mais dóceis à vossa vontade. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "At 22, 30; 23, 6-11",
+      "titulo": "Leitura dos Atos dos Apóstolos",
+      "refrao": "",
+      "texto": "Leitura dos Atos dos Apóstolos\n\nNaqueles dias, 30querendo saber com certeza por que Paulo estava sendo acusado pelos judeus, o tribuno soltou-o e mandou reunir os chefes dos sacerdotes e todo o conselho dos anciãos. Depois fez trazer Paulo e colocou-o diante deles.\n\n23, 6Sabendo que uma parte dos presentes eram saduceus e a outra parte eram fariseus, Paulo exclamou no conselho dos anciãos: “Irmãos, eu sou fariseu e filho de fariseus. Estou sendo julgado por causa da nossa esperança na ressurreição dos mortos”. 7Apenas falou isso, armou-se um conflito entre fariseus e saduceus, e a assembleia se dividiu.\n\n8Com efeito, os saduceus dizem que não há ressurreição, nem anjo, nem espírito, enquanto os fariseus sustentam uma coisa e outra. 9Houve, então, uma enorme gritaria. Alguns doutores da Lei, do partido dos fariseus, levantaram-se e começaram a protestar, dizendo: “Não encontramos nenhum mal neste homem. E se um espírito ou anjo tivesse falado com ele?” 10E o conflito crescia cada vez mais. Receando que Paulo fosse despedaçado por eles, o comandante ordenou que os soldados descessem e o tirassem do meio deles, levando-o de novo para o quartel. 11Na noite seguinte, o Senhor aproximou-se de Paulo e lhe disse: “Tem confiança. Assim como tu deste testemunho de mim em Jerusalém, é preciso que tu sejas também minha testemunha em Roma”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-05",
+        "2026-05-21"
+      ],
+      "observacao": "Tempo Pascal: conteúdo fixo (sem variação I/II)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 15(16), 1-2a e 5. 7-8. 9-10. 11 (R. 1)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Guardai-me, ó Deus, porque em vós me refugio!",
+      "texto": "Guardai-me, ó Deus, porque em vós me refugio! Digo ao Senhor: “Somente vós sois meu Senhor”. Ó Senhor, sois minha herança e minha taça, meu destino está seguro em vossas mãos!\nEu bendigo o Senhor, que me aconselha, e até de noite me adverte o coração. Tenho sempre o Senhor ante meus olhos, pois se o tenho a meu lado não vacilo.\nEis por que meu coração está em festa, minha alma rejubila de alegria, e até meu corpo no repouso está tranquilo; pois não haveis de me deixar entregue à morte, nem vosso amigo conhecer a corrupção.\nVós me ensinais vosso caminho para a vida; junto a vós, felicidade sem limites, delícia eterna e alegria ao vosso lado!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/B6hPPLUZ8rg?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-05",
+        "2026-05-21"
+      ],
+      "observacao": "Tempo Pascal: conteúdo fixo (sem variação I/II)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 17, 21",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Para que todos sejam um, diz o Senhor, como tu estás em mim e eu em ti, para que o mundo possa crer que me enviaste.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-05",
+        "2026-05-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 17, 20-26",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\nNaquele tempo, Jesus ergueu os olhos ao céu e rezou, dizendo: 20“Pai santo, eu não te rogo somente por eles, mas também por aqueles que vão crer em mim pela sua palavra; 21para que todos sejam um como tu, Pai, estás em mim e eu em ti, e para que eles estejam em nós, a fim de que o mundo creia que tu me enviaste.\n\n22Eu dei-lhes a glória que tu me deste, para que eles sejam um, como nós somos um: 23eu neles e tu em mim, para que assim eles cheguem à unidade perfeita e o mundo reconheça que tu me enviaste e os amaste, como me amaste a mim. 24Pai, aqueles que me deste, quero que estejam comigo onde eu estiver, para que eles contemplem a minha glória, glória que tu me deste porque me amaste antes da fundação do universo. 25Pai justo, o mundo não te conheceu, mas eu te conheci, e estes também conheceram que tu me enviaste.\n\n26Eu lhes fiz conhecer o teu nome, e o tornarei conhecido ainda mais, para que o amor com que me amaste esteja neles, e eu mesmo esteja neles”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-05",
+        "2026-05-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 145, 1-2",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Bendize, minh’alma, ao Senhor! Bendirei ao Senhor toda a vida, cantarei ao meu Deus sem cessar!",
+      "textoLatim": "Lauda ánima mea Dóminum: laudábo Dóminum in vita mea: psallam Deo meo, quámdiu ero, allelúia. (Ps. 145, 2)",
+      "melodia": "https://gradualromano.com.br/a/7o-domingo-da-pascoa-ofertorio-quinta-feira-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, nós vos pedimos, santificai com benevolência estes dons e, aceitando a oblação do sacrifício espiritual, fazei de nós uma eterna oferenda para vós. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 16, 7",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Eu vos digo a verdade: é bom para vós que eu parta; se eu não for, não virá até vós o Defensor, diz o Senhor, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Jo 15, 26",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "O Espírito que procede do Pai me glorificará, diz o Senhor.",
+      "textoLatim": "Spíritus qui a Patre procédit, allelúia: ille me clarificábit, allelúia, allelúia. (Io. 15, 26; 16, 14; 17, 1. 5; ℣. Ps. 77, 1. 2. 3-4a. 4bcd. 6b-7a. 7bc. 23. 24. 25. 29)",
+      "melodia": "https://gradualromano.com.br/a/7o-domingo-da-pascoa-comunhao-quinta-feira-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-21"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "O sacramento que recebemos, Senhor, ilumine nossa fé e restaure nossas forças para merecermos receber os dons do vosso Espírito. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-21"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

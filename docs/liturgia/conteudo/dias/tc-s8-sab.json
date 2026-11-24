@@ -1,0 +1,156 @@
+{
+  "slug": "tc-s8-sab",
+  "nome": "Sábado da 8ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Jd 17. 20b-25",
+      "titulo": "Leitura da Carta de São Judas",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Judas\n\n17Vós, porém, amados, lembrai-vos das palavras preditas pelos apóstolos de nosso Senhor Jesus Cristo. 20bEdificai-vos sobre o fundamento da vossa santíssima fé e rezai, no Santo Espírito, 21de modo que vos mantenhais no amor de Deus, esperando a misericórdia de nosso Senhor Jesus Cristo, para a vida eterna.\n\n22E a uns, que estão com dúvidas, deveis tratar com piedade. 23A outros, deveis salvá-los arrancando-os do fogo. De outros ainda deveis ter piedade, mas com temor, aborrecendo a própria veste manchada pela carne...\n\n24Àquele que é capaz de guardar-vos da queda e de apresentar-vos perante a sua glória irrepreensíveis e jubilosos, 25ao único Deus, nosso Salvador, por Jesus Cristo, nosso Senhor: glória, majestade, poder e domínio, desde antes de todos os séculos, e agora, e por todos os séculos. Amém.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-30"
+      ],
+      "observacao": "Ferial II. Variante I pendente. Texto da fonte com quebras de linha; espaços de junção normalizados."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 62(63), 2. 3-4. 5-6 (R. 2b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "A minha alma tem sede de vós, ó Senhor!",
+      "texto": "Sois vós, ó Senhor, o meu Deus! Desde a aurora ansioso vos busco! A minh’alma tem sede de vós, minha carne também vos deseja, como terra sedenta e sem água!\nVenho, assim, contemplar-vos no templo, para ver vossa glória e poder. Vosso amor vale mais do que a vida: e por isso meus lábios vos louvam.\nQuero, pois, vos louvar pela vida, e elevar para vós minhas mãos! A minh’alma será saciada, como em grande banquete de festa; cantará a alegria em meus lábios, ao cantar para vós meu louvor!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/7qI931S19m0?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-30"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Eclo 51, 17-27",
+      "titulo": "Leitura do Livro do Eclesiástico",
+      "refrao": "",
+      "texto": "Leitura do Livro do Eclesiástico\n\n17Quero dar-te graças e louvar-te, e bendirei o nome do Senhor. 18Na minha juventude, antes de andar errante, procurei abertamente a sabedoria em minhas orações; 19diante do santuário eu suplicava por ela, e até ao fim vou procurá-la; ela floresceu, como a uva temporã. 20Meu coração nela colocou sua alegria; meu pé andou por um caminho reto, e desde a juventude segui suas pegadas. 21Inclinei um pouco o ouvido e a acolhi, 22e encontrei para mim abundante instrução, e por meio dela fiz grandes progressos: 23por isso glorifico a quem me dá a sabedoria. 24Porque resolvi pô-la em prática, procurei o bem e não serei confundido. 25Minha alma aprendeu com ela a ser valente e na prática da Lei procurei ser cuidadoso. 26Levantei minhas mãos para o alto e me arrependi por tê-la ignorado. 27Para ela orientei a minha alma e na minha purificação a encontrei.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-05-29"
+      ],
+      "observacao": "Variante ferial I (ano ímpar)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 18",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Os ensinos do Senhor são sempre retos, alegria ao coração.",
+      "texto": "A lei do Senhor Deus é perfeita, conforto para a alma! O testemunho do Senhor é fiel, sabedoria dos humildes.\nOs preceitos do Senhor são precisos, alegria ao coração. O mandamento do Senhor é brilhante, para os olhos é uma luz.\nÉ puro o temor do Senhor, imutável para sempre. Os julgamentos do Senhor são corretos e justos igualmente.\nMais desejáveis do que o ouro são eles, do que o ouro refinado. Suas palavras são mais doces que o mel, que o mel que sai dos favos.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/yeBgwzNaXUc?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-05-29"
+      ],
+      "observacao": "Variante ferial I (ano ímpar)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Cl 3, 16a.17c",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "A palavra de Cristo ricamente habite em vós, dando graças, por ele, a Deus Pai!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-30"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 11, 27-33",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 27Jesus e os discípulos foram de novo a Jerusalém. Enquanto Jesus estava andando no Templo, os sumos sacerdotes, os mestres da Lei e os anciãos aproximaram-se dele e perguntaram: 28“Com que autoridade fazes essas coisas? Quem te deu autoridade para fazer isso?” 29Jesus respondeu: “Vou fazer-vos uma só pergunta. Se me responderdes, eu vos direi com que autoridade faço isso. 30O batismo de João vinha do céu ou dos homens? Respondei-me”. 31Eles discutiam entre si: “Se respondermos que vinha do céu, ele vai dizer: ʽPor que não acreditastes em João?ʼ 32Devemos então dizer que vinha dos homens?” Mas eles tinham medo da multidão, porque todos, de fato, tinham João na qualidade de profeta. 33Então eles responderam a Jesus: “Não sabemos”. E Jesus disse: “Pois eu também não vos digo com que autoridade faço essas coisas”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-30"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 6, 5",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Oh! voltai-vos a mim e poupai-me, e salvai-me por vossa bondade!",
+      "textoLatim": "Domine convértere, et éripe ánimam meam: salvum me fac propter misericórdiam tuam. (Ps. 6, 5)",
+      "melodia": "https://gradualromano.com.br/a/8o-domingo-do-tempo-comum-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-30"
+      ],
+      "observacao": "Extensão do 8º Domingo do TC (féria)."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 6, 33",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Buscai em primeiro lugar o reino de Deus, e todas as coisas vos serão dadas por acréscimo, diz o Senhor.",
+      "textoLatim": "Primum quaérite regnum Dei, et ómnia adiciéntur vobis, dicit Dóminus. (Mt. 6, 33; ℣. Ps. 36, 1. 3. 16. 18. 19. 23. 27. 28ab. 28cd. 29. 34ab)",
+      "melodia": "https://gradualromano.com.br/a/8o-domingo-do-tempo-comum-comunhao-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-05-30"
+      ],
+      "observacao": "Extensão do 8º Domingo do TC (féria); gradual do domingo (a féria não traz próprio)."
+    }
+  ],
+  "divergencias": []
+}

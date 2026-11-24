@@ -1,0 +1,290 @@
+{
+  "slug": "tc-s34-qui",
+  "nome": "Quinta-feira da 34ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 84, 9",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "É de paz que o Senhor vai falar a seu povo e seus fiéis, e aos que a ele se converterem.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-27"
+      ],
+      "observacao": "Férial da 34ª semana do TC (última do ano); antífonas/orações próprias da féria, distintas das da solenidade de Cristo Rei (o Gradual usa os cantos de Cristo Rei)."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 84, 9; Cf. LH: Sl 84, 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "É de paz que o Senhor vai falar a seu povo e seus fiéis, e aos que a ele se converterem. Sl. Favorecestes, ó Senhor, a vossa terra, libertastes os cativos de Jacó.",
+      "textoLatim": "Loquétur Dóminus pacem in plebem suam: et super sanctos suos, et in eos qui convertúntur ad ipsum. Ps. Benedixísti, Dómine, terram tuam: avertísti captivitátem Iacob. (Ps. 84, 9 et 2)",
+      "melodia": "https://gradualromano.com.br/a/nosso-senhor-jesus-cristo-rei-do-universo-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Levantai, Senhor, nós vos pedimos, o ânimo dos vossos fiéis, para que, fazendo frutificar com solicitude a obra da salvação, recebam maiores auxílios de vossa paternal bondade. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Dn 6, 12-28",
+      "titulo": "Leitura da Profecia de Daniel",
+      "refrao": "",
+      "texto": "Naqueles dias, 12aproximaram-se os chefes do reino e encontraram Daniel orando e fazendo preces a seu Deus. 13Foram ter com o rei e falaram a propósito do decreto: “Ó rei, acaso não assinaste um decreto segundo o qual toda pessoa que, nos próximos trinta dias, dirija oração a qualquer divindade ou homem que não sejas tu, ó rei, seria atirada na cova dos leões?” O rei respondeu: “O que dizeis é verdade, como manda a lei dos medos e persas, e que não se pode violar”.\n\n14Então eles disseram perante o rei: “Daniel, um dos cativos de Judá, não fez caso de ti, ó rei, nem do decreto que assinaste, mas três vezes por dia ele faz suas preces e orações”. 15Ao ouvir isto, o rei ficou muito desapontado e tomou a resolução de salvar Daniel, empenhando-se em libertá-lo antes do pôr-do-sol. 16Mas aqueles homens instaram com o rei e disseram: “Não te esqueças, ó rei, de que é lei dos medos e persas que não se pode mudar nenhum decreto que o rei tenha promulgado”.\n\n17Então o rei deu ordem para buscar Daniel e lançá-lo na cova dos leões. E disse a ele: “O teu Deus, a quem prestas culto com perseverança, haverá de salvar-te”. 18Trouxeram uma pedra e colocaram-na sobre a boca da cova, que o rei marcou com seu anel e os dos grandes da corte, para que nada se tentasse contra Daniel. 19O rei retirou-se para o palácio e foi dormir sem cear, e não quis que lhe trouxessem comida; além disso, não conseguiu conciliar o sono. 20Ao raiar do dia, levantou-se o rei e foi apressadamente à cova dos leões; 21aproximando-se da cova, chamou por Daniel com voz aflita, e disse: “Daniel, servo do Deus vivo, teu Deus, a quem prestas culto com perseverança, pôde salvar-te dos leões?” 22E Daniel respondeu ao rei: “Ó rei, vive para sempre! 23O meu Deus enviou seu anjo e fechou a boca dos leões; os leões não me fizeram mal, porque, na presença dele foi provada a minha inocência; tampouco pratiquei qualquer crime contra ti, ó rei”. 24Com isso, alegrou-se grandemente o rei; e mandou tirar Daniel da cova; quando o retiraram, nenhuma lesão mostrava ele, porque acreditara em seu Deus.\n\n25O rei mandou vir os homens que acusaram Daniel e os fez lançar na cova dos leões, juntamente com seus filhos e suas mulheres; estes não tinham chegado ao fundo da cova, e já os leões caíam sobre eles, esmagando-lhes os ossos. 26Então o rei Dario escreveu a todos os povos, nações e línguas que habitavam a terra: “Que vossa paz se multiplique. 27Está decretado por mim que, em todo o território do meu império, todos respeitem e temam o Deus de Daniel: ele é o Deus vivo que permanece para sempre, seu reino não será destruído e seu poder durará eternamente; 28ele é o libertador e salvador, que opera sinais e maravilhas no céu e na terra. Foi ele quem salvou Daniel das garras dos leões!”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-27"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Dn 3, 68-70. 71-72. 73-74 (R. 59b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Louvai-o e exaltai-o pelos séculos sem fim!",
+      "texto": "Orvalhos e garoas, bendizei o Senhor! Geada e frio, bendizei o Senhor! Gelos e neves, bendizei o Senhor!\nNoites e dias, bendizei o Senhor! Luzes e trevas, bendizei o Senhor!\nRaios e nuvens, bendizei o Senhor! Ilhas e terra, bendizei o Senhor!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/T2iiWFUgiNU?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-27"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Ap 18, 1-2. 21-23; 19, 1-3. 9a",
+      "titulo": "Leitura do Livro do Apocalipse de São João",
+      "refrao": "",
+      "texto": "Leitura do Livro do Apocalipse de São João\n\nEu, João, 18, 1vi outro anjo descendo do céu. Tinha grande poder, e a terra ficou toda iluminada com a sua glória. 2Ele gritou com voz poderosa: “Caiu! Caiu Babilônia, a grande! Tornou-se morada de demônios, abrigo de todos os espíritos maus, abrigo de aves impuras e nojentas. 21Nessa hora, um anjo poderoso levantou uma pedra do tamanho de uma grande pedra de moinho e atirou-a ao mar, dizendo: “Com esta força será lançada Babilônia, a Grande Cidade, e nunca mais será encontrada. 22E o canto de harpistas e músicos, de flautistas e tocadores de trombeta, em ti nunca mais se ouvirá; e nenhum artista de arte alguma em ti jamais se encontrará; e o canto do moinho em ti nunca mais se ouvirá; 23e a luz da lâmpada em ti nunca mais brilhará; e a voz do esposo e da esposa em ti nunca mais se ouvirá, porque os teus comerciantes eram os grandes da terra, e com magia tu enfeitiçaste todas as nações. 19, 1Depois disso, ouvi um forte rumor, de uma grande multidão no céu, que clamava: “Aleluia! A salvação, a glória e o poder pertencem ao nosso Deus, 2porque seus julgamentos são verdadeiros e justos. Sim, Deus julgou a grande prostituta que corrompeu a terra com sua prostituição, e vingou nela o sangue dos seus servos”. 3E repetiram: “Aleluia! A fumaça dela fica subindo para toda a eternidade!” 9aE um anjo me disse: “Escreve: Felizes são os convidados para o banquete das núpcias do Cordeiro”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 99(100), 2. 3. 4. 5 (R. Ap 19, 9a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "São bem-aventurados os que foram convidados para a Ceia Nupcial das bodas do Cordeiro!",
+      "texto": "Aclamai o Senhor, ó terra inteira, servi ao Senhor com alegria, ide a ele cantando jubilosos!\nSabei que o Senhor, só ele, é Deus, Ele mesmo nos fez e somos seus, nós somos seu povo e seu rebanho.\nEntrai por suas portas dando graças, e em seus átrios com hinos de louvor; dai-lhe graças, seu nome bendizei!\nSim, é bom o Senhor e nosso Deus, sua bondade perdura para sempre, seu amor é fiel eternamente!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/3ELhHo5iCNo?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 21, 28",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Levantai vossa cabeça e olhai, pois a vossa redenção se aproxima!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 21, 20-28",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Naquele tempo, disse Jesus aos seus discípulos: 20“Quando virdes Jerusalém cercada de exércitos, ficai sabendo que a sua destruição está próxima. 21Então, os que estiverem na Judeia, devem fugir para as montanhas; os que estiverem no meio da cidade, devem afastar-se; os que estiverem no campo, não entrem na cidade. 22Pois esses dias são de vingança, para que se cumpra tudo o que dizem as Escrituras.\n\n23Infelizes das mulheres grávidas e daquelas que estiverem amamentando naqueles dias, pois haverá uma grande calamidade na terra e ira contra este povo. 24Serão mortos pela espada e levados presos para todas as nações, e Jerusalém será pisada pelos infiéis, até que o tempo dos pagãos se complete. 25Haverá sinais no sol, na lua e nas estrelas. Na terra, as nações ficarão angustiadas, com pavor do barulho do mar e das ondas. 26Os homens vão desmaiar de medo, só em pensar no que vai acontecer ao mundo, porque as forças do céu serão abaladas. 27Então eles verão o Filho do Homem, vindo numa nuvem com grande poder e glória. 28Quando estas coisas começarem a acontecer, levantai-vos e erguei a cabeça, porque a vossa libertação está próxima”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 91, 2",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Como é bom agradecermos ao Senhor e cantar salmos de louvor ao Deus Altíssimo!",
+      "textoLatim": "Bonum est confitéri Dómino, et psállere nómini tuo, Altíssime. (Ps. 91, 2)",
+      "melodia": "https://gradualromano.com.br/a/nosso-senhor-jesus-cristo-rei-do-universo-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Acolhei, Senhor, os sagrados dons que mandastes oferecer ao vosso nome; e, para que eles nos tornem agradáveis aos olhos da vossa paternal bondade, fazei-nos sempre obedecer a vossos mandamentos. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 116, 1. 2",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Cantai louvores ao Senhor, todas as gentes, pois comprovado é seu amor para conosco.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 28, 20",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Eis que estarei convosco todos os dias até o fim do mundo, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-27"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 121, 3. 4",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Jerusalém, cidade bem edificada num conjunto harmonioso; para lá sobem as tribos de Israel, as tribos do Senhor.",
+      "textoLatim": "Ierúsalem, quae aedificátur ut cívitas, cuius participátio eius in idípsum: illuc enim ascendérunt tribus, tribus Dómini, ad confiténdum nómini tuo, Dómine. (Ps. 121, 3. 4; ℣. Ps. 121, 1. 2. 5. 6. 7. 8. 9)",
+      "melodia": "https://gradualromano.com.br/a/nosso-senhor-jesus-cristo-rei-do-universo-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Deus todo-poderoso, nós vos pedimos, não permitais que se separem de vós aqueles a quem concedeis a alegria de participar da vossa vida. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-27"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-11-27",
+      "slot": "antifonas/coleta/oferendas/apos_comunhao",
+      "descricao": "As férias da 34ª semana (última do ano) usam antífonas e orações próprias da féria, distintas das da solenidade de Cristo Rei; o Gradual (melodia) aponta para os cantos de Cristo Rei."
+    }
+  ]
+}

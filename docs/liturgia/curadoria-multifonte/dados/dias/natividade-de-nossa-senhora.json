@@ -1,0 +1,281 @@
+{
+  "slug": "natividade-de-nossa-senhora",
+  "nome": "Natividade de Nossa Senhora",
+  "atualizadoEm": "2026-10-09",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Celebremos com júbilo o nascimento da Santa Virgem Maria, da qual nasceu o Sol da justiça, Cristo, nosso Deus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-08",
+        "2026-09-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR; Cf. LH: Sl 44",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Alegremo-nos todos no Senhor, celebrando este dia festivo em honra da Virgem Maria; os Anjos se alegram conosco e dão glória ao Filho de Deus. Sl. Transborda um poema do meu coração; vou cantar-vos, ó Rei, esta minha canção.",
+      "textoLatim": "Gaudeamus omnes in Dómino, diem festum celebrántes sub honóre Maríae Vírginis: de cuius festivitáte gaudent ángeli, et colláudant Fílium Dei. Ps. Eructávit cor meum verbum bonum: dico ego ópera mea regi. (Ps. 44, 2)",
+      "melodia": "https://gradualromano.com.br/a/natividade-de-nossa-senhora-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-08",
+        "2026-09-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Abri, Senhor, os tesouros da graça celeste para os vossos servos e servas e, assim como a maternidade de Maria foi a aurora da salvação, a festa do seu nascimento nos conceda o aumento da paz. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-08",
+        "2026-09-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mq 5, 1-4a",
+      "titulo": "Leitura da Profecia de Miquéias",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Miquéias\n\nAssim diz o Senhor: 1“Tu, Belém de Éfrata, pequenina entre os mil povoados de Judá, de ti há de sair aquele que dominará em Israel; sua origem vem de tempos remotos, desde os dias da eternidade. 2Deus deixará seu povo ao abandono, até ao tempo em que uma mãe der à luz; e o resto de seus irmãos se voltará para os filhos de Israel. 3Ele não recuará, apascentará com a força do Senhor e com a majestade do nome do Senhor seu Deus; os homens viverão em paz, pois ele agora estenderá o poder até aos confins da terra, 4ae ele mesmo será a Paz”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-08",
+        "2026-09-08"
+      ],
+      "observacao": "A Festa traz 2 opções de 1ª leitura (Mq 5 ou Rm 8).",
+      "opcao": 0
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Rm 8, 28-30",
+      "titulo": "Leitura da Carta de São Paulo aos Romanos",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Romanos\n\nIrmãos, 28sabemos que tudo contribui para o bem daqueles que amam a Deus, daqueles que são chamados para a salvação, de acordo com o projeto de Deus. 29Pois aqueles que Deus contemplou com seu amor desde sempre, a esses ele predestinou a serem conformes à imagem de seu Filho, para que este seja o primogênito numa multidão de irmãos. 30E aqueles que Deus predestinou, também os chamou. E aos que chamou, também os tornou justos; e aos que tornou justos, também os glorificou.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-08",
+        "2026-09-08"
+      ],
+      "observacao": "Segunda opção de 1ª leitura.",
+      "opcao": 1
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 70(71), 6; Sl 12(13), 6 (R. Is 61, 10)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Exulto de alegria no Senhor.",
+      "texto": "Sois meu apoio desde antes que eu nascesse, desde o seio maternal, o meu amparo: para vós o meu louvor eternamente!\nUma vez que confiei no vosso amor, meu coração, por vosso auxílio, rejubile, e que eu vos cante pelo bem que me fizestes!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/XFjmko9V0e8?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-08",
+        "2026-09-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Sois feliz, Virgem Maria, e mereceis todo louvor; pois de vós se levantou o Sol brilhante da justiça, que é Cristo, nosso Deus, pelo qual nós fomos salvos!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-08",
+        "2026-09-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 1, 1-16. 18-23",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\n[1Livro da origem de Jesus Cristo, filho de Davi, filho de Abraão.2Abraão gerou Isaac; Isaac gerou Jacó; Jacó gerou Judá e seus irmãos.3Judá gerou Farés e Zara, cuja mãe era Tamar. Farés gerou Esrom; Esrom gerou Aram;4Aram gerou Aminadab; Aminadab gerou Naasson; Naasson gerou Salmon;5Salmon gerou Booz, cuja mãe era Raab. Booz gerou Obed, cuja mãe era Rute. Obed gerou Jessé.6Jessé gerou o rei Davi. Davi gerou Salomão, daquela que tinha sido a mulher de Urias.7Salomão gerou Roboão; Roboão gerou Abias; Abias gerou Asa;8Asa gerou Josafá; Josafá gerou Jorão; Jorão gerou Ozias;9Ozias gerou Jotão; Jotão gerou Acaz; Acaz gerou Ezequias;10Ezequias gerou Manassés; Manassés gerou Amon; Amon gerou Josias.11Josias gerou Jeconias e seus irmãos, no tempo do exílio na Babilônia.12Depois do exílio na Babilônia, Jeconias gerou Salatiel; Salatiel gerou Zorobabel;13Zorobabel gerou Abiud; Abiud gerou Eliaquim; Eliaquim gerou Azor;14Azor gerou Sadoc; Sadoc gerou Aquim; Aquim gerou Eliud;15Eliud gerou Eleazar; Eleazar gerou Matã; Matã gerou Jacó.16Jacó gerou José, o esposo de Maria, da qual nasceu Jesus, que é chamado o Cristo.]\n\n18A origem de Jesus Cristo foi assim: Maria, sua mãe, estava prometida em casamento a José, e, antes de viverem juntos, ela ficou grávida pela ação do Espírito Santo.\n\n19José, seu marido, era justo e, não querendo denunciá-la, resolveu abandonar Maria, em segredo. 20Enquanto José pensava nisso, eis que o anjo do Senhor apareceu-lhe, em sonho, e lhe disse: “José, Filho de Davi, não tenhas medo de receber Maria como tua esposa, porque ela concebeu pela ação do Espírito Santo. 21Ela dará à luz um filho, e tu lhe darás o nome de Jesus, pois ele vai salvar o seu povo dos seus pecados”.\n\n22Tudo isso aconteceu para se cumprir o que o Senhor havia dito pelo profeta: 23“Eis que a virgem conceberá e dará à luz um filho. Ele será chamado pelo nome de Emanuel, que significa: Deus está conosco”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-08",
+        "2026-09-08"
+      ],
+      "observacao": "Forma breve (Mt 1, 18-23) omite o trecho entre colchetes (genealogia)."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Sois feliz, ó Virgem Maria, que trouxestes o criador do universo; gerastes aquele que vos fez e permaneceis Virgem para sempre. Aleluia!",
+      "textoLatim": "Beáta es, Virgo María, quae ómnium portásti Creatórem: genuísti qui te fecit, et in aetérnum pérmanes Virgo.",
+      "melodia": "https://gradualromano.com.br/a/natividade-de-nossa-senhora-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-08",
+        "2026-09-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas (opção 1)",
+      "refrao": "",
+      "texto": "Socorra-nos, ó Pai, a humanidade do vosso Unigênito que, ao nascer da Virgem, não diminuiu, mas consagrou a integridade da Mãe. Fazei que ele, apagando os nossos pecados, vos torne aceitável a nossa oferenda. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-08",
+        "2026-09-08"
+      ],
+      "observacao": "A Festa traz 2 opções de Sobre as Oferendas."
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas (opção 2)",
+      "refrao": "",
+      "texto": "Celebrando com júbilo o nascimento da Santíssima Virgem Maria, apresentamos, Senhor, os nossos dons e humildemente vos suplicamos: socorra-nos a humanidade do vosso Filho que se dignou assumir da Virgem a nossa natureza humana. Ele que vive e reina pelos séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-08",
+        "2026-09-08"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Is 7, 14; Mt 1, 21",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "A Virgem dará à luz um filho, que salvará o seu povo dos seus pecados.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-08",
+        "2026-09-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Lc 1, 48-49",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Desde agora as gerações hão de chamar-me de bendita. O Poderoso fez por mim maravilhas e Santo é o seu nome.",
+      "textoLatim": "Beátam me dicent omnes generatiónes, quia fecit mihi magna qui potens est. (Luc. 1, 48. 49; ℣. Cant. Magnificat: Luc. 1, 46-47. 50. 51. 52. 53. 54. 55)",
+      "melodia": "https://gradualromano.com.br/a/natividade-de-nossa-senhora-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-08",
+        "2026-09-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Exulte, Senhor, a vossa Igreja que renovastes com os sagrados mistérios, pois nos alegramos pelo nascimento da Santíssima Virgem Maria, que foi para o mundo inteiro esperança e aurora da salvação. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-08",
+        "2026-09-08"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

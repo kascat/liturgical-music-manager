@@ -1,0 +1,277 @@
+{
+  "slug": "tc-s32-seg",
+  "nome": "Segunda-feira da 32ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 87, 3",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Chegue até vós a minha súplica; inclinai vosso ouvido à minha prece.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-10",
+        "2023-11-13"
+      ],
+      "observacao": "Extensão do 32º Domingo do TC (féria)."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 87, 3; Cf. LH: Sl 87, 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Chegue até vós a minha súplica; inclinai vosso ouvido à minha prece. Sl. A vós clamo, Senhor, sem cessar, todo o dia, e de noite se eleva até vós meu gemido.",
+      "textoLatim": "Intret orátio mea in conspéctu tuo: inclína aurem tuam ad precem meam Dómine. Ps. Dómine Deus salútis meae: in die clamávi, et nocte coram te. (Ps. 87, 3 et 2)",
+      "melodia": "https://gradualromano.com.br/a/32o-domingo-do-tempo-comum-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-10",
+        "2023-11-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Deus de poder e misericórdia, afastai de nós todo obstáculo para que, inteiramente disponíveis, nos dediquemos ao vosso serviço. Por nosso Senhor Jesus Cristo, vosso Filho, na unidade do Espírito Santo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-10",
+        "2023-11-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sb 1, 1-7",
+      "titulo": "Leitura do Livro da Sabedoria",
+      "refrao": "",
+      "texto": "Início do Livro da Sabedoria\n\n1Amai a justiça, vós que governais a terra; tende bons sentimentos para com o Senhor e procurai-o com simplicidade de coração. 2Ele se deixa encontrar pelos que não exigem provas, e se manifesta aos que nele confiam. 3Pois os pensamentos perversos afastam de Deus; e seu poder, posto à prova, confunde os insensatos. 4A Sabedoria não entra numa alma que trama o mal nem mora num corpo sujeito ao pecado. 5O espírito santo, que a ensina, foge da astúcia, afasta-se dos pensamentos insensatos e retrai-se quando sobrevém a injustiça. 6Com efeito, a Sabedoria é o espírito que ama os homens, mas não deixa sem castigo quem blasfema com seus próprios lábios, pois Deus é testemunha dos seus pensamentos, investiga seu coração segundo a verdade e mantém-se à escuta da sua língua; 7porque o espírito do Senhor enche toda a terra, mantém unidas todas as coisas e tem conhecimento de tudo o que se diz.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-10",
+        "2023-11-13"
+      ],
+      "observacao": "Ferial I — confirmada no lecionário (2023 féria pura)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 138(139), 1-3. 4-6. 7-8. 9-10 (R. 24b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Conduzi-me no caminho para a vida, ó Senhor!",
+      "texto": "Senhor, vós me sondais e conheceis, sabeis quando me sento ou me levanto; de longe penetrais meus pensamentos, percebeis quando me deito e quando eu ando, os meus caminhos vos são todos conhecidos.\nA palavra nem chegou à minha língua, e já, Senhor, a conheceis inteiramente. Por detrás e pela frente me envolveis; pusestes sobre mim a vossa mão. Esta verdade é por demais maravilhosa, é tão sublime que não posso compreendê-la.\nEm que lugar me ocultarei de vosso espírito? E para onde fugirei de vossa face? Se eu subir até os céus, ali estais; se eu descer até o abismo, estais presente.\nSe a aurora me emprestar as suas asas, para eu voar e habitar no fim dos mares; mesmo lá vai me guiar a vossa mão e segurar-me com firmeza a vossa destra.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/K9m1OVitjzg?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-10",
+        "2023-11-13"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Tt 1, 1-9",
+      "titulo": "Início da Carta de São Paulo a Tito",
+      "refrao": "",
+      "texto": "Início da Carta de São Paulo a Tito\n\n1Paulo, servo de Deus e apóstolo de Jesus Cristo, para levar os eleitos de Deus à fé e a conhecerem a verdade da piedade 2que se apoia na esperança da vida eterna. Deus, que não mente, havia prometido esta vida desde os tempos antigos, 3e, no tempo marcado, manifestou a sua palavra por meio do anúncio que me foi confiado por ordem de Deus nosso Salvador. 4A Tito, meu legítimo filho na fé comum, graça e paz da parte de Deus Pai e de Jesus Cristo nosso Salvador. 5Eu deixei-te em Creta, para organizares o que ainda falta e constituíres presbíteros em cada cidade, conforme o que te ordenei: 6todo candidato deve ser irrepreensível, marido de uma só mulher, com filhos crentes, e não acusados de levianos e insubordinados. 7Porque é preciso que o epíscopo seja irrepreensível, como administrador posto por Deus. Não seja arrogante nem irascível nem dado ao vinho nem turbulento nem cobiçoso de lucros desonestos, 8mas hospitaleiro, amigo do bem, ponderado, justo, piedoso, continente, 9firmemente empenhado no ensino fiel da doutrina, de sorte que seja capaz de exortar com sã doutrina e refutar os contraditores.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-11-07"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 23",
+      "titulo": "Salmo Responsorial",
+      "refrao": "É assim a geração dos que buscam vossa face, ó Senhor, Deus de Israel.",
+      "texto": "Ao Senhor pertence a terra e o que ela encerra, o mundo inteiro com os seres que o povoam; porque ele a tornou firme sobre os mares, e sobre as águas a mantém inabalável.\n“Quem subirá até o monte do Senhor, quem ficará em sua santa habitação?” “Quem tem mãos puras e inocente coração, quem não dirige sua mente para o crime.\nSobre este desce a bênção do Senhor e a recompensa de seu Deus e Salvador”. “É assim a geração dos que o procuram, e do Deus de Israel buscam a face”.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/MfhaYJXIPeM?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-11-07"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Fl 2, 15d. 16a",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Como astros no mundo brilheis, pregando a Palavra da vida!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-10",
+        "2023-11-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 17, 1-6",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 1Jesus disse a seus discípulos: “É inevitável que aconteçam escândalos. Mas ai daquele que produz escândalos! 2Seria melhor para ele que lhe amarrassem uma pedra de moinho no pescoço e o jogassem no mar, do que escandalizar um desses pequeninos. 3Prestai atenção: se o teu irmão pecar, repreende-o. Se ele se converter, perdoa-lhe. 4Se ele pecar contra ti sete vezes num só dia, e sete vezes vier a ti, dizendo: ‘Estou arrependido’, tu deves perdoá-lo”.\n\n5Os apóstolos disseram ao Senhor: “Aumenta a nossa fé!” 6O Senhor respondeu: “Se vós tivésseis fé, mesmo pequena como um grão de mostarda, poderíeis dizer a esta amoreira: ‘Arranca-te daqui e planta-te no mar’, e ela vos obedeceria”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-10",
+        "2023-11-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Lançai, ó Deus, sobre o nosso sacrifício um olhar de perdão e de paz, para que, celebrando a paixão do vosso Filho, possamos viver o seu mistério. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-10",
+        "2023-11-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 22, 1-2",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "O Senhor é o pastor que me conduz, não me falta coisa alguma. Pelos prados e campinas verdejantes ele me leva a descansar.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-10",
+        "2023-11-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 24, 35",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Os discípulos reconheceram o Senhor Jesus ao partir o pão.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-10",
+        "2023-11-13"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 22, 1. 2",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "O Senhor é meu pastor, nada me falta; em verdes pastagens me faz repousar. Ele me leva até águas tranquilas e refaz as minhas forças.",
+      "textoLatim": "Dominus regit me, et nihil mihi déerit: in loco páscuae ibi me collocávit: super aquam refectiónis educávit me. (Ps. 22, 1. 2; ℣. Ps. 22, 3b. 4ab. 4cd. 5ab. 5cd. 6ab. 6cd)",
+      "melodia": "https://gradualromano.com.br/a/32o-domingo-do-tempo-comum-comunhao-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-10",
+        "2023-11-13"
+      ],
+      "observacao": "Corresponde à opção 1."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Fortificados por este alimento sagrado, nós vos damos graças, ó Deus, e imploramos a vossa clemência; fazei que perseverem na sinceridade do vosso amor aqueles que fortalecestes pela infusão do Espírito Santo. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-10",
+        "2023-11-13"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

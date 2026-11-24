@@ -1,0 +1,141 @@
+{
+  "slug": "tc-s10-seg",
+  "nome": "Segunda-feira da 10ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-09",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Rs 17, 1-6",
+      "titulo": "Leitura do Primeiro Livro dos Reis",
+      "refrao": "",
+      "texto": "Leitura do Primeiro Livro dos Reis\n\nNaqueles dias, 1o profeta Elias, tesbita de Tesbi de Galaad, disse a Acab: “Pela vida do Senhor, o Deus de Israel, a quem sirvo, não haverá nestes anos nem orvalho nem chuva, senão quando eu disser!”\n\n2E a palavra do Senhor foi dirigida a Elias nestes termos: 3“Parte daqui e toma a direção do oriente. Vai esconder-te junto à torrente de Carit, que está defronte ao Jordão. 4Lá beberás da torrente. E eu ordenei aos corvos que te deem alimento”. 5Elias partiu e fez como o Senhor lhe tinha ordenado, e foi morar junto à torrente de Carit, que está defronte do Jordão. 6Os corvos traziam-lhe pão e carne, tanto de manhã como de tarde, e ele bebia da torrente.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-06-10",
+        "2026-06-08"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 120(121), 1-2. 3-4. 5-6. 7-8 (R. cf. 2)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Do Senhor é que me vem o meu socorro, do Senhor que fez o céu e fez a terra!",
+      "texto": "Eu levanto os meus olhos para os montes: de onde pode vir o meu socorro? “Do Senhor é que me vem o meu socorro, do Senhor que fez o céu e fez a terra!”\nEle não deixa tropeçarem os meus pés, e não dorme quem te guarda e te vigia. Oh! não! ele não dorme nem cochila, aquele que é o guarda de Israel!\nO Senhor é o teu guarda, o teu vigia, é uma sombra protetora à tua direita. Não vai ferir-te o sol durante o dia, nem a lua através de toda a noite.\nO Senhor te guardará de todo o mal, ele mesmo vai cuidar da tua vida! Deus te guarda na partida e na chegada. Ele te guarda desde agora e para sempre!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/UdSc5ZBQ908?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-06-10",
+        "2026-06-08"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "2Cor 1, 1-7",
+      "titulo": "Início da Segunda Carta de São Paulo aos Coríntios",
+      "refrao": "",
+      "texto": "Início da Segunda Carta de São Paulo aos Coríntios\n\n1Paulo, apóstolo de Jesus Cristo por vontade de Deus e o irmão Timóteo, à Igreja de Deus que está em Corinto e a todos os santos que se encontram em toda a Acaia: 2para vós, graça e paz da parte de Deus, nosso Pai, e do Senhor Jesus Cristo.\n\n3Bendito seja o Deus e Pai de nosso Senhor Jesus Cristo, o Pai das misericórdias e Deus de toda consolação. 4Ele nos consola em todas as nossas aflições, para que, com a consolação que nós mesmos recebemos de Deus, possamos consolar os que se acham em toda e qualquer aflição.\n\n5Pois, à medida que os sofrimentos de Cristo crescem para nós, cresce também a nossa consolação por Cristo. 6Se estamos em aflições, é para a vossa consolação e salvação; se somos consolados, é para a vossa consolação. E essa consolação sustenta a vossa paciência em meio aos mesmos sofrimentos que nós também padecemos.\n\n7E a nossa esperança a vosso respeito é firme, pois sabemos que, assim como participais dos nossos sofrimentos, participais também da nossa consolação.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-06-07"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 33(34), 2-3. 4-5. 6-7. 8-9 (R. 9a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Provai e vede quão suave é o Senhor!",
+      "texto": "Bendirei o Senhor Deus em todo o tempo, seu louvor estará sempre em minha boca. Minha alma se gloria no Senhor; que ouçam os humildes e se alegrem!\nComigo engrandecei ao Senhor Deus, exaltemos todos juntos o seu nome! Todas as vezes que o busquei, ele me ouviu, e de todos os temores me livrou.\nContemplai a sua face e alegrai-vos, e vosso rosto não se cubra de vergonha! Este infeliz gritou a Deus, e foi ouvido, e o Senhor o libertou de toda angústia.\nO anjo do Senhor vem acampar ao redor dos que o temem, e os salva. Provai e vede quão suave é o Senhor! Feliz o homem que tem nele o seu refúgio!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/FRvaEbf05Ow?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-06-07"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 5, 12a",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Alegrai-vos, vós todos, porque grande há de ser a recompensa nos céus que um dia tereis!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-06-10",
+        "2026-06-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 5, 1-12",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 1vendo Jesus as multidões, subiu ao monte e sentou-se. Os discípulos aproximaram-se, 2e Jesus começou a ensiná-los:\n\n3“Bem-aventurados os pobres em espírito, porque deles é o Reino dos Céus. 4Bem-aventurados os aflitos, porque serão consolados.\n\n5Bem-aventurados os mansos, porque possuirão a terra. 6Bem-aventurados os que têm fome e sede de justiça, porque serão saciados.\n\n7Bem-aventurados os misericordiosos, porque alcançarão misericórdia. 8Bem-aventurados os puros de coração, porque verão a Deus.\n\n9Bem-aventurados os que promovem a paz, porque serão chamados filhos de Deus. 10Bem-aventurados os que são perseguidos por causa da justiça, porque deles é o Reino dos Céus. 11Bem-aventurados sois vós, quando vos injuriarem e perseguirem, e, mentindo, disserem todo tipo de mal contra vós, por causa de mim. 12Alegrai-vos e exultai, porque será grande a vossa recompensa nos céus. Do mesmo modo perseguiram os profetas que vieram antes de vós.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-06-10",
+        "2026-06-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 5, 8-10",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Bem-aventurados os puros no coração, porque verão a Deus. Bem-aventurados os que promovem a paz, porque serão chamados filhos de Deus. Bem-aventurados os que são perseguidos por causa da justiça, porque deles é o reino dos céus.",
+      "textoLatim": "Beáti mundo corde, quóniam ipsi Deum vidébunt: beáti pacífici, quóniam fílii Dei vocabúntur: beáti qui persecutiónem patiúntur propter iustítiam, quóniam ipsórum est regnum caelórum. (Mt. 5, 8. 9. 10; ℣. Ps. 33)",
+      "melodia": "https://gradualromano.com.br/a/10o-domingo-do-tempo-comum-comunhao-feria-2-custom-2",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-08"
+      ],
+      "observacao": "Gradual próprio da féria (2ª feira), distinto da antífona da comunhão do domingo."
+    }
+  ],
+  "divergencias": []
+}

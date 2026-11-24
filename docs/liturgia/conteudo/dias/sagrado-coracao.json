@@ -1,0 +1,556 @@
+{
+  "slug": "sagrado-coracao",
+  "nome": "Sagrado Coração de Jesus",
+  "atualizadoEm": "2026-10-16",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 32, 11. 19",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Os desígnios do Coração do Senhor perduram de geração em geração, para da morte libertar as suas vidas e alimentá-los quando é tempo de penúria.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-27",
+        "2026-06-12"
+      ],
+      "observacao": "Fonte traz 'Cf. SI 32, 11. 19' (typo de Sl); corrigido para Sl 32, 11. 19."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 32, 11. 19; Cf. LH: Sl 32, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Os desígnios do Coração do Senhor perduram de geração em geração, para da morte libertar as suas vidas e alimentá-los quando é tempo de penúria. Sl. Ó justos, alegrai-vos no Senhor! Aos retos fica bem glorificá-lo.",
+      "textoLatim": "Cogitationes Cordis eius in generatióne et generatiónem: ut éruat a morte ánimas eórum et alat eos in fame. Ps. Exsultáte, iusti, in Dómino, rectos decet collaudátio. (Ps. 32, 11. 19 et 1)",
+      "melodia": "https://gradualromano.com.br/a/sagrado-coracao-de-jesus-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-27",
+        "2026-06-12"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus todo-poderoso, alegrando-nos com a solenidade do Coração do vosso amado Filho, recordamos os grandes benefícios do seu amor para conosco. Concedei que mereçamos receber desta fonte divina uma torrente de graças. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-27",
+        "2026-06-12"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta (opção 2)",
+      "refrao": "",
+      "texto": "Ó Deus, no Coração do vosso Filho ferido por nossos pecados vos dignais em vossa misericórdia abrir-nos infinitos tesouros de amor. Concedei, nós vos pedimos,que, prestando-lhe nossa fervorosa homenagem de piedade, cumpramos também o dever de uma digna reparação. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-27",
+        "2026-06-12"
+      ],
+      "observacao": "Segunda opção da coleta na fonte.",
+      "opcao": 1
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Dt 7, 6-11",
+      "titulo": "Leitura do Livro do Deuteronômio",
+      "refrao": "",
+      "texto": "Leitura do Livro do Deuteronômio\n\nMoisés falou ao povo, dizendo: 6“Tu és um povo consagrado ao Senhor teu Deus. O Senhor teu Deus te escolheu dentre todos os povos da terra, para seres o seu povo preferido. 7O Senhor se afeiçoou a vós e vos escolheu, não por serdes mais numerosos que os outros povos – na verdade sois o menor de todos – 8mas, sim, porque o Senhor vos amou e quis cumprir o juramento que fez a vossos pais. Foi por isso que o Senhor vos fez sair com mão poderosa, e vos resgatou da casa da escravidão, das mãos do Faraó, rei do Egito.\n\n9Saberás, pois, que o Senhor teu Deus é o único Deus, um Deus fiel, que guarda a aliança e a misericórdia até mil gerações, para aqueles que o amam e observam seus mandamentos; 10mas castiga diretamente aquele que o odeia, fazendo-o perecer; e não o deixa esperar: mas dá-lhe imediatamente o castigo merecido. 11Guarda, pois, os mandamentos, as leis e os decretos que hoje te prescrevo, pondo-os em prática”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-12"
+      ],
+      "observacao": "Leitura própria do ciclo A (varia por ciclo: B = Os 11 / C = Ez 34). Confirmada igual em 2023-06-16 (ciclo A)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Sl 102(103), 1-2. 3-4. 6-7. 8. 10 (R. 17)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O amor do Senhor Deus por quem o teme, é de sempre e perdura para sempre.",
+      "texto": "Bendize, ó minha alma, ao Senhor, e todo o meu ser, seu santo nome! Bendize, ó minha alma, ao Senhor, não te esqueças de nenhum de seus favores!\nPois ele te perdoa toda culpa, e cura toda a tua enfermidade; da sepultura ele salva a tua vida e te cerca de carinho e compaixão.\nO Senhor realiza obras de justiça e garante o direito aos oprimidos; revelou os seus caminhos a Moisés, e aos filhos de Israel, seus grandes feitos.\nO Senhor é indulgente, é favorável, é paciente, é bondoso e compassivo. Não nos trata como exigem nossas faltas, nem nos pune em proporção às nossas culpas.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/VMVbveSHqGQ?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-12"
+      ],
+      "observacao": "Salmo do ciclo A."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "1Jo 4, 7-16",
+      "titulo": "Leitura da Primeira Carta de São João",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São João\n\nCaríssimos, amemo-nos uns aos outros, porque o amor vem de Deus e todo aquele que ama nasceu de Deus e conhece Deus. 8Quem não ama, não chegou a conhecer Deus, pois Deus é amor. 9Foi assim que o amor de Deus se manifestou entre nós: Deus enviou o seu Filho único ao mundo, para que tenhamos vida por meio dele. 10Nisto consiste o amor: não fomos nós que amamos a Deus, mas foi ele que nos amou e enviou o seu Filho como vítima de reparação pelos nossos pecados. 11Caríssimos, se Deus nos amou assim, nós também devemos amar-nos uns aos outros. 12Ninguém jamais viu a Deus. Se nos amamos uns aos outros, Deus permanece conosco e seu amor é plenamente realizado entre nós.\n\n13A prova de que permanecemos com ele, e ele conosco, é que ele nos deu o seu Espírito. 14E nós vimos, e damos testemunho, que o Pai enviou o seu Filho como Salvador do mundo. 15Todo aquele que proclama que Jesus é o Filho de Deus, Deus permanece com ele, e ele com Deus. 16E nós conhecemos o amor que Deus tem para conosco, e acreditamos nele. Deus é amor: quem permanece no amor, permanece com Deus, e Deus permanece com ele.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-12"
+      ],
+      "observacao": "Segunda leitura do ciclo A (varia por ciclo)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Mt 11, 29ab",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Tomai sobre vós o meu jugo e de mim aprendei, que sou de manso e humilde coração.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-12"
+      ],
+      "observacao": "Aclamação do ciclo A."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Mt 11, 25-30",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, Jesus pôs-se a dizer: “Eu te louvo, ó Pai, Senhor do céu e da terra, porque escondeste estas coisas aos sábios e entendidos e as revelaste aos pequeninos. 26Sim, Pai, porque assim foi do teu agrado. 27Tudo me foi entregue por meu Pai, e ninguém conhece o Filho, senão o Pai, e ninguém conhece o Pai, senão o Filho e aquele a quem o Filho o quiser revelar. 28Vinde a mim todos vós que estais cansados e fatigados sob o peso dos vossos fardos, e eu vos darei descanso. 29Tomai sobre vós o meu jugo e aprendei de mim, porque sou manso e humilde de coração, e vós encontrareis descanso. 30Pois o meu jugo é suave e o meu fardo é leve”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-12"
+      ],
+      "observacao": "Evangelho do ciclo A (B = Jo 19,31-37; C = Lc 15,3-7). Confirmado igual em 2023-06-16 (ciclo A)."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Ez 34, 11-16",
+      "titulo": "Leitura da Profecia de Ezequiel",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Ezequiel\n\nAssim diz o Senhor Deus: “Vede! Eu mesmo vou procurar minhas ovelhas e tomar conta delas. 12Como o pastor toma conta do rebanho, de dia, quando se encontra no meio das ovelhas dispersas, assim vou cuidar de minhas ovelhas e vou resgatá-las de todos os lugares em que forem dispersadas num dia de nuvens e escuridão. 13Vou retirar minhas ovelhas do meio dos povos e recolhê-las do meio dos países para conduzi-las à sua terra. Vou apascentar as ovelhas sobre os montes de Israel, nos vales dos riachos e em todas as regiões habitáveis do país. 14Vou apascentá-las em boas pastagens e nos altos montes de Israel estará o seu abrigo. Ali repousarão em prados verdejantes e pastarão em férteis pastagens sobre os montes de Israel. 15Eu mesmo vou apascentar as minhas ovelhas e fazê-las repousar — oráculo do Senhor Deus —. 16Vou procurar a ovelha perdida, reconduzir a extraviada, enfaixar a da perna quebrada, fortalecer a doente, e vigiar a ovelha gorda e forte. Vou apascentá-las conforme o direito”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-27"
+      ],
+      "observacao": "Leitura própria do ciclo C (B = Os 11 / A = Dt 7)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Sl 22(23), 1-3a. 3b-4. 5. 6 (R. 1)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor é o pastor que me conduz; não me falta coisa alguma.",
+      "texto": "O Senhor é o pastor que me conduz; não me falta coisa alguma. Pelos prados e campinas verdejantes ele me leva a descansar. Para as águas repousantes me encaminha, e restaura as minhas forças.\nEle me guia no caminho mais seguro, pela honra do seu nome. Mesmo que eu passe pelo vale tenebroso, nenhum mal eu temerei. Estais comigo com bastão e com cajado, eles me dão a segurança!\nPreparais à minha frente uma mesa, bem à vista do inimigo; com óleo vós ungis minha cabeça, e o meu cálice transborda.\nFelicidade e todo bem hão de seguir-me, por toda a minha vida; e, na casa do Senhor, habitarei pelos tempos infinitos.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/W7_15SwXUbk?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-27"
+      ],
+      "observacao": "Salmo do ciclo C."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Rm 5, 5b-11",
+      "titulo": "Leitura da Carta de São Paulo aos Romanos",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Romanos\n\nIrmãos, 5bO amor de Deus foi derramado em nossos corações pelo Espírito que nos foi dado. 6Com efeito, quando éramos ainda fracos, Cristo morreu pelos ímpios, no tempo marcado. 7Dificilmente alguém morrerá por um justo; por uma pessoa muito boa, talvez alguém se anime a morrer. 8Pois bem, a prova de que Deus nos ama é que Cristo morreu por nós, quando éramos ainda pecadores. 9Muito mais agora, que já estamos justificados pelo sangue de Cristo, seremos salvos da ira por ele. 10Quando éramos inimigos de Deus, fomos reconciliados com ele pela morte do seu Filho; quanto mais agora, estando já reconciliados, seremos salvos por sua vida! 11Ainda mais: Nós nos gloriamos em Deus, por nosso Senhor Jesus Cristo. É por ele que, já desde o tempo presente, recebemos a reconciliação.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-27"
+      ],
+      "observacao": "Segunda leitura do ciclo C."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Mt 11, 29ab",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Tomai sobre vós o meu jugo e de mim aprendei, que sou de manso e humilde coração.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-27"
+      ],
+      "observacao": "Aclamação apresentada no ciclo C (mesmo texto do ciclo A)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 10, 14",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Eu sou o bom pastor. Conheço minhas ovelhas e elas me conhecem.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-27"
+      ],
+      "observacao": "Segunda aclamação apresentada como alternativa na fonte.",
+      "opcao": 1
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Lc 15, 3-7",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo: 3Jesus contou aos escribas e fariseus esta parábola: 4“Se um de vós tem cem ovelhas e perde uma, não deixa as noventa e nove no deserto, e vai atrás daquela que se perdeu, até encontrá-la? 5Quando a encontra, coloca-a nos ombros com alegria, 6e, chegando a casa, reúne os amigos e vizinhos, e diz: ‘Alegrai-vos comigo! Encontrei a minha ovelha que estava perdida!’ 7Eu vos digo: Assim haverá no céu mais alegria por um só pecador que se converte, do que por noventa e nove justos que não precisam de conversão”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-27"
+      ],
+      "observacao": "Evangelho do ciclo C (A = Mt 11,25-30; B = Jo 19,31-37)."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Os 11, 1. 3-4. 8c-9",
+      "titulo": "Leitura da Profecia de Oséias",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Oséias\n\nAssim diz o Senhor: 1“Quando Israel era criança, eu já o amava, e desde o Egito chamei meu filho. 3Ensinei Efraim a dar os primeiros passos, tomei-o em meus braços, mas eles não reconheceram que eu cuidava deles. 4Eu os atraía com laços de humanidade, com laços de amor; era para eles como quem leva uma criança ao colo, e rebaixava-me a dar-lhes de comer.\n\n8cMeu coração comove-se no íntimo e arde de compaixão. 9Não darei largas à minha ira, não voltarei a destruir Efraim, eu sou Deus, e não homem; o santo no meio de vós, e não me servirei do terror”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-06-11",
+        "2024-06-07"
+      ],
+      "observacao": "Leitura própria do ciclo B (A = Dt 7 / C = Ez 34)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Is 12, 2-3. 4bcd. 5-6 (R. 3)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Com alegria bebereis do manancial da salvação.",
+      "texto": "Eis o Deus, meu Salvador, eu confio e nada temo; o Senhor é minha força, meu louvor e salvação.\nCom alegria bebereis no manancial da salvação, e direis naquele dia: “Dai louvores ao Senhor, invocai seu santo nome, anunciai suas maravilhas, entre os povos proclamai que seu nome é o mais sublime.\nLouvai cantando ao nosso Deus, que fez prodígios e portentos, publicai em toda a terra suas grandes maravilhas! Exultai cantando alegres, habitantes de Sião, porque é grande em vosso meio o Deus Santo de Israel!”",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/oE8qGwD4ZNk?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-06-11",
+        "2024-06-07"
+      ],
+      "observacao": "Salmo do ciclo B: Cântico de Isaías (Is 12) usado como salmo responsorial."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Ef 3, 8-12. 14-19",
+      "titulo": "Leitura da Carta de São Paulo aos Efésios",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Efésios\n\nIrmãos, 8eu, que sou o último de todos os santos, recebi esta graça de anunciar aos pagãos a insondável riqueza de Cristo 9e de mostrar a todos como Deus realiza o mistério desde sempre escondido nele, o criador do universo.\n\n10Assim, doravante, as autoridades e poderes nos céus conhecem, graças à Igreja, a multiforme sabedoria de Deus, 11de acordo com o desígnio eterno que ele executou em Jesus Cristo, nosso Senhor. 12Em Cristo nós temos, pela fé nele, a liberdade de nos aproximarmos de Deus com toda a confiança. 14É por isso que dobro os joelhos diante do Pai, 15de quem toda e qualquer família recebe seu nome, no céu e sobre a terra. 16Que ele vos conceda, segundo a riqueza da sua glória, serdes robustecidos, por seu Espírito, quanto ao homem interior; 17que ele faça habitar, pela fé, Cristo em vossos corações, e que estejais enraizados e fundados no amor. 18Tereis assim a capacidade de compreender, com todos os santos, qual a largura, o comprimento, a altura, a profundidade, 19e de conhecer o amor de Cristo, que ultrapassa todo conhecimento, a fim de que sejais cumulados até receber toda a plenitude de Deus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-06-11",
+        "2024-06-07"
+      ],
+      "observacao": "Segunda leitura do ciclo B."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Mt 11, 29ab",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Tomai sobre vós o meu jugo e de mim aprendei, que sou de manso e humilde coração.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-06-11",
+        "2024-06-07"
+      ],
+      "observacao": "Aclamação do ciclo B (mesmo texto dos ciclos A/C). A fonte traz ainda a alternativa 1Jo 4, 10b."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Jo 19, 31-37",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\n31Era o dia da preparação para a Páscoa. Os judeus queriam evitar que os corpos ficassem na cruz durante o sábado, porque aquele sábado era dia de festa solene. Então pediram a Pilatos que mandasse quebrar as pernas aos crucificados e os tirasse da cruz.\n\n32Os soldados foram e quebraram as pernas de um e, depois, do outro que foram crucificados com Jesus. 33Ao se aproximarem de Jesus, e vendo que já estava morto, não lhe quebraram as pernas; 34mas um soldado abriu-lhe o lado com uma lança, e logo saiu sangue e água.\n\n35Aquele que viu, dá testemunho, e seu testemunho é verdadeiro; e ele sabe que fala a verdade, para que vós também acrediteis. 36Isso aconteceu para que se cumprisse a Escritura, que diz: “Não quebrarão nenhum dos seus ossos”. 37E outra Escritura ainda diz: “Olharão para aquele que transpassaram”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-06-11",
+        "2024-06-07"
+      ],
+      "observacao": "Evangelho do ciclo B (A = Mt 11,25-30; C = Lc 15,3-7)."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 68, 21",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "O insulto me partiu o coração; não suportei, desfaleci de tanta dor! Eu esperei que alguém de mim tivesse pena, mas foi em vão, pois a ninguém pude encontrar; procurei quem me aliviasse e não achei!",
+      "textoLatim": "Impropérium exspectávit Cor meum et misériam, et sustínui qui simul contristarétur et non fuit; consolántem me quaesívi et non invéni. (Ps. 68, 21)",
+      "melodia": "https://gradualromano.com.br/a/sagrado-coracao-de-jesus-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-27",
+        "2026-06-12"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, nós vos pedimos, olhai para o inefável amor do Coração do vosso amado Filho, a fim de que nossa oferenda vos seja agradável e sirva de reparação pelos nossos pecados. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-27",
+        "2026-06-12"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 7, 37-38",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Assim diz o Senhor: Se alguém tem sede, venha a mim e beba. Aquele que crê em mim, rios de água viva jorrarão do seu interior.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-27",
+        "2026-06-12"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 19, 34",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Um soldado abriu-lhe o lado com uma lança, e logo saiu sangue e água.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-27",
+        "2026-06-12"
+      ],
+      "observacao": "Segunda opção do Missal na fonte.",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Jo 19, 34",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Um soldado abriu-lhe o lado com uma lança, e logo saiu sangue e água.",
+      "textoLatim": "Unus mílitum láncea latus eius apéruit, et contínuo exívit sanguis et aqua. (Io. 19, 34; ℣. Ps 88, 2. 3. 6. 15. 18. 25. 29. 34. 35)",
+      "melodia": "https://gradualromano.com.br/a/sagrado-coracao-de-jesus-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-27",
+        "2026-06-12"
+      ],
+      "observacao": "Corresponde à opção 2."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "ad libitum",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 33, 9",
+      "titulo": "Antífona da Comunhão (à vontade, opção 1)",
+      "refrao": "",
+      "texto": "Provai e vede quão suave é o Senhor! Feliz o homem que tem nele o seu refúgio!",
+      "textoLatim": "Gustáte et vidéte, quóniam suávis est Dóminus: beátus vir, que sperat in eo. (Ps. 33, 9; ℣. 33, praeter ℣. 9)",
+      "melodia": "https://gradualromano.com.br/a/sagrado-coracao-de-jesus-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-27",
+        "2026-06-12"
+      ],
+      "observacao": "Antífona 'à vontade' (ad libitum)."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "ad libitum 2",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Lc 15, 10",
+      "titulo": "Antífona da Comunhão (à vontade, opção 2)",
+      "refrao": "",
+      "texto": "Haverá alegria entre os Anjos de Deus por um só pecador que se converte.",
+      "textoLatim": "Dico vobis, gáudim est ángelis Dei super uno peccatóre paeniténtiam agénte. (Lc. 15, 10; ℣. Ps. 31, 1. 2. 3. 4. 5ab. 7. 8. 10. 11)",
+      "melodia": "https://gradualromano.com.br/a/sagrado-coracao-de-jesus-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-27",
+        "2026-06-12"
+      ],
+      "observacao": "Segunda antífona 'à vontade' (ad libitum) da fonte."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor, o sacramento da caridade nos inflame de santo amor; e assim, sempre atraídos ao vosso Filho, aprendamos a reconhecê-lo em nossos irmãos. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-27",
+        "2026-06-12"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-06-12",
+      "slot": "antifona_entrada",
+      "descricao": "Fonte traz 'Cf. SI 32, 11. 19' (typo de Sl). Corrigido para 'Cf. Sl 32, 11. 19'."
+    },
+    {
+      "data": "2026-06-12",
+      "slot": "leitura/salmo/segunda_leitura/aclamacao/evangelho",
+      "descricao": "Solenidade com leituras próprias que variam por ciclo (A = Dt 7 / Sl 102 / 1Jo 4 / Mt 11; B = Os 11 / Is 12 / Ef 3 / Jo 19; C = Ez 34 / Sl 22 / Rm 5 / Lc 15). Registrado o ciclo A. A féria tc-s10-sex foi suprimida neste ano."
+    },
+    {
+      "data": "2025-06-27",
+      "slot": "leitura/salmo/segunda_leitura/aclamacao/evangelho",
+      "descricao": "Solenidade do Sagrado Coração no ciclo C (2025): Ez 34 / Sl 22 / Rm 5 / Lc 15. Adicionados itens do ciclo C (2026 registrou o ciclo A)."
+    }
+  ]
+}

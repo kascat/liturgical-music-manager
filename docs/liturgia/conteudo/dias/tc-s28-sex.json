@@ -1,0 +1,118 @@
+{
+  "slug": "tc-s28-sex",
+  "nome": "Sexta-feira da 28ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Rm 4, 1-8",
+      "titulo": "Leitura da Carta de São Paulo aos Romanos",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Romanos\n\nIrmãos, 1que vantagem diremos ter obtido Abraão, nosso pai segundo a carne? 2Pois se Abraão se tornou justo em virtude das obras, está aí seu motivo de glória... mas não perante Deus! 3Com efeito, o que diz a Escritura? “Abraão creu em Deus, e isso lhe foi creditado como justiça”. 4Ora, para quem faz um trabalho, o salário não é creditado como um presente gratuito, mas como uma dívida. 5Porém, para a pessoa que, em vez de fazer um trabalho, crê naquele que torna justo o ímpio, a sua fé lhe é creditada como atestado de justiça. 6É assim que Davi declara feliz o homem a quem Deus credita a justiça independentemente das obras: 7“Felizes aqueles cujas transgressões foram remidas e cujos pecados foram perdoados; 8feliz o homem do qual Deus não leva em conta o pecado”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-17"
+      ],
+      "observacao": "Ferial I. Variante II pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 31(32), 1-2. 5. 11 (R. cf. 7)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Vós sois para mim proteção e refúgio, eu canto bem alto a vossa salvação.",
+      "texto": "Feliz o homem que foi perdoado e cuja falta já foi encoberta! Feliz o homem a quem o Senhor não olha mais como sendo culpado, e em cuja alma não há falsidade!\nEu confessei, afinal, meu pecado, e minha falta vos fiz conhecer. Disse: “Eu irei confessar meu pecado!” E perdoastes, Senhor, minha falta.\nRegozijai-vos, ó justos, em Deus, e no Senhor exultai de alegria! Corações retos, cantai jubilosos!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/OZGjv5oI7Is?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-17"
+      ],
+      "observacao": "Ferial I. Variante II pendente."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 32, 22",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Sobre nós venha, Senhor, a vossa graça, da mesma forma que em vós nós esperamos!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 12, 1-7",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 1milhares de pessoas se reuniram, a ponto de uns pisarem os outros. Jesus começou a falar, primeiro a seus discípulos: “Tomai cuidado com o fermento dos fariseus, que é a hipocrisia. 2Não há nada de escondido, que não venha a ser revelado, e não há nada de oculto que não venha a ser conhecido. 3Portanto, tudo o que tiverdes dito na escuridão, será ouvido à luz do dia; e o que tiverdes pronunciado ao pé do ouvido, no quarto, será proclamado sobre os telhados.\n\n4Pois bem, meus amigos, eu vos digo: não tenhais medo daqueles que matam o corpo, não podendo fazer mais do que isto. 5Vou mostrar-vos a quem deveis temer: temei aquele que, depois de tirar a vida, tem o poder de lançar-vos no inferno. Sim, eu vos digo, a este temei. 6Não se vendem cinco pardais por uma pequena quantia? No entanto, nenhum deles é esquecido por Deus. 7Até mesmo os cabelos de vossa cabeça estão todos contados. Não tenhais medo! Vós valeis mais do que muitos pardais”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-17"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Ef 1, 11-14",
+      "titulo": "Leitura da Carta de São Paulo aos Efésios",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Efésios\n\nIrmãos, 11em Cristo nós recebemos a nossa parte. Segundo o projeto daquele que conduz tudo conforme a decisão de sua vontade, nós fomos predestinados 12a sermos, para o louvor de sua glória, os que de antemão colocaram a sua esperança em Cristo. 13Nele também vós ouvistes a palavra da verdade, o evangelho que vos salva. Nele, ainda, acreditastes e fostes marcados com o selo do Espírito prometido, o Espírito Santo, 14o que é o penhor da nossa herança para a redenção do povo que ele adquiriu, para o louvor da sua glória.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-10-14"
+      ],
+      "observacao": "Ferial II (ano par). O PT em 2024 (18/10, São Lucas) traz a festa; leitura ferial recuperada da ocorrência de 2022 (14/10)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 32",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Feliz o povo que o Senhor escolheu por sua herança!",
+      "texto": "Ó justos, alegrai-vos no Senhor! Aos retos fica bem glorificá-lo. Dai graças ao Senhor ao som da harpa, na lira de dez cordas celebrai-o!\nPois reta é a palavra do Senhor, e tudo o que ele faz merece fé. Deus ama o direito e a justiça, transborda em toda a terra a sua graça.\nFeliz o povo cujo Deus é o Senhor, e a nação que escolheu por sua herança! Dos altos céus o Senhor olha e observa; ele se inclina para olhar todos os homens.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/tEf9cpdVDZ0?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-10-14"
+      ],
+      "observacao": "Ferial II (ano par). O PT (formato antigo) traz apenas “Sl 32” como referência."
+    }
+  ],
+  "divergencias": []
+}

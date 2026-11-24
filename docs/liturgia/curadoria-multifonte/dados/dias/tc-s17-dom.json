@@ -1,0 +1,471 @@
+{
+  "slug": "tc-s17-dom",
+  "nome": "Domingo da 17ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 67, 6-7. 36",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Deus habita em seu santuário, reúne os fiéis em sua casa; ele mesmo dá vigor e força a seu povo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-26"
+      ],
+      "observacao": "Base da extensão das férias da 17ª semana."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 67, 6-7. 36; Cf. LH: Sl 67, 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Deus habita em seu santuário, reúne os fiéis em sua casa; ele mesmo dá vigor e força a seu povo. Sl. Eis que Deus se põe de pé, e os inimigos se dispersam! Fogem longe de sua face os que odeiam o Senhor!",
+      "textoLatim": "Deus in loco sancto suo: Deus, qui inhabitáre facit unánimes in domo: ipse dabit virtútem et fortitúdinem plebi suae. Ps. Exsúrgat Deus, et dissipéntur inimíci eius: et fúgiant, qui odérunt eum, a fácie eius. (Ps. 67, 6. 7. 36 et 2)",
+      "melodia": "https://gradualromano.com.br/a/17o-domingo-do-tempo-comum-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, amparo dos que em vós esperam, sem vós nada tem valor, nada é santo. Multiplicai em nós a vossa misericórdia para que, conduzidos por vós usemos agora de tal modo os bens temporais que possamos aderir desde já aos bens eternos. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "1Rs 3, 5. 7-12",
+      "titulo": "Leitura do Primeiro Livro dos Reis",
+      "refrao": "",
+      "texto": "Leitura do Primeiro Livro dos Reis\n\nNaqueles dias, 5em Gabaon, o Senhor apareceu a Salomão, em sonho, durante a noite, e lhe disse: “Pede o que desejas, e eu te darei”.\n\n7E Salomão disse: “Senhor meu Deus, tu fizeste reinar o teu servo em lugar de Davi, meu pai. Mas eu não passo de um adolescente, que não sabe ainda como governar. 8Além disso, teu servo está no meio do teu povo eleito, povo tão numeroso que não se pode contar ou calcular. 9Dá, pois, ao teu servo, um coração compreensivo, capaz de governar o teu povo e de discernir entre o bem e o mal. Do contrário, quem poderá governar este teu povo tão numeroso?”\n\n10Esta oração de Salomão agradou ao Senhor. 11E Deus disse a Salomão: “Já que pediste esses dons e não pediste para ti longos anos de vida, nem riquezas, nem a morte de teus inimigos, mas sim sabedoria para praticar a justiça, 12vou satisfazer o teu pedido; dou-te um coração sábio e inteligente, como nunca houve outro igual antes de ti, nem haverá depois de ti”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Gn 18, 20-32",
+      "titulo": "Leitura do Livro do Gênesis",
+      "refrao": "",
+      "texto": "Leitura do Livro do Gênesis\n\nNaqueles dias, 20o Senhor disse a Abraão: “O clamor contra Sodoma e Gomorra cresceu, e agravou-se muito o seu pecado. 21Vou descer para verificar se as suas obras correspondem ou não ao clamor que chegou até mim”.\n\n22Partindo dali, os homens dirigiram-se a Sodoma, enquanto Abraão ficou na presença do Senhor.\n\n23Então, aproximando-se, disse Abraão: “Vais realmente exterminar o justo com o ímpio? 24Se houvesse cinquenta justos na cidade, acaso irias exterminá-los? Não pouparias o lugar por causa dos cinquenta justos que ali vivem? 25Longe de ti agir assim, fazendo morrer o justo com o ímpio, como se o justo fosse igual ao ímpio. Longe de ti! O juiz de toda a terra não faria justiça?”\n\n26O Senhor respondeu: “Se eu encontrasse em Sodoma cinquenta justos, pouparia por causa deles a cidade inteira”. 27Abraão prosseguiu dizendo: “Estou sendo atrevido em falar a meu Senhor, eu, que sou pó e cinza. 28Se dos cinquenta justos faltassem cinco, destruirias por causa dos cinco a cidade inteira?” O Senhor respondeu: “Não destruiria, se achasse ali quarenta e cinco justos”.\n\n29Insistiu ainda Abraão e disse: “E se houvesse quarenta?”\n\nEle respondeu: “Por causa dos quarenta, não o faria”.\n\n30Abraão tornou a insistir: “Não se irrite o meu Senhor, se ainda falo. E se houvesse apenas trinta justos?” Ele respondeu: “Também não o faria, se encontrasse trinta”.\n\n31Tornou Abraão a insistir: “Já que me atrevi a falar a meu Senhor, e se houver vinte justos?”\n\nEle respondeu: “Não a iria destruir por causa dos vinte”.\n\n32Abraão disse: “Que o meu Senhor não se irrite, se eu falar só mais uma vez: e se houvesse apenas dez?” Ele respondeu: “Por causa dos dez, não a destruiria”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Sl 137(138), 1-2a. 2bc-3. 6-7ab. 7c.8 (R. 3a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Naquele dia em que gritei, vós me escutastes, ó Senhor!",
+      "texto": "Ó Senhor, de coração eu vos dou graças, porque ouvistes as palavras dos meus lábios! Perante os vossos anjos vou cantar-vos e ante o vosso templo vou prostrar-me.\nEu agradeço vosso amor, vossa verdade, porque fizestes muito mais que prometestes; naquele dia em que gritei, vós me escutastes e aumentastes o vigor da minha alma.\nAltíssimo é o Senhor, mas olha os pobres, e de longe reconhece os orgulhosos. Se no meio da desgraça eu caminhar, vós me fazeis tornar à vida novamente; quando os meus perseguidores me atacarem e com ira investirem contra mim, estendereis o vosso braço em meu auxílio e havereis de me salvar com vossa destra.\nCompletai em mim a obra começada; ó Senhor, vossa bondade é para sempre! Eu vos peço: não deixeis inacabada esta obra que fizeram vossas mãos!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/S8id3Nu94BU?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Cl 2, 12-14",
+      "titulo": "Leitura da Carta de São Paulo aos Colossenses",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Colossenses\n\nIrmãos: 12Com Cristo fostes sepultados no batismo; com ele também fostes ressuscitados por meio da fé no poder de Deus, que ressuscitou a Cristo dentre os mortos.\n\n13Ora, vós estáveis mortos por causa dos vossos pecados, e vossos corpos não tinham recebido a circuncisão, até que Deus vos trouxe para a vida, junto com Cristo, e a todos nós perdoou os pecados. 14Existia contra nós uma conta a ser paga, mas ele a cancelou, apesar das obrigações legais, e a eliminou, pregando-a na cruz.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Rm 8, 15bc",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Recebestes o Espírito de adoção; é por ele que clamamos: Abá, Pai!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Lc 11, 1-13",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nJesus estava rezando num certo lugar. Quando terminou, um de seus discípulos pediu-lhe: “Senhor, ensina-nos a rezar, como também João ensinou a seus discípulos”.\n\n2Jesus respondeu: “Quando rezardes, dizei: ‘Pai, santificado seja o teu nome. Venha o teu Reino. 3Dá-nos a cada dia o pão de que precisamos, 4e perdoa-nos os nossos pecados, pois nós também perdoamos a todos os nossos devedores; e não nos deixes cair em tentação’”.\n\n5E Jesus acrescentou: “Se um de vós tiver um amigo e for procurá-lo à meia-noite e lhe disser: ‘Amigo, empresta-me três pães, 6porque um amigo meu chegou de viagem e nada tenho para lhe oferecer’, 7e se o outro responder lá de dentro: ‘Não me incomodes! Já tranquei a porta, e meus filhos e eu já estamos deitados; não me posso levantar para te dar os pães’; 8eu vos declaro: mesmo que o outro não se levante para dá-los porque é seu amigo, vai levantar-se ao menos por causa da impertinência dele e lhe dará quanto for necessário.\n\n9Portanto, eu vos digo: pedi e recebereis; procurai e encontrareis; batei e vos será aberto. 10Pois quem pede, recebe; quem procura, encontra; e, para quem bate, se abrirá.\n\n11Será que algum de vós, que é pai, se o filho lhe pedir um peixe, lhe dará uma cobra? 12Ou ainda, se pedir um ovo, lhe dará um escorpião?\n\n13Ora, se vós, que sois maus, sabeis dar coisas boas aos vossos filhos, quanto mais o Pai do Céu dará o Espírito Santo aos que o pedirem!”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Sl 118(119), 57. 72. 76-77. 127-128. 129-130 (R. 97a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Como eu amo, Senhor, a vossa lei, vossa palavra!",
+      "texto": "É esta a parte que escolhi por minha herança: observar vossas palavras, ó Senhor! A lei de vossa boca, para mim, vale mais do que milhões em ouro e prata.\nVosso amor seja um consolo para mim, conforme a vosso servo prometestes. Venha a mim o vosso amor e viverei, porque tenho em vossa lei o meu prazer!\nPor isso amo os mandamentos que nos destes, mais que o ouro, muito mais que o ouro fino! Por isso eu sigo bem direito as vossas leis, detesto todos os caminhos da mentira.\nMaravilhosos são os vossos testemunhos, eis por que meu coração os observa! Vossa palavra, ao revelar-se, me ilumina, ela dá sabedoria aos pequeninos.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/37-PjwetPlU?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Rm 8, 28-30",
+      "titulo": "Leitura da Carta de São Paulo aos Romanos",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Romanos\n\nIrmãos: 28Sabemos que tudo contribui para o bem daqueles que amam a Deus, daqueles que são chamados para a salvação, de acordo com o projeto de Deus. 29Pois aqueles que Deus contemplou com seu amor desde sempre, a esses ele predestinou a serem conformes a imagem de seu Filho, para que este seja o primogênito numa multidão de irmãos. 30E aqueles que Deus predestinou, também os chamou. E aos que chamou, também os tornou justos; e aos que tornou justos, também os glorificou.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Mt 11, 25",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Eu te louvo, ó Pai Santo, Deus do céu, Senhor da terra: os mistérios do teu Reino aos pequenos, Pai, revelas!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Mt 13, 44-52",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, disse Jesus a seus discípulos: 44“O Reino dos Céus é como um tesouro escondido no campo. Um homem o encontra e o mantém escondido. Cheio de alegria, ele vai, vende todos os seus bens e compra aquele campo. 45O Reino dos Céus também é como um comprador que procura pérolas preciosas. 46Quando encontra uma pérola de grande valor, ele vai, vende todos os seus bens e compra aquela pérola. 47O Reino dos Céus é ainda como uma rede lançada ao mar e que apanha peixes de todo tipo. 48Quando está cheia, os pescadores puxam a rede para a praia, sentam-se e recolhem os peixes bons em cestos e jogam fora os que não prestam.\n\n49Assim acontecerá no fim dos tempos: os anjos virão para separar os homens maus dos que são justos, 50e lançarão os maus na fornalha de fogo. E aí haverá choro e ranger de dentes.\n\n51Compreendestes tudo isso?” Eles responderam: “Sim”.\n\n52Então Jesus acrescentou: “Assim, pois, todo o mestre da Lei, que se torna discípulo do Reino dos Céus, é como um pai de família que tira do seu tesouro coisas novas e velhas”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 29, 2. 3",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Eu vos exalto, ó Senhor, pois me livrastes, e não deixastes rir de mim meus inimigos! Senhor, clamei por vós, pedindo ajuda, e vós, meu Deus, me devolvestes a saúde!",
+      "textoLatim": "Exaltábo te Dómine, quóniam suscepísti me, nec delectásti inimícos meos super me: Dómine clamávi ad te, et sanásti me. (Ps. 29, 2. 3)",
+      "melodia": "https://gradualromano.com.br/a/17o-domingo-do-tempo-comum-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Aceitai, Senhor, nós vos pedimos, os dons que recebemos de vossa generosidade e agora vos apresentamos, para que estes santos mistérios, pelo poder da vossa graça nos santifiquem na vida presente e nos conduzam à felicidade eterna. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 102, 2",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Bendize, ó minha alma, ao Senhor, não te esqueças de nenhum de seus favores!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 5, 7-8",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Bem-aventurados os misericordiosos, porque alcançarão misericórdia. Bem-aventurados os puros de coração, porque verão a Deus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-26"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 13, 45-46",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "O reino dos céus é como um negociante que procura pérolas preciosas; tendo encontrado uma de grande valor, vendeu todos os seus bens e a comprou.",
+      "textoLatim": "Simile est regnum caelórum hómini negotiatóri, quaerénti bonas margarítas: invénta una pretiósa margaríta, dedit ómnia sua, et comparávit eam. (Mt. 13, 45. 46; ℣. Ps. 33)",
+      "melodia": "https://gradualromano.com.br/a/17o-domingo-do-tempo-comum-comunhao-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Cf. MR: Lc 11, 9; Cf. MR: Mt 7, 8",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Pedi e recebereis; procurai e encontrareis; batei e vos será aberto. Todo aquele que pede, recebe; quem procura, encontra; e a quem bate, a porta será aberta.",
+      "textoLatim": "Petite, et accipiétis: quaérite, et inveniétis: pulsáte, et aperiétur vobis: omnis enim qui petit, áccipit: et qui quaerit, ínvenit: pulsánti aperiétur, allelúia. (Lc. 11, 9. 10; cf. Mt. 7, 7. 8 et 10, 1; ℣. Ps. 30, 2. 3ab. 3cd. 4. 5. 6. 8ab. 25)",
+      "melodia": "https://gradualromano.com.br/a/17o-domingo-do-tempo-comum-comunhao-c",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-27"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Recebemos, Senhor, o divino sacramento, memorial perpétuo da paixão do vosso Filho. Concedei, nós vos pedimos, que sirva para nossa salvação o que ele mesmo nos deixou em seu inefável amor. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-07-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "2Rs 4, 42-44",
+      "titulo": "Leitura do Segundo Livro dos Reis",
+      "refrao": "",
+      "texto": "Leitura do Segundo Livro dos Reis\n\nNaqueles dias, 42veio também um homem de Baal-Salisa, trazendo em seu alforje para Eliseu, o homem de Deus, pães dos primeiros frutos da terra: eram vinte pães de cevada e trigo novo. E Eliseu disse: “Dá ao povo para que coma”.\n\n43Mas o seu servo respondeu-lhe: “Como vou distribuir tão pouco para cem pessoas?” Eliseu disse outra vez: “Dá ao povo para que coma; pois assim diz o Senhor: ‘Comerão e ainda sobrará’”.\n\n44O homem distribuiu e ainda sobrou, conforme a palavra do Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-07-28",
+        "2021-07-25"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Sl 144",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Saciai os vossos filhos, ó Senhor!",
+      "texto": "Que vossas obras, ó Senhor, vos glorifiquem, e os vossos santos com louvores vos bendigam! Narrem a glória e o esplendor do vosso reino e saibam proclamar vosso poder!\n\nTodos os olhos, ó Senhor, em vós esperam e vós lhes dais no tempo certo o alimento; vós abris a vossa mão prodigamente e saciais todo ser vivo com fartura.\n\nÉ justo o Senhor em seus caminhos, é santo em toda obra que ele faz. Ele está perto da pessoa que o invoca, de todo aquele que o invoca lealmente.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/o2M9Ac_gY6Y?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-07-28",
+        "2021-07-25"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Ef 4, 1-6",
+      "titulo": "Leitura da Carta de São Paulo aos Efésios",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Efésios\n\nIrmãos: 1Eu, prisioneiro no Senhor, vos exorto a caminhardes de acordo com a vocação que recebestes: 2com toda a humildade e mansidão, suportai-vos uns aos outros com paciência, no amor.\n\n3Aplicai-vos a guardar a unidade do espírito pelo vínculo da paz. 4Há um só Corpo e um só Espírito, como também é uma só a esperança à qual fostes chamados.\n\n5Há um só Senhor, uma só fé, um só batismo, 6um só Deus e Pai de todos, que reina sobre todos, age por meio de todos e permanece em todos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-07-28",
+        "2021-07-25"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Lc 7, 16",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Um grande profeta surgiu, surgiu e entre nós se mostrou; é Deus que seu povo visita, seu povo, meu Deus visitou!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-07-28",
+        "2021-07-25"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Jo 6, 1-15",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\nNaquele tempo, 1Jesus foi para o outro lado do mar da Galileia, também chamado de Tiberíades.\n\n2Uma grande multidão o seguia, porque via os sinais que ele operava a favor dos doentes. 3Jesus subiu ao monte e sentou-se aí, com os seus discípulos. 4Estava próxima a Páscoa, a festa dos judeus.\n\n5Levantando os olhos, e vendo que uma grande multidão estava vindo ao seu encontro, Jesus disse a Filipe: “Onde vamos comprar pão para que eles possam comer?” 6Disse isso para pô-lo à prova, pois ele mesmo sabia muito bem o que ia fazer.\n\n7Filipe respondeu: “Nem duzentas moedas de prata bastariam para dar um pedaço de pão a cada um”.\n\n8Um dos discípulos, André, o irmão de Simão Pedro, disse: 9“Está aqui um menino com cinco pães de cevada e dois peixes. Mas o que é isso para tanta gente?”\n\n10Jesus disse: “Fazei sentar as pessoas”. Havia muita relva naquele lugar, e lá se sentaram, aproximadamente, cinco mil homens.\n\n11Jesus tomou os pães, deu graças e distribuiu-os aos que estavam sentados, tanto quanto queriam. E fez o mesmo com os peixes.\n\n12Quando todos ficaram satisfeitos, Jesus disse aos discípulos: “Recolhei os pedaços que sobraram, para que nada se perca!”\n\n13Recolheram os pedaços e encheram doze cestos com as sobras dos cinco pães, deixadas pelos que haviam comido. 14Vendo o sinal que Jesus tinha realizado, aqueles homens exclamavam: “Este é verdadeiramente o Profeta, aquele que deve vir ao mundo”.\n\n15Mas, quando notou que estavam querendo levá-lo para proclamá-lo rei, Jesus retirou-se de novo, sozinho, para o monte.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-07-28",
+        "2021-07-25"
+      ],
+      "observacao": "Ciclo B."
+    }
+  ],
+  "divergencias": []
+}

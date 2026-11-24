@@ -1,0 +1,456 @@
+{
+  "slug": "tc-s23-dom",
+  "nome": "Domingo da 23ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 118, 137. 124",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Vós sois justo, na verdade, ó Senhor, e os vossos julgamentos são corretos. Conforme o vosso amor, Senhor, tratai-me.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-07",
+        "2026-09-06"
+      ],
+      "observacao": "Base da extensão das férias da 23ª semana."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 118, 137. 124; Cf. LH: Sl 118, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Vós sois justo, na verdade, ó Senhor, e os vossos julgamentos são corretos. Conforme o vosso amor, Senhor, tratai-me. Sl. Feliz o homem sem pecado em seu caminho, que na lei do Senhor Deus vai progredindo!",
+      "textoLatim": "Iustus es Dómine, et rectum iudícium tuum: fac cum servo tuo secúndum misericórdiam tuam. Ps. Beáti immaculáti in via: qui ámbulant in lege Dómini. (Ps. 118, 137. 124 et 1)",
+      "melodia": "https://gradualromano.com.br/a/23o-domingo-do-tempo-comum-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-07",
+        "2026-09-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, olhai com bondade os que redimistes e adotastes como filhos e filhas, e concedei aos que creem no Cristo a verdadeira liberdade e a herança eterna. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-07",
+        "2026-09-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Ez 33, 7-9",
+      "titulo": "Leitura da Profecia de Ezequiel",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Ezequiel\n\nAssim diz o Senhor: 7“Quanto a ti, filho do homem, eu te estabeleci como vigia para a casa de Israel. Logo que ouvires alguma palavra de minha boca, tu os deves advertir em meu nome. 8Se eu disser ao ímpio que ele vai morrer, e tu não lhe falares, advertindo-o a respeito de sua conduta, o ímpio vai morrer por própria culpa, mas eu te pedirei contas da sua morte.\n\n9Mas, se advertires o ímpio a respeito de sua conduta, para que se arrependa, e ele não se arrepender, o ímpio morrerá por própria culpa, porém, tu salvarás tua vida”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Sb 9, 13-18",
+      "titulo": "Leitura do Livro da Sabedoria",
+      "refrao": "",
+      "texto": "Leitura do Livro da Sabedoria\n\nQual é o homem que pode conhecer os desígnios de Deus? Ou quem pode imaginar o desígnio do Senhor?\n\n14Na verdade, os pensamentos dos mortais são tímidos e nossas reflexões incertas: 15porque o corpo corruptível torna pesada a alma, e tenda de argila oprime a mente que pensa. 16Mal podemos conhecer o que há na terra, e com muito custo compreendemos o que está ao alcance de nossas mãos; quem, portanto, investigará o que há nos céus? 17Acaso alguém teria conhecido o teu desígnio, sem que lhe desses Sabedoria e do alto lhe enviasses teu santo espírito? 18Só assim se tornaram retos os caminhos dos que estão na terra, e os homens aprenderam o que te agrada, e pela Sabedoria foram salvos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-07"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Sl 94(95), 1-2. 6-7. 8-9 (R. 8)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Não fecheis o coração, ouvi, hoje, a voz de Deus!",
+      "texto": "Vinde, exultemos de alegria no Senhor, aclamemos o Rochedo que nos salva! Ao seu encontro caminhemos com louvores, e com cantos de alegria o celebremos!\nVinde, adoremos e prostremo-nos por terra, e ajoelhemos ante o Deus que nos criou! Porque ele é o nosso Deus, nosso Pastor, e nós somos o seu povo e seu rebanho, as ovelhas que conduz com sua mão.\nOxalá ouvísseis hoje a sua voz: “Não fecheis os corações como em Meriba, como em Massa, no deserto, aquele dia, em que outrora vossos pais me provocaram, apesar de terem visto as minhas obras”.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/1BGaZi9EVlk?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Sl 89(90), 3-4. 5-6. 12-13. 14. 17 (R. 1)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Vós fostes, ó Senhor, um refúgio para nós.",
+      "texto": "Vós fazeis voltar ao pó todo mortal, quando dizeis: “Voltai ao pó, filhos de Adão!” Pois mil anos para vós são como ontem, qual vigília de uma noite que passou.\nEles passam como o sono da manhã, são iguais à erva verde pelos campos: De manhã ela floresce vicejante, mas à tarde é cortada e logo seca.\nEnsinai-nos a contar os nossos dias, e dai ao nosso coração sabedoria! Senhor, voltai-vos! Até quando tardareis? Tende piedade e compaixão de vossos servos!\nSaciai-nos de manhã com vosso amor, e exultaremos de alegria todo o dia! Que a bondade do Senhor e nosso Deus repouse sobre nós e nos conduza! Tornai fecundo, ó Senhor, nosso trabalho.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/dFZSFRDRBjw?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-07"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Rm 13, 8-10",
+      "titulo": "Leitura da Carta de São Paulo aos Romanos",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Romanos\n\nIrmãos: 8não fiqueis devendo nada a ninguém, a não ser o amor mútuo, pois quem ama o próximo está cumprindo a Lei.\n\n9De fato, os mandamentos: “Não cometerás adultério”, “Não matarás”, “Não roubarás”, “Não cobiçarás”, e qualquer outro mandamento, se resumem neste: “Amarás ao teu próximo como a ti mesmo”. 10O amor não faz nenhum mal contra o próximo. Portanto, o amor é o cumprimento perfeito da Lei.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Fm 9b-10. 12-17",
+      "titulo": "Leitura da Carta de São Paulo a Filêmon",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo a Filêmon\n\nCaríssimo: 9bEu, Paulo, velho como estou, e agora também prisioneiro de Cristo Jesus, 10faço-te um pedido em favor do meu filho, que fiz nascer para Cristo na prisão, Onésimo. 12Eu o estou mandando de volta para ti. Ele é como se fosse o meu próprio coração. 13Gostaria de tê-lo comigo, a fim de que fosse teu representante para cuidar de mim nesta prisão, que eu devo ao Evangelho. 14Mas, eu não quis fazer nada sem o teu parecer, para que a tua bondade não seja forçada, mas espontânea. 15Se ele te foi retirado por algum tempo, talvez seja para que o tenhas de volta para sempre, 16já não como escravo, mas, muito mais do que isso, como um irmão querido, muitíssimo querido para mim quanto mais ele o for para ti, tanto como pessoa humana quanto como irmão no Senhor. 17Assim, se estás em comunhão de fé comigo, recebe-o como se fosse a mim mesmo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-07"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "2Cor 5, 19",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "O Senhor reconciliou o mundo em Cristo, confiando-nos sua Palavra; a Palavra da reconciliação, a Palavra que hoje, aqui, nos salva.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Sl 118, 135",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Fazei brilhar vosso semblante ao vosso servo e ensinai-me vossas leis e mandamentos!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-07"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Mt 18, 15-20",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, Jesus disse a seus discípulos: 15“Se o teu irmão pecar contra ti, vai corrigi-lo, mas em particular, a sós contigo! Se ele te ouvir, tu ganhaste o teu irmão. 16Se ele não te ouvir, toma contigo mais uma ou duas pessoas, para que toda a questão seja decidida sob a palavra de duas ou três testemunhas. 17Se ele não vos der ouvido, dize-o à Igreja. Se nem mesmo à Igreja ele ouvir, seja tratado como se fosse um pagão ou um pecador público.\n\n18Em verdade vos digo, tudo o que ligardes na terra será ligado no céu, e tudo o que desligardes na terra será desligado no céu.\n\n19De novo, eu vos digo: se dois de vós estiverem de acordo na terra sobre qualquer coisa que quiserem pedir, isso lhes será concedido por meu Pai que está nos céus. 20Pois, onde dois ou três estiverem reunidos em meu nome, eu estou aí, no meio deles”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Lc 14, 25-33",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 25grandes multidões acompanhavam Jesus. Voltando-se, ele lhes disse: 26“Se alguém vem a mim, mas não se desapega de seu pai e sua mãe, sua mulher e seus filhos, seus irmãos e suas irmãs e até da sua própria vida, não pode ser meu discípulo. 27Quem não carrega sua cruz e não caminha atrás de mim, não pode ser meu discípulo. 28Com efeito, qual de vós, querendo construir uma torre, não se senta primeiro e calcula os gastos, para ver se tem o suficiente para terminar? Caso contrário, 29ele vai lançar o alicerce e não será capaz de acabar. E todos os que virem isso começarão a caçoar, dizendo: 30‘Este homem começou a construir e não foi capaz de acabar!’\n\n31Ou ainda: Qual o rei que ao sair para guerrear com outro, não se senta primeiro e examina bem se com dez mil homens poderá enfrentar o outro que marcha contra ele com vinte mil? 32Se ele vê que não pode, enquanto o outro rei ainda está longe, envia mensageiros para negociar as condições de paz. 33Do mesmo modo, portanto, qualquer um de vós, se não renunciar a tudo o que tem, não pode ser meu discípulo!”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-07"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Dn 9, 4. (2.) 17. 19",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Orei ao Senhor meu Deus, eu, Daniel, confessando: escuta a oração e as súplicas do teu servo, mostra a tua face sobre o teu Santuário. Perdoa, Senhor! Pois teu nome foi invocado sobre a cidade e sobre o teu povo.",
+      "textoLatim": "Orávi Deum meum ego Dániel, dicens: exáudi, Dómine, preces servi tui: illúmina fáciem tuam super sanctuárium tuum: et propítius inténde pópulum istum, super quem invocátum est nomen tuum, Deus. (Dan. 9, 4. (2.) 17. 19)",
+      "melodia": "https://gradualromano.com.br/a/23o-domingo-do-tempo-comum-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-07",
+        "2026-09-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Ó Deus, fonte da verdadeira piedade e da paz, concedei que vos honremos dignamente nesta celebração e, pela fiel participação nos sagrados mistérios, sejam reforçados os laços que nos unem. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-07",
+        "2026-09-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 41, 2-3",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Assim como a corça suspira pelas águas correntes, suspira igualmente minh'alma por vós, ó meu Deus! Minha alma tem sede de Deus e deseja o Deus vivo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-07",
+        "2026-09-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 8, 12",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Eu sou a luz do mundo, diz o Senhor. Quem me segue não andará nas trevas, mas terá a luz da vida.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-07",
+        "2026-09-06"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 75, 12. 13",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Ao vosso Deus fazei promessas e as cumpri; vós que o cercais, trazei ofertas ao Terrível; ele esmaga os reis da terra em seu orgulho, e faz tremer os poderosos deste mundo!",
+      "textoLatim": "Vovéte, et réddite Dómino Deo vestro, omnes qui in circúitu eius affértis múnera: terríbili, et ei qui aufert spíritum príncipum: terríbili apud omnes reges terrae. (Ps. 75, 12. 13; ℣. Ps. 75, 2. 3. 4. 5-6a. 9. 10)",
+      "melodia": "https://gradualromano.com.br/a/23o-domingo-do-tempo-comum-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-07",
+        "2026-09-06"
+      ],
+      "observacao": "Corresponde à opção 1."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor, que alimentais e fortaleceis vossos fiéis com o pão da Palavra e da Eucaristia, concedei-nos desfrutar de tal modo destes dons do vosso amado Filho, que mereçamos para sempre viver em comunhão com ele. Que vive e reina pelos séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-07",
+        "2026-09-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Is 35, 4-7a",
+      "titulo": "Leitura do Livro do Profeta Isaías",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Isaías\n\nDizei às pessoas deprimidas: “Criai ânimo, não tenhais medo! Vede, é vosso Deus, é a vingança que vem, é a recompensa de Deus; é ele que vem para vos salvar”.\n\n5Então se abrirão os olhos dos cegos e se descerrarão os ouvidos dos surdos. 6O coxo saltará como um cervo e se desatará a língua dos mudos, assim como brotarão águas no deserto e jorrarão torrentes no ermo.\n\n7aA terra árida se transformará em lago, e a região sedenta, em fontes d’água.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-09-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Sl 145(146)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Bendize, ó minha alma, ao Senhor. Bendirei ao Senhor toda a vida!",
+      "texto": "O Senhor é fiel para sempre, faz justiça aos que são oprimidos; ele dá alimento aos famintos, é o Senhor quem liberta os cativos.\n\nO Senhor abre os olhos aos cegos, o Senhor faz erguer-se o caído; o Senhor ama aquele que é justo. É o Senhor quem protege o estrangeiro.\n\nEle ampara a viúva e o órfão, mas confunde os caminhos dos maus. O Senhor reinará para sempre! Ó Sião, o teu Deus reinará para sempre e por todos os séculos!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/bhu-1pB5eYE?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-09-08"
+      ],
+      "observacao": "PT (HTML antigo) traz a referência abreviada 'Sl 145' (Vg = Sl 145(146))."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Tg 2, 1-5",
+      "titulo": "Leitura da Carta de São Tiago",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Tiago\n\nMeus irmãos: a fé que tendes em nosso Senhor Jesus Cristo glorificado não deve admitir acepção de pessoas.\n\n2Pois bem, imaginai que na vossa reunião entra uma pessoa com anel de ouro no dedo e bem vestida, e também um pobre, com sua roupa surrada, 3e vós dedicais atenção ao que está bem vestido, dizendo-lhe: “Vem sentar-te aqui, à vontade”, enquanto dizeis ao pobre: “Fica aí, de pé”, ou então: “Senta-te aqui no chão, aos meus pés”, 4não fizestes, então, discriminação entre vós? E não vos tornastes juízes com critérios injustos?\n\n5Meus queridos irmãos, escutai: não escolheu Deus os pobres deste mundo para serem ricos na fé e herdeiros do Reino que prometeu aos que o amam?",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-09-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Mt 4, 23",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Jesus Cristo pregava o Evangelho, a boa notícia do Reino, e curava seu povo doente de todos os males, sua gente!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-09-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Mc 7, 31-37",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 31Jesus saiu de novo da região de Tiro, passou por Sidônia e continuou até o mar da Galileia, atravessando a região da Decápole.\n\n32Trouxeram então um homem surdo, que falava com dificuldade, e pediram que Jesus lhe impusesse a mão. 33Jesus afastou-se com o homem, para fora da multidão; em seguida, colocou os dedos nos seus ouvidos, cuspiu e com a saliva tocou a língua dele. 34Olhando para o céu, suspirou e disse: “Efatá!”, que quer dizer: “Abre-te!”\n\n35Imediatamente seus ouvidos se abriram, sua língua se soltou e ele começou a falar sem dificuldade.\n\n36Jesus recomendou com insistência que não contassem a ninguém. Mas, quanto mais ele recomendava, mais eles divulgavam. 37Muito impressionados, diziam: “Ele tem feito bem todas as coisas: aos surdos faz ouvir e aos mudos falar”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-09-08"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

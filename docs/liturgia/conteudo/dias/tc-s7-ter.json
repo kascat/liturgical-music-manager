@@ -1,0 +1,124 @@
+{
+  "slug": "tc-s7-ter",
+  "nome": "Terça-feira da 7ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Eclo 2, 1-13",
+      "titulo": "Leitura do Livro do Eclesiástico",
+      "refrao": "",
+      "texto": "Leitura do Livro do Eclesiástico\n\n1Filho, se decidires servir ao Senhor, permanece na justiça e no temor e prepara a tua alma para a provação. 2Mantém o teu coração firme e sê constante, inclina teu ouvido e acolhe as palavras de inteligência, e não te assustes no momento da contrariedade. 3Suporta as demoras de Deus, agarra-te a ele e não o deixes, para que sejas sábio em teus caminhos. 4Tudo o que te acontecer, aceita-o, e sê constante na dor; e nas contrariedades de tua pobre condição, sê paciente. 5Pois é no fogo que o ouro e a prata são provados e, no cadinho da humilhação, os homens agradáveis a Deus.\n\n6Crê em Deus, e ele cuidará de ti; endireita os teus caminhos e espera nele. Conserva o seu temor, e nele envelhecerás. 7Vós que temeis o Senhor, contai com a sua misericórdia e não vos desvieis, para não cair. 8Vós, que temeis o Senhor, confiai nele, e a recompensa não vos faltará. 9Vós, que temeis o Senhor, esperai coisas boas: alegria duradoura e misericórdia. 10Vós, que temeis o Senhor, amai-o, e vossos corações ficarão iluminados. 11Considerai, filhos, as gerações passadas e vede: Quem confiou no Senhor e ficou desiludido? 12Quem permaneceu nos seus mandamentos e foi abandonado? Quem o invocou e foi por ele desprezado? 13Pois o Senhor é compassivo e misericordioso, perdoa os pecados no tempo da tribulação, e protege a todos os que o procuram com sinceridade.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-25"
+      ],
+      "observacao": "Variante ferial I (ano ímpar). Ferial II pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 36(37), 3-4. 18-19. 27-28. 39-40 (R. cf. 5)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Entrega teu caminho ao Senhor, e o mais ele fará.",
+      "texto": "Confia no Senhor e faze o bem, e sobre a terra habitarás em segurança. Coloca no Senhor tua alegria, e ele dará o que pedir teu coração.\nO Senhor cuida da vida dos honestos, e sua herança permanece eternamente. Não serão envergonhados nos maus dias, mas nos tempos de penúria, saciados.\nAfasta-te do mal e faze o bem, e terás tua morada para sempre. Porque o Senhor Deus ama a justiça, e jamais ele abandona os seus amigos. Os malfeitores hão de ser exterminados, e a descendência dos malvados destruída.\nA salvação dos piedosos vem de Deus; ele os protege nos momentos de aflição. O Senhor lhes dá ajuda e os liberta, defende-os e protege-os contra os ímpios, e os guarda porque nele confiaram.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/8aLpmo0r4mo?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-25"
+      ],
+      "observacao": "Variante ferial I (ano ímpar). Ferial II pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Tg 4, 1-10",
+      "titulo": "Leitura da Carta de São Tiago",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Tiago\n\nCaríssimos, 1de onde vêm as guerras? De onde vêm as brigas entre vós? Não vêm, justamente, das paixões que estão em conflito dentro de vós? 2Cobiçais, mas não conseguis ter. Matais e cultivais inveja, mas não conseguis êxito. Brigais e fazeis guerra, mas não conseguis possuir. E a razão está em que não pedis. 3Pedis, sim, mas não recebeis, porque pedis mal. Pois só quereis esbanjar o pedido nos vossos prazeres.\n\n4Adúlteros, não sabeis que a amizade com o mundo é inimizade com Deus? Assim, todo aquele que pretende ser amigo do mundo torna-se inimigo de Deus. 5Ou julgais ser em vão que a Escritura diz: “Com ciúme anela o espírito que nos habita”? 6Mas ele nos dá uma graça maior. Por isso, a Escritura diz: “Deus resiste aos soberbos, mas concede a graça aos humildes”.\n\n7Obedecei pois a Deus, mas resisti ao diabo, e ele fugirá de vós. 8Aproximai-vos de Deus, e ele se aproximará de vós. Purificai as mãos, ó pecadores, e santificai os corações, homens dúbios. 9Ficai tristes, vesti o luto e chorai. Transforme-se em luto o vosso riso, e a vossa alegria em desalento. 10Humilhai-vos diante do Senhor, e ele vos exaltará.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-05-21"
+      ],
+      "observacao": "Variante ferial II (ano par)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 54",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Confia teus cuidados ao Senhor, e ele há de ser o teu sustento!",
+      "texto": "É por isso que eu digo na angústia: “Quem me dera ter asas de pomba e voar para achar um descanso! Fugiria, então, para longe, e me iria esconder no deserto.\nAcharia depressa um refúgio contra o vento, a procela, o tufão”. Ó Senhor, confundi as más línguas.\nDispersai-as, porque na cidade só se vê violência e discórdia! Dia e noite circundam seus muros.\nLança sobre o Senhor teus cuidados, porque ele há de ser teu sustento, e jamais ele irá permitir que o justo para sempre vacile!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/5r_34T1-Sa8?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-05-21"
+      ],
+      "observacao": "Variante ferial II (ano par)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Gl 6, 14",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Minha glória é a cruz do Senhor Cristo Jesus, pela qual o mundo está crucificado para mim e eu para este mundo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 9, 30-37",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 30Jesus e seus discípulos atravessavam a Galileia. Ele não queria que ninguém soubesse disso, 31pois estava ensinando a seus discípulos. E dizia-lhes: “O Filho do Homem vai ser entregue nas mãos dos homens, e eles o matarão. Mas, três dias após sua morte, ele ressuscitará”. 32Os discípulos, porém, não compreendiam estas palavras e tinham medo de perguntar. 33Eles chegaram a Cafarnaum. Estando em casa, Jesus perguntou-lhes: “O que discutíeis pelo caminho?” 34Eles, porém, ficaram calados, pois pelo caminho tinham discutido quem era o maior.\n\n35Jesus sentou-se, chamou os doze e lhes disse: “Se alguém quiser ser o primeiro, que seja o último de todos e aquele que serve a todos!” 36Em seguida, pegou uma criança, colocou-a no meio deles, e abraçando-a disse: 37“Quem acolher em meu nome uma destas crianças, é a mim que estará acolhendo. E quem me acolher, está acolhendo, não a mim, mas àquele que me enviou”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-02-25"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-02-25",
+      "slot": "",
+      "descricao": "Canônico criado do zero (em 2026 a terça da 7ª semana do TC foi suprimida pela Quaresma). Féria ferial I: Eclo 2, 1-13 / Sl 36; falta o ferial II. H1 do PT = “3ª feira da 7ª Semana do Tempo Comum”."
+    }
+  ]
+}

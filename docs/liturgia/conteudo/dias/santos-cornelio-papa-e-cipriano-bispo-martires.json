@@ -1,0 +1,214 @@
+{
+  "slug": "santos-cornelio-papa-e-cipriano-bispo-martires",
+  "nome": "Santos Cornélio, papa, e Cipriano, bispo, mártires",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona de entrada (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Alegram-se nos céus os santos que seguiram os passos de Cristo. Por seu amor derramaram o próprio sangue; por isso, com ele exultam eternamente.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-16",
+        "2026-09-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona de entrada (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Por causa do Senhor homens santos derramaram seu sangue glorioso, amaram Cristo em sua vida e, na sua morte, o imitaram; por isso, mereceram coroas de vitória.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-16",
+        "2026-09-16"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 33, 18 e 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Clamam os justos, e o Senhor bondoso escuta e de todas as angústias os liberta. Sl. Bendirei o Senhor Deus em todo o tempo, seu louvor estará sempre em minha boca.",
+      "textoLatim": "Clamavérunt iusti, et Dóminus exaudívit eos: et ex ómnibus tribulatiónibus eórum liberávit eos. Ps. Benedícam Dóminum in omni témpore: semper laus eius in ore meo. (Ps. 33, 18 et 2)",
+      "melodia": "https://gradualromano.com.br/a/sao-cornelio-papa-e-sao-cipriano-bispo-martires-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-16",
+        "2026-09-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, em São Cornélio e São Cipriano destes ao vosso povo pastores dedicados e mártires invencíveis; concedei que, por sua intercessão, fortalecidos na fé e na perseverança, trabalhemos incansavelmente pela unidade da Igreja. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-16",
+        "2026-09-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 67, 36",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Em seu templo ele é admirável e a seu povo dá poder. Bendito seja o Senhor Deus, agora e sempre. Amém, amém!",
+      "textoLatim": "Mirábilis Deus in sanctis suis: Deus Israel, ipse dabit virtútem, et fortitúdinem plebi suae: benedíctus Deus, allelúia. (Ps. 67, 36)",
+      "melodia": "https://gradualromano.com.br/a/sao-cornelio-papa-e-sao-cipriano-bispo-martires-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-16",
+        "2026-09-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Acolhei, Senhor, os dons do vosso povo, apresentados na paixão dos vossos santos mártires; as oferendas que deram a São Cornélio e São Cipriano admirável fortaleza na perseguição deem também a nós constância nas adversidades. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-16",
+        "2026-09-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 22, 28-30",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Vós ficastes comigo em minhas provações. Por isso vos confio o reino. Vós havereis de comer e beber à minha mesa no meu reino, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-16",
+        "2026-09-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Como é grande a recompensa dos santos junto de Deus: eles morreram por Cristo, e vivem eternamente.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-16",
+        "2026-09-16"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Saltério: Sb 3, 4. 6",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Se aos olhos dos homens sofreram tormentos, sua esperança era plena de vida imortal. Como ouro os provou no calor da fornalha, como grande holocausto junto a si os acolheu: no dia da Vinda terão vida nova.",
+      "textoLatim": "Et si coram homínibus torménta passi sunt, Deus tentávit eos: tamquam aurum in fornáce probávit eos, et quasi holocáusta accépit eos. (Sap. 3, 4. 6; ℣. Cant. Sap. 3, 1. 2. 3. 5. 9ab. 9c)",
+      "melodia": "https://gradualromano.com.br/a/sao-cornelio-papa-e-sao-cipriano-bispo-martires-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-16",
+        "2026-09-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor, nós vos pedimos humildemente que, pela participação nestes mistérios, a exemplo dos Santos mártires Cornélio e Cipriano, confirmados pela força do vosso Espírito, possamos dar testemunho da verdade do Evangelho. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-09-16",
+        "2026-09-16"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-09-16",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras ferais (1Cor 12,31-13,13 / Sl 32 / Jo 6,63c.68c / Lc 7,31-35) atribuídas à féria tc-s24-qua (confirmado por 2024-09-18, féria pura). A memória tem só antífonas/orações próprias."
+    },
+    {
+      "data": "2025-09-16",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras ferais (1Tm 3,1-13 / Sl 100 / Lc 7,16 / Lc 7,11-17) atribuídas à féria tc-s24-ter (ferial I). A memória tem só antífonas/orações próprias."
+    }
+  ]
+}

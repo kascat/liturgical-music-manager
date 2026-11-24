@@ -1,0 +1,290 @@
+{
+  "slug": "tc-s34-sab",
+  "nome": "Sábado da 34ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 84, 9",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "É de paz que o Senhor vai falar a seu povo e seus fiéis, e aos que a ele se converterem.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-29"
+      ],
+      "observacao": "Férial da 34ª semana do TC (última do ano); antífonas/orações próprias da féria, distintas das da solenidade de Cristo Rei (o Gradual usa os cantos de Cristo Rei)."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 84, 9; Cf. LH: Sl 84, 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "É de paz que o Senhor vai falar a seu povo e seus fiéis, e aos que a ele se converterem. Sl. Favorecestes, ó Senhor, a vossa terra, libertastes os cativos de Jacó.",
+      "textoLatim": "Loquétur Dóminus pacem in plebem suam: et super sanctos suos, et in eos qui convertúntur ad ipsum. Ps. Benedixísti, Dómine, terram tuam: avertísti captivitátem Iacob. (Ps. 84, 9 et 2)",
+      "melodia": "https://gradualromano.com.br/a/nosso-senhor-jesus-cristo-rei-do-universo-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Levantai, Senhor, nós vos pedimos, o ânimo dos vossos fiéis, para que, fazendo frutificar com solicitude a obra da salvação, recebam maiores auxílios de vossa paternal bondade. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Dn 7, 15-27",
+      "titulo": "Leitura da Profecia de Daniel",
+      "refrao": "",
+      "texto": "Fiquei chocado em meu íntimo: eu, Daniel, fiquei aterrorizado com estas coisas, e as visões da imaginação me deixaram perturbado. 16Aproximei-me de um dos presentes e pedi-lhe que me desse explicações sobre o significado de tudo aquilo. Respondeu-me, fazendo-me conhecer a interpretação das coisas: 17“Estes quatro possantes animais são quatro reinos que surgirão na terra; 18mas os que receberão o reino são os santos do Altíssimo; eles ficarão de posse do reino por todos os séculos, eternamente”.\n\n19Depois, quis ser mais bem informado a respeito do quarto animal, que era bastante diferente dos outros e o mais terrível de todos, com seus dentes de ferro e garras de bronze, sempre devorando e triturando, e calcando aos pés o que restava; 20e ainda a respeito dos dez chifres e sobre o outro que nascera e fizera cair outros três, sobre o chifre que tinha olhos e boca, e que fazia ouvir uma fala forte, e era maior que os outros. 21Eu continuava a olhar, e eis que este chifre combatia contra os santos e vencia, 22até que veio o Ancião de muitos dias e fez justiça aos santos do Altíssimo, e chegou o tempo para os santos entrarem na posse do reino.\n\n23Respondeu-me assim: “O quarto animal é um quarto reino que surgirá na terra, e que será maior do que todos os outros reinos; há de devorar a terra inteira, espezinhá-la e esmagá-la. 24Quanto aos dez chifres do reino, serão dez reis; um outro surgirá depois deles, e este será mais poderoso do que seus antecessores, e abaterá os três reis, 25e articulará insolências contra o Altíssimo e perseguirá seus santos e se julgará em condições de mudar os tempos e a lei; os santos serão entregues ao seu arbítrio por um tempo, por tempos e por um meio-tempo; 26o tribunal se estabelecerá, e ao chifre será tirado o poder, até ser destruído e desaparecer para sempre; 27e então, que seja dado o reino, o poder e a grandeza dos reinos que existem sob o céu ao povo dos santos do Altíssimo, cujo reino é um reino eterno, e a quem todos os reis servirão e prestarão obediência”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-29"
+      ],
+      "observacao": "Ferial I. Variante II pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Dn 3, 82-83. 84-85. 86-87 (R. 59b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Louvai-o e exaltai-o pelos séculos sem fim!",
+      "texto": "Filhos dos homens, bendizei o Senhor! Filhos de Israel, bendizei o Senhor!\nSacerdotes do Senhor, bendizei o Senhor! Servos do Senhor, bendizei o Senhor!\nAlmas dos justos, bendizei o Senhor! Santos e humildes, bendizei o Senhor!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/l4kuB84GCo4?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-29"
+      ],
+      "observacao": "Ferial I. Variante II pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Ap 22, 1-7",
+      "titulo": "Leitura do Livro do Apocalipse de São João",
+      "refrao": "",
+      "texto": "Leitura do Livro do Apocalipse de São João\n\nA mim, João, 1o anjo do Senhor mostrou-me um rio de água viva, o qual brilhava como cristal. O rio brotava do trono de Deus e do Cordeiro. 2No meio da praça, de cada lado do rio, estão plantadas árvores da vida; elas dão frutos doze vezes por ano; em cada mês elas dão fruto; suas folhas servem para curar as nações. 3Já não haverá maldição alguma. Na cidade estará o trono de Deus e do Cordeiro e seus servos poderão prestar-lhe culto. 4Verão a sua face e o seu nome estará sobre suas frontes. 5Não haverá mais noite: não se precisará mais da luz da lâmpada, nem da luz do sol, porque o Senhor Deus vai brilhar sobre eles e eles reinarão por toda a eternidade. 6Então o anjo disse-me: “Estas palavras são dignas de fé e verdadeiras, pois o Senhor, o Deus que inspira os profetas, enviou o seu Anjo, para mostrar aos seus servos o que deve acontecer muito em breve. 7Eis que eu venho em breve. Feliz aquele que observa as palavras da profecia deste livro”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-11-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 94",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Amém! Vem, ó Senhor Jesus! Amém!",
+      "texto": "Vinde, exultemos de alegria no Senhor, aclamemos o Rochedo que nos salva! Ao seu encontro caminhemos com louvores, e com cantos de alegria o celebremos!\nNa verdade, o Senhor é o grande Deus, o grande Rei, muito maior que os deuses todos. Tem nas mãos as profundezas dos abismos, e as alturas das montanhas lhe pertencem; o mar é dele, pois foi ele quem o fez, e a terra firme suas mãos a modelaram.\nVinde adoremos e prostremo-nos por terra, e ajoelhemos ante o Deus que nos criou! Porque ele é o nosso Deus, nosso Pastor, e nós somos o seu povo e seu rebanho, as ovelhas que conduz com sua mão.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/1I0Wr9M4dIE?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-11-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 21, 36",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Vigiai e orai para ficardes de pé ante o Filho do Homem!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 21, 34-36",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Naquele tempo, disse Jesus aos seus discípulos: 34“Tomai cuidado para que vossos corações não fiquem insensíveis por causa da gula, da embriaguez e das preocupações da vida, e esse dia não caia de repente sobre vós; 35pois esse dia cairá como uma armadilha sobre todos os habitantes de toda a terra.\n\n36Portanto, ficai atentos e orai a todo momento, a fim de terdes força para escapar de tudo o que deve acontecer e para ficardes em pé diante do Filho do Homem”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 91, 2",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Como é bom agradecermos ao Senhor e cantar salmos de louvor ao Deus Altíssimo!",
+      "textoLatim": "Bonum est confitéri Dómino, et psállere nómini tuo, Altíssime. (Ps. 91, 2)",
+      "melodia": "https://gradualromano.com.br/a/nosso-senhor-jesus-cristo-rei-do-universo-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Acolhei, Senhor, os sagrados dons que mandastes oferecer ao vosso nome; e, para que eles nos tornem agradáveis aos olhos da vossa paternal bondade, fazei-nos sempre obedecer a vossos mandamentos. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 116, 1. 2",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Cantai louvores ao Senhor, todas as gentes, pois comprovado é seu amor para conosco.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 28, 20",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Eis que estarei convosco todos os dias até o fim do mundo, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-29"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 121, 3. 4",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Jerusalém, cidade bem edificada num conjunto harmonioso; para lá sobem as tribos de Israel, as tribos do Senhor.",
+      "textoLatim": "Ierúsalem, quae aedificátur ut cívitas, cuius participátio eius in idípsum: illuc enim ascendérunt tribus, tribus Dómini, ad confiténdum nómini tuo, Dómine. (Ps. 121, 3. 4; ℣. Ps. 121, 1. 2. 5. 6. 7. 8. 9)",
+      "melodia": "https://gradualromano.com.br/a/nosso-senhor-jesus-cristo-rei-do-universo-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-29"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Deus todo-poderoso, nós vos pedimos, não permitais que se separem de vós aqueles a quem concedeis a alegria de participar da vossa vida. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-29"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-11-29",
+      "slot": "antifonas/coleta/oferendas/apos_comunhao",
+      "descricao": "As férias da 34ª semana (última do ano) usam antífonas e orações próprias da féria, distintas das da solenidade de Cristo Rei; o Gradual (melodia) aponta para os cantos de Cristo Rei."
+    }
+  ]
+}

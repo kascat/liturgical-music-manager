@@ -1,0 +1,447 @@
+{
+  "slug": "tc-s27-dom",
+  "nome": "Domingo da 27ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Est 4, 17",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Ao vosso poder, Senhor, tudo está sujeito, e não há quem possa resistir à vossa vontade, porque sois o criador de todas as coisas, do céu e da terra e de tudo que eles contêm; vós sois o Senhor do universo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Est 4, 17; Cf. LH: Sl 118, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Ao vosso poder, Senhor, tudo está sujeito, e não há quem possa resistir à vossa vontade, porque sois o criador de todas as coisas, do céu e da terra e de tudo que eles contêm; vós sois o Senhor do universo. Sl. Feliz o homem sem pecado em seu caminho, que na lei do Senhor Deus vai progredindo!",
+      "textoLatim": "In voluntáte tua, Dómine, univérsa sunt pósita, et non est qui possit resístere voluntáti tuae: tu enim fecísti ómnia, caelum et terram, et univérsa quae caeli ámbitu continéntur: Dóminus universórum tu es. Ps. Beáti immaculáti in via: qui ámbulant in lege Dómini. (Esth. 13, 9. 10. 11; Ps. 118)",
+      "melodia": "https://gradualromano.com.br/a/27o-domingo-do-tempo-comum-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Deus eterno e todo-poderoso, que no vosso imenso amor de Pai nos concedeis mais do que merecemos e pedimos, infundi em nós vossa misericórdia, para perdoar o que nos pesa na consciência e para nos dar mais do que a oração ousa pedir. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Hab 1, 2-3; 2, 2-4",
+      "titulo": "Leitura da Profecia de Habacuc",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Habacuc\n\nSenhor, até quando clamarei, sem me atenderes? Até quando devo gritar a ti: “Violência!”, sem me socorreres?\n\n3Por que me fazes ver iniquidades, quando tu mesmo vês a maldade? Destruições e prepotência estão à minha frente; reina a discussão, surge a discórdia.\n\n2, 2Respondeu-me o Senhor, dizendo: “Escreve esta visão, estende seus dizeres sobre tábuas, para que possa ser lida com facilidade. 3A visão refere-se a um prazo definido, mas tende para um desfecho, e não falhará; se demorar, espera, pois ela virá com certeza, e não tardará. 4Quem não é correto, vai morrer, mas o justo viverá por sua fé”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-05"
+      ],
+      "observacao": "Ciclo C."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Sl 94(95), 1-2. 6-7. 8-9 (R. 8)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Não fecheis o coração; ouvi vosso Deus!",
+      "texto": "Vinde, exultemos de alegria no Senhor, aclamemos o Rochedo que nos salva! Ao seu encontro caminhemos com louvores, e com cantos de alegria o celebremos!\n\nVinde, adoremos e prostremo-nos por terra, e ajoelhemos ante o Deus que nos criou! Porque ele é o nosso Deus, nosso Pastor, e nós somos o seu povo e seu rebanho, as ovelhas que conduz com sua mão.\n\nOxalá ouvísseis hoje a sua voz: “Não fecheis os corações como em Meriba, como em Massa, no deserto, aquele dia, em que outrora vossos pais me provocaram, apesar de terem visto as minhas obras”.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/DqY6DHO4OUs?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-05"
+      ],
+      "observacao": "Ciclo C."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "2Tm 1, 6-8. 13-14",
+      "titulo": "Leitura da Segunda Carta de São Paulo a Timóteo",
+      "refrao": "",
+      "texto": "Leitura da Segunda Carta de São Paulo a Timóteo\n\nCaríssimo: 6Exorto-te a reavivar a chama do dom de Deus que recebeste pela imposição das minhas mãos. 7Pois Deus não nos deu um espírito de timidez, mas de fortaleza, de amor e sobriedade.\n\n8Não te envergonhes do testemunho de Nosso Senhor nem de mim, seu prisioneiro, mas sofre comigo pelo Evangelho, fortificado pelo poder de Deus.\n\n13Usa um compêndio das palavras sadias que de mim ouviste em matéria de fé e de amor em Cristo Jesus. 14Guarda o precioso depósito, com a ajuda do Espírito Santo, que habita em nós.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-05"
+      ],
+      "observacao": "Ciclo C."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "1Pd 1, 25",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "A Palavra do Senhor permanece para sempre; e esta é a Palavra que vos foi anunciada.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-05"
+      ],
+      "observacao": "Ciclo C."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Lc 17, 5-10",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 5os apóstolos disseram ao Senhor: “Aumenta a nossa fé!”\n\n6O Senhor respondeu: “Se vós tivésseis fé, mesmo pequena como um grão de mostarda, poderíeis dizer a esta amoreira: ‘Arranca-te daqui e planta-te no mar’, e ela vos obedeceria. 7Se algum de vós tem um empregado que trabalha a terra ou cuida dos animais, por acaso vai dizer-lhe, quando ele volta do campo: ‘Vem depressa para a mesa?’\n\n8Pelo contrário, não vai dizer ao empregado: ‘Prepara-me o jantar, cinge-te e serve-me, enquanto eu como e bebo; depois disso tu poderás comer e beber?’ 9Será que vai agradecer ao empregado, porque fez o que lhe havia mandado?\n\n10Assim também vós: quando tiverdes feito tudo o que vos mandaram, dizei: ‘Somos servos inúteis; fizemos o que devíamos fazer’”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-05"
+      ],
+      "observacao": "Ciclo C."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Jó 1, 1. 2, 7",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Havia, na terra, um homem chamado Jó: era íntegro e reto, temia a Deus. Satanás saiu da presença do Senhor e feriu Jó com chagas malignas, desde a planta dos pés até o alto da cabeça.",
+      "textoLatim": "Vir erat in terra nómine Iob, simplex et rectus, ac timens Deum: quem Satan pétiit, ut tentáret: et data est ei potéstas a Dómino in facultáte et in carne eius: perdidítque omnem substántiam ipsíus, et fílios: carnem quoque eius gravi úlcere vulnerávit. (Iob. 1 et 2, 7)",
+      "melodia": "https://gradualromano.com.br/a/27o-domingo-do-tempo-comum-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Acolhei, Senhor, nós vos pedimos, o sacrifício que instituístes; e pelos sagrados mistérios que celebramos em vossa honra dignai-vos completar a santificação daqueles que salvastes. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lm 3, 25",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "O Senhor é bondoso para quem nele confia, para a alma que o procura.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-05"
+      ],
+      "observacao": "O Missal traz 2 opções."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. 1Cor 10, 17",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Há um só pão e, embora sendo muitos, formamos um só corpo, todos os que participamos do mesmo pão e do mesmo cálice.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-05"
+      ],
+      "observacao": "Segunda opção da antífona da comunhão.",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 118, 81. 84. 86",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Desfaleço pela vossa salvação, vossa palavra é minha única esperança! Quantos dias restarão ao vosso servo? E quando julgareis meus opressores? Todos os vossos mandamentos são verdade; quando a calúnia me persegue, socorrei-me!",
+      "textoLatim": "In salutári tuo ánima mea, et in verbum tuum sperávi: quando fácies de persequéntibus me iudícium? iníqui persecúti sunt me, ádiuva me, Dómine Deus meus. (Ps. 118, 81. 84. 86; ℣. Ps. 118, 1. 41. 85. 87. 113. 123. 157. 161. 166. 174)",
+      "melodia": "https://gradualromano.com.br/a/27o-domingo-do-tempo-comum-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-05"
+      ],
+      "observacao": "Corresponde à opção 1."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Concedei-nos, Deus todo-poderoso, que inebriados e saciados pelo sacramento que recebemos, sejamos transformados naquele que comungamos. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-05"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Is 5, 1-7",
+      "titulo": "Leitura do Livro do Profeta Isaías",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Isaías\n\nVou cantar para o meu amado o cântico da vinha de um amigo meu: Um amigo meu possuía uma vinha em fértil encosta. 2Cercou-a, limpou-a de pedras, plantou videiras escolhidas, edificou uma torre no meio e construiu um lagar; esperava que ela produzisse uvas boas, mas produziu uvas selvagens.\n\n3Agora, habitantes de Jerusalém e cidadãos de Judá, julgai a minha situação e a de minha vinha. 4O que poderia eu ter feito a mais por minha vinha e não fiz? Eu contava com uvas de verdade, mas por que produziu ela uvas selvagens?\n\n5Pois agora vou mostrar-vos o que farei com minha vinha: vou desmanchar a cerca, e ela será devastada; vou derrubar o muro, e ela será pisoteada. 6Vou deixá-la inculta e selvagem: ela não será podada nem lavrada, espinhos e sarças tomarão conta dela; não deixarei as nuvens derramar a chuva sobre ela. 7Pois bem, a vinha do Senhor dos exércitos é a casa de Israel, e o povo de Judá, sua dileta plantação; eu esperava deles frutos de justiça — e eis injustiça; esperava obras de bondade — e eis iniquidade.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-10-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Sl 79(80)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "A vinha do Senhor é a casa de Israel.",
+      "texto": "Arrancastes do Egito esta videira, e expulsastes as nações para plantá-la; até o mar se estenderam seus sarmentos, até o rio os seus rebentos se espalharam.\n\nPor que razão vós destruístes sua cerca, para que todos os passantes a vindimem, o javali da mata virgem a devaste, e os animais do descampado nela pastem?\n\nVoltai-vos para nós, Deus do universo! Olhai dos altos céus e observai. Visitai a vossa vinha e protegei-a! Foi a vossa mão direita que a plantou; protegei-a, e ao rebento que firmastes!\n\nE nunca mais vos deixaremos, Senhor Deus! Dai-nos vida, e louvaremos vosso nome! Convertei-nos, ó Senhor Deus do universo, e sobre nós iluminai a vossa face! Se voltardes para nós, seremos salvos!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/oik84Zy42Jc?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-10-08"
+      ],
+      "observacao": "PT (HTML antigo) traz a referência abreviada 'Sl 79' (Vg = Sl 79(80))."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Fl 4, 6-9",
+      "titulo": "Leitura da Carta de São Paulo aos Filipenses",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Filipenses\n\nIrmãos: 6Não vos inquieteis com coisa alguma, mas apresentai as vossas necessidades a Deus, em orações e súplicas, acompanhadas de ação de graças. 7E a paz de Deus, que ultrapassa todo o entendimento, guardará os vossos corações e pensamentos em Cristo Jesus. 8Quanto ao mais, irmãos, ocupai-vos com tudo o que é verdadeiro, respeitável, justo, puro, amável, honroso, tudo o que é virtude ou de qualquer modo mereça louvor.\n\n9Praticai o que aprendestes e recebestes de mim, ou que de mim vistes e ouvistes. Assim, o Deus da paz estará convosco.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-10-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Jo 15, 16",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Eu vos escolhi, foi do meio do mundo, a fim de que deis um fruto que dure. Eu vos escolhi, foi do meio do mundo. Amém! Aleluia, Aleluia!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-10-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Mt 21, 33-43",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, Jesus disse aos sumos sacerdotes e aos anciãos do povo: 33“Escutai esta outra parábola: Certo proprietário plantou uma vinha, pôs uma cerca em volta, fez nela um lagar para esmagar as uvas, e construiu uma torre de guarda. Depois, arrendou-a a vinhateiros, e viajou para o estrangeiro. 34Quando chegou o tempo da colheita, o proprietário mandou seus empregados aos vinhateiros para receber seus frutos. 35Os vinhateiros, porém, agarraram os empregados, espancaram a um, mataram a outro, e ao terceiro apedrejaram.\n\n36O proprietário mandou de novo outros empregados, em maior número do que os primeiros. Mas eles os trataram da mesma forma. 37Finalmente, o proprietário enviou-lhes o seu filho, pensando: ‘Ao meu filho eles vão respeitar’.\n\n38Os vinhateiros, porém, ao verem o filho, disseram entre si: ‘Este é o herdeiro. Vinde, vamos matá-lo e tomar posse da sua herança!’ 39Então agarraram o filho, jogaram-no para fora da vinha e o mataram. 40Pois bem, quando o dono da vinha voltar, o que fará com esses vinhateiros?”\n\n41Os sumos sacerdotes e os anciãos do povo responderam: “Com certeza mandará matar de modo violento esses perversos e arrendará a vinha a outros vinhateiros, que lhe entregarão os frutos no tempo certo”.\n\n42Então Jesus lhes disse: “Vós nunca lestes nas Escrituras: ‘A pedra que os construtores rejeitaram tornou-se a pedra angular; isto foi feito pelo Senhor e é maravilhoso aos nossos olhos?’\n\n43Por isso, eu vos digo: o Reino de Deus vos será tirado e será entregue a um povo que produzirá frutos”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-10-08"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Gn 2, 18-24",
+      "titulo": "Leitura do Livro do Gênesis",
+      "refrao": "",
+      "texto": "Leitura do Livro do Gênesis\n\nO Senhor Deus disse: “Não é bom que o homem esteja só. Vou dar-lhe uma auxiliar semelhante a ele”. 19Então o Senhor Deus formou da terra todos os animais selvagens e todas as aves do céu, e trouxe-os a Adão para ver como os chamaria; todo o ser vivo teria o nome que Adão lhe desse. 20E Adão deu nome a todos os animais domésticos, a todas as aves do céu e a todos os animais selvagens; mas Adão não encontrou uma auxiliar semelhante a ele.\n\n21Então o Senhor Deus fez cair um sono profundo sobre Adão. Quando este adormeceu, tirou-lhe uma das costelas e fechou o lugar com carne. 22Depois, da costela tirada de Adão, o Senhor Deus formou a mulher e conduziu-a a Adão.\n\n23E Adão exclamou: “Desta vez, sim, é osso dos meus ossos e carne da minha carne! Ela será chamada ‘mulher’ porque foi tirada do homem”. 24Por isso, o homem deixará seu pai e sua mãe e se unirá à sua mulher, e eles serão uma só carne.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-10-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Sl 127(128)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor te abençoe de Sião, cada dia de tua vida.",
+      "texto": "Feliz és tu se temes o Senhor e trilhas seus caminhos! Do trabalho de tuas mãos hás de viver, serás feliz, tudo irá bem!\n\nA tua esposa é uma videira bem fecunda no coração da tua casa; os teus filhos são rebentos de oliveira ao redor de tua mesa.\n\nSerá assim abençoado todo homem que teme o Senhor. O Senhor te abençoe de Sião, cada dia de tua vida,\n\npara que vejas prosperar Jerusalém, e os filhos dos teus filhos. Ó Senhor, que venha a paz a Israel, que venha a paz ao vosso povo!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/0DLCRKJVNeg?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-10-06"
+      ],
+      "observacao": "PT (HTML antigo) traz a referência abreviada 'Sl 127' (Vg = Sl 127(128))."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Hb 2, 9-11",
+      "titulo": "Leitura da Carta aos Hebreus",
+      "refrao": "",
+      "texto": "Leitura da Carta aos Hebreus\n\nIrmãos: 9Jesus, a quem Deus fez pouco menor do que os anjos, nós o vemos coroado de glória e honra, por ter sofrido a morte. Sim, pela graça de Deus em favor de todos, ele provou a morte. 10Convinha de fato que aquele, por quem e para quem todas as coisas existem, e que desejou conduzir muitos filhos à glória, levasse o iniciador da salvação deles à consumação, por meio de sofrimentos. 11Pois tanto Jesus, o Santificador, quanto os santificados, são descendentes do mesmo ancestral; por esta razão, ele não se envergonha de os chamar irmãos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-10-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "1Jo 4, 12",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Se amarmos uns aos outros, Deus em nós há de estar; e o seu amor em nós se aperfeiçoará.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-10-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Mc 10, 2-16",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 2alguns fariseus se aproximaram de Jesus. Para pô-lo à prova, perguntaram se era permitido ao homem divorciar-se de sua mulher. 3Jesus perguntou: “O que Moisés vos ordenou?”\n\n4Os fariseus responderam: “Moisés permitiu escrever uma certidão de divórcio e despedi-la”. 5Jesus então disse: “Foi por causa da dureza do vosso coração que Moisés vos escreveu este mandamento. 6No entanto, desde o começo da criação, Deus os fez homem e mulher. 7Por isso, o homem deixará seu pai e sua mãe e os dois serão uma só carne. 8Assim, já não são dois, mas uma só carne. 9Portanto, o que Deus uniu, o homem não separe!” 10Em casa, os discípulos fizeram, novamente, perguntas sobre o mesmo assunto.\n\n11Jesus respondeu: “Quem se divorciar de sua mulher e casar com outra, cometerá adultério contra a primeira. 12E se a mulher se divorciar de seu marido e se casar com outro, cometerá adultério”. 13Depois disso, traziam crianças para que Jesus as tocasse. Mas os discípulos as repreendiam. 14Vendo isso, Jesus se aborreceu e disse: “Deixai vir a mim as crianças. Não as proibais, porque o Reino de Deus é dos que são como elas. 15Em verdade vos digo: quem não receber o Reino de Deus como uma criança, não entrará nele”. 16Ele abraçava as crianças e as abençoava, impondo-lhes as mãos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-10-06"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

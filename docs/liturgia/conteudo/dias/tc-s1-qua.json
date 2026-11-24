@@ -1,0 +1,288 @@
+{
+  "slug": "tc-s1-qua",
+  "nome": "Quarta-feira da 1ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Dn 7, 9. 10. 13. 14; Is 6, 1-3",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Vi um homem sentado num trono excelso; a multidão dos Anjos o adora, cantando a uma só voz: Eis aquele cujo nome e império permanecem eternamente.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-14"
+      ],
+      "observacao": "Extensão do 1º Domingo do TC (féria)."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR; Cf. Dn 7, 9. 10. 13. 14; Is 6, 1-3",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Vi um homem sentado num trono excelso; a multidão dos Anjos o adora, cantando a uma só voz: Eis aquele cujo nome e império permanecem eternamente.",
+      "textoLatim": "In excélso throno vidi sedére virum, quem adórat multitúdo angelórum, psalléntes in unum: ecce cuius impérii nomen est in aetérnum. Ps. Iubiláte Deo omnis terra: servíte Dómino in laetítia. (Cf. Dan. 7, 9. 10. 13. 14. et Is. 6, 1-3; ℣. Ps. 99)",
+      "melodia": "https://gradualromano.com.br/a/1o-domingo-do-tempo-comum-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Senhor, atendei com bondade paterna as preces do vosso povo suplicante, dai-lhe luz para ver o que deve ser feito e coragem para realizar o que viu. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Hb 2, 14-18",
+      "titulo": "Leitura da Carta aos Hebreus",
+      "refrao": "",
+      "texto": "Leitura da Carta aos Hebreus\n\n14Visto que os filhos têm em comum a carne e o sangue, também Jesus participou da mesma condição, para assim destruir, com a sua morte, aquele que tinha o poder da morte, isto é, o diabo, 15e libertar os que, por medo da morte, estavam a vida toda sujeitos à escravidão. 16Pois, afinal, não veio ocupar-se com os anjos, mas com a descendência de Abraão. 17Por isso devia fazer-se em tudo semelhante aos irmãos, para se tornar um sumo-sacerdote misericordioso e digno de confiança nas coisas referentes a Deus, a fim de expiar os pecados do povo. 18Pois, tendo ele próprio sofrido ao ser tentado, é capaz de socorrer os que agora sofrem a tentação.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-01-13",
+        "2023-01-11",
+        "2025-01-15"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 104(105), 1-2. 3-4. 6-7. 8-9 (R. 8a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor se lembra sempre da Aliança.",
+      "texto": "Dai graças ao Senhor, gritai seu nome, anunciai entre as nações seus grandes feitos! Cantai, entoai salmos para ele, publicai todas as suas maravilhas!\nGloriai-vos em seu nome que é santo, exulte o coração que busca a Deus! Procurai o Senhor Deus e seu poder, buscai constantemente a sua face!\nDescendentes de Abraão, seu servidor, e filhos de Jacó, seu escolhido, ele mesmo, o Senhor, é nosso Deus, vigoram suas leis em toda a terra.\nEle sempre se recorda da Aliança, promulgada a incontáveis gerações; da Aliança que ele fez com Abraão, e do seu santo juramento a Isaac.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/PWwygJSxYUw?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-01-13",
+        "2023-01-11",
+        "2025-01-15"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "1Sm 3, 1-10. 19-20",
+      "titulo": "Leitura do Primeiro Livro de Samuel",
+      "refrao": "",
+      "texto": "Leitura do Primeiro Livro de Samuel\n\nNaqueles dias, 1o jovem Samuel servia ao Senhor na presença de Eli. Naquele tempo a palavra do Senhor era rara e as visões não eram frequentes. 2Aconteceu que, um dia, Eli estava dormindo no seu quarto. Seus olhos começavam a enfraquecer e já não conseguia enxergar. 3A lâmpada de Deus ainda não se tinha apagado e Samuel estava dormindo no templo do Senhor, onde se encontrava a arca de Deus. 4Então o Senhor chamou: “Samuel, Samuel!” Ele respondeu: “Estou aqui”. 5E correu para junto de Eli e disse: “Tu me chamaste, aqui estou”. Eli respondeu: “Eu não te chamei. Volta a dormir!” E ele foi deitar-se.\n\n6O Senhor chamou de novo: “Samuel, Samuel!” E Samuel levantou-se, foi ter com Eli e disse: “Tu me chamaste, aqui estou”. Ele respondeu: “Não te chamei, meu filho. Volta a dormir!” 7Samuel ainda não conhecia o Senhor, pois, até então, a palavra do Senhor não se lhe tinha manifestado. 8O Senhor chamou pela terceira vez: “Samuel, Samuel!” Ele levantou-se, foi para junto de Eli e disse: “Tu me chamaste, aqui estou”.\n\nEli compreendeu que era o Senhor que estava chamando o menino. 9Então disse a Samuel: “Volta a deitar-te e, se alguém te chamar, responderás: ‘Senhor, fala que teu servo escuta!’” E Samuel voltou ao seu lugar para dormir. 10O Senhor veio, pôs-se junto dele e chamou-o como das outras vezes: “Samuel! Samuel!” E ele respondeu: “Fala, que teu servo escuta”. 19Samuel crescia, e o Senhor estava com ele. E não deixava cair por terra nenhuma de suas palavras. 20Todo Israel, desde Dã até Bersabeia, reconheceu que Samuel era um profeta do Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-14"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 39(40), 2 e 5. 7-8a. 8b-9. 10 (R. 8a. 9a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Eis que venho fazer, com prazer, a vossa vontade, Senhor!",
+      "texto": "Esperando, esperei no Senhor, e inclinando-se, ouviu meu clamor. É feliz quem a Deus se confia; quem não segue os que adoram os ídolos e se perdem por falsos caminhos.\nSacrifício e oblação não quisestes, mas abristes, Senhor, meus ouvidos; não pedistes ofertas nem vítimas, holocaustos por nossos pecados. E então eu vos disse: “Eis que venho!”\nSobre mim está escrito no livro: “Com prazer faço a vossa vontade, guardo em meu coração vossa lei!”\nBoas novas de vossa justiça anunciei numa grande assembleia; vós sabeis: não fechei os meus lábios!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/BY_Qu6dTHCM?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-14"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 10, 27",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Minhas ovelhas escutam minha voz, eu as conheço e elas me seguem.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 1, 29-39",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 29Jesus saiu da sinagoga e foi, com Tiago e João, para a casa de Simão e André. 30A sogra de Simão estava de cama, com febre, e eles logo contaram a Jesus. 31E ele se aproximou, segurou sua mão e ajudou-a a levantar-se. Então, a febre desapareceu; e ela começou a servi-los. 32À tarde, depois do pôr do sol, levaram a Jesus todos os doentes e os possuídos pelo demônio. 33A cidade inteira se reuniu em frente da casa. 34Jesus curou muitas pessoas de diversas doenças e expulsou muitos demônios. E não deixava que os demônios falassem, pois sabiam quem ele era.\n\n35De madrugada, quando ainda estava escuro, Jesus se levantou e foi rezar num lugar deserto. 36Simão e seus companheiros foram à procura de Jesus. 37Quando o encontraram, disseram: “Todos estão te procurando”. 38Jesus respondeu: “Vamos a outros lugares, às aldeias da redondeza! Devo pregar também ali, pois foi para isso que eu vim”. 39E andava por toda a Galileia, pregando em suas sinagogas e expulsando os demônios.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 99, 1. 2",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Aclamai o Senhor, ó terra inteira, servi ao Senhor com alegria, ide a ele cantando jubilosos!",
+      "textoLatim": "Iubiláte Deo omnis terra: iubiláte Deo omnis terra, servíte Dómino in laetítia: intráte in conspéctu eius in exsultatióne, quia Dóminus ipse est Deus. (Ps. 99, 1. 2)",
+      "melodia": "https://gradualromano.com.br/a/1o-domingo-do-tempo-comum-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Possa agradar-vos, Senhor, a oferenda do vosso povo; ela nos obtenha a santificação e o que confiantes vos pedimos. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 35, 10",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Junto de vós, Senhor, está a fonte da vida, e em vossa luz veremos a luz.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 10, 10",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Eu vim para que tenham vida e a tenham em abundância, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-14"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 15, 11",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Vós me ensinais vosso caminho para a vida; junto a vós, felicidade sem limites, delícia eterna e alegria ao vosso lado!",
+      "textoLatim": "Notas mihi fecísti vias vitae: adimplébis me laetítia cum vultu tuo, Dómine. (Ps. 15, 11; ℣. Ps. 15, 1. 2. 5. 6. 8. 9. 10)",
+      "melodia": "https://gradualromano.com.br/a/1o-domingo-do-tempo-comum-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-14"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Deus todo-poderoso, que refazeis nossas forças pelos vossos sacramentos, nós vos pedimos a graça de vos servir por uma vida que vos seja agradável. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-14"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

@@ -1,0 +1,204 @@
+{
+  "slug": "sao-carlos-borromeu-bispo",
+  "nome": "São Carlos Borromeu, bispo",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Ez 34, 11. 23-24",
+      "titulo": "Antífona de entrada (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Visitarei minhas ovelhas, diz o Senhor, e suscitarei um pastor que as apascentará; eu, o Senhor, serei o seu Deus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-04"
+      ],
+      "observacao": "2021: \"Velarei sobre as minhas ovelhas... chamarei um pastor\"; mantida a de 2025."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Lc 12, 42",
+      "titulo": "Antífona de entrada (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Servo fiel e prudente, a quem o Senhor confiou a sua família para dar-lhes na hora certa a sua porção de trigo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-04"
+      ],
+      "observacao": "Presente só na fonte de 2025.",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Eclo 45, 30; Cf. LH: Sl 131, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "O Senhor firmou com ele uma aliança de paz e o colocou à frente do seu povo a fim de ser sacerdote para sempre. Sl. Recordai-vos, ó Senhor, do rei Davi e de quanto vos foi ele dedicado.",
+      "textoLatim": "Státuit ei Dóminus testaméntum pacis, et príncipem fecit eum: ut sit illi sacerdótii dígnitas in aetérnum. Ps. Meménto Dómine David: et omnis mansuetúdinis eius. (Sir. 45, 30; Ps. 131)",
+      "melodia": "https://gradualromano.com.br/a/sao-carlos-borromeu-bispo-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-04"
+      ],
+      "observacao": "Ausente na fonte de 2021."
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Senhor, conservai no vosso povo o espírito que infundistes no bispo São Carlos Borromeu, para que a vossa Igreja seja continuamente renovada e, conformando-se à imagem de Cristo, mostre ao mundo a verdadeira face do vosso Filho. Ele, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-04"
+      ],
+      "observacao": "Redação de 2021 divergente (\"Deus eterno e todo-poderoso, que pusestes o bispo Carlos Borromeu...\"); mantida a de 2025."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 88, 21. 22",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Encontrei e escolhi a Davi, meu servidor, e o ungi, para ser rei, com meu óleo consagrado. Estará sempre com ele minha mão onipotente, e meu braço poderoso há de ser a sua força.",
+      "textoLatim": "Invéni David servum meum, óleo sancto unxi eum: manus enim mea auxiliábitur ei, et bráchium meum confortábit eum. (Ps. 88, 21. 22)",
+      "melodia": "https://gradualromano.com.br/a/sao-carlos-borromeu-bispo-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-04"
+      ],
+      "observacao": "Ausente na fonte de 2021."
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, olhai as oferendas trazidas ao vosso altar na comemoração de São Carlos Borromeu, pastor solícito e exemplo admirável de santidade; pela força deste sacrifício, concedei também a nós a graça de produzir frutos abundantes de boas obras. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-04"
+      ],
+      "observacao": "Redação de 2021 divergente (\"Olhai com bondade, ó Deus, o sacrifício que vamos oferecer...\"); mantida a de 2025."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 15, 16",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Não fostes vós que me escolhestes, diz o Senhor, fui eu que vos escolhi e vos designei para irdes e produzirdes fruto e para que o vosso fruto permaneça.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Lc 12, 36-37",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Feliz o servo que o Senhor, ao chegar e bater à porta, encontrar acordado.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-04"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Lc 12, 42",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Servo fiel e prudente, a quem o Senhor confiou a sua família para dar-lhes na hora certa a sua porção de trigo.",
+      "textoLatim": "Fidélis servus et prudens, quem constítuit Dóminus super famíliam suam: ut det illis in témpore trítici mensúram. (Lc. 12, 42; ℣. Ps. 131, 1. 9. 10. 11ab. 11cd. 12ab. 12cd. 13. 15. 16)",
+      "melodia": "https://gradualromano.com.br/a/sao-carlos-borromeu-bispo-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor, os sagrados mistérios que comungamos nos concedam a fortaleza de ânimo que tornou São Carlos Borromeu fiel no ministério e fervoroso na caridade. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-04"
+      ],
+      "observacao": "Redação de 2021 divergente; mantida a de 2025."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-11-04",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras ferais do dia (Rm 12,5-16a / Sl 130 / Mt 11,28 / Lc 14,15-24) atribuídas à féria tc-s31-ter (ferial I); a memória tem só antífonas/orações próprias. Confirmado por 2021-11-04 (féria pura de quinta/mesmo evangelho)."
+    },
+    {
+      "data": "2021-11-04",
+      "slot": "antifona_entrada/coleta/sobre_oferendas/antifona_comunhao/apos_comunhao",
+      "descricao": "Fonte de 2021 com redação mais antiga e sem gradual nem antífona do ofertório. Mantida a redação de 2025."
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "slug": "santos-joaquim-e-ana-pais-da-virgem-santa-maria",
+  "nome": "Santos Joaquim e Ana, pais da Virgem Santa Maria",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Eclo 44, 1. 25",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Festejemos São Joaquim e Sant'Ana, pais da Virgem Maria, pois Deus lhes concedeu a bênção de todas as nações.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Eclo 44, 15. 14; Cf. LH: Sl 32",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Os povos proclamem a sua sabedoria, e a assembleia celebre o seu louvor. Seus corpos estão sepultados na paz, e seu nome dura através das gerações. Sl. Ó justos, alegrai-vos no Senhor! Aos retos fica bem glorificá-lo.",
+      "textoLatim": "Sapiéntiam sanctórum narrent pópuli, et laudes eórum núntiet ecclésia: nómina autem eórum vivent in saéculum saéculi. Ps. Exsultáte iusti in Dómino: rectos decet collaudátio. (Sir. 44, 15. 14; Ps. 32)",
+      "melodia": "https://gradualromano.com.br/a/sao-joaquim-e-santana-pais-de-maria-santissima-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Senhor, Deus de nossos pais, que concedestes a São Joaquim e Sant'Ana a graça de darem a vida à Mãe do vosso Filho Jesus, fazei que, pela intercessão de ambos, alcancemos a salvação prometida a vosso povo. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Eclo 44, 1. 10-15",
+      "titulo": "Leitura do Livro do Eclesiástico",
+      "refrao": "",
+      "texto": "Leitura do Livro do Eclesiástico\n\n1Vamos fazer o elogio dos homens famosos, nossos antepassados através das gerações. 10Estes, são homens de misericórdia; seus gestos de bondade não serão esquecidos. 11Eles permanecem com seus descendentes; seus próprios netos são a sua melhor herança. 12A descendência deles mantém-se fiel às alianças, 13e, graças a eles, também os seus filhos. Sua descendência permanece para sempre, e sua glória jamais se apagará. 14Seus corpos serão sepultados na paz e seu nome dura através das gerações. 15Os povos proclamarão a sua sabedoria, e a assembleia vai celebrar o seu louvor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 131(132), 11. 13-14. 17-18 (R. Lc 1, 32a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor vai dar-lhe o trono de seu pai, o rei Davi.",
+      "texto": "O Senhor fez a Davi um juramento, uma promessa que jamais renegará: “um herdeiro que é fruto do teu ventre colocarei sobre o trono em teu lugar!”\nPois o Senhor quis para si Jerusalém e a desejou para que fosse sua morada: “Eis o lugar do meu repouso para sempre, eu fico aqui: este é o lugar que preferi!”\n“De Davi farei brotar um forte Herdeiro, acenderei ao meu Ungido uma lâmpada. Cobrirei de confusão seus inimigos, mas sobre ele brilhará minha coroa!”",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/XdMQn0Q6e4s?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 2, 25c",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Esperavam estes pais a redenção de Israel, e o Espírito do Senhor estava sobre eles.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 13, 16-17",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, disse Jesus aos seus discípulos: 16“Felizes sois vós, porque vossos olhos veem e vossos ouvidos ouvem. 17Em verdade vos digo, muitos profetas e justos desejaram ver o que vedes, e não viram, desejaram ouvir o que ouvis, e não ouviram”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 31, 11",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Regozijai-vos, ó justos, em Deus, e no Senhor exultai de alegria! Corações retos, cantai jubilosos!",
+      "textoLatim": "Laetámini in Dómino, et exsultáte iusti: et gloriámini omnes recti corde. (Ps. 31, 11)",
+      "melodia": "https://gradualromano.com.br/a/sao-joaquim-e-santana-pais-de-maria-santissima-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, aceitai as oferendas da nossa devoção e fazei que mereçamos participar da mesma bênção que prometestes a Abraão e à sua descendência. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 23, 5",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Receberam a bênção do Senhor, e a misericórdia de Deus, seu Salvador.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Br 5, 5; 4, 36",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Levanta-te, Jerusalém, põe-te no alto e vê; vem a ti a alegria do teu Deus.",
+      "textoLatim": "Ierúsalem surge, et sta in excélso: et vide iucunditátem, quae véniet tibi a Deo tuo. (Bar. 5, 5; 4, 36; ℣. Ps. 127, 1. 2. 3ab. 3cd. 4. 5. 6)",
+      "melodia": "https://gradualromano.com.br/a/sao-joaquim-e-santana-pais-de-maria-santissima-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-26"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Ó Deus, quisestes que vosso Filho nascesse de uma família humana, para que, por desígnio admirável, recebêssemos de vós nova vida; santificai benigno, pelo espírito de adoção, os que alimentastes com o pão dos filhos. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-07-26"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

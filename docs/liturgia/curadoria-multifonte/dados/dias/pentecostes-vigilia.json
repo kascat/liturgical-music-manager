@@ -1,0 +1,110 @@
+{
+  "slug": "pentecostes-vigilia",
+  "nome": "Domingo de Pentecostes (Missa da Vigília)",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Gn 11, 1-9",
+      "titulo": "Leitura do Livro do Gênesis",
+      "refrao": "",
+      "texto": "Leitura do Livro do Gênesis\n\n1Toda a terra tinha uma só linguagem e servia-se das mesmas palavras. 2E aconteceu que, partindo do oriente, os homens acharam uma planície na terra de Senaar, e aí se estabeleceram. 3E disseram uns aos outros: “Vamos, façamos tijolos e cozamo-los ao fogo”. Usaram tijolos em vez de pedra, e betume em lugar de argamassa. 4E disseram: “Vamos, façamos para nós uma cidade e uma torre cujo cimo atinja o céu. Assim, ficaremos famosos, e não seremos dispersos por toda a face da terra”. 5Então o Senhor desceu para ver a cidade e a torre que os homens estavam construindo. 6E o Senhor disse: “Eis que eles são um só povo e falam uma só língua. E isso é apenas o começo de seus empreendimentos. Agora, nada os impedirá de fazer o que se propuseram. 7Desçamos e confundamos a sua língua, de modo que não se entendam uns aos outros”. 8E o Senhor os dispersou daquele lugar por toda a superfície da terra, e eles cessaram de construir a cidade. 9Por isso, foi chamada Babel, porque foi aí que o Senhor confundiu a linguagem de todo o mundo, e daí dispersou os homens por toda a terra.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-07",
+        "2026-05-23"
+      ],
+      "observacao": "O PT apresenta este item como alternativa \"Ou: Vigília de Pentecostes\" dentro da página do Sábado da 7ª Semana da Páscoa (pas-s7-sab)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 103(104), 1-2a. 24. 35c. 27-28. 29bc-30 (R. cf. 30)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Enviai o vosso Espírito, Senhor, e da terra toda a face renovai.",
+      "texto": "Bendize, ó minha alma, ao Senhor! Ó meu Deus e meu Senhor, como sois grande! De majestade e esplendor vos revestis e de luz vos envolveis como num manto.\nQuão numerosas, ó Senhor, são vossas obras, e que sabedoria em todas elas! Encheu-se a terra com as vossas criaturas. Bendize, ó minha alma, ao Senhor!\nTodos eles, ó Senhor, de vós esperam que a seu tempo vós lhes deis o alimento; vós lhes dais o que comer e eles recolhem, vós abris a vossa mão e eles se fartam.\nSe tirais o seu respiro, eles perecem e voltam para o pó de onde vieram; enviais o vosso espírito e renascem e da terra toda a face renovais.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/52oaQsYAaEM?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-07",
+        "2026-05-23"
+      ],
+      "observacao": "Vídeo associado a este salmo (aparece imediatamente após ele no PT)."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Rm 8, 22-27",
+      "titulo": "Leitura da Carta de São Paulo aos Romanos",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Romanos\n\nIrmãos: 22Sabemos que toda a criação, até ao tempo presente, está gemendo como que em dores de parto. 23E não somente ela, mas nós também, que temos os primeiros frutos do Espírito, estamos interiormente gemendo, aguardando a adoção filial e a libertação para o nosso corpo. 24Pois já fomos salvos, mas na esperança. Ora, o objeto da esperança não é aquilo que a gente está vendo; como pode alguém esperar o que já vê? 25Mas, se esperamos o que não vemos, é porque o estamos aguardando mediante a perseverança. 26Também o Espírito vem em socorro da nossa fraqueza. Pois nós não sabemos o que pedir, nem como pedir; é o próprio Espírito que intercede em nosso favor, com gemidos inefáveis. 27E aquele que penetra o íntimo dos corações sabe qual é a intenção do Espírito. Pois é sempre segundo Deus que o Espírito intercede em favor dos santos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-07",
+        "2026-05-23"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Vinde, Espírito Divino, e enchei com vossos dons os corações dos fiéis; e acendei neles o amor, como um fogo abrasador!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-07",
+        "2026-05-23"
+      ],
+      "observacao": "O PT não traz referência bíblica para este versículo (é o próprio versículo da Sequência)."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 7, 37-39",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\n37No último dia da festa, o dia mais solene, Jesus, em pé, proclamou em voz alta: “Se alguém tem sede, venha a mim, e beba. 38Aquele que crê em mim, conforme diz a Escritura, rios de água viva jorrarão do seu interior”. 39Jesus falava do Espírito, que deviam receber os que tivessem fé nele; pois ainda não tinha sido dado o Espírito, porque Jesus ainda não tinha sido glorificado.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-07",
+        "2026-05-23"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-05-23",
+      "slot": "antifona_*",
+      "descricao": "O PT não apresenta antífonas/orações próprias para a Missa da Vigília de Pentecostes: a página do Sábado (pas-s7-sab) exibe apenas as antífonas ferais do sábado e oferece os textos da Vigília somente como leituras alternativas (\"Ou:\")."
+    }
+  ]
+}

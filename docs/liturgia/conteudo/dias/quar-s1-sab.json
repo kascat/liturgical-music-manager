@@ -1,0 +1,246 @@
+{
+  "slug": "quar-s1-sab",
+  "nome": "Sábado da 1ª Semana da Quaresma",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 18, 8",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "A lei do Senhor é perfeita, converte os corações. O testemunho do Senhor é fiel, dá sabedoria aos pequenos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-15",
+        "2026-02-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 18, 8; Cf. LH: Sl 18, 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "A lei do Senhor é perfeita, converte os corações. O testemunho do Senhor é fiel, dá sabedoria aos pequenos. Ps. Os céus proclamam a glória do Senhor, e o firmamento, a obra de suas mãos.",
+      "textoLatim": "Lex Dómini irreprehensíbilis, convértens ánimas: testimónium Dei fidéle, sapiéntiam praestans párvulis. Ps. Caeli enárrant glóriam Dei: et ópera mánuum eius annúntiat firmaméntum. (Ps. 18, 8 et 2)",
+      "melodia": "https://gradualromano.com.br/a/sabado-da-1a-semana-da-quaresma-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-15",
+        "2026-02-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Pai eterno, convertei para vós nossos corações, a fim de que, buscando sempre o único necessário e praticando as obras de caridade, nos dediquemos ao vosso culto. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-15",
+        "2026-02-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Dt 26, 16-19",
+      "titulo": "Leitura do Livro do Deuteronômio",
+      "refrao": "",
+      "texto": "Leitura do Livro do Deuteronômio\n\nMoisés dirigiu a palavra ao povo de Israel e lhe disse: 16“Hoje, o Senhor teu Deus te manda cumprir esses preceitos e decretos. Guarda-os e observa-os com todo o teu coração e com toda a tua alma.\n\n17Tu escolheste hoje o Senhor para ser o teu Deus, para seguires os seus caminhos, e guardares seus preceitos, mandamentos e decretos, e para obedeceres à sua voz. 18E o Senhor te escolheu, hoje, para que sejas para ele um povo particular, como te prometeu, a fim de observares todos os seus mandamentos. 19Assim ele te fará ilustre entre todas as nações que criou, e te tornará superior em honra e glória, a fim de que sejas o povo santo do Senhor teu Deus, como ele disse”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-15",
+        "2026-02-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 118(119), 1-2. 4-5. 7-8 (R. 1b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Feliz é quem na lei do Senhor Deus vai progredindo!",
+      "texto": "Feliz o homem sem pecado em seu caminho, que na lei do Senhor Deus vai progredindo! Feliz o homem que observa seus preceitos, e de todo o coração procura a Deus!\nOs vossos mandamentos vós nos destes, para serem fielmente observados. Oxalá seja bem firme a minha vida em cumprir vossa vontade e vossa lei!\nQuero louvar-vos com sincero coração, pois aprendi as vossas justas decisões. Quero guardar vossa vontade e vossa lei; Senhor, não me deixeis desamparado!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/Fvw8AwPUCOA?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-15",
+        "2026-02-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "2Cor 6, 2b",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Salve, ó Cristo, Imagem do Pai, a plena verdade nos comunicai!",
+      "texto": "Eis o tempo de conversão, eis o dia da salvação.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-15",
+        "2026-02-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 5, 43-48",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, disse Jesus aos seus discípulos: 43“Vós ouvistes o que foi dito: ‘Amarás o teu próximo e odiarás o teu inimigo!’ 44Eu, porém, vos digo: Amai os vossos inimigos e rezai por aqueles que vos perseguem!\n\n45Assim, vos tornareis filhos do vosso Pai que está nos céus, porque ele faz nascer o sol sobre maus e bons, e faz cair a chuva sobre justos e injustos. 46Porque, se amais somente aqueles que vos amam, que recompensa tereis? Os cobradores de impostos não fazem a mesma coisa?\n\n47E se saudais somente os vossos irmãos, o que fazeis de extraordinário? Os pagãos não fazem a mesma coisa? 48Portanto, sede perfeitos como o vosso Pai celeste é perfeito”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-15",
+        "2026-02-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 87, 2. 3",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "A vós clamo, Senhor, sem cessar, todo o dia, e de noite se eleva até vós meu gemido. Chegue a minha oração até a vossa presença, inclinai vosso ouvido a meu triste clamor!",
+      "textoLatim": "Domine Deus salútis meae, in die clamávi, et nocte coram te: intret orátio mea in conspéctu tuo, Dómine. (Ps. 87, 2. 3)",
+      "melodia": "https://gradualromano.com.br/a/sabado-da-1a-semana-da-quaresma-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-15",
+        "2026-02-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Nós vos pedimos, Senhor, que estes santos mistérios nos restaurem e nos tornem dignos dos seus frutos. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-15",
+        "2026-02-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 5, 48",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Sede perfeitos, diz o Senhor, como o vosso Pai celeste é perfeito.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-15",
+        "2026-02-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 7, 2",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Senhor meu Deus, em vós procuro o meu refúgio: vinde salvar-me do inimigo, libertai-me!",
+      "textoLatim": "Domine Deus meus, in te sperávi: líbera me ab ómnibus persequéntibus me, et éripe me. (Ps. 7, 2; ℣. Ps. 7, 3. 9bc. 11. 18)",
+      "melodia": "https://gradualromano.com.br/a/sabado-da-1a-semana-da-quaresma-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-15",
+        "2026-02-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor, favorecei os que alimentais pelo divino mistério, e acompanhai com o consolo da vossa graça os que formastes com celestes ensinamentos. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-15",
+        "2026-02-28"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-03-15",
+      "slot": "",
+      "descricao": "Texto idêntico ao de 2026-02-28 (mesmo dia litúrgico; só linhas em branco na fonte)."
+    }
+  ]
+}

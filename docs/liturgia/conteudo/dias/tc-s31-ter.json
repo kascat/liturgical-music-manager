@@ -1,0 +1,267 @@
+{
+  "slug": "tc-s31-ter",
+  "nome": "Terça-feira da 31ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 37, 22-23",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Não me abandoneis, Senhor, meu Deus, nem fiqueis longe de mim! Vinde em meu auxílio, ó Senhor, força da minha salvação!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-04"
+      ],
+      "observacao": "Extensão do 31º Domingo do TC (féria); base da extensão da 31ª semana."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 37, 22-23; Cf. LH: Sl 37, 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Não me abandoneis, Senhor, meu Deus, nem fiqueis longe de mim! Vinde em meu auxílio, ó Senhor, força da minha salvação! Sl. Repreendei-me, Senhor, mas sem ira; corrigi-me, mas não com furor!",
+      "textoLatim": "Ne derelínquas me, Dómine, Deus meus, ne discédas a me: inténde in adiutórium meum, Dómine virtus salútis meae. Ps. Dómine, ne in furóre tuo árguas me: neque in ira tua corrípias me. (Ps. 37, 22. 23 et 2)",
+      "melodia": "https://gradualromano.com.br/a/31o-domingo-do-tempo-comum-entrada-c",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus de poder e misericórdia, que concedeis a vossos filhos e filhas o dom de vos servir como devem, fazei que corramos livremente ao encontro das vossas promessas. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Rm 12, 5-16a",
+      "titulo": "Leitura da Carta de São Paulo aos Romanos",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Romanos\n\nIrmãos, 5nós, embora muitos, somos em Cristo um só corpo e, todos membros uns dos outros. 6Temos dons diferentes, de acordo com a graça dada a cada um de nós: se é a profecia, exerçamo-la em harmonia com a fé; 7se é o serviço, pratiquemos o serviço; se é o dom de ensinar, consagremo-nos ao ensino; 8se é o dom de exortar, exortemos.\n\nQuem distribui donativos faça-o com simplicidade; quem preside presida com solicitude; quem se dedica a obras de misericórdia, faça-o com alegria. 9O amor seja sincero. Detestai o mal, apegai-vos ao bem. 10Que o amor fraterno vos una uns aos outros com terna afeição, prevenindo-vos com atenções recíprocas.\n\n11Sede zelosos e diligentes, fervorosos de espírito, servindo sempre ao Senhor, 12alegres por causa da esperança, fortes nas tribulações, perseverantes na oração. 13Socorrei os santos em suas necessidades, persisti na prática da hospitalidade. 14Abençoai os que vos perseguem, abençoai e não amaldiçoeis. 15Alegrai-vos com os que se alegram, chorai com os que choram.\n\n16aMantende um bom entendimento uns com os outros; não vos deixeis levar pelo gosto de grandeza, mas acomodai-vos às coisas humildes.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-04"
+      ],
+      "observacao": "Ferial I. Variante II pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 130(131), 1. 2. 3",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Guardai-me, em paz, junto a vós, ó Senhor!",
+      "texto": "Senhor, meu coração não é orgulhoso, nem se eleva arrogante o meu olhar; não ando à procura de grandezas, nem tenho pretensões ambiciosas!\nFiz calar e sossegar a minha alma; ela está em grande paz dentro de mim, como a criança bem tranquila, amamentada no regaço acolhedor de sua mãe.\nConfia no Senhor, ó Israel, desde agora e por toda a eternidade!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/Ha9YMVqP5sM?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-04"
+      ],
+      "observacao": "Ferial I. Variante II pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Fl 2, 5-11",
+      "titulo": "Leitura da Carta de São Paulo aos Filipenses",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Filipenses\n\nIrmãos, 5tende entre vós o mesmo sentimento que existe em Cristo Jesus. 6Jesus Cristo, existindo em condição divina, não fez do ser igual a Deus uma usurpação, 7mas ele esvaziou-se a si mesmo, assumindo a condição de escravo e tornando-se igual aos homens. Encontrado com aspecto humano, 8humilhou-se a si mesmo, fazendo-se obediente até a morte, e morte de cruz. 9Por isso, Deus o exaltou acima de tudo e lhe deu o Nome que está acima de todo nome. 10Assim, ao nome de Jesus, todo joelho se dobre no céu, na terra e abaixo da terra, 11e toda língua proclame: “Jesus Cristo é o Senhor” – para a glória de Deus Pai.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-05",
+        "2022-11-01"
+      ],
+      "observacao": "Ferial II. Confirmado em 2022-11-01 (o PT titula a féria, não Todos os Santos)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 21(22), 26b-27. 28-30a. 31-32 (R. 26a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Ó Senhor, sois meu louvor em meio à grande assembleia!",
+      "texto": "Cumpro meus votos ante aqueles que vos temem! Vossos pobres vão comer e saciar-se, e os que procuram o Senhor o louvarão: “Seus corações tenham a vida para sempre!”\nLembrem-se disso os confins de toda a terra, para que voltem ao Senhor e se convertam, e se prostrem, adorando, diante dele, todos os povos e as famílias das nações. Pois ao Senhor é que pertence a realeza; ele domina sobre todas as nações. Somente a ele adorarão os poderosos.\nToda a minha descendência há de servi-lo; às futuras gerações anunciará o poder e a justiça do Senhor; ao povo novo que há de vir, ela dirá: “Eis a obra que o Senhor realizou!”",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/S3ANa5tFnow?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-11-05",
+        "2022-11-01"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 11, 28",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Vinde a mim, todos vós que estais cansados, e descanso eu vos darei, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 14, 15-24",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 15um homem que estava à mesa disse a Jesus: “Feliz aquele que come o pão no Reino de Deus!” 16Jesus respondeu: “Um homem deu um grande banquete e convidou muitas pessoas. 17Na hora do banquete, mandou seu empregado dizer aos convidados: ‘Vinde, pois tudo está pronto’. 18Mas todos, um a um, começaram a dar desculpas. O primeiro disse: ‘Comprei um campo, e preciso ir vê-lo. Peço-te que aceites minhas desculpas’. 19Um outro disse: ‘Comprei cinco juntas de bois, e vou experimentá-las. Peço-te que aceites minhas desculpas’. 20Um terceiro disse: ‘Acabo de me casar e, por isso, não posso ir’.\n\n21O empregado voltou e contou tudo ao patrão. Então o dono da casa ficou muito zangado e disse ao empregado: ‘Sai depressa pelas praças e ruas da cidade. Traze para cá os pobres, os aleijados, os cegos e os coxos’. 22O empregado disse: ‘Senhor, o que tu mandaste fazer foi feito, e ainda há lugar’. 23O patrão disse ao empregado: ‘Sai pelas estradas e atalhos, e obriga as pessoas a virem aqui, para que minha casa fique cheia’. 24Pois eu vos digo: nenhum daqueles que foram convidados provará do meu banquete”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Seja este sacrifício para vós, Senhor, uma oferenda pura e, para nós, fonte generosa de vossa santa misericórdia. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 15, 11",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Vós me ensinastes o caminho para a vida, junto a vós, Senhor, felicidade sem limites.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-04"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Jo 6, 57",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Como o Pai, que vive, me enviou, e eu vivo pelo Pai, assim também quem de mim se alimenta viverá por mim, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-04"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 15, 11",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Vós me ensinastes o caminho para a vida, junto a vós, Senhor, felicidade sem limites.",
+      "textoLatim": "Notas mihi fecísti vias vitae: adimplébis me laetítia cum vultu tuo, Dómine. (Ps. 15, 11; ℣. Ps. 15, 1. 2. 3. 5. 6. 7. 8. 9. 10)",
+      "melodia": "https://gradualromano.com.br/a/1o-domingo-do-tempo-comum-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-04"
+      ],
+      "observacao": "O link de melodia do PT aponta para o 1º Domingo do TC (possível erro da fonte; o texto é o do 31º Domingo)."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Cresça em nós, Senhor, a ação da vossa graça, para que, refeitos pelos vossos sacramentos, sejamos preparados para alcançar o que prometem. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-11-04"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

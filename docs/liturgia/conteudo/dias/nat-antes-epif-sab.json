@@ -1,0 +1,239 @@
+{
+  "slug": "nat-antes-epif-sab",
+  "nome": "Sábado do Tempo do Natal antes da Epifania",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Gl 4, 4-5",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Deus enviou o seu Filho, nascido de uma mulher, para que todos recebêssemos a filiação adotiva.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Is 9, 5; Cf. LH: Sl 97",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Nasceu para nós um menino, foi nos dado um filho; ele traz aos ombros a marca da realeza; o nome que lhe foi dado é: Conselheiro admirável. (Cf. MR: Is 9, 5) Sl. Cantai ao Senhor Deus um canto novo, porque ele fez prodígios! (Cf. LH: Sl 97)",
+      "textoLatim": "Puer natus est nobis, et fílius datus est nobis: cuius impérium super húmerum eius: et vocábitur nomen eius, magni consílii Angelus. Ps. Cantáte Dómino cánticum novum: quia mirabília fecit. (Is. 9, 6; Ps. 97)",
+      "melodia": "https://gradualromano.com.br/a/4-de-janeiro-antes-da-epifania-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Deus eterno e todo-poderoso, pela vinda do vosso Filho Unigênito, vos manifestastes em nova luz. Assim como merecemos que ele participasse da nossa humanidade, nascendo da Virgem, possamos também participar de sua vida no reino. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "1Jo 2, 29–3, 6",
+      "titulo": "Leitura da Primeira Carta de São João",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São João\n\nCaríssimos, 29já que sabeis que ele é justo, sabei também que todo aquele que pratica a justiça nasceu dele. 3, 1Vede que grande presente de amor o Pai nos deu: de sermos chamados filhos de Deus! E nós o somos! Se o mundo não nos conhece, é porque não conheceu o Pai. 2Caríssimos, desde já somos filhos de Deus, mas nem sequer se manifestou o que seremos! Sabemos que, quando Jesus se manifestar, seremos semelhantes a ele, porque o veremos tal como ele é. 3Todo o que espera nele, purifica-se a si mesmo, como também ele é puro. 4Todo o que comete pecado, comete também a iniquidade, porque o pecado é a iniquidade. 5Vós sabeis que ele se manifestou para tirar os pecados e que nele não há pecado. 6Todo aquele que peca mostra que não o viu, nem o conheceu.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-03"
+      ],
+      "observacao": "Leituras próprias da DATA (3 de janeiro). Como as férias \"antes da Epifania\" são regidas pela data, este item NÃO é estável no slug: ver divergencias."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 97(98), 1. 3cd-4. 5-6 (R. 3a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Os confins do universo contemplaram a salvação do nosso Deus.",
+      "texto": "Cantai ao Senhor Deus um canto novo, porque ele fez prodígios! Sua mão e o seu braço forte e santo alcançaram-lhe a vitória.\nOs confins do universo contemplaram a salvação do nosso Deus. Aclamai o Senhor Deus, ó terra inteira, alegrai-vos e exultai!\nCantai salmos ao Senhor ao som da harpa e da cítara suave! Aclamai, com os clarins e as trombetas, ao Senhor, o nosso Rei!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/1nshRipF5UI?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 1, 14a. 12a",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "A Palavra se fez carne, entre nós ela habitou; e todos que a acolheram, de Deus filhos se tornaram.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 1, 29-34",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\n29No dia seguinte, João viu Jesus aproximar-se dele e disse: “Eis o Cordeiro de Deus, que tira o pecado do mundo. 30Dele é que eu disse: Depois de mim vem um homem que passou à minha frente, porque existia antes de mim. 31Também eu não o conhecia, mas se eu vim batizar com água, foi para que ele fosse manifestado a Israel”.\n\n32E João deu testemunho, dizendo: “Eu vi o Espírito descer, como uma pomba do céu, e permanecer sobre ele. 33Também eu não o conhecia, mas aquele que me enviou a batizar com água me disse: ‘Aquele sobre quem vires o Espírito descer e permanecer, este é quem batiza com o Espírito Santo’. 34Eu vi e dou testemunho: Este é o Filho de Deus!”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 88, 12 e 15a",
+      "titulo": "Antífona do Ofertório (Gradual)",
+      "refrao": "",
+      "texto": "É a vós que os céus pertencem, e a terra é também vossa! Vós fundastes o universo e tudo aquilo que contém. Vosso trono se baseia na justiça e no direito.",
+      "textoLatim": "Tui sunt caeli, et tua est terra: orbem terrárum, et plenitúdinem eius tu fundásti: iustítia et iudícium praeparátio sedis tuae. (Sl. 88, 12 et 15a)",
+      "melodia": "https://gradualromano.com.br/a/4-de-janeiro-antes-da-epifania-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Ó Deus, fonte da verdadeira devoção e da paz, concedei que vos honremos dignamente com esta oferenda e, pela fiel participação nos sagrados mistérios, sejam reforçados os laços que nos unem. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 1, 16",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Da sua plenitude todos nós recebemos graça por graça.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 97, 3",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Os confins do universo contemplaram a salvação do nosso Deus.",
+      "textoLatim": "Vidérunt omnes fines terrae salutáre Dei nostri. (Ps. 97, 3cd; ℣. Ps. 97, 1ab. 1cd. 2. 3ab. 4. 5. 6. 7. 8-9a. 9bc)",
+      "melodia": "https://gradualromano.com.br/antifona?celebracao=S%C3%A1bado%20do%20Tempo%20do%20Natal%20antes%20da%20Epifania&tipo=comunhao&origem=romano&incipit=Vid%C3%A9runt%20omnes%20fines%20terrae%20salut%C3%A1re%20Dei",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-03"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor, que o vosso povo, sustentado com tantas graças, possa receber hoje e sempre os dons do vosso amor, para que, confortado pelos bens transitórios, busque com mais confiança os bens eternos. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-01-03"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-01-03",
+      "slot": "primeira_leitura/salmo/aclamacao/evangelho",
+      "descricao": "As leituras das férias \"antes da Epifania\" são regidas pela DATA (não pelo dia da semana): no slug nat-antes-epif-sab, cada ano traz leituras diferentes. 2026-01-03 (data 3/1): 1Jo 2,29–3,6 / Sl 97 / Jo 1,29-34. Outras ocorrências: 2025-01-04 (4/1): 1Jo 3,7-10 / Sl 97 / Jo 1,35-42; 2024-01-06 (6/1): 1Jo 5,5-13 / Sl 147 / Mc 1,7-11; 2023-01-07 (7/1): 1Jo 5,14-21 / Sl 149 / Jo 2,1-11; 2021-01-02 (2/1): 1Jo 2,22-28 / Sl 97 / Jo 1,19-28. Por isso o canônico por slug é ambíguo para esse período — armazenada a ocorrência de 2026."
+    },
+    {
+      "data": "2026-01-03",
+      "slot": "memoria_facultativa",
+      "descricao": "Memória facultativa Santíssimo Nome de Jesus apenas citada no PT, sem antífonas/orações próprias — não gerou canônico."
+    }
+  ]
+}

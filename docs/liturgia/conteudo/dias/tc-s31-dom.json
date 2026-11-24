@@ -1,0 +1,373 @@
+{
+  "slug": "tc-s31-dom",
+  "nome": "Domingo da 31ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 37, 22-23",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Não me abandoneis, jamais, Senhor, meu Deus, não fiqueis longe de mim! Depressa, vinde em meu auxílio, ó Senhor, minha salvação!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-31",
+        "2022-10-30"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sb 11, 24-25. 27; Cf. LH: Sl 56, 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Ó Deus, vós tendes compaixão de todos e nada do que criastes desprezais: perdoais nossos pecados pela penitência porque sois o Senhor nosso Deus. Sl. Piedade, Senhor, piedade, pois em vós se abriga a minh'alma!",
+      "textoLatim": "Miseréris ómnium, Dómine, et nihil odísti eórum quae fecísti, dissímulans peccáta hóminum propter paeniténtiam, et parcens illis: quia tu es Dóminus Deus noster. Ps. Miserére mei Deus, miserére mei: quóniam in te confídit ánima mea. (Sap. 11, 24-25. 27; Ps. 56)",
+      "melodia": "https://gradualromano.com.br/a/31o-domingo-do-tempo-comum-entrada-c-2",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-10-30"
+      ],
+      "observacao": "Não consta no HTML de 2021-10-31. URL do Gradual rotulada “-c-2” (possível gradual próprio de ciclo C)."
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus de poder e misericórdia, que concedeis a vossos filhos e filhas a graça de vos servir como devem, fazei que corramos livremente ao encontro das vossas promessas. Por nosso Senhor Jesus Cristo, vosso Filho, na unidade do Espírito Santo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-31",
+        "2022-10-30"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Dt 6, 2-6",
+      "titulo": "Leitura do Livro do Deuteronômio",
+      "refrao": "",
+      "texto": "Leitura do Livro do Deuteronômio\n\nMoisés falou ao povo dizendo: 2“Temerás o Senhor teu Deus, observando durante toda a vida todas as suas leis e os seus mandamentos que te prescrevo, a ti, a teus filhos e netos, a fim de que se prolonguem os teus dias. 3Ouve, Israel, e cuida de os pôr em prática, para seres feliz e te multiplicares sempre mais, na terra onde corre leite e mel, como te prometeu o Senhor, o Deus de teus pais. 4Ouve, Israel, o Senhor, nosso Deus, é o único Senhor. 5Amarás o Senhor teu Deus com todo o teu coração, com toda a tua alma e com todas as tuas forças. 6E trarás gravadas em teu coração todas estas palavras que hoje te ordeno”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-31"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Sl 17(18)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Eu vos amo, ó Senhor, porque sois minha força!",
+      "texto": "Eu vos amo, ó Senhor! Sois minha força, minha rocha, meu refúgio e Salvador! Ó meu Deus, sois o rochedo que me abriga, minha força e poderosa salvação.\n\nÓ meu Deus, sois o rochedo que me abriga sois meu escudo e proteção: em vós espero! Invocarei o meu Senhor: a ele a glória! e dos meus perseguidores serei salvo!\n\nViva o Senhor! Bendito seja o meu Rochedo! E louvado seja Deus, meu Salvador. Concedeis ao vosso rei grandes vitórias e mostrais misericórdia ao vosso Ungido.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/UInsiUh2MUs?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-31"
+      ],
+      "observacao": "Ciclo B. O PT traz a referência abreviada (Sl 17)."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Hb 7, 23-28",
+      "titulo": "Leitura da Carta aos Hebreus",
+      "refrao": "",
+      "texto": "Leitura da Carta aos Hebreus\n\nIrmãos: 23Os sacerdotes da antiga aliança sucediam-se em grande número, porque a morte os impedia de permanecer. 24Cristo, porém, uma vez que permanece para a eternidade, possui um sacerdócio que não muda. 25Por isso ele é capaz de salvar para sempre aqueles que, por seu intermédio, se aproximam de Deus. Ele está sempre vivo para interceder por eles. 26Tal é precisamente o sumo-sacerdote que nos convinha: santo, inocente, sem mancha, separado dos pecadores e elevado acima dos céus. 27Ele não precisa, como os sumos-sacerdotes oferecer sacrifícios em cada dia, primeiro por seus próprios pecados e depois pelos do povo. Ele já o fez uma vez por todas, oferecendo-se a si mesmo. 28A Lei, com efeito, constituiu sumos-sacerdotes sujeitos à fraqueza, enquanto a palavra do juramento, que veio depois da Lei, constituiu alguém que é Filho, perfeito para sempre.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-31"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Jo 14, 23",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Quem me ama realmente guardará minha palavra, e meu Pai o amará, e a ele nós viremos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-31"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Mc 12, 28b-34",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 28bum mestre da Lei, aproximou-se de Jesus e perguntou: “Qual é o primeiro de todos os mandamentos?” 29Jesus respondeu: “O primeiro é este: Ouve, ó Israel! O Senhor nosso Deus é o único Senhor. 30Amarás o Senhor teu Deus de todo o teu coração, de toda a tua alma, de todo o teu entendimento e com toda a tua força! 31O segundo mandamento é: Amarás o teu próximo como a ti mesmo! Não existe outro mandamento maior do que estes”. 32O mestre da Lei disse a Jesus: “Muito bem, Mestre! Na verdade, é como disseste: Ele é o único Deus e não existe outro além dele. 33Amá-lo de todo o coração, de toda a mente, e com toda a força, e amar o próximo como a si mesmo é melhor do que todos os holocaustos e sacrifícios”. 34Jesus viu que ele tinha respondido com inteligência, e disse: “Tu não estás longe do Reino de Deus”. E ninguém mais tinha coragem de fazer perguntas a Jesus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-31"
+      ],
+      "observacao": "Ciclo B."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Sb 11, 22-12, 2",
+      "titulo": "Leitura do Livro da Sabedoria",
+      "refrao": "",
+      "texto": "Leitura do Livro da Sabedoria\n\nSenhor, o mundo inteiro, diante de ti, é como um grão de areia na balança, uma gota de orvalho da manhã que cai sobre a terra. 23Entretanto, de todos tens compaixão, porque tudo podes. Fechas os olhos aos pecados dos homens, para que se arrependam. 24Sim, amas tudo o que existe, e não desprezas nada do que fizeste; porque, se odiasses alguma coisa não a terias criado. 25Da mesma forma, como poderia alguma coisa existir, se não a tivesses querido? Ou como poderia ser mantida, se por ti não fosse chamada? 26A todos, porém, tu tratas com bondade, porque tudo é teu, Senhor, amigo da vida. 12, 1O teu espírito incorruptível está em todas as coisas! 2É por isso que corriges com carinho os que caem e os repreendes, lembrando-lhes seus pecados, para que se afastem do mal e creiam em ti, Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-10-30"
+      ],
+      "observacao": "Ciclo C."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Sl 144(145)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Bendirei eternamente vosso nome; para sempre, ó Senhor, o louvarei!",
+      "texto": "Ó meu Deus, quero exaltar-vos, ó meu Rei, e bendizer o vosso nome pelos séculos. Todos os dias haverei de bendizer-vos, hei de louvar o vosso nome para sempre.\n\nMisericórdia e piedade é o Senhor, ele é amor, é paciência, é compaixão. O Senhor é muito bom para com todos, sua ternura abraça toda criatura.\n\nQue vossas obras, ó Senhor, vos glorifiquem, e os vossos santos com louvores vos bendigam! Narrem a glória e o esplendor do vosso reino e saibam proclamar vosso poder!\n\nO Senhor é amor fiel em sua palavra, é santidade em toda obra que ele faz. Ele sustenta todo aquele que vacila e levanta todo aquele que tombou.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/cOapDxUTacs?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-10-30"
+      ],
+      "observacao": "Ciclo C. O PT traz a referência abreviada (Sl 144)."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "2Ts 1, 11-2, 2",
+      "titulo": "Leitura da Segunda Carta de São Paulo aos Tessalonicenses",
+      "refrao": "",
+      "texto": "Leitura da Segunda Carta de São Paulo aos Tessalonicenses\n\nIrmãos: 11Não cessamos de rezar por vós, para que o nosso Deus vos faça dignos da sua vocação. Que ele, por seu poder, realize todo o bem que desejais e torne ativa a vossa fé. 12Assim o nome de nosso Senhor Jesus Cristo será glorificado em vós, e vós nele, em virtude da graça do nosso Deus e do Senhor Jesus Cristo.\n\n2, 1No que se refere à vinda de nosso Senhor Jesus Cristo e à nossa união com ele, nós vos pedimos, irmãos: 2não deixeis tão facilmente transtornar a vossa cabeça, nem vos alarmeis por causa de alguma revelação, ou carta atribuída a nós, afirmando que o Dia do Senhor está próximo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-10-30"
+      ],
+      "observacao": "Ciclo C."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Jo 3, 16",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Deus o mundo tanto amou, que seu Filho entregou! Quem no Filho crê e confia, nele encontra eterna vida!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-10-30"
+      ],
+      "observacao": "Ciclo C."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Lc 19, 1-10",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 1Jesus tinha entrado em Jericó e estava atravessando a cidade. 2Havia ali um homem chamado Zaqueu, que era chefe dos cobradores de impostos e muito rico. 3Zaqueu procurava ver quem era Jesus, mas não conseguia, por causa da multidão, pois era muito baixo. 4Então ele correu à frente e subiu numa figueira para ver Jesus, que devia passar por ali. 5Quando Jesus chegou ao lugar, olhou para cima e disse: “Zaqueu, desce depressa! Hoje eu devo ficar na tua casa”. 6Ele desceu depressa, e recebeu Jesus com alegria. 7Ao ver isso, todos começaram a murmurar, dizendo: “Ele foi hospedar-se na casa de um pecador!” 8Zaqueu ficou de pé, e disse ao Senhor: “Senhor, eu dou a metade dos meus bens aos pobres, e se defraudei alguém, vou devolver quatro vezes mais”. 9Jesus lhe disse: “Hoje a salvação entrou nesta casa, porque também este homem é um filho de Abraão. Com efeito, o Filho do Homem veio procurar e salvar o que estava perdido”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-10-30"
+      ],
+      "observacao": "Ciclo C."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 102, 2. 5",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Bendize, ó minha alma, ao Senhor, não te esqueças de nenhum de seus favores! De bens ele sacia tua vida, e te tornas sempre jovem como a águia!",
+      "textoLatim": "Benedic ánima mea Dómino, et noli oblivísci omnes retributiónes eius: et renovábitur, sicut áquilae, iuvéntus tua. (Ps. 102, 2. 5)",
+      "melodia": "https://gradualromano.com.br/a/31o-domingo-do-tempo-comum-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-10-30"
+      ],
+      "observacao": "Não consta no HTML de 2021-10-31."
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Ó Deus, que este sacrifício se torne uma oferenda perfeita aos vossos olhos e fonte de misericórdia para nós. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-31",
+        "2022-10-30"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 15, 11",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Vós me ensinais vosso caminho para a vida; junto de vós, felicidade sem limites!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-31",
+        "2022-10-30"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 6, 58",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Como o Pai, que me enviou, é a vida, e eu vivo pelo Pai, diz o Senhor, assim quem come a minha carne viverá por mim.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-31",
+        "2022-10-30"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 15, 11",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Vós me ensinais vosso caminho para a vida; junto de vós, felicidade sem limites!",
+      "textoLatim": "Notas mihi fecísti vias vitae: adimplébis me laetítia cum vultu tuo, Dómine. (Ps. 15, 11; ℣. Ps. 15, 1. 2. 3. 5. 6. 7. 8. 9. 10)",
+      "melodia": "https://gradualromano.com.br/a/1o-domingo-do-tempo-comum-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-10-30"
+      ],
+      "observacao": "Não consta no HTML de 2021-10-31. URL do Gradual traz rótulo “1o-domingo…” (provável erro do site)."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Ó Deus, frutifique em nós a vossa graça, a fim de que, preparados por vossos sacramentos, possamos receber o que prometem. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-10-31",
+        "2022-10-30"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2022-10-30",
+      "slot": "antifona_entrada",
+      "descricao": "Antífona de entrada (gradual) presente apenas no HTML de 2022-10-30; URL do Gradual “31o-domingo-do-tempo-comum-entrada-c-2” sugere gradual próprio de ciclo (C). Registrada com ciclo *."
+    },
+    {
+      "data": "2022-10-30",
+      "slot": "",
+      "descricao": "Nas ocorrências com HTML (2021–2026) o dia é dia-título em ciclo B (2021) e C (2022); nos anos de ciclo A o dia não é título. Criados os ciclos B e C."
+    }
+  ]
+}

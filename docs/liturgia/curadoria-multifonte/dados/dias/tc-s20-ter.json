@@ -1,0 +1,281 @@
+{
+  "slug": "tc-s20-ter",
+  "nome": "Terça-feira da 20ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 83, 10-11",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Olhai, ó Deus, que sois a nossa proteção, vede a face do eleito, vosso Ungido! Na verdade, um só dia em vosso templo vale mais do que milhares fora dele!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-18",
+        "2025-08-19"
+      ],
+      "observacao": "Extensão do 20º Domingo do TC (féria)."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 83, 10-11; Cf. LH: Sl 83, 2. 3ab",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Olhai, ó Deus, que sois a nossa proteção, vede a face do eleito, vosso Ungido! Na verdade, um só dia em vosso templo vale mais do que milhares fora dele! Sl. Quão amável, ó Senhor, é vossa casa, quanto a amo, Senhor Deus do universo! Minha alma desfalece de saudades e anseia pelos átrios do Senhor!",
+      "textoLatim": "Protéctor noster áspice, Deus, et réspice in fáciem Christi tui: quia mélior est dies una in átriis tuis super míllia. Ps. Quam dilécta tabernácula tua, Dómine virtútum! Concupíscit, et déficit ánima mea in átria Dómini. (Ps. 83, 10. 11 et 2. 3)",
+      "melodia": "https://gradualromano.com.br/a/20o-domingo-do-tempo-comum-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-18",
+        "2025-08-19"
+      ],
+      "observacao": "Extensão do 20º Domingo do TC (féria)."
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, preparastes para quem vos ama bens que nossos olhos não podem ver; acendei em nossos corações a chama da caridade para que, amando-vos em tudo e acima de tudo, corramos ao encontro das vossas promessas que superam todo desejo. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-18",
+        "2025-08-19"
+      ],
+      "observacao": "Extensão do 20º Domingo do TC (féria)."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Ez 28, 1-10",
+      "titulo": "Leitura da Profecia de Ezequiel",
+      "refrao": "",
+      "texto": "Leitura da Profecia de Ezequiel\n\n1A palavra do Senhor foi-me dirigida nestes termos: 2“Filho do homem, dize ao príncipe da cidade de Tiro: Assim fala o Senhor Deus: Porque o teu coração se tornou orgulhoso, tu disseste: ‘Eu sou um deus e ocupo o trono divino no coração dos mares’. Tu, porém, és um homem e não um deus, mas pensaste ter a mente igual à de um deus.\n\n3Sim, tu és mais sábio do que Daniel! Segredo algum te é obscuro. 4Com talento e habilidade adquiriste uma fortuna, acumulaste ouro e prata em teus tesouros. 5Com grande tino comercial aumentaste tua fortuna, e com ela teu coração se tornou soberbo. 6Por isso, assim diz o Senhor Deus: Por teres igualado tua mente à de um deus, 7vou trazer contra ti os povos mais violentos dos estrangeiros. Eles puxarão suas espadas contra a tua bela sabedoria e profanarão o teu esplendor.\n\n8Eles te farão baixar à cova, e morrerás de morte violenta no coração dos mares. 9Porventura, ousarás dizer: ‘Sou um deus!’ na presença de teus algozes, tu que és um homem e não deus, nas mãos dos que te apunhalam? 10Morrerás da morte dos incircuncisos, pela mão de estrangeiros, pois fui eu que falei — oráculo do Senhor Deus”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-18"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Jz 6, 11-24a",
+      "titulo": "Leitura do Livro dos Juízes",
+      "refrao": "",
+      "texto": "Naqueles dias, 11veio o anjo do Senhor e sentou-se debaixo de um carvalho que havia em Efra, e pertencia a Joás, da família de Abiezer. Gedeão, seu filho, estava sacudindo e limpando o trigo na eira, para o esconder dos madianitas, 12quando o anjo do Senhor lhe apareceu e disse: “O Senhor está contigo, valente guerreiro!”\n\n13Gedeão respondeu: “Se o Senhor está conosco, peço-te, Senhor, que me digas por que nos aconteceu tudo isto? Onde estão aquelas tuas maravilhas que nossos pais nos contaram, dizendo: ‘O Senhor nos tirou do Egito?’ Mas agora o Senhor nos abandonou e nos entregou nas mãos dos madianitas”. 14Então o Senhor voltou-se para ele e disse: “Vai, e com essa força que tens livra Israel da mão dos madianitas. Sou eu que te envio”. 15Gedeão replicou-lhe: “Dize-me, te peço, meu Senhor, como poderei eu libertar Israel? Minha família é a mais humilde de Manassés, e eu sou o último na casa de meu pai”.\n\n16O Senhor lhe respondeu: “Eu estarei contigo, e tu derrotarás os madianitas como se fossem um só homem”. 17E Gedeão prosseguiu: “Se achei graça diante de ti, dá-me um sinal de que és tu que falas comigo. 18Não te afastes daqui, até que eu volte, com uma oferenda para te apresentar”.\n\nE o Senhor respondeu: “Ficarei aqui até voltares”. 19Gedeão retirou-se, preparou um cabrito e, com uma medida de farinha, fez pães ázimos. Pôs a carne num cesto e o caldo numa vasilha, levou tudo para debaixo do carvalho e lhe apresentou.\n\n20O anjo do Senhor lhe disse: “Toma a carne e os pães ázimos, coloca-os sobre esta pedra e derrama por cima o caldo”. E Gedeão assim fez. 21O anjo do Senhor estendeu a ponta da vara que tinha na mão e tocou na carne e nos pães ázimos. Levantou-se então um fogo da pedra e consumiu a carne e os pães. E o anjo do Senhor desapareceu da sua vista. 22Percebendo que era o anjo do Senhor, Gedeão exclamou: “Ai de mim, Senhor Deus, porque vi o anjo do Senhor face a face!” 23Mas o Senhor lhe disse: “A paz esteja contigo, não tenhas medo: não morrerás!” 24aEntão Gedeão construiu ali mesmo um altar ao Senhor e o chamou: “O Senhor é paz”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-19"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Dt 32, 26-27ab. 27cd-28. 30. 35cd-36ab (R. 39c)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Sou eu que tiro a vida, sou eu quem faz viver!",
+      "texto": "Pensei: “Vou espalhá-los pela terra, farei cessar sua memória inteiramente”. Mas receava a reação dos inimigos, a má interpretação dos adversários.\nEles diriam: Nossa mão prevaleceu, não foi o Senhor Deus que isto fez. Porque meu povo é gente sem juízo, é gente que não tem discernimento.\nComo pode um homem só perseguir mil, como dois podem fazer fugir dez mil? Não é porque sua Rocha os vendeu, não é porque o Senhor os entregou?\nJá vem o dia em que serão arruinados e o seu destino se apressa em chegar. Porque o Senhor fará justiça ao seu povo e salvará todos aqueles que o servem.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/8xY0OQEcArU?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-18"
+      ],
+      "observacao": "Ferial II."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 84(85), 9. 11-12. 13-14 (R. 9b)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor anunciará a paz para o seu povo.",
+      "texto": "Quero ouvir o que o Senhor irá falar: é a paz que ele vai anunciar. A paz para o seu povo e seus amigos, para os que voltam ao Senhor seu coração.\nA verdade e o amor se encontrarão, a justiça e a paz se abraçarão; da terra brotará a fidelidade, e a justiça olhará dos altos céus.\nO Senhor nos dará tudo o que é bom, e a nossa terra nos dará suas colheitas; a justiça andará na sua frente e a salvação há de seguir os passos seus.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/zzZFQ0V1W88?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-08-19"
+      ],
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "2Cor 8, 9",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Jesus Cristo, Senhor nosso, embora sendo rico, para nós se tornou pobre, a fim de enriquecer-nos, mediante sua pobreza.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-18",
+        "2025-08-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 19, 23-30",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 23Jesus disse aos discípulos: “Em verdade vos digo, dificilmente um rico entrará no Reino dos Céus. 24E digo ainda: é mais fácil um camelo entrar pelo buraco de uma agulha, do que um rico entrar no Reino de Deus”. 25Ouvindo isso, os discípulos ficaram muito espantados, e perguntaram: “Então, quem pode ser salvo?” 26Jesus olhou para eles e disse: “Para os homens isso é impossível, mas para Deus tudo é possível”. 27Pedro tomou a palavra e disse a Jesus: “Vê! Nós deixamos tudo e te seguimos. O que haveremos de receber?” 28Jesus respondeu: “Em verdade vos digo, quando o mundo for renovado e o Filho do Homem se sentar no trono de sua glória, também vós, que me seguistes, havereis de sentar-vos em doze tronos para julgar as doze tribos de Israel. 29E todo aquele que tiver deixado casas, irmãos, irmãs, pai, mãe, filhos, campos, por causa do meu nome, receberá cem vezes mais e terá como herança a vida eterna. 30Muitos que agora são os primeiros, serão os últimos. E muitos que agora são os últimos, serão os primeiros”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-18",
+        "2025-08-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Ó Deus, nós vos apresentamos as nossas oferendas e trocamos convosco os nossos dons: oferecendo-vos o que nos destes, esperamos receber-vos em nós. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-18",
+        "2025-08-19"
+      ],
+      "observacao": "Extensão do 20º Domingo do TC (féria)."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 129, 7",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "No Senhor se encontra toda graça e copiosa redenção.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-18",
+        "2025-08-19"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 6, 51",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Eu sou o pão vivo descido do céu, diz o Senhor. Quem comer deste pão viverá eternamente.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-18",
+        "2025-08-19"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Mt 19, 27-29",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Em verdade vos digo: vós que deixastes tudo e me seguistes recebereis cem vezes mais e tereis como herança a vida eterna.",
+      "textoLatim": "Amen dico vobis: quod vos, qui reliquístis ómnia, et secúti estis me, céntuplum accipiétis, et vitam aetérnam possidébitis. (Mt. 19, 28. 29; ℣. Ps. 20, 2. 3. 4. 5. 6. 7. 14)",
+      "melodia": "https://gradualromano.com.br/a/20o-domingo-do-tempo-comum-comunhao-feria-3-custom-2",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-18",
+        "2025-08-19"
+      ],
+      "observacao": "Gradual próprio da féria (3ª feira), distinto da antífona da comunhão do domingo."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Unidos a Cristo por este sacramento, humildemente imploramos vossa clemência, Senhor, para que, a ele configurados na terra, mereçamos participar de sua glória no céu. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-08-18",
+        "2025-08-19"
+      ],
+      "observacao": "Extensão do 20º Domingo do TC (féria)."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2025-08-19",
+      "slot": "leitura/salmo",
+      "descricao": "Memória facultativa de São João Eudes sem liturgia própria no PT; todo o conteúdo do dia é ferial. Leituras ferais do ano ímpar (ferial I): Jz 6, 11-24a / Sl 84(85)."
+    }
+  ]
+}

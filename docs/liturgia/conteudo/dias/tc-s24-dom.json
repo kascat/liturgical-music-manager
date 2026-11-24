@@ -1,0 +1,447 @@
+{
+  "slug": "tc-s24-dom",
+  "nome": "Domingo da 24ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Eclo 36, 18",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Dai paz, Senhor, aos que em vós esperam, para confirmar a veracidade dos vossos profetas; escutai as preces do vosso servo e vosso povo Israel.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-13"
+      ],
+      "observacao": "Base da extensão das férias da 24ª semana."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Eclo 36, 18; Cf. LH: Sl 121, 1",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Dai paz, Senhor, aos que em vós esperam, para confirmar a veracidade dos vossos profetas; escutai as preces do vosso servo e vosso povo Israel. Sl. Que alegria, quando ouvi que me disseram: \"Vamos à casa do Senhor!\"",
+      "textoLatim": "Da pacem, Dómine, sustinéntibus te, ut prophétae tui fidéles inveniántur: exáudi preces servi tui, et plebis tuae Israel. Ps. Laetátus sum in his quae dicta sunt mihi: in domum Dómini íbimus. (Sir. 36, 18; Ps. 121)",
+      "melodia": "https://gradualromano.com.br/a/24o-domingo-do-tempo-comum-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, vós que criais e governais todas as coisas, volvei para nós o vosso olhar e, para sentirmos a ação da vossa misericórdia, dai-nos a graça de vos servir de todo o coração. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Eclo 27, 33-28, 9",
+      "titulo": "Leitura do Livro do Eclesiástico",
+      "refrao": "",
+      "texto": "Leitura do Livro do Eclesiástico\n\nO rancor e a raiva são coisas detestáveis; até o pecador procura dominá-las. 28, 1Quem se vingar encontrará a vingança do Senhor, que pedirá severas contas dos seus pecados.\n\n2Perdoa a injustiça cometida por teu próximo: assim, quando orares, teus pecados serão perdoados. 3Se alguém guarda raiva contra o outro, como poderá pedir a Deus a cura? 4Se não tem compaixão do seu semelhante, como poderá pedir perdão dos seus pecados? 5Se ele, que é um mortal, guarda rancor, quem é que vai alcançar perdão para os seus pecados?\n\n6Lembra-te do teu fim e deixa de odiar; 7pensa na destruição e na morte, e persevera nos mandamentos. 8Pensa nos mandamentos, e não guardes rancor ao teu próximo. 9Pensa na aliança do Altíssimo, e não leves em conta a falta alheia!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Sl 102(103), 1-2. 3-4. 9-10. 11-12 (R. 8)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor é bondoso, compassivo e carinhoso.",
+      "texto": "Bendize, ó minha alma, ao Senhor, e todo o meu ser, seu santo nome! Bendize, ó minha alma, ao Senhor, não te esqueças de nenhum de seus favores!\nPois ele te perdoa toda culpa, e cura toda a tua enfermidade; da sepultura ele salva a tua vida e te cerca de carinho e compaixão.\nNão fica sempre repetindo as suas queixas, nem guarda eternamente o seu rancor. Não nos trata como exigem nossas faltas, nem nos pune em proporção às nossas culpas.\nQuanto os céus por sobre a terra se elevam, tanto é grande o seu amor aos que o temem; quanto dista o nascente do poente, tanto afasta para longe nossos crimes.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/bX4vnqMnyPM?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Rm 14, 7-9",
+      "titulo": "Leitura da Carta de São Paulo aos Romanos",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Romanos\n\nIrmãos: 7Ninguém dentre nós vive para si mesmo ou morre para si mesmo. 8Se estamos vivos, é para o Senhor que vivemos; se morremos, é para o Senhor que morremos. Portanto, vivos ou mortos, pertencemos ao Senhor. 9Cristo morreu e ressuscitou exatamente para isto: para ser o Senhor dos mortos e dos vivos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Jo 13, 34",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Eu vos dou este novo Mandamento, nova ordem, agora, vos dou; que, também, vos ameis uns aos outros como eu vos amei, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Mt 18, 21-35",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 21Pedro aproximou-se de Jesus e perguntou: “Senhor, quantas vezes devo perdoar, se meu irmão pecar contra mim? Até sete vezes?”\n\n22Jesus respondeu: “Não te digo até sete vezes, mas até setenta vezes sete. 23Porque o Reino dos Céus é como um rei que resolveu acertar as contas com seus empregados. 24Quando começou o acerto, levaram-lhe um que lhe devia uma enorme fortuna. 25Como o empregado não tivesse com que pagar, o patrão mandou que fosse vendido como escravo, junto com a mulher e os filhos e tudo o que possuía, para que pagasse a dívida.  26O empregado, porém, caiu aos pés do patrão e, prostrado, suplicava: ‘Dá-me um prazo, e eu te pagarei tudo!’ 27Diante disso, o patrão teve compaixão, soltou o empregado e perdoou-lhe a dívida. 28Ao sair dali, aquele empregado encontrou um dos seus companheiros que lhe devia apenas cem moedas. Ele o agarrou e começou a sufocá-lo, dizendo: ‘Paga o que me deves’.\n\n29O companheiro, caindo aos seus pés, suplicava: ‘Dá-me um prazo, e eu te pagarei!’ 30Mas o empregado não quis saber disso. Saiu e mandou jogá-lo na prisão, até que pagasse o que devia.  31Vendo o que havia acontecido, os outros empregados ficaram muito tristes, procuraram o patrão e lhe contaram tudo. 32Então o patrão mandou chamá-lo e lhe disse: ‘Empregado perverso, eu te perdoei toda a tua dívida, porque tu me suplicaste. 33Não devias tu também ter compaixão do teu companheiro, como eu tive compaixão de ti?’\n\n34O patrão indignou-se e mandou entregar aquele empregado aos torturadores, até que pagasse toda a sua dívida. 35É assim que o meu Pai que está nos céus fará convosco, se cada um não perdoar de coração ao seu irmão”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Ex 24, 4. 5",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Moisés edificou ao pé da montanha um altar, mandou alguns jovens israelitas oferecer holocaustos e imolar novilhos como sacrifícios de paz para o Senhor.",
+      "textoLatim": "Sanctificávit Móyses altáre Dómino, ófferens super illud holocáusta, et ímmolans víctimas: fecit sacrifícium vespertínum in odórem suavitátis Dómino Deo, in conspéctu filiórum Israel. (Cf. Ex. 24, 4. 5)",
+      "melodia": "https://gradualromano.com.br/a/24o-domingo-do-tempo-comum-ofertorio-c",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Inclinai-vos, Senhor, às nossas súplicas e acolhei benigno as oferendas dos vossos fiéis, a fim de que os dons, que cada um trouxe em vossa honra, sirvam à salvação de todos. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 35, 18",
+      "titulo": "Antífona da Comunhão (Missal, opção 1)",
+      "refrao": "",
+      "texto": "Quão preciosa é vossa misericórdia, Senhor! Os filhos dos homens refugiam-se à sombra das vossas asas.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. 1Cor 10, 16",
+      "titulo": "Antífona da Comunhão (Missal, opção 2)",
+      "refrao": "",
+      "texto": "O cálice de bênção que abençoamos é a comunhão no Sangue de Cristo; e o pão que partimos é a participação no Corpo do Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-13"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 95, 8b. 9a",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Oferecei um sacrifício nos seus átrios, adorai-o no esplendor da santidade.",
+      "textoLatim": "Tollite hóstias et introíte in átria eius: adoráte Dóminum in aula sancta eius. (Ps. 95, 8. 9; ℣. Ps. 95, 1. 2. 3. 4. 5. 6. 7-8a. 11-12a. 12b-13ab. 13cd)",
+      "melodia": "https://gradualromano.com.br/a/24o-domingo-do-tempo-comum-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-13"
+      ],
+      "observacao": "Corresponde à opção 1."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Senhor, o vosso dom celeste penetre nossas mentes e nossos corpos, para que em nós prevaleça sempre, não o sentimento, mas a força deste sacramento. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-09-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Is 50, 5-9a",
+      "titulo": "Leitura do Livro do Profeta Isaías",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Isaías\n\nO Senhor abriu-me os ouvidos; não lhe resisti nem voltei atrás. 6Ofereci as costas para me baterem e as faces para me arrancarem a barba; não desviei o rosto de bofetões e cusparadas.\n\n7Mas, o Senhor Deus é meu Auxiliador, por isso não me deixei abater o ânimo, conservei o rosto impassível como pedra, porque sei que não sairei humilhado. 8A meu lado está quem me justifica; alguém me fará objeções? Vejamos. Quem é meu adversário? Aproxime-se. 9aSim, o Senhor Deus é meu Auxiliador; quem é que me vai condenar?",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-09-15"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Sl 114(115)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Andarei na presença de Deus, junto a ele, na terra dos vivos.",
+      "texto": "Eu amo o Senhor, porque ouve o grito da minha oração. Inclinou para mim seu ouvido, no dia em que eu o invoquei.\n\nPrendiam-me as cordas da morte, apertavam-me os laços do abismo; invadiam-me angústia e tristeza: eu então invoquei o Senhor: “Salvai, ó Senhor, minha vida!”\n\nO Senhor é justiça e bondade, nosso Deus é amor-compaixão. É o Senhor quem defende os humildes; eu estava oprimido, e salvou-me.\n\nLibertou minha vida da morte, enxugou de meus olhos o pranto e livrou os meus pés do tropeço. Andarei na presença de Deus, junto a ele na terra dos vivos.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/QmMgCpU9mDg?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-09-15"
+      ],
+      "observacao": "PT (HTML antigo) traz a referência abreviada 'Sl 114' (Vg = Sl 114(115))."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Tg 2, 14-18",
+      "titulo": "Leitura da Carta de São Tiago",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Tiago\n\nMeus irmãos: que adianta alguém dizer que tem fé, quando não a põe em prática? A fé seria então capaz de salvá-lo? 15Imaginai que um irmão ou uma irmã não têm o que vestir e que lhes falta a comida de cada dia; 16se então alguém de vós lhes disser: “Ide em paz, aquecei-vos”, e: “Comei à vontade”, sem lhes dar o necessário para o corpo, que adiantará isso?\n\n17Assim também a fé: se não se traduz em obras, por si só está morta.\n\n18Em compensação, alguém poderá dizer: “Tu tens a fé e eu tenho a prática!” Tu, mostra-me a tua fé sem as obras, que eu te mostrarei a minha fé pelas obras!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-09-15"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Gl 6, 14",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Eu de nada me glorio, a não ser da cruz de Cristo; vejo o mundo em cruz pregado e para o mundo em cruz me avisto.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-09-15"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Mc 8, 27-35",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 27Jesus partiu com seus discípulos para os povoados de Cesareia de Filipe. No caminho perguntou aos discípulos: “Quem dizem os homens que eu sou?” 28Eles responderam: “Alguns dizem que tu és João Batista; outros que és Elias; outros, ainda, que és um dos profetas”. 29Então ele perguntou: “E vós, quem dizeis que eu sou?” Pedro respondeu: “Tu és o Messias”.\n\n30Jesus proibiu-lhes severamente de falar a alguém a seu respeito. 31Em seguida, começou a ensiná-los, dizendo que o Filho do Homem devia sofrer muito, ser rejeitado pelos anciãos, pelos sumos sacerdotes e doutores da Lei; devia ser morto, e ressuscitar depois de três dias. 32Ele dizia isso abertamente. Então Pedro tomou Jesus à parte e começou a repreendê-lo. 33Jesus voltou-se, olhou para os discípulos e repreendeu a Pedro, dizendo: “Vai para longe de mim, Satanás! Tu não pensas como Deus, e sim como os homens”.\n\n34Então chamou a multidão com seus discípulos e disse: “Se alguém me quer seguir, renuncie a si mesmo, tome a sua cruz e me siga. 35Pois quem quiser salvar a sua vida, vai perdê-la; mas quem perder a sua vida por causa de mim e do Evangelho, vai salvá-la”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-09-15"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Ex 32, 7-11. 13-14",
+      "titulo": "Leitura do Livro do Êxodo",
+      "refrao": "",
+      "texto": "Leitura do Livro do Êxodo\n\nNaqueles dias, 7o Senhor falou a Moisés: “Vai, desce, pois corrompeu-se o teu povo, que tiraste da terra do Egito. 8Bem depressa desviaram-se do caminho que lhes prescrevi. Fizeram para si um bezerro de metal fundido, inclinaram-se em adoração diante dele e ofereceram-lhe sacrifícios, dizendo: ‘Estes são os teus deuses, Israel, que te fizeram sair do Egito!’”\n\n9E o Senhor disse ainda a Moisés: “Vejo que este é um povo de cabeça dura. 10Deixa que minha cólera se inflame contra eles e que eu os extermine. Mas de ti farei uma grande nação”.\n\n11Moisés, porém, suplicava ao Senhor seu Deus, dizendo: “Por que, ó Senhor, se inflama a tua cólera contra o teu povo, que fizeste sair do Egito com grande poder e mão forte?\n\n13Lembra-te de teus servos Abraão, Isaac e Israel, com os quais te comprometeste, por juramento, dizendo: ‘Tornarei os vossos descendentes tão numerosos como as estrelas do céu; e toda esta terra de que vos falei, eu a darei aos vossos descendentes como herança para sempre’”. 14E o Senhor desistiu do mal que havia ameaçado fazer ao seu povo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-09-11"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Sl 50(51)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Vou, agora, levantar-me, volto à casa do meu pai.",
+      "texto": "Tende piedade, ó meu Deus, misericórdia! Na imensidão de vosso amor, purificai-me! Lavai-me todo inteiro do pecado, e apagai completamente a minha culpa!\n\nCriai em mim um coração que seja puro, dai-me de novo um espírito decidido. Ó Senhor, não me afasteis de vossa face, nem retireis de mim o vosso Santo Espírito!\n\nAbri meus lábios, ó Senhor, para cantar, e minha boca anunciará vosso louvor! Meu sacrifício é minha alma penitente, não desprezeis um coração arrependido!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/y3vEhKxOi9M?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-09-11"
+      ],
+      "observacao": "PT (HTML antigo) traz a referência abreviada 'Sl 50' (Vg = Sl 50(51))."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "1Tm 1, 12-17",
+      "titulo": "Leitura da Primeira Carta de São Paulo a Timóteo",
+      "refrao": "",
+      "texto": "Leitura da Primeira Carta de São Paulo a Timóteo\n\nCaríssimo: 12Agradeço àquele que me deu força, Cristo Jesus, nosso Senhor, pela confiança que teve em mim ao designar-me para o seu serviço, 13a mim, que antes blasfemava, perseguia e insultava. Mas encontrei misericórdia, porque agia com a ignorância de quem não tem fé. 14Transbordou a graça de nosso Senhor com a fé e o amor que há em Cristo Jesus. 15Segura e digna de ser acolhida por todos é esta palavra: Cristo veio ao mundo para salvar os pecadores. E eu sou o primeiro deles!\n\n16Por isso encontrei misericórdia, para que em mim, como primeiro, Cristo Jesus demonstrasse toda a grandeza de seu coração; ele fez de mim um modelo de todos os que crerem nele para alcançar a vida eterna. 17Ao Rei dos séculos, ao único Deus, imortal e invisível, honra e glória pelos séculos dos séculos. Amém!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-09-11"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "2Cor 5, 19",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "O Senhor reconciliou o mundo em Cristo, confiando-nos sua Palavra, a Palavra da reconciliação, a Palavra que hoje, aqui nos salva!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-09-11"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "longa",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Lc 15, 1-32",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 1os publicanos e pecadores aproximavam-se de Jesus para o escutar. 2Os fariseus, porém, e os mestres da Lei criticavam Jesus. “Este homem acolhe os pecadores e faz refeição com eles”. 3Então Jesus contou-lhes esta parábola: 4“Se um de vós tem cem ovelhas e perde uma, não deixa as noventa e nove no deserto, e vai atrás daquela que se perdeu, até encontrá-la? 5Quando a encontra, coloca-a nos ombros com alegria, 6e, chegando a casa, reúne os amigos e vizinhos, e diz: ‘Alegrai-vos comigo! Encontrei a minha ovelha que estava perdida!’\n\n7Eu vos digo: Assim haverá no céu mais alegria por um só pecador que se converte, do que por noventa e nove justos que não precisam de conversão. 8E se uma mulher tem dez moedas de prata e perde uma, não acende uma lâmpada, varre a casa e a procura cuidadosamente, até encontrá-la? 9Quando a encontra, reúne as amigas e vizinhas, e diz: ‘Alegrai-vos comigo! Encontrei a moeda que tinha perdido!’\n\n10Por isso, eu vos digo, haverá alegria entre os anjos de Deus por um só pecador que se converte”. [11E Jesus continuou.\n\n“Um homem tinha dois filhos. 12O filho mais novo disse ao pai: ‘Pai, dá-me a parte da herança que me cabe’. E o pai dividiu os bens entre eles. 13Poucos dias depois, o filho mais novo juntou o que era seu e partiu para um lugar distante. E ali esbanjou tudo numa vida desenfreada. 14Quando tinha gasto tudo o que possuía, houve uma grande fome naquela região, e ele começou a passar necessidade. 15Então foi pedir trabalho a um homem do lugar, que o mandou para seu campo cuidar dos porcos. 16O rapaz queria matar a fome com a comida que os porcos comiam, mas nem isto lhe davam.\n\n17Então caiu em si e disse: ‘Quantos empregados do meu pai têm pão com fartura, e eu aqui, morrendo de fome. 18Vou-me embora, vou voltar para meu pai e dizer-lhe: Pai, pequei contra Deus e contra ti; 19já não mereço ser chamado teu filho. Trata-me como a um dos teus empregados’.\n\n20Então ele partiu e voltou para seu pai. Quando ainda estava longe, seu pai o avistou e sentiu compaixão. Correu-lhe ao encontro, abraçou-o, e cobriu-o de beijos. 21O filho, então, lhe disse: ‘Pai, pequei contra Deus e contra ti. Já não mereço ser chamado teu filho’.\n\n22Mas o pai disse aos empregados: ‘Trazei depressa a melhor túnica para vestir meu filho. E colocai um anel no seu dedo e sandálias nos pés. 23Trazei um novilho gordo e matai-o. Vamos fazer um banquete. 24Porque este meu filho estava morto e tornou a viver; estava perdido e foi encontrado’. E começaram a festa. 25O filho mais velho estava no campo. Ao voltar, já perto de casa, ouviu música e barulho de dança. 26Então chamou um dos criados e perguntou o que estava acontecendo. 27O criado respondeu: ‘É teu irmão que voltou. Teu pai matou o novilho gordo, porque o recuperou com saúde’.\n\n28Mas ele ficou com raiva e não queria entrar. O pai, saindo, insistia com ele. 29Ele, porém, respondeu ao pai: ‘Eu trabalho para ti há tantos anos, jamais desobedeci a qualquer ordem tua. E tu nunca me deste um cabrito para eu festejar com meus amigos. 30Quando chegou esse teu filho, que esbanjou teus bens com prostitutas, matas para ele o novilho cevado’.\n\n31Então o pai lhe disse: ‘Filho, tu estás sempre comigo, e tudo o que é meu é teu. 32Mas era preciso festejar e alegrar-nos, porque este teu irmão estava morto e tornou a viver; estava perdido, e foi encontrado”’.]",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-09-11"
+      ],
+      "observacao": "Forma breve: Lc 15, 1-10 (trecho entre colchetes, Lc 15, 11-32, omitido na breve)."
+    }
+  ],
+  "divergencias": []
+}

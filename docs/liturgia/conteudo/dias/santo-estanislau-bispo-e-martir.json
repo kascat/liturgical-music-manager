@@ -1,0 +1,276 @@
+{
+  "slug": "santo-estanislau-bispo-e-martir",
+  "nome": "Santo Estanislau, bispo e mártir",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. 4 Esd 2, 35",
+      "titulo": "Antífona de entrada (missal)",
+      "refrao": "",
+      "texto": "A luz eterna brilhará para os vossos santos, Senhor, e eles viverão pelos séculos sem fim, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-11"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona de entrada (opção 2)",
+      "refrao": "",
+      "texto": "Este é o homem que Deus não abandonou no dia do combate;logo será coroado, porque venceu, seguindo fielmente os mandamentos do Senhor, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-11"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 63, 3 e 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Protegei-me das intrigas dos perversos e do tumulto dos obreiros da maldade! Sl. Ó Deus, ouvi a minha voz, o meu lamento! Salvai-me a vida do inimigo aterrador!",
+      "textoLatim": "Protexísti me Deus a convéntu malignántium, allelúia: a multitúdine operántium iniquitátem, allelúia, allelúia. Ps. Exáudi Deus oratiónem meam cum déprecor: a timóre inimíci éripe ánimam meam. (Ps. 63, 3 et 2)",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-11"
+      ],
+      "observacao": "",
+      "melodia": "https://gradualromano.com.br/a/santo-estanislau-bispo-e-martir-entrada-abc"
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, em cuja honra o bispo Santo Estanislau tombou sob a espada dos perseguidores, concedei-nos perseverar firmes na fé até a morte. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-11"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "At 5, 27-33",
+      "titulo": "Leitura dos Atos dos Apóstolos",
+      "refrao": "",
+      "texto": "Leitura dos Atos dos Apóstolos\n\nNaqueles dias, 27os guardas levaram os apóstolos e os apresentaram ao Sinédrio. O sumo sacerdote começou a interrogá-los, 28dizendo: “Nós tínhamos proibido expressamente que vós ensinásseis em nome de Jesus. Apesar disso, enchestes a cidade de Jerusalém com a vossa doutrina. E ainda nos quereis tornar responsáveis pela morte desse homem!”\n\n29Então Pedro e os outros apóstolos responderam: “É preciso obedecer a Deus, antes que aos homens. 30O Deus de nossos pais ressuscitou Jesus, a quem vós matastes, pregando-o numa cruz. 31Deus, por seu poder, o exaltou, tornando-o Guia Supremo e Salvador, para dar ao povo de Israel a conversão e o perdão dos seus pecados. 32E disso somos testemunhas, nós e o Espírito Santo, que Deus concedeu àqueles que lhe obedecem”. 33Quando ouviram isto, ficaram furiosos e queriam matá-los.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-11"
+      ],
+      "observacao": "leituras aparentemente ferais (verificar roteamento)"
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 33",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Este infeliz gritou a Deus e foi ouvido.",
+      "texto": "Bendirei o Senhor Deus em todo o tempo, seu louvor estará sempre em minha boca. Provai e vede quão suave é o Senhor! Feliz o homem que tem nele o seu refúgio!\nMas ele volta a sua face contra os maus, para da terra apagar sua lembrança. Clamam os justos, e o Senhor bondoso escuta e de todas as angústias os liberta.\nDo coração atribulado ele está perto e conforta os de espírito abatido. Muitos males se abatem sobre os justos, mas o Senhor de todos eles os liberta.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-11"
+      ],
+      "observacao": "leituras aparentemente ferais (verificar roteamento)",
+      "video": "https://www.youtube.com/embed/3O6d6WQ0_gU?rel=0"
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 20, 29",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Acreditaste, Tomé, porque me viste. Felizes os que creem sem ter visto.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-11"
+      ],
+      "observacao": "leituras aparentemente ferais (verificar roteamento)"
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 3, 31-36",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo João\n\n31“Aquele que vem do alto está acima de todos. O que é da terra, pertence à terra e fala das coisas da terra. Aquele que vem do céu está acima de todos. 32Dá testemunho daquilo que viu e ouviu, mas ninguém aceita o seu testemunho. 33Quem aceita o seu testemunho atesta que Deus é verdadeiro. 34De fato, aquele que Deus enviou fala as palavras de Deus, porque Deus lhe dá o espírito sem medida.\n\n35O Pai ama o Filho e entregou tudo em sua mão. 36Aquele que acredita no Filho possui a vida eterna. Aquele, porém, que rejeita o Filho não verá a vida, pois a ira de Deus permanece sobre ele”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-11"
+      ],
+      "observacao": "leituras aparentemente ferais (verificar roteamento)"
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 88, 6",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Anuncia o firmamento vossas grandes maravilhas, e o vosso amor fiel, a assembleia dos eleitos, aleluia, aleluia.",
+      "textoLatim": "Confitebúntur caeli mirabília tua Dómine, et veritátem tuam in ecclésia sanctórum, allelúia, allelúia. (Ps. 88, 6)",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-11"
+      ],
+      "observacao": "",
+      "melodia": "https://gradualromano.com.br/a/santo-estanislau-bispo-e-martir-ofertorio-abc"
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Aceitai, Senhor, o sacrifício de reconciliação e louvor que vos oferecemos na comemoração do santo mártir Estanislau, para que nos obtenha o perdão e nos faça viver em contínua ação de graças. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-11"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 12, 24",
+      "titulo": "Antífona da Comunhão (missal)",
+      "refrao": "",
+      "texto": "Se o grão de trigo que cai na terra não morre, ele continua só um grão de trigo; mas se morre, então produz muito fruto, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-11"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 115, 15",
+      "titulo": "Antífona da Comunhão (opção 2)",
+      "refrao": "",
+      "texto": "É sentida por demais pelo Senhor a morte dos seus santos, seus amigos, aleluia.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-11"
+      ],
+      "observacao": "",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 63, 11",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "O homem justo há de alegrar-se no Senhor e junto dele encontrará o seu refúgio, e os de reto coração triunfarão, aleluia, aleluia.",
+      "textoLatim": "Laetábitur iustus in Dómino, et sperábit in eo: et laudabúntur omnes recti corde, allelúia, allelúia. (Ps. 63, 11; ℣. Ps. 33, 2. 6. 7. 15. 16. 17. 18. 19. 20. 21)",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-11"
+      ],
+      "observacao": "",
+      "melodia": "https://gradualromano.com.br/a/santo-estanislau-bispo-e-martir-comunhao-abc"
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Recebemos, ó Deus, os dons celestes, alegrando-nos pela festa de hoje. Assim como anunciamos nesta Eucaristia a morte do vosso Filho, possamos participar, com os santos mártires, de sua ressurreição e de sua glória. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-04-11"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2024-04-11",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras aparentemente ferais (do dia), não próprias do santo e variáveis por ano; registradas no slug do santo com ressalva para roteamento à féria."
+    }
+  ],
+  "categorias": [
+    "comum-martires",
+    "comum-pastores"
+  ]
+}

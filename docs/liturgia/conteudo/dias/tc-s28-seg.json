@@ -1,0 +1,120 @@
+{
+  "slug": "tc-s28-seg",
+  "nome": "Segunda-feira da 28ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Rm 1, 1-7",
+      "titulo": "Início da Carta de São Paulo aos Romanos",
+      "refrao": "",
+      "texto": "Início da Carta de São Paulo aos Romanos\n\n1Paulo, servo de Jesus Cristo, apóstolo por vocação, escolhido para o Evangelho de Deus, 2que pelos profetas havia prometido, nas Escrituras, 3e que diz respeito a seu Filho, descendente de Davi segundo a carne, 4autenticado como Filho de Deus com poder, pelo Espírito de Santidade que o ressuscitou dos mortos, Jesus Cristo, nosso Senhor.\n\n5É por Ele que recebemos a graça da vocação para o apostolado, a fim de podermos trazer à obediência da fé todos os povos pagãos, para a glória de seu nome.\n\n6Entre esses povos estais também vós, chamados a ser discípulos de Jesus Cristo. 7A vós todos que morais em Roma, amados de Deus e santos por vocação, graça e paz da parte de Deus, nosso Pai, e de nosso Senhor, Jesus Cristo.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-13"
+      ],
+      "observacao": "Ferial I. Variante II pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Sl 97(98), 1. 2-3ab. 3cd-4 (R. 2a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor fez conhecer a salvação.",
+      "texto": "Cantai ao Senhor Deus um canto novo, porque ele fez prodígios! Sua mão e o seu braço forte e santo alcançaram-lhe a vitória.\nO Senhor fez conhecer a salvação, e às nações, sua justiça; recordou o seu amor sempre fiel pela casa de Israel.\nOs confins do universo contemplaram a salvação do nosso Deus. Aclamai o Senhor Deus, ó terra inteira, alegrai-vos e exultai!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/1s9M7Fv33nA?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-13"
+      ],
+      "observacao": "Ferial I. Variante II pendente."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 94, 8ab",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Oxalá ouvísseis hoje a sua voz: Não fecheis os corações como em Meriba!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 11, 29-32",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 29quando as multidões se reuniram em grande quantidade, Jesus começou a dizer: “Esta geração é uma geração má. Ela busca um sinal, mas nenhum sinal lhe será dado, a não ser o sinal de Jonas.\n\n30Com efeito, assim como Jonas foi um sinal para os ninivitas, assim também será o Filho do Homem para esta geração. 31No dia do julgamento, a rainha do Sul se levantará juntamente com os homens desta geração, e os condenará. Porque ela veio de uma terra distante para ouvir a sabedoria de Salomão. E aqui está quem é maior do que Salomão.\n\n32No dia do julgamento, os ninivitas se levantarão juntamente com esta geração e a condenarão. Porque eles se converteram quando ouviram a pregação de Jonas. E aqui está quem é maior do que Jonas”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-10-13"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Gl 4, 22-24. 26-27. 31-5, 1",
+      "titulo": "Leitura da Carta de São Paulo aos Gálatas",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Gálatas\n\nIrmãos, 4, 22está escrito que Abraão teve dois filhos, um da escrava e outro da livre. 23Mas o filho da escrava nasceu segundo a carne, e o filho da livre nasceu em virtude da promessa. 24Esses fatos têm um sentido alegórico, pois essas mulheres representam as duas alianças: a primeira, Hagar, vem do monte Sinai; ela gera filhos para a escravidão. 26Porém, a Jerusalém celeste é livre, e é a nossa mãe. 27Pois está escrito: “Rejubila, estéril, que não dás à luz, prorrompe em gritos de alegria, tu que não sentes as dores do parto, porque os filhos da mulher abandonada são mais numerosos do que os da mulher preferida”. 31Portanto, irmãos, não somos filhos de uma escrava; somos filhos da mulher livre. 5, 1É para a liberdade que Cristo nos libertou. Ficai pois firmes e não vos deixeis amarrar de novo ao jugo da escravidão.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-10-10",
+        "2024-10-14"
+      ],
+      "observacao": "Ferial II (ano par)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 112",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Bendito seja o nome do Senhor, agora e para sempre!",
+      "texto": "Louvai, louvai, ó servos do Senhor, louvai, louvai o nome do Senhor! Bendito seja o nome do Senhor, agora e por toda a eternidade!\nDo nascer do sol até o seu ocaso, louvado seja o nome do Senhor! O Senhor está acima das nações, sua glória vai além dos altos céus.\nQuem pode comparar-se ao nosso Deus, que se inclina para olhar o céu e a terra? Levanta da poeira o indigente e do lixo ele retira o pobrezinho.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/S9hGqxInu9I?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2022-10-10",
+        "2024-10-14"
+      ],
+      "observacao": "Ferial II (ano par). O PT (formato antigo) traz apenas “Sl 112” como referência."
+    }
+  ],
+  "divergencias": []
+}

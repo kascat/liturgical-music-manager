@@ -1,0 +1,433 @@
+{
+  "slug": "sagrada-familia",
+  "nome": "Sagrada Família de Jesus, Maria e José",
+  "atualizadoEm": "2026-10-16",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 2, 16",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Os pastores foram às pressas e encontraram Maria e José e o recém-nascido deitado na manjedoura.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-28"
+      ],
+      "observacao": "Festa que assume o domingo (ordemDestaque 65); suprime Santos Inocentes e o 4º dia da Oitava. Creio presente no PT não incluído."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 67, 6b. 7a. 36a. e 2",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "É assim o nosso Deus em sua santa habitação. É o Senhor quem dá abrigo, dá um lar aos deserdados, em seu templo ele é admirável e a seu povo dá poder. Sl. Eis que Deus se põe de pé, e os inimigos se dispersam! Fogem longe de sua face os que odeiam o Senhor!",
+      "textoLatim": "Deus in loco sancto suo: Deus, qui inhabitáre facit unánimes in domo: ipse dabit virtútem et fortitúdinem plebi suae. Ps. Exsúrgat Deus, et dissipéntur inimíci eius: et fúgiant, qui odérunt eum, a fácie eius. (Ps. 67, 6. 7. 36 et 2)",
+      "melodia": "https://gradualromano.com.br/a/sagrada-familia-de-jesus-maria-e-jose-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, que nos destes os luminosos exemplos da Sagrada Família, concedei que, imitando-a em suas virtudes familiares e em seu espírito de caridade, possamos gozar um dia dos prêmios eternos nas alegrias da vossa casa. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Eclo 3, 3-7. 14-17a",
+      "titulo": "Leitura do Livro do Eclesiástico",
+      "refrao": "",
+      "texto": "Leitura do Livro do Eclesiástico\n\nDeus honra o pai nos filhos e confirma, sobre eles, a autoridade da mãe.\n\n4Quem honra o seu pai, alcança o perdão dos pecados; evita cometê-los e será ouvido na oração quotidiana. 5Quem respeita a sua mãe é como alguém que ajunta tesouros. 6Quem honra o seu pai, terá alegria com seus próprios filhos; e, no dia em que orar, será atendido. 7Quem respeita o seu pai, terá vida longa, e quem obedece ao pai é o consolo da sua mãe.\n\n14Meu filho, ampara o teu pai na velhice e não lhe causes desgosto enquanto ele vive. 15Mesmo que ele esteja perdendo a lucidez, procura ser compreensivo para com ele; não o humilhes, em nenhum dos dias de sua vida: a caridade feita a teu pai não será esquecida, 16mas servirá para reparar os teus pecados 17ae, na justiça, será para tua edificação.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Sl 127(128), 1-2. 3. 4-5 (R. cf. 1)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Felizes os que temem o Senhor e trilham seus caminhos!",
+      "texto": "Feliz és tu se temes o Senhor e trilhas seus caminhos! Do trabalho de tuas mãos hás de viver, serás feliz, tudo irá bem!\nA tua esposa é uma videira bem fecunda no coração da tua casa; os teus filhos são rebentos de oliveira ao redor de tua mesa.\nSerá assim abençoado todo homem que teme o Senhor. O Senhor te abençoe de Sião, cada dia de tua vida.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/A0rpuDt6MVA?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Cl 3, 12-21",
+      "titulo": "Leitura da Carta de São Paulo aos Colossenses",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Colossenses\n\nIrmãos: 12Vós sois amados por Deus, sois os seus santos eleitos. Por isso, revesti-vos de sincera misericórdia, bondade, humildade, mansidão e paciência, 13suportando-vos uns aos outros e perdoando-vos mutuamente, se um tiver queixa contra o outro. Como o Senhor vos perdoou, assim perdoai vós também. 14Mas, sobretudo, amai-vos uns aos outros, pois o amor é o vínculo da perfeição.\n\n15Que a paz de Cristo reine em vossos corações, à qual fostes chamados como membros de um só corpo. E sede agradecidos.\n\n16Que a palavra de Cristo, com toda a sua riqueza, habite em vós. Ensinai e admoestai-vos uns aos outros com toda a sabedoria. Do fundo dos vossos corações, cantai a Deus salmos, hinos e cânticos espirituais, em ação de graças.\n\n17Tudo o que fizerdes, em palavras ou obras, seja feito em nome do Senhor Jesus Cristo. Por meio dele dai graças a Deus, o Pai.\n\n18Esposas, sede solícitas para com vossos maridos, como convém, no Senhor.\n\n19Maridos, amai vossas esposas e não sejais grosseiros com elas. 20Filhos, obedecei em tudo aos vossos pais, pois isso é bom e correto no Senhor. 21Pais, não intimideis os vossos filhos, para que eles não desanimem.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Cl 3, 15a. 16a",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Que a paz de Cristo reine em vossos corações e ricamente habite em vós sua palavra!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Mt 2, 13-15. 19-23",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\n13Depois que os magos partiram, o Anjo do Senhor apareceu em sonho a José e lhe disse: “Levanta-te, pega o menino e sua mãe e foge para o Egito! Fica lá até que eu te avise! Porque Herodes vai procurar o menino para matá-lo”.\n\n14José levantou-se de noite, pegou o menino e sua mãe, e partiu para o Egito. 15Ali ficou até a morte de Herodes, para se cumprir o que o Senhor havia dito pelo profeta: “Do Egito chamei o meu Filho”.\n\n19Quando Herodes morreu, o anjo do Senhor apareceu em sonho a José, no Egito, 20e lhe disse: “Levanta-te, pega o menino e sua mãe, e volta para a terra de Israel; pois aqueles que procuravam matar o menino já estão mortos”.\n\n21José levantou-se, pegou o menino e sua mãe, e entrou na terra de Israel. 22Mas, quando soube que Arquelau reinava na Judeia, no lugar de seu pai Herodes, teve medo de ir para lá. Por isso, depois de receber um aviso em sonho, José retirou-se para a região da Galileia, 23e foi morar numa cidade chamada Nazaré. Isso aconteceu para se cumprir o que foi dito pelos profetas: “Ele será chamado Nazareno”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-28"
+      ],
+      "observacao": "Creio presente no PT não incluído."
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 30, 15. 16a",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "A vós, porém, ó meu Senhor, eu me confio, e afirmo que só vós sois o meu Deus! Eu entrego em vossas mãos o meu destino.",
+      "textoLatim": "In te sperávi, Dómine: dixi: Tu es Deus meus, in mánibus tuis témpora mea. (Ps. 30, 15. 16)",
+      "melodia": "https://gradualromano.com.br/a/sagrada-familia-de-jesus-maria-e-jose-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Senhor, nós vos oferecemos este sacrifício de reconciliação, e vos suplicamos, pela intercessão da Virgem Mãe de Deus e de São José, que firmeis nossas famílias na vossa graça, conservando-as na vossa paz. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Br 3, 38",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Nosso Deus foi visto na terra e com os homens conviveu.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Mt 2, 20",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Levanta-te, toma contigo o menino e sua mãe e volta para a terra de Israel, pois já morreram os que atentavam contra a vida do menino.",
+      "textoLatim": "Tolle púerum et matrem eius, et vade in terram Israel: defúncti sunt enim, qui quaerébant ánimam púeri. (Mt. 2, 20; ℣. Ps. 92, 1ab. 1c-2a. 3. 4. 5 vel Ps. 127, 1. 2. 3. 4. 5. 6)",
+      "melodia": "https://gradualromano.com.br/a/sagrada-familia-de-jesus-maria-e-jose-comunhao-a",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Concedei-nos, ó Pai de clemência, que, refeitos com o vosso sacramento, imitemos continuamente a Sagrada Família e, após as dificuldades desta vida, possamos conviver eternamente com ela no céu. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-12-28"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Eclo 3, 3-7. 14-17a",
+      "titulo": "Leitura do Livro do Eclesiástico",
+      "refrao": "",
+      "texto": "Leitura do Livro do Eclesiástico\n\nDeus honra o pai nos filhos e confirma, sobre eles, a autoridade da mãe.\n\n4Quem honra o seu pai, alcança o perdão dos pecados; evita cometê-los e será ouvido na oração quotidiana. 5Quem respeita a sua mãe é como alguém que ajunta tesouros. 6Quem honra o seu pai, terá alegria com seus próprios filhos; e, no dia em que orar, será atendido. 7Quem respeita o seu pai, terá vida longa, e quem obedece ao pai é o consolo da sua mãe.\n\n14Meu filho, ampara o teu pai na velhice e não lhe causes desgosto enquanto ele vive. 15Mesmo que ele esteja perdendo a lucidez, procura ser compreensivo para com ele; não o humilhes, em nenhum dos dias de sua vida: a caridade feita a teu pai não será esquecida, 16mas servirá para reparar os teus pecados 17ae, na justiça, será para tua edificação.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-12-31"
+      ],
+      "observacao": "1ª leitura comum aos três ciclos (idêntica ao ciclo A); replicada para o ciclo B. A fonte traz ainda a alternativa Gn 15, 1-6; 21, 1-3."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Sl 127(128), 1-2. 3. 4-5 (R. cf. 1)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Felizes os que temem o Senhor e trilham seus caminhos!",
+      "texto": "Feliz és tu se temes o Senhor e trilhas seus caminhos! Do trabalho de tuas mãos hás de viver, serás feliz, tudo irá bem!\nA tua esposa é uma videira bem fecunda no coração da tua casa; os teus filhos são rebentos de oliveira ao redor de tua mesa.\nSerá assim abençoado todo homem que teme o Senhor. O Senhor te abençoe de Sião, cada dia de tua vida.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/A0rpuDt6MVA?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-12-31"
+      ],
+      "observacao": "Salmo comum aos três ciclos (idêntico ao ciclo A); replicado para o ciclo B. A fonte traz ainda a alternativa Sl 104."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Cl 3, 12-21",
+      "titulo": "Leitura da Carta de São Paulo aos Colossenses",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Colossenses\n\nIrmãos: 12Vós sois amados por Deus, sois os seus santos eleitos. Por isso, revesti-vos de sincera misericórdia, bondade, humildade, mansidão e paciência, 13suportando-vos uns aos outros e perdoando-vos mutuamente, se um tiver queixa contra o outro. Como o Senhor vos perdoou, assim perdoai vós também. 14Mas, sobretudo, amai-vos uns aos outros, pois o amor é o vínculo da perfeição.\n\n15Que a paz de Cristo reine em vossos corações, à qual fostes chamados como membros de um só corpo. E sede agradecidos.\n\n16Que a palavra de Cristo, com toda a sua riqueza, habite em vós. Ensinai e admoestai-vos uns aos outros com toda a sabedoria. Do fundo dos vossos corações, cantai a Deus salmos, hinos e cânticos espirituais, em ação de graças.\n\n17Tudo o que fizerdes, em palavras ou obras, seja feito em nome do Senhor Jesus Cristo. Por meio dele dai graças a Deus, o Pai.\n\n18Esposas, sede solícitas para com vossos maridos, como convém, no Senhor.\n\n19Maridos, amai vossas esposas e não sejais grosseiros com elas. 20Filhos, obedecei em tudo aos vossos pais, pois isso é bom e correto no Senhor. 21Pais, não intimideis os vossos filhos, para que eles não desanimem.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-12-31"
+      ],
+      "observacao": "2ª leitura comum aos três ciclos (idêntica ao ciclo A); replicada para o ciclo B. A fonte traz ainda a alternativa Hb 11, 8. 11-12. 17-19."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Cl 3, 15a. 16a",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Que a paz de Cristo reine em vossos corações e ricamente habite em vós sua palavra!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-12-31"
+      ],
+      "observacao": "Aclamação comum aos três ciclos (idêntica ao ciclo A); replicada para o ciclo B. A fonte traz ainda a alternativa Hb 1, 1-2."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Lc 2, 22-40",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nQuando se completaram os dias para a purificação da mãe e do filho, conforme a Lei de Moisés, Maria e José levaram Jesus a Jerusalém, a fim de apresentá-lo ao Senhor. 23Conforme está escrito na Lei do Senhor: “Todo primogênito do sexo masculino deve ser consagrado ao Senhor”. 24Foram também oferecer o sacrifício — um par de rolas ou dois pombinhos — como está ordenado na Lei do Senhor.\n\n25Em Jerusalém, havia um homem chamado Simeão, o qual era justo e piedoso, e esperava a consolação do povo de Israel. O Espírito Santo estava com ele 26e lhe havia anunciado que não morreria antes de ver o Messias que vem do Senhor.\n\n27Movido pelo Espírito, Simeão foi ao Templo. Quando os pais trouxeram o menino Jesus para cumprir o que a Lei ordenava, 28Simeão tomou o menino nos braços e bendisse a Deus: 29“Agora, Senhor, conforme a tua promessa, podes deixar teu servo partir em paz; 30porque meus olhos viram a tua salvação, 31que preparaste diante de todos os povos: 32luz para iluminar as nações e glória do teu povo Israel”. 33O pai e a mãe de Jesus estavam admirados com o que diziam a respeito dele.\n\n34Simeão os abençoou e disse a Maria, a mãe de Jesus: “Este menino vai ser causa tanto de queda como de reerguimento para muitos em Israel. Ele será um sinal de contradição. 35Assim serão revelados os pensamentos de muitos corações. Quanto a ti, uma espada te traspassará a alma”.\n\n36Havia também uma profetisa, chamada Ana, filha de Fanuel, da tribo de Aser. Era de idade muito avançada; quando jovem, tinha sido casada e vivera sete anos com o marido. 37Depois ficara viúva, e agora já estava com oitenta e quatro anos. Não saía do Templo, dia e noite servindo a Deus com jejuns e orações. 38Ana chegou nesse momento e pôs-se a louvar a Deus e a falar do menino a todos os que esperavam a libertação de Jerusalém.\n\n39Depois de cumprirem tudo, conforme a Lei do Senhor, voltaram à Galileia, para Nazaré, sua cidade. 40O menino crescia e tornava-se forte, cheio de sabedoria; e a graça de Deus estava com ele.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-12-31"
+      ],
+      "observacao": "Variante do ciclo B. A fonte traz a forma longa (Lc 2, 22-40) e a breve (Lc 2, 22. 39-40); registrada a longa."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Eclo 3, 3-7. 14-17a",
+      "titulo": "Leitura do Livro do Eclesiástico",
+      "refrao": "",
+      "texto": "Leitura do Livro do Eclesiástico\n\nDeus honra o pai nos filhos e confirma, sobre eles, a autoridade da mãe.\n\n4Quem honra o seu pai, alcança o perdão dos pecados; evita cometê-los e será ouvido na oração quotidiana. 5Quem respeita a sua mãe é como alguém que ajunta tesouros. 6Quem honra o seu pai, terá alegria com seus próprios filhos; e, no dia em que orar, será atendido. 7Quem respeita o seu pai, terá vida longa, e quem obedece ao pai é o consolo da sua mãe.\n\n14Meu filho, ampara o teu pai na velhice e não lhe causes desgosto enquanto ele vive. 15Mesmo que ele esteja perdendo a lucidez, procura ser compreensivo para com ele; não o humilhes, em nenhum dos dias de sua vida: a caridade feita a teu pai não será esquecida, 16mas servirá para reparar os teus pecados 17ae, na justiça, será para tua edificação.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-12-26",
+        "2024-12-29"
+      ],
+      "observacao": "1ª leitura comum aos três ciclos (idêntica ao ciclo A); replicada para o ciclo C."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Sl 127(128), 1-2. 3. 4-5 (R. cf. 1)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Felizes os que temem o Senhor e trilham seus caminhos!",
+      "texto": "Feliz és tu se temes o Senhor e trilhas seus caminhos! Do trabalho de tuas mãos hás de viver, serás feliz, tudo irá bem!\nA tua esposa é uma videira bem fecunda no coração da tua casa; os teus filhos são rebentos de oliveira ao redor de tua mesa.\nSerá assim abençoado todo homem que teme o Senhor. O Senhor te abençoe de Sião, cada dia de tua vida.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/A0rpuDt6MVA?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-12-26",
+        "2024-12-29"
+      ],
+      "observacao": "Salmo comum aos três ciclos (idêntico ao ciclo A); replicado para o ciclo C."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Cl 3, 12-21",
+      "titulo": "Leitura da Carta de São Paulo aos Colossenses",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Colossenses\n\nIrmãos: 12Vós sois amados por Deus, sois os seus santos eleitos. Por isso, revesti-vos de sincera misericórdia, bondade, humildade, mansidão e paciência, 13suportando-vos uns aos outros e perdoando-vos mutuamente, se um tiver queixa contra o outro. Como o Senhor vos perdoou, assim perdoai vós também. 14Mas, sobretudo, amai-vos uns aos outros, pois o amor é o vínculo da perfeição.\n\n15Que a paz de Cristo reine em vossos corações, à qual fostes chamados como membros de um só corpo. E sede agradecidos.\n\n16Que a palavra de Cristo, com toda a sua riqueza, habite em vós. Ensinai e admoestai-vos uns aos outros com toda a sabedoria. Do fundo dos vossos corações, cantai a Deus salmos, hinos e cânticos espirituais, em ação de graças.\n\n17Tudo o que fizerdes, em palavras ou obras, seja feito em nome do Senhor Jesus Cristo. Por meio dele dai graças a Deus, o Pai.\n\n18Esposas, sede solícitas para com vossos maridos, como convém, no Senhor.\n\n19Maridos, amai vossas esposas e não sejais grosseiros com elas. 20Filhos, obedecei em tudo aos vossos pais, pois isso é bom e correto no Senhor. 21Pais, não intimideis os vossos filhos, para que eles não desanimem.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-12-26",
+        "2024-12-29"
+      ],
+      "observacao": "2ª leitura comum aos três ciclos (idêntica ao ciclo A); replicada para o ciclo C."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Cl 3, 15a. 16a",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Que a paz de Cristo reine em vossos corações e ricamente habite em vós sua palavra!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-12-26",
+        "2024-12-29"
+      ],
+      "observacao": "Aclamação comum aos três ciclos (idêntica ao ciclo A); replicada para o ciclo C."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Lc 2, 41-52",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nOs pais de Jesus iam todos os anos a Jerusalém, para a festa da Páscoa. 42Quando ele completou doze anos, subiram para a festa, como de costume. 43Passados os dias da Páscoa, começaram a viagem de volta, mas o menino Jesus ficou em Jerusalém, sem que seus pais o notassem. 44Pensando que ele estivesse na caravana, caminharam um dia inteiro. Depois começaram a procurá-lo entre os parentes e conhecidos. 45Não o tendo encontrado, voltaram para Jerusalém à sua procura. 46Três dias depois, o encontraram no Templo. Estava sentado no meio dos mestres, escutando e fazendo perguntas. 47Todos os que ouviam o menino estavam maravilhados com sua inteligência e suas respostas. 48Ao vê-lo, seus pais ficaram muito admirados e sua mãe lhe disse: “Meu filho, por que agiste assim conosco? Olha que teu pai e eu estávamos, angustiados, à tua procura”.\n\n49Jesus respondeu: “Por que me procuráveis? Não sabeis que devo estar na casa de meu Pai?”\n\n50Eles, porém, não compreenderam as palavras que lhes dissera.\n\n51Jesus desceu então com seus pais para Nazaré, e era-lhes obediente. Sua mãe, porém, conservava no coração todas estas coisas. 52E Jesus crescia em sabedoria, estatura e graça, diante de Deus e diante dos homens.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-12-26",
+        "2024-12-29"
+      ],
+      "observacao": "Variante do ciclo C."
+    }
+  ],
+  "divergencias": []
+}

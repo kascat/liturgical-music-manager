@@ -1,0 +1,118 @@
+{
+  "slug": "tc-s9-sab",
+  "nome": "Sábado da 9ª Semana do Tempo Comum",
+  "atualizadoEm": "2026-10-15",
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "2Tm 4, 1-8",
+      "titulo": "Leitura da Segunda Carta de São Paulo a Timóteo",
+      "refrao": "",
+      "texto": "Leitura da Segunda Carta de São Paulo a Timóteo\n\nCaríssimo,1diante de Deus e de Cristo Jesus, que há de vir a julgar os vivos e os mortos, e em virtude da sua manifestação gloriosa e do seu Reino, eu te peço com insistência:2proclama a palavra, insiste oportuna ou importunamente, argumenta, repreende, aconselha, com toda a paciência e doutrina.3Pois vai chegar o tempo em que não suportarão a sã doutrina, mas, com o prurido da curiosidade nos ouvidos, se rodearão de mestres ao sabor de seus próprios caprichos.4E assim, deixando de ouvir a verdade, se desviarão para as fábulas.5Tu, porém, mostra vigilância em tudo, suporta o sofrimento, desempenha o teu serviço de pregador do evangelho, cumpre com perfeição o teu ministério. Sê sóbrio.6Quanto a mim, eu já estou para ser derramado em sacrifício; aproxima-se o momento de minha partida.7Combati o bom combate, completei a corrida, guardei a fé.8Agora está reservada para mim a coroa da justiça, que o Senhor, justo juiz, me dará naquele dia; e não somente a mim, mas também a todos que esperam com amor a sua manifestação gloriosa.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-06"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 70(71), 8-9. 14-15ab. 16-17. 22 (R. cf. 15a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Minha boca anunciará vossa justiça.",
+      "texto": "Vosso louvor é transbordante de meus lábios, cantam eles vossa glória o dia inteiro. Não me deixeis quando chegar minha velhice, não me falteis quando faltarem minhas forças!\nEu, porém, sempre em vós confiarei, sempre mais aumentarei vosso louvor! Minha boca anunciará todos os dias vossa justiça e vossas graças incontáveis.\nCantarei vossos portentos, ó Senhor, lembrarei vossa justiça sem igual! Vós me ensinastes desde a minha juventude, e até hoje canto as vossas maravilhas.\nEntão, vos cantarei ao som da harpa, celebrando vosso amor sempre fiel; para louvar-vos tocarei a minha cítara, glorificando-vos, ó Santo de Israel!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/-DV7kIw1rOk?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-06"
+      ],
+      "observacao": "Ferial II. Variante I pendente."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Tb 12, 1. 5-15. 20",
+      "titulo": "Leitura do Livro de Tobias",
+      "refrao": "",
+      "texto": "Leitura do Livro de Tobias\n\nNaqueles dias, 1Tobit chamou Tobias, seu filho, e disse-lhe: “Filho, paguemos o salário ao homem que viajou contigo, acrescentando uma gratificação”. 5Tobias chamou, pois, o anjo e disse-lhe: “Recebe como salário a metade de tudo o que trouxeste ao voltar, e vai em paz”. 6Então Rafael chamou os dois à parte e disse-lhes: “Bendizei a Deus e dai-lhe graças, diante de todos os viventes, pelos benefícios que vos concedeu. Bendizei e cantai o seu nome. Manifestai a todos os homens as obras de Deus, como é justo, e não hesiteis em expressar-lhe o vosso reconhecimento. 7Se é bom guardar o segredo do rei, é justo revelar e publicar as obras de Deus. Fazei o bem, e o mal não vos atingirá. 8É valiosa a oração com o jejum, e a esmola com a justiça. Melhor é pouco com justiça, do que muito com iniquidade. Melhor é dar esmolas, do que acumular tesouros. 9A esmola livra da morte e purifica de todo pecado. Os que dão esmola serão saciados de vida. 10Aqueles, porém, que cometem o pecado e a injustiça, são inimigos de si mesmos. 11E agora vos manifestarei toda a verdade, sem vos ocultar coisa alguma. Já vos declarei e disse: ʽÉ bom guardar o segredo do rei, mas as obras de Deus devem ser reveladas, com a glória devidaʼ. 12Pois bem, quando tu e Sara fazíeis oração, eu apresentava o memorial da vossa prece diante da glória do Senhor. E fazia o mesmo quando tu, Tobit, enterravas os mortos. 13Quando não hesitaste em levantar-te da mesa, deixando a refeição e saindo para sepultar um morto, fui enviado a ti para te pôr à prova. 14Mas Deus enviou-me, também, para te curar a ti e a Sara, tua nora. 15Eu sou Rafael, um dos sete anjos que permanecem diante da glória do Senhor e têm acesso à sua presença”. 20Agora, bendizei o Senhor sobre a terra e dai graças a Deus. Eis que subo para junto de quem me enviou. Escrevi tudo o que vos aconteceu”. E o anjo desapareceu.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-06-10"
+      ],
+      "observacao": "Variante ferial I (ano ímpar)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "Tb 13, 2. 6. 7. 8",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Bendito seja Deus, que vive eternamente!",
+      "texto": "Porque vós castigais e salvais, fazeis descer aos abismos da terra, e de lá nos trazeis novamente: de vossa mão nada pode escapar.\nCompreendei o que fez para nós, dai-lhe graças, com todo o respeito! Vossas obras celebrem a Deus e exaltem o Rei sempiterno!\nEu desejo, de toda a minha’alma alegrar-me em Deus, Rei dos céus.\nBendizei o Senhor, seus eleitos, fazei festa e alegres louvai-o!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/9bhtIwnghn4?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-06-10"
+      ],
+      "observacao": "Variante ferial I (ano ímpar)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 5, 3",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Felizes os humildes de espírito, porque deles é o Reino dos Céus.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-06"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 12, 38-44",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 38Jesus dizia, no seu ensinamento, à multidão: “Tomai cuidado com os doutores da Lei! Eles gostam de andar com roupas vistosas, de ser cumprimentados nas praças públicas; 39gostam das primeiras cadeiras nas sinagogas e dos melhores lugares nos banquetes. 40Eles devoram as casas das viúvas, fingindo fazer longas orações. Por isso eles receberão a pior condenação”. 41Jesus estava sentado no Templo, diante do cofre das esmolas, e observava como a multidão depositava suas moedas no cofre. Muitos ricos depositavam grandes quantias. 42Então chegou uma pobre viúva que deu duas pequenas moedas, que não valiam quase nada. 43Jesus chamou os discípulos e disse: “Em verdade vos digo, esta pobre viúva deu mais do que todos os outros que ofereceram esmolas. 44Todos deram do que tinham de sobra, enquanto ela, na sua pobreza, ofereceu tudo aquilo que possuía para viver”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-06-06"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": []
+}

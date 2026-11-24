@@ -1,0 +1,21 @@
+job_id,prioridade,fonte,alvo,tipo,metodo,saida,checkpoint,dependencia,status
+J00,0,inventario,cobertura.csv + worklist por slug,deterministico,calcular matriz esperada (slots x dimensoes) e lacunas,dados/inventario/cobertura.csv,ESTADO.md,,pendente
+J01,1,pocketterco,dados/dias + dados/comuns,IA + conversao,converter v2->v3 e auditar slots/dimensoes,dados/dias/<slug>.json,_progresso/<slug>.json,J00,pendente
+J02,1,pocketterco,lacunas de slots,IA,preencher/confirmar slots com base no HTML local,dados/dias/<slug>.json,_progresso/<slug>.json,J01,pendente
+J03,2,cdml-musicaliturgica,Proprio do Tempo,coleta + IA,mapear paginas e extrair antifonas/oracoes (PT+LA),dados/fontes/cdml-musicaliturgica/bruto + itens,manifesto-cdml.csv,J00,pendente
+J04,2,cdml-musicaliturgica,Proprio dos Santos,coleta + IA,inventariar meses/paginas e extrair antifonas/oracoes,dados/fontes/cdml-musicaliturgica/bruto + itens,manifesto-cdml.csv,J00,pendente
+J05,2,cdml-musicaliturgica,7 Comuns,coleta + IA,extrair Comuns completos com opcoes e regras,dados/comuns/<slug>.json,manifesto-cdml.csv,J00,pendente
+J06,3,cdml-musicaliturgica,Missas Rituais/Votivas/Defuntos,coleta + IA,inventariar e extrair formularios especiais,dados/dias/<slug>.json,manifesto-cdml.csv,J00,pendente
+J07,3,cdml-musicaliturgica,O Rito da Missa,coleta + IA,extrair Ordinario da Missa com opcoes (semente),dados/fontes/cdml-musicaliturgica/bruto/rito-da-missa,manifesto-cdml.csv,J00,pendente
+J08,3,cdml-musicaliturgica,IGMR/Estudo,coleta + IA,inventariar secoes IGMR/Estudo e extrair material de musica,regras/16-pastoral-musica.md + fontes/cdml,manifesto-cdml.csv,J00,pendente
+J09,4,gradual-romano,antifonas do Gradual + melodias,coleta + IA,mapear e extrair variantes gradual/gradual_simplex e partituras,itens variante gradual,manifesto-gradual.csv,J00,pendente
+J10,4,paulus,leituras/evangelho/2a leitura/formularios,coleta + IA,coletar paginas do dia/ano e extrair leituras,itens leituras,manifesto-paulus.csv,J00,pendente
+J11,5,hoje-e-dia-de-liturgia,Missa completa/antifonas/oracoes,coleta + IA,localizar por celebracao (nao por data do post) e extrair,itens,manifesto-hoje.csv,J00,pendente
+J12,5,hoje-e-dia-de-liturgia,serie IGMR (~402 posts),coleta + IA,inventariar posts IGMR e extrair rubricas relevantes,regras/16-pastoral-musica.md + fontes/hoje,manifesto-hoje-igmr.csv,J08,pendente
+J13,5,hoje-e-dia-de-liturgia,Rito da Missa (106 posts),coleta + IA,conferir partes fixas/opcoes,validacao do Ordinario,manifesto-hoje-rito.csv,J07,pendente
+J14,6,gcatholic,calendario/precedencia,deterministico,verificar/estender dataset 2018-2030,dados/referencia/calendario-gcatholic,ESTADO.md,J00,pendente
+J15,6,igmr-sinopse,rubricas e pastoral da musica,IA,extrair paragrafos de musica/estrutura (PDF local),regras/16-pastoral-musica.md,manifesto-igmr.csv,J00,pendente
+J16,7,missal-oficial,textos fixos/antifonas do Missal,manual/IA,validar textos e ajustes atuais da CNBB,itens variante missal,PENDENCIAS.md,J07,pendente
+J17,8,cruzamento,associacao de antifonas e slots,IA,cruzar fontes/ocorrencias e registrar evidencias/divergencias,dados/dias + dados/comuns,cobertura.csv,J01-J16,pendente
+J18,9,validacao,schema/duplicatas/nulos/amostras,deterministico,rodar validador v3 e triar avisos,relatorio-validacao,CONTROLE-QUALIDADE.md,J17,pendente
+J19,10,handoff,documentacao/estado,manual,atualizar ESTADO/PENDENCIAS/relatorio do lote,ESTADO.md + PENDENCIAS.md,ESTADO.md,J18,pendente

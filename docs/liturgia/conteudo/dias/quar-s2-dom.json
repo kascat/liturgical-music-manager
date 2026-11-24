@@ -1,0 +1,459 @@
+{
+  "slug": "quar-s2-dom",
+  "nome": "Domingo da 2ª Semana da Quaresma",
+  "atualizadoEm": "2026-10-10",
+  "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 26, 8-9",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Meu coração vos disse: Busquei a vossa face, é vossa face, Senhor, que eu procuro. Não desvieis de mim o vosso rosto!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-03-01",
+        "2024-02-25",
+        "2025-03-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 24, 6. 2. 22",
+      "titulo": "Antífona de entrada (Missal, opção 2)",
+      "refrao": "",
+      "texto": "Lembrai-vos, Senhor, de vossas misericórdias e de vosso amor, pois são eternos. Nunca dominem sobre nós os inimigos; libertai-nos, Deus de Israel, de todas as nossas angústias!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-03-01",
+        "2024-02-25",
+        "2025-03-16"
+      ],
+      "observacao": "Segunda opção do Missal, introduzida por “Ou:”.",
+      "opcao": 1
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 26, 8-9; Cf. LH: Sl 26, 1a",
+      "titulo": "Antífona de entrada (Gradual)",
+      "refrao": "",
+      "texto": "Meu coração vos disse: Busquei a vossa face, é vossa face, Senhor, que eu procuro. Não desvieis de mim o vosso rosto! Sl. O Senhor é minha luz e salvação; de quem eu terei medo?",
+      "textoLatim": "Tibi dixit cor meum, quaesívi vultum tuum, vultum tuum Dómine requíram: ne avértas fáciem tuam a me. Ps. Dóminus illuminátio mea, et salus mea: quem timébo? (Sl. 26, 8. 9 et 1)",
+      "melodia": "https://gradualromano.com.br/a/2o-domingo-da-quaresma-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-03-01",
+        "2024-02-25",
+        "2025-03-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Sl 24, 6. 2. 22; Cf. LH: Sl 24, 1-2a",
+      "titulo": "Antífona de entrada (Gradual, opção 2)",
+      "refrao": "",
+      "texto": "Lembrai-vos, Senhor, de vossas misericórdias e de vosso amor, pois são eternos. Nunca dominem sobre nós os inimigos; libertai-nos, Deus de Israel, de todas as nossas angústias! Sl. Senhor meu Deus, a vós elevo a minha alma, em vós confio: que eu não seja envergonhado.",
+      "textoLatim": "Reminíscere miseratiónum tuárum, Dómine, et misericórdiae tuae, quae a saéculo sunt: ne unquam dominéntur nobis inimíci nostri: líbera nos Deus Israel ex ómnibus angústiis nostris. Ps. Ad te Dómine levávi ánimam meam: Deus meus in te confído, non erubéscam. (Ps. 24, 6. 3. 22 et 1-2)",
+      "melodia": "https://gradualromano.com.br/a/4a-feira-da-1a-semana-da-quaresma-entrada-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-03-01",
+        "2024-02-25",
+        "2025-03-16"
+      ],
+      "observacao": "Segunda opção do Gradual (introduzida por “Vel:”); a fonte aponta a melodia para a “4ª feira da 1ª semana da Quaresma”.",
+      "opcao": 1
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Ó Deus, que nos mandastes ouvir o vosso Filho amado, alimentai-nos com a vossa palavra, para que, purificado o olhar de nossa fé, nos alegremos com a visão da vossa glória. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-03-01",
+        "2024-02-25",
+        "2025-03-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Gn 12, 1-4a",
+      "titulo": "Leitura do Livro do Gênesis",
+      "refrao": "",
+      "texto": "Leitura do Livro do Gênesis\n\nNaqueles dias, o Senhor disse a Abrão: “Sai da tua terra, da tua família e da casa do teu pai, e vai para a terra que eu te vou mostrar. 2Farei de ti um grande povo e te abençoarei: engrandecerei o teu nome, de modo que ele se torne uma bênção. 3Abençoarei os que te abençoarem e amaldiçoarei os que te amaldiçoarem; em ti serão abençoadas todas as famílias da terra!”. 4aE Abrão partiu, como o Senhor lhe havia dito.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-03-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Gn 22, 1-2. 9a. 10-13. 15-18",
+      "titulo": "Leitura do Livro do Gênesis",
+      "refrao": "",
+      "texto": "Leitura do Livro do Gênesis\n\nNaqueles dias, 1Deus pôs Abraão à prova. Chamando-o, disse: “Abraão!” E ele respondeu: “Aqui estou”. 2E Deus disse: “Toma teu filho único, Isaac, a quem tanto amas, dirige-te à terra de Moriá, e oferece-o aí em holocausto sobre um monte que eu te indicar”.\n\n9aChegando ao lugar indicado por Deus, Abraão ergueu um altar, colocou a lenha em cima, amarrou o filho e o pôs sobre a lenha, em cima do altar. 10Depois, estendeu a mão, empunhando a faca para sacrificar o filho. 11E eis que o anjo do Senhor gritou do céu, dizendo: “Abraão! Abraão!” Ele respondeu: “Aqui estou!” 12E o anjo lhe disse: “Não estendas a mão contra teu filho e não lhe faças nenhum mal! Agora sei que temes a Deus, pois não me recusaste teu filho único”.\n\n13Abraão, erguendo os olhos, viu um carneiro preso num espinheiro pelos chifres; foi buscá-lo e ofereceu-o em holocausto no lugar do seu filho.\n\n15O anjo do Senhor chamou Abraão, pela segunda vez, do céu, 16e lhe disse: “Juro por mim mesmo — oráculo do Senhor —, uma vez que agiste deste modo e não me recusaste teu filho único, 17eu te abençoarei e tornarei tão numerosa tua descendência como as estrelas do céu e como as areias da praia do mar. Teus descendentes conquistarão as cidades dos inimigos. 18Por tua descendência serão abençoadas todas as nações da terra, porque me obedeceste”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-02-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Gn 15, 5-12. 17-18",
+      "titulo": "Leitura do Livro do Gênesis",
+      "refrao": "",
+      "texto": "Leitura do Livro do Gênesis\n\nNaqueles dias, 5o Senhor conduziu Abrão para fora e disse-lhe: “Olha para o céu e conta as estrelas, se fores capaz!” E acrescentou: “Assim será a tua descendência”.\n\n6Abrão teve fé no Senhor, que considerou isso como justiça. 7E lhe disse: “Eu sou o Senhor que te fez sair de Ur dos Caldeus, para te dar em possessão esta terra”.\n\n8Abrão lhe perguntou: “Senhor Deus, como poderei saber que vou possuí-la?” 9E o Senhor lhe disse: “Traze-me uma novilha de três anos, uma cabra de três anos, um carneiro de três anos, além de uma rola e de uma pombinha”. 10Abrão trouxe tudo e dividiu os animais pelo meio, mas não as aves, colocando as respectivas partes uma frente à outra.\n\n11Aves de rapina se precipitaram sobre os cadáveres, mas Abrão as enxotou. 12Quando o sol já se ia pondo, caiu um sono profundo sobre Abrão e ele foi tomado de grande e misterioso terror.\n\n17Quando o sol se pôs e escureceu, apareceu um braseiro fumegante e uma tocha de fogo, que passaram por entre os animais divididos.\n\n18Naquele dia, o Senhor fez aliança com Abrão, dizendo: “Aos teus descendentes darei esta terra, desde o rio do Egito até o grande rio, o Eufrates”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Sl 32(33), 4-5. 18-19. 20. 22 (R. cf. 22)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Sobre nós venha, Senhor, a vossa graça, venha a vossa salvação!",
+      "texto": "Pois reta é a palavra do Senhor, e tudo o que ele faz merece fé. Deus ama o direito e a justiça, transborda em toda a terra a sua graça.\nMas o Senhor pousa o olhar sobre os que o temem, e que confiam esperando em seu amor, para da morte libertar as suas vidas e alimentá-los quando é tempo de penúria.\nNo Senhor nós esperamos confiantes, porque ele é nosso auxílio e proteção! Sobre nós venha, Senhor, a vossa graça, da mesma forma que em vós nós esperamos!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/-1MqexWTZf8?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-03-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Sl 115",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Andarei na presença de Deus, junto a ele na terra dos vivos.",
+      "texto": "Guardei a minha fé, mesmo dizendo: “É demais o sofrimento em minha vida!” É sentida por demais pelo Senhor a morte de seus santos, seus amigos.\nEis que sou o vosso servo, ó Senhor, vosso servo que nasceu de vossa serva; mas me quebrastes os grilhões da escravidão! Por isso oferto um sacrifício de louvor, invocando o nome santo do Senhor.\nVou cumprir minhas promessas ao Senhor na presença de seu povo reunido; nos átrios da casa do Senhor, em teu meio, ó cidade de Sião!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/NoUNwhcLR80?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-02-25"
+      ],
+      "observacao": "Referência da fonte: apenas “Sl 115” (sem versículos)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Sl 26(27), 1. 7-8. 9abc. 13. 14 (R. 1a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "O Senhor é minha luz e salvação.",
+      "texto": "O Senhor é minha luz e salvação; de quem eu terei medo? O Senhor é a proteção da minha vida; perante quem eu tremerei?\nÓ Senhor, ouvi a voz do meu apelo, atendei por compaixão! Meu coração fala convosco confiante, é vossa face que eu procuro.\nNão afasteis em vossa ira o vosso servo, sois vós o meu auxílio! Não me esqueçais nem me deixeis abandonado, meu Deus e Salvador!\nSei que a bondade do Senhor eu hei de ver na terra dos viventes. Espera no Senhor e tem coragem, espera no Senhor!",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/VXBqquYdHkc?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "2Tm 1, 8b-10",
+      "titulo": "Leitura da Segunda Carta de São Paulo a Timóteo",
+      "refrao": "",
+      "texto": "Leitura da Segunda Carta de São Paulo a Timóteo\n\nCaríssimo: 8bSofre comigo pelo Evangelho, fortificado pelo poder de Deus. 9Deus nos salvou e nos chamou com uma vocação santa, não devido às nossas obras, mas em virtude do seu desígnio e da sua graça, que nos foi dada em Cristo Jesus, desde toda a eternidade. 10Esta graça foi revelada agora, pela manifestação de nosso Salvador, Jesus Cristo. Ele não só destruiu a morte, como também fez brilhar a vida e a imortalidade por meio do Evangelho.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-03-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Rm 8, 31b-34",
+      "titulo": "Leitura da Carta de São Paulo aos Romanos",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Romanos\n\nIrmãos: 31bSe Deus é por nós, quem será contra nós? 32Deus que não poupou seu próprio Filho, mas o entregou por todos nós, como não nos daria tudo junto com ele?\n\n33Quem acusará os escolhidos de Deus? Deus, que os declara justos? 34Quem condenará? Jesus Cristo, que morreu, mais ainda, que ressuscitou, e está à direita de Deus, intercedendo por nós?",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-02-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Fl 3, 17-4, 1",
+      "titulo": "Leitura da Carta de São Paulo aos Filipenses",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Filipenses\n\nSede meus imitadores, irmãos, e observai os que vivem de acordo com o exemplo que nós damos.\n\n18Já vos disse muitas vezes, e agora o repito, chorando: há muitos por aí que se comportam como inimigos da cruz de Cristo. 19O fim deles é a perdição, o deus deles é o estômago, a glória deles está no que é vergonhoso e só pensam nas coisas terrenas.\n\n20Nós, porém, somos cidadãos do céu. De lá aguardamos o nosso Salvador, o Senhor, Jesus Cristo. 21Ele transformará o nosso corpo humilhado e o tornará semelhante ao seu corpo glorioso, com o poder que tem de sujeitar a si todas as coisas.\n\n4, 1Assim, meus irmãos, a quem quero bem e dos quais sinto saudade, minha alegria, minha coroa, meus amigos, continuai firmes no Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Lc 9, 35",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Louvor a vós, ó Cristo, rei da eterna glória!",
+      "texto": "Numa nuvem resplendente fez-se ouvir a voz do Pai: Eis meu Filho muito amado, escutai-o, todos vós!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-03-01",
+        "2024-02-25",
+        "2025-03-16"
+      ],
+      "observacao": "Refrão e versículo iguais nos três ciclos (verificado em 2024 B, 2025 C e 2026 A); gravado como comum (ciclo *)."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "A",
+      "ferial": "*",
+      "referencia": "Mt 17, 1-9",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 1Jesus tomou consigo Pedro, Tiago e João, seu irmão, e os levou a um lugar à parte, sobre uma alta montanha. 2E foi transfigurado diante deles; o seu rosto brilhou como o sol e as suas roupas ficaram brancas como a luz. 3Nisto apareceram-lhe Moisés e Elias, conversando com Jesus. 4Então Pedro tomou a palavra e disse: “Senhor, é bom ficarmos aqui. Se queres, vou fazer aqui três tendas: uma para ti, outra para Moisés e outra para Elias”.\n\n5Pedro ainda estava falando, quando uma nuvem luminosa os cobriu com sua sombra. E da nuvem uma voz dizia: “Este é o meu Filho amado, no qual eu pus todo meu agrado. Escutai-o!”\n\n6Quando ouviram isto, os discípulos ficaram muito assustados e caíram com o rosto em terra. 7Jesus se aproximou, tocou neles e disse: “Levantai-vos e não tenhais medo”.\n\n8Os discípulos ergueram os olhos e não viram mais ninguém, a não ser somente Jesus. 9Quando desciam da montanha, Jesus ordenou-lhes: “Não conteis a ninguém esta visão até que o Filho do Homem tenha ressuscitado dos mortos”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-03-01"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Mc 9, 2-10",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Marcos\n\nNaquele tempo, 2Jesus tomou consigo Pedro, Tiago e João, e os levou sozinhos a um lugar à parte, sobre uma alta montanha. E transfigurou-se diante deles. 3Suas roupas ficaram brilhantes e tão brancas como nenhuma lavadeira sobre a terra poderia alvejar. 4Apareceram-lhe Elias e Moisés, e estavam conversando com Jesus.\n\n5Então Pedro tomou a palavra e disse a Jesus: “Mestre, é bom ficarmos aqui. Vamos fazer três tendas: uma para ti, outra para Moisés e outra para Elias”.\n\n6Pedro não sabia o que dizer, pois estavam todos com muito medo. 7Então desceu uma nuvem e os encobriu com sua sombra. E da nuvem saiu uma voz: “Este é o meu Filho amado. Escutai o que ele diz!” 8E, de repente, olhando em volta, não viram mais ninguém, a não ser somente Jesus com eles. 9Ao descerem da montanha, Jesus ordenou que não contassem a ninguém o que tinham visto, até que o Filho do Homem tivesse ressuscitado dos mortos.\n\n10Eles observaram essa ordem, mas comentavam entre si o que queria dizer “ressuscitar dos mortos”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2024-02-25"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Lc 9, 28b-36",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+      "refrao": "",
+      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Lucas\n\nNaquele tempo, 28bJesus levou consigo Pedro, João e Tiago, e subiu à montanha para rezar. 29Enquanto rezava, seu rosto mudou de aparência e sua roupa ficou muito branca e brilhante. 30Eis que dois homens estavam conversando com Jesus: eram Moisés e Elias. 31Eles apareceram revestidos de glória e conversavam sobre a morte, que Jesus iria sofrer em Jerusalém.\n\n32Pedro e os companheiros estavam com muito sono. Ao despertarem, viram a glória de Jesus e os dois homens que estavam com ele.\n\n33E quando estes homens se iam afastando, Pedro disse a Jesus: “Mestre, é bom estarmos aqui. Vamos fazer três tendas: uma para ti, outra para Moisés e outra para Elias”. Pedro não sabia o que estava dizendo.\n\n34Ele estava ainda falando, quando apareceu uma nuvem que os cobriu com sua sombra. Os discípulos ficaram com medo ao entrarem dentro da nuvem.\n\n35Da nuvem, porém, saiu uma voz que dizia: “Este é o meu Filho, o Escolhido. Escutai o que ele diz!”\n\n36Enquanto a voz ressoava, Jesus encontrou-se sozinho. Os discípulos ficaram calados e naqueles dias não contaram a ninguém nada do que tinham visto.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-03-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 118, 47. 48",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Muito me alegro com os vossos mandamentos, que eu amo, amo tanto, mais que tudo! Elevarei as minhas mãos para louvar-vos e com prazer meditarei vossa vontade.",
+      "textoLatim": "Meditábor in mandátis tuis, quae diléxi valde: et levábo manus meas ad mandáta tua, quae diléxi. (Ps. 118, 47. 48)",
+      "melodia": "https://gradualromano.com.br/a/2o-domingo-da-quaresma-ofertorio-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-03-01",
+        "2024-02-25",
+        "2025-03-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Estas oferendas, Senhor, apaguem os nossos pecados e santifiquem os corpos e as mentes dos vossos fiéis para a celebração da Páscoa. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-03-01",
+        "2024-02-25",
+        "2025-03-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 17, 5",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Este é o meu Filho amado, no qual eu pus todo o meu agrado. Escutai-o!",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-03-01",
+        "2024-02-25",
+        "2025-03-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Bíblia CNBB: Mt 17, 9",
+      "titulo": "Antífona da Comunhão (Gradual)",
+      "refrao": "",
+      "texto": "Não faleis a ninguém desta visão, até que o Filho do Homem tenha ressuscitado dentre os mortos.",
+      "textoLatim": "Visiónem quam vidístis, némini díxéritis, donec a mórtuis resúrgat Fílius hóminis. (Mt. 17, 9; ℣. Ps. 44, 2ab. 3. 4. 5. 6. 7. 8. 18ab vel. Ps. 96, 1. 2. 3. 4. 5. 6. 11. 12)",
+      "melodia": "https://gradualromano.com.br/a/2o-domingo-da-quaresma-comunhao-abc",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-03-01",
+        "2024-02-25",
+        "2025-03-16"
+      ],
+      "observacao": ""
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Nós comungamos, Senhor, no mistério da vossa glória, e nos empenhamos em render-vos graças, porque nos concedeis, ainda na terra, participar dos bens do céu. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-03-01",
+        "2024-02-25",
+        "2025-03-16"
+      ],
+      "observacao": ""
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-03-01",
+      "slot": "evangelho",
+      "descricao": "O PT traz o Creio logo após o Evangelho; desmembrado (não incluído no texto do Evangelho)."
+    }
+  ]
+}
