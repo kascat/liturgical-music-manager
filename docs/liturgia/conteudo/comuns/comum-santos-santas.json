@@ -1,7 +1,7 @@
 {
   "slug": "comum-santos-santas",
   "nome": "Comum dos Santos e Santas",
-  "atualizadoEm": "2026-10-16",
+  "atualizadoEm": "2026-11-28",
   "itens": [
     {
       "slot": "coleta",
@@ -11,14 +11,15 @@
       "uso": "",
       "ciclo": "*",
       "ferial": "*",
-      "referencia": "Missal Romano, Comum dos Santos e Santas (Para os Santos I)",
+      "referencia": "",
       "titulo": "Oração Coleta",
       "refrao": "",
-      "texto": "Ó Deus, fonte de toda a santidade, que nos destes em são (Nome) um sinal luminoso do vosso amor e da vossa graça, concedei-nos, por sua intercessão, caminhar de tal modo na vossa presença que alcancemos a perfeição da caridade à qual nos chamastes. Por nosso Senhor Jesus Cristo, vosso Filho, na unidade do Espírito Santo.",
+      "texto": "Ó Deus, destes à nossa fragilidade o testemunho e a proteção dos santos para ajudar-nos a trilhar o caminho da salvação; ao celebrar hoje a glorificação de São (Nome), concedei propício que, por seu exemplo, caminhemos até vós. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
       "textoLatim": "Deus, qui nos in beáto (N.) singuláris virtútis exémplum tribuísti, da nobis, eius intercessióne, ita in tua praeséntia ambuláre, ut ad caritátis perfectiónem, ad quam nos vocásti, feliciter perveníre valeámus. Per Dóminum nostrum Iesum Christum Filium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia saécula saéculorum.",
-      "fonte": "Missal Romano CNBB 3ª Edição",
+      "fonte": "Missal Romano (Brasil, 2023)",
       "evidencias": [],
-      "observacao": "Substituir o marcador (Nome) pelo nome do santo em runtime."
+      "observacao": "Missal Romano (Brasil, 2023), I.B.1 — Para um santo, p. 947-948.",
+      "fonteId": "p. 947-948"
     },
     {
       "slot": "sobre_oferendas",
@@ -28,14 +29,15 @@
       "uso": "",
       "ciclo": "*",
       "ferial": "*",
-      "referencia": "Missal Romano, Comum dos Santos e Santas (Para os Santos I)",
+      "referencia": "",
       "titulo": "Oração sobre as Oferendas",
       "refrao": "",
-      "texto": "Recebei, ó Pai, os dons do vosso povo na memória de são (Nome), e concedei que, pelo sacrifício que celebramos com devotado coração, cresçamos no amor a vós e ao nosso próximo. Por Cristo, nosso Senhor.",
+      "texto": "Senhor, por esta oblação oferecida na comemoração de São (Nome), concedei aos vossos fiéis os dons da unidade e da paz. Por Cristo, nosso Senhor.",
       "textoLatim": "Réspice, quaésumus, Dómine, múnera plebis tuae propósita in commemoratióne beáti (N.), e praesta, ut, sacrifícium quod devóto corde celebrámus, ad tui et próximi caritátem nos iúgiter accéndat. Per Christum Dóminum nostrum.",
-      "fonte": "Missal Romano CNBB 3ª Edição",
+      "fonte": "Missal Romano (Brasil, 2023)",
       "evidencias": [],
-      "observacao": ""
+      "observacao": "Missal Romano (Brasil, 2023), I.B.1 — Para um santo, p. 947-948.",
+      "fonteId": "p. 947-948"
     },
     {
       "slot": "apos_comunhao",
@@ -45,14 +47,15 @@
       "uso": "",
       "ciclo": "*",
       "ferial": "*",
-      "referencia": "Missal Romano, Comum dos Santos e Santas (Para os Santos I)",
+      "referencia": "",
       "titulo": "Oração depois da Comunhão",
       "refrao": "",
-      "texto": "Alimentados por este sacramento de salvação, nós vos pedimos, Senhor, que, imitando os exemplos de são (Nome), possamos manifestar no mundo a vossa verdade e caminhar com alegria rumo ao vosso Reino. Por Cristo, nosso Senhor.",
+      "texto": "Senhor, o sacramento que recebemos na comemoração de São (Nome) santifique a nossa mente e o nosso coração, para que mereçamos participar da natureza divina. Por Cristo, nosso Senhor.",
       "textoLatim": "Salutáris mýsterii perceptióne recreáti, te, Dómine, humíliter deprecámur, ut, beáti (N.) exempla sectántes, veritátem tuam proferámus in mundo e ad regnum tuum cum gáudio festinémus. Per Christum Dóminum nostrum.",
-      "fonte": "Missal Romano CNBB 3ª Edição",
+      "fonte": "Missal Romano (Brasil, 2023)",
       "evidencias": [],
-      "observacao": ""
+      "observacao": "Missal Romano (Brasil, 2023), I.B.1 — Para um santo, p. 947-948.",
+      "fonteId": "p. 947-948"
     },
     {
       "slot": "antifona_entrada",
@@ -104,6 +107,46 @@
       "fonte": "Graduale Romanum / Missal Romano",
       "evidencias": [],
       "observacao": "Antífona focada na renúncia evangélica e seguimento radical, típica de religiosos e monges."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 1,
+      "opcao": 0,
+      "variante": "missal",
+      "uso": "",
+      "forma": "",
+      "contextoTempo": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 20, 2-3",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Senhor, em vossa força o justo se alegra; quanto exulta de alegria em vosso auxílio! O que sonhou seu coração, lhe concedestes.",
+      "textoLatim": "",
+      "fonte": "Missal Romano (Brasil, 2023)",
+      "fonteId": "p. 947-948",
+      "observacao": "Missal Romano (Brasil, 2023), I.B.1 — Para um santo, p. 947-948."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 1,
+      "opcao": 0,
+      "variante": "missal",
+      "uso": "",
+      "forma": "",
+      "contextoTempo": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 16, 24",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Se alguém quer me seguir, renuncie a si mesmo, tome a sua cruz e me siga, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "Missal Romano (Brasil, 2023)",
+      "fonteId": "p. 947-948",
+      "observacao": "Missal Romano (Brasil, 2023), I.B.1 — Para um santo, p. 947-948."
     }
   ],
   "divergencias": []

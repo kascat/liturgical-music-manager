@@ -109,6 +109,7 @@ npm run test:regras-cantos  # regra de Glória/Creio na lista do dia
 # Liturgia / conteúdo por dia (branch de liturgia)
 npm run liturgia:validar -- --dir=data/liturgia/conteudo
 npm run liturgia:importar -- --dir=data/liturgia/conteudo [--only=slug] [--apply]
+npm run liturgia:auditar-semana -- --inicio=2026-11-22   # lista todos os dias litúrgicos da semana
 npm run test:liturgia-conteudo
 
 # Cadastro automatizado de cantos (Instagram + YouTube)
@@ -118,6 +119,8 @@ npm run cantos:descricoes -- --dir=<pasta> [--limit=N] # autores/refs/links das 
 npm run cantos:importar -- --dir=<pasta> [--apply]  # dry-run por padrão; rodar no container
 npm run cantos:limpar-links [-- --apply]            # dedup de links (YouTube/Drive)
 npm run cantos:auditar [-- --only-new=<id>]         # QA de cantos parecidos no BD
+npm run cantos:migrar-notas [-- --apply]             # move notas técnicas de observacoes→nota (IA/Admin)
+npm run cantos:gradual [-- --dias=slug1,...] [--apply] # melodias do gradualromano + salmos do PT como cantos
 
 # Deploy/operacional (Docker)
 bash devops/start-dev.sh
@@ -298,8 +301,14 @@ Variáveis principais em `:root`:
   de `Canto.genericoTempos`.
 - **Visibilidade dos cantos**: `Canto.naoListar` oculta o canto de **todas as listagens
   públicas** (busca e tela do dia), mantendo o acesso direto `/canto/:id`. `Canto.rascunho`
-  (Pendente) é apenas marcador interno e **não** filtra listagens. `Canto.tempos` está
-  **deprecado** — usar `genericoTempos`.
+  (Pendente) é apenas marcador interno e **não** filtra listagens. `Canto.sugestao` (front
+  **“Sem cifra (SC)”**) é o marcador de canto sem cifra — o nome do campo no banco continua
+  `sugestao`. A busca pública **não** filtra por `sugestao`; exibe o badge “Sem cifra”. `Canto.tempos` está **deprecado** — usar `genericoTempos`.
+- **Observações dos cantos**: `Canto.observacoes` é o texto exibido ao **usuário final**
+  (informação auxiliar do canto). `Canto.nota` é a **nota interna (IA/Admin)**: importação,
+  correções e pendências técnicas — **não** aparece nas telas públicas (só no
+  cadastro/edição do admin). O importador automático grava notas técnicas em `nota`,
+  nunca em `observacoes`.
 - **Filtro por ano/paridade no dia**: `CantoDia.anos` (`A`/`B`/`C`) e
   `CantoDia.paridades` (`Par`/`Ímpar`). Vazio ou todos = passa; caso contrário, precisa
   conter o valor da data. As duas dimensões são aplicadas em **AND**. Helpers em
@@ -378,6 +387,20 @@ Variáveis principais em `:root`:
   **Não confundir:** cobertura/faltantes medem-se pelos **arquivos** `dias/*.json`; o DB
   (`DiasLiturgicos`+`Calendario`) serve só de **calendário** (datas/ciclo/ferial/dia-título);
   a fonte de texto é o HTML do PT. **Nunca** usar `DiaConteudo`/`dias-conteudo.csv` como fonte.
+- **Fontes brutas locais de liturgia:** os PDFs do Lecionário pt-PT (64), a IGMR, o **Missal
+  Romano (Brasil, 2023, pt-BR)** e os HTMLs do Pocket Terço ficam em
+  `docs/liturgia/curadoria-multifonte/dados/fontes/` (subpastas `bruto/`, `texto/`, `html/`),
+  **fisicamente no projeto e ignoradas pelo git**. A IA deve consultá-las **nesse caminho**;
+  não usar nem mover a pasta externa `../curadoria-multifonte-...`. O **Missal Romano é a
+  fonte de verdade** para tudo o que ele contém (antífonas de entrada/comunhão, coletas,
+  sobre as oferendas, depois da comunhão, Comuns, rubricas e precedência) — **mas não contém
+  as leituras bíblicas** (essas vêm do PT/Lecionário). Ver
+  `docs/liturgia/curadoria-multifonte/fontes/missal-romano.md` e
+  `docs/liturgia/curadoria-multifonte/dados/fontes/README.md`.
+- **Antífonas do Tempo Comum** (entrada/ofertório/comunhão) são em regra **estáveis por
+  semana/domingo nos ciclos A/B/C**; o que varia são leituras/salmo/aclimação/evangelho. Não
+  limitar uma antífona do TC a um ano nem remover o vínculo de semana sem comparar os outros
+  ciclos/anos (ex.: `#318`, 34ª semana). Ver a skill de importação inteligente.
 - **Toda alteração de calendário/liturgia deve estar em conformidade** com o
   diretório de regras `docs/calendario-liturgico-brasil.md` (fonte de verdade das
   datas, precedência e transferências — CNBB).

@@ -91,6 +91,7 @@ const MOMENT_KEYWORDS: Record<string, string[]> = {
   Ofertório: ['ofertorio', 'oferendas', 'apresentacao das oferendas'],
   Santo: ['santo'],
   Cordeiro: ['cordeiro'],
+  Velas: ['vela', 'lamparina', 'coroa', 'acendimento'],
   Comunhão: ['comunhao'],
   Final: ['final', 'canto mariano', 'maria'],
 }
@@ -115,6 +116,7 @@ function parseExtracao(md: string): Item[] {
     'Aclamação ao Evangelho': 'Aclam. ao Evangelho',
     'Apresentação das oferendas': 'Ofertório',
     'Santo / Cordeiro de Deus': null,
+    'Acendimento da vela da coroa': 'Velas',
     Comunhão: 'Comunhão',
     Final: 'Final',
   }
@@ -306,7 +308,7 @@ function main() {
     channel: v.channel,
     url: v.url || `https://www.youtube.com/watch?v=${v.id}`,
     duration: v.duration,
-    description: detailsById.get(v.id)?.description,
+    description: detailsById.get(v.id)?.descricao,
     autores: detailsById.get(v.id)?.autores || [],
     links: detailsById.get(v.id)?.links || [],
   }))

@@ -6,6 +6,151 @@ ao finalizar tarefas relevantes. Para o funcionamento em si, ver `docs/frontend.
 
 ## Entregue recentemente
 
+- **Cantos — artistas por papel, liberação por vínculo certo e status no admin (2026-11-28):**
+  - **Artistas por papel:** quando a fonte explicita (ex.: “Tradução: Lucas Cardoso”, “Música:
+    Marcela Buback”), o papel vai no array `artistas`; sem explicitação, só o nome. O #537 já
+    está nesse formato.
+  - **Ascensão:** a importação da liturgia **não** cascateia cantos. Rodei
+    `npm run cantos:gradual -- --dias=ascensao --apply` → **6 URLs, 1 salmo, 18 melodias**,
+    com `anos`/`CantoConteudo` por ciclo (A/B/C). “Data est mihi” verificado: não está no
+    Comum dos Pastores; é próprio da Ascensão A (vínculo com o santo removido).
+  - **Liberação por vínculo certo:** cantos importados por antífona/salmo/evangelho passaram
+    a `naoListar=false` e `rascunho=true`: **51** do gradualromano/salmo (35 atualizados) +
+    **91** do post do 1º Advento nos momentos Abertura/Oferiório/Salmo/Aclamação/Comunhão.
+    Restam **18** com `naoListar=true` (Velas/Final do post e antigos incertos). `sugestao`
+    agora significa **“SC = Sem cifra”** (`sugestao = !cifra`); o #537 tem cifra → sem SC.
+  - **Admin:** filtro **“Não listado (NL)”**; coluna **Status** com **Ok** (verde) ou badges
+    **P** (amarelo escuro), **SC** (azul) e **NL** (vermelho). Labels do front: “Sem cifra
+    (SC)” no form e nos filtros; o campo no banco segue `sugestao`.
+  - Documentado em `PROCESSO.md` §9.8/§15.5, skill §3.6, `docs/frontend.md` e `AGENTS.md`.
+
+- **Cantos/liturgia — decisão multi-dia FX × Ascensão × São José (2026-11-28):**
+  - **Liturgias importadas/confirmadas:** `ascensao` (21 itens) e `sao-jose` (15 itens) no
+    `DiaConteudo`; Ascensão corrigida (2ª leitura A/C `Ef 1,17-23`; B `Ef 4,1-7.11-13` breve;
+    coleta alternativa `opcao=1`). Calendário já tinha as datas.
+  - **#537 “Estes são os sinais”:** título = “Estes são os sinais”; papel litúrgico na
+    referência; **letra da descrição no `cifra`**; autores “Lucas Cardoso / Marcela Buback”;
+    vínculo com **Ascensão (Ano B)** + **São Francisco Xavier** (todos os anos); removido link
+    errado de “Partitura” que apontava para o YouTube.
+  - **#536 “EIS OS SINAIS”:** referência `R.: Mc 16,17.18 (GR); E.: Sl 88,2-7.20-23.25.29 (LH)`
+    e observação ao usuário; vínculo Ascensão (B).
+  - **#538 “Data est mihi”:** é a comunhão da **Ascensão (Ano A)** (`Mt 28,18-19`), não o
+    próprio de São Francisco Xavier; vínculo com o santo removido.
+  - **#534/#535 (São José/Oferiório):** vinculados também a **São José** (`Sl 88,25`), mantendo
+    São Francisco Xavier.
+  - **Processo atualizado:** `PROCESSO.md` §9.8 (etapas obrigatórias) e §15.5 (caso), skill
+    §3.6 — YouTube sempre, multi-dia, nome × referência × dia, letra/cifra, nada se perde.
+
+- **Cantos — gradualromano + salmos do PT na 1ª semana do Advento (2026-11-28):**
+  - Novo importer `scripts/importar-gradualromano.ts` (`npm run cantos:gradual`): lê os links
+    de melodia do **gradualromano.com.br** dos JSONs do PT e os vídeos dos **salmos** do PT.
+  - **40 melodias**: 28 cantos do gradualromano (entrada/ofertório/comunhão) + 10 salmos;
+    alguns enriqueceram cantos do post do Instagram (dedup por vídeo). Vínculos:
+    Gradual do domingo → domingo + `Canto.semanas=["advento-1"]`; variantes de dia
+    (`quarta-feira`/`sexta-feira`) → só o dia; santos → o santo; salmos → `salmo_1`
+    (`CantoConteudo`; domingo A/B/C).
+  - Links de **vídeo, partitura e cifra** (site + descrição do YouTube); novos cantos com
+    `naoListar=true`, `rascunho=true`, `sugestao=true`.
+  - **Santo André** sem melodias no gradualromano; só o salmo. Salmos do PT viram cantos
+    com `momentos=["Salmo"]`.
+  - Documentado em `fontes/gradual-romano.md` §7 e `PROCESSO.md` §15.4.
+
+- **Cantos — 1º Domingo do Advento, Ano B (post `DgC3zUkFTeB`, playlist `PLe4xSo2E7DCM`)
+  (2026-11-28):**
+  - Post de 18 slides transcrito em `extracao.md`; playlist de **121 vídeos**; descrições de
+    **77 vídeos** extraídas; casamento por título/autor/posição + `overrides.json` manuais.
+  - **119 itens** processados → **116 cantos** após **3 mesclagens** do mesmo canto em
+    momentos diferentes (Marcela Buback, Gabriel Coelho Soares e Marcelo Koychi) e **1
+    renomeação** (salmo A12). **7 sem vídeo** (não estão na playlist), **31 pendentes**
+    (score baixo/manual), **5 com cifra** extraída da descrição e **144 links** (vídeos/
+    partituras/cifras).
+  - Vínculos: todos no `adv-s1-dom`; **salmo 79(80) só Ano B** (`anos=["B"]`); antífonas e
+    aclamação **sem restrição de ano** (estáveis A/B/C). **Semana `advento-1` não vinculada**:
+    no Advento cada féria tem antífona própria do Missal (regra do Tempo Comum não se aplica);
+    o Gradual repetido pode ser ligado à semana depois via `CantoConteudo`.
+  - Novos cantos criados com `rascunho=true`, `sugestao=true`, `naoListar=true` (revisão no
+    admin). Notas técnicas em `nota`; `observacoes` permanece para o usuário final.
+  - QA: auditoria de similares **0 duplicatas novas** (restam 4 pares antigos do 33º/Cristo
+    Rei, todos versões intencionais); `cantos:limpar-links` dry-run **0 duplicados**.
+  - Artefatos: `docs/plans/cadastro-automatico-cantos/dados/2026-advento-1/` (`extracao.md`,
+    `matches.md`, `relatorio.md`, `decisao.*.json`, `vinculos.json`, `overrides.json`,
+    `youtube*.json*`).
+
+- **Cantos — separação observação pública × nota interna (2026-11-28):**
+  - Nova coluna `Canto.nota` (migration `20261128120000_add_canto_nota`) para **notas
+    internas de IA/Admin** (importação, correções, pendências técnicas). `Canto.observacoes`
+    continua sendo o texto **visível ao usuário final**.
+  - Admin: novo campo **“Nota interna (IA/Admin)”** abaixo de “Outras informações”, exibido
+    só no cadastro/edição. A API pública `GET /api/cantos/:id` **não** expõe `nota`; o
+    `GET /api/admin/cantos/:id` (auth) expõe.
+  - Importador `scripts/importar-cantos-instagram.ts` passou a gravar as notas técnicas em
+    `nota` (e lê créditos de `nota`, com fallback para `observacoes` legado).
+  - **Migração aplicada (2026-11-28):** `npm run cantos:migrar-notas -- --apply` moveu as
+    notas técnicas (`[auto …]` e `[revisão …]`) de **206 cantos** dos 2 últimos posts/listas
+    para `nota`; `observacoes` ficou só com texto público (0 marcadores técnicos restantes).
+  - Regra de vínculo de antífonas documentada (Advento × Tempo Comum) no `PROCESSO.md` §9.7 e
+    na skill de importação (§3.3.2).
+
+- **Pendências resolvidas com o Missal (2026-11-28):**
+  - **#30 Cecília:** o Missal traz só a **Coleta própria** e remete ao **Comum dos Mártires IV
+    (para uma virgem mártir)**; o JSON já contém esses textos com o nome aplicado. As
+    leituras são do Lecionário (pt-PT provisório). Era proveniência, não conteúdo.
+  - **#31 Imaculada:** `ordemDestaque` passou de 70 para **90** (CSV + referência + DB via
+    `db:sync`); em **2024-12-08** ela é o principal, sobre o 2º Domingo do Advento.
+  - **#32 flexão de gênero:** os Comuns ficam com **um registro** e o marcador `(Nome)`;
+    onde o Comum é masculino e a santa é mulher, o texto do Missal foi **flexionado no
+    próprio dia** (Santa Catarina — Comum IV; Santa Margarida — Comum III obras de
+    misericórdia).
+  - **#33 33ª semana completada:** **Santo Alberto Magno**, **Santa Gertrudes**, **Santa
+    Margarida da Escócia** e **Dedicação das Basílicas** importados com Missal (coletas/
+    próprios) + leituras do Lecionário; **Santa Isabel** recebeu as leituras próprias.
+    **Roque González** não tem leituras próprias no Lecionário pt-PT local (a Missa do dia
+    usa as da féria).
+  - **#27** segue **bloqueada**: o Missal não tem leituras e não há Lecionário pt-BR local;
+    os textos dos santos continuam em pt-PT provisório (artefatos de OCR normalizados).
+  - `DiaConteudo` = **613 itens**; `liturgia:validar` 0 erros/avisos; testes passaram.
+- **Missal Romano (Brasil, 2023, pt-BR) como fonte de verdade (2026-11-28):**
+  - PDF (1270 pp.) + texto extraído (`pdftotext -layout`) movidos para
+    `docs/liturgia/curadoria-multifonte/dados/fontes/missal-romano/` (`bruto/` e `texto/`).
+    Ambos **locais e ignorados no git** (`.gitignore` raiz + staging); só o README e o
+    mapeamento são versionados.
+  - Documentação: `dados/fontes/missal-romano/README.md` e
+    `fontes/missal-romano.md` (com trechos normativos), `dados/fontes/README.md`,
+    `docs/liturgia/README.md` e `AGENTS.md`.
+  - **Regra:** o Missal é verdade para antífonas/orações/rubricas/Comuns/precedência; **não
+    contém as leituras bíblicas** (continuam no PT/Lecionário).
+  - **Comuns (7) refeitos** a partir do Missal (antes eram paráfrases): Pastores (III.B.1),
+    Doutores (I.1), Mártires (B.1), Virgens (II.1), Santos (I.B.1), Nossa Senhora (1.1);
+    antífonas do Missal em `variante=missal`, Gradual mantido. PENDENCIAS #29 ✅.
+  - **Coletas próprias adicionadas:** João Damasceno, Nicolau e João Diego (1ª semana) e
+    Clemente, Columbano e Catarina (34ª semana), conforme o Missal (#28 ✅).
+  - Conferidos sem alteração: André, Francisco Xavier, Ambrósio, Imaculada, Cecília (Coleta),
+    André Dũng Lạc, Isabel, Roque González, Apresentação, 33º Domingo e Cristo Rei.
+  - Novas pendências: #30 (Cecília próprio × Comum), #31 (Imaculada vence o domingo em 8/12) e
+    #32 (flexão de gênero/número nos Comuns). `DiaConteudo` = **576 itens**.
+- **Liturgia — 1ª semana do Advento, A/B/C + par/ímpar, domingo/férias e santos paralelos
+  (2026-11-27):**
+  - **7 dias da semana** (`adv-s1-dom` A/B/C + `adv-s1-seg`…`sab`) importados. As **férias do
+    Advento têm um único conjunto** de leituras (não variam por paridade), válido para Par e
+    Ímpar; só o domingo varia A/B/C.
+  - **Variação de ciclo corrigida:** a **segunda-feira da 1ª semana** usa **Is 4, 2-6 no Ano A**
+    e **Is 2, 1-5 nos Anos B/C** (o domingo A já leu Is 2,1-5). Antes estava gravada só como
+    `*`; agora há variantes A/B/C confirmadas no PT (2021–2025) e no Lecionário.
+  - **Santos que caem na 1ª semana** (todos com `categorias`): Santo André (festa, próprio
+    PT-BR; suprimido em 2025 pelo domingo), São Francisco Xavier e Santo Ambrósio (antífonas/
+    orações próprias PT-BR + **leituras próprias pt-PT**), Imaculada Conceição (solenidade,
+    próprio PT-BR) e as memórias facultativas São João Damasceno, São Nicolau e São João Diego
+    (**Comum** + **leituras pt-PT**). Ambrósio teve as leituras ferais removidas (ficam em
+    `adv-s1-sab`).
+  - **Import:** 14 dias, **157 itens** criados; `DiaConteudo` passa a **558 itens / 42 dias +
+    7 Comuns**. `liturgia:validar`: 0 erros/avisos; `test:liturgia-conteudo`: todos passaram.
+  - **Auditoria:** `liturgia:auditar-semana` agora também considera os JSONs de trabalho em
+    `data/liturgia/conteudo/dias`.
+  - **Pendências:** #27 (leituras pt-PT provisórias dos santos) e #28 (confirmar próprios das
+    memórias facultativas no Missal).
+  - **Fontes:** Pocket Terço (antífonas/orações e leituras PT-BR dos dias) + Lecionário
+    pt-PT (`docs/liturgia/curadoria-multifonte/dados/fontes/`) para as leituras próprias dos
+    santos.
 - **Liturgia/Comuns — estrutura e importador inicial (2026-11-24)**:
   - Migration `20261124170000_add_liturgia_conteudo_comuns`: `DiaConteudo`,
     `CantoConteudo`, `DiasLiturgicos.categorias`/`nomeLiturgicoCurto`.
@@ -19,20 +164,50 @@ ao finalizar tarefas relevantes. Para o funcionamento em si, ver `docs/frontend.
     faltarem vêm do dia principal (`origem=principal`).
   - **Amostra validada:** 8 dias + 7 Comuns = **199 itens** (Vigília Pascal, Natal Noite/Dia,
     Santo Agostinho via Comum, feria herdando do domingo, 33º Domingo e Cristo Rei).
-  - **33º Domingo/Cristo Rei revisados (2026-11-24):** liturgia da semana 33 importada (7
-    dias + 3 santos com JSON v3), total de teste **272 itens / 17 dias + 7 Comuns**.
+  - **33º Domingo/Cristo Rei/34ª semana revisados (2026-11-24):** liturgia da semana 33
+    importada (7 dias + 3 santos) e, nesta sessão, a **34ª semana** (6 dias) + Cristo Rei;
+    total **399 itens / 28 dias + 7 Comuns**.
     - **33º:** 58 próprios (54 completos + 4 sem vídeo), 41 genéricos do TC (dia/semana
       removidos, `genericoTempos=tempo_comum`), 29 vínculos de semana, 58 de conteúdo.
-    - **Cristo Rei:** 80 próprios (73 completos + 7 sem vídeo), 26 genéricos do TC, 66 de
-      conteúdo e **10 incertos** com `naoListar=true`.
-    - **`#227`** (salmo de Reginaldo Veloso): cifra/letra extraída da descrição do vídeo;
-    - **`#360`** (“Ó Senhor nosso Deus — Salmo 8”): letra extraída da descrição do vídeo.
-    - **`#318`** (“O Senhor vai falar-nos de paz”): mantido no 34º Domingo/semana e agora listado.
-    - Relatório: `docs/plans/cadastro-automatico-cantos/dados/revisao-genericos-2026-11-24.md`.
-    - **Próxima sessão:** revisão completa dos **205 cantos** (liturgia, título, autores,
-      descrição, letra/cifra, links, ano/paridade e flags). Handoff:
-      `docs/plans/cadastro-automatico-cantos/revisao-completa-33-cristo-rei.md`; inventário:
-      `docs/plans/cadastro-automatico-cantos/dados/inventario-33-cristo-rei.csv`.
+    - **Cristo Rei (revisão):** **87 próprios**, **29 genéricos do TC**, **0 incertos** e
+      **#318** como **34ª semana/34º Domingo (A/B/C)**, com `Canto.semanas` + `CantoDia` em
+      `tc-s34-dom`. 37 cifras (34 extraídas de descrições);
+      7 próprios sem vídeo; 141 vínculos `CantoConteudo`.
+    - **Decisões:** `#291` (Cristo Rei C), `#312` (B), `#353` (A), `#383`/`#384`, `#385`
+      (C), `#390`/`#391` próprios; `#321`, `#323`/`#324` (Aspersão, todos os tempos),
+      `#362`, `#386`, `#396` genéricos. Corrigido: `#318` voltou a `Canto.semanas` e está em
+      `tc-s34-dom`, sem restrição de ano (A/B/C).
+    - **API:** `/api/dia/cantos` passou a filtrar cantos de `CantoConteudo` por ciclo/ferial,
+      evitando que um canto do Ano C apareça no Ano A.
+    - **Santos/memórias da 34ª semana (2026-11-24):** Santa Cecília, São Clemente I, São
+      Columbano, Santo André Dũng Lạc e Santa Catarina de Alexandria importados com
+      **leituras/salmo/aclimação/evangelho** (Lecionário pt-PT provisório), antífonas/orações
+      próprias (Cecília/André) ou do **Comum** (`categorias`); cada um tem seu próprio
+      conteúdo. A **Missa do dia** (primeiro item) faz a mistura explícita. O principal de
+      24/11 (André) deixou de ficar vazio. Total: **399 itens/28 dias**.
+    - **Fontes brutas locais:** os 64 PDFs do Lecionário pt-PT, o IGMR e os 2.148 HTMLs do
+      Pocket Terço foram movidos para `docs/liturgia/curadoria-multifonte/dados/fontes/`
+      (ignorados no git, documentados); não usar a pasta externa.
+    - **Auditoria:** `npm run liturgia:auditar-semana -- --inicio=...` lista todos os dias
+      litúrgicos/alternativos de cada data e lacunas.
+    - **Seletor/API:** o primeiro item é **“Liturgia do dia (Missa)”** (modo `dia`); os demais
+      mostram a **liturgia própria** do dia; todos os dias litúrgicos da data aparecem no
+      seletor, e o badge de cor acompanha o dia escolhido. Em memória obrigatória com féria, o
+      modo `dia` usa antífonas/orações do principal + leituras da féria; o modo `próprio` não
+      mistura.
+    - **`#318` corrigido:** `Canto.semanas=["tempo-comum-34"]` + `CantoDia` em `tc-s34-dom`,
+      sem restrição de ano; antífonas do TC são estáveis em A/B/C (leituras variam).
+      Validado com o PT em 2024-11-22, 2025-11-22, 2025-11-24 e 2026-11-24 (par/ímpar).
+    - Relatório desta rodada: `docs/plans/liturgia-santos-34-semana.md`.
+    - **`#227`** (salmo de Reginaldo Veloso) e **`#360`** (“Salmo 8”): cifra/letra extraídas
+      da descrição do vídeo.
+    - Relatórios:
+      `docs/plans/cadastro-automatico-cantos/dados/revisao-genericos-2026-11-24.md` e
+      `revisao-cristo-rei-34-2026-11-24.md`.
+    - **Próxima sessão:** revisão completa dos **206 cantos** (33º + Cristo Rei + #318),
+      com liturgia, título, autores, descrição, letra/cifra, links, ano/paridade e flags.
+      Handoff: `docs/plans/cadastro-automatico-cantos/revisao-completa-33-cristo-rei.md`;
+      inventário: `docs/plans/cadastro-automatico-cantos/dados/inventario-33-cristo-rei.csv`.
   - Conteúdo completo **não** foi importado: os JSONs ainda precisam de revisão. Inventário e
     operação em `docs/plans/liturgia-conteudo-local.md`; plano em
     `docs/plans/liturgia-comuns-e-vinculos.md`; revisão do 33º em
@@ -43,7 +218,7 @@ ao finalizar tarefas relevantes. Para o funcionamento em si, ver `docs/frontend.
     (inclusive cantos do post anterior, como “Bendito sejas, Senhor Deus!”).
   - **1 canto da 34ª semana** (“O Senhor vai falar-nos de paz”) vinculado a
     `tc-s34-dom` + `tempo-comum-34`, **não** a `cristo-rei`, via `vinculos.json` (mecanismo
-    interino até a liturgia/antífonas existirem).
+    interino até a liturgia/antífonas existirem). Ver a revisão de 2026-11-24 acima.
   - **1 mesclagem**: “Jesus Cristo ontem, hoje e sempre” (Abertura/Final) unificado em um
     canto com dois vídeos/momentos.
   - QA: **0 duplicatas** no lote; 1 par de versões intencionais (Sl 28 × Sl 71).

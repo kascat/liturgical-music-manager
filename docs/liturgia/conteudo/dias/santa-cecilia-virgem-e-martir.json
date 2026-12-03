@@ -1,7 +1,7 @@
 {
   "slug": "santa-cecilia-virgem-e-martir",
   "nome": "Santa Cecília, virgem e mártir",
-  "atualizadoEm": "2026-10-10",
+  "atualizadoEm": "2026-11-24",
   "itens": [
     {
       "slot": "antifona_entrada",
@@ -168,6 +168,86 @@
         "2025-11-22"
       ],
       "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 0,
+      "opcao": 0,
+      "variante": "",
+      "uso": "",
+      "forma": "",
+      "contextoTempo": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Os 2, 16b.17b.21-22",
+      "titulo": "Primeira Leitura",
+      "refrao": null,
+      "texto": "Leitura da Profecia de Oseias\nEis o que diz o Senhor:\n«Hei de conduzir Israel ao deserto\ne falar-lhe ao coração.\nAli corresponderá como nos dias da sua juventude,\nquando saiu da terra do Egito.\nNaquele dia, diz o Senhor,\nfarei de ti minha esposa para sempre,\ndesposar-te-ei segundo a justiça e o direito,\ncom amor e misericórdia.\nDesposar-te-ei com fidelidade\ne tu conhecerás o Senhor».\nPalavra do Senhor.",
+      "textoLatim": null,
+      "fonte": "liturgia.pt",
+      "fonteId": "7_18_Virgens.pdf p. 552",
+      "observacao": "Texto provisório pt-PT (Lecionário Liturgia.pt); conferir CNBB/PT-BR. Fonte para leituras/salmo/aclamação/evangelho."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 0,
+      "opcao": 0,
+      "variante": "",
+      "uso": "",
+      "forma": "",
+      "contextoTempo": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 44 (45), 11-12.14-15.16-17",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Ide ao encontro de Cristo Senhor.",
+      "texto": "(R. cf. 11a ou Mt 25, 6)\n\nRefrão: Ide ao encontro de Cristo Senhor.\nOu: Escuta e inclina-te diante do Senhor.\n\nOuve, filha, vê e presta atenção,\nesquece o teu povo e a casa de teu pai.\nDe tua beleza se enamora o Rei,\nEle é o teu Senhor, presta-Lhe homenagem.\n\nA filha do Rei avança cheia de esplendor:\nde brocados de ouro são os seus vestidos.\nCom um manto multicolor é apresentada ao Rei,\nseguem-na as donzelas, suas companheiras.\n\nCheias de alegria e entusiasmo,\nentram no palácio do Rei.\nEm lugar de teus pais, terás muitos filhos;\nestabelecê-los-ás príncipes sobre toda a terra.\n\nLEITURA I\n\nNO TEMPO PASCAL",
+      "textoLatim": null,
+      "fonte": "liturgia.pt",
+      "fonteId": "7_18_Virgens.pdf p. 552",
+      "observacao": "Texto provisório pt-PT (Lecionário Liturgia.pt); conferir CNBB/PT-BR. Fonte para leituras/salmo/aclamação/evangelho."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "opcao": 0,
+      "variante": "",
+      "uso": "",
+      "forma": "",
+      "contextoTempo": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Mt 25, 6",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia",
+      "texto": "Esta é a virgem prudente,\nque o Senhor encontrou vigilante;\nquando chegou o Senhor,\nentrou com Ele no banquete nupcial. \t\t    Refrão",
+      "textoLatim": null,
+      "fonte": "liturgia.pt",
+      "fonteId": "7_18_Virgens.pdf p. 559-560",
+      "observacao": "Texto provisório pt-PT (Lecionário Liturgia.pt); conferir CNBB/PT-BR. Fonte para leituras/salmo/aclamação/evangelho."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "opcao": 0,
+      "variante": "",
+      "uso": "",
+      "forma": "",
+      "contextoTempo": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 25, 1-13",
+      "titulo": "Evangelho",
+      "refrao": null,
+      "texto": "Naquele tempo,\ndisse Jesus aos seus discípulos a seguinte parábola:\n«O reino dos céus pode comparar-se a dez virgens,\nque, tomando as suas lâmpadas, foram ao encontro do esposo.\nCinco eram insensatas e cinco eram prudentes.\nAs insensatas, ao tomarem as suas lâmpadas,\nnão levaram azeite consigo,\nenquanto as prudentes,\ncom as lâmpadas, levaram azeite nas almotolias.\nComo o esposo se demorava,\ncomeçaram todas a dormitar e adormeceram.\nNo meio da noite ouviu-se um brado:\n‘Aí vem o esposo; ide ao seu encontro’.\nEntão, as virgens levantaram-se todas\ne começaram a preparar as lâmpadas.\nAs insensatas disseram às prudentes:\n‘Dai-nos do vosso azeite,\nque as nossas lâmpadas estão a apagar-se’.\nMas as prudentes responderam:\n‘Talvez não chegue para nós e para vós.\nIde antes comprá-lo aos vendedores’.\nMas, enquanto foram comprá-lo, chegou o esposo:\nas que estavam preparadas\nentraram com ele para o banquete nupcial;\ne a porta fechou-se.\nMais tarde, chegaram também as outras virgens e disseram:\n‘Senhor, senhor, abre-nos a porta’.\nMas ele respondeu:\n‘Em verdade vos digo: Não vos conheço’.\nPortanto, vigiai, porque não sabeis o dia nem a hora».\nPalavra da salvação.\n\nEVANGELHO                         561",
+      "textoLatim": null,
+      "fonte": "liturgia.pt",
+      "fonteId": "7_18_Virgens.pdf p. 560",
+      "observacao": "Texto provisório pt-PT (Lecionário Liturgia.pt); conferir CNBB/PT-BR. Fonte para leituras/salmo/aclamação/evangelho."
     }
   ],
   "divergencias": [
@@ -175,6 +255,11 @@
       "data": "2025-11-22",
       "slot": "leitura/salmo/aclamacao/evangelho",
       "descricao": "Memória com antífonas e orações próprias; as leituras (1Mc 6, 1-13 / Sl 9 / 2Tm 1, 10 / Lc 20, 27-40) são ferais do sábado da 33ª semana e foram atribuídas à féria tc-s33-sab."
+    },
+    {
+      "data": "2026-11-24",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras próprias adicionadas do Lecionário Liturgia.pt (pt-PT), com base nas referências da celebração; texto provisório, conferir CNBB/PT-BR."
     }
   ],
   "categorias": [

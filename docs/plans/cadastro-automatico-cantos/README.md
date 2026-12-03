@@ -5,14 +5,16 @@
   dia (54 completos + 4 sem vídeo), **41 genéricos** desvinculados do dia e marcados como
   `genericoTempos=["tempo_comum"]`, **29 vínculos de semana**, **58 vínculos de conteúdo**.
   Ver [`revisao-genericos-2026-11-24.md`](dados/revisao-genericos-2026-11-24.md).
-- **Cristo Rei** (2026-11-22): 107 criados + 11 enriquecidos; **80 próprios** (73 completos +
-  7 sem vídeo), **26 genéricos** do TC, **66 vínculos de conteúdo** e **10 incertos**
-  (`naoListar=true`); 1 mesclado; **1 canto da 34ª semana** em `tc-s34-dom`/`tempo-comum-34`.
-  Ver [`revisao-genericos-2026-11-24.md`](dados/revisao-genericos-2026-11-24.md).
+- **Cristo Rei** (2026-11-22): 118 itens / **117 cantos únicos**; 107 criados + 11
+  enriquecidos; **87 próprios**, **29 genéricos do TC**, **1 da 34ª semana** (`#318`),
+  **0 incertos**; 37 cifras; 7 sem vídeo; 1 mesclado (#319). A 34ª semana foi importada
+  (6 dias, 90 itens). Ver
+  [`revisao-cristo-rei-34-2026-11-24.md`](dados/revisao-cristo-rei-34-2026-11-24.md).
 
 **Docs/scripts v1 completos** (extrair post/playlist, descrições, preparar, importar,
-limpar links, auditar). Aguardando **revisão humana**. Próximo passo: definir a estrutura
-de **liturgia/antífonas/Comuns** na **outra branch** (sem trocar agora — ver §10).
+limpar links, auditar). A estrutura de **liturgia/antífonas/Comuns** foi implementada e a
+34ª semana foi importada. Próximo passo: revisão integral dos **206 cantos** (ver
+[`revisao-completa-33-cristo-rei.md`](revisao-completa-33-cristo-rei.md)).
 Processo: [`PROCESSO.md`](PROCESSO.md) · análise:
 [`ANALISE-PRE-CADASTRO.md`](ANALISE-PRE-CADASTRO.md) · índice de dados:
 [`dados/INDICE.md`](dados/INDICE.md).
@@ -314,8 +316,9 @@ gerar conflito:
 5. ~~Implementar o script de cadastro e fazer a primeira execução~~ — concluído
    (95 criados + 4 enriquecidos; runbook §15).
 6. ~~Revisão de vínculos dos dois lotes~~ — concluída em 2026-11-24 (próprios × genéricos
-   × incertos). **Próxima etapa:** revisão completa dos **205 cantos** (liturgia, título,
-   autores, descrição, letra/cifra, links, ano/paridade e flags) — ver
+   × incertos). Revisão de Cristo Rei/34ª semana concluída (87 próprios, 29 genéricos,
+   #318 na semana, 0 incertos). **Próxima etapa:** revisão completa dos **206 cantos**
+   (liturgia, título, autores, descrição, letra/cifra, links, ano/paridade e flags) — ver
    [`revisao-completa-33-cristo-rei.md`](revisao-completa-33-cristo-rei.md).
 7. ~~Segunda importação (Cristo Rei)~~ — concluída; primeiro caso de `vinculos.json`
    (canto da 34ª semana em post de Cristo Rei).
@@ -337,7 +340,8 @@ gerar conflito:
   o canto do Comum aparece nos dias que o usam.
 - **Vínculos do canto:** `CantoDia` (dia), `Canto.semanas` (semana), `CantoConteudo`
   (item litúrgico), `genericoTempos` (tempo). Ver `docs/plans/liturgia-comuns-e-vinculos.md`.
-- **Cristo Rei:** “O Senhor vai falar-nos de paz” (`#318`) está em `tc-s34-dom` +
-  `tempo-comum-34`, não em `cristo-rei`; a estrutura de antífonas permite validar isso.
+- **Cristo Rei:** “O Senhor vai falar-nos de paz” (`#318`) é da **34ª semana/34º Domingo**
+  e vale para **A/B/C** (a antífona do TC é estável; variam as leituras). Está em
+  `Canto.semanas=["tempo-comum-34"]` + `CantoDia` em `tc-s34-dom`, **não** em `cristo-rei`.
 - **Handoff da revisão completa:** [`revisao-completa-33-cristo-rei.md`](revisao-completa-33-cristo-rei.md);
   inventário em [`dados/inventario-33-cristo-rei.csv`](dados/inventario-33-cristo-rei.csv).

@@ -1,0 +1,98 @@
+{
+  "slug": "sao-clemente-i-papa-e-martir",
+  "nome": "São Clemente I, papa e mártir",
+  "atualizadoEm": "2026-11-24",
+  "categorias": [
+    "comum-martires",
+    "comum-pastores"
+  ],
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 0,
+      "opcao": 0,
+      "variante": "",
+      "uso": "",
+      "forma": "",
+      "contextoTempo": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "1Pd 5, 1-4",
+      "titulo": "Primeira Leitura",
+      "refrao": null,
+      "texto": "Leitura da Primeira Epístola de são Pedro\nCaríssimos:\nRecomendo aos anciãos que estão entre vós,\neu que sou ancião como eles\ne testemunha dos sofrimentos de Cristo\ne também participante da glória que há de ser revelada:\nApascentai o rebanho de Deus que vos foi confiado,\nvelando por ele,\nnão constrangidos mas de boa vontade, segundo Deus,\nnão por ganância mas por dedicação,\nnem como dominadores sobre aqueles que vos foram confiados\nmas tornando-vos modelos do rebanho.\nE quando aparecer o supremo Pastor,\nrecebereis a coroa eterna de glória.\nPalavra do Senhor.",
+      "textoLatim": null,
+      "fonte": "liturgia.pt",
+      "fonteId": "7_16_Pastores.pdf p. 513",
+      "observacao": "Texto provisório pt-PT (Lecionário Liturgia.pt); conferir CNBB/PT-BR. Fonte para leituras/salmo/aclamação/evangelho."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 0,
+      "opcao": 0,
+      "variante": "",
+      "uso": "",
+      "forma": "",
+      "contextoTempo": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 88 (89), 2-3.4-5.21-22.25 e 27",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Senhor, cantarei eternamente a vossa misericórdia.",
+      "texto": "(R. 2a)\n\nRefrão: Senhor, cantarei eternamente a vossa misericórdia.\n\nCantarei eternamente as misericórdias do Senhor\ne para sempre proclamarei a sua fidelidade.\nVós dissestes:\n«A bondade está estabelecida para sempre»,\nno céu permanece firme a vossa fidelidade.\n\n«Concluí uma aliança com o meu eleito,\nfiz um juramento a David, meu servo:\nConservarei a tua descendência para sempre,\nestabelecerei o teu trono por todas as gerações.\n\nEncontrei a David, meu servo,\nungi-o com óleo santo.\nEstarei sempre a seu lado\ne com a minha força o sustentarei.\n\nA minha fidelidade e bondade estarão com ele,\npelo meu nome será firmado o seu poder.\nEle Me invocará: ‘Vós sois meu Pai,\nmeu Deus, meu Salvador’».",
+      "textoLatim": null,
+      "fonte": "liturgia.pt",
+      "fonteId": "7_16_Pastores.pdf p. 490",
+      "observacao": "Texto provisório pt-PT (Lecionário Liturgia.pt); conferir CNBB/PT-BR. Fonte para leituras/salmo/aclamação/evangelho."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "opcao": 0,
+      "variante": "",
+      "uso": "",
+      "forma": "",
+      "contextoTempo": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 1, 17",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia",
+      "texto": "Vinde comigo, diz o Senhor,\ne farei de vós pescadores de homens.                   Refrão",
+      "textoLatim": null,
+      "fonte": "liturgia.pt",
+      "fonteId": "7_16_Pastores.pdf p. 515",
+      "observacao": "Texto provisório pt-PT (Lecionário Liturgia.pt); conferir CNBB/PT-BR. Fonte para leituras/salmo/aclamação/evangelho."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "opcao": 0,
+      "variante": "",
+      "uso": "",
+      "forma": "",
+      "contextoTempo": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 16, 13-19",
+      "titulo": "Evangelho",
+      "refrao": null,
+      "texto": "Naquele tempo,\nJesus foi para os lados de Cesareia de Filipe\ne perguntou aos seus discípulos:\n«Quem dizem os homens que é o Filho do homem?».\nEles responderam:\n«Uns dizem que é João Batista,\noutros que é Elias,\noutros que é Jeremias ou algum dos profetas».\nJesus perguntou:\n«E vós, quem dizeis que Eu sou?».\nEntão, Simão Pedro tomou a palavra e disse:\n«Tu és o Messias, o Filho de Deus vivo».\nJesus respondeu-lhe:\n«Feliz de ti, Simão, filho de Jonas,\nporque não foram a carne e o sangue que to revelaram,\nmas sim meu Pai que está nos céus.\nTambém Eu te digo: Tu és Pedro;\nsobre esta pedra edificarei a minha Igreja\ne as portas do inferno não prevalecerão contra ela.\nDar-te-ei as chaves do reino dos céus:\ntudo o que ligares na terra será ligado nos céus,\ne tudo o que desligares na terra será desligado nos céus».\nPalavra da salvação.",
+      "textoLatim": null,
+      "fonte": "liturgia.pt",
+      "fonteId": "7_16_Pastores.pdf p. 515",
+      "observacao": "Texto provisório pt-PT (Lecionário Liturgia.pt); conferir CNBB/PT-BR. Fonte para leituras/salmo/aclamação/evangelho."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-11-24",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras próprias adicionadas do Lecionário Liturgia.pt (pt-PT), com base nas referências da celebração; texto provisório, conferir CNBB/PT-BR."
+    }
+  ]
+}

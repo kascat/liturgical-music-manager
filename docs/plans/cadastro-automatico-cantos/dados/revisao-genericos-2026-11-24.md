@@ -1,3 +1,7 @@
+> **Atualização 2026-11-24 (revisão CR/34ª):** os 10 incertos de Cristo Rei foram resolvidos
+> (4 próprios, 6 genéricos); `#291`/`#390`/`#391` passaram a próprios; `#318` é 34ª semana
+> Ano A. Ver [`revisao-cristo-rei-34-2026-11-24.md`](revisao-cristo-rei-34-2026-11-24.md).
+
 # Revisão de genéricos × específicos — 33º Domingo e Cristo Rei (2026-11-24)
 
 ## Regra aplicada

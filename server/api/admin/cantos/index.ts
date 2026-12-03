@@ -25,6 +25,7 @@ export default defineEventHandler(async (event) => {
         semanas: JSON.stringify(body.semanas || []),
         ritmo: body.ritmo || null,
         observacoes: body.observacoes || null,
+        nota: body.nota || null,
       },
     })
 

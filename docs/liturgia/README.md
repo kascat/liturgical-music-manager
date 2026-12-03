@@ -83,6 +83,15 @@ tree**; a branch voltou ao código da `main` (`5b750a3`). As cópias de referên
 **[`NOTAS-REFAZER-CODIGO.md`](NOTAS-REFAZER-CODIGO.md)**. Docs/referências seguem
 **untracked**; não rode `git clean -fd` antes de commitar/mover.
 
+**Fontes brutas locais (2026-11-28):** os PDFs do Lecionário pt-PT (64), a sinopse da IGMR, os
+2.148 HTMLs do Pocket Terço e o **Missal Romano (Brasil, 2023, pt-BR)** estão em
+`docs/liturgia/curadoria-multifonte/dados/fontes/` — **fisicamente no projeto**, mas **ignorados
+pelo git** (`.gitignore` da staging). Use-os no próprio lugar; **não** há pasta externa
+necessária. O **Missal Romano é fonte de verdade** para antífonas/orações/rubricas/Comuns e
+precedência (não contém as leituras bíblicas) — ver
+[`curadoria-multifonte/fontes/missal-romano.md`](curadoria-multifonte/fontes/missal-romano.md).
+Ver também [`curadoria-multifonte/dados/fontes/README.md`](curadoria-multifonte/dados/fontes/README.md).
+
 **Curadoria multifonte (nova abordagem — em preparação, 2026-10-29):** staging independente para
 recurar todo o conteúdo por `slug` a partir de **várias fontes**, com JSON padronizado (proveniência,
 evidências, lacunas, conflitos) antes do import. Ponto de entrada:

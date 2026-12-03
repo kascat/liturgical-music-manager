@@ -1,8 +1,10 @@
 # Fonte — IGMR (Sinopse das três edições)
 
 > **id:** `igmr-sinopse` · **tipo:** livro/manual (PDF) · **idioma:** pt-PT
-> **Status:** ✅ mapeada (2026-11-05) · **Decisão:** usar como **referência normativa
-> de estrutura e rubricas** da Missa; **não** usar como fonte de textos diários.
+> **Status:** ✅ mapeada (2026-11-05) · **PDF local presente** em
+> `dados/fontes/igmr-sinopse/bruto/IGMR_Sinopse.pdf` (ignorado pelo git) · **Decisão:** usar como
+> **referência normativa de estrutura e rubricas** da Missa; **não** usar como fonte de textos
+> diários.
 
 ## 1. Identificação
 

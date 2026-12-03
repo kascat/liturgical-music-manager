@@ -4,7 +4,7 @@
 > está na máquina, o estado atual e como importar. Os textos ficam em `data/` (gitignored) e,
 > depois da revisão, **somente no banco**.
 >
-> **Próxima etapa (não é importação em massa):** revisão completa dos 205 cantos dos lotes
+> **Próxima etapa (não é importação em massa):** revisão completa dos 206 cantos dos lotes
 > 33º/Cristo Rei, com liturgia, descrição, letra/cifra, título, autores e links. Handoff:
 > [`cadastro-automatico-cantos/revisao-completa-33-cristo-rei.md`](cadastro-automatico-cantos/revisao-completa-33-cristo-rei.md).
 
@@ -23,14 +23,15 @@
   `docs/liturgia/curadoria-multifonte/dados/` (copiados para `data/`).
 - O conteúdo **ainda não foi revisado**; o que foi importado é apenas **amostra estrutural**.
 
-## 2. Amostra importada para validação (2026-11-24)
+## 2. Amostra importada para validação (2026-11-27)
 
-**17 dias + 7 Comuns = 272 itens** em `DiaConteudo` (banco local). Inclui a **semana 33**
-(7 dias) e 3 santos dessa semana além da amostra inicial.
+**42 dias + 7 Comuns = 558 itens** em `DiaConteudo` (banco local). Inclui a **semana 33**
+(7 dias) + 3 santos, a **semana 34** (6 dias), Cristo Rei, a **1ª semana do Advento**
+(7 dias) + 7 santos paralelos, além da amostra inicial.
 
 | Tipo | Slugs |
 |---|---|
-| Dias | `tc-s33-dom` + `tc-s33-seg`…`tc-s33-sab`, `cristo-rei`, `quar-s6-sab` (Vigília Pascal), `natal-noite`, `natal-do-senhor`, `santo-agostinho`, `tc-s15-qua`, `tc-s15-dom`, `santa-isabel-da-hungria-religiosa`, `santos-roque-gonzalez...`, `apresentacao-de-nossa-senhora` |
+| Dias | `tc-s33-dom` + `tc-s33-seg`…`tc-s33-sab`, `cristo-rei`, `tc-s34-seg`…`tc-s34-sab`, `adv-s1-dom` + `adv-s1-seg`…`adv-s1-sab`, `quar-s6-sab` (Vigília Pascal), `natal-noite`, `natal-do-senhor`, `santo-agostinho`, `tc-s15-qua`, `tc-s15-dom`, `santa-isabel-da-hungria-religiosa`, `santos-roque-gonzalez...`, `apresentacao-de-nossa-senhora`, `santa-cecilia-virgem-e-martir`, `sao-clemente-i-papa-e-martir`, `sao-columbano-abade`, `santos-andre-dung-lac-presbitero-e-companheiros-martires`, `santa-catarina-de-alexandria-virgem-e-martir`, `santo-andre-apostolo`, `sao-francisco-xavier-presbitero`, `sao-joao-damasceno-presbitero-e-doutor-da-igreja`, `sao-nicolau-bispo`, `santo-ambrosio-bispo-e-doutor-da-igreja`, `imaculada-conceicao`, `sao-joao-diego` |
 | Comuns | os 7 (`comum-nossa-senhora`, `comum-martires`, `comum-pastores`, `comum-doutores`, `comum-virgens`, `comum-santos-santas`, `comum-geral-tempo-comum`) |
 
 Casos cobertos no teste:

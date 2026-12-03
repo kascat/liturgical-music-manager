@@ -89,7 +89,10 @@ model Canto {
   momentos       String   @default("[]")
   genericoTempos String   @default("[]")
   semanas        String   @default("[]")
+  /// Observações exibidas ao usuário final (informação auxiliar do canto).
   observacoes    String?
+  /// Nota interna (IA/Admin): importação, correções e detalhes técnicos. NÃO exibida ao usuário final.
+  nota           String?
   createdAt      DateTime @default(now())
   updatedAt      DateTime @updatedAt
 

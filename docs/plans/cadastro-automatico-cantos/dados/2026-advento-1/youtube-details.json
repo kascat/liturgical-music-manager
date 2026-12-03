@@ -1,0 +1,1840 @@
+{
+  "fonte": "yt-dlp --skip-download --dump-json",
+  "playlist": {
+    "playlist_id": "PLe4xSo2E7DCM",
+    "playlist_title": "1º Domingo do Advento - Ano B",
+    "playlist_channel": "Leonardo Filgueira"
+  },
+  "videos": 77,
+  "indisponiveis": [
+    {
+      "id": "3nHq2Dah2cE",
+      "motivo": "ERROR: [youtube] 3nHq2Dah2cE: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "RXwyk0JRz6c",
+      "motivo": "ERROR: [youtube] RXwyk0JRz6c: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "8Dx57loTZcc",
+      "motivo": "ERROR: [youtube] 8Dx57loTZcc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "cc9J32zb5Sw",
+      "motivo": "ERROR: [youtube] cc9J32zb5Sw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "pWHIeZM8lMc",
+      "motivo": "ERROR: [youtube] pWHIeZM8lMc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "RMW25_S0Grw",
+      "motivo": "ERROR: [youtube] RMW25_S0Grw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "IgbDo9T3pPg",
+      "motivo": "ERROR: [youtube] IgbDo9T3pPg: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "nJvQyERTkrE",
+      "motivo": "ERROR: [youtube] nJvQyERTkrE: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "xl6K1ylhj-A",
+      "motivo": "ERROR: [youtube] xl6K1ylhj-A: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "i10Ii7A8vTw",
+      "motivo": "ERROR: [youtube] i10Ii7A8vTw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "OePTkz-GErc",
+      "motivo": "ERROR: [youtube] OePTkz-GErc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "19bGiuq2UgY",
+      "motivo": "ERROR: [youtube] 19bGiuq2UgY: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "sh1nSgpnQQo",
+      "motivo": "ERROR: [youtube] sh1nSgpnQQo: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "fjy190SJ0yI",
+      "motivo": "ERROR: [youtube] fjy190SJ0yI: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "lOviWAXi1Z8",
+      "motivo": "ERROR: [youtube] lOviWAXi1Z8: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "fkepRL5RH98",
+      "motivo": "ERROR: [youtube] fkepRL5RH98: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "WfXZ6F8izKM",
+      "motivo": "ERROR: [youtube] WfXZ6F8izKM: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "AzMml-IQ0tw",
+      "motivo": "ERROR: [youtube] AzMml-IQ0tw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "TWheSlE4Ado",
+      "motivo": "ERROR: [youtube] TWheSlE4Ado: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "QLfbV4yWwaM",
+      "motivo": "ERROR: [youtube] QLfbV4yWwaM: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "ZWnl73t7mY4",
+      "motivo": "ERROR: [youtube] ZWnl73t7mY4: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "qBtAEC56QJU",
+      "motivo": "ERROR: [youtube] qBtAEC56QJU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "TAVLz2mg0Wo",
+      "motivo": "ERROR: [youtube] TAVLz2mg0Wo: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "o7YDve6UC2U",
+      "motivo": "ERROR: [youtube] o7YDve6UC2U: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "zQnRFGIDJQQ",
+      "motivo": "ERROR: [youtube] zQnRFGIDJQQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "lEdnBmpvnx4",
+      "motivo": "ERROR: [youtube] lEdnBmpvnx4: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "0M-Bf2xwsB0",
+      "motivo": "ERROR: [youtube] 0M-Bf2xwsB0: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "ylOzG1iAxig",
+      "motivo": "ERROR: [youtube] ylOzG1iAxig: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "Y66H_16kj6g",
+      "motivo": "ERROR: [youtube] Y66H_16kj6g: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "noFuggJDjRg",
+      "motivo": "ERROR: [youtube] noFuggJDjRg: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "_Zpl9bEkvRA",
+      "motivo": "ERROR: [youtube] _Zpl9bEkvRA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "z4P7daRrPYA",
+      "motivo": "ERROR: [youtube] z4P7daRrPYA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "SSySFmM3bSU",
+      "motivo": "ERROR: [youtube] SSySFmM3bSU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "j6BTdqLjw6E",
+      "motivo": "ERROR: [youtube] j6BTdqLjw6E: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "X6L0Fhy1A-s",
+      "motivo": "ERROR: [youtube] X6L0Fhy1A-s: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "9T8dj-tEIHs",
+      "motivo": "ERROR: [youtube] 9T8dj-tEIHs: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "D-1rX0U66A8",
+      "motivo": "ERROR: [youtube] D-1rX0U66A8: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "mTEKoYl2IPc",
+      "motivo": "ERROR: [youtube] mTEKoYl2IPc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "Akkottk_vfA",
+      "motivo": "ERROR: [youtube] Akkottk_vfA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "Ny7s174_EXQ",
+      "motivo": "ERROR: [youtube] Ny7s174_EXQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "FZ1Z_0I7kxE",
+      "motivo": "ERROR: [youtube] FZ1Z_0I7kxE: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "cU69AozhneQ",
+      "motivo": "ERROR: [youtube] cU69AozhneQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "oPJHgRmfw80",
+      "motivo": "ERROR: [youtube] oPJHgRmfw80: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    },
+    {
+      "id": "-0RcfSrwLOY",
+      "motivo": "ERROR: [youtube] -0RcfSrwLOY: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl"
+    }
+  ],
+  "itens": [
+    {
+      "id": "jY8-pFUNTG4",
+      "title": "VEM, SENHOR (\"Acendei a lamparina...\") * Advento",
+      "channel": "Canto Arquidiocese de Goiânia",
+      "desc_len": 183,
+      "descricao": "MATERIAL PRODUZIDO COM A AUTORIZAÇÃO DA CONFERÊNCIA NACIONAL DOS BISPOS DO BRASIL (CNBB)\n\nGRAVAÇÃO COM FINALIDADE PASTORAL E DIDÁTICA – SEM FINS LUCRATIVOS\n\nMúsica: Wallison Rodrigues",
+      "autores": [
+        "Wallison Rodrigues"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "lA04QMs14i8",
+      "title": "A luz virá",
+      "channel": "Coro Paulus - Topic",
+      "desc_len": 226,
+      "descricao": "Provided to YouTube by Paulus Digital\n\nA luz virá · Coro Paulus\n\nCristo, clarão do Pai\n\n℗ Paulus digital\n\nReleased on: 2011-01-17\n\nComposer: João Paulo Ramos Duraes\nLyricist: João Paulo Ramos Duraes\n\nAuto-generated by YouTube.",
+      "autores": [
+        "João Paulo Ramos Duraes"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "excxo2QMQiw",
+      "title": "Corações e olhares (Acendimento da Coroa do Advento)",
+      "channel": "Coro Paulus - Topic",
+      "desc_len": 335,
+      "descricao": "Provided to YouTube by Paulus Digital\n\nCorações e olhares (Acendimento da Coroa do Advento) · Coro Paulus\n\nCéus, deixai o orvalho cair (Próprio dos Domingos do Advento)\n\n℗ Paulus digital\n\nReleased on: 2015-09-28\n\nComposer: Gilson Celerino da Silva Filho\nComposer: José Moacyr Cadenassi\nLyricist: Tradicional\n\nAuto-generated by YouTube.",
+      "autores": [
+        "Gilson Celerino da Silva Filho",
+        "José Moacyr Cadenassi",
+        "Tradicional"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "kziGYp54DlA",
+      "title": "Acendamos a lamparina",
+      "channel": "Coro Paulus - Topic",
+      "desc_len": 363,
+      "descricao": "Provided to YouTube by Paulus Digital\n\nAcendamos a lamparina · Coro Paulus\n\nCristo, clarão do Pai\n\n℗ Paulus digital\n\nReleased on: 2011-01-17\n\nComposer: Eliomar Ribeiro de Souza\nComposer: Telles Ramon de Nascimento\nComposer: Rafael Menezes\nLyricist: Eliomar Ribeiro de Souza\nLyricist: Telles Ramon de Nascimento\nLyricist: Rafael Menezes\n\nAuto-generated by YouTube.",
+      "autores": [
+        "Eliomar Ribeiro de Souza",
+        "Telles Ramon de Nascimento",
+        "Rafael Menezes"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "1jWwCcXlXuk",
+      "title": "Luz do Senhor (feat. Coro Edipaul)",
+      "channel": "Frei Luiz Turra - Topic",
+      "desc_len": 297,
+      "descricao": "Provided to YouTube by Paulinas-Comep\n\nLuz do Senhor (feat. Coro Edipaul) · Frei Luiz Turra · Coro Edipaul\n\nMantras para uma Espiritualidade de Comunhão (feat. Coro Edipaul)\n\n℗ Paulinas-Comep\n\nReleased on: 2004-12-13\n\nComposer: Frei Luiz Turra\nLyricist: Frei Luiz Turra\n\nAuto-generated by YouTube.",
+      "autores": [
+        "Frei Luiz Turra"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "4qY-StoGmOk",
+      "title": "Que coroa é essa? (Acendimento da Coroa do Advento - 1º Domingo)",
+      "channel": "Anderson Felipe",
+      "desc_len": 237,
+      "descricao": "Música: Reginaldo Veloso\n\nQue coroa é essa? Pra que Rei será? (bis)\nÉ a Coroa do Messias, é pro Filho e Maria! (bis)\nVigiai, vigiai, vigiai, com a lâmpada acesa nas mãos;\nEle vem, Ele vem, Ele vem, não cochilem, nem durmam, irmãos! (bis)",
+      "autores": [
+        "Reginaldo Veloso"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "ZvQfUG6qt9U",
+      "title": "Que não se apague a nossa esperança - Advento",
+      "channel": "Leonardo Filgueira",
+      "desc_len": 72,
+      "descricao": "Letra: Frei José Moacyr Cadenassi, OFMCap.\nMúsica: Ir. M. Janete Stürmer",
+      "autores": [
+        "Frei José Moacyr Cadenassi, OFMCap.",
+        "Ir. M. Janete Stürmer"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "Vkz0ACXG-bI",
+      "title": "Uma vela na coroa acendemos",
+      "channel": "Renato Zorzi",
+      "desc_len": 14,
+      "descricao": "Musica Advento",
+      "autores": [],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "lCK5ka4oI2I",
+      "title": "Bendito seja, Deus da vida (Acendimento da Coroa do Advento)",
+      "channel": "Elaine Marchi",
+      "desc_len": 329,
+      "descricao": "Missa da Imaculada Conceição de Nossa Senhora\n\nBendito seja, Deus da vida\nL.: Dia do Senhor, Vol. I\nM.: Clayton Dias\nA.: Júlio Amstalden\n\nCoro da Arquidiocese de Campinas\nClayton Dias, regente\nChiquinho Costa, organista substituto\n\nCatedral Metropolitana Nossa Senhora da Conceição\nCampinas (SP) - Brasil, 08 de dezembro de 2013.",
+      "autores": [],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "KAVGdG_N5DM",
+      "title": "Eis que de longe vem o Senhor! (Canto de Abertura)",
+      "channel": "Edições CNBB",
+      "desc_len": 433,
+      "descricao": "Igreja em Oração\n \nCantos para a Celebração da Eucaristia e da Celebração Dominical da Palavra\n \nRealização: Edições CNBB\nCoordenação, editoração eletrônica das partituras, gravação piano e voz: Frei Telles Ramon, O. de M.\n\n\nSiga a Edições CNBB nas redes sociais:\nInstagram: https://www.instagram.com/edicoescnbb/\nFacebook: https://www.facebook.com/edicoescnbb\nX: https://x.com/EDICOESCNBB\nTikTok: https://www.tiktok.com/@edicoescnbb",
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://www.instagram.com/edicoescnbb/",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Instagram:"
+        },
+        {
+          "url": "https://www.facebook.com/edicoescnbb",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Facebook:"
+        },
+        {
+          "url": "https://x.com/EDICOESCNBB",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Facebook: https://www.facebook.com/edicoescnbb"
+        },
+        {
+          "url": "https://www.tiktok.com/@edicoescnbb",
+          "tipo": "Social (ignorar)",
+          "rotulo": "TikTok:"
+        }
+      ]
+    },
+    {
+      "id": "MkFNuM7PAU8",
+      "title": "Quando virá, Senhor",
+      "channel": "Cantos do Hinário Litúrgico da CNBB - Topic",
+      "desc_len": 267,
+      "descricao": "Provided to YouTube by Paulus Digital\n\nQuando virá, Senhor · Cantos do Hinário Litúrgico da CNBB\n\nLiturgia, Vol.14 (Advento Anos B e C)\n\n℗ Paulus digital\n\nReleased on: 2004-06-18\n\nComposer: Direitos Reservados\nLyricist: Direitos Reservados\n\nAuto-generated by YouTube.",
+      "autores": [],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "H9-R1JlIS-8",
+      "title": "A justiça de Deus!",
+      "channel": "Telles Ramon do Nascimento - Topic",
+      "desc_len": 465,
+      "descricao": "Provided to YouTube by Paulus Digital\n\nA justiça de Deus! · Telles Ramon do Nascimento · Daniel de Angeles Augusto Pereira\n\nO Mistério em canto (Cantos para o ano litúrgico)\n\n℗ Paulus digital\n\nReleased on: 2013-02-08\n\nComposer: Telles Ramon do Nascimento\nComposer: Daniel de Angeles Augusto Pereira\nComposer: Eurivaldo Ferreira\nLyricist: Telles Ramon do Nascimento\nLyricist: Daniel de Angeles Augusto Pereira\nLyricist: Eurivaldo Ferreira\n\nAuto-generated by YouTube.",
+      "autores": [
+        "Telles Ramon do Nascimento",
+        "Daniel de Angeles Augusto Pereira",
+        "Eurivaldo Ferreira"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "nxcq2LH05jI",
+      "title": "Coral Palestrina - Que germine o salvador - Missa do Advento",
+      "channel": "Paulinas-COMEP",
+      "desc_len": 447,
+      "descricao": "Inscreva-se no canal da Paulinas-COMEP: http://bit.ly/PaulinasCOMEPYouTube\n\n--\n\nO álbum \"Mestre onde estás” está disponível nas plataformas digitais: https://bfan.link/mestre-onde-estas\n\n--\n\n\n--\n\nPAULINAS-COMEP \nSite: http://www.paulinas.org.br/comep\nFacebook: https://www.facebook.com/paulinascomep.gravadora\nInstagram: https://instagram.com/paulinascomep \nYouTube: https://www.youtube.com/paulinascomep\nTwitter: https://twitter.com/paulinascomep",
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "http://bit.ly/PaulinasCOMEPYouTube",
+          "tipo": "Outro (avaliar)",
+          "rotulo": "Inscreva-se no canal da Paulinas-COMEP:"
+        },
+        {
+          "url": "https://bfan.link/mestre-onde-estas",
+          "tipo": "Audio/Playback",
+          "rotulo": "O álbum \"Mestre onde estás” está disponível nas plataformas digitais:"
+        },
+        {
+          "url": "http://www.paulinas.org.br/comep",
+          "tipo": "Outro (avaliar)",
+          "rotulo": "Site:"
+        },
+        {
+          "url": "https://www.facebook.com/paulinascomep.gravadora",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Facebook:"
+        },
+        {
+          "url": "https://instagram.com/paulinascomep",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Instagram:"
+        },
+        {
+          "url": "https://www.youtube.com/paulinascomep",
+          "tipo": "Video",
+          "rotulo": "YouTube:"
+        },
+        {
+          "url": "https://twitter.com/paulinascomep",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Twitter:"
+        }
+      ]
+    },
+    {
+      "id": "LtXZnIFA0iI",
+      "title": "Vem, Senhor, nos salvar",
+      "channel": "Edições CNBB",
+      "desc_len": 391,
+      "descricao": "Provided to YouTube by Landr\n\nVem, Senhor, nos salvar · Edições CNBB · Coro da Arquidiocese de Campinas · Schola Cantorum do Pateo do Collegio\n\nVinde, adoremos! Cantos para Advento e Natal\n\n℗ Edições CNBB\n\nReleased on: 2024-11-25\n\nProducer: Edições CNBB\nProducer: Clayton Junior Silva\nMusic Publisher: Folheto povo de Deus\nLyricist, Composer: Folheto Povo De Deus\n\nAuto-generated by YouTube.",
+      "autores": [
+        "Schola Cantorum do Pateo do Collegio",
+        "Folheto Povo De Deus"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "sCptj6viG_M",
+      "title": "Entrada do 1º Domingo do Advento - A vós, meu Deus, eu elevo a minha alma",
+      "channel": "Edições CNBB",
+      "desc_len": 506,
+      "descricao": "Provided to YouTube by Landr\n\nEntrada do 1º Domingo do Advento - A vós, meu Deus, eu elevo a minha alma · Edições CNBB · São Paulo Schola Cantorum\n\nAntifonário do Missal Romano: Cantos de Entrada e de Comunhão - Domingos do Advento\n\n℗ Edições CNBB\n\nReleased on: 2025-07-11\n\nProducer: Edições CNBB\nProducer: Delphim Porto\nProducer: Pe. José Weber, Svd\nMusic Publisher: Pe. José Weber, SVD\nMusic Publisher: Delphim Porto\nLyricist: Liturgia Das Horas\nComposer: Pe. José Weber, Svd\n\nAuto-generated by YouTube.",
+      "autores": [
+        "São Paulo Schola Cantorum",
+        "Pe. José Weber, Svd"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "LGK6tP78xu0",
+      "title": "Primeiro Domingo do Advento - Antífona da Entrada - Senhor, meu Deus, a vós elevo a minha alma",
+      "channel": "Delphim Rezende Porto",
+      "desc_len": 429,
+      "descricao": "Partituras e áudios de estudo com as vozes separadas:\nhttps://drive.google.com/drive/folders/1q5CJqpOtbsuc6EZLK3FWm-exU4hdLpEx?usp=sharing 🎼 PARTITURAS E MATERIAIS PARA O CANTO LITÚRGICO\n\nAcesse o Hinário Católico e encontre partituras e materiais de apoio para preparar o canto em sua comunidade:\n\n👉 https://hinariocatolico.com.br\n\nCompartilhe com sua equipe de canto litúrgico!\n\nMaestro Delphim Porto\nS. Paulo Schola Cantorum",
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://drive.google.com/drive/folders/1q5CJqpOtbsuc6EZLK3FWm-exU4hdLpEx?usp=sharing",
+          "tipo": "Partitura",
+          "rotulo": "Partituras e áudios de estudo com as vozes separadas:"
+        },
+        {
+          "url": "https://hinariocatolico.com.br",
+          "tipo": "Partitura",
+          "rotulo": "Acesse o Hinário Católico e encontre partituras e materiais de apoio para preparar o canto em sua comunidade:"
+        }
+      ]
+    },
+    {
+      "id": "dzi9dfOiKSs",
+      "title": "A vós, meu Deus (Entrada, 1º Domingo do Advento)",
+      "channel": "Frei Wanderson, O. Carm. - Música Litúrgica",
+      "desc_len": 980,
+      "descricao": "A vós, meu Deus - I Domingo do Advento\nENTRADA\nTexto: Missal Romano e Liturgia das Horas\nMúsica: Frei Wanderson Luiz Freitas, O. Carm.\n\nA vós, meu Deus, elevo a minha alma.\nConfio em vós, que eu não seja envergonhado!\nNão se riam de mim meus inimigos,\npois não será desiludido quem em vós espera.\n1. Mostrai-me, ó Senhor, vossos caminhos,\ne fazei-me conhecer a vossa estrada.\n2. Vossa verdade me oriente e me conduza\nporque sois o Deus da minha salvação.\n3. Recordai, Senhor meu Deus, vossa ternura\ne a vossa compaixão, que são eternas.\n4. De mim lembrai-vos, porque sois misericórdia\ne sois bondade sem limites, ó Senhor.\n5. O Senhor é piedade e retidão,\ne reconduz ao bom caminho os pecadores.\n6. Ele dirige os humildes na justiça,\ne aos pobres ele ensina os seus caminhos.\n\nPartitura: https://drive.google.com/file/d/1_4oFAk4Bt0Zo0ucEKnfw872Apo4LeQzt/view?usp=sharing\nVozes: Alexandre Pimentel e Frei Wanderson Luiz Freitas, O.Carm.\nÓrgão: Frei Wanderson Luiz Freitas, O. Carm.",
+      "autores": [
+        "Frei Wanderson Luiz Freitas, O. Carm."
+      ],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://drive.google.com/file/d/1_4oFAk4Bt0Zo0ucEKnfw872Apo4LeQzt/view?usp=sharing",
+          "tipo": "Partitura",
+          "rotulo": "Partitura:"
+        }
+      ]
+    },
+    {
+      "id": "5ZxX8zdJ4Fg",
+      "title": "A vós, meu Deus (Entrada, 1º Domingo do Advento)",
+      "channel": "Frei Wanderson, O. Carm. - Música Litúrgica",
+      "desc_len": 276,
+      "descricao": "A vós, meu Deus - I Domingo do Advento\nENTRADA\nTexto: Missal Romano e Liturgia das Horas\nMúsica: Fr. Joel Postma, OFM.\n\nVoz e órgão: Fr. Wanderson Luiz Freitas, O.Carm.\nLink para a partitura: https://drive.google.com/drive/folders/1Ix1BnqQsn37hKvDrid-D4SAC19R2Ye9j?usp=sharing",
+      "autores": [
+        "Fr. Joel Postma, OFM."
+      ],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://drive.google.com/drive/folders/1Ix1BnqQsn37hKvDrid-D4SAC19R2Ye9j?usp=sharing",
+          "tipo": "Partitura",
+          "rotulo": "Link para a partitura:"
+        }
+      ]
+    },
+    {
+      "id": "paGqKUyRnqw",
+      "title": "A vós, meu Deus, elevo a minha alma -- 1.º Domindo do Advento, antífona da entrada",
+      "channel": "Gílson Celerino",
+      "desc_len": 128,
+      "descricao": "Antífona da entrada para o 1.º domingo do Advento (A, B e C).\n\nTexto: Missal Romano e Litutgia das Horas\nMúsica: Gílson Celerino",
+      "autores": [
+        "Gílson Celerino"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "x6HpsLssAYo",
+      "title": "ENTRADA | 1º Domingo do Advento - Antífona: A vós meu Deus, a vós elevo a minha alma (Sl 24,1-3)",
+      "channel": "Willian Damasceno",
+      "desc_len": 676,
+      "descricao": "✅ Pode cantar SEM DÚVIDA e SEM MEDO!\nA referência para a composição deste canto foi a própria Liturgia, em seus textos bíblicos, orações, ritos e antífonas. \n\nAcesse este e outros cantos e músicas organizadas para as Missas de cada dia:\n🌐 https://www.cantodiario.com.br\n\nPartituras, Cifras, Livro, Aulas, Cursos, Formação Litúrgica e outros materiais:\n👉 https://www.williandamasceno.com.br\n\nAcompanhe também no...\n📸 Instagram: https://www.instagram.com/damasceno.will\n📘 Facebook: https://www.facebook.com/damasceno.will\n\n#musicasparamissa #músicalitúrgica #cantoliturgico #salmododia #evangelhododia #liturgia #antifona #hinário #antifonário #missal #partesfixas #comunhão",
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://www.cantodiario.com.br",
+          "tipo": "Cifra",
+          "rotulo": "Acesse este e outros cantos e músicas organizadas para as Missas de cada dia:"
+        },
+        {
+          "url": "https://www.williandamasceno.com.br",
+          "tipo": "Cifra",
+          "rotulo": "Partituras, Cifras, Livro, Aulas, Cursos, Formação Litúrgica e outros materiais:"
+        },
+        {
+          "url": "https://www.instagram.com/damasceno.will",
+          "tipo": "Social (ignorar)",
+          "rotulo": "\udcf8 Instagram:"
+        },
+        {
+          "url": "https://www.facebook.com/damasceno.will",
+          "tipo": "Social (ignorar)",
+          "rotulo": "\udcd8 Facebook:"
+        }
+      ]
+    },
+    {
+      "id": "PebTp6yRWHQ",
+      "title": "[CANTO DE ENTRADA] | A Vós Meu Deus | 1º Domingo do Advento",
+      "channel": "Raquel Carpejani",
+      "desc_len": 1925,
+      "descricao": "Baixe a cifra: https://drive.google.com/file/d/1nIagI-4AFR6zhhXOgCMlZn_oWj_9LOTP/view?usp=sharing\n\nA VÓS MEU DEUS\nEntrada, 1º Domingo do Advento\nL.: Missal Romano (Sl 24, 1ss) + Sl 24, 4-5ab.6.7b.21-22ou, no ano C: Sl 79 2.3b.8ab.15-16.18-19\nM.: André Zamur\n\nRef. A VÓS, MEU DEUS, \nELEVO A MINHA ALMA.\nCONFIO EM VÓS, \nQUE EU NÃO SEJA ENVERGONHADO!\nNÃO SE RIAM DE MIM MEUS INIMIGOS,\nPOIS NÃO SERÁ DESILUDIDO \nQUEM EM VÓS ESPERA,\nPOIS NÃO SERÁ DESILUDIDO \nQUEM EM VÓS ESPERA.\n\n1 - Mostrai-me, ó Senhor, vossos caminhos,\nE fazei-me conhecer a vossa estrada!\nVossa verdade me oriente e me conduza,\nPorque sois o Deus da minha salvação!\n\n2 - Recordai, Senhor meu Deus, vossa ternura\nE a vossa compaixão que são eternas!\nDe mim lembrai-vos, porque sois misericórdia\nE sois bondade sem limites, ó Senhor!\n\n3 - Que a retidão e a inocência me protejam,\nPois em vós eu coloquei minha esperança!\nPois em vós eu coloquei minha esperança!\nLibertai, ó Senhor Deus, a Israel\nDe toda sua angústia e aflição!\n\nSUGESTÃO DE ESTROFE PARA O ANO C:\n\n1 - Ó Pastor de Israel, prestai ouvidos. \nVós, que a José apascentais qual um rebanho!\nVós, que sobre os querubins vos assentais,\naparecei cheio de glória e esplendor!\n\n2 - Despertai vosso poder, ó nosso Deus,\nE vinde logo nos trazer a salvação!\nConvertei-nos, Senhor Deus do universo,\nE sobre nós iluminai a vossa face!\n\n3 - Voltai-vos para nós, Deus do universo!\nVisitai a vossa vinha e protegei-a!\nFoi a vossa mão direita que a plantou;\nProtegei-a, e ao rebento que firmastes!\n\n4 - Pousai a mão por sobre o vosso Protegido,\nO filho do homem que escolhestes para vós!\nE nunca mais vos deixaremos, Senhor Deus!\nDai-nos vida, e louvaremos vosso nome!\n\nRealização: Comunidade Recado \n#advento #cantodeentrada \n#musicasparaamissa\n#musicaliturgica \nSiga nas outras redes: Instagram: http://instagram.com/raquelrecado\nFacebook: http://facebook.com/raquelrecado\nYouTube: http://youtube.com/raquelrecado",
+      "autores": [],
+      "referencias": [
+        "Sl 24, 1s",
+        "Sl 24, 4-5a",
+        "Sl 79"
+      ],
+      "links": [
+        {
+          "url": "https://drive.google.com/file/d/1nIagI-4AFR6zhhXOgCMlZn_oWj_9LOTP/view?usp=sharing",
+          "tipo": "Cifra",
+          "rotulo": "Baixe a cifra:"
+        },
+        {
+          "url": "http://instagram.com/raquelrecado",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Siga nas outras redes: Instagram:"
+        },
+        {
+          "url": "http://facebook.com/raquelrecado",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Facebook:"
+        },
+        {
+          "url": "http://youtube.com/raquelrecado",
+          "tipo": "Video",
+          "rotulo": "YouTube:"
+        }
+      ]
+    },
+    {
+      "id": "W8KLnbuiYaA",
+      "title": "Intróito - Advento - Ano C",
+      "channel": "PN LITURGIA CATÓLICA",
+      "desc_len": 204,
+      "descricao": "Partitura em: https://musescore.com/user/41070939/scores/7137027?share=copy_link\nCantos traduzidos do Graduale Simplex. \n\nCurso de Musica Litúrgica e sua Espíritualidade: https://go.hotmart.com/W62357783W",
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://musescore.com/user/41070939/scores/7137027?share=copy_link",
+          "tipo": "Partitura",
+          "rotulo": "Partitura em:"
+        },
+        {
+          "url": "https://go.hotmart.com/W62357783W",
+          "tipo": "Outro (avaliar)",
+          "rotulo": "Curso de Musica Litúrgica e sua Espíritualidade:"
+        }
+      ]
+    },
+    {
+      "id": "le30jgQ5ZsY",
+      "title": "1º DOMINGO DO ADVENTO | Entrada",
+      "channel": "Angelo La Serra",
+      "desc_len": 1000,
+      "descricao": "Partitura: https://drive.google.com/file/d/1BO5pA0OHioAV4yrj_mqova25HriS8cP5/\n\nNa página do Instagram você encontra formação e um conteúdo especial. Siga: https://www.instagram.com/liturgia.musica\n\nTexto: Gradual Romano\nTradução: Missal Romano e Liturgia das Horas\nMúsica: Angelo La Serra\nversos adap. Gregoriano I\n\nSalmo 24(25)\nR. 1 A vós, ó meu Deus, elevo a minha alma.\n 2 Em vós confio, que eu não seja envergonhado!\n Não se riam de mim meus inimigos,\n 3 pois não será desiludido quem espera em vós!\n\n– 4 Mostrai-me, ó Senhor, vossos caminhos, *\n    e fazei-me conhecer a vossa estrada! R. \n\n= 5 Vossa verdade me oriente e me conduza, †\n    porque sois o Deus da minha salvação; *\n    em vós espero, ó Senhor, todos os dias! R.\n\n– 7 De mim lembrai-vos, porque sois misericórdia *\n    e sois bondade sem limites, ó Senhor! R.\n\n– 8 O Senhor é piedade e retidão, *\n    e reconduz ao bom caminho os pecadores. R.\n\n– 9 Ele dirige os humildes na justiça, *\n    e aos pobres ele ensina o seu caminho. R.",
+      "autores": [
+        "Angelo La Serra"
+      ],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://drive.google.com/file/d/1BO5pA0OHioAV4yrj_mqova25HriS8cP5/",
+          "tipo": "Partitura",
+          "rotulo": "Partitura:"
+        },
+        {
+          "url": "https://www.instagram.com/liturgia.musica",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Na página do Instagram você encontra formação e um conteúdo especial. Siga:"
+        }
+      ]
+    },
+    {
+      "id": "ntBZHDj8EdU",
+      "title": "A vós meu Deus, elevo a minha alma | Antífona de Entrada | 1º Dom. Advento | com cifra #missa",
+      "channel": "Vanessa Piaz",
+      "desc_len": 2342,
+      "descricao": "Siga @vanessapiaz no Instagram!\n\nPara ter acesso à partitura, acesse: https://drive.google.com/drive/folders/1IXWX8EsIGujUa2x68hl6PBy19aNWqa6j?usp=drive_link\nCIFRA ABAIXO:\n\nINSCREVA-SE: Melodias para Salmos e Cantos Litúrgicos toda semana.\nQue esta melodia ajude você a servir melhor na Santa Missa!\n\n00:00 Melodia\n03:00 IMPORTANTE: Sobre o texto do salmo e sua execução em comunidade\n\nAntífona de Entrada\n\n1º Domingo do Advento \nGradual e Missal Romano \nLit. das Horas (Sl 24)\nMelodia: Vanessa Piaz\n\n                      A         D                    E\nA vós, meu Deus, elevo a minha alma.\n                  F#m                        D                  E \nConfio em vós, que eu não seja envergonhado!\n                A            D                  E\nNem se riam de mim meus inimigos,\n                  F#m           D                        E       A \npois não será desiludido quem em vós espera.\n\n            Bm                 D                     E \n1. Mostrai-me, ó Senhor, vossos caminhos,\n       Bm                 D                     E\ne fazei-me conhecer a vossa estrada.\n\n                     Bm             D                     E \n2. Vossa verdade me oriente e me conduza\n              Bm                    D               E\nporque sois o Deus da minha salvação.\n\n            Bm                         D                     E \n3. Recordai, Senhor meu Deus, vossa ternura\n       Bm                 D                     E\ne a vossa compaixão, que são eternas.\n\n                        Bm                    D                E \n4. De mim lembrai-vos, porque sois misericórdia\n               Bm                 D               E\ne sois bondade sem limites, ó Senhor.\n\n            Bm             D             E \n5. O Senhor é piedade e retidão,\n           Bm                     D                     E\ne reconduz ao bom caminho os pecadores.\n\n            Bm            D                 E \n6. Ele dirige os humildes na justiça,\n       Bm                   D                        E\ne aos pobres ele ensina o seu caminho.\n\n\n\n@vanessapiaz \n#musica #missa #santamissa #liturgia #cantoliturgico #catolico #catolicos #liturgiacatolica #catolica #cantos #igrejacatólica #igrejacatolica #igreja #musicaliturgica #musicacatolica #músicacatólica #catolicosporamor #advento #antifonas #tempoliturgico #tempodoadvento #cantodeentrada",
+      "autores": [],
+      "referencias": [
+        "Sl 24"
+      ],
+      "links": [
+        {
+          "url": "https://drive.google.com/drive/folders/1IXWX8EsIGujUa2x68hl6PBy19aNWqa6j?usp=drive_link",
+          "tipo": "Partitura",
+          "rotulo": "Para ter acesso à partitura, acesse:"
+        }
+      ]
+    },
+    {
+      "id": "701g_BgsiZ0",
+      "title": "A vós, meu Deus, elevo a minha alma | Antífona de Entrada | 1º DOMINGO DO ADVENTO",
+      "channel": "Marcela Buback",
+      "desc_len": 1071,
+      "descricao": "Torne-se um apoiador deste Canal: https://apoia.se/marcelabuback\nPARTITURA: https://musescore.com/user/508726/scores/6461404\n\nLetra: Gradual Romano \nTradução: Missa Romano e Liturgia das Horas \nRevisão: Breno Cury \nMúsica: Marcela Buback \nÓrgão de tubos digital: Giubiasco\nSample gratuito para Hauptwerk and GrandOrgue\n\nInstagram @marcelabubackdelantonio https://www.instagram.com/marcelabubackdelantonio/?hl=pt-br\n\nRepertório Litúrgico https://t.me/marcelabubacksalmoseantifonas\n\nTexto Original: \n“Ad te levávi animam mea:\nDeus meus in te confido, non erubéscam:\nNeque irrídeant me inimíci mei:\nÉtemim univérsi qui te expéctant, non confundéntur.” (Salmo 24, 1-4)\n\nA vós, meu Deus, elevo a minha alma.\nConfio em vós, que eu não seja envergonhado!\nNão se riam de mim meus inimigos,\nPois não será desiludido quem em vós espera.\n\nEstrofe: Sl 24, 4 Liturgia das Horas\n\n–4 Mostrai-me, ó Senhor, vossos caminhos, *\ne fazei-me conhecer a vossa estrada!\n\n=5 Vossa verdade me oriente e me conduza, †\nporque sois o Deus da minha salvação; *\nem vós espero, ó Senhor, todos os dias!",
+      "autores": [
+        "Marcela Buback"
+      ],
+      "referencias": [
+        "Sl 24, 4"
+      ],
+      "links": [
+        {
+          "url": "https://apoia.se/marcelabuback",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Torne-se um apoiador deste Canal:"
+        },
+        {
+          "url": "https://musescore.com/user/508726/scores/6461404",
+          "tipo": "Partitura",
+          "rotulo": "PARTITURA:"
+        },
+        {
+          "url": "https://www.instagram.com/marcelabubackdelantonio/?hl=pt-br",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Instagram @marcelabubackdelantonio"
+        },
+        {
+          "url": "https://t.me/marcelabubacksalmoseantifonas",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Repertório Litúrgico"
+        }
+      ]
+    },
+    {
+      "id": "F10npnaDrSA",
+      "title": "A VÓS, MEU DEUS, ELEVO A MINHA ALMA 1 | 1º Domingo do Advento | Entrada",
+      "channel": "Marcelo Koychi",
+      "desc_len": 357,
+      "descricao": "A VÓS, MEU DEUS | 1º Domingo do Advento\nEntrada ou Ofertório\nTexto: Missal Romano e Liturgia das Horas\nMúsica: Frei Wanderson Luiz Freitas, O. Carm.\n\nPartitura (MSCZ): https://drive.google.com/file/d/1DDr-SsWYD_wIiUHnMc-83Ee-dxrkPedL\nPartitura (PDF): https://drive.google.com/file/d/1OqU_ria6Crj3D-3mdQlCMPSHf8mOa-uX\nCifras: https://datacifra.com/7UMVCKIMkT",
+      "autores": [
+        "Frei Wanderson Luiz Freitas, O. Carm."
+      ],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://drive.google.com/file/d/1DDr-SsWYD_wIiUHnMc-83Ee-dxrkPedL",
+          "tipo": "Partitura",
+          "rotulo": "Partitura (MSCZ):"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1OqU_ria6Crj3D-3mdQlCMPSHf8mOa-uX",
+          "tipo": "Partitura",
+          "rotulo": "Partitura (PDF):"
+        },
+        {
+          "url": "https://datacifra.com/7UMVCKIMkT",
+          "tipo": "Cifra",
+          "rotulo": "Cifras:"
+        }
+      ]
+    },
+    {
+      "id": "dA3GGxZ1D9M",
+      "title": "A VÓS, MEU DEUS, ELEVO A MINHA ALMA 2 | 1º Domingo do Advento | Entrada (GR/MR)",
+      "channel": "Marcelo Koychi",
+      "desc_len": 313,
+      "descricao": "A VÓS, MEU DEUS, ELEVO A MINHA ALMA | 1º Domingo do Advento\nGradual/Missal Romano\nEntrada (ou Ofertório)\n\nPartitura (MSCZ): https://drive.google.com/file/d/1DDr-SsWYD_wIiUHnMc-83Ee-dxrkPedL\nPartitura (PDF): https://drive.google.com/file/d/1OqU_ria6Crj3D-3mdQlCMPSHf8mOa-uX\nCifras: https://datacifra.com/7UMVCKIMkT",
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://drive.google.com/file/d/1DDr-SsWYD_wIiUHnMc-83Ee-dxrkPedL",
+          "tipo": "Partitura",
+          "rotulo": "Partitura (MSCZ):"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1OqU_ria6Crj3D-3mdQlCMPSHf8mOa-uX",
+          "tipo": "Partitura",
+          "rotulo": "Partitura (PDF):"
+        },
+        {
+          "url": "https://datacifra.com/7UMVCKIMkT",
+          "tipo": "Cifra",
+          "rotulo": "Cifras:"
+        }
+      ]
+    },
+    {
+      "id": "jEibrU4uClo",
+      "title": "A Vós elevo a minh'alma - Antífona de Entrada 1º Domingo do ADVENTO",
+      "channel": "Mônica Siqueira",
+      "desc_len": 902,
+      "descricao": "Confira a cifra e letra completa no hinário do advento que pode ser baixado aqui: https://drive.google.com/drive/folders/1UcAZ3NP6I_hD4-jQbs-BMJY_9WUz0RVQ?usp=sharing\n\nSiga-nos no Instagram:  musica_liturgica_m.siqueira\n\nA vós, meu Deus, elevo a minha alma. Confio em vós, que eu não seja envergonhado! Não se riam de mim meus inimigos, pois não será desiludido quem em vós espera.\n\n\nA Vós elevo a minh'alma \nPrimeira semana do ADVENTO  (pode ser usado nos dias feriais da QUARESMA)\nEstrofe para ser usada no 1º Domingo do Advento: Não se riam de mim meus inimigos, pois não será desiludido quem em Vós espera!\n\n\nMúsicas para o 1º Domingo do Advento\nEntrada\nA Vós elevo a minh'alma - https://www.youtube.com/watch?v=jEibrU4uClo\n\nOfertório\nFrustrado não será - https://www.youtube.com/watch?v=i10Ii7A8vTw\n\nComunhão\nO Senhor nos dará a sua benção - https://youtu.be/JXqkMEAEX5M\n\nFinal\nÓ Mãe do Redentor -",
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://drive.google.com/drive/folders/1UcAZ3NP6I_hD4-jQbs-BMJY_9WUz0RVQ?usp=sharing",
+          "tipo": "Cifra",
+          "rotulo": "Confira a cifra e letra completa no hinário do advento que pode ser baixado aqui:"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=jEibrU4uClo",
+          "tipo": "Video",
+          "rotulo": "A Vós elevo a minh'alma -"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=i10Ii7A8vTw",
+          "tipo": "Video",
+          "rotulo": "Frustrado não será -"
+        },
+        {
+          "url": "https://youtu.be/JXqkMEAEX5M",
+          "tipo": "Video",
+          "rotulo": "O Senhor nos dará a sua benção -"
+        }
+      ]
+    },
+    {
+      "id": "M_9G7bdnnH4",
+      "title": "A vós meu Deus - Sl 24, 1-3",
+      "channel": "Elaine Marchi",
+      "desc_len": 315,
+      "descricao": "Missa do 1° Domingo do Advento\n\nA vós me Deus - Sl 24, 1-3\nL.: Missal Romano\nM.: Virgilio Solli\nAcomp.: Pedro Estevão, OFS\n\nCoro da Arquidiocese de Campinas\nVirgilio Solli, regente substituto\nAna Carolina Sacco, organista\n\nCatedral Nossa Senhora da Conceição\nBragança Paulista (SP) - Brasil, 01 de dezembro de 2013.",
+      "autores": [],
+      "referencias": [
+        "Sl 24, 1-3"
+      ],
+      "links": []
+    },
+    {
+      "id": "m6Q4ciYDn94",
+      "title": "A vós, meu Deus, elevo a minha alma - Sl 24",
+      "channel": "Coro Vozes de Dom Bosco",
+      "desc_len": 202,
+      "descricao": "A vós, meu Deus, elevo a minha alma, confio em vós!\n1. Mostrai-me, ó Senhor, vossos caminhos, e fazei-me conhecer a vossa estrada.\n\nI Domingo do Advento\nM.: Francisco Fernandes\nAdapt.: Carolina Faustino",
+      "autores": [
+        "Carolina Faustino"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "u_497Iqj9rE",
+      "title": "Antífona de Entrada - I Domingo Advento - Missal Romano | Quando virá, Senhor, o dia | Clayton Dias",
+      "channel": "Gabriel Coelho Soares - Repertório Litúrgico",
+      "desc_len": 544,
+      "descricao": "Letra: Missal Romano e Liturgia das Horas\nMúsica Base: Quando virá, Senhor, o dia\nAdaptação: Clayton Dias Jr.\n\nAnt.: A vós, meu Deus, elevo a minha alma. Confio em vós, que eu não seja envergonhado! Não se riam de mim meus inimigos: quem em vós espera não será desiludido. \n\nResp.: Orvalhai lá do alto, ó céus, e as nuvens chovam o Justo!\n\nVers\nMostrai-me, ó Senhor, vossos caminhos, * \ne fazei-me conhecer a vossa estrada!\n\nVossa verdade me oriente e me conduza,\nPorque sois o Deus da minha salvação; * \nem vós espero, ó Senhor, todos os dias!",
+      "autores": [],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "JjGXATuQobQ",
+      "title": "Entrada | 1° Domingo do Advento - \"A vós Senhor\"",
+      "channel": "Douglas Assumpção",
+      "desc_len": 1285,
+      "descricao": "Entrada | 1° Domingo do Advento - \"A vós Senhor\"\n\nComposição: Prof. Douglas Assumpção \nLetra: Missal Romano e Graduale Romanum\n\n✅ Baixe GRATIS a partitura aqui: [ https://www.douglasassumpcao.com.br/pages/advento-1-video.html ]\n🎁 Esta partitura está disponível no formato “Pague o quanto quiser”.  \nVocê pode baixar gratuitamente ou, se desejar, contribuir com qualquer valor para apoiar meu trabalho com música litúrgica. 🙏\n\n👇🏻👇🏻\n🔗 Link para ter acesso antecipado aos vídeos: https://chat.whatsapp.com/DyXy8JYi6E23VwqOhjuje1?mode=ems_copy_t\n\n\nSALVE MARIA 🌹👑🙏\n-------------------------------------------------------------------------------------------------------------------\n\n📖 A Vós Senhor elevo a minha alma, que eu não seja envergonhado e não zombem de mim meus inimigos.\n\nNesta peça, realizei algumas traduções mais precisas a partir do latim.\n\n-------------------------------------------------------------------------------------------------------------------\n\nFacebook: Douglas Assumpção\nInstagram: @douglas.assumpcao_\n\n#tempocomum #salmos  #salmodia #liturgiadominical  #Músicacatólica #salmoscantados #salmoresponsorial #musicagospel #liturgiadominical #litúrgico #gregorianchant #gregorianchant #psalms #feliz #missa #missadominical #monastery #tempocomum #requiem",
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://www.douglasassumpcao.com.br/pages/advento-1-video.html",
+          "tipo": "Partitura",
+          "rotulo": "✅ Baixe GRATIS a partitura aqui: ["
+        },
+        {
+          "url": "https://chat.whatsapp.com/DyXy8JYi6E23VwqOhjuje1?mode=ems_copy_t",
+          "tipo": "Social (ignorar)",
+          "rotulo": "\udd17 Link para ter acesso antecipado aos vídeos:"
+        }
+      ]
+    },
+    {
+      "id": "V_eaALiX0SM",
+      "title": "I Domingo Advento - Antífona de Entrada - Gradual Romano (Sl 24, 1-3a)",
+      "channel": "Gabriel Coelho Soares - Repertório Litúrgico",
+      "desc_len": 566,
+      "descricao": "Composição: Gabriel Coelho Soares\nLetra: Graduale Romanum Liturgia das Horas\nPartitura acessível através do canal no Telegram: https://t.me/orepertorioliturgico/ \n\n-------------------------\nAnt.: Senhor meu Deus, a vós elevo a minha alma, em vós confio: que eu não seja envergonhado nem triunfem sobre mim os inimigos! Não se envergonha quem em vós põe a esperança.\n\nMostrai-me, ó Senhor, vossos caminhos, *\ne fazei-me conhecer a vossa estrada!\n\nVossa verdade me oriente e me conduza, †\nporque sois o Deus da minha salvação; *\nem vós espero, ó Senhor, todos os dias!",
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://t.me/orepertorioliturgico/",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Partitura acessível através do canal no Telegram:"
+        }
+      ]
+    },
+    {
+      "id": "-qiotvL6Jbk",
+      "title": "O CRISTO SENHOR VAI CHEGAR (Entrada - 1º Domingo do Advento)",
+      "channel": "Um Carismático na Missa",
+      "desc_len": 969,
+      "descricao": "O CRISTO SENHOR VAI CHEGAR\n(Canto de Entrada - 1º Domingo do Advento)\n\nLetra: Antífona de entrada do 1º Domingo do Advento - Sl 24, 1ss [refrão] / Liturgia das Horas [estrofes]\n\nMúsica: Marcelo Oliveira\n\nA vós, meu Deus, eu elevo minha alma. Confio em vós, que eu não seja envergonhado! Não se riam de mim meus inimigos, pois não será desiludido quem em vós espera.\n\nOs profetas, com voz poderosa,\nanunciam a vinda de Cristo,\nproclamando a feliz salvação,\nque liberta no tempo previsto. \nE a vinda segunda anuncia\nque o Cristo Senhor vai chegar,\npara abrir-nos as portas do reino\ne os eleitos no céu coroar. \n\nLuz eterna nos é prometida\ne se eleva o astro-rei salvador,\nque nos chama à grandeza celeste\ncom a luz do divino esplendor.\nÓ Jesus, só a vós desejamos\npara sempre no céu contemplar,\ne por vossa visão saciados,\nglória eterna sem fim vos cantar.\n\n\nLink para cifra e partitura: https://drive.google.com/file/d/1_6Ni25yVMRsAS83CwVBiAmH3-Ajt1Vbi/view?usp=drivesdk",
+      "autores": [
+        "Antífona de entrada do 1º Domingo do Advento - Sl 24, 1ss [refrão]",
+        "Marcelo Oliveira"
+      ],
+      "referencias": [
+        "Sl 24, 1s"
+      ],
+      "links": [
+        {
+          "url": "https://drive.google.com/file/d/1_6Ni25yVMRsAS83CwVBiAmH3-Ajt1Vbi/view?usp=drivesdk",
+          "tipo": "Partitura+Cifra",
+          "rotulo": "Link para cifra e partitura:"
+        }
+      ]
+    },
+    {
+      "id": "p99CrNm4jSI",
+      "title": "Senhor, vem salvar teu povo",
+      "channel": "Cantos do Hinário Litúrgico da CNBB - Topic",
+      "desc_len": 257,
+      "descricao": "Provided to YouTube by Paulus Digital\n\nSenhor, vem salvar teu povo · Cantos do Hinário Litúrgico da CNBB\n\nLiturgia, Vol.14 (Advento Anos B e C)\n\n℗ Paulus digital\n\nReleased on: 2004-06-18\n\nComposer: José Weber\nLyricist: José Weber\n\nAuto-generated by YouTube.",
+      "autores": [
+        "José Weber"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "sztnm-3OvRg",
+      "title": "Coral Palestrina - Vem, Senhor, Nos Salvar (Salmo Responsorial - Sl 146)",
+      "channel": "Coral Palestrina",
+      "desc_len": 2308,
+      "descricao": "Inscreva-se no canal do Coral Palestrina: https://www.youtube.com/@CoralPalestrinaOficial\n\n--\n\nOuça o Álbum “Liturgia IV - Advento - Ano A” nas plataformas digitais: \n\n--\n\nVem, Senhor, Nos Salvar (Salmo Responsorial - Sl 146)\n(D.R.)\nCoral Palestrina feat. Cristiane da Matta, Padre Osmar Bezutte, sdb\n\nVem, Senhor, nos salvar\nVem, sem demora, nos dar a paz!\nVem, Senhor, nos salvar\nVem, sem demora, nos dar a paz!\n\nO Senhor é fiel para sempre\nFaz justiça aos que são oprimidos\nEle dá alimento aos famintos\nÉ o Senhor quem liberta os cativos\n\nVem, Senhor, nos salvar\nVem, sem demora, nos dar a paz!\nVem, Senhor, nos salvar\nVem, sem demora, nos dar a paz!\n\nO Senhor abre os olhos aos cegos\nO Senhor faz erguer-se o caído\nO Senhor ama aquele que é justo\nÉ o Senhor que protege o estrangeiro\n\nVem, Senhor, nos salvar\nVem, sem demora, nos dar a paz!\nVem, Senhor, nos salvar\nVem, sem demora, nos dar a paz!\n\nEle ampara a viúva e o órfão\nMas confunde os caminhos dos maus\nO Senhor reinará para sempre\nÓ Sião, o teu Deus reinará!\n\nVem, Senhor, nos salvar\nVem, sem demora, nos dar a paz!\nVem, Senhor, nos salvar\nVem, sem demora, nos dar a paz!\n\n--\n\nFICHA TÉCNICA\nProdução e distribuição: Paulus\nProdução executiva: José da Silva Araújo\nOrquestração e direção musical: Misael Passos Jr.\nTeclados, bateria e baixo: Misa Jr.\nViolão: Marcos Pereira \nTrompete: Rogério (Lelo)\nAcordeon: Jorgito\nFlauta: Valentina\nOboé: Márcio\nViolino solo: Alexandre Brasolin\nQuarteto de cordas: OSINPA\nArranjos para cordas: Alexandre Brasolin\nArranjos para metais e madeiras: Misael Passos\nVocal: Coral Palestrina (Curitiba - PR)\nAdair Pavoski de Lima, Casimiro Vidal Nogueira, Cristiane Gonçalves da Matta, Irmã Custódia Cardoso, CIIC, Irmã Egnalda Rocha Pereira, CIIC, Gislaine Florcahak, Jonas Meassi, Marcos Rogério Nogueira da Matta, Nelsi Fátima de Oliveira, Roselene Gonçalves dos Santos, Telma Cristina Cracco, Valderi Aparecido de Oliveira\nRegência e direção artística: Irmã Custódia Cardoso, CIIC\nConvidado especial: Padre Osmar Bezzutte, sdb\nCoordenação geral dos cantos: Padre Osmar Augusto Bezutte, sab\nGravação: Studio Synchro Music\nTécnica e mixagem: Carlos Freitas\nArregimentação: Ângela Molteni\nIlustração da capa: Cláudio Pastro\nFoto do coral: Manuel A. Barbosa\n © & ℗ 2001\n\n--\n\n#CoralPalestrina #MúsicaLitúrgica #Advento",
+      "autores": [],
+      "referencias": [
+        "Sl 146"
+      ],
+      "links": [
+        {
+          "url": "https://www.youtube.com/@CoralPalestrinaOficial",
+          "tipo": "Video",
+          "rotulo": "Inscreva-se no canal do Coral Palestrina:"
+        }
+      ]
+    },
+    {
+      "id": "97ChZIdo_Tk",
+      "title": "Coral Palestrina - Abre as Portas ao Rei da Glória (Salmo Responsorial)",
+      "channel": "Coral Palestrina",
+      "desc_len": 1616,
+      "descricao": "Inscreva-se no canal do Coral Palestrina: https://www.youtube.com/@CoralPalestrinaOficial\n\n--\n\nOuça o Álbum “Missa do Advento do Hinário Litúrgico - CNBB” nas plataformas digitais: \n\n--\n\nAbre as Portas ao Rei da Glória (Salmo Responsorial)\n(Irmã Maria do Carmo Ramos / Padre José Weber)\n\nAbre as portas\nDeixa entrar o Rei da Glória\nÉ o tempo ele vem\nOrientar a nossa história!\n\nAo Senhor pertence a terra e o que ela encerra\nO mundo inteiro com os seres que o povoam\nPorque Ele a tornou firme sobre os mares\nE sobre as águas a mantém inabalável\n\nAbre as portas\nDeixa entrar o Rei da Glória\nÉ o tempo ele vem\nOrientar a nossa história!\n\n\"Quem subirá até o monte do Senhor\nQuem ficará em sua santa habitação?\"\n\"Quem tem mãos puras e inocente o coração\nQuem não dirige sua mente para o crime\"\n\nAbre as portas\nDeixa entrar o Rei da Glória\nÉ o tempo ele vem\nOrientar a nossa história!\n\n\n\"Sobre este desce a bênção do Senhor\nE a recompensa de seu Deus e Salvador\"\n\"É assim a geração dos que o procuram\nE do Deus de Israel buscam a face\"\n\nAbre as portas\nDeixa entrar o Rei da Glória\nÉ o tempo ele vem\nOrientar a nossa história!\n\n--\n\nFICHA TÉCNICA\nProdução e Distribuição: Paulus (O Domingo, Edições Paulinas)\nInterpretação: Coral Palestrina (Apucarana-PR)\nSolos: Roselene Gonçalves dos Santos, Marcos Rogério Nogueira da Matta\nArranjos Vocais e Regência: Irmã Custódia Cardoso, CIIC\nArranjos e Teclados: Luis Antônio Karan\nTécnico de Gravação e Mixagem: Getúlio Jr.\nEstúdio: COMEP\nRemasterização: Cia. do Gato\nMasterização e Edição Digital: Percival R. Grossi\n© & ℗ 1990-1999\n\n--\n\n#CoralPalestrina #MúsicaLitúrgica #Advento",
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://www.youtube.com/@CoralPalestrinaOficial",
+          "tipo": "Video",
+          "rotulo": "Inscreva-se no canal do Coral Palestrina:"
+        }
+      ]
+    },
+    {
+      "id": "CVNDx8_HjDM",
+      "title": "31. Abri as portas ao Salvador",
+      "channel": "Canto Litúrgico Pastoral - RS",
+      "desc_len": 224,
+      "descricao": "Abri as portas ao Salvador\nLetra e Música: Pe. José Carlos Sala\n38º CLP - 2007\n\nPartitura dessa e das outras músicas do ensaio:\nhttps://docs.google.com/document/d/1nScrobvuUwBgAKvjEAhsVNuulF_GTfuUa7unBlkTw-Q/edit?usp=sharing",
+      "autores": [
+        "Pe. José Carlos Sala"
+      ],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://docs.google.com/document/d/1nScrobvuUwBgAKvjEAhsVNuulF_GTfuUa7unBlkTw-Q/edit?usp=sharing",
+          "tipo": "Partitura",
+          "rotulo": "Partitura dessa e das outras músicas do ensaio:"
+        }
+      ]
+    },
+    {
+      "id": "PQJ_xfPwpCo",
+      "title": "Ouve-se na terra um grito | Canto de Entrada - Advento | Voz e Violão",
+      "channel": "Regis Mota - Um violão católico",
+      "desc_len": 1895,
+      "descricao": "Estude violão comigo: https://escolacatolicadeviolao.com.br/\n\nNeste vídeo, apresento a você um belíssimo canto de entrada para o Tempo do Advento, de autoria do compositor José Raimundo Galvão.\n\nPreparei esta versão em voz e violão para que você possa conhecer, aprender e acrescentar esta bela composição ao seu repertório litúrgico.\n\nVocê também pode fazer o download da cifra e da partitura por meio dos links disponibilizados na descrição.\n\nSe este conteúdo for útil para você, deixe seu like, inscreva-se no canal e compartilhe este vídeo com outros músicos que, assim como você, dedicam seus talentos ao serviço da Igreja e da Santa Missa.\n\nQue a música seja sempre um instrumento de oração e serviço!\n\nDeus o abençoe!\n\nInstagram: https://www.instagram.com/umviolaocatolico/\n\nOuve-se na terra um grito\n- José Raimundo Galvão\n\nR.: Ouve-se na terra um grito, do povo um grande clamor: \nSenhor, abre os céus, que as nuvens chovam o Salvador! \nQue as nuvens chovam o Salvador!\n                                                                                  \n1- É o nosso canto de amor e esperança\nQue toda a terra proclama também\nE a nossa voz não se cansa:\nVem, Senhor Jesus, vem!\n\n2- Quando as trevas invadem a terra\nE quando muitos um guia não tem\nO nosso amor sempre espera: \nVem, Senhor Jesus, vem!\n\n3- Embora muitos rejeitem o apelo\nQue toda a luz e verdade contém\nA Igreja insiste em seu zelo\nVem, Senhor Jesus, vem!\n\n4- Para que o mundo descubra a mensagem\nA boa-nova da paz e do bem\nTemos a mesma linguagem\nVem, Senhor Jesus, vem!\n\n                                                   \nCifra: https://drive.google.com/file/d/1XgjWIxBxNHHhh_czz9Ii1A_ptibILAge/view?usp=sharing\n\nPartitura: https://drive.google.com/file/d/1clwwoxOK1nzYs0hfbWv2C2jagTMVquPm/view?usp=sharing\n\n#musicaliturgica  #musicacatolica #igrejacatólica #santamissa #missa #nossasenhora #eucaristia \n#musicaliturgica",
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://escolacatolicadeviolao.com.br/",
+          "tipo": "Outro (avaliar)",
+          "rotulo": "Estude violão comigo:"
+        },
+        {
+          "url": "https://www.instagram.com/umviolaocatolico/",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Instagram:"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1XgjWIxBxNHHhh_czz9Ii1A_ptibILAge/view?usp=sharing",
+          "tipo": "Cifra",
+          "rotulo": "Cifra:"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1clwwoxOK1nzYs0hfbWv2C2jagTMVquPm/view?usp=sharing",
+          "tipo": "Partitura",
+          "rotulo": "Partitura:"
+        }
+      ]
+    },
+    {
+      "id": "HQHri5AZByI",
+      "title": "O Senhor virá libertar o seu povo",
+      "channel": "Cantos do Hinário Litúrgico da CNBB - Topic",
+      "desc_len": 341,
+      "descricao": "Provided to YouTube by Paulus Digital\n\nO Senhor virá libertar o seu povo · Cantos do Hinário Litúrgico da CNBB\n\nLiturgia, Vol.14 (Advento Anos B e C)\n\n℗ Paulus digital\n\nReleased on: 2004-06-18\n\nComposer: Joel Postma\nComposer: Maria de Fátima de Oliveira\nLyricist: Joel Postma\nLyricist: Maria de Fátima de Oliveira\n\nAuto-generated by YouTube.",
+      "autores": [
+        "Joel Postma",
+        "Maria de Fátima de Oliveira"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "GV-waMJLivY",
+      "title": "Zé Vicente - Oh! Vem, Senhor",
+      "channel": "Paulinas-COMEP",
+      "desc_len": 823,
+      "descricao": "Inscreva-se em nosso canal oficial no YouTube http://bit.ly/1i7hEI4\n\n\nOh! Vem, Senhor\n(Zé Vicente)\nZé Vicente\n\nO Ofício da Novena de Natal é uma peça litúrgica permanente, que retoma a tradição de consagrar os últimos dias do Advento à imediata preparação do Natal e possibilita aprofundar seu sentido à luz dos fatos e da vivência da comunidade local. Resgata a tradição de orar com salmos, hinos e preces, e valoriza o jeito afetuoso da religião popular, procurando corresponder ao fervor espiritual que caracteriza a fé dos pobres. \n\n\nAdquira o livreto Oficio da Novena de Natal: https://goo.gl/6PXqiU\n\n\nPAULINAS-COMEP\n0800 70 100 81\nSite: http://www.paulinas.org.br/comep\nFacebook: https://www.facebook.com/paulinascomep.gravadora\nInstagram: https://instagram.com/paulinascomep\nYouTube: https://www.youtube.com/mktcomep",
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "http://bit.ly/1i7hEI4",
+          "tipo": "Outro (avaliar)",
+          "rotulo": "Inscreva-se em nosso canal oficial no YouTube"
+        },
+        {
+          "url": "https://goo.gl/6PXqiU",
+          "tipo": "Outro (avaliar)",
+          "rotulo": "Adquira o livreto Oficio da Novena de Natal:"
+        },
+        {
+          "url": "http://www.paulinas.org.br/comep",
+          "tipo": "Outro (avaliar)",
+          "rotulo": "Site:"
+        },
+        {
+          "url": "https://www.facebook.com/paulinascomep.gravadora",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Facebook:"
+        },
+        {
+          "url": "https://instagram.com/paulinascomep",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Instagram:"
+        },
+        {
+          "url": "https://www.youtube.com/mktcomep",
+          "tipo": "Video",
+          "rotulo": "YouTube:"
+        }
+      ]
+    },
+    {
+      "id": "otaZHeH40_U",
+      "title": "A Salvação do Nosso Deus | Entrada | Advento",
+      "channel": "Comissão de Liturgia | Música Litúrgica | ArquiPoa",
+      "desc_len": 946,
+      "descricao": "15. A salvação do nosso Deus – Entrada Opcional - 4º Domingo – L. e M.: Frei Fabretti \n1. A salvação do nosso Deus já se aproxima, a sua glória a nossa terra habitará. Verdade e amor na encruzilhada se encontram; paz e justiça um grande abraço vão se dar. \nRef.: Misericórdia o nosso Deus vai, vai nos mostrar.  A salvação do nosso Deus vai, vai, vai chegar.\n2. De nossa terra brotará toda a verdade quando, do céu, sua justiça se inclinar. Pois o Senhor irá nos dar seus benefícios e a terra, então, seus grandes frutos colherá.\nLink para partitura: https://www.arquipoa.com/uploads/Musicas/A_salvac%CC%A7a%CC%83o_de_nosso_Deus-CIF.pdf \n\nComissão de Liturgia | Setor Música Litúrgica | Arquidiocese de Porto Alegre \nCICLO DO NATAL \n*gravação com fins didáticos*  \nSite: https://www.arquipoa.com/musica-liturgica\ne-mail: musicalitpoa@gmail.com \nWhatsApp: https://chat.whatsapp.com/CtPuZBl1WUn4TtyquM2Q3o\nTelegram: https://t.me/SetorMusicaArquiPoA",
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://www.arquipoa.com/uploads/Musicas/A_salvac%CC%A7a%CC%83o_de_nosso_Deus-CIF.pdf",
+          "tipo": "Partitura",
+          "rotulo": "Link para partitura:"
+        },
+        {
+          "url": "https://www.arquipoa.com/musica-liturgica",
+          "tipo": "Outro (avaliar)",
+          "rotulo": "Site:"
+        },
+        {
+          "url": "https://chat.whatsapp.com/CtPuZBl1WUn4TtyquM2Q3o",
+          "tipo": "Social (ignorar)",
+          "rotulo": "WhatsApp:"
+        },
+        {
+          "url": "https://t.me/SetorMusicaArquiPoA",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Telegram:"
+        }
+      ]
+    },
+    {
+      "id": "XiwZD0Un6v0",
+      "title": "Eis que o Senhor virá (Canto de Entrada para o 1º, 2º, 3º e 4º Domingo e dias de semana- Advento)",
+      "channel": "Leonardo Damasceno",
+      "desc_len": 882,
+      "descricao": "Letra: Is 35, 4–5 e SL 23 (24)\nMúsica: Leonardo Damasceno\n\n\nEis que o Senhor virá com poder para iluminar os olhos de seus servos. Aleluia.\n\n1.Ao Senhor pertence a terra e o que ela encerra, *\no mundo inteiro com os seres que o povoam;\nporque ele a tornou firme sobre os mares, *\ne sobre as águas a mantém inabalável.\n2. Quem subirá até o monte do Senhor, *\nquem ficará em sua santa habitação?'\nQuem tem mãos puras e inocente coração, †\nquem não dirige sua mente para o crime. \n3. Sobre este desce a bênção do Senhor *\ne a recompensa de seu Deus e Salvador'.\nÉ assim a geração dos que o procuram, *\ne do Deus de Israel buscam a face'.\n4. Ó portas, levantai vossos frontões! †\nElevai-vos bem mais alto, antigas portas, *\na fim de que o Rei da glória possa entrar!'\nDizei-nos: 'Quem é este Rei da glória?' †\n'É o Senhor, o valoroso, o onipotente, *\no Senhor, o poderoso nas batalhas!'",
+      "autores": [
+        "Is 35, 4–5 e SL 23 (24)",
+        "Leonardo Damasceno"
+      ],
+      "referencias": [
+        "Is 35, 4–5",
+        "SL 23"
+      ],
+      "links": []
+    },
+    {
+      "id": "91ZyV8uAMeY",
+      "title": "Iluminai a vossa face sobre nós (Salmo Responsorial)",
+      "channel": "Edições CNBB",
+      "desc_len": 433,
+      "descricao": "Igreja em Oração\n \nCantos para a Celebração da Eucaristia e da Celebração Dominical da Palavra\n \nRealização: Edições CNBB\nCoordenação, editoração eletrônica das partituras, gravação piano e voz: Frei Telles Ramon, O. de M.\n\n\nSiga a Edições CNBB nas redes sociais:\nInstagram: https://www.instagram.com/edicoescnbb/\nFacebook: https://www.facebook.com/edicoescnbb\nX: https://x.com/EDICOESCNBB\nTikTok: https://www.tiktok.com/@edicoescnbb",
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://www.instagram.com/edicoescnbb/",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Instagram:"
+        },
+        {
+          "url": "https://www.facebook.com/edicoescnbb",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Facebook:"
+        },
+        {
+          "url": "https://x.com/EDICOESCNBB",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Facebook: https://www.facebook.com/edicoescnbb"
+        },
+        {
+          "url": "https://www.tiktok.com/@edicoescnbb",
+          "tipo": "Social (ignorar)",
+          "rotulo": "TikTok:"
+        }
+      ]
+    },
+    {
+      "id": "4_iJxcqiDT0",
+      "title": "Iluminai a vossa face sobre nós (Salmo 79 - 1º Domingo do Advento)",
+      "channel": "Coro Paulus - Topic",
+      "desc_len": 267,
+      "descricao": "Provided to YouTube by Paulus Digital\n\nIluminai a vossa face sobre nós (Salmo 79 - 1º Domingo do Advento) · Coro Paulus\n\nSalmos - Ano B\n\n℗ Paulus digital\n\nReleased on: 2013-04-11\n\nComposer: José Henrique Weber\nLyricist: Direitos Reservados\n\nAuto-generated by YouTube.",
+      "autores": [
+        "José Henrique Weber"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "R3H4D8QgSLQ",
+      "title": "Iluminai a vossa face sobre nós – Salmo 80(79) (1º Domingo do Advento - Ano B)",
+      "channel": "Coral Sacrashow - Topic",
+      "desc_len": 343,
+      "descricao": "Provided to YouTube by Paulus Digital\n\nIluminai a vossa face sobre nós – Salmo 80(79) (1º Domingo do Advento - Ano B) · Coral Sacrashow\n\nCantando os Salmos (Ciclo do Natal Ano B)\n\n℗ Paulus digital\n\nReleased on: 2005-01-01\n\nComposer: Miria Therezinha Kolling\nComposer: André Jamil Zamur\nLyricist: Direitos reservados\n\nAuto-generated by YouTube.",
+      "autores": [
+        "Miria Therezinha Kolling",
+        "André Jamil Zamur"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "hOrJ86AMLOM",
+      "title": "PRIMEIRO DOMINGO DO ADVENTO - ANO B",
+      "channel": "PN LITURGIA CATÓLICA",
+      "desc_len": 1041,
+      "descricao": "PARTITURA DISPONIVEL EM:https://mega.nz/file/C4pW3TpD#d5N13YjrNO11FLgv2EFtocTld5Lba2gyFrg8pDMd-NM\n\nSITES PARCEIROS: \n+ Música para Missa: https://www.youtube.com/channel/UC3m-szTFub5et06VxoULHeQ\n\n+ Som e Liturgia: https://www.youtube.com/channel/UC4tCDpR1QWMuuovfdmzpX9A \n\n+ Cantando a Liturgia: https://www.youtube.com/channel/UCIUx4K_yGRMYaEzBvEn5Ogw\n\nSalmo - Is 79 2ac.3b.15-16.18-19(R.4)\nR.Iluminai a vossa face sobre nós,\nconvertei-nos, para que sejamos salvos!\n\n2aAo Pastor de Israel, prestai ouvidos.\n2cVós que sobre os querubins vos assentais,*\naparecei cheio de glória e esplendor!\n3bDespertai vosso poder, ó nosso Deus*\ne vinde logo nos trazer a salvação! R.\n\n15Voltai-vos para nós, Deus do universo!\nOlhai dos altos céus e observai.*\nVisitai a vossa vinha e protegei-a!\n16Foi a vossa mão direita que a plantou;*\nprotegei-a, e ao rebento que firmastes! R.\n\n18Pousai a mão por sobre o vosso Protegido,*\no filho do homem que escolhestes para vós!\n19E nunca mais vos deixaremos, Senhor Deus!*\nDai-nos vida, e louvaremos vosso nome! R.",
+      "autores": [],
+      "referencias": [
+        "Is 79"
+      ],
+      "links": [
+        {
+          "url": "https://mega.nz/file/C4pW3TpD#d5N13YjrNO11FLgv2EFtocTld5Lba2gyFrg8pDMd-NM",
+          "tipo": "Partitura",
+          "rotulo": "PARTITURA DISPONIVEL EM:"
+        },
+        {
+          "url": "https://www.youtube.com/channel/UC3m-szTFub5et06VxoULHeQ",
+          "tipo": "Video",
+          "rotulo": "+ Música para Missa:"
+        },
+        {
+          "url": "https://www.youtube.com/channel/UC4tCDpR1QWMuuovfdmzpX9A",
+          "tipo": "Video",
+          "rotulo": "+ Som e Liturgia:"
+        },
+        {
+          "url": "https://www.youtube.com/channel/UCIUx4K_yGRMYaEzBvEn5Ogw",
+          "tipo": "Video",
+          "rotulo": "+ Cantando a Liturgia:"
+        }
+      ]
+    },
+    {
+      "id": "hHinyVbS9gU",
+      "title": "Salmos em sua Essência | Ano B - 1º Domingo do Advento - Salmo 79",
+      "channel": "A12",
+      "desc_len": 421,
+      "descricao": "Acesse a cifra desse Salmo e conheça outros salmos no site: \nhttp://www.a12.com/musica\n\nRefrão: Iluminai a vossa face sobre nós, convertei-nos, para que sejamos salvos!\n\nMúsica e Reflexão: Paulo Neto\n\n\"Salmo de suplica, o salmista vai lembras a desgraça do dia de hoje, mas relembrar as glórias e as graças recebidas no passado.\"\n\nhttps://www.facebook.com/portala12\nhttps://twitter.com/portal_a12\nContato: contato@a12.com",
+      "autores": [
+        "Paulo Neto"
+      ],
+      "referencias": [],
+      "links": [
+        {
+          "url": "http://www.a12.com/musica",
+          "tipo": "Cifra",
+          "rotulo": "Acesse a cifra desse Salmo e conheça outros salmos no site:"
+        },
+        {
+          "url": "https://www.facebook.com/portala12",
+          "tipo": "Social (ignorar)",
+          "rotulo": "\"Salmo de suplica, o salmista vai lembras a desgraça do dia de hoje, mas relembrar as glórias e as graças recebidas no passado.\""
+        },
+        {
+          "url": "https://twitter.com/portal_a12",
+          "tipo": "Social (ignorar)",
+          "rotulo": "https://www.facebook.com/portala12"
+        }
+      ]
+    },
+    {
+      "id": "HZZ59L88r4o",
+      "title": "SALMO | 1º Domingo do Advento ANO B - Iluminai a vossa face sobre nós (Sl 79/80)",
+      "channel": "Willian Damasceno",
+      "desc_len": 676,
+      "descricao": "✅ Pode cantar SEM DÚVIDA e SEM MEDO!\nA referência para a composição deste canto foi a própria Liturgia, em seus textos bíblicos, orações, ritos e antífonas. \n\nAcesse este e outros cantos e músicas organizadas para as Missas de cada dia:\n🌐 https://www.cantodiario.com.br\n\nPartituras, Cifras, Livro, Aulas, Cursos, Formação Litúrgica e outros materiais:\n👉 https://www.williandamasceno.com.br\n\nAcompanhe também no...\n📸 Instagram: https://www.instagram.com/damasceno.will\n📘 Facebook: https://www.facebook.com/damasceno.will\n\n#musicasparamissa #músicalitúrgica #cantoliturgico #salmododia #evangelhododia #liturgia #antifona #hinário #antifonário #missal #partesfixas #comunhão",
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://www.cantodiario.com.br",
+          "tipo": "Cifra",
+          "rotulo": "Acesse este e outros cantos e músicas organizadas para as Missas de cada dia:"
+        },
+        {
+          "url": "https://www.williandamasceno.com.br",
+          "tipo": "Cifra",
+          "rotulo": "Partituras, Cifras, Livro, Aulas, Cursos, Formação Litúrgica e outros materiais:"
+        },
+        {
+          "url": "https://www.instagram.com/damasceno.will",
+          "tipo": "Social (ignorar)",
+          "rotulo": "\udcf8 Instagram:"
+        },
+        {
+          "url": "https://www.facebook.com/damasceno.will",
+          "tipo": "Social (ignorar)",
+          "rotulo": "\udcd8 Facebook:"
+        }
+      ]
+    },
+    {
+      "id": "laG0cwoVYUQ",
+      "title": "ILUMINAI A VOSSA FACE SOBRE NÓS | Melodia Salmo | 1º Dom. Advento | com cifra #missa",
+      "channel": "Vanessa Piaz",
+      "desc_len": 2368,
+      "descricao": "Siga @vanessapiaz no Instagram!\n\nAto Penitencial: https://youtu.be/T1V9c0PNxA0?si=DlKR1siNZ6Q5oNru\n\nEntrada e Comunhão: https://youtube.com/playlist?list=PL74vY-pZTk8IAJGUjXeyzNmuxtLWODXwi&si=mebetza-ETHEnLKy\n\nOfertório: https://www.youtube.com/watch?v=tT8Oe2pd6_0\n\nPara ter acesso à partitura, acesse: \nhttps://drive.google.com/drive/folders/18aIwN4RJRw0RVjl8vZOTWqVQBndSlm-q?usp=drive_link\n\nCIFRA ABAIXO:\n\nINSCREVA-SE: Melodias para Salmos e Cantos Litúrgicos toda semana.\nQue esta melodia ajude você a servir melhor na Santa Missa!\n\n00:00 Melodia\n03:12 Informações: Acompanhe! \n\nSALMO 79(80) - 1º Dom Advento B\nLecionário   |   Melodia: Vanessa Piaz\n\nEm      C                D                Em\nIluminai a vossa face sobre nós,\n             D                   Bm                 Em\nconvertei-nos, para que sejamos salvos!\n\nEm \n1. Ó Pastor de Israel, prestai ouvidos. †\n               Em                   C                    D\nVós que sobre os querubins vos assentais, \n                                Bm                Em\naparecei cheio de glória e esplendor!\n           Em               C                    D\nDespertai vosso poder, ó nosso Deus \n                             Bm                Em\ne vinde logo nos trazer a salvação! R.\n\n       Em \n2. Voltai-vos para nós, Deus do universo! †\n   Em                  C                  D\nOlhai dos altos céus e observai.\n                        Bm                Em\nVisitai a vossa vinha e protegei-a!\n           Em               C                    D\nFoi a vossa mão direita que a plantou;\n                               Bm                Em\nprotegei-a, e ao rebento que firmastes! R.\n\n                    Em                     C                D\n3. Pousai a mão por sobre o vosso protegido,\n                                            Bm             Em\no filho do homem que escolhestes para vós!\n                Em                   C                    D\nE nunca mais vos deixaremos, Senhor Deus!*\n                                   Bm                Em\nDai-nos vida, e louvaremos vosso nome! R.\n\n@vanessapiaz \n#musica #missa #santamissa #liturgia #cantoliturgico #catolico #catolicos #liturgiacatolica #catolica #cantos #igrejacatólica #igrejacatolica #igreja #musicaliturgica #musicacatolica #músicacatólica #catolicosporamor #advento #atopenitencial #atopenitencialadvento #tempoliturgico #tempodoadvento",
+      "autores": [],
+      "referencias": [
+        "tT8"
+      ],
+      "links": [
+        {
+          "url": "https://youtu.be/T1V9c0PNxA0?si=DlKR1siNZ6Q5oNru",
+          "tipo": "Video",
+          "rotulo": "Ato Penitencial:"
+        },
+        {
+          "url": "https://youtube.com/playlist?list=PL74vY-pZTk8IAJGUjXeyzNmuxtLWODXwi&si=mebetza-ETHEnLKy",
+          "tipo": "Video",
+          "rotulo": "Entrada e Comunhão:"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=tT8Oe2pd6_0",
+          "tipo": "Video",
+          "rotulo": "Ofertório:"
+        },
+        {
+          "url": "https://drive.google.com/drive/folders/18aIwN4RJRw0RVjl8vZOTWqVQBndSlm-q?usp=drive_link",
+          "tipo": "Partitura",
+          "rotulo": "Para ter acesso à partitura, acesse:"
+        }
+      ]
+    },
+    {
+      "id": "y-jzJ1ytWwE",
+      "title": "Salmo Responsorial Sl 78(80) (1º Domingo do Advento) Ano B",
+      "channel": "Leandro Música Litúrgica",
+      "desc_len": 0,
+      "descricao": "",
+      "autores": [],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "3p6I-V1EECs",
+      "title": "Salmo 79 Iluminai a vossa face sobre nós, convertei-nos, para que sejamos salvos! - Samara e Rodrigo",
+      "channel": "Samara Marques",
+      "desc_len": 1576,
+      "descricao": "Participe da aula especial DOMINANDO AGUDOS, no dia 25 de Março às 19h. Faça já a sua inscrição e garanta sua participação: https://vozliturgica.com.br/cadastro-yt/ • Melodia para Salmos Dominicais disponíveis toda semana aqui no canal. Ative o sininho para receber as notificações.\n\n• Siga-nos no  Instagram 👇\nhttps://instagram.com/samaramarques.alencar?igshid=Yzg5MTU1MDY=\n\n_________________________________________\n\n• Cifra e Partitura 👇\n\n\nhttps://drive.google.com/file/d/1dmBDjgd8O9XG3dRKdi6C2j6w79_zYFMo/view?usp=sharing\n_________________________________________\n\n\nSalmo responsorial \nSl 79(80),2ac.3b.15-16.18-19 (R. 4)\n\nR. Iluminai a vossa face sobre nós,\nconvertei-nos, para que sejamos salvos!\n\n\n2a Ó Pastor de Israel, prestai ouvidos. †\nc Vós que sobre os querubins vos assentais, *\naparecei cheio de glória e esplendor!\n3b Despertai vosso poder, ó nosso Deus *\ne vinde logo nos trazer a salvação! R.\n\n15 Voltai-vos para nós, Deus do universo! †\nOlhai dos altos céus e observai.*\nVisitai a vossa vinha e protegei-a!\n16 Foi a vossa mão direita que a plantou;*\nprotegei-a, e ao rebento que firmastes! R.\n\n18 Pousai a mão por sobre o vosso protegido,*\no filho do homem que escolhestes para vós!\n19 E nunca mais vos deixaremos, Senhor Deus!*\nDai-nos vida, e louvaremos vosso nome! R.\n\n_________________________________________\n\n• Confira nossa melodia para o Canto do Santo Versão voz e Violão 👇 https://www.youtube.com/watch?v=NsKOmrkt5uI\n\n• Colabore com o nosso apostolado!\nPix: 313.383.038-48 (CPF Rodrigo Lima de Carvalho)\n\nDeus te abençoe!\nCompartilhe este vídeo",
+      "autores": [],
+      "referencias": [
+        "Sl 79"
+      ],
+      "links": [
+        {
+          "url": "https://vozliturgica.com.br/cadastro-yt/",
+          "tipo": "Outro (avaliar)",
+          "rotulo": "Participe da aula especial DOMINANDO AGUDOS, no dia 25 de Março às 19h. Faça já a sua inscrição e garanta sua participação:"
+        },
+        {
+          "url": "https://instagram.com/samaramarques.alencar?igshid=Yzg5MTU1MDY=",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Siga-nos no  Instagram 👇"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1dmBDjgd8O9XG3dRKdi6C2j6w79_zYFMo/view?usp=sharing",
+          "tipo": "Partitura+Cifra",
+          "rotulo": "Cifra e Partitura 👇"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=NsKOmrkt5uI",
+          "tipo": "Video",
+          "rotulo": "Confira nossa melodia para o Canto do Santo Versão voz e Violão 👇"
+        }
+      ]
+    },
+    {
+      "id": "mwtLU3_ASvU",
+      "title": "Salmo 79 - Iluminai a vossa face sobre nós, convertei-nos, para que sejamos salvos!",
+      "channel": "Marcela Buback",
+      "desc_len": 816,
+      "descricao": "1º Domingo do Advento Ano B - Antífona de Comunhão\nMissal Romano - Gradual Romanum - Salmo (nova tradução CNBB)\nPartitura e cifra: https://musescore.com/user/508726/scores/6461469\n\nR. Iluminai a vossa face sobre nós, convertei-nos, para que sejamos salvos!\n\n— Ó Pastor de Israel, prestai ouvidos. Vós que sobre os querubins vos assentais, aparecei cheio de glória e esplendor! Despertai vosso poder, ó nosso Deus e vinde logo nos trazer a salvação! R.\n\n— Voltai-vos para nós, Deus do universo! Olhai dos altos céus e observai. Visitai a vossa vinha e protegei-a! Foi a vossa mão direita que a plantou; protegei-a, e ao rebento que firmastes! R.\n\n— Pousai a mão por sobre o vosso protegido, o filho do homem que escolhestes para vós! E nunca mais vos deixaremos, Senhor Deus! Dai-nos vida, e louvaremos vosso nome! R.",
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://musescore.com/user/508726/scores/6461469",
+          "tipo": "Partitura",
+          "rotulo": "Partitura e cifra:"
+        }
+      ]
+    },
+    {
+      "id": "JlVVS06srcE",
+      "title": "SALMO 79 | Iluminai a vossa face sobre nós | 1º Domingo do Advento | Ano B",
+      "channel": "Marcelo Koychi",
+      "desc_len": 271,
+      "descricao": "ILUMINAI A VOSSA FACE SOBRE NÓS\nSalmo 79\n1º Domingo do Advento\n\nPartitura (MSCZ): https://drive.google.com/file/d/16qK2F3a9xhUL3foJ7qN-6Zd_4rn2rbxa\nPartitura (PDF): https://drive.google.com/file/d/1mD3sxzPTgWkYXw9c5-LX-JRRIPmSlTra\nCifras: https://datacifra.com/QuXAHCUXKd",
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://drive.google.com/file/d/16qK2F3a9xhUL3foJ7qN-6Zd_4rn2rbxa",
+          "tipo": "Partitura",
+          "rotulo": "Partitura (MSCZ):"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1mD3sxzPTgWkYXw9c5-LX-JRRIPmSlTra",
+          "tipo": "Partitura",
+          "rotulo": "Partitura (PDF):"
+        },
+        {
+          "url": "https://datacifra.com/QuXAHCUXKd",
+          "tipo": "Cifra",
+          "rotulo": "Cifras:"
+        }
+      ]
+    },
+    {
+      "id": "fEkbwZqCoJY",
+      "title": "SALMO 79 | Iluminai a vossa face sobre nós | 1º Domingo do Advento | Ano B",
+      "channel": "Marcelo Koychi",
+      "desc_len": 271,
+      "descricao": "ILUMINAI A VOSSA FACE SOBRE NÓS\nSalmo 79\n1º Domingo do Advento\n\nPartitura (MSCZ): https://drive.google.com/file/d/1XkdYrXQUEMoVS1hWR5fzN0tE1RvcaMbt\nPartitura (PDF): https://drive.google.com/file/d/1oycj_ZegOuRROTadSYtQdJqok2Ayic2s\nCifras: https://datacifra.com/2pTTawQQje",
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://drive.google.com/file/d/1XkdYrXQUEMoVS1hWR5fzN0tE1RvcaMbt",
+          "tipo": "Partitura",
+          "rotulo": "Partitura (MSCZ):"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1oycj_ZegOuRROTadSYtQdJqok2Ayic2s",
+          "tipo": "Partitura",
+          "rotulo": "Partitura (PDF):"
+        },
+        {
+          "url": "https://datacifra.com/2pTTawQQje",
+          "tipo": "Cifra",
+          "rotulo": "Cifras:"
+        }
+      ]
+    },
+    {
+      "id": "ADTsdmZYLcc",
+      "title": "Iluminai a vossa face sobre nós, convertei-nos para que sejamos salvos! - Salmo 79(80)",
+      "channel": "Marcus Vinícius Lima",
+      "desc_len": 1061,
+      "descricao": "#musicasparamissa #musicaliturgica\n\nMelodia para o Salmo Responsorial, Sl 79(90), proclamado nos seguintes dias:\n- 1º Domingo do Advento (ano B);\n- 4º Domingo do Advento (ano C).\nInscreva-se em nosso canal, compartilhe, comente!\n\nCifra: https://musicasparamissa.com.br/musica/salmo-79-80-iluminai-a-vossa-face-sobre-nos-marcus-lima/\nhttps://www.someliturgia.com.br/marcus-lima/iluminai-a-vossa-face-sobre-nos/1767/cifra\n\nR. Iluminai a vossa face sobre nós,\nconvertei-nos para que sejamos salvos!\n\n1. Ao Pastor de Israel, prestai ouvidos. +\nVós que sobre os querubins vos assentais,*\naparecei cheio de glória e esplendor!\nDespertai vosso poder, ó nosso Deus*\ne vinde logo nos trazer a salvação! \n\n2. Voltai-vos para nós, Deus do universo! +\nOlhai dos altos céus e observai.*\nVisitai a vossa vinha e protegei-a!\nFoi a vossa mão direita que a plantou;*\nprotegei-a, e ao rebento que firmastes!\n\n3. Pousai a mão por sobre o vosso Protegido,*\no filho do homem que escolhestes para vós!\nE nunca mais vos deixaremos, Senhor Deus!*\nDai-nos vida, e louvaremos vosso nome!",
+      "autores": [],
+      "referencias": [
+        "Sl 79"
+      ],
+      "links": [
+        {
+          "url": "https://musicasparamissa.com.br/musica/salmo-79-80-iluminai-a-vossa-face-sobre-nos-marcus-lima/",
+          "tipo": "Cifra",
+          "rotulo": "Cifra:"
+        },
+        {
+          "url": "https://www.someliturgia.com.br/marcus-lima/iluminai-a-vossa-face-sobre-nos/1767/cifra",
+          "tipo": "Cifra",
+          "rotulo": "Cifra: https://musicasparamissa.com.br/musica/salmo-79-80-iluminai-a-vossa-face-sobre-nos-marcus-lima/"
+        }
+      ]
+    },
+    {
+      "id": "FuENIsmKwxo",
+      "title": "Iluminai a vossa face sobre nós - Sl 79",
+      "channel": "Elaine Marchi",
+      "desc_len": 172,
+      "descricao": "Iluminai a vossa face sobre nós - Sl 79\nL.: Lecionário Dominical\nM.: Mons. Valentino Miserachs\nAdapt.: Clayton Dias\n\nVozes: Clayton Dias e Elaine Marchi\nÓrgão: Clayton Dias",
+      "autores": [
+        "Clayton Dias"
+      ],
+      "referencias": [
+        "Sl 79"
+      ],
+      "links": []
+    },
+    {
+      "id": "Yi2lP5Nm6ZY",
+      "title": "Salmo responsorial 79(80) | Iluminai a vossa face sobre nós | 1⁰ domingo do advento - Ano B",
+      "channel": "David Melo",
+      "desc_len": 1210,
+      "descricao": "Link para a partitura com cifras: https://drive.google.com/file/d/1bYZPRZbP3EE4Z3XcA2EGo0Lg6iL99oAE/view?usp=drivesdk\n\nMelodia para o salmo responsorial do 1º (primeiro) Domingo do Advento, no ano B, e do 4º (quarto) Domingo do Advento, no ano C.\n\nSl 79(80),2ac.3b.15-16.18-19 (℟. 4)\nTexto: Lecionário Dominical\nMúsica: José David Melo Costa\n\n℟. Iluminai a vossa face sobre nós,\nconvertei-nos, para que sejamos salvos!\n\n1. Ó Pastor de Israel, prestai ouvidos. †\nVós que sobre os querubins vos assentais, *\naparecei cheio de glória e esplendor!\nDespertai vosso poder, ó nosso Deus *\ne vinde logo nos trazer a salvação! ℟.\n\n2. Voltai-vos para nós, Deus do universo! †\nOlhai dos altos céus e observai.*\nVisitai a vossa vinha e protegei-a!\nFoi a vossa mão direita que a plantou; *\nprotegei-a, e ao rebento que firmastes! ℟.\n\n3. Pousai a mão por sobre o vosso protegido,*\no filho do homem que escolhestes para vós!\nE nunca mais vos deixaremos, Senhor Deus! *\nDai-nos vida, e louvaremos vosso nome! ℟.\n\n\n\n\n\n\n\n\nTodos os direitos reservados.\n\nLiturgia | Música Litúrgica | Canto Litúrgico | Santa Missa | Eucaristia | Celebração | Domingo | Órgão de Tubos | Violão | Piano | Teclado | Igreja Católica | Advento | Natal",
+      "autores": [
+        "José David Melo Costa"
+      ],
+      "referencias": [
+        "Sl 79"
+      ],
+      "links": [
+        {
+          "url": "https://drive.google.com/file/d/1bYZPRZbP3EE4Z3XcA2EGo0Lg6iL99oAE/view?usp=drivesdk",
+          "tipo": "Partitura+Cifra",
+          "rotulo": "Link para a partitura com cifras:"
+        }
+      ]
+    },
+    {
+      "id": "ZweJpBmHr1o",
+      "title": "Iluminai a vossa face sobre nós - Salmo 79(80) - 1º Domingo do Advento (Ano B)",
+      "channel": "Gabriel Gaudêncio - Música Litúrgica",
+      "desc_len": 504,
+      "descricao": "Iluminai a vossa face sobre nós, convertei-nos, para que sejamos salvos - Salmo 79(80)\nSalmo Responsorial - 1º Domingo do Advento (Ano B)\n\nPartitura e cifra: https://drive.google.com/file/d/1hjcP1x6uY_Ulfqv7n_oBgbsC7xZBNmkO\n\nSalmos para os Domingos do Advento (Ano B): https://youtube.com/playlist?list=PLaOPzjk0t3VY&si=E2Kv6IuH6lUAUYlE\n\n#salmo #salmoresponsorial #salmista #liturgia #liturgicacatolica #musicaliturgica #musicacatolica #orgao #orgaodetubos #partituracatolica #gregoriano #cantogregoriano",
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://drive.google.com/file/d/1hjcP1x6uY_Ulfqv7n_oBgbsC7xZBNmkO",
+          "tipo": "Partitura+Cifra",
+          "rotulo": "Partitura e cifra:"
+        },
+        {
+          "url": "https://youtube.com/playlist?list=PLaOPzjk0t3VY&si=E2Kv6IuH6lUAUYlE",
+          "tipo": "Video",
+          "rotulo": "Salmos para os Domingos do Advento (Ano B):"
+        }
+      ]
+    },
+    {
+      "id": "i_APThWePIQ",
+      "title": "SALMO PARA O 1º DOMINGO DO ADVENTO - Ano B - SL 79 - \"Iluminai a vossa face sobre nós\"",
+      "channel": "Zoraia Reimer",
+      "desc_len": 2712,
+      "descricao": "SALMO PARA O 1º DOMINGO DO ADVENTO - Ano B - SL 79 - \"Iluminai a vossa face sobre nós\"\n\n🎸🎹 LINKS COM AS CIFRAS E PARTITURAS GRATUITAS:  \nhttps://drive.google.com/drive/folders/1XkZ2PsL2c5CXrDYELWqTFPsbwgyXvnVt?usp=sharing\n\nSALMO RESPONSORIAL \n1º Domingo do Advento - Ano B (29/11/2026)\nTexto:  Sl 79(80),2ac.3b.15-16.18-19 (R. 4)\nMelodia: Refrão - Zoraia Reimer. Versos no modo gregoriano: VII c2\n\n   C       F                Dm               C  \nR. Iluminai a vossa face sobre nós, \nAm         G                      F                    Dm  C\n   convertei-nos, para que sejamos salvos!\n\n                  Dm                                          C\n1. 2a Ó Pastor de Israel, prestai ouvidos. †\n  Dm                                                     F        G   C\nc Vós que sobre os querubins vos assentais_, *\n  Dm                                      F        G   C          \naparecei cheio de glória e esplendor_!\n  Dm                                            F        G   C\n3b Despertai vosso poder, ó nosso Deus_ *\n  Dm                                     F        G C\ne vinde logo nos trazer a salvação_! R.\n\n            Dm                                                       C\n2. 15 Voltai-vos para nós, Deus do universo! †\n  Dm                                 F        G   C\nOlhai dos altos céus e observai_.*\n Dm                                   F        G   C         \nVisitai a vossa vinha e protegei-a!\n    Dm                                              F         G C\n16 Foi a vossa mão direita que a plantou_;*\n   Dm                                    F          G    C\nprotegei-a, e ao rebento que firmas_tes! R.\n\n                         Dm                                      F       G C\n3. 18 Pousai a mão por sobre o vosso protegido,*\n  Dm                                                       F        G  C\no filho do homem que escolhestes para vós_!\n  Dm                                                            F          G  C\n19 E nunca mais vos deixaremos, Senhor_ Deus_!*\n  Dm                                           F         G  C\nDai-nos vida, e louvaremos vosso nome! R.\n\n#tempodoadvento #salmoiluminaiavossafacesobrenós #converteinos #salmoiluminaiavossaface #salmo1domingodoadvento   #salmodoadvento #musicasparamissa #cantolitúrgico #liturgiadapalavra #cantosparamissa #anob #catolico #musica #ministériodemúsica #coral #jesus #eucaristia #canto #salmista #cifra #tempodoadvento #advento #vemsenhorjesus #cantosparaamissa #musicasparaamissa #anoliturgico #catolico #musica #ministériodemúsica #cifra #cantaramissa #IgrejaCatolica #MusicaCatolica #deus #jesus #orgao #teclado #domingo #tempocomum #liturgiadapalavra #melodiaparaosalmo79 #melodiafácil #salmo79facil",
+      "autores": [],
+      "referencias": [
+        "SL 79",
+        "Sl 79"
+      ],
+      "links": [
+        {
+          "url": "https://drive.google.com/drive/folders/1XkZ2PsL2c5CXrDYELWqTFPsbwgyXvnVt?usp=sharing",
+          "tipo": "Partitura+Cifra",
+          "rotulo": "🎸🎹 LINKS COM AS CIFRAS E PARTITURAS GRATUITAS:"
+        }
+      ]
+    },
+    {
+      "id": "0k3R3k7VEeY",
+      "title": "Iluminai a vossa face sobre nós (Sl 79) – 1º Domingo do Advento – Ano B",
+      "channel": "Paulinas-COMEP - Músicas Litúrgicas",
+      "desc_len": 2023,
+      "descricao": "Inscreva-se no canal de Músicas Litúrgicas da Paulinas-COMEP: https://bit.ly/PaulinasCOMEPMusicasLiturgicas\n\n–\n\nOuça nas plataformas digitais a versão original: https://bfan.link/salmos-para-celebrar-e-rezar-advento-ano-b\n\nOuça a versão em playback: https://bfan.link/salmos-para-celebrar-e-rezar-advento-ano-b-playback\n\nBaixe as letras, partituras e cifras: https://universo.paulinas.com.br/download/letras-cifras-e-partituras-salmos-para-celebrar-e-rezar-advento-ano-b/101\n\n–\n\nIluminai a vossa face sobre nós (Sl 79) – 1º Domingo do Advento – Ano B\n(Padre Agnaldo José)\nMaria do Rosário\n\nIluminai a vossa face sobre nós\nConvertei-nos, para que sejamos salvos! \nIluminai a vossa face sobre nós\nConvertei-nos, para que sejamos salvos! \n\nÓ Pastor de lsrael, prestai ouvidos\nVós que sobre os querubins vos assentais\nAparecei cheio de glória e esplendor! \nAparecei cheio de glória e esplendor! \nDespertai vosso poder, ó nosso Deus\nE vinde logo nos trazer a salvação!\n\nIluminai a vossa face sobre nós\nConvertei-nos, para que sejamos salvos! \n\nVoltai-vos para nós, Deus do universo! \nOlhai dos altos céus e observai\nVisitai a vossa vinha e protegei-a!\nVisitai a vossa vinha e protegei-a!\nFoi a vossa mão direita, que a plantou\nProtegei-a, e ao rebento que firmastes!\n\nIluminai a vossa face sobre nós\nConvertei-nos, para que sejamos salvos! \n\nPousai a mão por sobre o vosso protegido\nO filho do homem que escolhestes para vós!\nE nunca mais vos deixaremos, Senhor Deus!\nDai-nos a vida, e louvaremos vosso nome!\n\nIluminai a vossa face sobre nós\nConvertei-nos, para que sejamos salvos! \n\n–\n\nParticipe do grupo da Paulinas-COMEP sobre Músicas Litúrgicas no Telegram. Acesse:\nhttps://bit.ly/PaulinasCOMEPMusicasLiturgicas-Telegram\n\n–\n\nPAULINAS-COMEP\n0800 70 100 81\nSite: https://universo.paulinas.com.br\nFacebook: https://www.facebook.com/paulinascomep.gravadora\nInstagram: https://instagram.com/paulinascomep\nYouTube: https://www.youtube.com/paulinascomep\nX: https://x.com/paulinascomep\nTikTok: https://www.tiktok.com/@paulinas.comep",
+      "autores": [],
+      "referencias": [
+        "Sl 79"
+      ],
+      "links": [
+        {
+          "url": "https://bit.ly/PaulinasCOMEPMusicasLiturgicas",
+          "tipo": "Outro (avaliar)",
+          "rotulo": "Inscreva-se no canal de Músicas Litúrgicas da Paulinas-COMEP:"
+        },
+        {
+          "url": "https://bfan.link/salmos-para-celebrar-e-rezar-advento-ano-b",
+          "tipo": "Audio/Playback",
+          "rotulo": "Ouça nas plataformas digitais a versão original:"
+        },
+        {
+          "url": "https://bfan.link/salmos-para-celebrar-e-rezar-advento-ano-b-playback",
+          "tipo": "Audio/Playback",
+          "rotulo": "Ouça a versão em playback:"
+        },
+        {
+          "url": "https://universo.paulinas.com.br/download/letras-cifras-e-partituras-salmos-para-celebrar-e-rezar-advento-ano-b/101",
+          "tipo": "Partitura+Cifra",
+          "rotulo": "Baixe as letras, partituras e cifras:"
+        },
+        {
+          "url": "https://bit.ly/PaulinasCOMEPMusicasLiturgicas-Telegram",
+          "tipo": "Outro (avaliar)",
+          "rotulo": "Participe do grupo da Paulinas-COMEP sobre Músicas Litúrgicas no Telegram. Acesse:"
+        },
+        {
+          "url": "https://universo.paulinas.com.br",
+          "tipo": "Partitura+Cifra",
+          "rotulo": "Baixe as letras, partituras e cifras:"
+        },
+        {
+          "url": "https://www.facebook.com/paulinascomep.gravadora",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Facebook:"
+        },
+        {
+          "url": "https://instagram.com/paulinascomep",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Instagram:"
+        },
+        {
+          "url": "https://www.youtube.com/paulinascomep",
+          "tipo": "Video",
+          "rotulo": "YouTube:"
+        },
+        {
+          "url": "https://x.com/paulinascomep",
+          "tipo": "Social (ignorar)",
+          "rotulo": "YouTube: https://www.youtube.com/paulinascomep"
+        },
+        {
+          "url": "https://www.tiktok.com/@paulinas.comep",
+          "tipo": "Social (ignorar)",
+          "rotulo": "TikTok:"
+        }
+      ]
+    },
+    {
+      "id": "Q5XN0gkEiIw",
+      "title": "Aleluia, aleluia - 1º Domingo Advento (Aclamação ao Evangelho)",
+      "channel": "Edições CNBB",
+      "desc_len": 433,
+      "descricao": "Igreja em Oração\n \nCantos para a Celebração da Eucaristia e da Celebração Dominical da Palavra\n \nRealização: Edições CNBB\nCoordenação, editoração eletrônica das partituras, gravação piano e voz: Frei Telles Ramon, O. de M.\n\n\nSiga a Edições CNBB nas redes sociais:\nInstagram: https://www.instagram.com/edicoescnbb/\nFacebook: https://www.facebook.com/edicoescnbb\nX: https://x.com/EDICOESCNBB\nTikTok: https://www.tiktok.com/@edicoescnbb",
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://www.instagram.com/edicoescnbb/",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Instagram:"
+        },
+        {
+          "url": "https://www.facebook.com/edicoescnbb",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Facebook:"
+        },
+        {
+          "url": "https://x.com/EDICOESCNBB",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Facebook: https://www.facebook.com/edicoescnbb"
+        },
+        {
+          "url": "https://www.tiktok.com/@edicoescnbb",
+          "tipo": "Social (ignorar)",
+          "rotulo": "TikTok:"
+        }
+      ]
+    },
+    {
+      "id": "_6YtfsWNn_k",
+      "title": "Aleluia. Mostrai-nos, ó Senhor - Lindberg Pires",
+      "channel": "Leonardo Filgueira",
+      "desc_len": 70,
+      "descricao": "Aclamação ao Evangelho - 1º Domingo do Advento\nMelodia: Lindberg Pires",
+      "autores": [],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "I8czPckFMC8",
+      "title": "ALELUIA - 1º DOMINGO DO ADVENTO - ANO C",
+      "channel": "PN LITURGIA CATÓLICA",
+      "desc_len": 140,
+      "descricao": "PARTITURA: https://musescore.com/user/41070939/scores/7142370?share=copy_link\n\nCURSO DE MUSICA LITÚRGICA - https://go.hotmart.com/W62357783W",
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://musescore.com/user/41070939/scores/7142370?share=copy_link",
+          "tipo": "Partitura",
+          "rotulo": "PARTITURA:"
+        },
+        {
+          "url": "https://go.hotmart.com/W62357783W",
+          "tipo": "Outro (avaliar)",
+          "rotulo": "CURSO DE MUSICA LITÚRGICA -"
+        }
+      ]
+    },
+    {
+      "id": "qiGcvv5sCog",
+      "title": "ALELUIA | Melodia para o Tempo do Advento",
+      "channel": "Willian Damasceno",
+      "desc_len": 676,
+      "descricao": "✅ Pode cantar SEM DÚVIDA e SEM MEDO!\nA referência para a composição deste canto foi a própria Liturgia, em seus textos bíblicos, orações, ritos e antífonas. \n\nAcesse este e outros cantos e músicas organizadas para as Missas de cada dia:\n🌐 https://www.cantodiario.com.br\n\nPartituras, Cifras, Livro, Aulas, Cursos, Formação Litúrgica e outros materiais:\n👉 https://www.williandamasceno.com.br\n\nAcompanhe também no...\n📸 Instagram: https://www.instagram.com/damasceno.will\n📘 Facebook: https://www.facebook.com/damasceno.will\n\n#musicasparamissa #músicalitúrgica #cantoliturgico #salmododia #evangelhododia #liturgia #antifona #hinário #antifonário #missal #partesfixas #comunhão",
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://www.cantodiario.com.br",
+          "tipo": "Cifra",
+          "rotulo": "Acesse este e outros cantos e músicas organizadas para as Missas de cada dia:"
+        },
+        {
+          "url": "https://www.williandamasceno.com.br",
+          "tipo": "Cifra",
+          "rotulo": "Partituras, Cifras, Livro, Aulas, Cursos, Formação Litúrgica e outros materiais:"
+        },
+        {
+          "url": "https://www.instagram.com/damasceno.will",
+          "tipo": "Social (ignorar)",
+          "rotulo": "\udcf8 Instagram:"
+        },
+        {
+          "url": "https://www.facebook.com/damasceno.will",
+          "tipo": "Social (ignorar)",
+          "rotulo": "\udcd8 Facebook:"
+        }
+      ]
+    },
+    {
+      "id": "n3ifeT8c4Os",
+      "title": "Aleluia. Mostrai-nos, ó Senhor - (D.R)",
+      "channel": "Leonardo Filgueira",
+      "desc_len": 108,
+      "descricao": "Aclamação ao Evangelho - 1º Domingo do Advento\nMúsica: D.R\nAnotação e versículo: Frei Telles Ramon, O. de M.",
+      "autores": [
+        "D.R"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "Jmh_mB25sdY",
+      "title": "Aleluia! Mostrai-nos ó Senhor vossa bondade",
+      "channel": "Salmos e Aclamações",
+      "desc_len": 500,
+      "descricao": "ALELUIA, ALELUIA, ALELUIA!\r\n(Aclamação ao Evangelho)\r\nLetra: Lecionário Semanal\r\nMúsica: D.R.\r\n\r\nTom: A\r\n(Gravado em Si Maior – Capotraste 2ª Casa)\r\n\r\n      A       F#m       D       E \r\nAlelu_____ia,    alelu___ia!\r\n      A       F#m       D       A\r\nAlelu_____ia,    alelu___ia!\r\n                 \r\nA                                                            E\r\n    Mostrai-nos, ó Senhor vossa bondade \r\nBm                                                    E\r\n    e a vossa salvação nos concedei!",
+      "autores": [
+        "D.R."
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "ARYTamgZdak",
+      "title": "ALELUIA... Mostrai-nos, ó Senhor (CIFRAS na Descrição)",
+      "channel": "Canto Arquidiocese de Goiânia",
+      "desc_len": 481,
+      "descricao": "MATERIAL PRODUZIDO COM A AUTORIZAÇÃO DA CONFERÊNCIA NACIONAL DOS BISPOS DO BRASIL (CNBB)\n\nGRAVAÇÃO COM FINALIDADE PASTORAL E DIDÁTICA – SEM FINS LUCRATIVOS\n\nAutoria: Recolhido nos EUA\n\nCIFRAS:\n\nE          B7    F#m    E         B7     E\nALELUIA, /  A_____LE___LUI___A!  (BIS)\n\nC#m                                                   G#m            \n    Mostrai-nos, ó Senhor, vossa bondade\nA                                                      B7\n   e a vossa salvação nos concedei!",
+      "autores": [
+        "Recolhido nos EUA"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "SkGF_3gQWiI",
+      "title": "ACLAMAÇÃO 1º DOMINGO DO ADVENTO  Anos A/B/C (Opção com 2 melodias)",
+      "channel": "Cindy Ferrarezi",
+      "desc_len": 1112,
+      "descricao": "Neste vídeo trago o Canto de aclamação ao evangelho  que será cantado no  1º domingo de advento anos A, B e C. \n\nNo meu site:https://cindyferrarezi.com você encontra letra completa, cifrada e também pode trocar a tonalidade utilizando o recurso do próprio site, além de encontrar REPERTÓRIO COMPLETO  para missa. \n\nA cifra deste canto você encontra no link  seguinte: https://cindyferrarezi.com/2021/11/15/musicas-1o-domingo-do-advento-ano-c/\n\nO REPERTÓRIO COMPLETO para missas neste link: https://cindyferrarezi.com/musica-para-missa-missa-de-domingo-missa-igreja-catolica/\n\n\nPARTICIPE grupos do do WhatsApp, Telegram e me siga-me em minha página no Facebook e no meu Instagram e todo meu conteúdo na internet. \nEncontre tudo neste link: https://cindyferrarezi.com/meus-lugares-na-internet/\n____________\n\n\nCOMPARTILHE ESSE VÍDEO: https://youtu.be/SkGF_3gQWiI\n\nInscreva-se no canal. Clique no link abaixo: \nhttps://goo.gl/aBQkbd\n\nCurta minha página no Facebook: \nhttps://www.facebook.com/Cindy-Ferrarezi\n\nSiga-me no meu Instagram:\nhttps://www.instagram.com/cindyferrarezi\n\n\n#cindyferrarezi #salmo #cantoparamissa",
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://cindyferrarezi.com",
+          "tipo": "Outro (avaliar)",
+          "rotulo": "No meu site:"
+        },
+        {
+          "url": "https://cindyferrarezi.com/2021/11/15/musicas-1o-domingo-do-advento-ano-c/",
+          "tipo": "Cifra",
+          "rotulo": "A cifra deste canto você encontra no link  seguinte:"
+        },
+        {
+          "url": "https://cindyferrarezi.com/musica-para-missa-missa-de-domingo-missa-igreja-catolica/",
+          "tipo": "Outro (avaliar)",
+          "rotulo": "O REPERTÓRIO COMPLETO para missas neste link:"
+        },
+        {
+          "url": "https://cindyferrarezi.com/meus-lugares-na-internet/",
+          "tipo": "Outro (avaliar)",
+          "rotulo": "Encontre tudo neste link:"
+        },
+        {
+          "url": "https://youtu.be/SkGF_3gQWiI",
+          "tipo": "Video",
+          "rotulo": "COMPARTILHE ESSE VÍDEO:"
+        },
+        {
+          "url": "https://goo.gl/aBQkbd",
+          "tipo": "Outro (avaliar)",
+          "rotulo": "Inscreva-se no canal. Clique no link abaixo:"
+        },
+        {
+          "url": "https://www.facebook.com/Cindy-Ferrarezi",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Curta minha página no Facebook:"
+        },
+        {
+          "url": "https://www.instagram.com/cindyferrarezi",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Siga-me no meu Instagram:"
+        }
+      ]
+    },
+    {
+      "id": "rMLvjeYgdUY",
+      "title": "Aleluia! Mostrai-Nos, Ó Senhor, Vossa Bondade",
+      "channel": "Liturgia & Música Ipeúna",
+      "desc_len": 412,
+      "descricao": "Paróquia Nossa Senhora da Conceição - Ipeúna-SP\nIgreja Matriz - 1º Domingo do Advento - 01/12/2024\n\nAclamação antes da Proclamação do Evangelho\nAleluia, É Preciso Ficar Vigilante\nLetra: Lecionário Dominical\nMúsica: Vanessa Piaz\n\nAleluia, aleluia, aleluia. (bis)\n\nMostrai-nos, ó Senhor, vossa bondade\ne a vossa salvação nos concedei!\n\n#IgrejaCatólica #MúsicasCatólicas #Missa #Liturgia #Aleluia #Aclamação #Ipeúna",
+      "autores": [
+        "Vanessa Piaz"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "DC-zTw_bzsw",
+      "title": "Aleluia! Mostrai nos, ó Senhor, vossa bondade",
+      "channel": "Eduardo Pinzon",
+      "desc_len": 187,
+      "descricao": "Áudio da Arquidiocese de Porto Alegre, sem fins lucrativos\n\nGrupo de whatsapp da música litúrgica no Brasil: https://chat.whatsapp.com/JzkZBVWilC5CJ9jWORR1rC?mode=ems_copy_t\n_____\n#música",
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://chat.whatsapp.com/JzkZBVWilC5CJ9jWORR1rC?mode=ems_copy_t",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Grupo de whatsapp da música litúrgica no Brasil:"
+        }
+      ]
+    },
+    {
+      "id": "Mr1DMFrmSsk",
+      "title": "Aleluia (Paul Décha)",
+      "channel": "Elaine Marchi",
+      "desc_len": 377,
+      "descricao": "Missa do 1° Domingo do Advento\n\nAleluia\nL.: Lecionário Dominical\nM. e A. (ref): Paul Décha (1928 - 1996)\nA. (vers.): Pe. António Cartageno\nCoda e Intro: Massimo Palombella\nAdapt.: Clayton Dias\n\nCoro da Arquidiocese de Campinas\nClayton Dias, regente\nAna Carolina Sacco, organista\n\nCatedral Metropolitana Nossa Senhora da Conceição\nCampinas (SP) – Brasil, 02 de dezembro de 2018.",
+      "autores": [
+        "Clayton Dias"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "uCUnARZPyHE",
+      "title": "Maranatá! Vinde, Senhor Jesus (Apresentação das Oferendas)",
+      "channel": "Edições CNBB",
+      "desc_len": 433,
+      "descricao": "Igreja em Oração\n \nCantos para a Celebração da Eucaristia e da Celebração Dominical da Palavra\n \nRealização: Edições CNBB\nCoordenação, editoração eletrônica das partituras, gravação piano e voz: Frei Telles Ramon, O. de M.\n\n\nSiga a Edições CNBB nas redes sociais:\nInstagram: https://www.instagram.com/edicoescnbb/\nFacebook: https://www.facebook.com/edicoescnbb\nX: https://x.com/EDICOESCNBB\nTikTok: https://www.tiktok.com/@edicoescnbb",
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://www.instagram.com/edicoescnbb/",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Instagram:"
+        },
+        {
+          "url": "https://www.facebook.com/edicoescnbb",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Facebook:"
+        },
+        {
+          "url": "https://x.com/EDICOESCNBB",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Facebook: https://www.facebook.com/edicoescnbb"
+        },
+        {
+          "url": "https://www.tiktok.com/@edicoescnbb",
+          "tipo": "Social (ignorar)",
+          "rotulo": "TikTok:"
+        }
+      ]
+    },
+    {
+      "id": "RdvWi6iN1sg",
+      "title": "Coral Palestrina - Apresentação das oferendas (É dom de amor) - Missa do Advento",
+      "channel": "Paulinas-COMEP",
+      "desc_len": 447,
+      "descricao": "Inscreva-se no canal da Paulinas-COMEP: http://bit.ly/PaulinasCOMEPYouTube\n\n--\n\nO álbum \"Mestre onde estás” está disponível nas plataformas digitais: https://bfan.link/mestre-onde-estas\n\n--\n\n\n--\n\nPAULINAS-COMEP \nSite: http://www.paulinas.org.br/comep\nFacebook: https://www.facebook.com/paulinascomep.gravadora\nInstagram: https://instagram.com/paulinascomep \nYouTube: https://www.youtube.com/paulinascomep\nTwitter: https://twitter.com/paulinascomep",
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "http://bit.ly/PaulinasCOMEPYouTube",
+          "tipo": "Outro (avaliar)",
+          "rotulo": "Inscreva-se no canal da Paulinas-COMEP:"
+        },
+        {
+          "url": "https://bfan.link/mestre-onde-estas",
+          "tipo": "Audio/Playback",
+          "rotulo": "O álbum \"Mestre onde estás” está disponível nas plataformas digitais:"
+        },
+        {
+          "url": "http://www.paulinas.org.br/comep",
+          "tipo": "Outro (avaliar)",
+          "rotulo": "Site:"
+        },
+        {
+          "url": "https://www.facebook.com/paulinascomep.gravadora",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Facebook:"
+        },
+        {
+          "url": "https://instagram.com/paulinascomep",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Instagram:"
+        },
+        {
+          "url": "https://www.youtube.com/paulinascomep",
+          "tipo": "Video",
+          "rotulo": "YouTube:"
+        },
+        {
+          "url": "https://twitter.com/paulinascomep",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Twitter:"
+        }
+      ]
+    },
+    {
+      "id": "ch4f7ms9N0Y",
+      "title": "Muito suspira, por ti",
+      "channel": "Cantos do Hinário Litúrgico da CNBB - Topic",
+      "desc_len": 271,
+      "descricao": "Provided to YouTube by Paulus Digital\n\nMuito suspira, por ti · Cantos do Hinário Litúrgico da CNBB\n\nLiturgia, Vol.14 (Advento Anos B e C)\n\n℗ Paulus digital\n\nReleased on: 2004-06-18\n\nComposer: Geraldo Leite Bastos\nLyricist: Geraldo Leite Bastos\n\nAuto-generated by YouTube.",
+      "autores": [
+        "Geraldo Leite Bastos"
+      ],
+      "referencias": [],
+      "links": []
+    },
+    {
+      "id": "FJF97BAk77k",
+      "title": "APRESENTAÇÃO DOS DONS - 1º DOMINGO DO ADVENTO",
+      "channel": "PN LITURGIA CATÓLICA",
+      "desc_len": 139,
+      "descricao": "PARTITURA: https://musescore.com/user/41070939/scores/7142391?share=copy_link\n\nCURSO DE MUSICA LITÚRGICA: https://go.hotmart.com/W62357783W",
+      "autores": [],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://musescore.com/user/41070939/scores/7142391?share=copy_link",
+          "tipo": "Partitura",
+          "rotulo": "PARTITURA:"
+        },
+        {
+          "url": "https://go.hotmart.com/W62357783W",
+          "tipo": "Outro (avaliar)",
+          "rotulo": "CURSO DE MUSICA LITÚRGICA:"
+        }
+      ]
+    },
+    {
+      "id": "kUyWhVltaLU",
+      "title": "1º DOMINGO DO ADVENTO | Apresentação das Oferendas",
+      "channel": "Angelo La Serra",
+      "desc_len": 752,
+      "descricao": "Partitura: https://drive.google.com/file/d/1u6TEjwEBUgKNxrgnVrbvFy37F8OoG1xb/\n\nNa página do Instagram você encontra formação e um conteúdo especial. Siga: https://www.instagram.com/liturgia.musica\n\nTexto: Gradual Romano\nTradução: Liturgia das Horas\nMúsica: Angelo La Serra\n\nSalmo 24(25)\nR. 1 Senhor meu Deus, a vós elevo a minha alma,\n 2 em vós confio: que eu não seja envergonhado\n nem triunfem sobre mim os inimigos!\n 3 Pois não se envergonha quem em vós põe a esperança!\n\n= 5 Vossa verdade me oriente e me conduza, †\n    porque sois o Deus da minha salvação; *\n    em vós espero, ó Senhor, todos os dias! R.\n\n= 16 Voltai-vos para mim, tende piedade, †\n    20 Defendei a minha vida e libertai-me; *\n    em vós confio, que eu não seja envergonhado! R.",
+      "autores": [
+        "Angelo La Serra"
+      ],
+      "referencias": [],
+      "links": [
+        {
+          "url": "https://drive.google.com/file/d/1u6TEjwEBUgKNxrgnVrbvFy37F8OoG1xb/",
+          "tipo": "Partitura",
+          "rotulo": "Partitura:"
+        },
+        {
+          "url": "https://www.instagram.com/liturgia.musica",
+          "tipo": "Social (ignorar)",
+          "rotulo": "Na página do Instagram você encontra formação e um conteúdo especial. Siga:"
+        }
+      ]
+    }
+  ]
+}

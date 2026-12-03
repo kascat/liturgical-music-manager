@@ -24,7 +24,7 @@ Query params:
 - `busca` — nome, artistas (JSON), fonteBiblica. **Acento-insensível** (normaliza em
   memória, ex.: `amem` encontra `Amém`).
 - `rascunho` (`true|false`) — filtro administrativo; **não** deve ser usado por telas públicas.
-- `sugestao` (`true|false`).
+- `sugestao` (`true|false`) — front **“Sem cifra (SC)”**; a busca pública não o usa como filtro.
 - `naoListar` (`true|false`) — as telas públicas enviam `false`.
 - `diaId` — filtro por dia litúrgico (relação `CantoDia`).
 - `tempo` — `tempos` OU `genericoTempos` (JSON contains token; `tempos` é legado).
@@ -79,7 +79,10 @@ Rota otimizada da tela do dia.
   `CantoDia.anos` (A/B/C) e `CantoDia.paridades` (Par/Ímpar). Vazio ou todos = passa;
   caso contrário, o valor precisa conter o ano litúrgico / a paridade da data. As duas
   dimensões são aplicadas em **AND**.
-- Agrupa por momento com prioridade: **0 = dia**, **1 = semana**, **2 = genérico do tempo**.
+- Agrupa por momento com prioridade: **0 = dia/conteúdo**, **1 = Comum**, **2 = semana**,
+  **3 = genérico do tempo**.
+- Cantos ligados a `CantoConteudo` só entram se o **ciclo** (A/B/C ou `*`) e o **ferial**
+  (I/II ou `*`) do item baterem com a data.
 - Ordena grupos pela ordem de `MOMENTOS` (constantes).
 - **Tags de origem**: canto do dia mostra o nome do dia e, quando houver restrição,
   `" - Ano: ..."` (ex.: `Domingo da Páscoa - Ano: A, C`; `Segunda-feira ... - Ano: Par`).
@@ -101,25 +104,35 @@ são usados só no servidor para montar `grupos`.
 ### `GET /api/dia/conteudo?data=YYYY-MM-DD[&dia=slug][&usarComum=slug][&variante=missal|gradual|gradual_simplex]`
 Liturgia do dia (conteúdo do BD `DiaConteudo`).
 - Garante o ano gerado (lazy) e resolve os dias da data em `Calendario`.
-- `dia` escolhe um dia específico (senão o de maior `ordemDestaque`).
+- **Sem `dia`** = **modo “dia” (Missa do dia)**: antífonas/orações do dia de maior
+  prioridade + leituras/salmo/ aclamação/evangelho da féria quando o principal é uma
+  **memória obrigatória** e há uma féria na mesma data (ex.: Santo André em 24/11). Em
+  solenidade/festa/domingo, tudo vem do principal.
+- **Com `dia`** = **modo “próprio”**: mostra **somente** a liturgia daquele dia (próprio +
+  Comum + herança féria→domingo), **sem** misturar com o principal.
 - Regras: **próprio do dia > Comum (`categorias`) > herança féria→domingo** (só antífonas/orações).
 - `usarComum` troca o Comum padrão (validado contra `categorias`).
 - Filtra `ciclo` (A/B/C), `ferial` (I/II) e `contextoTempo` (ex.: pascal) da data.
 - Ordena por `slot` (inclui Vigília Pascal: 7 leituras/salmos/orações, Epístola, Evangelho e extras).
 - **Não** retorna mídia (`video`/`melodia`/`partitura`); isso é do cadastro de cantos.
-- Itens mesclados trazem `origem` (`proprio|comum|domingo|principal|ad_libitum`) e
+- Itens mesclados trazem `origem` (`proprio|comum|domingo|ferial|principal|ad_libitum`) e
   `fonte_reaproveitada_slug`; textos de Comum têm `(Nome)`/`(N.)` substituídos.
-- Quando o `dia` selecionado não é o de maior prioridade, os itens faltantes (leituras,
-  salmos etc.) são preenchidos pelo **dia principal** (`origem='principal'`).
+- `modo` indica `dia` (Missa do dia) ou `proprio` (dia escolhido); `mistura` traz
+  `{ leiturasSlug, leiturasNome }` quando as leituras vêm da féria.
+- No modo `proprio` **não** há preenchimento pelo dia principal: cada dia mostra só a sua
+  liturgia (própria/Comum). No modo `dia`, a mistura é explícita (`origem='ferial'` para as
+  leituras da féria), sem duplicar itens do principal.
+- `dias[].itens` é a contagem de `DiaConteudo` do dia (a UI usa para não oferecer dia vazio).
 - `dimensoes.ciclo`/`dimensoes.ferial` indicam se o dia realmente varia em A/B/C e/ou
   Par/Ímpar (para a UI exibir só o badge cabível).
 
 Resposta:
 ```ts
 {
-  data, ciclo, ferial, tempo, diaPrincipal, principal, principalNome,
+  data, ciclo, ferial, tempo, modo, diaPrincipal, principal, principalNome,
+  mistura: null | { leiturasSlug, leiturasNome },
   dimensoes: { ciclo: boolean, ferial: boolean },
-  dias: [{ slug, nome, tipo, ordemDestaque, categorias, comumPadrao, nomeCurto }],
+  dias: [{ slug, nome, tipo, ordemDestaque, cor, categorias, comumPadrao, nomeCurto, itens }],
   mesclado: [{ slot, tipo, ordem, opcao, variante, uso, forma, contextoTempo, ciclo, ferial,
                referencia, titulo, refrao, texto, textoLatim, fonte,
                diaSlug, diaNome, origem, fonte_reaproveitada_slug }],

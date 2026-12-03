@@ -62,3 +62,28 @@
 
 **Usar** para **antífonas do Gradual, referências e melodias/partituras**. **Não descartar.** Não usar
 como fonte de texto integral quando mascarado; não usar para leituras/orações.
+
+## 7. Importador de melodias → cantos (2026-11-28)
+
+- **Script:** `scripts/importar-gradualromano.ts` (`npm run cantos:gradual -- --dias=... [--apply]`).
+- **Entrada:** os JSONs de trabalho `data/liturgia/conteudo/dias/<slug>.json`:
+  - `antifona_entrada` (variante `gradual`) → `melodia`;
+  - `antifona_ofertorio` → `melodia`;
+  - `antifona_comunhao` (variante `gradual`) → `melodia`;
+  - `salmo_1` → `video` (YouTube do PT).
+- **Como lê a página:** a página é Next.js; o objeto público fica no `self.__next_f` (JSON SSR) em
+  `selectedItem`, com `celebration`, `itemType`, `variants` (texto/referência mascarados) e
+  **`melodies`** (`youtubeVideoId`, `scoreUrl`, `chordSheetUrl`, `composers`, `languageVersion`).
+- **Regras de vínculo:**
+  - antífonas da **página do domingo** (`1o-domingo-do-advento-*-abc`): `CantoDia` no domingo +
+    `Canto.semanas=["advento-1"]` (o **Gradual** do domingo vale nas férias);
+  - páginas com **sufixo de dia** (`-quarta-feira`, `-sexta-feira`, …): `CantoDia` **só no dia**;
+  - antífonas de **santo** (ex.: `sao-francisco-xavier-*`): `CantoDia` no santo;
+  - **salmo do PT**: canto com `momentos=["Salmo"]`, `CantoDia` no dia e `CantoConteudo` no
+    `salmo_1` (domingo: `anos` A/B/C pelo ciclo; férias: sem restrição).
+  - vínculo ao item litúrgico via `CantoConteudo` (slot `antifona_*` gradual / `salmo_1`).
+- **Dados aproveitados:** vídeo YouTube, compositores, partitura (`scoreUrl`), cifra
+  (`chordSheetUrl`) e links de partitura/cifra da descrição do YouTube.
+- **Flags:** novos cantos entram com `naoListar=true`, `rascunho=true`, `sugestao=true` (revisão).
+- **Cobertura:** colaborativa; se a página não tiver melodias (ex.: Santo André em 2026-11-28),
+  o script não cria canto e não falha.

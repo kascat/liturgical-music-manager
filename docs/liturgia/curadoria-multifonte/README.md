@@ -8,7 +8,8 @@
 > Fase 2/3 em andamento. **Pronto para a IA externa começar** por [`COMECE-AQUI.md`](COMECE-AQUI.md).
 >
 > **A pasta é autossuficiente.** Tudo o que a IA precisa está aqui: os JSONs de trabalho, as fontes
-> brutas do PT, as regras, o mapeamento, o inventário de ocorrências e um snapshot do código do
+> brutas (Pocket Terço HTML, Lecionários pt-PT e IGMR) em `dados/fontes/` — **locais e ignoradas
+> pelo git** —, as regras, o mapeamento, o inventário de ocorrências e um snapshot do código do
 > sistema (para consulta). **Não é necessário acessar nenhuma pasta externa.**
 >
 > **O sistema permanece intocado.** A cópia de trabalho do canônico está em `dados/dias/` +

@@ -1,0 +1,98 @@
+{
+  "slug": "santa-catarina-de-alexandria-virgem-e-martir",
+  "nome": "Santa Catarina de Alexandria, virgem e mártir",
+  "atualizadoEm": "2026-11-24",
+  "categorias": [
+    "comum-martires",
+    "comum-virgens"
+  ],
+  "itens": [
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 0,
+      "opcao": 0,
+      "variante": "",
+      "uso": "",
+      "forma": "",
+      "contextoTempo": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Ap 21, 5-7",
+      "titulo": "Primeira Leitura",
+      "refrao": null,
+      "texto": "Leitura do Apocalipse de são João\nDisse Aquele que estava sentado no trono:\n«Vou renovar todas as coisas».\nDisse-me ainda:\n«Escreve, porque estas palavras são dignas de fé e verdadeiras.\nTudo foi realizado.\nEu sou o Alfa e o Ómega, o Princípio e o Fim.\nÀquele que tem sede darei a beber gratuitamente\nda fonte da água viva.\nO vencedor receberá esta herança;\nEu serei seu Deus e ele será meu filho».\nPalavra do Senhor.",
+      "textoLatim": null,
+      "fonte": "liturgia.pt",
+      "fonteId": "7_15_Martires.pdf p. 469",
+      "observacao": "Texto provisório pt-PT (Lecionário Liturgia.pt); conferir CNBB/PT-BR. Fonte para leituras/salmo/aclamação/evangelho."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 0,
+      "opcao": 0,
+      "variante": "",
+      "uso": "",
+      "forma": "",
+      "contextoTempo": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 123 (124), 2-3.4-5.7b-8",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Como pássaro liberto do laço dos caçadores, a nossa vida foi salva pelo Senhor.",
+      "texto": "(R. cf. 7 ou Sl 141 (142), 7c)\n\nRefrão: Como pássaro liberto do laço dos caçadores,\na nossa vida foi salva pelo Senhor.\n\nOu: O Senhor nos liberta daqueles que nos perseguem.\nSe o Senhor não estivesse connosco,\nos homens que se levantaram contra nós\nter-nos-iam devorado vivos, no furor da sua ira.\n\nAs águas ter-nos-iam afogado,\na torrente teria passado sobre nós:\nsobre nós teriam passado as águas impetuosas.\nQuebrou-se a armadilha e nós ficámos livres.\nA nossa proteção está no nome do Senhor,\nque fez o céu e a terra.",
+      "textoLatim": null,
+      "fonte": "liturgia.pt",
+      "fonteId": "7_15_Martires.pdf p. 464",
+      "observacao": "Texto provisório pt-PT (Lecionário Liturgia.pt); conferir CNBB/PT-BR. Fonte para leituras/salmo/aclamação/evangelho."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "opcao": 0,
+      "variante": "",
+      "uso": "",
+      "forma": "",
+      "contextoTempo": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Tg 1, 12",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia",
+      "texto": "Feliz de quem suporta com paciência a provação,\nporque, vencida a prova, receberá a coroa da vida.\nRefrão",
+      "textoLatim": null,
+      "fonte": "liturgia.pt",
+      "fonteId": "7_15_Martires.pdf p. 480",
+      "observacao": "Texto provisório pt-PT (Lecionário Liturgia.pt); conferir CNBB/PT-BR. Fonte para leituras/salmo/aclamação/evangelho."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "opcao": 0,
+      "variante": "",
+      "uso": "",
+      "forma": "",
+      "contextoTempo": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 10, 28-33",
+      "titulo": "Evangelho",
+      "refrao": null,
+      "texto": "Naquele tempo, disse Jesus aos seus apóstolos:\n«Não temais os que matam o corpo,\nmas não podem matar a alma.\nTemei antes Aquele que pode lançar na geena a alma e o corpo.\nNão se vendem dois passarinhos por uma moeda?\nE nem um deles cairá por terra\nsem consentimento do vosso Pai.\nAté os cabelos da vossa cabeça estão todos contados.\nPortanto, não temais:\nvaleis muito mais do que todos os passarinhos.\nA todo aquele que se tiver declarado por Mim\ndiante dos homens\ntambém Eu Me declararei por ele\ndiante do meu Pai que está nos céus.\n\nEVANGELHO                            481\n\nMas àquele que Me negar diante dos homens,\ntambém Eu o negarei\ndiante do meu Pai que está nos céus».\nPalavra da salvação.\n\nALELUIA                                                     2Cor 1, 3b-4a\n\nRefrão: Aleluia.\t\t\t              Repete-se\nBendito seja Deus, Pai de misericórdia\ne Deus de toda a consolação,\nque nos conforta em todas as tribulações.        Refrão",
+      "textoLatim": null,
+      "fonte": "liturgia.pt",
+      "fonteId": "7_15_Martires.pdf p. 480-481",
+      "observacao": "Texto provisório pt-PT (Lecionário Liturgia.pt); conferir CNBB/PT-BR. Fonte para leituras/salmo/aclamação/evangelho."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-11-24",
+      "slot": "leitura/salmo/aclamacao/evangelho",
+      "descricao": "Leituras próprias adicionadas do Lecionário Liturgia.pt (pt-PT), com base nas referências da celebração; texto provisório, conferir CNBB/PT-BR."
+    }
+  ]
+}

@@ -91,12 +91,21 @@ marque-o como ✅ e mova o arquivo para `docs/plans/concluidos/`.
       [`cadastro-automatico-cantos/`](cadastro-automatico-cantos/README.md).
 - [x] **Estrutura de liturgia, Comuns e conteúdo por dia**: `DiaConteudo`,
       `CantoConteudo`, Comuns, motor/resolver, API `/api/dia/conteudo`, UI de seleção,
-      importador/validador v3; amostra de 17 dias + 7 Comuns (272 itens). Conteúdo
+      importador/validador v3; amostra de 23 dias + 7 Comuns (362 itens). Conteúdo
       completo ainda não importado. Ver [`liturgia-comuns-e-vinculos.md`](liturgia-comuns-e-vinculos.md).
-- [ ] **Revisão completa dos cantos das duas importações (33º + Cristo Rei)**: 205 cantos
+- [x] **Fontes locais e santos da 34ª semana**: PDFs do Lecionário/IGMR e HTMLs do PT
+      movidos para `docs/liturgia/curadoria-multifonte/dados/fontes/` (ignorados e documentados);
+      santos/memórias da 34ª semana importados (Cecília, Clemente, Columbano, André, Catarina)
+      com leituras próprias (pt-PT provisório) + Comum; auditoria de semana e sem mistura no
+      seletor. Ver [`liturgia-santos-34-semana.md`](liturgia-santos-34-semana.md).
+- [x] **Revisão de Cristo Rei + 34ª semana**: 87 próprios, 29 genéricos, #318 na 34ª
+      semana (Ano A), 0 incertos; 37 cifras e 141 vínculos de conteúdo. Ver
+      [`revisao-cristo-rei-34-2026-11-24.md`](cadastro-automatico-cantos/dados/revisao-cristo-rei-34-2026-11-24.md).
+- [ ] **Revisão completa dos cantos das duas importações (33º + Cristo Rei)**: 206 cantos
       únicos — liturgia, título, autores, momento, descrição, letra/cifra, links,
-      ano/paridade e flags; 10 incertos, 11 sem vídeo e 186 com vídeo e cifra vazia.
-      Handoff: [`cadastro-automatico-cantos/revisao-completa-33-cristo-rei.md`](cadastro-automatico-cantos/revisao-completa-33-cristo-rei.md).
+      ano/paridade e flags; ainda restam 7 sem vídeo e cifras/letras não disponíveis nas
+      descrições, além da revisão integral do 33º. Handoff:
+      [`cadastro-automatico-cantos/revisao-completa-33-cristo-rei.md`](cadastro-automatico-cantos/revisao-completa-33-cristo-rei.md).
 - [ ] Importação de cantos via `.docx`.
 - [ ] Editor rich text para cifras (mantendo monospace do Word) — hoje é `contenteditable`
       com negrito apenas.
@@ -178,7 +187,7 @@ marque-o como ✅ e mova o arquivo para `docs/plans/concluidos/`.
       Virgens** (dias referenciam Comuns) + **vínculo do canto ao Comum** e **vínculo por
       ano par/ímpar** — **🔶 parcial (2026-11-24)**: schema `DiaConteudo`/`CantoConteudo`/
       `categorias`, importador/validador, API `GET /api/dia/conteudo` e bloco inicial na tela
-      do dia implementados e testados com **8 dias + 7 Comuns = 199 itens** (Vigília Pascal,
+      do dia implementados e testados com **23 dias + 7 Comuns = 362 itens** (Vigília Pascal,
       Natal, Comum, herança féria→domingo). Falta **revisar/importar todo o conteúdo** e a
       UI completa. Plano: [`liturgia-comuns-e-vinculos.md`](liturgia-comuns-e-vinculos.md) e
       [`liturgia-conteudo-local.md`](liturgia-conteudo-local.md).

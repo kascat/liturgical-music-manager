@@ -56,7 +56,11 @@
           </label>
           <label class="checkbox-label">
             <input v-model="soSugestoes" type="checkbox" @change="pagina = 1; carregar()" />
-            <span>Sugestões</span>
+            <span>Sem cifra (SC)</span>
+          </label>
+          <label class="checkbox-label">
+            <input v-model="soNaoListados" type="checkbox" @change="pagina = 1; carregar()" />
+            <span>Não listado (NL)</span>
           </label>
         </div>
         <div class="filtros-acoes">
@@ -98,9 +102,12 @@
               <span v-if="!parseJsonArray(canto.momentos).length">—</span>
             </td>
             <td>
-              <span v-if="canto.sugestao" class="badge-sugestao">Sugestão</span>
-              <span v-else-if="canto.rascunho" class="badge-pendente">Pendente</span>
-              <span v-else class="badge-ok">OK</span>
+              <span v-if="!canto.rascunho && !canto.sugestao && !canto.naoListar" class="badge-ok">Ok</span>
+              <span v-else class="status-badges">
+                <span v-if="canto.rascunho" class="badge-p" title="Pendente">P</span>
+                <span v-if="canto.sugestao" class="badge-sc" title="Sem cifra">SC</span>
+                <span v-if="canto.naoListar" class="badge-nl" title="Não listado">NL</span>
+              </span>
             </td>
             <td>
               <div class="td-acoes">
@@ -140,6 +147,7 @@ const route = useRoute()
 const busca = ref('')
 const soRascunhos = ref(route.query.rascunho === 'true')
 const soSugestoes = ref(false)
+const soNaoListados = ref(false)
 const loading = ref(true)
 const pagina = ref(1)
 const porPagina = 20
@@ -166,6 +174,7 @@ async function carregar() {
       busca: busca.value || undefined,
       rascunho: soRascunhos.value ? 'true' : undefined,
       sugestao: soSugestoes.value ? 'true' : undefined,
+      naoListar: soNaoListados.value ? 'true' : undefined,
       diaId: filtroDiaId.value || undefined,
       tempo: filtroTempo.value || undefined,
       momento: filtroMomento.value || undefined,
@@ -213,6 +222,7 @@ function limparFiltros() {
   busca.value = ''
   soRascunhos.value = false
   soSugestoes.value = false
+  soNaoListados.value = false
   filtroDiaId.value = null
   filtroTempo.value = ''
   filtroMomento.value = ''
@@ -238,4 +248,5 @@ useHead({ title: 'Cantos' })
 .cantos-tabela { min-width: 500px; }
 tr.rascunho { background: #fffbf0; }
 .td-meta .tag { margin-right: 0.2rem; }
+.status-badges { display: inline-flex; align-items: center; gap: 0.2rem; }
 </style>
