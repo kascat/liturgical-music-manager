@@ -37,6 +37,10 @@ pequenos, com atenção e rastreabilidade.
 10. **Cada dia litúrgico tem sua liturgia**: santo/memória não mistura com a féria nem com
    outra celebração da mesma data. Use o seletor para cada um; o motor não usa fallback do
    principal para santos/memórias.
+11. **PT local × online:** use o HTML local (`docs/liturgia/curadoria-multifonte/dados/fontes/pocketterco/html/`,
+   até 2026-12-05) para datas cobertas. Para **datas atuais/novas** fora da cobertura, busque
+   atualizado no site do PT e **salve o HTML localmente** (nos dois espelhos + manifesto)
+   **antes** de extrair — ver `INSTRUCOES.md` §2.1. Nunca extraia sem a fonte salva.
 
 ## Entradas
 
@@ -256,7 +260,9 @@ Para cada canto, usar a **liturgia do dia** + o momento/seção + o texto/crédi
    se a antífona/leitura é daquele dia e **de qual ciclo**; vincule ao dia citado com
    `anos` só quando for próprio do ciclo; anote em `nota` se em dúvida.
 4. **Letra/cifra:** se a descrição tiver a **letra** (mesmo sem acordes), grave em `cifra`;
-   registre em `nota` “extraída da descrição; conferir formatação/tonalidade”.
+   registre em `nota` “extraída da descrição; conferir formatação/tonalidade”. **Delimite**
+   os textos: não copie a seção seguinte (salmo, aclamação, próxima leitura); confira
+   primeiro/último trecho (`docs/liturgia/conteudo/INSTRUCOES.md` §7.1).
 5. **Nada se perde:** em `artistas`, quando a fonte explicita o papel (ex.: “Tradução: Lucas
    Cardoso”, “Música: Marcela Buback”), gravar o papel; quando não, só o nome. Referências em
    `fonteBiblica`; créditos/fontes/técnica em `nota`; informação auxiliar em `observacoes`.

@@ -4,7 +4,7 @@
 
 | Item | Descrição |
 |---|---|
-| `html/` | **Cópia física** do HTML do PT (2.148 arquivos `AAAA-MM-DD.html`, 2021-01-01 → 2026-11-18, ~106 MB). Fica na pasta para copiar a outra máquina; é **ignorada pelo git local** via `.gitignore`. |
+| `html/` | **Cópia física** do HTML do PT (2.165 arquivos `AAAA-MM-DD.html`, 2021-01-01 → 2026-12-05, ~107 MB). Fica na pasta para copiar a outra máquina; é **ignorada pelo git local** via `.gitignore`. |
 | `manifesto-html.csv` | Índice `data,arquivo,bytes` dos HTMLs disponíveis. |
 
 > Não há dependência externa: os arquivos estão fisicamente em `html/` e acompanham a pasta
@@ -13,7 +13,7 @@
 ## 2. Por que cópia física
 
 - A pasta precisa ser **autossuficiente**: o dono vai copiá-la para outra máquina.
-- Por isso o HTML não é symlink: é uma cópia real dos 2.148 arquivos.
+- Por isso o HTML não é symlink: é uma cópia real dos 2.165 arquivos.
 - Para não inflar o git, `dados/fontes/*/html/` está no `.gitignore` local. O `manifesto-html.csv`
   (pequeno) é versionado e serve de índice.
 
@@ -36,6 +36,10 @@ Ver [`fontes/pocketterco.md`](fontes/pocketterco.md) (mapeamento completo:
 acesso, blocos, o que falta, erros conhecidos, formulários, Comum, extensão).
 
 ## 5. Coleta de dias novos
+
+> **Regra:** use o HTML local para datas cobertas. Para **datas atuais/novas que ainda não
+> estão no `html/`**, busque atualizado no site e **salve localmente antes de extrair** (e
+> atualize o manifesto). Nunca extraia sem ter a fonte salva.
 
 O processo antigo usa `sistema/scripts/coletar-pocketterco.ts`. Se precisar atualizar a cobertura, registre a
 data da coleta e atualize o manifesto:

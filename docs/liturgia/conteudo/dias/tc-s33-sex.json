@@ -77,13 +77,31 @@
       "observacao": ""
     },
     {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "1Mc 4, 36-37. 52-59",
+      "titulo": "Primeira Leitura",
+      "refrao": null,
+      "texto": "Leitura do Primeiro Livro dos Macabeus\n\n36Naqueles dias, Judas e seus irmãos disseram: “Nossos inimigos foram esmagados. Vamos purificar o lugar santo e reconsagrá-lo”. 37Todo o exército então se reuniu e subiu ao monte Sião. 52No vigésimo quinto dia do nono mês, chamado Casleu, do ano cento e quarenta e oito, levantaram-se ao romper da aurora, 53e ofereceram um sacrifício conforme a Lei, sobre o novo altar dos holocaustos que haviam construído. 54O altar foi novamente consagrado ao som de cânticos, acompanhados de cítaras, harpas e címbalos, na mesma época do ano e no mesmo dia em que os pagãos o haviam profanado. 55Todo o povo prostrou-se com o rosto em terra para adorar e louvar a Deus que lhes tinha dado um feliz triunfo. 56Durante oito dias, celebraram a dedicação do altar, oferecendo com alegria holocaustos e sacrifícios de comunhão e de louvor. 57Ornaram com coroas de ouro e pequenos escudos a fachada do templo. Reconstruíram as entradas e os alojamentos, nos quais colocaram portas. 58Grande alegria tomou conta do povo, pois fora reparado o ultraje infligido pelos pagãos. 59De comum acordo com os irmãos e toda a assembleia de Israel, Judas determinou que os dias da dedicação do altar fossem celebrados anualmente com alegres festejos, no tempo exato, durante oito dias, a partir do dia vinte e cinco do mês de Casleu.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-11-24"
+      ],
+      "observacao": "Ferial I. Fonte: PT 2023-11-24 (leitura da féria)."
+    },
+    {
       "slot": "salmo_1",
       "tipo": "salmo",
       "ordem": 1,
       "variante": "",
       "ciclo": "*",
       "ferial": "II",
-      "referencia": "Sl 118",
+      "referencia": "Sl 118(119), 14. 24. 72. 103. 111. 131 (R. 103a)",
       "titulo": "Salmo Responsorial",
       "refrao": "Como é doce ao paladar vossa palavra, ó Senhor!",
       "texto": "Seguindo vossa lei me rejubilo muito mais do que em todas as riquezas.\nMinha alegria é a vossa Aliança, meus conselheiros são os vossos mandamentos.\nA lei de vossa boca, para mim, vale mais do que milhões em ouro e prata.\nComo é doce ao paladar vossa palavra, muito mais doce do que o mel na minha boca!\nVossa palavra é minha herança para sempre, porque ela é que me alegra o coração!\nAbro a boca e aspiro largamente, pois estou ávido de vossos mandamentos.",
@@ -94,6 +112,25 @@
         "2022-11-18"
       ],
       "observacao": ""
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "I",
+      "referencia": "1Cr 29, 10-12",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Queremos celebrar o vosso nome glorioso.",
+      "texto": "Bendito sejais vós, ó Senhor Deus, Senhor Deus de Israel, o nosso pai, desde sempre e por toda a eternidade!\nA vós pertencem a grandeza e o poder, toda a glória, esplendor e majestade, pois tudo é vosso: o que há no céu e sobre a terra!\nA vós, Senhor, também pertence a realeza, pois sobre a terra, como rei, vos elevais. Toda glória e riqueza vêm de vós!\nSois o Senhor e dominais o universo, em vossa mão se encontra a força e o poder, em vossa mão tudo se afirma e tudo cresce!",
+      "textoLatim": null,
+      "video": "https://www.youtube.com/embed/6B14kdIbI8k?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-11-24"
+      ],
+      "observacao": "Ferial I. Fonte: PT 2023-11-24."
     },
     {
       "slot": "aclamacao",

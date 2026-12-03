@@ -8,16 +8,20 @@
 - URL por data: `https://pocketterco.com.br/liturgia/DD/MM/AAAA`
   (formato **dia/mês/ano**, ex.: `https://pocketterco.com.br/liturgia/05/10/2025`).
 - Os HTMLs estão **fisicamente nesta pasta** em:
-  `dados/fontes/pocketterco/html/AAAA-MM-DD.html` (2.148 arquivos, 2021-01-01 → 2026-11-18,
-  ~106 MB). É o `<main>` de cada dia, sem scripts, menus e anúncios.
+  `dados/fontes/pocketterco/html/AAAA-MM-DD.html` (2.165 arquivos, 2021-01-01 → 2026-12-05,
+  ~107 MB). É o `<main>` de cada dia, sem scripts, menus e anúncios.
 - Manifesto: `dados/fontes/pocketterco/manifesto-html.csv` (`data,arquivo,bytes`).
 - O HTML é ignorado pelo git local (`.gitignore`), mas acompanha a pasta quando ela é copiada.
 - Ferramenta de leitura sem ruído de UI (snapshot em `sistema/scripts/liturgia-view.ts`; requer o
   ambiente do projeto): `npx tsx sistema/scripts/liturgia-view.ts --data AAAA-MM-DD`.
+- **Datas atuais/novas fora da cobertura local:** busque atualizado no site
+  (`https://pocketterco.com.br/liturgia/DD/MM/AAAA`), **salve o HTML localmente** (nos dois
+  espelhos) e atualize o manifesto **antes** de extrair. O local serve para datas passadas; o
+  site é a fonte para o que ainda não foi coletado — nunca extraia sem salvar a fonte.
 
 ## 2. Cobertura
 
-- **Anos:** 2021 → 2026-11-18 (2.148 dias).
+- **Anos:** 2021 → 2026-12-05 (2.165 dias).
 - Deve cobrir os ciclos A/B/C (jan–nov) e Advento/Natal de dezembro nos anos coletados.
 - **Não cobre tudo:** falta parte dos formulários (Vigília/Noite/Aurora), alguns dias/ciclos
   suprimidos e às vezes não distingue Comum × próprio.

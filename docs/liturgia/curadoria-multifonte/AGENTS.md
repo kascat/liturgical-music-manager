@@ -43,7 +43,9 @@
 
 ## Fontes
 
-- **PT é a base** (`dados/fontes/pocketterco/html/`, local, até 2026-11-18).
+- **PT é a base** (`dados/fontes/pocketterco/html/`, local, até 2026-12-05). Para datas
+  atuais/novas ainda não coletadas, busque atualizado no site, **salve o HTML localmente** e
+  atualize o manifesto antes de extrair.
 - **CDML** (antífonas/orações/Comuns), **Gradual** (Gradual/melodia), **Paulus** (leituras/
   formulários) e **Hoje é dia** (conferência) confirmam/preenchem.
 - **GCatholic** é só calendário/precedência.

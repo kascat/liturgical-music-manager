@@ -19,7 +19,25 @@
       "evidencias": [
         "2025-11-20"
       ],
-      "observacao": "Ferial I. Variante II pendente."
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Ap 5, 1-10",
+      "titulo": "Primeira Leitura",
+      "refrao": null,
+      "texto": "Leitura do Livro do Apocalipse de São João\n\nEu, João, 1vi um livro na mão direita daquele que estava sentado no trono. Era um rolo escrito por dentro e por fora, e estava lacrado com sete selos. 2Vi então um anjo forte, que proclamava em voz alta: “Quem é digno de romper os selos e abrir o livro?” 3Ninguém no céu, nem na terra, nem debaixo da terra era digno de abrir o livro ou de ler o que nele estava escrito. 4Eu chorava muito, porque ninguém foi considerado digno de abrir ou de ler o livro. 5Um dos anciãos me consolou: “Não chores! Eis que o Leão da tribo de Judá, o Rebento de Davi, saiu vencedor. Ele pode romper os selos e abrir o livro”.\n\n6De fato, vi um Cordeiro. Estava no centro do trono e dos quatro Seres vivos, no meio dos Anciãos. Estava de pé como que imolado. O Cordeiro tinha sete chifres e sete olhos, que são os sete Espíritos de Deus, enviados por toda a terra. 7Então, o Cordeiro veio receber o livro da mão direita daquele que está sentado no trono. 8Quando ele recebeu o livro, os quatro Seres vivos e os vinte e quatro Anciãos prostraram-se diante do Cordeiro. Todos tinham harpas e taças de ouro cheias de incenso, que são as orações dos santos.\n\n9E entoaram um cântico novo: “Tu és digno de receber o livro e abrir seus selos, porque foste imolado, e com teu sangue adquiriste para Deus homens de toda a tribo, língua, povo e nação. 10Deles fizeste para o nosso Deus um reino de sacerdotes. E eles reinarão sobre a terra.”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-11-19"
+      ],
+      "observacao": "Ferial II. Variante I em 1Mc 2, 15-29. Fonte: PT 2026-11-19 (leitura da féria)."
     },
     {
       "slot": "salmo_1",
@@ -38,7 +56,26 @@
       "evidencias": [
         "2025-11-20"
       ],
-      "observacao": "Ferial I. Variante II pendente."
+      "observacao": "Ferial I."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "II",
+      "referencia": "Sl 149, 1-2. 3-4. 5-6a e 9b (R. Ap 5, 10)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Fizestes de nós, para Deus, sacerdotes e povo de reis.",
+      "texto": "Cantai ao Senhor Deus um canto novo, e o seu louvor na assembleia dos fiéis! Alegre-se Israel em Quem o fez, e Sião se rejubile no seu Rei!\nCom danças glorifiquem o seu nome, toquem harpa e tambor em sua honra! Porque, de fato, o Senhor ama seu povo e coroa com vitória os seus humildes.\nExultem os fiéis por sua glória, e cantando se levantem de seus leitos, com louvores do Senhor em sua boca. Eis a glória para todos os seus santos.",
+      "textoLatim": null,
+      "video": "https://www.youtube.com/embed/xbmt3vaEJGE?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-11-19"
+      ],
+      "observacao": "Ferial II. Variante I em Sl 49(50), 1-2. 5-6. 14-15. Fonte: PT 2026-11-19."
     },
     {
       "slot": "aclamacao",

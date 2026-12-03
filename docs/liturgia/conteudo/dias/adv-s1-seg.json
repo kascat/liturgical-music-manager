@@ -1,7 +1,7 @@
 {
   "slug": "adv-s1-seg",
   "nome": "Segunda-feira da 1ª Semana do Advento",
-  "atualizadoEm": "2026-10-10",
+  "atualizadoEm": "2026-11-27",
   "itens": [
     {
       "slot": "antifona_entrada",
@@ -16,7 +16,9 @@
       "texto": "Ó nações, escutai a palavra do Senhor e levai-a até os confins da terra: Eis que chega o nosso Salvador, não tenhais medo!",
       "textoLatim": "",
       "fonte": "pocketterco",
-      "evidencias": ["2025-12-01"],
+      "evidencias": [
+        "2025-12-01"
+      ],
       "observacao": "Própria da féria do Advento."
     },
     {
@@ -33,7 +35,9 @@
       "textoLatim": "Ad te levávi ánimam meam: Deus meus in te confído, non erubéscam: neque irrídeant me inimíci mei: étenim univérsi qui te exspéctant, non confundéntur. ℣. Vias tuas, Dómine, demónstra mihi: et sémitas tuas édoce me (Ps. 24, 1-4)",
       "melodia": "https://gradualromano.com.br/a/1o-domingo-do-advento-entrada-abc",
       "fonte": "pocketterco",
-      "evidencias": ["2025-12-01"],
+      "evidencias": [
+        "2025-12-01"
+      ],
       "observacao": "Canto do Gradual do 1º Domingo do Advento (a féria usa o canto do domingo)."
     },
     {
@@ -49,7 +53,9 @@
       "texto": "Senhor nosso Deus, dai-nos esperar solícitos a vinda do Cristo, vosso Filho. Que ele, ao chegar e bater à porta, nos encontre vigilantes na oração e exultantes em seu louvor. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
       "textoLatim": "",
       "fonte": "pocketterco",
-      "evidencias": ["2025-12-01"],
+      "evidencias": [
+        "2025-12-01"
+      ],
       "observacao": "Própria da féria do Advento."
     },
     {
@@ -57,7 +63,7 @@
       "tipo": "leitura",
       "ordem": 1,
       "variante": "",
-      "ciclo": "*",
+      "ciclo": "A",
       "ferial": "*",
       "referencia": "Is 4, 2-6",
       "titulo": "Leitura do Livro do Profeta Isaías",
@@ -65,8 +71,48 @@
       "texto": "Leitura do Livro do Profeta Isaías\n\n2Naquele dia, o povo do Senhor terá esplendor e glória, e o fruto da terra será de grande alegria para os sobreviventes de Israel. 3Então, os que forem deixados em Sião, os sobreviventes de Jerusalém, serão chamados santos, a saber, todos os destinados à vida em Jerusalém. 4Quando o Senhor tiver lavado as imundícies das filhas de Sião, e limpado as manchas de sangue dentro de Jerusalém, com espírito de justiça e de purificação, 5ele criará em todo o lugar do monte Sião e em suas assembleias uma nuvem durante o dia, e fumaça e clarão de chamas durante a noite: e será proteção para toda a sua glória, 6uma tenda para dar sombra contra o calor do dia, abrigo e refúgio contra a ventania e a chuva.",
       "textoLatim": "",
       "fonte": "pocketterco",
-      "evidencias": ["2025-12-01"],
-      "observacao": "Férial do Advento (fixa por dia/semana)."
+      "evidencias": [
+        "2022-11-28",
+        "2025-12-01"
+      ],
+      "observacao": "Ano A: como o domingo anterior leu Is 2, 1-5, a féria usa Is 4, 2-6 (Lecionário, 1ª semana do Advento, segunda-feira)."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "B",
+      "ferial": "*",
+      "referencia": "Is 2, 1-5",
+      "titulo": "Leitura do Livro do Profeta Isaías",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Isaías\n\nVisão de Isaías, filho de Amós, sobre Judá e Jerusalém.\n\n2Acontecerá, nos últimos tempos, que o monte da casa do Senhor estará firmemente estabelecido no ponto mais alto das montanhas e dominará as colinas. A ele acorrerão todas as nações, 3para lá irão numerosos povos e dirão: “Vamos subir ao monte do Senhor, à casa do Deus de Jacó, para que ele nos mostre seus caminhos e nos ensine a cumprir seus preceitos”; porque de Sião provém a lei e de Jerusalém, a palavra do Senhor.\n\n4Ele há de julgar as nações e arguir numerosos povos; estes transformarão suas espadas em arados e suas lanças em foices; não pegarão em armas uns contra os outros e não mais travarão combate. 5Vinde, todos da casa de Jacó, e deixemo-nos guiar pela luz do Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-12-04"
+      ],
+      "observacao": "Féria da 1ª semana do Advento (variante do ciclo B): Is 2, 1-5."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Is 2, 1-5",
+      "titulo": "Leitura do Livro do Profeta Isaías",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Isaías\n\nVisão de Isaías, filho de Amós, sobre Judá e Jerusalém.\n\n2Acontecerá, nos últimos tempos, que o monte da casa do Senhor estará firmemente estabelecido no ponto mais alto das montanhas e dominará as colinas. A ele acorrerão todas as nações, 3para lá irão numerosos povos e dirão: “Vamos subir ao monte do Senhor, à casa do Deus de Jacó, para que ele nos mostre seus caminhos e nos ensine a cumprir seus preceitos”; porque de Sião provém a lei e de Jerusalém, a palavra do Senhor.\n\n4Ele há de julgar as nações e arguir numerosos povos; estes transformarão suas espadas em arados e suas lanças em foices; não pegarão em armas uns contra os outros e não mais travarão combate. 5Vinde, todos da casa de Jacó, e deixemo-nos guiar pela luz do Senhor.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2021-11-29",
+        "2024-12-02"
+      ],
+      "observacao": "Féria da 1ª semana do Advento (variante do ciclo C): Is 2, 1-5."
     },
     {
       "slot": "salmo_1",
@@ -82,7 +128,9 @@
       "textoLatim": "",
       "video": "https://www.youtube.com/embed/1agfesQcM0Q?rel=0",
       "fonte": "pocketterco",
-      "evidencias": ["2025-12-01"],
+      "evidencias": [
+        "2025-12-01"
+      ],
       "observacao": "Férial do Advento (fixa por dia/semana)."
     },
     {
@@ -98,7 +146,9 @@
       "texto": "Ó vinde libertar-nos, Senhor e nosso Deus; mostrai a vossa face e nós seremos salvos!",
       "textoLatim": "",
       "fonte": "pocketterco",
-      "evidencias": ["2025-12-01"],
+      "evidencias": [
+        "2025-12-01"
+      ],
       "observacao": ""
     },
     {
@@ -114,7 +164,9 @@
       "texto": "Naquele tempo, 5quando Jesus entrou em Cafarnaum, um oficial romano aproximou-se dele, suplicando: 6“Senhor, o meu empregado está de cama, lá em casa, sofrendo terrivelmente com uma paralisia”. 7Jesus respondeu: “Vou curá-lo”. 8O oficial disse: “Senhor, eu não sou digno de que entres em minha casa. Dize uma só palavra e o meu empregado ficará curado. 9Pois eu também sou subordinado e tenho soldados debaixo de minhas ordens. E digo a um: ‘Vai!, e ele vai; e a outro: ‘Vem!, e ele vem; e digo ao meu escravo: ‘Faze isto!, e ele faz”. 10Quando ouviu isso, Jesus ficou admirado, e disse aos que o seguiam: “Em verdade, vos digo: nunca encontrei em Israel alguém que tivesse tanta fé. 11Eu vos digo: muitos virão do Oriente e do Ocidente, e se sentarão à mesa no Reino dos Céus, junto com Abraão, Isaac e Jacó”.",
       "textoLatim": "",
       "fonte": "pocketterco",
-      "evidencias": ["2025-12-01"],
+      "evidencias": [
+        "2025-12-01"
+      ],
       "observacao": "Férial do Advento (fixa por dia/semana)."
     },
     {
@@ -131,7 +183,9 @@
       "textoLatim": "Ad te Dómine levávi ánimam meam: Deus meus, in te confído, non erubéscam: neque irrídeant me inimíci mei: étenim univérsi qui te exspéctant, non confundéntur. (Ps. 24, 1-3)",
       "melodia": "https://gradualromano.com.br/a/1o-domingo-do-advento-ofertorio-abc",
       "fonte": "pocketterco",
-      "evidencias": ["2025-12-01"],
+      "evidencias": [
+        "2025-12-01"
+      ],
       "observacao": "Canto do Gradual do 1º Domingo do Advento (a féria usa o canto do domingo)."
     },
     {
@@ -147,7 +201,9 @@
       "texto": "Aceitai, Senhor, os dons que vos oferecemos dentre os bens que nos destes; e os santos mistérios, que nos dais celebrar no tempo, se convertam para nós em prêmio de redenção eterna. Por Cristo, nosso Senhor.",
       "textoLatim": "",
       "fonte": "pocketterco",
-      "evidencias": ["2025-12-01"],
+      "evidencias": [
+        "2025-12-01"
+      ],
       "observacao": "Coincide com a do 1º Domingo do Advento."
     },
     {
@@ -163,7 +219,9 @@
       "texto": "Vinde, Senhor, visitai-nos na paz, para que nos alegremos de todo o coração na vossa presença.",
       "textoLatim": "",
       "fonte": "pocketterco",
-      "evidencias": ["2025-12-01"],
+      "evidencias": [
+        "2025-12-01"
+      ],
       "observacao": "Própria da féria do Advento."
     },
     {
@@ -180,7 +238,9 @@
       "textoLatim": "Dominus dabit benignitátem: et terra nostra dabit fructum suum. (Ps. 84, 13; ℣. Ps. 84, 2. 3. 4. 5. 7. 8. 10. 11. 12)",
       "melodia": "https://gradualromano.com.br/a/1o-domingo-do-advento-comunhao-abc",
       "fonte": "pocketterco",
-      "evidencias": ["2025-12-01"],
+      "evidencias": [
+        "2025-12-01"
+      ],
       "observacao": "Canto do Gradual do 1º Domingo do Advento (a féria usa o canto do domingo)."
     },
     {
@@ -196,7 +256,9 @@
       "texto": "Fazei frutificar em nós, Senhor, a participação nos vossos mistérios; eles nos levem a amar desde agora os bens do céu e, caminhando entre as coisas que passam, abraçar as que não passam. Por Cristo, nosso Senhor.",
       "textoLatim": "",
       "fonte": "pocketterco",
-      "evidencias": ["2025-12-01"],
+      "evidencias": [
+        "2025-12-01"
+      ],
       "observacao": "Coincide com a do 1º Domingo do Advento."
     }
   ],

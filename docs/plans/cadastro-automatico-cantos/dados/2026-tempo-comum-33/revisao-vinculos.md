@@ -25,11 +25,15 @@
 
 ## Liturgia da semana
 
-Importados: os 7 dias `tc-s33-dom`…`tc-s33-sab` e 3 santos com JSON v3 disponível (`santa-isabel-da-hungria-religiosa`, `santos-roque-gonzalez-afonso-rodriguez-e-joao-del-castillo-presbiteros-e-martires`, `apresentacao-de-nossa-senhora`).
+Importados: os 7 dias `tc-s33-dom`…`tc-s33-sab` e todos os dias paralelos, incluindo
+`santa-isabel-da-hungria-religiosa`, `santos-roque-gonzalez-afonso-rodriguez-e-joao-del-castillo-presbiteros-e-martires`,
+`apresentacao-de-nossa-senhora`, `santo-alberto-magno-bispo-e-doutor-da-igreja`,
+`santa-gertrudes-virgem`, `santa-margarida-da-escocia` e
+`dedicacao-das-basilicas-dos-santos-pedro-e-paulo-apostolos` (os 4 últimos estavam sem
+JSON v3 na revisão de 2026-11-24; foram completados e reimportados em 2026-12-03).
 
-Sem JSON v3 no staging (pendente de fonte/revisão): `santo-alberto-magno-bispo-e-doutor-da-igreja`, `santa-gertrudes-virgem`, `santa-margarida-da-escocia`, `dedicacao-das-basilicas-dos-santos-pedro-e-paulo-apostolos`.
-
-As antífonas/leituras da semana foram usadas para decidir os vínculos; o conteúdo completo ainda precisa de revisão (gate de conteúdo).
+As antífonas/leituras da semana foram usadas para decidir os vínculos; o conteúdo litúrgico
+foi revisado e reimportado (ver `PENDENCIAS.md` #35).
 
 ## Ajustes pontuais
 
@@ -91,4 +95,5 @@ Estes ficaram **apenas no dia**; não foram vinculados à semana/tempo porque n�
 - Os genéricos do tempo (`#195–#199` refrão orante) receberam `genericoTempos=["tempo_comum"]`.
 - `#106` “Bendito sejais, Senhor” já era genérico do Tempo Comum (não está na lista de dúvidas).
 - A semana 33 aparece via `Canto.semanas`; a tela do dia resolve as antífonas herdadas do domingo.
-- Próximo passo: revisar os textos litúrgicos da semana/santos e confirmar os 36 genéricos/finais.
+- Textos litúrgicos da semana/santos: revisados/reimportados em 2026-12-03. Os 36
+  genéricos/finais seguem como dúvida do dono (listados no dia, sem vínculo de semana/tempo).

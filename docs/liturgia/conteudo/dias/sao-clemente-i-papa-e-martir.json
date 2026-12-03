@@ -1,12 +1,32 @@
 {
   "slug": "sao-clemente-i-papa-e-martir",
   "nome": "São Clemente I, papa e mártir",
-  "atualizadoEm": "2026-11-24",
+  "atualizadoEm": "2026-11-28",
   "categorias": [
     "comum-martires",
     "comum-pastores"
   ],
   "itens": [
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "opcao": 0,
+      "variante": "missal",
+      "uso": "",
+      "forma": "",
+      "contextoTempo": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Onipotente e eterno Deus, sois admirável na virtude dos vossos santos; concedei-nos celebrar com alegria a comemoração anual de São Clemente, que, sacerdote e mártir de vosso Filho, demonstrou com o testemunho o mistério que celebrava e confirmou com o exemplo a palavra que pregava com sua boca. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "Missal Romano (Brasil, 2023)",
+      "fonteId": "p. 862",
+      "observacao": "Próprio do santo (Missal Romano, Brasil 2023, p. 862); demais antífonas/orações do Comum."
+    },
     {
       "slot": "primeira_leitura",
       "tipo": "leitura",
@@ -41,11 +61,11 @@
       "referencia": "Sl 88 (89), 2-3.4-5.21-22.25 e 27",
       "titulo": "Salmo Responsorial",
       "refrao": "Senhor, cantarei eternamente a vossa misericórdia.",
-      "texto": "(R. 2a)\n\nRefrão: Senhor, cantarei eternamente a vossa misericórdia.\n\nCantarei eternamente as misericórdias do Senhor\ne para sempre proclamarei a sua fidelidade.\nVós dissestes:\n«A bondade está estabelecida para sempre»,\nno céu permanece firme a vossa fidelidade.\n\n«Concluí uma aliança com o meu eleito,\nfiz um juramento a David, meu servo:\nConservarei a tua descendência para sempre,\nestabelecerei o teu trono por todas as gerações.\n\nEncontrei a David, meu servo,\nungi-o com óleo santo.\nEstarei sempre a seu lado\ne com a minha força o sustentarei.\n\nA minha fidelidade e bondade estarão com ele,\npelo meu nome será firmado o seu poder.\nEle Me invocará: ‘Vós sois meu Pai,\nmeu Deus, meu Salvador’».",
+      "texto": "Cantarei eternamente as misericórdias do Senhor\ne para sempre proclamarei a sua fidelidade.\nVós dissestes:\n«A bondade está estabelecida para sempre»,\nno céu permanece firme a vossa fidelidade.\n\n«Concluí uma aliança com o meu eleito,\nfiz um juramento a David, meu servo:\nConservarei a tua descendência para sempre,\nestabelecerei o teu trono por todas as gerações.\n\nEncontrei a David, meu servo,\nungi-o com óleo santo.\nEstarei sempre a seu lado\ne com a minha força o sustentarei.\n\nA minha fidelidade e bondade estarão com ele,\npelo meu nome será firmado o seu poder.\nEle Me invocará: ‘Vós sois meu Pai,\nmeu Deus, meu Salvador’».",
       "textoLatim": null,
       "fonte": "liturgia.pt",
       "fonteId": "7_16_Pastores.pdf p. 490",
-      "observacao": "Texto provisório pt-PT (Lecionário Liturgia.pt); conferir CNBB/PT-BR. Fonte para leituras/salmo/aclamação/evangelho."
+      "observacao": "Texto provisório pt-PT (Lecionário Liturgia.pt); conferir CNBB/PT-BR. Fonte para leituras/salmo/aclamação/evangelho. Texto delimitado: refrão/cabeçalho de página removidos do campo texto."
     },
     {
       "slot": "aclamacao",
@@ -61,7 +81,7 @@
       "referencia": "Mc 1, 17",
       "titulo": "Aclamação ao Evangelho",
       "refrao": "Aleluia",
-      "texto": "Vinde comigo, diz o Senhor,\ne farei de vós pescadores de homens.                   Refrão",
+      "texto": "Vinde comigo, diz o Senhor,\ne farei de vós pescadores de homens.",
       "textoLatim": null,
       "fonte": "liturgia.pt",
       "fonteId": "7_16_Pastores.pdf p. 515",

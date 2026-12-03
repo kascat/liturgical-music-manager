@@ -78,8 +78,31 @@ executar vários lotes). A unidade de análise continua sendo **1 dia** (ver §1
 > ledger, pendências, chaves, template e `_progresso/`). Ao citar o canônico, use sempre
 > `docs/liturgia/conteudo/dias/<slug>.json`.
 
-Os HTMLs disponíveis cobrem **2021-01-01 → 2026-09-29** (2.098 arquivos). A extração começa do
+Os HTMLs disponíveis cobrem **2021-01-01 → 2026-12-05** (2.165 arquivos). A extração começa do
 fim e caminha para trás.
+
+### 2.1 Fonte local × atualização online (obrigatório)
+
+> Há **dois espelhos locais** do HTML do PT (o mesmo conteúdo, para não depender de internet):
+> `data/liturgia/conteudo/pocketterco-html/` (usado pelos scripts) e
+> `docs/liturgia/curadoria-multifonte/dados/fontes/pocketterco/html/` (pasta portátil).
+> O índice fica em `.../fontes/pocketterco/manifesto-html.csv`.
+
+1. **Para datas já cobertas pela fonte local** (`manifesto-html.csv`), leia o HTML local. Não
+   precisa acessar o site.
+2. **Para datas atuais/novas que ainda não existem localmente**, busque **atualizado no site**
+   do Pocket Terço (`https://pocketterco.com.br/liturgia/DD/MM/AAAA`) e **salve o HTML
+   localmente antes de extrair** (nos dois espelhos acima), atualizando o manifesto. Nunca
+   extraia “de memória” nem use conteúdo de outra data/ano como substituto.
+   ```bash
+   # baixa só o que falta e mantém o formato <main> (pula existentes)
+   npx tsx docs/liturgia/curadoria-multifonte/sistema/scripts/coletar-pocketterco.ts \
+     --de AAAA-MM-DD --ate AAAA-MM-DD
+   # depois copie os novos HTMLs de data/ para docs/liturgia/curadoria-multifonte/dados/fontes/pocketterco/html/
+   # e regenere o manifesto (data,arquivo,bytes)
+   ```
+3. **A busca online é complemento**, não substitui a conferência das fontes locais já mapeadas
+   (Lecionários pt-PT, Missal, Gradual, Comum) — ver §16.2.
 
 ---
 
@@ -332,6 +355,30 @@ Para cada `YYYY-MM-DD`, do mais recente para trás:
   oração Sobre as Oferendas e sem Antífona da Comunhão): o PT traz um **texto entre parênteses**
   no lugar do conteúdo. Gravar esse texto em **`texto`** (é o que aparece na tela), **não** só em
   `observacao` (que não é exibida).
+
+### 7.1 Delimitação de textos — contaminação por seções vizinhas (obrigatório)
+
+> **A extração/importação é decisão da IA, não cópia automática.** Scripts podem ajudar, mas
+> cada texto deve ser lido, delimitado e conferido (primeiro/último trecho) antes de gravar.
+> Relatório da revisão (resolvida em 2026-12-03): [`REVISAO-TEXTOS-3-IMPORTACOES.md`](REVISAO-TEXTOS-3-IMPORTACOES.md).
+
+1. **Leitura/Evangelho:** o texto termina no fecho da fonte (“Palavra do Senhor.” nas leituras;
+   “Palavra da salvação.” / “Glória a vós, Senhor.” no Evangelho). **Remover tudo depois**:
+   aclamação seguinte, `ALELUIA`, `Repete-se`, `Bendito seja Deus…`, `Refrão`, `℟`/`℣`,
+   cabeçalhos de página (`EVANGELHO 561`, `LEITURA I`, `NO TEMPO PASCAL`), números.
+   - **Evangelho × Aclamação:** a aclamação (ex.: 2Cor 1,3-4) pode vir logo após o Evangelho;
+     **não** faz parte dele.
+2. **Salmo:** `refrao` = refrão; `texto` = somente as estrofes. Remover do `texto` o `(R. …)`,
+   “Refrão:”, “Ou:” e cabeçalhos.
+3. **Aclamação:** `refrao` = “Aleluia…” (ou “Louvor e glória a ti…” na Quaresma); `texto` =
+   versículo. Remover “Refrão”/“Repete-se” do `texto`.
+4. **Nunca** copiar a seção seguinte (salmo, aclamação, próxima leitura) para o `texto`.
+5. **Conferir nos dois lugares** (canônico `docs/.../dias` e trabalho `data/.../dias`) e, se
+   houver dúvida, registrar em `observacao`/`divergencias`.
+6. **Caso conhecido (34ª semana, pt-PT):** em `santa-catarina…` o `evangelho` veio com a
+   aclamação “Bendito seja Deus, Pai de misericórdia…” colada após “Palavra da salvação.”;
+   `santa-cecilia…`/`sao-columbano…` têm cabeçalhos `EVANGELHO 561/635`; os salmos/aclamações
+   dos 5 arquivos da 34ª semana têm `(R. …)`/“Refrão”/“Ou:” no `texto`.
 
 ---
 

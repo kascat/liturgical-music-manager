@@ -6,6 +6,29 @@ ao finalizar tarefas relevantes. Para o funcionamento em si, ver `docs/frontend.
 
 ## Entregue recentemente
 
+- **Revisão das 3 últimas importações + cantos (2026-12-03):**
+  - **Liturgia:** os 5 arquivos sinalizados da 34ª semana (`santa-catarina`,
+    `santa-cecilia`, `santos-andre-dung-lac`, `sao-clemente`, `sao-columbano`) foram
+    corrigidos (refrão do salmo em `refrao`; `(R.)`/“Refrão”/“Ou:”/cabeçalhos removidos;
+    aclamação colada recortada; Evangelho até “Palavra da salvação.”). **Canônicos
+    sincronizados** com o work (Catarina, Isabel, Clemente, Columbano, Francisco Xavier,
+    Ambrósio, Alberto Magno, Gertrudes, Margarida, Dedicação, João Damasceno, João Diego,
+    Nicolau), `adv-s1-seg` com primeira leitura A/B/C e as férias da 33ª que faltavam
+    (`tc-s33-qui` ferial II; `tc-s33-sex` ferial I), com referências de salmo completadas.
+    Reimportados com `--apply` e
+    validados (`liturgia:validar`, `test:liturgia-conteudo`, `test:liturgical`,
+    `test:regras-cantos`). PENDENCIAS #35 resolvida; relatório
+    [`REVISAO-TEXTOS-3-IMPORTACOES.md`](liturgia/conteudo/REVISAO-TEXTOS-3-IMPORTACOES.md).
+  - **Fonte do PT:** local só ia até 2026-11-18; os HTMLs de **2026-11-19 → 2026-12-05**
+    foram buscados no site, salvos nos dois espelhos e o manifesto foi atualizado (2.165
+    arquivos). Regra documentada em `INSTRUCOES.md` §2.1, `fontes/pocketterco.md` e
+    `fontes/pocketterco/README.md`: local para datas cobertas; datas atuais/novas → buscar
+    online e **salvar antes de extrair**.
+  - **Cantos:** 1ª do Advento revisada (119 itens; 112 com vídeo, 7 sem vídeo; Velas/Final
+    liberados; `#517` corrigido para “Vigia esperando a aurora”); ver
+    [`2026-advento-1/revisao-vinculos.md`](plans/cadastro-automatico-cantos/dados/2026-advento-1/revisao-vinculos.md).
+    33ª/CR mantêm as revisões existentes (36 dúvidas de vínculo do 33º e cantos sem vídeo).
+
 - **Cantos — artistas por papel, liberação por vínculo certo e status no admin (2026-11-28):**
   - **Artistas por papel:** quando a fonte explicita (ex.: “Tradução: Lucas Cardoso”, “Música:
     Marcela Buback”), o papel vai no array `artistas`; sem explicitação, só o nome. O #537 já
@@ -17,7 +40,9 @@ ao finalizar tarefas relevantes. Para o funcionamento em si, ver `docs/frontend.
   - **Liberação por vínculo certo:** cantos importados por antífona/salmo/evangelho passaram
     a `naoListar=false` e `rascunho=true`: **51** do gradualromano/salmo (35 atualizados) +
     **91** do post do 1º Advento nos momentos Abertura/Oferiório/Salmo/Aclamação/Comunhão.
-    Restam **18** com `naoListar=true` (Velas/Final do post e antigos incertos). `sugestao`
+    Em **2026-12-03** os **18** Velas/Final restantes foram revisados e liberados
+    (`naoListar=false`); restam sem vídeo apenas 7 do Advento (mantidos listados com
+    `rascunho`). `sugestao`
     agora significa **“SC = Sem cifra”** (`sugestao = !cifra`); o #537 tem cifra → sem SC.
   - **Admin:** filtro **“Não listado (NL)”**; coluna **Status** com **Ok** (verde) ou badges
     **P** (amarelo escuro), **SC** (azul) e **NL** (vermelho). Labels do front: “Sem cifra

@@ -184,11 +184,11 @@
       "referencia": "Sl 125 (126), 1-2ab.2cd-3.4-5.6",
       "titulo": "Salmo Responsorial",
       "refrao": "Os que semeiam com lágrimas recolhem com alegria.",
-      "texto": "(R.5)\n\nRefrão: Os que semeiam com lágrimas\nrecolhem com alegria.\nQuando o Senhor fez regressar os cativos de Sião,\nparecia-nos viver um sonho.\nDa nossa boca brotavam expressões de alegria\ne de nossos lábios cânticos de júbilo.\nDiziam então os pagãos:\n«O Senhor fez por eles grandes coisas».\nSim, grandes coisas fez por nós o Senhor,\nestamos exultantes de alegria.\nFazei regressar, Senhor, os nossos cativos,\ncomo as torrentes do deserto.\nOs que semeiam em lágrimas\nrecolhem com alegria.\n\nÀ ida, vão a chorar,\nlevando as sementes;\nà volta, vêm a cantar,\ntrazendo os molhos de espigas.",
+      "texto": "Quando o Senhor fez regressar os cativos de Sião,\nparecia-nos viver um sonho.\nDa nossa boca brotavam expressões de alegria\ne de nossos lábios cânticos de júbilo.\nDiziam então os pagãos:\n«O Senhor fez por eles grandes coisas».\nSim, grandes coisas fez por nós o Senhor,\nestamos exultantes de alegria.\nFazei regressar, Senhor, os nossos cativos,\ncomo as torrentes do deserto.\nOs que semeiam em lágrimas\nrecolhem com alegria.\n\nÀ ida, vão a chorar,\nlevando as sementes;\nà volta, vêm a cantar,\ntrazendo os molhos de espigas.",
       "textoLatim": null,
       "fonte": "liturgia.pt",
       "fonteId": "7_15_Martires.pdf p. 463",
-      "observacao": "Texto provisório pt-PT (Lecionário Liturgia.pt); conferir CNBB/PT-BR. Fonte para leituras/salmo/aclamação/evangelho."
+      "observacao": "Texto provisório pt-PT (Lecionário Liturgia.pt); conferir CNBB/PT-BR. Fonte para leituras/salmo/aclamação/evangelho. Texto delimitado: refrão/cabeçalho de página removidos do campo texto."
     },
     {
       "slot": "aclamacao",
@@ -204,7 +204,7 @@
       "referencia": "Mt 5, 10",
       "titulo": "Aclamação ao Evangelho",
       "refrao": "Aleluia",
-      "texto": "Bem-aventurados os que sofrem perseguição\npor amor da justiça,\nporque é deles o reino dos céus. \t\t   Refrão",
+      "texto": "Bem-aventurados os que sofrem perseguição\npor amor da justiça,\nporque é deles o reino dos céus.",
       "textoLatim": null,
       "fonte": "liturgia.pt",
       "fonteId": "7_15_Martires.pdf p. 479",

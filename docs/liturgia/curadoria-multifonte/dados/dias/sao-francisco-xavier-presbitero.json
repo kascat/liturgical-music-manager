@@ -1,7 +1,7 @@
 {
   "slug": "sao-francisco-xavier-presbitero",
   "nome": "São Francisco Xavier, presbítero",
-  "atualizadoEm": "2026-10-10",
+  "atualizadoEm": "2026-11-27",
   "itens": [
     {
       "slot": "antifona_entrada",
@@ -157,6 +157,90 @@
         "2024-12-03"
       ],
       "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "opcao": 0,
+      "variante": "",
+      "uso": "",
+      "forma": "",
+      "contextoTempo": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "1Cor 9, 16-19. 22-23",
+      "titulo": "Primeira Leitura",
+      "refrao": null,
+      "texto": "Leitura da Primeira Epístola do apóstolo são Paulo aos Coríntios\nIrmãos:\nAnunciar o Evangelho não é para mim um título de glória,\né uma obrigação que me foi imposta.\nAi de mim se não anunciar o Evangelho!\nSe o fizesse por minha iniciativa,\nteria direito a recompensa.\nMas, como não o faço por minha iniciativa,\ndesempenho apenas um cargo que me está confiado.\nEm que consiste, então, a minha recompensa?\nEm anunciar gratuitamente o Evangelho,\nsem fazer valer os direitos que o Evangelho me confere.\nLivre como sou em relação a todos,\nde todos me fiz escravo, para ganhar o maior número possível.\nCom os fracos tornei-me fraco,\na fim de ganhar os fracos.\nFiz-me tudo para todos,\na fim de ganhar alguns a todo o custo.\nE tudo faço por causa do Evangelho,\npara me tornar participante dos seus bens.\nPalavra do Senhor.",
+      "textoLatim": null,
+      "fonte": "liturgia.pt",
+      "fonteId": "7_12_Dez.pdf p. 367",
+      "observacao": "Texto provisório pt-PT (Lecionário Liturgia.pt); conferir CNBB/PT-BR."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "opcao": 0,
+      "variante": "",
+      "uso": "",
+      "forma": "",
+      "contextoTempo": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 95(96), 1-2a. 2b-3. 7-8a. 10 (R. 3)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Anunciai em todos os povos as maravilhas do Senhor.",
+      "texto": "Cantai ao Senhor um cântico novo,\ncantai ao Senhor, terra inteira,\ncantai ao Senhor, bendizei o seu nome.\n\nAnunciai dia a dia a sua salvação,\npublicai entre as nações a sua glória,\nem todos os povos as suas maravilhas.\n\nDai ao Senhor, ó família dos povos,\ndai ao Senhor glória e poder,\ndai ao Senhor a glória do seu nome.\n\nDizei entre as nações: «O Senhor é Rei»,\nsustenta o mundo e ele não vacila,\ngoverna os povos com equidade.",
+      "textoLatim": null,
+      "fonte": "liturgia.pt",
+      "fonteId": "7_12_Dez.pdf p. 368",
+      "observacao": "Texto provisório pt-PT (Lecionário Liturgia.pt); conferir CNBB/PT-BR."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "opcao": 0,
+      "variante": "",
+      "uso": "",
+      "forma": "",
+      "contextoTempo": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 28, 19a.20b",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Ide e ensinai todos os povos, diz o Senhor:\nEu estou sempre convosco até ao fim dos tempos.",
+      "textoLatim": null,
+      "fonte": "liturgia.pt",
+      "fonteId": "7_12_Dez.pdf p. 368",
+      "observacao": "Texto provisório pt-PT (Lecionário Liturgia.pt); conferir CNBB/PT-BR."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "opcao": 0,
+      "variante": "",
+      "uso": "",
+      "forma": "",
+      "contextoTempo": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mc 16, 15-20",
+      "titulo": "Evangelho",
+      "refrao": null,
+      "texto": "Evangelho de nosso Senhor Jesus Cristo segundo são Marcos\nNaquele tempo,\nJesus apareceu aos onze apóstolos e disse-lhes:\n«Ide por todo o mundo\ne pregai o Evangelho a toda a criatura.\nQuem acreditar e for batizado será salvo;\nmas quem não acreditar será condenado.\nEis os milagres que acompanharão os que acreditarem:\nexpulsarão os demónios em meu nome;\nfalarão novas línguas;\nse pegarem em serpentes ou beberem veneno,\nnão sofrerão nenhum mal;\ne quando impuserem as mãos sobre os doentes,\neles ficarão curados».\nE assim o Senhor Jesus, depois de ter falado com eles,\nfoi elevado ao céu e sentou-Se à direita de Deus.\nEles partiram a pregar por toda a parte\ne o Senhor cooperava com eles,\nconfirmando a sua palavra\ncom os milagres que a acompanhavam.\nPalavra da salvação.",
+      "textoLatim": null,
+      "fonte": "liturgia.pt",
+      "fonteId": "7_12_Dez.pdf p. 369",
+      "observacao": "Texto provisório pt-PT (Lecionário Liturgia.pt); conferir CNBB/PT-BR."
     }
+  ],
+  "categorias": [
+    "comum-pastores",
+    "comum-santos-santas"
   ]
 }

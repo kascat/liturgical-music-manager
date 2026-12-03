@@ -134,7 +134,12 @@ Filho do Homem virá · `#364` Cristo Rei do Universo (Como pastor…).
    descrição, cifra/letra, links, ano/paridade) — ver
    [`../../revisao-completa-33-cristo-rei.md`](../../revisao-completa-33-cristo-rei.md).
 5. **Conteúdo litúrgico** do Pocket Terço é draft; a 34ª semana foi importada para validar
-   a estrutura, não como texto final.
+   a estrutura, não como texto final. Em **2026-12-03** as leituras pt-PT dos 5 santos foram
+   revisadas/delimitadas e reimportadas; a semana e a 1ª do Advento também foram revisadas.
+6. **`tc-s34-dom` sem conteúdo próprio:** o 34º Domingo do TC é sempre Cristo Rei, então o
+   dia estrutural `tc-s34-dom` (alternativo, ordem 60) fica vazio. Decidir no calendário se
+   ele deve ser suprimido ou marcado `sem-conteudo-proprio` (não duplicar o conteúdo de
+   `cristo-rei`).
 6. **`#318`:** restaurado `Canto.semanas=["tempo-comum-34"]` + `CantoDia` em `tc-s34-dom`,
    sem restrição de ano. Antífonas do TC são estáveis por semana/domingo em A/B/C; não
    limitar a um ciclo sem comparar os outros anos.

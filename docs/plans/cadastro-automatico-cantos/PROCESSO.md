@@ -414,7 +414,9 @@ dia e o `semanaSlug`. Em dúvida, **não** vincular: `naoListar=true` + `nota` c
      quando o texto for próprio daquele ciclo; se ficar em dúvida, registre em **`nota`**.
 4. **Letra/cifra**: se a descrição tiver a **letra** (mesmo sem acordes), grave em `cifra`;
    se tiver cifra, grave; registre em `nota` “extraída da descrição; conferir
-   formatação/tonalidade”.
+   formatação/tonalidade”. Ao usar **textos litúrgicos/descrições**, **delimite**: não copie a
+   seção seguinte (salmo, aclamação, próxima leitura); confira primeiro/último trecho
+   (`INSTRUCOES.md` §7.1).
 5. **Nada de informação relevante se perde**: em `artistas`, quando a fonte **explicita o
    papel** (ex.: “Tradução: Lucas Cardoso”, “Música: Marcela Buback”), gravar o papel no item;
    quando **não explicita**, apenas o nome. Referências em `fonteBiblica`; créditos/fontes/
