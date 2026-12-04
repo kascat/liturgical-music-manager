@@ -190,7 +190,7 @@ export default defineEventHandler(async (event) => {
         where: { diaConteudo: { diaSlug: { in: conteudoSlugs } } },
         select: {
           observacao: true,
-          diaConteudo: { select: { diaSlug: true, slot: true, titulo: true, tipo: true, ordem: true } },
+          diaConteudo: { select: { diaSlug: true, slot: true, titulo: true, tipo: true, ordem: true, ciclo: true, ferial: true } },
           canto: {
             select: {
               id: true,
@@ -304,8 +304,15 @@ export default defineEventHandler(async (event) => {
   }
 
   // 3) Cantos ligados a conteúdo específico (antífona/salmo) — prioridade 0
+  // O vínculo é feito no item de conteúdo; respeitar ciclo/ferial do item para
+  // não exibir, por exemplo, um canto do Ano C no domingo do Ano A.
+  const ferialData = q.ferial || ''
   for (const item of cantosConteudo) {
     if (!item.canto || item.canto.naoListar) continue
+    const ciclo = item.diaConteudo?.ciclo || '*'
+    const ferial = item.diaConteudo?.ferial || '*'
+    if (ciclo !== '*' && ciclo !== anoData) continue
+    if (ferial !== '*' && ferialData && ferial !== ferialData) continue
     const rotulo = item.diaConteudo?.titulo || item.diaConteudo?.slot || 'conteúdo'
     adicionar(item.canto, 0, `Conteúdo: ${rotulo}`)
   }

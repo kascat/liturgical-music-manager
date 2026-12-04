@@ -168,8 +168,8 @@ menu expansivo **Cantos** (Buscar cantos / Listas de cantos) e botão **Entrar**
 
 ### `/cantos` — Busca pública de cantos (`pages/cantos/index.vue`)
 - Reusa `GET /api/cantos` (busca acento-insensível) com filtros de tempo e momento.
-- Envia `naoListar=false` (cantos marcados como "Não listar" não aparecem) e mantém
-  `sugestao=false`.
+- Envia `naoListar=false` (cantos marcados como "Não listar" não aparecem). **Não** filtra
+  `sugestao` (agora “Sem cifra”); exibe o badge “Sem cifra” quando marcado.
 - Sem ações administrativas; paginação (`Pagination`); card → `/canto/[id]`.
 - **Acesso direto** a `/canto/[id]` continua funcionando para qualquer canto.
 
@@ -203,7 +203,10 @@ menu expansivo **Cantos** (Buscar cantos / Listas de cantos) e botão **Entrar**
   (`dimensoes.ciclo`/`dimensoes.ferial`), **conteúdo do BD** em `<details>`
   (antífonas/leituras/salmos/orações/evangelho/extras; proveniência Comum/domingo/principal),
   **alternador Latim/Vernáculo por item** quando houver `textoLatim`, **seletor de celebração**
-  (dias da data) e **seletor de Comum** (quando o dia tem `categorias`), + link do Pocket Terço
+  (primeiro item **“Liturgia do dia (Missa)”** = mistura usada na Missa; os demais = liturgia
+  própria do dia; **todos** os dias litúrgicos da data aparecem no seletor; o badge de cor
+  acompanha o dia escolhido (no primeiro item, o principal)) e **seletor de Comum** (quando o
+  dia tem `categorias`), + link do Pocket Terço
   (`https://pocketterco.com.br/liturgia/dd/mm/aaaa`); **Cantos selecionados** (remover,
   reordenar e **Limpar lista**), com a seleção **persistida em `localStorage`**
   (`canto-sacro:cantos-selecionados`) para não se perder ao navegar entre dias/cantos —
@@ -277,15 +280,20 @@ Todas usam `definePageMeta({ layout: 'admin' })` (exceto `login.vue`: `layout: f
 - Atalhos: novo canto, pendentes, dias litúrgicos.
 
 ### `/admin/cantos` — Lista
-- `GET /api/cantos` com filtros (busca, rascunho, sugestao, diaId, tempo, momento,
+- `GET /api/cantos` com filtros (busca, rascunho, sugestao, naoListar, diaId, tempo, momento,
   paginação 20/pág). A API também aceita `naoListar` para filtros administrativos.
+- Filtros de toggles: **Pendentes**, **Sem cifra (SC)** (campo interno `sugestao`) e
+  **Não listado (NL)**.
+- **Coluna Status**: **Ok** (verde) quando nenhum dos 3 marcadores está ativo; caso contrário,
+  badges compactos **P** (pendente, amarelo escuro), **SC** (sem cifra, azul) e **NL**
+  (não listado, vermelho), com tooltip.
 - Select remoto de dia litúrgico (`GET /api/admin/dias/select?busca=`).
 - Exclusão com `ConfirmDialog` (`DELETE /api/admin/cantos/{id}`).
 
 ### `/admin/cantos/[id]` — Form (novo/editar)
-- `POST`/`PUT /api/admin/cantos` + `GET /api/cantos/{id}`.
-- **Cabeçalho**: toggles **Pendente** (`rascunho`, só marcador interno), **Sugestão** e
-  **Não listar** (`naoListar`). Em edição, botão **Clonar** ao lado de **Salvar** (confirma
+- `POST`/`PUT /api/admin/cantos` + `GET /api/admin/cantos/{id}` (o GET admin inclui a **`nota` interna**; a API pública não a expõe).
+- **Cabeçalho**: toggles **Pendente** (`rascunho`, só marcador interno), **Sem cifra (SC)**
+  (front do campo interno `sugestao`) e **Não listar** (`naoListar`). Em edição, botão **Clonar** ao lado de **Salvar** (confirma
   via `ConfirmDialog`; `POST /api/admin/cantos/{id}/clonar`; navega para a cópia).
 - Campos: nome; artistas em inputs dinâmicos com `ArtistaAutocomplete` (dropdown próprio;
   carrega opções no foco e busca no backend com debounce e sem acentos); cifra (sempre
@@ -294,6 +302,7 @@ Todas usam `definePageMeta({ layout: 'admin' })` (exceto `login.vue`: `layout: f
 - **Uso litúrgico**: Momentos da missa, `genericoTempos`, semanas e dias. A seção
   "Tags informativas" foi removida; `Canto.tempos` está **deprecado** e não é mais editado
   (continua sendo enviado no save para preservar dados legados).
+- **Observações × Nota interna**: `observacoes` = texto auxiliar **visível ao usuário final**; `nota` = **nota interna (IA/Admin)** para importação/correções, exibida **apenas** no formulário admin (abaixo de `observacoes`). O importador grava as notas técnicas em `nota`.
 - **Dias litúrgicos específicos**: multi-select com busca; cada **dia selecionado** tem
   **Anos A/B/C** e **Paridade Par/Ímpar** (vazio ou todos = todos). Persistido em
   `CantoDia.anos` e `CantoDia.paridades`; as duas dimensões são aplicadas em **AND**.

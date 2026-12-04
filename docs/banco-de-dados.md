@@ -72,7 +72,8 @@ Relações: `cantos → CantoDia[]`, `calendario → Calendario[]`, `conteudos �
 | momentos | String | JSON-string `string[]` (momentos da missa) |
 | genericoTempos | String | JSON-string `string[]` — aparece em todos os dias do tempo |
 | semanas | String | JSON-string `string[]` de **slugs** de semanas (`constants/liturgia.ts`); aparece em todos os dias da semana. Substitui a antiga `CantoSemana` |
-| observacoes | String? | |
+| observacoes | String? | Observações **exibidas ao usuário final** (informação auxiliar do canto) |
+| nota | String? | **Nota interna (IA/Admin)**: importação, correções e detalhes técnicos. **Não** é exibida ao usuário final (só na tela admin) |
 | createdAt / updatedAt | DateTime | |
 
 > O antigo `Canto.anos` foi **removido** (não era usado). Os anos litúrgicos agora ficam

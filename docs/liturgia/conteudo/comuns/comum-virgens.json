@@ -1,7 +1,7 @@
 {
   "slug": "comum-virgens",
   "nome": "Comum das Virgens",
-  "atualizadoEm": "2026-10-16",
+  "atualizadoEm": "2026-11-28",
   "itens": [
     {
       "slot": "coleta",
@@ -11,14 +11,15 @@
       "uso": "",
       "ciclo": "*",
       "ferial": "*",
-      "referencia": "Missal Romano, Comum das Virgens (Para uma Virgem I)",
+      "referencia": "",
       "titulo": "Oração Coleta",
       "refrao": "",
-      "texto": "Exaudi-nos, ó Deus, nosso Salvador, para que, celebrando a memória de santa (Nome), virgem, aprendamos com ela a amar-vos com dedicação e pureza e sejamos inflamados pelo desejo de vos servir de todo o coração. Por nosso Senhor Jesus Cristo, vosso Filho, na unidade do Espírito Santo.",
+      "texto": "Ouvi-nos, Deus, nossa salvação; como nos alegramos na comemoração da virgem Santa (Nome), aprendamos a vos servir com sincero amor. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
       "textoLatim": "Exáudi nos, Deus, salutáris noster, ut, sicut de beátae (N.) vírginis commemoratióne laetámur, ita pia devotiónis emendatióne erudiámur, et castae dilectiónis institútis proficiámur. Per Dóminum nostrum Iesum Christum Filium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia saécula saéculorum.",
-      "fonte": "Missal Romano CNBB 3ª Edição",
+      "fonte": "Missal Romano (Brasil, 2023)",
       "evidencias": [],
-      "observacao": "Substituir o marcador (Nome) pelo nome da santa em runtime."
+      "observacao": "Missal Romano (Brasil, 2023), II.1 — Para uma virgem, p. 939-940.",
+      "fonteId": "p. 939-940"
     },
     {
       "slot": "sobre_oferendas",
@@ -28,14 +29,15 @@
       "uso": "",
       "ciclo": "*",
       "ferial": "*",
-      "referencia": "Missal Romano, Comum das Virgens (Para uma Virgem I)",
+      "referencia": "",
       "titulo": "Oração sobre as Oferendas",
       "refrao": "",
-      "texto": "Recebei, Senhor, os dons que vos apresentamos na festa de santa (Nome), e concedei que, a exemplo de sua pureza virginal, a nossa vida seja um sacrifício agradável à vossa majestade. Por Cristo, nosso Senhor.",
+      "texto": "Senhor, proclamando-vos admirável na santa virgem (Nome), humildemente vos pedimos: como vos foram agradáveis os méritos da sua vida, assim vos agrade o serviço do nosso culto. Por Cristo, nosso Senhor.",
       "textoLatim": "Accépta tibi sit, Dómine, sacrátae plebis oblátio na honóre sanctae (N.) vírginis, cuius castitátis mérito carnis tuae complacitiónem confítemur. Per Christum Dóminum nostrum.",
-      "fonte": "Missal Romano CNBB 3ª Edição",
+      "fonte": "Missal Romano (Brasil, 2023)",
       "evidencias": [],
-      "observacao": ""
+      "observacao": "Missal Romano (Brasil, 2023), II.1 — Para uma virgem, p. 939-940.",
+      "fonteId": "p. 939-940"
     },
     {
       "slot": "apos_comunhao",
@@ -45,14 +47,15 @@
       "uso": "",
       "ciclo": "*",
       "ferial": "*",
-      "referencia": "Missal Romano, Comum das Virgens (Para uma Virgem I)",
+      "referencia": "",
       "titulo": "Oração depois da Comunhão",
       "refrao": "",
-      "texto": "Alimentados pelo pão do céu, nós vos pedimos, Senhor, que, imitando a sabedoria e constância de santa (Nome), sejamos encontrados vigilantes na oração e possamos entrar com alegria no banquete eterno do vosso Filho. Que vive e reina por todos os séculos dos séculos.",
+      "texto": "Senhor nosso Deus, saciados pela participação nos divinos mistérios, fazei que, a exemplo de santa (Nome), nos esforcemos por servir unicamente a vós, trazendo em nosso corpo os sinais dos sofrimentos de Jesus. Que vive e reina pelos séculos dos séculos.",
       "textoLatim": "Caelésti pane refécti, te, Dómine, humíliter deprecámur, ut, beátae (N.) vírginis subsequéntes exémpla, et mundítia puritátis iúgiter fulgeámur e spónso veniénti cum ardéntibus lámpadibus occurrámur. Qui vivit et regnat in saécula saéculorum.",
-      "fonte": "Missal Romano CNBB 3ª Edição",
+      "fonte": "Missal Romano (Brasil, 2023)",
       "evidencias": [],
-      "observacao": ""
+      "observacao": "Missal Romano (Brasil, 2023), II.1 — Para uma virgem, p. 939-940.",
+      "fonteId": "p. 939-940"
     },
     {
       "slot": "antifona_entrada",
@@ -104,6 +107,46 @@
       "fonte": "Graduale Romanum / Missal Romano",
       "evidencias": [],
       "observacao": "Pode ser cantada com os versículos do Salmo 44 detalhados no Gradual Romano."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 1,
+      "opcao": 0,
+      "variante": "missal",
+      "uso": "",
+      "forma": "",
+      "contextoTempo": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Esta é uma das virgens sábias e prudentes, que foi ao encontro de Cristo com sua lâmpada acesa.",
+      "textoLatim": "",
+      "fonte": "Missal Romano (Brasil, 2023)",
+      "fonteId": "p. 939-940",
+      "observacao": "Missal Romano (Brasil, 2023), II.1 — Para uma virgem, p. 939-940."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 1,
+      "opcao": 0,
+      "variante": "missal",
+      "uso": "",
+      "forma": "",
+      "contextoTempo": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Mt 25, 6",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Eis, o Noivo está chegando: ide ao encontro do Cristo Senhor.",
+      "textoLatim": "",
+      "fonte": "Missal Romano (Brasil, 2023)",
+      "fonteId": "p. 939-940",
+      "observacao": "Missal Romano (Brasil, 2023), II.1 — Para uma virgem, p. 939-940."
     }
   ],
   "divergencias": []

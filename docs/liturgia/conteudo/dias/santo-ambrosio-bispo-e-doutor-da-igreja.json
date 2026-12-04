@@ -1,7 +1,7 @@
 {
   "slug": "santo-ambrosio-bispo-e-doutor-da-igreja",
   "nome": "Santo Ambrósio, bispo e doutor da Igreja",
-  "atualizadoEm": "2026-10-15",
+  "atualizadoEm": "2026-11-27",
   "itens": [
     {
       "slot": "antifona_entrada",
@@ -66,79 +66,6 @@
         "2024-12-07"
       ],
       "observacao": ""
-    },
-    {
-      "slot": "primeira_leitura",
-      "tipo": "leitura",
-      "ordem": 1,
-      "variante": "",
-      "ciclo": "*",
-      "ferial": "*",
-      "referencia": "Is 30, 19-21. 23-26",
-      "titulo": "Leitura do Livro do Profeta Isaías",
-      "refrao": "",
-      "texto": "Leitura do Livro do Profeta Isaías\n\nAssim fala o Senhor, o Santo de Israel: 19“Povo de Sião, que habitas em Jerusalém, não terás motivo algum para chorar: ele se comoverá à voz do teu clamor; logo que te ouvir, ele atenderá.\n\n20O Senhor decerto dará a todos o pão da angústia e a água da aflição, não se apartará mais de ti o teu mestre; teus olhos poderão vê-lo 21e teus ouvidos poderão ouvir a palavra de aviso atrás de ti: O caminho é este para todos, segui por ele, sem desviar-vos à direita ou à esquerda.\n\n23Ele te dará chuva para a semente que tiveres semeado na terra, e o fruto da terra será abundante e rico; nesse dia, o teu rebanho pastará em vastas pastagens, 24teus bois e os animais que lavram a terra comerão forragem salgada, limpa com pá e peneira.\n\n25Haverá em toda montanha alta e em toda colina elevada arroios de água corrente, num dia em que muitos serão mortos com o desabamento de seus torreões.\n\n26A lua brilhará como a luz do sol e o sol brilhará sete vezes mais, como a luz de sete dias, no dia em que o Senhor curar a ferida de seu povo e fizer sarar a lesão de sua chaga”.",
-      "textoLatim": "",
-      "fonte": "pocketterco",
-      "evidencias": [
-        "2024-12-07"
-      ],
-      "observacao": "leituras aparentemente ferais (verificar roteamento)"
-    },
-    {
-      "slot": "salmo_1",
-      "tipo": "salmo",
-      "ordem": 1,
-      "variante": "",
-      "ciclo": "*",
-      "ferial": "*",
-      "referencia": "Sl 146(147A), 1-2. 3-4. 5-6 (R. Is 30, 18)",
-      "titulo": "Salmo Responsorial",
-      "refrao": "Felizes são aqueles que esperam no Senhor!",
-      "texto": "Louvai o Senhor Deus, porque ele é bom, cantai ao nosso Deus, porque é suave: ele é digno de louvor, ele o merece! O Senhor reconstruiu Jerusalém, e os dispersos de Israel juntou de novo;\nele conforta os corações despedaçados, ele enfaixa suas feridas e as cura; fixa o número de todas as estrelas e chama a cada uma por seu nome.\nÉ grande e onipotente o nosso Deus, seu saber não tem medida nem limites. O Senhor Deus é o amparo dos humildes, mas dobra até o chão os que são ímpios.",
-      "textoLatim": "",
-      "fonte": "pocketterco",
-      "evidencias": [
-        "2024-12-07"
-      ],
-      "observacao": "leituras aparentemente ferais (verificar roteamento)",
-      "video": "https://www.youtube.com/embed/Li1Q_Z017ic?rel=0"
-    },
-    {
-      "slot": "aclamacao",
-      "tipo": "aclamacao",
-      "ordem": 0,
-      "variante": "",
-      "ciclo": "*",
-      "ferial": "*",
-      "referencia": "Is 33, 22",
-      "titulo": "Aclamação ao Evangelho",
-      "refrao": "Aleluia, Aleluia, Aleluia.",
-      "texto": "É o Senhor nosso juiz e nosso Rei. O Senhor legislador nos salvará",
-      "textoLatim": "",
-      "fonte": "pocketterco",
-      "evidencias": [
-        "2024-12-07"
-      ],
-      "observacao": "leituras aparentemente ferais (verificar roteamento)"
-    },
-    {
-      "slot": "evangelho",
-      "tipo": "evangelho",
-      "ordem": 0,
-      "variante": "",
-      "ciclo": "*",
-      "ferial": "*",
-      "referencia": "Mt 9, 35–10, 1. 6-8",
-      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
-      "refrao": "",
-      "texto": "Proclamação do Evangelho de Jesus Cristo segundo Mateus\n\nNaquele tempo, 35Jesus percorria todas as cidades e povoados, ensinando em suas sinagogas, pregando o evangelho do Reino, e curando todo tipo de doença e enfermidade.\n\n36Vendo Jesus as multidões, compadeceu-se delas, porque estavam cansadas e abatidas, como ovelhas que não têm pastor. Então disse a seus discípulos: 37“A Messe é grande, mas os trabalhadores são poucos. 38Pedi pois ao dono da messe que envie trabalhadores para a sua colheita!”\n\n10, 1E, chamando os seus doze discípulos deu-lhes poder para expulsarem os espíritos maus e para curarem todo tipo de doença e enfermidade.\n\nEnviou-os com as seguintes recomendações: 6“Ide, antes, às ovelhas perdidas da casa de Israel! 7Em vosso caminho, anunciai: ‘O Reino dos Céus está próximo’. 8Curai os doentes, ressuscitai os mortos, purificai os leprosos, expulsai os demônios. De graça recebestes, de graça deveis dar!”",
-      "textoLatim": "",
-      "fonte": "pocketterco",
-      "evidencias": [
-        "2024-12-07"
-      ],
-      "observacao": "leituras aparentemente ferais (verificar roteamento)"
     },
     {
       "slot": "antifona_ofertorio",
@@ -246,13 +173,93 @@
         "2024-12-07"
       ],
       "observacao": ""
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "opcao": 0,
+      "variante": "",
+      "uso": "",
+      "forma": "",
+      "contextoTempo": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Ef 3, 8-12",
+      "titulo": "Primeira Leitura",
+      "refrao": null,
+      "texto": "Leitura da Epístola do apóstolo são Paulo aos Efésios\nIrmãos:\nA mim, o último de todos os santos,\nfoi concedida a graça de anunciar aos gentios\na insondável riqueza de Cristo\ne de manifestar a todos\ncomo se realiza o mistério escondido,\ndesde toda a eternidade,\nem Deus, criador de todas as coisas.\nE agora é por meio da Igreja,\nque se dá a conhecer aos principados e potestades celestes\na multiforme sabedoria de Deus,\nrealizada, conforme o eterno desígnio,\nem Jesus Cristo, nosso Senhor.\nAssim, é pela fé em Cristo\nque podemos aproximar-nos de Deus com toda a confiança.\nPalavra do Senhor.",
+      "textoLatim": null,
+      "fonte": "liturgia.pt",
+      "fonteId": "7_17_Doutores.pdf p. 539",
+      "observacao": "Texto provisório pt-PT (Lecionário Liturgia.pt); conferir CNBB/PT-BR."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "opcao": 0,
+      "variante": "",
+      "uso": "",
+      "forma": "",
+      "contextoTempo": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 88(89), 2-3. 4-5. 21-22. 25. 27 (R. 2a)",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Senhor, cantarei eternamente a vossa misericórdia.",
+      "texto": "Cantarei eternamente as misericórdias do Senhor\ne para sempre proclamarei a sua fidelidade.\nVós dissestes:\n«A bondade está estabelecida para sempre»,\nno céu permanece firme a vossa fidelidade.\n\n«Concluí uma aliança com o meu eleito,\nfiz um juramento a David, meu servo:\nConservarei a tua descendência para sempre,\nestabelecerei o teu trono por todas as gerações.\n\nEncontrei a David, meu servo,\nungi-o com óleo santo.\nEstarei sempre a seu lado\ne com a minha força o sustentarei.\n\nA minha fidelidade e bondade estarão com ele,\npelo meu nome será firmado o seu poder.\nEle me invocará: ‘Vós sois meu Pai,\nmeu Deus, meu Salvador’».",
+      "textoLatim": null,
+      "fonte": "liturgia.pt",
+      "fonteId": "7_16_Pastores.pdf p. 490",
+      "observacao": "Texto provisório pt-PT (Lecionário Liturgia.pt); conferir CNBB/PT-BR."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "opcao": 0,
+      "variante": "",
+      "uso": "",
+      "forma": "",
+      "contextoTempo": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 10, 14",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "Eu sou o Bom Pastor, diz o Senhor;\nconheço as minhas ovelhas e elas conhecem-Me.",
+      "textoLatim": null,
+      "fonte": "liturgia.pt",
+      "fonteId": "7_16_Pastores.pdf p. 523",
+      "observacao": "Texto provisório pt-PT (Lecionário Liturgia.pt); conferir CNBB/PT-BR."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "opcao": 0,
+      "variante": "",
+      "uso": "",
+      "forma": "",
+      "contextoTempo": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Jo 10, 11-16",
+      "titulo": "Evangelho",
+      "refrao": null,
+      "texto": "Evangelho de nosso Senhor Jesus Cristo segundo são João\nNaquele tempo, disse Jesus:\n«Eu sou o Bom Pastor.\nO bom pastor dá a vida pelas suas ovelhas.\nO mercenário, como não é pastor nem são suas as ovelhas,\nlogo que vê vir o lobo, deixa as ovelhas e foge,\nenquanto o lobo as arrebata e dispersa.\nO mercenário não se preocupa com as ovelhas.\nEu sou o Bom Pastor:\nconheço as minhas ovelhas\ne as minhas ovelhas conhecem-Me,\ndo mesmo modo que o Pai Me conhece\ne Eu conheço o Pai;\nEu dou a vida pelas minhas ovelhas.\nTenho ainda outras ovelhas que não são deste redil\ne preciso de as reunir;\nelas ouvirão a minha voz\ne haverá um só rebanho e um só pastor».",
+      "textoLatim": null,
+      "fonte": "liturgia.pt",
+      "fonteId": "7_16_Pastores.pdf p. 523",
+      "observacao": "Texto provisório pt-PT (Lecionário Liturgia.pt); conferir CNBB/PT-BR."
     }
   ],
   "divergencias": [
     {
       "data": "2024-12-07",
       "slot": "leitura/salmo/aclamacao/evangelho",
-      "descricao": "Leituras aparentemente ferais (do dia), não próprias do santo e variáveis por ano; registradas no slug do santo com ressalva para roteamento à féria."
+      "descricao": "As leituras ferais que estavam no slug do santo foram movidas para a féria adv-s1-sab (já as contém). O santo recebeu as leituras próprias do Lecionário pt-PT (Ef 3; Sl 88; Jo 10) como texto provisório."
     }
   ],
   "categorias": [

@@ -22,6 +22,7 @@ type Dia = {
   diaSemana: number | null
   tempo: string | null
   ordemDestaque: number
+  cor: string | null
   categorias: string
   nomeLiturgicoCurto: string | null
 }
@@ -51,7 +52,7 @@ type Conteudo = {
 export type ItemLiturgiaResolvido = Conteudo & {
   diaSlug: string
   diaNome: string
-  origem: 'proprio' | 'comum' | 'domingo' | 'principal' | 'ad_libitum'
+  origem: 'proprio' | 'comum' | 'domingo' | 'principal' | 'ferial' | 'ad_libitum'
   fonte_reaproveitada_slug: string | null
   textoOriginal?: string | null
 }
@@ -60,7 +61,7 @@ const FALLBACK_TIPOS = new Set([
   'antifona_entrada',
   'coleta',
   'antifona_ofertorio',
-  'sobre_ofertas',
+  'sobre_oferendas',
   'antifona_comunhao',
   'apos_comunhao',
   'oracao',
@@ -192,14 +193,11 @@ export async function obterLiturgiaPorData(
     }
   }
 
+  const modo = opts.dia ? 'proprio' : 'dia'
   const proprio = await carregarConteudo(selecionado, ciclo, ferial, tempo)
   const comum = await carregarComum(selecionado, opts.usarComum, ciclo, ferial, tempo)
   const domingo = await carregarDomingo(selecionado, ciclo, ferial, tempo)
   const adLibitum = await carregarAdLibitum(selecionado, ciclo, ferial, tempo)
-  const doPrincipal =
-    principalReal && principalReal.slug !== selecionado.slug
-      ? await carregarConteudo(principalReal, ciclo, ferial, tempo)
-      : []
 
   const map = new Map<string, ItemLiturgiaResolvido>()
   for (const i of proprio) {
@@ -213,25 +211,30 @@ export async function obterLiturgiaPorData(
   }
   const aplicar = (
     itens: Conteudo[],
-    origem: 'comum' | 'domingo' | 'principal',
+    origem: 'comum' | 'domingo' | 'principal' | 'ferial',
     slug: string,
-    somenteFallback: boolean
+    somenteFallback: boolean,
+    alvo: Dia = selecionado!
   ) => {
     for (const i of itens) {
       if (somenteFallback && !FALLBACK_TIPOS.has(i.tipo)) continue
+      // Fallback (Comum/domingo) só entra se o dia selecionado não tiver NENHUM item
+      // próprio daquele slot. Assim um santo com antífonas/orações próprias não recebe
+      // também as do Comum (evita duplicar Missal/Gradual/opções).
+      if (somenteFallback && [...map.values()].some((v) => v.slot === i.slot && v.origem === 'proprio')) continue
       const k = slotKey(i)
       if (map.has(k)) continue
       map.set(k, {
         ...i,
-        diaSlug: selecionado!.slug,
-        diaNome: selecionado!.nome,
+        diaSlug: alvo.slug,
+        diaNome: alvo.nome,
         origem,
         fonte_reaproveitada_slug: slug,
         texto:
-          origem === 'principal'
+          origem === 'principal' || origem === 'ferial'
             ? i.texto
             : i.texto
-              ? substituirNome(i.texto, selecionado!.nomeLiturgicoCurto || selecionado!.nome)
+              ? substituirNome(i.texto, alvo.nomeLiturgicoCurto || alvo.nome)
               : i.texto,
         textoOriginal: i.texto,
       })
@@ -239,18 +242,33 @@ export async function obterLiturgiaPorData(
   }
   if (comum.slug) aplicar(comum.itens, 'comum', comum.slug, true)
   if (domingo.slug) aplicar(domingo.itens, 'domingo', domingo.slug, true)
-  // Leituras/salmos/etc. que faltam no dia selecionado seguem o dia de maior prioridade.
-  // Não se aplica a férias (dias estruturais de semana): nelas as leituras são próprias
-  // (I/II) e as antífonas vêm do domingo.
-  const aplicarPrincipal =
-    principalReal &&
-    principalReal.slug !== selecionado.slug &&
-    (selecionado.diaSemana === 0 || selecionado.tipo !== 'estrutural')
-  if (aplicarPrincipal) {
-    aplicar(doPrincipal, 'principal', principalReal!.slug, false)
+
+  // Modo "dia" (primeiro item do seletor): reproduz a Missa do dia.
+  // Quando o dia principal é uma memória obrigatória e existe uma féria na mesma data,
+  // as antífonas/orações vêm do dia principal (próprio/Comum) e as leituras/salmo/
+  // aclamação/evangelho vêm da féria — como o Pocket Terço faz. Para solenidade/festa/
+  // domingo, tudo vem do principal. O modo "próprio" (quando o usuário escolhe um dia)
+  // não faz essa mistura.
+  const ehLeitura = (slot: string) => slot === 'primeira_leitura' || slot === 'segunda_leitura' || slot.startsWith('salmo_') || slot === 'aclamacao' || slot === 'evangelho'
+  const ferialReal = dias.find((d) => d.tipo === 'estrutural' && d.diaSemana !== null && d.diaSemana > 0) || null
+  const principalMemorial = !!principalReal && /mem[oó]ria/i.test(principalReal.grau || '') && !/facultativa/i.test(principalReal.grau || '')
+  const misturarLeituras = modo === 'dia' && !!ferialReal && principalMemorial && selecionado.slug !== ferialReal.slug
+  if (misturarLeituras && ferialReal) {
+    const leiturasFeriais = (await carregarConteudo(ferialReal, ciclo, ferial, tempo)).filter((i) => ehLeitura(i.slot))
+    const slotsFeriais = new Set(leiturasFeriais.map((i) => i.slot))
+    for (const [k, v] of [...map.entries()]) {
+      if (ehLeitura(v.slot) && slotsFeriais.has(v.slot)) map.delete(k)
+    }
+    aplicar(leiturasFeriais, 'ferial', ferialReal.slug, false, ferialReal)
   }
 
   const mesclado = [...map.values()].sort(compararSlot)
+  const contagens = await prisma.diaConteudo.groupBy({
+    by: ['diaSlug'],
+    where: { diaSlug: { in: dias.map((d) => d.slug) } },
+    _count: { _all: true },
+  })
+  const qtdConteudo = new Map(contagens.map((c) => [c.diaSlug, c._count._all]))
   const dimensoes = {
     ciclo: mesclado.some((i) => i.ciclo !== '*'),
     ferial: mesclado.some((i) => i.ferial !== '*'),
@@ -265,18 +283,24 @@ export async function obterLiturgiaPorData(
     ciclo,
     ferial,
     tempo,
+    modo,
     diaPrincipal: selecionado.slug,
     principal: principalReal?.slug || null,
     principalNome: principalReal?.nome || null,
+    mistura: misturarLeituras && ferialReal
+      ? { leiturasSlug: ferialReal.slug, leiturasNome: ferialReal.nome }
+      : null,
     dimensoes,
     dias: dias.map((d) => ({
       slug: d.slug,
       nome: d.nome,
       tipo: d.tipo,
       ordemDestaque: d.ordemDestaque,
+      cor: d.cor,
       categorias: parseArray(d.categorias),
       comumPadrao: comumPadrao(parseArray(d.categorias)),
       nomeCurto: nomeCurto(d.nome),
+      itens: qtdConteudo.get(d.slug) || 0,
     })),
     mesclado,
     alternativas: {

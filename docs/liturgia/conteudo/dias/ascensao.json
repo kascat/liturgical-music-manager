@@ -1,7 +1,7 @@
 {
   "slug": "ascensao",
   "nome": "Ascensão do Senhor",
-  "atualizadoEm": "2026-10-09",
+  "atualizadoEm": "2026-11-28",
   "itens": [
     {
       "slot": "antifona_entrada",
@@ -125,7 +125,7 @@
       "tipo": "leitura",
       "ordem": 2,
       "variante": "",
-      "ciclo": "*",
+      "ciclo": "A",
       "ferial": "*",
       "referencia": "Ef 1, 17-23",
       "titulo": "Leitura da Carta de São Paulo aos Efésios",
@@ -137,7 +137,26 @@
         "2025-06-01",
         "2026-05-17"
       ],
-      "observacao": "A fonte traz Ef 1, 17-23 em todos os anos (A/B/C) — por isso ciclo='*'. Em 2024-05-12 (ciclo B) o PT exibiu também Ef 4, 1-7. 11-13 (forma breve), que é a 2ª leitura própria do ciclo B; não incluída aqui (registrada em divergencias)."
+      "observacao": "Variante do ciclo A (Ef 1,17-23). A 2ª leitura própria do B é Ef 4,1-7.11-13."
+    },
+    {
+      "slot": "segunda_leitura",
+      "tipo": "leitura",
+      "ordem": 2,
+      "variante": "",
+      "ciclo": "C",
+      "ferial": "*",
+      "referencia": "Ef 1, 17-23",
+      "titulo": "Leitura da Carta de São Paulo aos Efésios",
+      "refrao": "",
+      "texto": "Leitura da Carta de São Paulo aos Efésios\n\nIrmãos: 17O Deus de nosso Senhor Jesus Cristo, o Pai a quem pertence a glória, vos dê um espírito de sabedoria que vo-lo revele e faça verdadeiramente conhecer. 18Que ele abra o vosso coração à sua luz, para que saibais qual a esperança que o seu chamamento vos dá, qual a riqueza da glória que está na vossa herança com os santos, 19e que imenso poder ele exerceu em favor de nós que cremos, de acordo com a sua ação e força onipotente.\n\n20Ele manifestou sua força em Cristo, quando o ressuscitou dos mortos e o fez sentar-se à sua direita nos céus, 21bem acima de toda autoridade, poder, potência, soberania ou qualquer título que se possa mencionar, não somente neste mundo, mas ainda no mundo futuro.\n\n22Sim, ele pôs tudo sob os seus pés e fez dele, que está acima de tudo, a Cabeça da Igreja, 23que é o seu corpo, a plenitude daquele que possui a plenitude universal.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2025-06-01",
+        "2026-05-17"
+      ],
+      "observacao": "Variante do ciclo C (Ef 1,17-23). A 2ª leitura própria do B é Ef 4,1-7.11-13."
     },
     {
       "slot": "aclamacao",
@@ -414,6 +433,11 @@
       "data": "2025-06-01",
       "slot": "salmo_1",
       "descricao": "O link de vídeo do salmo varia entre anos (PT escolhe vídeos diferentes); conteúdo do salmo é o mesmo."
+    },
+    {
+      "data": "2024-05-12",
+      "slot": "segunda_leitura",
+      "descricao": "No ciclo B o PT exibiu Ef 1,17-23 (principal) e Ef 4,1-7.11-13 (Ou:). Adotada a 2ª leitura própria do B (Ef 4, forma breve) e Ef 1 para A/C; conferir com o Lecionário."
     }
   ]
 }

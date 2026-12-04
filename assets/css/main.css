@@ -83,7 +83,7 @@
 }
 
 /* ── Variantes de badge/status (semânticas) ── */
-.badge-ok, .badge-sugestao, .badge-pendente, .badge-publica, .badge-privada {
+.badge-ok, .badge-sugestao, .badge-pendente, .badge-publica, .badge-privada, .badge-p, .badge-sc, .badge-nl {
   display: inline-block;
   padding: 0.2rem 0.5rem;
   border-radius: 4px;
@@ -94,6 +94,9 @@
 .badge-sugestao { background: var(--color-info-soft); color: var(--color-info-dark); }
 .badge-pendente { background: var(--color-warning-soft); color: var(--color-warning-dark); }
 .badge-privada { background: var(--bg-hover); color: var(--text-muted); }
+.badge-p { background: var(--color-warning-soft); color: var(--color-warning-dark); }
+.badge-sc { background: var(--color-info-soft); color: var(--color-info-dark); }
+.badge-nl { background: var(--color-danger-soft); color: var(--color-danger-dark); }
 .badge-destaque { font-size: 0.7rem; color: var(--color-destaque); font-weight: 600; }
 
 *, *::before, *::after { box-sizing: border-box; }

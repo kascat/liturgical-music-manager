@@ -1,10 +1,12 @@
 # Plano — Liturgia, Comuns e vínculos de cantos (implementação limpa)
 
 **Status:** 🔶 **estrutura implementada em 2026-11-24** (schema, importador/validador, API e
-bloco na tela do dia) com **amostra de 17 dias + 7 Comuns = 272 itens**. O conteúdo completo
+bloco na tela do dia) com **amostra de 28 dias + 7 Comuns = 399 itens**. O conteúdo completo
 ainda **não foi revisado/importado**; a importação em massa fica para depois da revisão.
 **Próxima etapa:** revisão completa dos cantos dos lotes 33º/Cristo Rei — ver
 [`cadastro-automatico-cantos/revisao-completa-33-cristo-rei.md`](cadastro-automatico-cantos/revisao-completa-33-cristo-rei.md).
+**34ª semana/santos:** ver [`liturgia-santos-34-semana.md`](liturgia-santos-34-semana.md).
+**Modo “Missa do dia”:** sem `dia`, a API mistura antífonas/orações do principal com leituras da féria (memória obrigatória); com `dia`, mostra só a liturgia própria.
 **Objetivo:** deixar o sistema 100% pronto para importar a liturgia por dia, os Comuns e os
 conteúdos especiais (Vigília Pascal etc.), com os cantos vinculados corretamente — e só então
 retomar os cadastros em massa.
@@ -39,11 +41,11 @@ retomar os cadastros em massa.
 - A implementação limpa **já foi feita** (schema `DiaConteudo`/`CantoConteudo`, Comuns,
   `categorias`, motor/resolver, API, UI, importador/validador). O código experimental antigo
   segue só como referência em `docs/liturgia/referencia-codigo/`.
-- O banco local **tem** `DiaConteudo` (272 itens), 7 Comuns, **124 `CantoConteudo`** e
-  **395 cantos**, além de `naoListar`/`paridades`.
+- O banco local **tem** `DiaConteudo` (399 itens), 7 Comuns, **141 `CantoConteudo`** e
+  **395 cantos**, além de `naoListar`/`paridades`. A 34ª semana (6 dias) foi importada.
 - A branch já **incorporou a `main`** (merge `17fbd94`) e está pronta para a revisão dos cantos.
 - O plano anterior falava em 7.226 itens/505 dias, mas isso é de um **banco de referência** que não
-  está no DB local. A importação em massa continua pendente; a amostra atual é de 17 dias + 7 Comuns.
+  está no DB local. A importação em massa continua pendente; a amostra atual é de 28 dias + 7 Comuns.
 - Os textos integrais estão versionados hoje; a licença ainda é **pendência aberta** (#3/#25).
   Decidir antes de publicar/redistribuir.
 
@@ -621,7 +623,7 @@ Depois da estrutura pronta:
   preenche leituras/salmos que faltarem.
 - npm: `liturgia:validar`, `liturgia:importar`, `test:liturgia-conteudo`.
 
-**Amostra importada:** 8 dias + 7 Comuns = **199 itens** (`DiaConteudo`).
+**Amostra importada:** 28 dias + 7 Comuns = **399 itens** (`DiaConteudo`).
 Casos: `tc-s33-dom`, `cristo-rei`, `quar-s6-sab` (Vigília), `natal-noite`,
 `natal-do-senhor`, `santo-agostinho` (Comum), `tc-s15-qua` (herança) e `tc-s15-dom`.
 Mídia extraída para `data/liturgia/midia` (fora do `DiaConteudo`).
@@ -631,15 +633,18 @@ orações + Epístola + Evangelho; Natal Noite/Dia; fallback de Comum; herança 
 
 **Revisão do 33º Domingo (2026-11-24):**
 - Liturgia da semana 33 importada (7 dias `tc-s33-*` + 3 santos com JSON v3; faltam 4 santos
-  sem JSON no staging). Total de teste: **272 itens / 17 dias + 7 Comuns**.
+  sem JSON no staging). Total de teste: **399 itens / 28 dias + 7 Comuns** (a 34ª semana
+foi importada nesta sessão).
 - **33º Domingo:** **58 próprios** mantidos no dia (54 completos + 4 sem vídeo), **41 genéricos
   do TC** desvinculados do dia/semana (agora em `genericoTempos`), **29 vínculos de semana** e
   **58 de conteúdo**.
-- **Cristo Rei:** **80 próprios** (73 completos + 7 sem vídeo), **26 genéricos do TC**, **66
-  vínculos de conteúdo** e **10 incertos** mantidos com `naoListar=true`.
-- **`#227`** salmo de Reginaldo Veloso: cifra/letra extraída da descrição do vídeo.
-- **`#318`** “O Senhor vai falar-nos de paz”: mantido no 34º Domingo/semana e listado.
-- Relatório: [`cadastro-automatico-cantos/dados/revisao-genericos-2026-11-24.md`](cadastro-automatico-cantos/dados/revisao-genericos-2026-11-24.md).
+- **Cristo Rei (revisão):** **87 próprios** (80 com vídeo + 7 sem vídeo), **29 genéricos do
+  TC**, **1 da 34ª semana** (`#318`), **0 incertos**; 37 cifras; 141 vínculos de conteúdo.
+- **`#227`** e **`#360`**: cifra/letra extraídas das descrições dos vídeos.
+- **`#318`** “O Senhor vai falar-nos de paz”: 34ª semana/34º Domingo, **A/B/C**; `Canto.semanas`
+  restaurado + `CantoDia` em `tc-s34-dom`; a antífona é estável, variam as leituras.
+- Relatórios: [`revisao-genericos-2026-11-24.md`](cadastro-automatico-cantos/dados/revisao-genericos-2026-11-24.md)
+  e [`revisao-cristo-rei-34-2026-11-24.md`](cadastro-automatico-cantos/dados/revisao-cristo-rei-34-2026-11-24.md).
 
 **Pendente:** revisar/importar todo o conteúdo, popular `categorias` de todos os santos,
 resolver `faltantes`/divergências, UI/admin completa, vínculo de cantos aos Comuns/conteúdo

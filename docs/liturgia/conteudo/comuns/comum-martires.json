@@ -1,7 +1,7 @@
 {
   "slug": "comum-martires",
   "nome": "Comum dos Mártires",
-  "atualizadoEm": "2026-10-16",
+  "atualizadoEm": "2026-11-28",
   "itens": [
     {
       "slot": "coleta",
@@ -11,14 +11,15 @@
       "uso": "",
       "ciclo": "*",
       "ferial": "*",
-      "referencia": "Missal Romano, Comum dos Mártires (Para um Mártir I)",
+      "referencia": "",
       "titulo": "Oração Coleta",
       "refrao": "",
-      "texto": "Deus eterno e todo-poderoso, que destes a vosso mártir (Nome) a graça de lutar até a morte pela justiça, concedei-nos, por sua intercessão, suportar por vosso amor as adversidades e caminhar com coragem para vós, que sois a nossa vida. Por nosso Senhor Jesus Cristo, vosso Filho, na unidade do Espírito Santo.",
+      "texto": "Deus onipotente e misericordioso, que fizestes o vosso santo mártir (Nome) superar os tormentos de sua paixão, por vosso auxílio, concedei-nos, aos que celebramos o dia de seu triunfo, permanecer invictos ante as ciladas do inimigo. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
       "textoLatim": "Omnípotens sempitérne Deus, qui beáto mártyri tuo (N.) vim dilectiónis usque ad sánguinem outorgásti, da nobis, eius intercessióne, ómnia advérsa pro tui amóre toleráre, et ad te totis víribus festináre, qui es sola vita. Per Dóminum nostrum Iesum Christum Filium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia saécula saéculorum.",
-      "fonte": "Missal Romano CNBB 3ª Edição",
+      "fonte": "Missal Romano (Brasil, 2023)",
       "evidencias": [],
-      "observacao": "Substituir o marcador (Nome) ou (N.) pelo nome do santo celebrado em runtime."
+      "observacao": "Missal Romano (Brasil, 2023), B.1 — Para um mártir, p. 911-912.",
+      "fonteId": "p. 911-912"
     },
     {
       "slot": "sobre_oferendas",
@@ -28,14 +29,15 @@
       "uso": "",
       "ciclo": "*",
       "ferial": "*",
-      "referencia": "Missal Romano, Comum dos Mártires (Para um Mártir I)",
+      "referencia": "",
       "titulo": "Oração sobre as Oferendas",
       "refrao": "",
-      "texto": "Recebei, ó Pai, os dons que vos apresentamos na memória do vosso santo mártir (Nome), e concedei que nós, vossos servos, sejamos firmes na confissão do vosso nome. Por Cristo, nosso Senhor.",
+      "texto": "Santificai, Senhor, com vossa bênção, os dons que de vós recebemos e agora vos apresentamos; e acendei em nós o fogo do vosso amor que levou Santo (Nome) a vencer os tormentos do martírio. Por Cristo, nosso Senhor.",
       "textoLatim": "Múnera tibi, Dómine, dicáta sanctífica, quae, in honóre sancti mártyris tui (N.), nos iúgiter in tui nóminis confessióne confírment. Per Christum Dóminum nostrum.",
-      "fonte": "Missal Romano CNBB 3ª Edição",
+      "fonte": "Missal Romano (Brasil, 2023)",
       "evidencias": [],
-      "observacao": ""
+      "observacao": "Missal Romano (Brasil, 2023), B.1 — Para um mártir, p. 911-912.",
+      "fonteId": "p. 911-912"
     },
     {
       "slot": "apos_comunhao",
@@ -45,14 +47,15 @@
       "uso": "",
       "ciclo": "*",
       "ferial": "*",
-      "referencia": "Missal Romano, Comum dos Mártires (Para um Mártir I)",
+      "referencia": "",
       "titulo": "Oração depois da Comunhão",
       "refrao": "",
-      "texto": "Alimentados por estes sagrados mistérios, nós vos suplicamos, Senhor, que, imitando a admirável constância do vosso mártir (Nome), mereçamos receber o prêmio eterno prometido aos que perseveram. Por Cristo, nosso Senhor.",
+      "texto": "Senhor, os sagrados mistérios que comungamos nos concedam a fortaleza de ânimo que levou o santo mártir (Nome) a ser fiel no vosso serviço e vitorioso no martírio. Por Cristo, nosso Senhor.",
       "textoLatim": "Sacri múneris perceptióne recreáti, te, Dómine, humíliter deprecámur, ut, beáti mártyris tui (N.) exempláris constántiam imitántes, aetérnum consequámur praémius. Per Christum Dóminum nostrum.",
-      "fonte": "Missal Romano CNBB 3ª Edição",
+      "fonte": "Missal Romano (Brasil, 2023)",
       "evidencias": [],
-      "observacao": ""
+      "observacao": "Missal Romano (Brasil, 2023), B.1 — Para um mártir, p. 911-912.",
+      "fonteId": "p. 911-912"
     },
     {
       "slot": "antifona_entrada",
@@ -104,6 +107,46 @@
       "fonte": "Graduale Romanum / Missal Romano",
       "evidencias": [],
       "observacao": "Pode ser executada com os versículos sugeridos do Salmo 33."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 1,
+      "opcao": 0,
+      "variante": "missal",
+      "uso": "",
+      "forma": "",
+      "contextoTempo": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Este santo lutou até à morte pela lei do seu Deus e não teve medo das ameaças dos ímpios, sua casa estava fundada sobre a rocha.",
+      "textoLatim": "",
+      "fonte": "Missal Romano (Brasil, 2023)",
+      "fonteId": "p. 911-912",
+      "observacao": "Missal Romano (Brasil, 2023), B.1 — Para um mártir, p. 911-912."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 1,
+      "opcao": 0,
+      "variante": "missal",
+      "uso": "",
+      "forma": "",
+      "contextoTempo": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 16, 24",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Se alguém quiser me seguir, renuncie a si mesmo, tome a sua cruz e me siga, diz o Senhor.",
+      "textoLatim": "",
+      "fonte": "Missal Romano (Brasil, 2023)",
+      "fonteId": "p. 911-912",
+      "observacao": "Missal Romano (Brasil, 2023), B.1 — Para um mártir, p. 911-912."
     }
   ],
   "divergencias": []

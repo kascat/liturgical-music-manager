@@ -27,7 +27,10 @@
     "cantos:auditar": "tsx scripts/auditar-cantos-similares.ts",
     "liturgia:validar": "tsx scripts/validar-conteudo-liturgia.ts",
     "liturgia:importar": "tsx scripts/importar-conteudo-liturgia.ts",
-    "test:liturgia-conteudo": "tsx --tsconfig .nuxt/tsconfig.json scripts/test-liturgia-conteudo.ts"
+    "test:liturgia-conteudo": "tsx --tsconfig .nuxt/tsconfig.json scripts/test-liturgia-conteudo.ts",
+    "liturgia:auditar-semana": "tsx scripts/auditar-semana-liturgica.ts",
+    "cantos:migrar-notas": "tsx scripts/migrar-observacoes-para-nota.ts",
+    "cantos:gradual": "tsx scripts/importar-gradualromano.ts"
   },
   "dependencies": {
     "@nuxt/ui": "^2.18.0",

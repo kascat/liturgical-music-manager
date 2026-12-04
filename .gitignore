@@ -12,3 +12,9 @@ data/
 # São locais (crash-safety); o histórico fica no PROGRESSO.md e nas `evidencias` dos canônicos.
 docs/liturgia/conteudo/_progresso/*.json
 docs/liturgia/conteudo/_progresso-slugs/*.json
+
+# Missal Romano (Brasil, 2023) — fonte local de curadoria litúrgica (pt-BR).
+# O PDF base e o texto extraído NÃO sobem no git (licença CNBB); apenas o README e os
+# trechos documentados em docs/liturgia/curadoria-multifonte/ são versionados.
+docs/liturgia/curadoria-multifonte/dados/fontes/missal-romano/bruto/
+docs/liturgia/curadoria-multifonte/dados/fontes/missal-romano/texto/

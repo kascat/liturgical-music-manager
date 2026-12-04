@@ -57,7 +57,7 @@
                         <span v-if="parseArray(item.canto.artistas).length" class="canto-artistas">{{ parseArray(item.canto.artistas).join(', ') }}</span>
                         <span v-if="item.canto.fonteBiblica" class="canto-biblica"><Icon name="mdi:book-open-variant" /> {{ item.canto.fonteBiblica }}</span>
                         <span v-for="tag in item.tags" :key="tag" class="canto-origem">{{ tag }}</span>
-                        <span v-if="item.canto.sugestao" class="badge-sugestao">Sugestão</span>
+                        <span v-if="item.canto.sugestao" class="badge-sugestao">Sem cifra</span>
                       </div>
                     </div>
                     <span class="canto-seta"><Icon name="mdi:chevron-right" /></span>
@@ -98,9 +98,13 @@
             <div v-if="liturgia?.dias?.length > 1" class="liturgia-seletor">
               <label class="liturgia-seletor-label">Celebração</label>
               <select :value="diaSelecionado" @change="trocarDia(($event.target as HTMLSelectElement).value)">
-                <option value="">Principal: {{ liturgia.principalNome || diaAtual?.nome || '' }}</option>
-                <option v-for="d in liturgia.dias" :key="d.slug" :value="d.slug">{{ d.nome }}</option>
+                <option value="">Liturgia do dia (Missa)</option>
+                <option v-for="d in diasSeletor" :key="d.slug" :value="d.slug">{{ d.nome }}</option>
               </select>
+              <p v-if="!diaSelecionado && liturgia?.mistura" class="liturgia-hint">
+                Missa do dia: antífonas/orações de {{ liturgia.principalNome }} + leituras da féria
+                {{ liturgia.mistura.leiturasNome }}.
+              </p>
             </div>
 
             <div v-if="comunsDisponiveis.length" class="liturgia-seletor">
@@ -216,6 +220,13 @@ const diaAtual = computed<any>(() => {
   return lista.find((d: any) => d.slug === slug) || lista[0] || null
 })
 const comunsDisponiveis = computed<string[]>(() => diaAtual.value?.categorias || [])
+const diasSeletor = computed<any[]>(() => liturgia.value?.dias || [])
+const diaLiturgiaSelecionada = computed<any>(() => {
+  const l = liturgia.value
+  if (!l) return null
+  const slug = diaSelecionado.value || l.principal
+  return (l.dias || []).find((d: any) => d.slug === slug) || null
+})
 
 async function recarregarLiturgia() {
   const query: any = { data }
@@ -252,7 +263,7 @@ const ROTULOS_LITURGIA: Record<string, string> = {
   aclamacao: 'Aclamação ao Evangelho',
   evangelho: 'Evangelho',
   antifona_ofertorio: 'Antífona de ofertório',
-  sobre_ofertas: 'Sobre as oferendas',
+  sobre_oferendas: 'Sobre as oferendas',
   antifona_comunhao: 'Antífona de comunhão',
   apos_comunhao: 'Depois da comunhão',
 }
@@ -329,8 +340,12 @@ const imagemPrincipal = computed(() => {
   return dias.find((d: any) => d.imagemUrl)?.imagemUrl || null
 })
 
-// Cor do dia: cor litúrgica cadastrada (dia principal) ou cor do tempo.
+// Cor do dia: a do dia litúrgico selecionado; no primeiro item (Missa do dia), a do principal.
 const classeTempo = computed(() => {
+  if (diaSelecionado.value) {
+    const d = diaLiturgiaSelecionada.value
+    return d?.cor ? `cor-${d.cor}` : `tempo-${dados.value?.tempo}`
+  }
   const cor = diaPrioritario(dados.value?.dias || [])?.cor
   return cor ? `cor-${cor}` : `tempo-${dados.value?.tempo}`
 })
@@ -463,6 +478,7 @@ useHead({ title: `${dataFormatada.value} — Cantos Litúrgicos` })
 .liturgia-seletor { display: flex; flex-direction: column; gap: 0.2rem; margin-bottom: 0.6rem; }
 .liturgia-seletor-label { font-size: 0.72rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.04em; }
 .liturgia-seletor select { width: 100%; padding: 0.35rem 0.45rem; border: 1px solid var(--border-color); border-radius: var(--radius-sm); background: var(--bg-card); color: var(--text); font-size: 0.8rem; }
+.liturgia-hint { margin: 0.15rem 0 0; color: var(--text-muted); font-size: 0.72rem; line-height: 1.3; }
 .btn-latim { margin-left: auto; font-size: 0.65rem; padding: 0.1rem 0.4rem; border: 1px solid var(--border-color); border-radius: 999px; background: transparent; color: var(--text-muted); cursor: pointer; }
 .liturgia-latim { font-style: italic; }
 .liturgia-conteudo { display: flex; flex-direction: column; gap: 0.35rem; margin-bottom: 0.75rem; }

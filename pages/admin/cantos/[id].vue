@@ -8,9 +8,9 @@
           <input v-model="form.rascunho" type="checkbox" />
           <span>Pendente</span>
         </label>
-        <label class="rascunho-toggle">
+        <label class="rascunho-toggle" title="Sem cifra (campo interno: sugestao)">
           <input v-model="form.sugestao" type="checkbox" />
-          <span>Sugestão</span>
+          <span>Sem cifra (SC)</span>
         </label>
         <label class="rascunho-toggle" title="Oculta o canto das listagens públicas, mas mantém o acesso direto pelo link">
           <input v-model="form.naoListar" type="checkbox" />
@@ -65,8 +65,13 @@
         </div>
 
         <div class="form-group">
-          <label class="form-label">Outras informações</label>
-          <textarea v-model="form.observacoes" class="form-input" rows="2" placeholder="Notas gerais..." style="resize: vertical; font-family: var(--font-body); font-size: 0.875rem;" />
+          <label class="form-label">Outras informações <small>(visível ao usuário final)</small></label>
+          <textarea v-model="form.observacoes" class="form-input" rows="2" placeholder="Informações auxiliares do canto para o público..." style="resize: vertical; font-family: var(--font-body); font-size: 0.875rem;" />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Nota interna <small>(IA/Admin — não exibida ao usuário final)</small></label>
+          <textarea v-model="form.nota" class="form-input" rows="3" placeholder="Notas de importação, correções e detalhes técnicos..." style="resize: vertical; font-family: var(--font-body); font-size: 0.875rem;" />
         </div>
       </section>
 
@@ -280,6 +285,7 @@ const form = ref({
   naoListar: false,
   ritmo: '',
   observacoes: '',
+  nota: '',
   // DEPRECADO: campo mantido apenas para não apagar dados legados. A UI usa genericoTempos.
   tempos: [] as string[],
   momentos: [] as string[],
@@ -394,7 +400,7 @@ onBeforeUnmount(() => {
 
 // Carregar canto existente
 if (!isNovo) {
-  const canto = await $fetch<any>(`/api/cantos/${id}`)
+  const canto = await $fetch<any>(`/api/admin/cantos/${id}`)
   const artistasArr = parseJsonArray<string>(canto.artistas)
 
   form.value = {
@@ -407,6 +413,7 @@ if (!isNovo) {
     rascunho: canto.rascunho,
     ritmo: canto.ritmo || '',
     observacoes: canto.observacoes || '',
+    nota: canto.nota || '',
     tempos: parseJsonArray<string>(canto.tempos),
     momentos: parseJsonArray<string>(canto.momentos),
     genericoTempos: parseJsonArray<string>(canto.genericoTempos),

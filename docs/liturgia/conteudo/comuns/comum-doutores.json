@@ -1,7 +1,7 @@
 {
   "slug": "comum-doutores",
   "nome": "Comum dos Doutores da Igreja",
-  "atualizadoEm": "2026-10-16",
+  "atualizadoEm": "2026-11-28",
   "itens": [
     {
       "slot": "coleta",
@@ -11,14 +11,15 @@
       "uso": "",
       "ciclo": "*",
       "ferial": "*",
-      "referencia": "Missal Romano, Comum dos Doutores da Igreja",
+      "referencia": "",
       "titulo": "Oração Coleta",
       "refrao": "",
-      "texto": "Ó Deus, que destes a são (Nome) a graça de compreender a vossa sabedoria e de anunciá-la com fidelidade à vossa Igreja, concedei-nos, por sua intercessão, compreender a vossa verdade e segui-la na retidão das nossas ações. Por nosso Senhor Jesus Cristo, vosso Filho, na unidade do Espírito Santo.",
+      "texto": "Deus onipotente e eterno, que destes à vossa Igreja São (Nome) como doutor, gravai para sempre em nossos corações o que ele ensinou inspirado pelo sopro do divino Espírito; seja nosso defensor junto à vossa misericórdia aquele que, por vossa graça, acolhemos como protetor. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
       "textoLatim": "Deus, qui beátum (N.) Ecclésiae tuae Doctórem ad manifestándam sapiéntiam tuam admirábilem suscitásti, da nobis, quaésumus, eius munitos doctrína, que pro posuit semper intellégere, e fidéliter in ópere exercére. Per Dóminum nostrum Iesum Christum Filium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia saécula saéculorum.",
-      "fonte": "Missal Romano CNBB 3ª Edição",
+      "fonte": "Missal Romano (Brasil, 2023)",
       "evidencias": [],
-      "observacao": "Substituir o marcador (Nome) pelo nome do santo em tempo de execução."
+      "observacao": "Missal Romano (Brasil, 2023), I.1 — Para um doutor da Igreja, p. 936-937.",
+      "fonteId": "p. 936-937"
     },
     {
       "slot": "sobre_oferendas",
@@ -28,14 +29,15 @@
       "uso": "",
       "ciclo": "*",
       "ferial": "*",
-      "referencia": "Missal Romano, Comum dos Doutores da Igreja",
+      "referencia": "",
       "titulo": "Oração sobre as Oferendas",
       "refrao": "",
-      "texto": "Senhor, Deus de bondade, que o vosso Espírito Santo acenda em nossos corações aquela luz da verdade que iluminou de modo admirável o vosso santo doutor (Nome) para a propagação da vossa glória. Por Cristo, nosso Senhor.",
+      "texto": "Ó Deus, possa agradar-vos o sacrifício oferecido com alegria na festa de São (Nome); fazei que, por sua exortação, também nós nos entreguemos totalmente ao vosso louvor. Por Cristo, nosso Senhor.",
       "textoLatim": "Sancti Doctóris tui (N.) nos, Dómine, pia commorátio fáciat tibi gratos, ut, sacrifícium salutáre celebrántes, caelésti lúmine iúgiter perfundámur. Per Christum Dóminum nostrum.",
-      "fonte": "Missal Romano CNBB 3ª Edição",
+      "fonte": "Missal Romano (Brasil, 2023)",
       "evidencias": [],
-      "observacao": ""
+      "observacao": "Missal Romano (Brasil, 2023), I.1 — Para um doutor da Igreja, p. 936-937.",
+      "fonteId": "p. 936-937"
     },
     {
       "slot": "apos_comunhao",
@@ -45,14 +47,15 @@
       "uso": "",
       "ciclo": "*",
       "ferial": "*",
-      "referencia": "Missal Romano, Comum dos Doutores da Igreja",
+      "referencia": "",
       "titulo": "Oração depois da Comunhão",
       "refrao": "",
-      "texto": "Alimentados por estes celestes mistérios, nós vos pedimos, Senhor, que, imitando os ensinamentos do vosso santo doutor (Nome), professemos sempre a vossa verdade e a manifestemos por uma vida santa. Por Cristo, nosso Senhor.",
+      "texto": "Senhor, instruí pelo Cristo Mestre aqueles que alimentais com o Cristo, pão da vida, para que, na celebração da festa de São (Nome), aprendam a vossa verdade e a realizem pela caridade. Por Cristo, nosso Senhor.",
       "textoLatim": "Christe, caeléstis mensae participatióne refécti, te humíliter deprecámur, ut, beáti (N.) institútis erudíti, de perceptiónis tuae magnitúdine grátias tibi iúgiter agámus. Per Christum Dóminum nostrum.",
-      "fonte": "Missal Romano CNBB 3ª Edição",
+      "fonte": "Missal Romano (Brasil, 2023)",
       "evidencias": [],
-      "observacao": ""
+      "observacao": "Missal Romano (Brasil, 2023), I.1 — Para um doutor da Igreja, p. 936-937.",
+      "fonteId": "p. 936-937"
     },
     {
       "slot": "antifona_entrada",
@@ -104,6 +107,46 @@
       "fonte": "Graduale Romanum / Missal Romano",
       "evidencias": [],
       "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 1,
+      "opcao": 0,
+      "variante": "missal",
+      "uso": "",
+      "forma": "",
+      "contextoTempo": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Eclo 15, 5",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "No meio da Igreja o Senhor abriu os seus lábios, encheu-o com o espírito de sabedoria e inteligência e o revestiu com um manto de glória.",
+      "textoLatim": "",
+      "fonte": "Missal Romano (Brasil, 2023)",
+      "fonteId": "p. 936-937",
+      "observacao": "Missal Romano (Brasil, 2023), I.1 — Para um doutor da Igreja, p. 936-937."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 1,
+      "opcao": 0,
+      "variante": "missal",
+      "uso": "",
+      "forma": "",
+      "contextoTempo": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Lc 12, 42",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Servo fiel e prudente, a quem o Senhor confiou a sua família para dar-lhe alimento no tempo oportuno.",
+      "textoLatim": "",
+      "fonte": "Missal Romano (Brasil, 2023)",
+      "fonteId": "p. 936-937",
+      "observacao": "Missal Romano (Brasil, 2023), I.1 — Para um doutor da Igreja, p. 936-937."
     }
   ],
   "divergencias": []

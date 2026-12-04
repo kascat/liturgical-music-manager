@@ -7,6 +7,17 @@ export default defineEventHandler(async (event) => {
   const id = Number(getRouterParam(event, 'id'))
   const method = event.method
 
+  // GET administrativo: inclui a nota interna (não exposta na API pública).
+  if (method === 'GET') {
+    await requireAuth(event)
+    const canto = await prisma.canto.findUnique({
+      where: { id },
+      include: { links: true, dias: { select: { diaId: true, anos: true, paridades: true } } },
+    })
+    if (!canto) throw createError({ statusCode: 404, statusMessage: 'Canto não encontrado' })
+    return canto
+  }
+
   if (method === 'PUT') {
     await requireAuth(event)
     const body = await readBody(event)
@@ -27,6 +38,7 @@ export default defineEventHandler(async (event) => {
         semanas: JSON.stringify(body.semanas || []),
         ritmo: body.ritmo || null,
         observacoes: body.observacoes || null,
+        nota: body.nota || null,
       },
     })
 

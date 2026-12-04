@@ -141,6 +141,38 @@ function parseFonteBiblica(text: string): string | null {
   return refs.length ? refs.slice(0, 4).join('; ') : null
 }
 
+
+function extrairCifraDaDescricao(desc?: string): string | null {
+  if (!desc) return null
+  const linhas = desc.replace(/\r/g, '').split('\n')
+  const CHORD =
+    /^[A-G](#|b)?(m|maj|min|dim|aug|sus|add|°|º)?\d*(\/[A-G](#|b)?)?(\([^)]*\))?$/i
+  const isAcorde = (l: string) => {
+    const t = l.replace(/[\[\]|]/g, ' ').trim()
+    if (!t) return false
+    const toks = t.split(/\s+/)
+    if (!toks.length || toks.length > 8) return false
+    const n = toks.filter((x) => CHORD.test(x)).length
+    return n >= 2 && n >= Math.ceil(toks.length * 0.6)
+  }
+  const inicio = linhas.findIndex(
+    (l) => /^\s*(cifra|letra e cifra|tom)\s*[:\-]/i.test(l) || isAcorde(l)
+  )
+  if (inicio < 0) return null
+  const stop =
+    /^(siga|inscreva|acesse|ou[cç]a|spotify|apple music|playlist|instagram|facebook|whatsapp|contato|partitura|cifra|http|www\.|©|℗|provided to youtube|link|links|composi[cç][aã]o|autor|letra\s*:|@|#)/i
+  const bloco: string[] = []
+  for (let i = inicio; i < linhas.length; i++) {
+    const l = linhas[i]
+    if (i > inicio && stop.test(l.trim())) break
+    bloco.push(l)
+  }
+  const texto = bloco.join('\n').trim()
+  const nAcordes = bloco.filter(isAcorde).length
+  if (nAcordes < 3 || texto.length < 80) return null
+  return texto
+}
+
 function videoIdFromUrl(url: string): string | null {
   const m = url.match(/(?:v=|youtu\.be\/|shorts\/)([A-Za-z0-9_-]{11})/)
   return m?.[1] || null
@@ -240,7 +272,7 @@ async function loadExisting() {
 }
 
 function creditoDoCanto(c: ExistingCanto): string {
-  const lines = (c.observacoes || '').split('\n').map((l) => l.trim())
+  const lines = ((c.nota || c.observacoes) || '').split('\n').map((l) => l.trim())
   const found = [...lines].reverse().find((l) => /^Créditos:\s*/i.test(l))
   return found ? found.replace(/^Créditos:\s*/i, '') : ''
 }
@@ -429,7 +461,7 @@ async function main() {
   const semana = await prisma.diasLiturgicos.findFirst({ where: { semanaSlug } })
   if (!semana) throw new Error(`Semana não encontrada no banco: ${semanaSlug}`)
 
-  const vinculos: Record<string, { dias?: string[]; semanas?: string[]; genericoTempos?: string[]; nota?: string }> =
+  const vinculos: Record<string, { dias?: string[]; semanas?: string[]; genericoTempos?: string[]; anos?: string[]; paridades?: string[]; nota?: string }> =
     existsSync(join(dir, 'vinculos.json'))
       ? JSON.parse(readFileSync(join(dir, 'vinculos.json'), 'utf8'))
       : {}
@@ -491,6 +523,7 @@ async function main() {
   let enriquecidos = 0
   let semVideo = 0
   let comPendencia = 0
+  let comCifra = 0
 
   for (const item of draft.itens as Item[]) {
     const artistas = parseArtistas(item.extraido.creditos)
@@ -502,8 +535,9 @@ async function main() {
       byTitle
     )
     const matchManual = item.youtube && String(item.ordem) in overrides
-    const anos = anosDoItem(item)
     const vinculoItem = vinculos[String(item.ordem)] || {}
+    const anos = vinculoItem.anos ?? anosDoItem(item)
+    const paridades = vinculoItem.paridades ?? []
     const diasSlugs =
       vinculoItem.dias && vinculoItem.dias.length ? vinculoItem.dias : [diaSlug]
     const diasInfo = diasSlugs.map((slug) => {
@@ -538,6 +572,9 @@ async function main() {
     })
 
     const links = specificLinks(item)
+    const cifra = item.youtube
+      ? extrairCifraDaDescricao(detailsById.get(item.youtube.videoId)?.descricao)
+      : null
     const youtubeLink = item.youtube
       ? {
           url: item.youtube.url,
@@ -552,6 +589,7 @@ async function main() {
     if (acao === 'criar') criados++
     else enriquecidos++
     if (!item.youtube) semVideo++
+    if (cifra) comCifra++
     if (candidatos.length || !item.youtube || (item.youtube && item.youtube.score < 0.55)) {
       comPendencia++
     }
@@ -588,17 +626,17 @@ async function main() {
       })(),
       momentos: [item.momento],
       vinculos: {
-        dias: diasInfo.map((d) => ({ slug: d.slug, diaId: d.id, anos, paridades: [] })),
+        dias: diasInfo.map((d) => ({ slug: d.slug, diaId: d.id, anos, paridades })),
         semanas,
         genericoTempos,
       },
       flags: existingCanto
         ? {
             rascunho: existingCanto.rascunho,
-            sugestao: existingCanto.sugestao,
+            sugestao: !(existingCanto.cifra || cifra),
             naoListar: existingCanto.naoListar,
           }
-        : { rascunho: true, sugestao: true, naoListar: true },
+        : { rascunho: true, sugestao: !cifra, naoListar: true },
       video: item.youtube
         ? {
             videoId: item.youtube.videoId,
@@ -619,7 +657,10 @@ async function main() {
           exibirPartitura: false,
         })),
       ],
-      observacoes,
+      cifra,
+      nota: cifra
+        ? `${observacoes}\n\nCifra extraída da descrição do vídeo (conferir formatação/tonalidade).`
+        : observacoes,
     })
     relatorio.push(
       `| ${item.ordem} | ${item.momento} | ${item.extraido.titulo} | ${
@@ -638,7 +679,7 @@ async function main() {
     `- Data: **${data}** · dia: **${diaSlug}** · semana: **${semanaSlug}**`,
     `- Modo: **${apply ? 'APPLY (grava)' : 'dry-run (não grava)'}**`,
     `- Itens: **${finalItens.length}** · criar: **${criados}** · enriquecer: **${enriquecidos}**`,
-    `- Sem vídeo: **${semVideo}** · com pendência: **${comPendencia}**`,
+    `- Sem vídeo: **${semVideo}** · com pendência: **${comPendencia}** · com cifra: **${comCifra}**`,
     outroDia ? `- Outro dia na data: ${outroDia}` : '',
     '',
     '| # | Momento | Canto | Vídeo | Score | Ação |',
@@ -649,7 +690,7 @@ async function main() {
   writeFileSync(join(dir, 'relatorio.md'), md.join('\n'))
 
   if (!apply) {
-    console.log(JSON.stringify({ modo: 'dry-run', data, diaSlug, semanaSlug, itens: finalItens.length, criados, enriquecidos, semVideo, comPendencia, outroDia }, null, 2))
+    console.log(JSON.stringify({ modo: 'dry-run', data, diaSlug, semanaSlug, itens: finalItens.length, criados, enriquecidos, semVideo, comPendencia, comCifra, outroDia }, null, 2))
     return
   }
 
@@ -677,7 +718,8 @@ async function main() {
             semanas: JSON.stringify(it.vinculos.semanas),
             genericoTempos: JSON.stringify(it.vinculos.genericoTempos || []),
             tempos: '[]',
-            observacoes: it.observacoes,
+            cifra: it.cifra || null,
+            nota: it.nota,
           },
         })
         cantoId = c.id
@@ -701,11 +743,12 @@ async function main() {
               : JSON.stringify(it.momentos),
             semanas: JSON.stringify(semanasAtuais),
             genericoTempos: JSON.stringify(genericosAtuais),
-            observacoes: (atual.observacoes || '').includes(`Fonte: ${post.url}`)
-              ? atual.observacoes
-              : atual.observacoes
-                ? `${atual.observacoes}\n\n${it.observacoes}`
-                : it.observacoes,
+            cifra: atual.cifra || it.cifra || null,
+            nota: (atual.nota || '').includes(`Fonte: ${post.url}`)
+              ? atual.nota
+              : atual.nota
+                ? `${atual.nota}\n\n${it.nota}`
+                : it.nota,
           },
         })
       }
@@ -758,7 +801,7 @@ async function main() {
     })
   }
 
-  console.log(JSON.stringify({ modo: 'apply', data, diaSlug, semanaSlug, itens: finalItens.length, criados, enriquecidos, semVideo, comPendencia, outroDia }, null, 2))
+  console.log(JSON.stringify({ modo: 'apply', data, diaSlug, semanaSlug, itens: finalItens.length, criados, enriquecidos, semVideo, comPendencia, comCifra, outroDia }, null, 2))
 }
 
 main()

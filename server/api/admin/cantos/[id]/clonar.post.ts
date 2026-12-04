@@ -32,6 +32,7 @@ export default defineEventHandler(async (event) => {
       genericoTempos: original.genericoTempos,
       semanas: original.semanas,
       observacoes: original.observacoes,
+      nota: original.nota,
       links: {
         create: original.links.map((l) => ({
           url: l.url,

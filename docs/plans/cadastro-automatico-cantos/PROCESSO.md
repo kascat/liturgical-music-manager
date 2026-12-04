@@ -1,5 +1,14 @@
 # Processo de cadastro automatizado de cantos — runbook
 
+> **Campos de observação (2026-11-28):** `Canto.observacoes` = texto auxiliar **visível ao usuário final**;
+> `Canto.nota` = **nota interna (IA/Admin)** (importação, correções, pendências técnicas), exibida
+> **apenas no admin**. Este processo grava as notas técnicas em **`nota`**.
+
+> **✅ Migração feita (2026-11-28):** `npm run cantos:migrar-notas -- --apply` moveu os blocos
+> técnicos (`[auto …]` e `[revisão …]`) de **206 cantos** dos 2 últimos posts/listas para `nota`;
+> `observacoes` ficou só com conteúdo para o usuário final (0 marcadores técnicos restantes).
+
+
 **Status:** 📋 processo definido (v1) + análises pré-cadastro concluídas
 ([`ANALISE-PRE-CADASTRO.md`](ANALISE-PRE-CADASTRO.md)). Aguardando implementação do script
 de cadastro e primeira execução real com revisão humana.
@@ -53,7 +62,7 @@ Saídas (artefatos):
 - A playlist não é identificável na legenda.
 
 Se não for possível perguntar na hora: **cadastrar com `naoListar = true`** e gravar em
-`observacoes` exatamente o que deve ser confirmado antes de desmarcar.
+`nota` exatamente o que deve ser confirmado antes de desmarcar.
 
 ### 2.1 Carregar as referências **do banco/constantes** (não hardcodar)
 
@@ -135,7 +144,7 @@ Regras:
   distintos).
 - Sobras da playlist que não têm item no post: **não cadastrar**; listar em relatório.
 - Ambigüidade: escolher o candidato mais provável **somente** se a confiança for alta;
-  caso contrário, deixar pendente e explicar em `observacoes`.
+  caso contrário, deixar pendente e explicar em `nota`.
 
 ---
 
@@ -193,9 +202,9 @@ deixar vazio com observação.
    - redes sociais/canal/instagram → **não é link do canto** (ignorar ou observação);
    - apostila/página de salmos → `Partitura`/`Cifra` conforme o conteúdo.
 4. Anexar automaticamente **apenas** quando o contexto for claramente do mesmo canto.
-   Caso contrário: `status = pendente` + `observacoes` (“Verificar link X da descrição”).
+   Caso contrário: `status = pendente` + `nota` (“Verificar link X da descrição”).
 5. Aproveitar informações textuais (compositor, álbum, referência bíblica, dia litúrgico)
-   para complementar `artistas`, `fonteBiblica` e `observacoes` — com a mesma regra de
+   para complementar `artistas`, `fonteBiblica` e `nota` — com a mesma regra de
    certeza.
 
 Cuidados:
@@ -244,12 +253,12 @@ Ordem de decisão:
 1. **Vídeo já vinculado** (mesmo `videoId` do YouTube em qualquer link) → **mesmo canto**
    (enriquecer). É a chave mais forte, inclusive se nome/artistas foram editados.
 2. **Mesmo título normalizado**:
-   - comparar o **crédito** do item com o crédito gravado em `observacoes` (`Créditos: ...`)
+   - comparar o **crédito** do item com o crédito gravado em `nota` (`Créditos: ...`)
      e os **autores**;
    - crédito exato (ou similaridade ≥ 0.7) → **mesmo canto** (enriquecer);
    - mesmo título+autor, mas **crédito/versão diferente** → **versão separada** (criar novo
-     e listar os candidatos em `observacoes`);
-   - sem crédito para comparar → usar autor; se empatar, candidato em `observacoes`.
+     e listar os candidatos em `nota`);
+   - sem crédito para comparar → usar autor; se empatar, candidato em `nota`.
 3. **Título parecido** (similaridade alta) + autor/crédito compatível → provável mesmo canto;
    enriquecer com observação “conferir”.
 4. **Título igual, autores diferentes** → **versões** (criar separado, listar candidatos).
@@ -293,14 +302,14 @@ intencionais (autores/refs/vídeos diferentes).
     e **listar** (`naoListar=false`). Não manter o canto “preso” a um domingo só porque veio
     num post.
   - **Incerto (genérico × específico):** **não** criar vínculo de dia/semana/tempo; manter
-    `naoListar=true`, `rascunho=true`, `sugestao=true` e explicar em `observacoes`.
+    `naoListar=true`, `rascunho=true`, `sugestao=true` e explicar em `nota`.
   - Se o canto for genérico **e** também aparecer em um dia específico por outra fonte,
     o vínculo de dia pode ser mantido (é o mesmo canto enriquecido).
 - **Repetição entre posts**: o mesmo canto pode aparecer em semanas/domingos diferentes.
   **Enriquecer** o canto existente (mais dias/semana/tempo) e **não duplicar**. Se for
   genérico do tempo, adicionar o tempo em `genericoTempos`.
 - **Não especular** outros vínculos. Se for evidente que serve para outro dia/tempo,
-  registrar como **sugestão em `observacoes`**; o vínculo extra será feito quando o canto
+  registrar como **sugestão em `nota`**; o vínculo extra será feito quando o canto
   reaparecer em outro post (incremento) ou por decisão do dono.
 
 ### 9.4 Regra para dia civil com múltiplos dias litúrgicos
@@ -311,12 +320,12 @@ intencionais (autores/refs/vídeos diferentes).
 ### 9.5 Campos do canto
 - `nome`: título como no post (sem sufixos de seção).
 - `artistas`: nomes extraídos dos créditos, um por item do array (sem “Letra:”/“Música:”
-  no valor). Guardar a linha de crédito completa em `observacoes`.
+  no valor). Guardar a linha de crédito completa em `nota`.
 - `fonteBiblica`: referências bíblicas extraídas (ex.: `Jr 29,11; Sl 33`); `null` se não
   houver.
 - `momentos`: mapeado conforme §6.
 - `links`: vídeo do YouTube (`tipo: Video`) + links de cifra/partitura aprovados.
-- `observacoes`: bloco padronizado (ver §9.6).
+- `nota`: bloco padronizado (ver §9.6).
 - `cifra`: vazio nesta fase (Fase 5 decide).
 - `artistas` — regra de divergência de créditos (ver §9.5.1).
 
@@ -328,9 +337,9 @@ letrista/compositor. Regra:
 1. Comparar a linha do post com o **título do vídeo**, a **descrição** e o canto existente.
 2. Se o vídeo/descrição trouxer um crédito **explícito e coerente** que o post não tem
    (ex.: “Letra: X | Música: Y”), **complementar** `artistas` e registrar a divergência em
-   `observacoes`.
+   `nota`.
 3. Se houver conflito sem fonte clara, **não alterar** `artistas`; apenas registrar em
-   `observacoes` o que conferir.
+   `nota` o que conferir.
 4. Exemplo real (2026-11-21): “Anunciaremos teu Reino, Senhor!” — post: “Letra e Música:
    Cristobal Halffter”; título do vídeo: “Letra: Pe. José Weber | Música: C. Haffter”.
    Ajustado para `["Pe. José Weber", "Cristobal Halffter"]` e anotado (C. Haffter =
@@ -345,7 +354,7 @@ letrista/compositor. Regra:
     ficar `true` se faltar vídeo/verificação;
   - **incerto** → `naoListar=true` + `rascunho=true` + `sugestao=true`, com o motivo na
     observação (é a lista filtrável no admin).
-- `observacoes` (anexar, nunca sobrescrever):
+- `nota` (anexar, nunca sobrescrever):
   ```
   [auto <AAAA-MM-DD>] Fonte: <post URL>. Momento: <...>. Créditos: <linha original>.
   Pendências: <...>
@@ -353,28 +362,72 @@ letrista/compositor. Regra:
   Pendências típicas: vídeo associado por aproximação; dia/semana a confirmar; link de
   cifra/partitura a validar; ano A/B/C a confirmar; canto possivelmente serve para a semana.
 
-### 9.7 Vínculo domingo × semana e dependência da liturgia do dia
+### 9.7 Vínculo domingo × semana e antífonas (regra com a liturgia importada)
 
-Regra **atual** (sem os textos da liturgia importados):
+Com a liturgia do dia em `DiaConteudo` (3 semanas importadas), a decisão deixa de ser no
+escuro. **Sempre comparar o canto (texto da antífona/salmo) com o `DiaConteudo`** do
+domingo e das férias antes de vincular.
 
-- Vincular **ao dia** identificado (`tc-s33-dom` etc.).
-- Só adicionar `Canto.semanas` quando a fonte disser explicitamente “e durante a semana”
-  (ou o dono confirmar).
-- Nos demais, deixar a observação: “avaliar se vale para a semana (`tempo-comum-33`)”.
+**Regra das antífonas — domingo × semana:**
+1. Se a **antífona do domingo se repete nas férias** (é o caso das antífonas do **Gradual**
+   no Advento e das antífonas do **Tempo Comum**, que “valem” para a semana):
+   - vincular o canto ao **domingo** (`CantoDia` no `*-dom`) **e**
+   - adicionar `Canto.semanas = [semanaSlug]` (ex.: `advento-1`, `tempo-comum-33`),
+     **sem** vincular cada feria separadamente.
+2. Se **cada feria tem a sua própria antífona** (é o caso das antífonas do **Missal** nas
+   férias do Advento — entrada/comunhão próprias por dia):
+   - vincular o canto **apenas ao respectivo dia** (`adv-s1-seg`, `adv-s1-ter`, …).
+3. Cantos de **Comum** (santos/mártires/pastores/virgens/santos e santas): vincular ao
+   **dia sintético do Comum**, não ao santo específico; o santo herda pela `categorias`.
+4. Antífonas do **domingo** são em regra **estáveis em A/B/C** (o que varia são leituras/
+   salmo/aclimação/evangelho). Só usar `CantoDia.anos` quando o **texto do canto** for
+   próprio daquele ciclo. Na dúvida, comparar o mesmo domingo/semana em outros ciclos.
+5. **Advento — resumo prático:**
+   - antífonas **do Missal** das férias → **dia específico**;
+   - antífonas do **Gradual** (repetidas do domingo) → **domingo + semana** (`advento-1`);
+   - cantos do **domingo** (entrada/ofertorio/comunhão) → **domingo**, sem restrição de ano
+     (A/B/C) quando a antífona é estável;
+   - leituras/salmo/evangelho do domingo → **domingo + ano** correspondente.
 
-**Por que não decidir sozinho agora:** a extensão da antífona do domingo do Tempo Comum
-para os dias da semana (quando o dia não tem antífona própria, ou quando há outro dia
-litúrgico de maior prioridade na data civil) é uma **regra litúrgica** que depende dos
-textos/antífonas por dia (`DiaConteudo`) e dos Comuns. O sistema já resolve **qual dia
-exibir**; o que falta é a **fonte** para saber se o canto deve aparecer também na semana.
+**Como conferir:** `GET /api/dia/conteudo?data=...&dia=<slug>` e a auditoria
+`npm run liturgia:auditar-semana -- --inicio=...` mostram as antífonas/leituras de cada
+dia e o `semanaSlug`. Em dúvida, **não** vincular: `naoListar=true` + `nota` com o motivo.
 
-**Quando a estrutura da liturgia existir (outra branch):**
-- usar a antífona própria do dia e a regra “domingo → semana” para decidir
-  `Canto.semanas`/`CantoDia`;
-- cantos de **Comum** (santos/mártires/pastores/virgens) vinculam-se ao **Comum**, não ao
-  santo específico; quando o dia com aquele Comum cair no calendário, o canto aparece
-  automaticamente (ver README §6);
-- enquanto isso não existe, a decisão manual/observação é o caminho seguro.
+
+### 9.8 Etapas obrigatórias de decisão e verificação (toda importação, qualquer fonte)
+
+> **Executar sempre**, antes de considerar um canto importado. Vale para Instagram,
+> gradualromano, PT ou qualquer outra fonte. A decisão é da **IA**, não automática.
+
+1. **YouTube sempre** (se o canto tiver vídeo): buscar metadados/descrição e extrair
+   **título, autores/créditos, referência bíblica, letra/cifra e links** (partitura/cifra/
+   áudio). Nunca ignorar a descrição só porque a fonte foi outra.
+2. **Nome × referência × dia**: o `nome` do canto é o **título do canto**; o papel litúrgico
+   (“Antífona de Comunhão/Entrada/Oferiório”, “Salmo”) vai na **referência**; o dia litúrgico
+   vai no **vínculo** (`CantoDia`/`CantoConteudo`), não no nome.
+3. **Multi-dia (obrigatório)**: se o título/descrição citam **outro dia** (ex.: “Ascensão do
+   Senhor”, “São José”), **não ignore**:
+   - verifique a **liturgia desse dia**; se não estiver no sistema, **importe/confirme**
+     (todos os anos A/B/C) pela fonte de verdade;
+   - confira se a antífona/leitura citada é **daquele dia** e **de qual ciclo** (A/B/C);
+   - vincule o canto ao dia citado (`CantoDia` + `CantoConteudo`), com `anos` **somente**
+     quando o texto for próprio daquele ciclo; se ficar em dúvida, registre em **`nota`**.
+4. **Letra/cifra**: se a descrição tiver a **letra** (mesmo sem acordes), grave em `cifra`;
+   se tiver cifra, grave; registre em `nota` “extraída da descrição; conferir
+   formatação/tonalidade”. Ao usar **textos litúrgicos/descrições**, **delimite**: não copie a
+   seção seguinte (salmo, aclamação, próxima leitura); confira primeiro/último trecho
+   (`INSTRUCOES.md` §7.1).
+5. **Nada de informação relevante se perde**: em `artistas`, quando a fonte **explicita o
+   papel** (ex.: “Tradução: Lucas Cardoso”, “Música: Marcela Buback”), gravar o papel no item;
+   quando **não explicita**, apenas o nome. Referências em `fonteBiblica`; créditos/fontes/
+   observações técnicas em `nota`; informação auxiliar ao usuário em `observacoes`.
+   O flag `sugestao` (front **“Sem cifra (SC)”**) deve refletir **`!cifra`**.
+6. **Dúvida**: `naoListar=true` + `nota` com o que confirmar. Nunca “chutar” vínculo ou
+   inventar texto.
+7. **Cascata liturgia → cantos**: importar a liturgia **não** puxa automaticamente os cantos
+   do gradualromano. Depois de importar um dia que tenha `melodia` (gradualromano) ou
+   `video` (salmo), rodar `npm run cantos:gradual -- --dias=<slug> --apply` e conferir os
+   ciclos A/B/C (`anos` + `CantoConteudo`).
 
 ---
 
@@ -450,7 +503,7 @@ Checklist antes de desmarcar `naoListar`:
 - “Encontrei cifra em <fonte> com título igual, mas autor diferente. É o mesmo canto?”
 
 Se não houver resposta: cadastrar como pendente (`naoListar = true`) e listar a pergunta
-em `observacoes`.
+em `nota`.
 
 ---
 
@@ -512,7 +565,7 @@ em `observacoes`.
           "genericoTempos": []
         },
         "flags": { "rascunho": true, "sugestao": true, "naoListar": true },
-        "observacoes": "[auto 2026-11-21] Fonte: ...; Créditos: ...; Pendências: ..."
+        "nota": "[auto 2026-11-21] Fonte: ...; Créditos: ...; Pendências: ..."
       }
     }
   ],
@@ -529,7 +582,7 @@ em `observacoes`.
 - [ ] Nenhum canto duplicado criado (checagem por link + título/autor).
 - [ ] Todo canto novo com `rascunho` + `sugestao` + `naoListar` = true.
 - [ ] Canto existente enriquecido sem perder vínculos/links/flags anteriores.
-- [ ] `observacoes` preenchidas para toda incerteza.
+- [ ] `nota` preenchidas para toda incerteza.
 - [ ] Relatório com criados/enriquecidos/pendentes/ignorados.
 - [ ] Nenhuma cifra/partitura anexada sem certeza.
 
@@ -625,7 +678,7 @@ Para posts que **não são todos do mesmo dia**, criar `vinculos.json` na pasta 
 - Exemplo de canto repetido que pode ser genérico: “Bendito sejas, Senhor Deus!” (aparece
   no 33º Domingo e em Cristo Rei) — avaliar `genericoTempos = ["tempo_comum"]` na revisão.
 - O importador resolve os dias no banco (`DiasLiturgicos`), cria `CantoDia` para cada um e
-  grava a nota em `observacoes`.
+  grava a nota em `nota`.
 - Isso é **interino**: quando houver `DiaConteudo`/antífonas, o vínculo deve ser decidido
   pela liturgia (comparar o canto com a antífona do dia/semana), não por override manual.
 
@@ -643,7 +696,7 @@ Para posts que **não são todos do mesmo dia**, criar `vinculos.json` na pasta 
 - **Na revisão de um lote, ler a descrição de todos os cantos com vídeo** (não só os que o
   dono citar). Se a descrição tiver a **letra/cifra completa e inequívoca do canto**,
   preencher `Canto.cifra` (limpando título/créditos/links ao redor) e registrar em
-  `observacoes` (“extraída da descrição do vídeo; conferir formatação/tonalidade”).
+  `nota` (“extraída da descrição do vídeo; conferir formatação/tonalidade”).
 - Antes de preencher, confira se **título/créditos da descrição batem** com o canto; em
   matches de baixa confiança, não preencher sem essa checagem.
 - Se for trecho, crédito, letra de outro canto ou ambíguo: **não** preencher; deixar
@@ -661,13 +714,86 @@ Para posts que **não são todos do mesmo dia**, criar `vinculos.json` na pasta 
 - **33º Domingo:** **58 próprios** mantidos no dia (54 completos + 4 sem vídeo), **41 genéricos
   do TC** tiveram os vínculos de dia/semana removidos e receberam
   `genericoTempos=["tempo_comum"]`; **29 vínculos de semana** e **58 de conteúdo** nos próprios.
-- **Cristo Rei:** **80 próprios** (73 completos + 7 sem vídeo), **26 genéricos do TC**, **66
-  vínculos de conteúdo** e **10 incertos** com `naoListar=true`/`rascunho`/`sugestao` para o
-  dono revisar (lista no relatório).
-- **`#227`** salmo de Reginaldo Veloso: cifra/letra extraída da descrição do vídeo.
-- **`#318`** “O Senhor vai falar-nos de paz”: mantido em `tc-s34-dom`/`tempo-comum-34` e
-  listado (vínculo confirmado pelo dono).
-- Relatório: [`dados/revisao-genericos-2026-11-24.md`](dados/revisao-genericos-2026-11-24.md).
+- **Cristo Rei (revisão 2026-11-24):** **87 próprios** (80 com vídeo + 7 sem vídeo), **29
+  genéricos do TC**, **1 da 34ª semana** (`#318`), **0 incertos**; 37 cifras; 141 vínculos
+  de conteúdo; a API filtra `CantoConteudo` por ciclo/ferial.
+- **`#227`** e **`#360`**: cifra/letra extraídas das descrições dos vídeos.
+- **`#318`** “O Senhor vai falar-nos de paz”: 34ª semana/34º Domingo, **A/B/C**;
+  `Canto.semanas` + `CantoDia` em `tc-s34-dom`; a antífona é estável, variam as leituras.
+- Relatórios:
+  [`dados/revisao-genericos-2026-11-24.md`](dados/revisao-genericos-2026-11-24.md) e
+  [`dados/revisao-cristo-rei-34-2026-11-24.md`](dados/revisao-cristo-rei-34-2026-11-24.md).
+
+### 15.3 1º Domingo do Advento, Ano B (2026-11-29) — post `DgC3zUkFTeB`
+
+- **Fonte:** post `https://www.instagram.com/p/DgC3zUkFTeB/` (18 slides) + playlist
+  `PLe4xSo2E7DCM` (**121 vídeos**); descrições de **77 vídeos** extraídas.
+- **Itens:** **119** processados → **116 cantos** após **3 mesclagens** do mesmo canto em
+  momentos diferentes (Marcela Buback, Gabriel Coelho Soares e Marcelo Koychi) e **1
+  renomeação** (salmo A12). **7 sem vídeo** (não estão na playlist), **31 pendentes**
+  (score baixo/manual), **5 com cifra** extraída da descrição, **144 links**.
+- **Vínculos:** todos em `adv-s1-dom`; **salmo 79(80) = Ano B** (`anos=["B"]`); antífonas e
+  aclamação **sem restrição de ano** (estáveis A/B/C). **Não** se vinculou a semana
+  `advento-1`: no Advento **cada féria tem antífona própria do Missal** (a regra do Tempo
+  Comum não se aplica). O **Gradual** repetido do domingo pode ser ligado à semana depois
+  via `CantoConteudo` (item `gradual` da féria), sem tratá-lo como antífona própria.
+- **Flags:** novos cantos com `rascunho=true`, `sugestao=true`, `naoListar=true` (revisão no
+  admin). Notas técnicas em `nota`; `observacoes` só para o usuário final.
+- **QA:** auditoria de similares **0 duplicatas novas** (restam 4 pares antigos do
+  33º/Cristo Rei, versões intencionais); `cantos:limpar-links` dry-run **0 duplicados**.
+- **Artefatos:** `dados/2026-advento-1/` (`extracao.md`, `matches.md`, `relatorio.md`,
+  `decisao.*.json`, `vinculos.json`, `overrides.json`, `youtube*.json*`).
+
+### 15.4 1ª semana do Advento — gradualromano + salmos do PT (2026-11-28)
+
+- **Script:** `npm run cantos:gradual -- --dias=adv-s1-dom,adv-s1-seg,adv-s1-ter,adv-s1-qua,adv-s1-qui,adv-s1-sex,adv-s1-sab,santo-andre-apostolo,sao-francisco-xavier-presbitero --apply`.
+- **Fonte:** links de melodia do **gradualromano.com.br** já presentes nos JSONs do PT
+  (`antifona_*` gradual) + **vídeos dos salmos do PT** (`salmo_1.video`).
+- **Resultado:** **11 URLs**, **10 salmos**, **40 melodias** (28 cantos do gradualromano + 10
+  salmos; alguns enriqueceram cantos já existentes do post do Instagram). **0 erros**.
+- **Vínculos:**
+  - antífonas da **página do domingo** → `CantoDia` no domingo + `Canto.semanas=["advento-1"]`
+    (o Gradual do domingo vale nas férias);
+  - páginas com **sufixo de dia** (`comunhao-quarta-feira`, `entrada-sexta-feira`) → só no dia;
+  - antífonas de **santo** (S. Francisco Xavier) → no santo;
+  - **salmo do PT** → `CantoConteudo` no `salmo_1` (domingo A/B/C; férias sem restrição).
+- **Dados:** vídeo YouTube, compositores do site, partitura/cifra (`scoreUrl`/`chordSheetUrl`)
+  e links de partitura/cifra da descrição do YouTube.
+- **Flags:** novos cantos com `naoListar=true`, `rascunho=true`, `sugestao=true`.
+- **Observação:** a página do **Santo André** não tinha melodias em 2026-11-28; só o salmo foi
+  importado. Os **salmos** foram adicionados como cantos (`momentos=["Salmo"]`).
+
+### 15.5 Caso São Francisco Xavier / Ascensão / São José — multi-dia (2026-11-28)
+
+- **Liturgias importadas/confirmadas:** `ascensao` (21 itens) e `sao-jose` (15 itens) —
+  antes não estavam no `DiaConteudo`. Ascensão corrigida: 2ª leitura `Ef 1,17-23` separada em
+  A/C e `Ef 4,1-7.11-13` (forma breve) no B; coleta alternativa como `opcao=1`.
+- **#537 “Estes são os sinais”:** título corrigido (antes “Estes são os sinais - Antífona de
+  Comunhão - Ascensão do Senhor”); papel litúrgico na referência; **letra da descrição** no
+  `cifra`; autores “Lucas Cardoso / Marcela Buback”; vínculo com **Ascensão (Ano B)** e
+  mantido **São Francisco Xavier** (todos os anos); link errado de “Partitura” (que apontava
+  para o YouTube) removido.
+- **#536 “EIS OS SINAIS”:** referência `R.: Mc 16,17.18 (GR); E.: Sl 88,2-7.20-23.25.29 (LH)`
+  e observação ao usuário; vínculo com **Ascensão (B)**.
+- **#538 “Data est mihi”:** é a comunhão da **Ascensão (Ano A)** (`Mt 28,18-19`), **não** o
+  próprio de São Francisco Xavier; vínculo com o santo removido e com a Ascensão (A) criado.
+- **#534/#535 (São José/Oferiório):** vinculados também a **São José** (`Sl 88,25`), mantendo
+  São Francisco Xavier.
+- **Regra:** o mesmo canto pode ter `anos` diferentes por dia (`CantoDia.anos`): em São
+  Francisco Xavier é de todos os anos; na Ascensão, a comunhão “Eis os sinais” é do **B** e
+  “Data est mihi” do **A**.
+- **Cascata:** a importação da liturgia **não** puxa automaticamente os cantos do
+  gradualromano. Rodamos `npm run cantos:gradual -- --dias=ascensao --apply` → **6 URLs, 1
+  salmo, 18 melodias**, com `anos`/`CantoConteudo` por ciclo (A/B/C).
+- **“Data est mihi” verificado:** não consta no **Comum dos Pastores** do Missal; é a
+  comunhão própria da **Ascensão (Ano A)**. Vínculo com São Francisco Xavier removido.
+- **Flags:** cantos com vínculo **certo** por antífona/salmo/evangelho podem ficar
+  `naoListar=false`, mantendo `rascunho=true` (pendente de outras validações). O campo
+  `sugestao` no front passou a ser **“SC = Sem cifra”** (`sugestao = !cifra`).
+- **Admin:** filtro **“Não listado (NL)”** e coluna Status com **Ok** (verde) ou badges
+  **P** (pendente, amarelo escuro), **SC** (sem cifra, azul) e **NL** (não listado, vermelho).
+- **Artistas:** papéis explícitos no array (ex.: “Tradução: Lucas Cardoso”, “Música: Marcela
+  Buback”); nomes sem papel apenas quando a fonte não explicita.
 
 ---
 

@@ -1,7 +1,7 @@
 {
   "slug": "comum-nossa-senhora",
   "nome": "Comum de Nossa Senhora",
-  "atualizadoEm": "2026-10-16",
+  "atualizadoEm": "2026-11-28",
   "itens": [
     {
       "slot": "coleta",
@@ -11,14 +11,15 @@
       "uso": "",
       "ciclo": "*",
       "ferial": "*",
-      "referencia": "Missal Romano, Comum de Nossa Senhora",
+      "referencia": "",
       "titulo": "Oração Coleta",
       "refrao": "",
-      "texto": "Concedei-nos, Deus todo-poderoso, que vossos fiéis, alegrando-se com a proteção da santíssima Virgem Maria, sejam livres, por sua intercessão, de todos os males da terra e mereçam alcançar as alegrias eternas do céu. Por nosso Senhor Jesus Cristo, vosso Filho, na unidade do Espírito Santo.",
+      "texto": "Senhor Deus, concedei aos vossos servos e servas a perfeita saúde de alma e de corpo, e, pela gloriosa intercessão da Bem-aventurada sempre Virgem Maria, livrai-nos das tristezas do tempo presente e conduzi-nos às alegrias eternas. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
       "textoLatim": "Concéde nos fámulos tuos, quaésumus, Dómine Deus, perpétua mentis et córporis sanitáte gaudére, et, gloriósa beátae Maríae semper Vírginis intercessióne, a praesénti liberári tristítia, et aetérna pérfrui laetítia. Per Dóminum nostrum Iesum Christum Filium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia saécula saéculorum.",
-      "fonte": "Missal Romano CNBB 3ª Edição",
+      "fonte": "Missal Romano (Brasil, 2023)",
       "evidencias": [],
-      "observacao": ""
+      "observacao": "Missal Romano (Brasil, 2023), 1. No Tempo \"Comum\" — 1, p. 892-893.",
+      "fonteId": "p. 892-893"
     },
     {
       "slot": "sobre_oferendas",
@@ -28,14 +29,15 @@
       "uso": "",
       "ciclo": "*",
       "ferial": "*",
-      "referencia": "Missal Romano, Comum de Nossa Senhora",
+      "referencia": "",
       "titulo": "Oração sobre as Oferendas",
       "refrao": "",
-      "texto": "Olhai, Senhor, para as orações e ofertas que vossos fiéis vos apresentam na memória da santíssima Mãe de Deus, para que sejam agradáveis à vossa majestade e nos tragam o auxílio da vossa misericórdia. Por Cristo, nosso Senhor.",
+      "texto": "Acolhei, Senhor, as orações do vosso povo com a oblação deste sacrifício, para que, por intercessão da Bem-aventurada Virgem Maria, Mãe do vosso Filho, todos sejam atendidos em suas preces e confirmados em suas súplicas. Por Cristo, nosso Senhor.",
       "textoLatim": "Tua, Dómine, propitiatióne, et beatae Maríae semper Vírginis intercessióne, ad salútem e pacem perpétuam haec oblátio nobis profíciat praeséntis et futúri. Per Christum Dóminum nostrum.",
-      "fonte": "Missal Romano CNBB 3ª Edição",
+      "fonte": "Missal Romano (Brasil, 2023)",
       "evidencias": [],
-      "observacao": ""
+      "observacao": "Missal Romano (Brasil, 2023), 1. No Tempo \"Comum\" — 1, p. 892-893.",
+      "fonteId": "p. 892-893"
     },
     {
       "slot": "apos_comunhao",
@@ -45,14 +47,15 @@
       "uso": "",
       "ciclo": "*",
       "ferial": "*",
-      "referencia": "Missal Romano, Comum de Nossa Senhora",
+      "referencia": "",
       "titulo": "Oração depois da Comunhão",
       "refrao": "",
-      "texto": "Alimentados com o pão do céu, nós vos pedimos, Senhor, que, ao celebrar a memória da santíssima Virgem Maria, sejamos purificados dos nossos pecados e caminhemos com alegria rumo ao banquete eterno do vosso Reino. Por Cristo, nosso Senhor.",
+      "texto": "Senhor, ao receber os sacramentos celestes, pedimos vossa clemência para que, alegrando-nos com a comemoração da Bem-aventurada Virgem Maria, imitemos as suas virtudes e colaboremos generosamente no mistério da nossa redenção. Por Cristo, nosso Senhor.",
       "textoLatim": "Sumptis, Dómine, caeléstibus sacraméntis, ad vitam, quaésumus, cleméntia tua nos pérducat aetérnam, qui beátae Maríae semper Vírginis memóriam celebrámus. Per Christum Dóminum nostrum.",
-      "fonte": "Missal Romano CNBB 3ª Edição",
+      "fonte": "Missal Romano (Brasil, 2023)",
       "evidencias": [],
-      "observacao": ""
+      "observacao": "Missal Romano (Brasil, 2023), 1. No Tempo \"Comum\" — 1, p. 892-893.",
+      "fonteId": "p. 892-893"
     },
     {
       "slot": "antifona_entrada",
@@ -104,6 +107,46 @@
       "fonte": "Graduale Romanum / Missal Romano",
       "evidencias": [],
       "observacao": "No Missal impresso também costuma aparecer a variante de Lucas 1, 48: 'Todas as gerações me chamarão bem-aventurada, porque o Senhor olhou para a humildade de sua serva'."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 1,
+      "opcao": 0,
+      "variante": "missal",
+      "uso": "",
+      "forma": "",
+      "contextoTempo": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Salve, santa Mãe, vós destes à luz o Rei que governa o céu e a terra pelos séculos eternos.",
+      "textoLatim": "",
+      "fonte": "Missal Romano (Brasil, 2023)",
+      "fonteId": "p. 892-893",
+      "observacao": "Missal Romano (Brasil, 2023), 1. No Tempo \"Comum\" — 1, p. 892-893."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 1,
+      "opcao": 0,
+      "variante": "missal",
+      "uso": "",
+      "forma": "",
+      "contextoTempo": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Lc 11, 27",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Feliz o ventre da Virgem Maria que trouxe o Filho do Pai eterno.",
+      "textoLatim": "",
+      "fonte": "Missal Romano (Brasil, 2023)",
+      "fonteId": "p. 892-893",
+      "observacao": "Missal Romano (Brasil, 2023), 1. No Tempo \"Comum\" — 1, p. 892-893."
     }
   ],
   "divergencias": []

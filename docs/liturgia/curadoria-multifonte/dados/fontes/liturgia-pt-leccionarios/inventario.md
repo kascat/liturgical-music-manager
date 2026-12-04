@@ -1,7 +1,8 @@
 # Inventário — Liturgia.pt (Leccionários)
 
-> **Coleção completa recebida em 2026-11-09** na pasta `bruto/`: **64 PDFs** (~31 MB), além do
-> `README.md`.
+> **Coleção completa recebida em 2026-11-09** e agora **presente no projeto** em `bruto/`:
+> **64 PDFs** (~31 MB), além do `README.md`. Os brutos são **ignorados pelo git**; os manifests/
+> docs são versionados. **Não mover para fora do projeto.**
 >
 > **NÃO LIDOS / NÃO EXTRAÍDOS** ainda (para não estourar contexto). Foram extraídas/validadas apenas
 > **3 amostras** (`1_06_A_Tcomum`, `6_01_sem1-9`, `7_01_Jan`) — ver `texto/`, `manifesto.csv` e

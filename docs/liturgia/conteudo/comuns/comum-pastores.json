@@ -1,7 +1,7 @@
 {
   "slug": "comum-pastores",
   "nome": "Comum dos Pastores",
-  "atualizadoEm": "2026-10-16",
+  "atualizadoEm": "2026-11-28",
   "itens": [
     {
       "slot": "coleta",
@@ -11,14 +11,15 @@
       "uso": "",
       "ciclo": "*",
       "ferial": "*",
-      "referencia": "Missal Romano, Comum dos Pastores (Para Pastores I)",
+      "referencia": "",
       "titulo": "Oração Coleta",
       "refrao": "",
-      "texto": "Ó Deus, que enriquecestes a vossa Igreja com o exemplo, a pregação e os escritos de são (Nome), concedei-nos, por sua intercessão, crescer no conhecimento do vosso mistério e produzir frutos de boas obras, caminhando sob a luz do Evangelho. Por nosso Senhor Jesus Cristo, vosso Filho, na unidade do Espírito Santo.",
+      "texto": "Deus todo-poderoso, pela intercessão de São (Nome), nós vos rogamos humildemente: multiplicai em nós os vossos dons e concedei a paz aos nossos dias. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
       "textoLatim": "Omnípotens sempitérne Deus, qui beátum (N.) Antístitem / Presbýterum mirábili pastoráli stúdio repletúm praedicatióne et scriptis clarificásti, da nobis, eius intercessióne, in tua cognitióne iúgiter profícere, ut bonis opéribus abundántes, evangélica luce duce incédere mereámur. Per Dóminum nostrum Iesum Christum Filium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia saécula saéculorum.",
-      "fonte": "Missal Romano CNBB 3ª Edição",
+      "fonte": "Missal Romano (Brasil, 2023)",
       "evidencias": [],
-      "observacao": "Adaptar os termos Antístitem (para Bispos/Papas) ou Presbýterum (para Padres) no latim, se necessário, ou usar a tradução geral unificada em português."
+      "observacao": "Missal Romano (Brasil, 2023), III.B.1 — Para um pastor, p. 927-928.",
+      "fonteId": "p. 927-928"
     },
     {
       "slot": "sobre_oferendas",
@@ -28,14 +29,15 @@
       "uso": "",
       "ciclo": "*",
       "ferial": "*",
-      "referencia": "Missal Romano, Comum dos Pastores (Para Pastores I)",
+      "referencia": "",
       "titulo": "Oração sobre as Oferendas",
       "refrao": "",
-      "texto": "Olhai com bondade, Senhor, para os dons que vos apresentamos na memória de são (Nome), e concedei que, pelo mistério da salvação que celebramos, sejamos inflamados pelo mesmo zelo pastoral. Por Cristo, nosso Senhor.",
+      "texto": "Olhai, Senhor, para os dons colocados sobre o vosso altar na celebração da memória de São (Nome), e, como por estes santos mistérios lhe destes a glória, concedei-nos agora o vosso perdão. Por Cristo, nosso Senhor.",
       "textoLatim": "Réspice, quaésumus, Dómine, múnera placátus altáribus tuis propósita in commemoratióne beáti (N.), ut, sicut sacramentórum mýstico salútem nobis tribuísti, ita eódem pastoráli stúdio mentes nostras inflámes. Per Christum Dóminum nostrum.",
-      "fonte": "Missal Romano CNBB 3ª Edição",
+      "fonte": "Missal Romano (Brasil, 2023)",
       "evidencias": [],
-      "observacao": ""
+      "observacao": "Missal Romano (Brasil, 2023), III.B.1 — Para um pastor, p. 927-928.",
+      "fonteId": "p. 927-928"
     },
     {
       "slot": "apos_comunhao",
@@ -45,14 +47,15 @@
       "uso": "",
       "ciclo": "*",
       "ferial": "*",
-      "referencia": "Missal Romano, Comum dos Pastores (Para Pastores I)",
+      "referencia": "",
       "titulo": "Oração depois da Comunhão",
       "refrao": "",
-      "texto": "Alimentados pelo corpo e sangue do vosso Filho, nós vos pedimos, Senhor, que a celebração da memória de são (Nome) nos confirme no vosso amor e nos faça testemunhas corajosas da vossa verdade. Por Cristo, nosso Senhor.",
+      "texto": "Deus todo-poderoso, a mesa celestial revigore e aumente as forças do alto em todos os que celebram a memória de São (Nome), para podermos guardar íntegro o dom da fé e progredir no caminho da salvação que este santo nos mostrou. Por Cristo, nosso Senhor.",
       "textoLatim": "Córporis et Sánguinis Fílii tui sacra refécti communióne, te, Dómine, humíliter deprecámur, ut, beáti (N.) solémnia celebrántes, in tua dilectióne confirmémur, et vesaé veritátis testes strénui efficiámur. Per Christum Dóminum nostrum.",
-      "fonte": "Missal Romano CNBB 3ª Edição",
+      "fonte": "Missal Romano (Brasil, 2023)",
       "evidencias": [],
-      "observacao": ""
+      "observacao": "Missal Romano (Brasil, 2023), III.B.1 — Para um pastor, p. 927-928.",
+      "fonteId": "p. 927-928"
     },
     {
       "slot": "antifona_entrada",
@@ -104,6 +107,46 @@
       "fonte": "Graduale Romanum / Missal Romano",
       "evidencias": [],
       "observacao": ""
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 1,
+      "opcao": 0,
+      "variante": "missal",
+      "uso": "",
+      "forma": "",
+      "contextoTempo": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 131, 9",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Vossos sacerdotes, Senhor, se vistam de justiça e vossos santos exultem de alegria.",
+      "textoLatim": "",
+      "fonte": "Missal Romano (Brasil, 2023)",
+      "fonteId": "p. 927-928",
+      "observacao": "Missal Romano (Brasil, 2023), III.B.1 — Para um pastor, p. 927-928."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 1,
+      "opcao": 0,
+      "variante": "missal",
+      "uso": "",
+      "forma": "",
+      "contextoTempo": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Mt 24, 46-47",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Feliz o servo que o Senhor, ao chegar, encontrar acordado; em verdade vos digo: Ele lhe confiará a administração de todos os seus bens.",
+      "textoLatim": "",
+      "fonte": "Missal Romano (Brasil, 2023)",
+      "fonteId": "p. 927-928",
+      "observacao": "Missal Romano (Brasil, 2023), III.B.1 — Para um pastor, p. 927-928."
     }
   ],
   "divergencias": []

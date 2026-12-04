@@ -39,6 +39,7 @@
             <span v-if="artistasStr(canto)" class="canto-artistas">{{ artistasStr(canto) }}</span>
             <span v-if="canto.fonteBiblica" class="canto-biblica"><Icon name="mdi:book-open-variant" /> {{ canto.fonteBiblica }}</span>
             <span v-for="m in parseJsonArray(canto.momentos)" :key="m" class="tag tag-momento">{{ m }}</span>
+            <span v-if="canto.sugestao" class="badge-sugestao">Sem cifra</span>
           </div>
         </div>
         <span class="canto-seta"><Icon name="mdi:chevron-right" /></span>
@@ -81,7 +82,6 @@ async function carregar(p = pagina.value) {
         tempo: filtroTempo.value || undefined,
         momento: filtroMomento.value || undefined,
         naoListar: 'false',
-        sugestao: 'false',
         pagina: p,
         porPagina,
       },

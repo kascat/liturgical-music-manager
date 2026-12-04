@@ -39,7 +39,7 @@ Cria canto. Body:
 ```ts
 {
   nome, artistas: string[], cifra?, fonteBiblica?, rascunho?, sugestao?, naoListar?,
-  ritmo?, observacoes?,
+  ritmo?, observacoes?, nota?,
   tempos?: string[], // DEPRECADO: usar genericoTempos
   momentos: string[],
   genericoTempos: string[],
@@ -54,6 +54,9 @@ Arrays são persistidos via `JSON.stringify`. Relações criadas após o canto.
 A `cifra` é **sanitizada** no servidor (`sanitizarCifra`): só é permitido negrito
 (`<strong>`), normalizado para "texto puro + `<strong>`"; HTML/atributos/scripts são
 removidos. Resposta: canto com `links` e `dias` (com `dia`); `semanas` é o array JSON.
+
+### `GET /api/admin/cantos/:id` (auth)
+Retorna o canto completo **incluindo `nota`** (nota interna). A API pública `GET /api/cantos/:id` **não** expõe `nota`.
 
 ### `PUT /api/admin/cantos/:id` (auth)
 Mesmo body do POST. Recria as relações: `deleteMany` + `createMany` de

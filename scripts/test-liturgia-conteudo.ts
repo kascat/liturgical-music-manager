@@ -38,7 +38,10 @@ async function main() {
       data: '2026-08-28',
       dia: 'santo-agostinho-bispo-e-doutor-da-igreja',
       min: 5,
-      extra: (m) => check('Agostinho tem fallback de Comum', m.some((i) => i.origem === 'comum')),
+      extra: (m) => {
+        check('Agostinho tem conteúdo próprio', m.some((i) => i.origem === 'proprio'))
+        check('Agostinho não duplica Comum em slot próprio', !m.some((i) => i.origem === 'comum' && m.some((x) => x.origem === 'proprio' && x.slot === i.slot)))
+      },
     },
   ]
 
@@ -54,9 +57,29 @@ async function main() {
   check('33º: sem dimensão ferial', !o33.dimensoes.ferial)
   check('33º: tem texto latim em algum item', o33.mesclado.some((i) => i.textoLatim))
 
+  const misto24 = await obterLiturgiaPorData('2026-11-24')
+  check('24/11: modo dia', misto24.modo === 'dia')
+  check('24/11: antífona do santo', misto24.mesclado.some((i) => i.slot === 'antifona_entrada' && i.origem === 'proprio' && i.diaSlug === 'santos-andre-dung-lac-presbitero-e-companheiros-martires'))
+  check('24/11: leitura da féria', misto24.mesclado.some((i) => i.slot === 'primeira_leitura' && i.origem === 'ferial' && i.diaSlug === 'tc-s34-ter'))
+  check('24/11: mistura documentada', !!misto24.mistura && misto24.mistura.leiturasSlug === 'tc-s34-ter')
+
+  const misto25 = await obterLiturgiaPorData('2025-11-24')
+  check('24/11 2025: leitura ferial I (Dn 1)', misto25.mesclado.some((i) => i.slot === 'primeira_leitura' && i.origem === 'ferial' && i.diaSlug === 'tc-s34-seg' && /Dn 1, 1-6/.test(i.referencia || '')))
+  const cecilia25 = await obterLiturgiaPorData('2025-11-22')
+  check('22/11 2025: leitura ferial (1Mc 6)', cecilia25.mesclado.some((i) => i.slot === 'primeira_leitura' && i.origem === 'ferial' && i.diaSlug === 'tc-s33-sab' && /1Mc 6, 1-13/.test(i.referencia || '')))
+  const cecilia24 = await obterLiturgiaPorData('2024-11-22')
+  check('22/11 2024: leitura ferial (Ap 10)', cecilia24.mesclado.some((i) => i.slot === 'primeira_leitura' && i.origem === 'ferial' && i.diaSlug === 'tc-s33-sex' && /Ap 10, 8-11/.test(i.referencia || '')))
+
+  const andreProprio = await obterLiturgiaPorData('2026-11-24', { dia: 'santos-andre-dung-lac-presbitero-e-companheiros-martires' })
+  check('André próprio: modo próprio', andreProprio.modo === 'proprio')
+  check('André próprio: leitura própria Sb 3', andreProprio.mesclado.some((i) => i.slot === 'primeira_leitura' && i.origem === 'proprio' && i.referencia === 'Sb 3, 1-9'))
+  check('André próprio: sem leitura ferial', !andreProprio.mesclado.some((i) => i.origem === 'ferial'))
+
   const cecilia = await obterLiturgiaPorData('2026-11-22', { dia: 'santa-cecilia-virgem-e-martir' })
   check('Santa Cecília: itens', cecilia.mesclado.length > 0)
-  check('Santa Cecília: leituras do dia principal', cecilia.mesclado.some((i) => i.origem === 'principal'))
+  check('Santa Cecília: não mistura leituras do dia principal', !cecilia.mesclado.some((i) => i.origem === 'principal'))
+  check('Santa Cecília: tem leituras próprias', cecilia.mesclado.some((i) => i.slot === 'primeira_leitura' && i.origem === 'proprio'))
+  check('Santa Cecília: não duplica antífonas/orações com o Comum', !cecilia.mesclado.some((i) => i.slot === 'antifona_entrada' && i.origem === 'comum'))
 
   const ferial = await prisma.calendario.findFirst({
     where: { ano: 2026, diaLiturgico: { slug: 'tc-s15-qua' } },

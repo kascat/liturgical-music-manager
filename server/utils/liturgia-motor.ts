@@ -36,7 +36,7 @@ export function ordemSlot(slot: string): number {
     creio: 110,
     oracao_fieis: 112,
     antifona_ofertorio: 120,
-    sobre_ofertas: 125,
+    sobre_oferendas: 125,
     antifona_comunhao: 130,
     apos_comunhao: 140,
   }

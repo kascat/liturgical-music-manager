@@ -1,10 +1,11 @@
 # Fonte — Liturgia.pt (Leccionários, PDFs)
 
 > **id:** `liturgia-pt-leccionarios` · **tipo:** site/PDFs (lecionários) · **idioma:** pt-PT
-> **Status:** 🟡 **coleção completa recebida** (64 PDFs, ~31 MB) em `bruto/`; apenas **3 amostras
-> extraídas/validadas** (texto selecionável, `pdftotext -layout`); o restante **não foi lido**
-> (para não estourar contexto). **Decisão:** **fonte paralela de conferência** para
-> leituras/salmo/aclimação/evangelho; **não** substitui o PT/CNBB (Brasil).
+> **Status:** 🟡 **coleção completa local** (64 PDFs, ~31 MB) em `bruto/` + 3 amostras em
+> `texto/`; brutos **ignorados pelo git** (regra `dados/fontes/*/bruto|texto/`). O restante dos
+> PDFs ainda **não foi lido** (processar um volume por vez). **Decisão:** **fonte paralela de
+> conferência** para leituras/salmo/aclimação/evangelho; **não** substitui o PT/CNBB (Brasil).
+> Recorte atual da 34ª semana: [`recortes-34-semana.md`](../dados/fontes/liturgia-pt-leccionarios/recortes-34-semana.md).
 
 ## 1. Acesso
 
@@ -13,8 +14,10 @@
 - O acesso por `curl`/`webfetch` retornou **403 (Cloudflare “Just a moment…”)**. Também tentei
   **Chrome headless 147** (com UA de navegador), mas o desafio “Um momento…” persistiu. A solução foi
   baixar manualmente pelo navegador.
-- **Coleção completa** (64 PDFs) já está em `dados/fontes/liturgia-pt-leccionarios/bruto/`.
-  Inventário por categoria/arquivo: `dados/fontes/liturgia-pt-leccionarios/inventario.md`.
+- **Coleção completa** (64 PDFs) já está em
+  `docs/liturgia/curadoria-multifonte/dados/fontes/liturgia-pt-leccionarios/bruto/`
+  (ignorada no git). Inventário por categoria/arquivo:
+  `.../liturgia-pt-leccionarios/inventario.md`; índice local: `.../README.md`.
 - O padrão de URL é por ciclo/tempo (`domA`, `domB`, `domC`, `1_..` a `7_..`, `Lec8_`, `Lec_VM_`).
 
 ## 2. O que é (3 amostras validadas; coleção completa recebida)
