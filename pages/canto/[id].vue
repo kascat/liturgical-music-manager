@@ -90,6 +90,39 @@
         </aside>
       </div>
 
+      <!-- Vínculos litúrgicos -->
+      <div v-if="temVinculos" class="vinculos-card card">
+        <h3 class="card-titulo">Vínculos litúrgicos</h3>
+
+        <div v-if="conteudos.length" class="vinculo-grupo">
+          <h4 class="vinculo-subtitulo">Conteúdo da liturgia</h4>
+          <ul class="vinculo-lista">
+            <li v-for="c in conteudos" :key="`cont-${c.diaConteudoId}`">
+              <span class="vinculo-forte">{{ c.diaNome }}</span> — {{ c.titulo }}
+              <span v-if="c.meta" class="vinculo-meta">{{ c.meta }}</span>
+            </li>
+          </ul>
+        </div>
+
+        <div v-if="dias.length" class="vinculo-grupo">
+          <h4 class="vinculo-subtitulo">Dias litúrgicos</h4>
+          <ul class="vinculo-lista">
+            <li v-for="d in dias" :key="`dia-${d.id}`">
+              {{ d.nome }}<span v-if="d.restricao" class="vinculo-meta"> — {{ d.restricao }}</span>
+            </li>
+          </ul>
+        </div>
+
+        <div v-if="semanas.length" class="vinculo-grupo">
+          <h4 class="vinculo-subtitulo">Semanas litúrgicas</h4>
+          <ul class="vinculo-lista">
+            <li v-for="s in semanas" :key="`sem-${s.slug}`">{{ s.nome }}</li>
+          </ul>
+        </div>
+
+        <p v-if="dataCadastro" class="vinculo-data"><Icon name="mdi:clock-outline" /> Cadastrado em {{ dataCadastro }}</p>
+      </div>
+
       <!-- Outras informações -->
       <div v-if="canto.observacoes" class="observacoes">
         <h3 class="card-titulo">Outras informações</h3>
@@ -104,7 +137,7 @@
 </template>
 
 <script setup lang="ts">
-import { tempoLabel } from '~/constants/liturgia'
+import { tempoLabel, semanaLabel } from '~/constants/liturgia'
 import { renderCifraTransposta, renderLetra } from '~/composables/useCifra'
 import { parseJsonArray } from '~/utils/json'
 import MediaEmbed from "~/components/MediaEmbed.vue";
@@ -127,7 +160,61 @@ const { data: canto, pending } = await useFetch<any>(`/api/cantos/${id}`)
 
 const artistas = computed(() => parseJsonArray<string>(canto.value?.artistas))
 const momentos = computed(() => parseJsonArray<string>(canto.value?.momentos))
-const tempos = computed(() => parseJsonArray<string>(canto.value?.tempos))
+const tempos = computed(() => [
+  ...new Set([
+    ...parseJsonArray<string>(canto.value?.genericoTempos),
+    ...parseJsonArray<string>(canto.value?.tempos),
+  ]),
+])
+
+const dias = computed(() =>
+  (canto.value?.dias || []).map((cd: any) => {
+    const anos = parseJsonArray<string>(cd.anos)
+    const paridades = parseJsonArray<string>(cd.paridades)
+    const restricao = [
+      anos.length ? `Ano ${anos.join('/')}` : '',
+      paridades.length ? paridades.join('/') : '',
+    ].filter(Boolean).join(' · ')
+    return {
+      id: cd.dia?.id || cd.diaId,
+      nome: cd.dia?.nome || `Dia #${cd.diaId}`,
+      restricao,
+    }
+  })
+)
+
+const semanas = computed(() =>
+  parseJsonArray<string>(canto.value?.semanas).map((slug) => ({ slug, nome: semanaLabel(slug) }))
+)
+
+const conteudos = computed(() =>
+  (canto.value?.conteudos || []).map((cc: any) => {
+    const dc = cc.diaConteudo || {}
+    const extras: string[] = []
+    const variante = String(dc.variante || '').toLowerCase()
+    if (variante && !String(dc.titulo || '').toLowerCase().includes(variante)) extras.push(dc.variante)
+    if (dc.ciclo && dc.ciclo !== '*') extras.push(`Ano ${dc.ciclo}`)
+    if (dc.ferial && dc.ferial !== '*') extras.push(`Ferial ${dc.ferial}`)
+    if (dc.opcao) extras.push(`opção ${dc.opcao + 1}`)
+    if (dc.referencia) extras.push(dc.referencia)
+    return {
+      diaConteudoId: dc.id || cc.diaConteudoId,
+      diaNome: dc.dia?.nome || dc.diaSlug || 'Dia',
+      titulo: dc.titulo || dc.slot || 'Conteúdo',
+      meta: extras.length ? `(${extras.join(' · ')})` : '',
+    }
+  })
+)
+
+const dataCadastro = computed(() => {
+  if (!canto.value?.createdAt) return ''
+  const d = new Date(canto.value.createdAt)
+  return Number.isNaN(d.getTime()) ? '' : d.toLocaleDateString('pt-BR')
+})
+
+const temVinculos = computed(
+  () => Boolean(dias.value.length || semanas.value.length || conteudos.value.length || dataCadastro.value)
+)
 
 // Transposição em semitons (-6 .. +6)
 const transpose = ref(0)
@@ -270,6 +357,16 @@ useHead({ title: canto.value ? canto.value.nome : 'Detalhes do Canto' })
 .letra-only { color: var(--text-secondary); }
 
 .card-titulo { font-family: var(--font-display); font-size: 1rem; margin: 0 0 0.875rem; color: var(--text-secondary); }
+
+.vinculos-card { margin-top: 1rem; }
+.vinculo-grupo { margin-bottom: 0.75rem; }
+.vinculo-grupo:last-of-type { margin-bottom: 0; }
+.vinculo-subtitulo { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-muted); margin: 0 0 0.3rem; }
+.vinculo-lista { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.25rem; font-size: 0.82rem; }
+.vinculo-lista li { line-height: 1.4; }
+.vinculo-forte { font-weight: 600; }
+.vinculo-meta { color: var(--text-muted); font-size: 0.74rem; }
+.vinculo-data { display: flex; align-items: center; gap: 0.25rem; font-size: 0.74rem; color: var(--text-muted); margin: 0.5rem 0 0; }
 
 .observacoes { margin-top: 1rem; }
 

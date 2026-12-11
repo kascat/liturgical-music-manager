@@ -1,0 +1,3460 @@
+{
+  "meta": {
+    "geradoEm": "2026-12-04T02:58:32.584Z",
+    "fonte": "/home/kascata/Projects/liturgical-music-manager/liturgical-music-manager/docs/plans/cadastro-automatico-cantos/dados/2026-advento-2",
+    "totalItens": 115,
+    "totalVideos": 115,
+    "casados": 100,
+    "naoCasados": 6,
+    "videosSobrando": 6
+  },
+  "itens": [
+    {
+      "ordem": 1,
+      "momento": "Velas",
+      "extraido": {
+        "titulo": "Vem, Senhor (\"Acendei a lamparina...\")",
+        "creditos": "Música: Pe. Wallison Rodrigues",
+        "autores": [
+          "Pe. Wallison Rodrigues"
+        ],
+        "textoOriginal": "**Vem, Senhor (\"Acendei a lamparina...\")** — Música: Pe. Wallison Rodrigues"
+      },
+      "youtube": {
+        "videoId": "SZIIpU2xJVw",
+        "titulo": "Vinde, Senhor | Pe. Wallison Rodrigues",
+        "canal": "Pe. Wallison Rodrigues",
+        "url": "https://www.youtube.com/watch?v=SZIIpU2xJVw",
+        "score": 0.487,
+        "links": [
+          {
+            "url": "https://drive.google.com/file/d/1ysW35i2vyPjDf-ufKEP43DZY9FpRebPO/view?usp=sharing",
+            "tipo": "Partitura",
+            "rotulo": "PARTITURA:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 2,
+      "momento": "Velas",
+      "extraido": {
+        "titulo": "A Luz virá",
+        "creditos": "Letra e Música: João Paulo Ramos Duraes",
+        "autores": [],
+        "textoOriginal": "**A Luz virá** — Letra e Música: João Paulo Ramos Duraes"
+      },
+      "youtube": {
+        "videoId": "lA04QMs14i8",
+        "titulo": "A luz virá",
+        "canal": "Coro Paulus - Topic",
+        "url": "https://www.youtube.com/watch?v=lA04QMs14i8",
+        "score": 0.737,
+        "links": []
+      }
+    },
+    {
+      "ordem": 3,
+      "momento": "Velas",
+      "extraido": {
+        "titulo": "Corações e olhares vigilantes",
+        "creditos": "Letra: Frei José Moacyr Cadenassi; Música: Gílson Celerino",
+        "autores": [
+          "Frei José Moacyr Cadenassi",
+          "Gílson Celerino"
+        ],
+        "textoOriginal": "**Corações e olhares vigilantes** — Letra: Frei José Moacyr Cadenassi; Música: Gílson Celerino"
+      },
+      "youtube": {
+        "videoId": "excxo2QMQiw",
+        "titulo": "Corações e olhares (Acendimento da Coroa do Advento)",
+        "canal": "Coro Paulus - Topic",
+        "url": "https://www.youtube.com/watch?v=excxo2QMQiw",
+        "score": 0.642,
+        "links": []
+      }
+    },
+    {
+      "ordem": 4,
+      "momento": "Velas",
+      "extraido": {
+        "titulo": "Acendamos a lamparina",
+        "creditos": "Letra e A.: Frei Telles Ramon, O. de M.; Música: Pe. Eliomar Ribeiro e Rafael Ricardo de Souza Menezes",
+        "autores": [
+          "Letra e A.: Frei Telles Ramon, O. de M.",
+          "Pe. Eliomar Ribeiro e Rafael Ricardo de Souza Menezes"
+        ],
+        "textoOriginal": "**Acendamos a lamparina** — Letra e A.: Frei Telles Ramon, O. de M.; Música: Pe. Eliomar Ribeiro e Rafael Ricardo de Souza Menezes"
+      },
+      "youtube": {
+        "videoId": "kziGYp54DlA",
+        "titulo": "Acendamos a lamparina",
+        "canal": "Coro Paulus - Topic",
+        "url": "https://www.youtube.com/watch?v=kziGYp54DlA",
+        "score": 0.803,
+        "links": []
+      }
+    },
+    {
+      "ordem": 5,
+      "momento": "Velas",
+      "extraido": {
+        "titulo": "Ó Luz do Senhor",
+        "creditos": "Letra e Música: Frei Luiz Turra",
+        "autores": [
+          "Frei Luiz Turra"
+        ],
+        "textoOriginal": "**Ó Luz do Senhor** — Letra e Música: Frei Luiz Turra"
+      },
+      "youtube": {
+        "videoId": "1jWwCcXlXuk",
+        "titulo": "Luz do Senhor (feat. Coro Edipaul)",
+        "canal": "Frei Luiz Turra - Topic",
+        "url": "https://www.youtube.com/watch?v=1jWwCcXlXuk",
+        "score": 0.813,
+        "links": []
+      }
+    },
+    {
+      "ordem": 6,
+      "momento": "Velas",
+      "extraido": {
+        "titulo": "Que coroa é esta?",
+        "creditos": "Letra e Música: Reginaldo Veloso",
+        "autores": [
+          "Reginaldo Veloso"
+        ],
+        "textoOriginal": "**Que coroa é esta?** — Letra e Música: Reginaldo Veloso"
+      },
+      "youtube": {
+        "videoId": "4qY-StoGmOk",
+        "titulo": "Que coroa é essa? (Acendimento da Coroa do Advento - 1º Domingo)",
+        "canal": "Anderson Felipe",
+        "url": "https://www.youtube.com/watch?v=4qY-StoGmOk",
+        "score": 0.55,
+        "links": []
+      }
+    },
+    {
+      "ordem": 7,
+      "momento": "Velas",
+      "extraido": {
+        "titulo": "Que não se apague...",
+        "creditos": "Letra: Frei José Moacyr Cadenassi, OFMCap.; Música: Ir. M. Janete Stürmer",
+        "autores": [
+          "Frei José Moacyr Cadenassi, OFMCap.",
+          "Ir. M. Janete Stürmer"
+        ],
+        "textoOriginal": "**Que não se apague...** — Letra: Frei José Moacyr Cadenassi, OFMCap.; Música: Ir. M. Janete Stürmer"
+      },
+      "youtube": {
+        "videoId": "ZvQfUG6qt9U",
+        "titulo": "Que não se apague a nossa esperança - Advento",
+        "canal": "Leonardo Filgueira",
+        "url": "https://www.youtube.com/watch?v=ZvQfUG6qt9U",
+        "score": 0.753,
+        "links": []
+      }
+    },
+    {
+      "ordem": 8,
+      "momento": "Velas",
+      "extraido": {
+        "titulo": "Coroa do Advento (Outra vela na coroa acendemos)",
+        "creditos": "Letra e Música: André W. Martinelli",
+        "autores": [
+          "André W. Martinelli"
+        ],
+        "textoOriginal": "**Coroa do Advento (Outra vela na coroa acendemos)** — Letra e Música: André W. Martinelli"
+      },
+      "youtube": {
+        "videoId": "Vkz0ACXG-bI",
+        "titulo": "Uma vela na coroa acendemos",
+        "canal": "Renato Zorzi",
+        "url": "https://www.youtube.com/watch?v=Vkz0ACXG-bI",
+        "score": 0.65,
+        "links": []
+      }
+    },
+    {
+      "ordem": 9,
+      "momento": "Velas",
+      "extraido": {
+        "titulo": "Bendito seja, Deus da vida",
+        "creditos": "Letra: \"Dia do Senhor\" vol. 1; Música: Clayton Dias; A.: Júlio Amstalden",
+        "autores": [
+          "\"Dia do Senhor\" vol. 1",
+          "Clayton Dias",
+          "A.: Júlio Amstalden"
+        ],
+        "textoOriginal": "**Bendito seja, Deus da vida** — Letra: \"Dia do Senhor\" vol. 1; Música: Clayton Dias; A.: Júlio Amstalden"
+      },
+      "youtube": {
+        "videoId": "lCK5ka4oI2I",
+        "titulo": "Bendito seja, Deus da vida (Acendimento da Coroa do Advento)",
+        "canal": "Elaine Marchi",
+        "url": "https://www.youtube.com/watch?v=lCK5ka4oI2I",
+        "score": 0.573,
+        "links": []
+      }
+    },
+    {
+      "ordem": 10,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "Eis que de longe vem o Senhor (Antífona de Entrada)",
+        "creditos": "Versão e Música: Reginaldo Veloso (Is 30, 27-29 / Salmo 80)",
+        "autores": [
+          "Versão e Música: Reginaldo Veloso (Is 30, 27-29 / Salmo 80)"
+        ],
+        "textoOriginal": "**Eis que de longe vem o Senhor (Antífona de Entrada)** — Versão e Música: Reginaldo Veloso (Is 30, 27-29 / Salmo 80)"
+      },
+      "youtube": null
+    },
+    {
+      "ordem": 11,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "Quando virá, Senhor",
+        "creditos": "D.R.; Música da Tradição",
+        "autores": [
+          "D.R.",
+          "Música da Tradição"
+        ],
+        "textoOriginal": "**Quando virá, Senhor** — D.R.; Música da Tradição"
+      },
+      "youtube": {
+        "videoId": "MkFNuM7PAU8",
+        "titulo": "Quando virá, Senhor",
+        "canal": "Cantos do Hinário Litúrgico da CNBB - Topic",
+        "url": "https://www.youtube.com/watch?v=MkFNuM7PAU8",
+        "score": 0.55,
+        "links": []
+      }
+    },
+    {
+      "ordem": 12,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "O Senhor virá libertar o seu povo!",
+        "creditos": "Letra: Maria de Fátima de Oliveira; Música: Frei Joel Postma, OFM",
+        "autores": [
+          "Maria de Fátima de Oliveira",
+          "Frei Joel Postma, OFM"
+        ],
+        "textoOriginal": "**O Senhor virá libertar o seu povo!** — Letra: Maria de Fátima de Oliveira; Música: Frei Joel Postma, OFM"
+      },
+      "youtube": {
+        "videoId": "HQHri5AZByI",
+        "titulo": "O Senhor virá libertar o seu povo",
+        "canal": "Cantos do Hinário Litúrgico da CNBB - Topic",
+        "url": "https://www.youtube.com/watch?v=HQHri5AZByI",
+        "score": 0.706,
+        "links": []
+      }
+    },
+    {
+      "ordem": 13,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "A justiça de Deus",
+        "creditos": "Letra: Frei Telles Ramon, O. de M. e Eurivaldo S. Ferreira; Música e Arranjo: Daniel de Angeles",
+        "autores": [
+          "Frei Telles Ramon, O. de M. e Eurivaldo S. Ferreira",
+          "Daniel de Angeles"
+        ],
+        "textoOriginal": "**A justiça de Deus** — Letra: Frei Telles Ramon, O. de M. e Eurivaldo S. Ferreira; Música e Arranjo: Daniel de Angeles"
+      },
+      "youtube": {
+        "videoId": "H9-R1JlIS-8",
+        "titulo": "A justiça de Deus!",
+        "canal": "Telles Ramon do Nascimento - Topic",
+        "url": "https://www.youtube.com/watch?v=H9-R1JlIS-8",
+        "score": 0.712,
+        "links": []
+      }
+    },
+    {
+      "ordem": 14,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "Senhor, vem salvar teu povo",
+        "creditos": "Letra e Música: Pe. José Weber, SVD",
+        "autores": [
+          "Pe. José Weber, SVD"
+        ],
+        "textoOriginal": "**Senhor, vem salvar teu povo** — Letra e Música: Pe. José Weber, SVD"
+      },
+      "youtube": {
+        "videoId": "p99CrNm4jSI",
+        "titulo": "Senhor, vem salvar teu povo",
+        "canal": "Cantos do Hinário Litúrgico da CNBB - Topic",
+        "url": "https://www.youtube.com/watch?v=p99CrNm4jSI",
+        "score": 0.643,
+        "links": []
+      }
+    },
+    {
+      "ordem": 15,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "Ó povo eleito o Senhor vem para salvar (Antífona de Entrada)",
+        "creditos": "Letra: Is 30,19 e Sl 24; Música: Pe. José Weber, SVD",
+        "autores": [
+          "Pe. José Weber, SVD"
+        ],
+        "textoOriginal": "**Ó povo eleito o Senhor vem para salvar (Antífona de Entrada)** — Letra: Is 30,19 e Sl 24; Música: Pe. José Weber, SVD"
+      },
+      "youtube": {
+        "videoId": "Fqtn6E_v7jE",
+        "titulo": "Entrada do 2º Domingo do Advento - Ó povo eleito, o Senhor vem pra salvar",
+        "canal": "Edições CNBB",
+        "url": "https://www.youtube.com/watch?v=Fqtn6E_v7jE",
+        "score": 0.711,
+        "links": []
+      }
+    },
+    {
+      "ordem": 16,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "Povo de Sião (Antífona da Entrada)",
+        "creditos": "Texto: Missal Romano e Liturgia das Horas; Música: Frei Wanderson Luiz Freitas, O. Carm.",
+        "autores": [
+          "Missal Romano e Liturgia das Horas",
+          "Frei Wanderson Luiz Freitas, O. Carm."
+        ],
+        "textoOriginal": "**Povo de Sião (Antífona da Entrada)** — Texto: Missal Romano e Liturgia das Horas; Música: Frei Wanderson Luiz Freitas, O. Carm."
+      },
+      "youtube": {
+        "videoId": "KiuCeekfqbQ",
+        "titulo": "Povo de Sião (Entrada, 2º Domingo do Advento)",
+        "canal": "Frei Wanderson, O. Carm. - Música Litúrgica",
+        "url": "https://www.youtube.com/watch?v=KiuCeekfqbQ",
+        "score": 0.672,
+        "links": [
+          {
+            "url": "https://drive.google.com/file/d/1ioJembkVngC85QusVowJVvbPE2ARqy-u/view?usp=sharing",
+            "tipo": "Partitura",
+            "rotulo": "Partitura:"
+          },
+          {
+            "url": "https://youtu.be/2zkAbE5IMM8",
+            "tipo": "Video",
+            "rotulo": "CANTO DE COMUNHÃO DO 2° DOMINGO:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 17,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "Ó povo de Sião (Antífona da Entrada)",
+        "creditos": "Texto: Missal Romano e Liturgia das Horas; Música: Gílson Celerino",
+        "autores": [
+          "Missal Romano e Liturgia das Horas",
+          "Gílson Celerino"
+        ],
+        "textoOriginal": "**Ó povo de Sião (Antífona da Entrada)** — Texto: Missal Romano e Liturgia das Horas; Música: Gílson Celerino"
+      },
+      "youtube": {
+        "videoId": "nOJ-W5W54Ew",
+        "titulo": "Ó povo de Sião (2º Domingo do Advento - Entrada)",
+        "canal": "Coro Paulus - Topic",
+        "url": "https://www.youtube.com/watch?v=nOJ-W5W54Ew",
+        "score": 0.583,
+        "links": []
+      }
+    },
+    {
+      "ordem": 18,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "Ó povo de Sião, o Senhor vem pra salvar (Antífona da Entrada)",
+        "creditos": "Versão da Letra e Música: Willian Damasceno",
+        "autores": [
+          "Willian Damasceno"
+        ],
+        "textoOriginal": "**Ó povo de Sião, o Senhor vem pra salvar (Antífona da Entrada)** — Versão da Letra e Música: Willian Damasceno"
+      },
+      "youtube": {
+        "videoId": "ouHPAzLxFH4",
+        "titulo": "ENTRADA | 2º Domingo do Advento - Ó povo de Sião, o Senhor vem pra salvar - Antífona cf. Is 30,19-30",
+        "canal": "Willian Damasceno",
+        "url": "https://www.youtube.com/watch?v=ouHPAzLxFH4",
+        "score": 1,
+        "links": [
+          {
+            "url": "https://www.cantodiario.com.br",
+            "tipo": "Cifra",
+            "rotulo": "Acesse este e outros cantos e músicas organizadas para as Missas de cada dia:"
+          },
+          {
+            "url": "https://www.williandamasceno.com.br",
+            "tipo": "Cifra",
+            "rotulo": "Partituras, Cifras, Livro, Aulas, Cursos, Formação Litúrgica e outros materiais:"
+          },
+          {
+            "url": "https://www.instagram.com/damasceno.will",
+            "tipo": "Social (ignorar)",
+            "rotulo": "\udcf8 Instagram:"
+          },
+          {
+            "url": "https://www.facebook.com/damasceno.will",
+            "tipo": "Social (ignorar)",
+            "rotulo": "\udcd8 Facebook:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 19,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "Ó Povo de Sião (Antífona da Entrada)",
+        "creditos": "Texto: Gradual Romano e Missal Romano - LH (Is 30 | Sl 79); Melodia: Vanessa Piaz",
+        "autores": [
+          "Gradual Romano e Missal Romano - LH (Is 30 | Sl 79)",
+          "Melodia: Vanessa Piaz"
+        ],
+        "textoOriginal": "**Ó Povo de Sião (Antífona da Entrada)** — Texto: Gradual Romano e Missal Romano - LH (Is 30 | Sl 79); Melodia: Vanessa Piaz"
+      },
+      "youtube": {
+        "videoId": "vUgIxG9-ElE",
+        "titulo": "Ó Povo de Sião | Antífona de Entrada | 2º Dom. Advento | com cifra #missa",
+        "canal": "Vanessa Piaz",
+        "url": "https://www.youtube.com/watch?v=vUgIxG9-ElE",
+        "score": 0.714,
+        "links": [
+          {
+            "url": "https://drive.google.com/drive/folders/1_2Bi-t0XC8nCZfVew9sH3nGdnBKvfLae?usp=drive_link",
+            "tipo": "Partitura",
+            "rotulo": "Para ter acesso à partitura, acesse:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 20,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "Povo de Sião (Antífona da Entrada)",
+        "creditos": "Letra: Missal Romano (Is 30,19.30) + Sl 24, 4-5ab.6.7b.21-22; Música: André Zamur",
+        "autores": [
+          "Missal Romano (Is 30,19.30) + Sl 24, 4-5ab.6.7b.21-22",
+          "André Zamur"
+        ],
+        "textoOriginal": "**Povo de Sião (Antífona da Entrada)** — Letra: Missal Romano (Is 30,19.30) + Sl 24, 4-5ab.6.7b.21-22; Música: André Zamur"
+      },
+      "youtube": {
+        "videoId": "gyPdNfIa4j0",
+        "titulo": "[CANTO DE ENTRADA] | Povo de Sião | 2º Domingo do Advento",
+        "canal": "Raquel Carpejani",
+        "url": "https://www.youtube.com/watch?v=gyPdNfIa4j0",
+        "score": 0.513,
+        "links": [
+          {
+            "url": "https://drive.google.com/file/d/1ejpAFKoVBSbT6IYX5NnRjkXaXnOmt5Qt/view?usp=sharing",
+            "tipo": "Cifra",
+            "rotulo": "Baixe a cifra:"
+          },
+          {
+            "url": "https://www.efacrecado.com/",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "Acesse agora:"
+          },
+          {
+            "url": "https://efacnet.online/",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "Acesse agora:"
+          },
+          {
+            "url": "https://t.me/grupodeestudosefac",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Canal exclusivo para quem é apaixonado pelas artes e pela igreja católica"
+          },
+          {
+            "url": "http://instagram.com/raquelrecado",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Siga nas outras redes: Instagram:"
+          },
+          {
+            "url": "http://facebook.com/raquelrecado",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Facebook:"
+          },
+          {
+            "url": "http://youtube.com/raquelrecado",
+            "tipo": "Video",
+            "rotulo": "YouTube:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 21,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "Povo de Sião, o Senhor vem para salvar (Antífona da Entrada)",
+        "creditos": "Letra: Missal Romano / Liturgia das Horas; Música: Cindy Ferrarezi",
+        "autores": [
+          "Missal Romano / Liturgia das Horas",
+          "Cindy Ferrarezi"
+        ],
+        "textoOriginal": "**Povo de Sião, o Senhor vem para salvar (Antífona da Entrada)** — Letra: Missal Romano / Liturgia das Horas; Música: Cindy Ferrarezi"
+      },
+      "youtube": {
+        "videoId": "vSbQkV-lALU",
+        "titulo": "Canto de Entrada Advento - Povo de Sião, o Senhor Vem Para Salvar",
+        "canal": "Cindy Ferrarezi",
+        "url": "https://www.youtube.com/watch?v=vSbQkV-lALU",
+        "score": 0.688,
+        "links": [
+          {
+            "url": "https://cindyferrarezi.com/2021/11/28/povo-de-siao-o-senhor-vem-para-salvar/",
+            "tipo": "Cifra",
+            "rotulo": "Cifra ✅"
+          },
+          {
+            "url": "https://cindyferrarezi.com/musica-para-missa-missa-de-domingo-missa-igreja-catolica/",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "O REPERTÓRIO COMPLETO para missas neste link:"
+          },
+          {
+            "url": "https://cindyferrarezi.com/meus-lugares-na-internet/",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "Encontre tudo neste link:"
+          },
+          {
+            "url": "https://youtu.be/vSbQkV-lALU",
+            "tipo": "Video",
+            "rotulo": "COMPARTILHE ESSE VÍDEO:"
+          },
+          {
+            "url": "https://goo.gl/aBQkbd",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "Inscreva-se no canal. Clique no link abaixo:"
+          },
+          {
+            "url": "https://www.facebook.com/Cindy-Ferrarezi",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Curta minha página no Facebook:"
+          },
+          {
+            "url": "https://www.instagram.com/cindyferrarezi",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Siga-me no meu Instagram:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 22,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "Povo de Sião (Antífona da Entrada)",
+        "creditos": "Texto: Gradual Romano / Missal Romano e Liturgia das Horas; Música: Angelo La Serra - versos adap. Gregoriano VII",
+        "autores": [
+          "Gradual Romano / Missal Romano e Liturgia das Horas",
+          "Angelo La Serra - versos adap. Gregoriano VII"
+        ],
+        "textoOriginal": "**Povo de Sião (Antífona da Entrada)** — Texto: Gradual Romano / Missal Romano e Liturgia das Horas; Música: Angelo La Serra - versos adap. Gregoriano VII"
+      },
+      "youtube": {
+        "videoId": "KMa_FowXEkM",
+        "titulo": "003. Povo de Sião o Senhor vem - Entrada 2º Dom. Advento",
+        "canal": "Comissão de Liturgia | Música Litúrgica | ArquiPoa",
+        "url": "https://www.youtube.com/watch?v=KMa_FowXEkM",
+        "score": 0.552,
+        "links": [
+          {
+            "url": "https://www.arquipoa.com/uploads/Musicas/003-Povo_de_Sia%CC%83o_o_Senhor_vem-PART.pdf",
+            "tipo": "Partitura",
+            "rotulo": "Link para partitura:"
+          },
+          {
+            "url": "https://www.arquipoa.com/uploads/Musicas/003-Povo_de_Sia%CC%83o_o_Senhor_vem-CIF.pdf",
+            "tipo": "Cifra",
+            "rotulo": "Link para cifra:"
+          },
+          {
+            "url": "https://www.arquipoa.com/musica-liturgica",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "Site:"
+          },
+          {
+            "url": "https://chat.whatsapp.com/CtPuZBl1WUn4TtyquM2Q3o",
+            "tipo": "Social (ignorar)",
+            "rotulo": "WhatsApp:"
+          },
+          {
+            "url": "https://chat.whatsapp.com/KRNBkaFL96O6TV6jZd0EIX?mode=gi_t",
+            "tipo": "Social (ignorar)",
+            "rotulo": "WHATSAPP2:"
+          },
+          {
+            "url": "https://t.me/SetorMusicaArquiPoA",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Telegram:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 23,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "Povo de Sião, o Senhor vem (Antífona da Entrada)",
+        "creditos": "Letra: Gradual Romano / Missal Romano e Liturgia das Horas; Música: Marcela Buback",
+        "autores": [
+          "Gradual Romano / Missal Romano e Liturgia das Horas",
+          "Marcela Buback"
+        ],
+        "textoOriginal": "**Povo de Sião, o Senhor vem (Antífona da Entrada)** — Letra: Gradual Romano / Missal Romano e Liturgia das Horas; Música: Marcela Buback"
+      },
+      "youtube": {
+        "videoId": "-rNcSiAikSg",
+        "titulo": "Povo de Sião, o Senhor vem | Antífona de Entrada | 2º Domingo do Advento",
+        "canal": "Marcela Buback",
+        "url": "https://www.youtube.com/watch?v=-rNcSiAikSg",
+        "score": 0.75,
+        "links": [
+          {
+            "url": "https://apoia.se/marcelabuback",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Torne-se um apoiador deste Canal:"
+          },
+          {
+            "url": "https://musescore.com/user/508726/scores/6465330",
+            "tipo": "Partitura",
+            "rotulo": "PARTITURA:"
+          },
+          {
+            "url": "https://www.instagram.com/marcelabubackdelantonio/?hl=pt-br",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Instagram @marcelabubackdelantonio"
+          },
+          {
+            "url": "https://t.me/marcelabubacksalmoseantifonas",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Repertório Litúrgico"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 24,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "Ó Povo de Sião (Antífona da Entrada)",
+        "creditos": "Texto: (R.) Is 30,19.30 (GR/MR) - (E.) Sl 79,2.3bc.4,5.9.15 (LH); Música: Marcelo Koychi",
+        "autores": [
+          "(R.) Is 30,19.30 (GR/MR) - (E.) Sl 79,2.3bc.4,5.9.15 (LH)",
+          "Marcelo Koychi"
+        ],
+        "textoOriginal": "**Ó Povo de Sião (Antífona da Entrada)** — Texto: (R.) Is 30,19.30 (GR/MR) - (E.) Sl 79,2.3bc.4,5.9.15 (LH); Música: Marcelo Koychi"
+      },
+      "youtube": {
+        "videoId": "G7idjjhAdtQ",
+        "titulo": "Ó POVO DE SIÃO | 2º Domingo do Advento | Entrada",
+        "canal": "Marcelo Koychi",
+        "url": "https://www.youtube.com/watch?v=G7idjjhAdtQ",
+        "score": 0.618,
+        "links": [
+          {
+            "url": "https://drive.google.com/file/d/1HVN4hv90gKB3U4NBjzib-AzsIfpEBAG5",
+            "tipo": "Partitura",
+            "rotulo": "Partitura (MSCZ):"
+          },
+          {
+            "url": "https://drive.google.com/file/d/1fQROhKEAFqzxu1q3iwfO7EELzZq2MQzA",
+            "tipo": "Partitura",
+            "rotulo": "Partitura (PDF):"
+          },
+          {
+            "url": "https://datacifra.com/9OSHWJVLVH",
+            "tipo": "Cifra",
+            "rotulo": "Cifras:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 25,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "Povo de Sião (Antífona da Entrada)",
+        "creditos": "Letra: Missal Romano; Música: Autor desconhecido - (vers.) Tom salmódico francês; Acomp: Pe. João Baptista Lehmann (1873 - 1955); Adapt: Clayton Dias",
+        "autores": [
+          "Autor desconhecido - (vers.) Tom salmódico francês",
+          "Acomp: Pe. João Baptista Lehmann (1873 - 1955)",
+          "Adapt: Clayton Dias"
+        ],
+        "textoOriginal": "**Povo de Sião (Antífona da Entrada)** — Letra: Missal Romano; Música: Autor desconhecido - (vers.) Tom salmódico francês; Acomp: Pe. João Baptista Lehmann (1873 - 1955); Adapt: Clayton Dias"
+      },
+      "youtube": {
+        "videoId": "B7-Yhum4Eus",
+        "titulo": "Povo de Sião | Antífona de entrada | II Advento | coro | pipe organ",
+        "canal": "Fabricio Arêdes ",
+        "url": "https://www.youtube.com/watch?v=B7-Yhum4Eus",
+        "score": 0.65,
+        "links": [
+          {
+            "url": "https://www.youtube.com/channel/UC_xhCFuTPgkrYk4xqDoyoWw?sub_confirmation=1",
+            "tipo": "Video",
+            "rotulo": "Inscreva-se:"
+          },
+          {
+            "url": "https://hotm.art/cantandoasantifonas",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "Cantando as antífonas:"
+          },
+          {
+            "url": "https://www.instagram.com/escolademusicasacra/",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Instagram:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 26,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "Povo de Sião, eis o Senhor - Is 30,19 (Antífona da Entrada)",
+        "creditos": "Letra: Missal Romano; Música: João Gamboa; Adapt.: Clayton Dias",
+        "autores": [
+          "Clayton Dias"
+        ],
+        "textoOriginal": "**Povo de Sião, eis o Senhor - Is 30,19 (Antífona da Entrada)** — Letra: Missal Romano; Música: João Gamboa; Adapt.: Clayton Dias"
+      },
+      "youtube": {
+        "videoId": "LV7rSy2nTc8",
+        "titulo": "Povo de Sião – Cf. Is 30, 19. 30",
+        "canal": "Elaine Marchi",
+        "url": "https://www.youtube.com/watch?v=LV7rSy2nTc8",
+        "score": 0.633,
+        "links": []
+      }
+    },
+    {
+      "ordem": 27,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "Povo de Sião (Antífona da Entrada)",
+        "creditos": "Letra: Missal Romano; Música: Pe. Miguel Carneiro; Adapt.: Clayton Dias",
+        "autores": [
+          "Pe. Miguel Carneiro",
+          "Clayton Dias"
+        ],
+        "textoOriginal": "**Povo de Sião (Antífona da Entrada)** — Letra: Missal Romano; Música: Pe. Miguel Carneiro; Adapt.: Clayton Dias"
+      },
+      "youtube": {
+        "videoId": "HG4ozmXACuM",
+        "titulo": "Povo de Sião (Pe. Miguel Carneiro)",
+        "canal": "Elaine Marchi",
+        "url": "https://www.youtube.com/watch?v=HG4ozmXACuM",
+        "score": 0.395,
+        "links": []
+      }
+    },
+    {
+      "ordem": 28,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "Povo de Sião (Antífona da Entrada)",
+        "creditos": "Letra: Missal Romano e Graduale Romanum; Música: Prof. Douglas Assumpção",
+        "autores": [
+          "Missal Romano e Graduale Romanum",
+          "Prof. Douglas Assumpção"
+        ],
+        "textoOriginal": "**Povo de Sião (Antífona da Entrada)** — Letra: Missal Romano e Graduale Romanum; Música: Prof. Douglas Assumpção"
+      },
+      "youtube": {
+        "videoId": "vwX1gu81S8A",
+        "titulo": "Entrada | 2° Domingo do Advento - \"Povo de Sião\"",
+        "canal": "Douglas Assumpção",
+        "url": "https://www.youtube.com/watch?v=vwX1gu81S8A",
+        "score": 0.613,
+        "links": [
+          {
+            "url": "https://www.douglasassumpcao.com.br/pages/advento-2-entrada.html",
+            "tipo": "Partitura",
+            "rotulo": "✅ Baixe GRATIS a partitura aqui: ["
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 29,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "A vós, ó meu Deus, eu elevo a minha alma (Antífona da Entrada)",
+        "creditos": "Texto: Gradual Simples, Missa I / Liturgia das Horas; Música: Angelo La Serra - versos adap. Gregoriano I",
+        "autores": [
+          "Gradual Simples, Missa I / Liturgia das Horas",
+          "Angelo La Serra - versos adap. Gregoriano I"
+        ],
+        "textoOriginal": "**A vós, ó meu Deus, eu elevo a minha alma (Antífona da Entrada)** — Texto: Gradual Simples, Missa I / Liturgia das Horas; Música: Angelo La Serra - versos adap. Gregoriano I"
+      },
+      "youtube": {
+        "videoId": "le30jgQ5ZsY",
+        "titulo": "1º DOMINGO DO ADVENTO | Entrada",
+        "canal": "Angelo La Serra",
+        "url": "https://www.youtube.com/watch?v=le30jgQ5ZsY",
+        "score": 0.358,
+        "links": [
+          {
+            "url": "https://drive.google.com/file/d/1BO5pA0OHioAV4yrj_mqova25HriS8cP5/",
+            "tipo": "Partitura",
+            "rotulo": "Partitura:"
+          },
+          {
+            "url": "https://www.instagram.com/liturgia.musica",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Na página do Instagram você encontra formação e um conteúdo especial. Siga:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 30,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "Povo de Sião (Antífona da Entrada)",
+        "creditos": "Letra: Gradual Romano, Missal Romano e Liturgia das Horas; Música: Gabriel Coelho Soares",
+        "autores": [
+          "Gradual Romano, Missal Romano e Liturgia das Horas",
+          "Gabriel Coelho Soares"
+        ],
+        "textoOriginal": "**Povo de Sião (Antífona da Entrada)** — Letra: Gradual Romano, Missal Romano e Liturgia das Horas; Música: Gabriel Coelho Soares"
+      },
+      "youtube": {
+        "videoId": "9OpxpG7Pu9U",
+        "titulo": "Antífona de Entrada - II Domingo Advento - Graduale Romanum | Povo de Sião (Is 30, 19.30)",
+        "canal": "Gabriel Coelho Soares - Repertório Litúrgico",
+        "url": "https://www.youtube.com/watch?v=9OpxpG7Pu9U",
+        "score": 0.755,
+        "links": [
+          {
+            "url": "https://t.me/orepertorioliturgico/",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Partitura acessível pelo canal do telegram:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 31,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "Povo de Sião (Antífona da Entrada)",
+        "creditos": "Letra: Missal Romano e Liturgia das Horas; Música Base: Quando virá, Senhor, o dia; Adaptação: Clayton Dias Jr.; Intérprete: Gabriel Coelho Soares",
+        "autores": [
+          "Missal Romano e Liturgia das Horas",
+          "Música Base: Quando virá, Senhor, o dia",
+          "Adaptação: Clayton Dias Jr.",
+          "Intérprete: Gabriel Coelho Soares"
+        ],
+        "textoOriginal": "**Povo de Sião (Antífona da Entrada)** — Letra: Missal Romano e Liturgia das Horas; Música Base: Quando virá, Senhor, o dia; Adaptação: Clayton Dias Jr.; Intérprete: Gabriel Coelho Soares"
+      },
+      "youtube": {
+        "videoId": "iMvTu2J1-dQ",
+        "titulo": "Antífona de Entrada - II Domingo Advento - Missal Romano | Povo de Sião - Clayton Dias Jr",
+        "canal": "Gabriel Coelho Soares - Repertório Litúrgico",
+        "url": "https://www.youtube.com/watch?v=iMvTu2J1-dQ",
+        "score": 0.782,
+        "links": []
+      }
+    },
+    {
+      "ordem": 32,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "Abre as portas ao Rei da Glória",
+        "creditos": "Letra: Maria do Carmo Ramos; Música: Pe. José Weber, SVD",
+        "autores": [
+          "Maria do Carmo Ramos",
+          "Pe. José Weber, SVD"
+        ],
+        "textoOriginal": "**Abre as portas ao Rei da Glória** — Letra: Maria do Carmo Ramos; Música: Pe. José Weber, SVD"
+      },
+      "youtube": {
+        "videoId": "97ChZIdo_Tk",
+        "titulo": "Coral Palestrina - Abre as Portas ao Rei da Glória (Salmo Responsorial)",
+        "canal": "Coral Palestrina",
+        "url": "https://www.youtube.com/watch?v=97ChZIdo_Tk",
+        "score": 0.476,
+        "links": [
+          {
+            "url": "https://www.youtube.com/@CoralPalestrinaOficial",
+            "tipo": "Video",
+            "rotulo": "Inscreva-se no canal do Coral Palestrina:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 33,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "Abri as portas ao Salvador",
+        "creditos": "Letra e Música: Pe. José Carlos Sala",
+        "autores": [
+          "Pe. José Carlos Sala"
+        ],
+        "textoOriginal": "**Abri as portas ao Salvador** — Letra e Música: Pe. José Carlos Sala"
+      },
+      "youtube": {
+        "videoId": "CVNDx8_HjDM",
+        "titulo": "31. Abri as portas ao Salvador",
+        "canal": "Canto Litúrgico Pastoral - RS",
+        "url": "https://www.youtube.com/watch?v=CVNDx8_HjDM",
+        "score": 0.722,
+        "links": [
+          {
+            "url": "https://docs.google.com/document/d/1nScrobvuUwBgAKvjEAhsVNuulF_GTfuUa7unBlkTw-Q/edit?usp=sharing",
+            "tipo": "Partitura",
+            "rotulo": "Partitura dessa e das outras músicas do ensaio:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 34,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "Oh! Vem, Senhor",
+        "creditos": "Letra e Música: Zé Vicente",
+        "autores": [
+          "Zé Vicente"
+        ],
+        "textoOriginal": "**Oh! Vem, Senhor** — Letra e Música: Zé Vicente"
+      },
+      "youtube": {
+        "videoId": "GV-waMJLivY",
+        "titulo": "Zé Vicente - Oh! Vem, Senhor",
+        "canal": "Paulinas-COMEP",
+        "url": "https://www.youtube.com/watch?v=GV-waMJLivY",
+        "score": 0.627,
+        "links": [
+          {
+            "url": "http://bit.ly/1i7hEI4",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "Inscreva-se em nosso canal oficial no YouTube"
+          },
+          {
+            "url": "https://goo.gl/6PXqiU",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "Adquira o livreto Oficio da Novena de Natal:"
+          },
+          {
+            "url": "http://www.paulinas.org.br/comep",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "Site:"
+          },
+          {
+            "url": "https://www.facebook.com/paulinascomep.gravadora",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Facebook:"
+          },
+          {
+            "url": "https://instagram.com/paulinascomep",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Instagram:"
+          },
+          {
+            "url": "https://www.youtube.com/mktcomep",
+            "tipo": "Video",
+            "rotulo": "YouTube:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 35,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "Vem, Senhor, nos salvar - Sl 146",
+        "creditos": "D.R.",
+        "autores": [
+          "D.R."
+        ],
+        "textoOriginal": "**Vem, Senhor, nos salvar - Sl 146** — D.R."
+      },
+      "youtube": {
+        "videoId": "LtXZnIFA0iI",
+        "titulo": "Vem, Senhor, nos salvar",
+        "canal": "Edições CNBB",
+        "url": "https://www.youtube.com/watch?v=LtXZnIFA0iI",
+        "score": 0.516,
+        "links": []
+      }
+    },
+    {
+      "ordem": 36,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "Uma voz fez-se ouvir lá no deserto",
+        "creditos": "Letra: João de Araújo; Música: Ir. Miria T. Kolling",
+        "autores": [
+          "Ir. Miria T. Kolling"
+        ],
+        "textoOriginal": "**Uma voz fez-se ouvir lá no deserto** — Letra: João de Araújo; Música: Ir. Miria T. Kolling"
+      },
+      "youtube": {
+        "videoId": "-Z3rNH8PJZo",
+        "titulo": "UMA VOZ FEZ-SE OUVIR",
+        "canal": "Canto Arquidiocese de Goiânia",
+        "url": "https://www.youtube.com/watch?v=-Z3rNH8PJZo",
+        "score": 0.703,
+        "links": []
+      }
+    },
+    {
+      "ordem": 37,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "Que germine o Deus Salvador",
+        "creditos": "Pe. Sílvio Milanez",
+        "autores": [
+          "Pe. Sílvio Milanez"
+        ],
+        "textoOriginal": "**Que germine o Deus Salvador** — Pe. Sílvio Milanez"
+      },
+      "youtube": {
+        "videoId": "nxcq2LH05jI",
+        "titulo": "Coral Palestrina - Que germine o salvador - Missa do Advento",
+        "canal": "Paulinas-COMEP",
+        "url": "https://www.youtube.com/watch?v=nxcq2LH05jI",
+        "score": 0.367,
+        "links": [
+          {
+            "url": "http://bit.ly/PaulinasCOMEPYouTube",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "Inscreva-se no canal da Paulinas-COMEP:"
+          },
+          {
+            "url": "https://bfan.link/mestre-onde-estas",
+            "tipo": "Audio/Playback",
+            "rotulo": "O álbum \"Mestre onde estás” está disponível nas plataformas digitais:"
+          },
+          {
+            "url": "http://www.paulinas.org.br/comep",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "Site:"
+          },
+          {
+            "url": "https://www.facebook.com/paulinascomep.gravadora",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Facebook:"
+          },
+          {
+            "url": "https://instagram.com/paulinascomep",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Instagram:"
+          },
+          {
+            "url": "https://www.youtube.com/paulinascomep",
+            "tipo": "Video",
+            "rotulo": "YouTube:"
+          },
+          {
+            "url": "https://twitter.com/paulinascomep",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Twitter:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 38,
+      "momento": "Abertura",
+      "extraido": {
+        "titulo": "Eis que o Senhor virá",
+        "creditos": "Letra: Is 35, 4-5 e Sl 23 (24); Música: Leonardo Damasceno",
+        "autores": [
+          "Leonardo Damasceno"
+        ],
+        "textoOriginal": "**Eis que o Senhor virá** — Letra: Is 35, 4-5 e Sl 23 (24); Música: Leonardo Damasceno"
+      },
+      "youtube": {
+        "videoId": "XiwZD0Un6v0",
+        "titulo": "Eis que o Senhor virá (Canto de Entrada para o 1º, 2º, 3º e 4º Domingo e dias de semana- Advento)",
+        "canal": "Leonardo Damasceno",
+        "url": "https://www.youtube.com/watch?v=XiwZD0Un6v0",
+        "score": 0.774,
+        "links": []
+      }
+    },
+    {
+      "ordem": 39,
+      "momento": "Salmo",
+      "extraido": {
+        "titulo": "Salmo 84(85) - Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei!",
+        "creditos": "Música: Frei Joel Postma, OFM",
+        "autores": [
+          "Frei Joel Postma, OFM"
+        ],
+        "textoOriginal": "Refrão: Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei! (Salmo 84(85)) — Música: Frei Joel Postma, OFM"
+      },
+      "youtube": {
+        "videoId": "gzm2XT1_x40",
+        "titulo": "Mostrai-nos ó Senhor, vossa bondade (Sl 84) – 2º Domingo do Advento – Ano B",
+        "canal": "Paulinas-COMEP - Músicas Litúrgicas",
+        "url": "https://www.youtube.com/watch?v=gzm2XT1_x40",
+        "score": 0.306,
+        "links": [
+          {
+            "url": "https://bit.ly/PaulinasCOMEPMusicasLiturgicas",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "Inscreva-se no canal de Músicas Litúrgicas da Paulinas-COMEP:"
+          },
+          {
+            "url": "https://bfan.link/salmos-para-celebrar-e-rezar-advento-ano-b",
+            "tipo": "Audio/Playback",
+            "rotulo": "Ouça nas plataformas digitais a versão original:"
+          },
+          {
+            "url": "https://bfan.link/salmos-para-celebrar-e-rezar-advento-ano-b-playback",
+            "tipo": "Audio/Playback",
+            "rotulo": "Ouça a versão em playback:"
+          },
+          {
+            "url": "https://universo.paulinas.com.br/download/letras-cifras-e-partituras-salmos-para-celebrar-e-rezar-advento-ano-b/101",
+            "tipo": "Partitura+Cifra",
+            "rotulo": "Baixe as letras, partituras e cifras:"
+          },
+          {
+            "url": "https://bit.ly/PaulinasCOMEPMusicasLiturgicas-Telegram",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "Participe do grupo da Paulinas-COMEP sobre Músicas Litúrgicas no Telegram. Acesse:"
+          },
+          {
+            "url": "https://universo.paulinas.com.br",
+            "tipo": "Partitura+Cifra",
+            "rotulo": "Baixe as letras, partituras e cifras:"
+          },
+          {
+            "url": "https://www.facebook.com/paulinascomep.gravadora",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Facebook:"
+          },
+          {
+            "url": "https://instagram.com/paulinascomep",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Instagram:"
+          },
+          {
+            "url": "https://www.youtube.com/paulinascomep",
+            "tipo": "Video",
+            "rotulo": "YouTube:"
+          },
+          {
+            "url": "https://x.com/paulinascomep",
+            "tipo": "Social (ignorar)",
+            "rotulo": "YouTube: https://www.youtube.com/paulinascomep"
+          },
+          {
+            "url": "https://www.tiktok.com/@paulinas.comep",
+            "tipo": "Social (ignorar)",
+            "rotulo": "TikTok:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 40,
+      "momento": "Salmo",
+      "extraido": {
+        "titulo": "Salmo 84(85) - Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei!",
+        "creditos": "Música: André Zamur",
+        "autores": [
+          "André Zamur"
+        ],
+        "textoOriginal": "Refrão: Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei! (Salmo 84(85)) — Música: André Zamur"
+      },
+      "youtube": {
+        "videoId": "PJKex4jKNtI",
+        "titulo": "Mostrai-nos, ó Senhor, vossa bondade – Salmo 85(84) (2º Domingo do Advento - Ano B)",
+        "canal": "Coral Sacrashow - Topic",
+        "url": "https://www.youtube.com/watch?v=PJKex4jKNtI",
+        "score": 0.714,
+        "links": []
+      }
+    },
+    {
+      "ordem": 41,
+      "momento": "Salmo",
+      "extraido": {
+        "titulo": "Salmo 84(85) - Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei!",
+        "creditos": "Música: Pe. José Weber, SVD",
+        "autores": [
+          "Pe. José Weber, SVD"
+        ],
+        "textoOriginal": "Refrão: Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei! (Salmo 84(85)) — Música: Pe. José Weber, SVD"
+      },
+      "youtube": {
+        "videoId": "wpCrQQjUEQo",
+        "titulo": "Mostrai-nos, ó Senhor, vossa bondade (Salmo 84 - 2º Domingo do Advento)",
+        "canal": "Coro Paulus - Topic",
+        "url": "https://www.youtube.com/watch?v=wpCrQQjUEQo",
+        "score": 0.579,
+        "links": []
+      }
+    },
+    {
+      "ordem": 42,
+      "momento": "Salmo",
+      "extraido": {
+        "titulo": "Salmo 84(85) - Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei!",
+        "creditos": "Música: Paulo Neto",
+        "autores": [
+          "Paulo Neto"
+        ],
+        "textoOriginal": "Refrão: Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei! (Salmo 84(85)) — Música: Paulo Neto"
+      },
+      "youtube": null
+    },
+    {
+      "ordem": 43,
+      "momento": "Salmo",
+      "extraido": {
+        "titulo": "Salmo 84(85) - Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei!",
+        "creditos": "Música: Paulo Neto - Salmos em sua essência - Portal A12",
+        "autores": [
+          "Paulo Neto - Salmos em sua essência - Portal A12"
+        ],
+        "textoOriginal": "Refrão: Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei! (Salmo 84(85)) — Música: Paulo Neto - Salmos em sua essência - Portal A12"
+      },
+      "youtube": {
+        "videoId": "Mch3oWytCY8",
+        "titulo": "Salmos em sua Essência | Ano B - 2º Domingo do Advento - Salmo 84",
+        "canal": "A12",
+        "url": "https://www.youtube.com/watch?v=Mch3oWytCY8",
+        "score": 0.342,
+        "links": [
+          {
+            "url": "http://www.a12.com/musica",
+            "tipo": "Cifra",
+            "rotulo": "Site:"
+          },
+          {
+            "url": "https://www.facebook.com/portala12",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Site:http://www.a12.com/musica"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 44,
+      "momento": "Salmo",
+      "extraido": {
+        "titulo": "Salmo 84(85) - Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei!",
+        "creditos": "Música: Willian Damasceno",
+        "autores": [
+          "Willian Damasceno"
+        ],
+        "textoOriginal": "Refrão: Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei! (Salmo 84(85)) — Música: Willian Damasceno"
+      },
+      "youtube": {
+        "videoId": "RJ4Jqpfqx-A",
+        "titulo": "SALMO | 2º Domingo do Advento ANO B - Mostrai-nos, ó Senhor, vossa bondade (Sl 84/85)",
+        "canal": "Willian Damasceno",
+        "url": "https://www.youtube.com/watch?v=RJ4Jqpfqx-A",
+        "score": 0.878,
+        "links": [
+          {
+            "url": "https://www.cantodiario.com.br",
+            "tipo": "Cifra",
+            "rotulo": "Acesse este e outros cantos e músicas organizadas para as Missas de cada dia:"
+          },
+          {
+            "url": "https://www.williandamasceno.com.br",
+            "tipo": "Cifra",
+            "rotulo": "Partituras, Cifras, Livro, Aulas, Cursos, Formação Litúrgica e outros materiais:"
+          },
+          {
+            "url": "https://www.instagram.com/damasceno.will",
+            "tipo": "Social (ignorar)",
+            "rotulo": "\udcf8 Instagram:"
+          },
+          {
+            "url": "https://www.facebook.com/damasceno.will",
+            "tipo": "Social (ignorar)",
+            "rotulo": "\udcd8 Facebook:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 45,
+      "momento": "Salmo",
+      "extraido": {
+        "titulo": "Salmo 84(85) - Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei!",
+        "creditos": "Música: D.R.; Intérprete: Marcelo Koychi",
+        "autores": [
+          "D.R.",
+          "Intérprete: Marcelo Koychi"
+        ],
+        "textoOriginal": "Refrão: Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei! (Salmo 84(85)) — Música: D.R.; Intérprete: Marcelo Koychi"
+      },
+      "youtube": {
+        "videoId": "ICMuQCJ-gOs",
+        "titulo": "SALMO 84 | Mostai-nos, ó Senhor, vossa bondade | 2º Domingo do Advento | Ano B",
+        "canal": "Marcelo Koychi",
+        "url": "https://www.youtube.com/watch?v=ICMuQCJ-gOs",
+        "score": 0.546,
+        "links": [
+          {
+            "url": "https://drive.google.com/file/d/1p11Hhd0wcfssDLgBz15a05FWurhGsgUe",
+            "tipo": "Partitura",
+            "rotulo": "Partitura (MSC):"
+          },
+          {
+            "url": "https://drive.google.com/file/d/1xy7GbTyZsuXIfzBKeUwd5h9rxteavIOI",
+            "tipo": "Partitura",
+            "rotulo": "Partitura (PDF):"
+          },
+          {
+            "url": "https://datacifra.com/J1ytMSyXFV",
+            "tipo": "Cifra",
+            "rotulo": "Cifras:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 46,
+      "momento": "Salmo",
+      "extraido": {
+        "titulo": "Salmo 84(85) - Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei!",
+        "creditos": "Música: Edinho da Diocese de Osasco; Intérprete: Leandro Evaristo",
+        "autores": [
+          "Edinho da Diocese de Osasco",
+          "Intérprete: Leandro Evaristo"
+        ],
+        "textoOriginal": "Refrão: Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei! (Salmo 84(85)) — Música: Edinho da Diocese de Osasco; Intérprete: Leandro Evaristo"
+      },
+      "youtube": {
+        "videoId": "rkH9aiMT8mE",
+        "titulo": "Salmo Responorial - 2º Domingo do Advento -  Ano B -  Salmo 84",
+        "canal": "Leandro Música Litúrgica",
+        "url": "https://www.youtube.com/watch?v=rkH9aiMT8mE",
+        "score": 0.318,
+        "links": []
+      }
+    },
+    {
+      "ordem": 47,
+      "momento": "Salmo",
+      "extraido": {
+        "titulo": "Salmo 84(85) - Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei!",
+        "creditos": "Música: Vanessa Piaz",
+        "autores": [
+          "Vanessa Piaz"
+        ],
+        "textoOriginal": "Refrão: Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei! (Salmo 84(85)) — Música: Vanessa Piaz"
+      },
+      "youtube": {
+        "videoId": "V5egbtPk7UI",
+        "titulo": "MOSTRAI-NOS Ó SENHOR VOSSA BONDADE | Melodia Salmo | 2º Dom. Advento (B) | com cifra #missa",
+        "canal": "Vanessa Piaz",
+        "url": "https://www.youtube.com/watch?v=V5egbtPk7UI",
+        "score": 0.756,
+        "links": [
+          {
+            "url": "https://youtu.be/T1V9c0PNxA0?si=DlKR1siNZ6Q5oNru",
+            "tipo": "Video",
+            "rotulo": "Ato Penitencial:"
+          },
+          {
+            "url": "https://youtube.com/playlist?list=PL74vY-pZTk8IAJGUjXeyzNmuxtLWODXwi&si=mebetza-ETHEnLKy",
+            "tipo": "Video",
+            "rotulo": "Entrada e Comunhão:"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=tT8Oe2pd6_0",
+            "tipo": "Video",
+            "rotulo": "Ofertório:"
+          },
+          {
+            "url": "https://drive.google.com/drive/folders/1_hBq1zDOannuI8g-IeV5xyLf12ebN4i3?usp=drive_link",
+            "tipo": "Partitura",
+            "rotulo": "Para ter acesso à partitura, acesse:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 48,
+      "momento": "Salmo",
+      "extraido": {
+        "titulo": "Salmo 84(85) - Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei!",
+        "creditos": "Música: Setor \"Dia do Senhor\" - Arquidiocese de Porto Alegre",
+        "autores": [
+          "Setor \"Dia do Senhor\" - Arquidiocese de Porto Alegre"
+        ],
+        "textoOriginal": "Refrão: Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei! (Salmo 84(85)) — Música: Setor \"Dia do Senhor\" - Arquidiocese de Porto Alegre"
+      },
+      "youtube": {
+        "videoId": "ssAOoMAJZkg",
+        "titulo": "Salmo 84 | 2º DOM Advento | Ano  B",
+        "canal": "Comissão de Liturgia | Música Litúrgica | ArquiPoa",
+        "url": "https://www.youtube.com/watch?v=ssAOoMAJZkg",
+        "score": 0.297,
+        "links": [
+          {
+            "url": "http://bit.ly/Sl84AnoB",
+            "tipo": "Partitura",
+            "rotulo": "Link para download das partituras e áudios deste salmo:"
+          },
+          {
+            "url": "http://bit.ly/2K4i9sn",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "Link para download da tabela com todos os Salmos do Ano B:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 49,
+      "momento": "Salmo",
+      "extraido": {
+        "titulo": "Salmo 84(85) - Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei!",
+        "creditos": "Música: Rodrigo Lima / Samara Marques",
+        "autores": [
+          "Rodrigo Lima / Samara Marques"
+        ],
+        "textoOriginal": "Refrão: Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei! (Salmo 84(85)) — Música: Rodrigo Lima / Samara Marques"
+      },
+      "youtube": {
+        "videoId": "Vimyt_Cih-M",
+        "titulo": "Salmo 84 - Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei! - Samara e Rodrigo",
+        "canal": "Samara Marques",
+        "url": "https://www.youtube.com/watch?v=Vimyt_Cih-M",
+        "score": 0.764,
+        "links": [
+          {
+            "url": "https://vozliturgica.com.br/cadastro-yt/",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "Participe da aula especial DOMINANDO AGUDOS, no dia 25 de Março às 19h. Faça já a sua inscrição e garanta sua participação:"
+          },
+          {
+            "url": "https://pay.hotmart.com/V79326013Y?off=lsfqm3n2&bid=1688169168645",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "Clique no link 👇"
+          },
+          {
+            "url": "https://instagram.com/samaramarques.alencar?igshid=Yzg5MTU1MDY=",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Siga-nos no  Instagram 👇"
+          },
+          {
+            "url": "https://datacifra.com/auW96GBl7g",
+            "tipo": "Cifra",
+            "rotulo": "Cifra e Partitura  👇"
+          },
+          {
+            "url": "https://drive.google.com/file/d/1hj75_OdX7awb0kSHuE1DxbyZ-r5CsUSs/view?usp=drive_link",
+            "tipo": "Cifra",
+            "rotulo": "https://datacifra.com/auW96GBl7g"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=NsKOmrkt5uI",
+            "tipo": "Video",
+            "rotulo": "Confira nossa melodia para o Canto do Santo Versão voz e Violão 👇"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 50,
+      "momento": "Salmo",
+      "extraido": {
+        "titulo": "Salmo 84(85) - Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei!",
+        "creditos": "Música: Marcela Buback",
+        "autores": [
+          "Marcela Buback"
+        ],
+        "textoOriginal": "Refrão: Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei! (Salmo 84(85)) — Música: Marcela Buback"
+      },
+      "youtube": {
+        "videoId": "AhR_uZ5rK18",
+        "titulo": "Salmo 84 - Mostrai-nos ó Senhor vossa bondade e a vossa salvação nos concedei!",
+        "canal": "Marcela Buback",
+        "url": "https://www.youtube.com/watch?v=AhR_uZ5rK18",
+        "score": 1,
+        "links": []
+      }
+    },
+    {
+      "ordem": 51,
+      "momento": "Salmo",
+      "extraido": {
+        "titulo": "Salmo 84(85) - Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei!",
+        "creditos": "Música: Pe. Agnaldo José",
+        "autores": [
+          "Pe. Agnaldo José"
+        ],
+        "textoOriginal": "Refrão: Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei! (Salmo 84(85)) — Música: Pe. Agnaldo José"
+      },
+      "youtube": null
+    },
+    {
+      "ordem": 52,
+      "momento": "Salmo",
+      "extraido": {
+        "titulo": "Salmo 84(85) - Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei!",
+        "creditos": "Música: Thiago Choquetta - Coro Vozes de Dom Bosco",
+        "autores": [
+          "Thiago Choquetta - Coro Vozes de Dom Bosco"
+        ],
+        "textoOriginal": "Refrão: Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei! (Salmo 84(85)) — Música: Thiago Choquetta - Coro Vozes de Dom Bosco"
+      },
+      "youtube": {
+        "videoId": "fdiDd6zvKGA",
+        "titulo": "Mostrai-nos, ó Senhor, vossa bondade - Sl 84",
+        "canal": "Coro Vozes de Dom Bosco",
+        "url": "https://www.youtube.com/watch?v=fdiDd6zvKGA",
+        "score": 0.692,
+        "links": [
+          {
+            "url": "https://youtube.com/playlist?list=PLxrkYdY-r3TSTh5Ebj1c6wWF_kbwW43-m&si=zz0apiyaSGKncYQ7",
+            "tipo": "Video",
+            "rotulo": "Playlist do 2º Domingo do Advento:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 53,
+      "momento": "Salmo",
+      "extraido": {
+        "titulo": "Salmo 84(85) - Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei!",
+        "creditos": "Música: Mike Siman",
+        "autores": [
+          "Mike Siman"
+        ],
+        "textoOriginal": "Refrão: Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei! (Salmo 84(85)) — Música: Mike Siman"
+      },
+      "youtube": {
+        "videoId": "phyxwWDllzg",
+        "titulo": "Salmo 84 - Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei !",
+        "canal": "Maike Siman",
+        "url": "https://www.youtube.com/watch?v=phyxwWDllzg",
+        "score": 0.767,
+        "links": []
+      }
+    },
+    {
+      "ordem": 54,
+      "momento": "Salmo",
+      "extraido": {
+        "titulo": "Salmo 84(85) - Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei!",
+        "creditos": "Música: Zoraia Reimer",
+        "autores": [
+          "Zoraia Reimer"
+        ],
+        "textoOriginal": "Refrão: Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei! (Salmo 84(85)) — Música: Zoraia Reimer"
+      },
+      "youtube": {
+        "videoId": "Mkb06RbVz8s",
+        "titulo": "SALMO PARA O 2º DOMINGO DO ADVENTO - Ano B - SL 84 - \"Mostrai-nos, ó Senhor, vossa bondade\"",
+        "canal": "Zoraia Reimer",
+        "url": "https://www.youtube.com/watch?v=Mkb06RbVz8s",
+        "score": 0.817,
+        "links": [
+          {
+            "url": "https://drive.google.com/drive/folders/1XkZ2PsL2c5CXrDYELWqTFPsbwgyXvnVt?usp=sharing",
+            "tipo": "Partitura+Cifra",
+            "rotulo": "🎸🎹 LINKS COM AS CIFRAS E PARTITURAS GRATUITAS:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 55,
+      "momento": "Salmo",
+      "extraido": {
+        "titulo": "Salmo 84(85) - Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei!",
+        "creditos": "Música: Gabriel Gaudêncio",
+        "autores": [
+          "Gabriel Gaudêncio"
+        ],
+        "textoOriginal": "Refrão: Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei! (Salmo 84(85)) — Música: Gabriel Gaudêncio"
+      },
+      "youtube": {
+        "videoId": "jAeOYFBXq9Q",
+        "titulo": "Mostrai-nos, ó Senhor, vossa bondade - Salmo 84(85) - 2º Domingo do Advento (Ano B)",
+        "canal": "Gabriel Gaudêncio - Música Litúrgica",
+        "url": "https://www.youtube.com/watch?v=jAeOYFBXq9Q",
+        "score": 0.808,
+        "links": [
+          {
+            "url": "https://drive.google.com/file/d/14X2FTIWEo_MmJnnVdtEHxVlIwc8-vhfc",
+            "tipo": "Partitura+Cifra",
+            "rotulo": "Partitura e cifra:"
+          },
+          {
+            "url": "https://youtube.com/playlist?list=PLaOPzjk0t3VY&si=E2Kv6IuH6lUAUYlE",
+            "tipo": "Video",
+            "rotulo": "Salmos para os Domingos do Advento (Ano B):"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 56,
+      "momento": "Salmo",
+      "extraido": {
+        "titulo": "Salmo 84(85) - Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei!",
+        "creditos": "Música: Ir. Miria T. Kolling",
+        "autores": [
+          "Ir. Miria T. Kolling"
+        ],
+        "textoOriginal": "Refrão: Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei! (Salmo 84(85)) — Música: Ir. Miria T. Kolling"
+      },
+      "youtube": null
+    },
+    {
+      "ordem": 57,
+      "momento": "Aclam. ao Evangelho",
+      "extraido": {
+        "titulo": "Aleluia - Voz que clama no deserto",
+        "creditos": "Música: Reginaldo Veloso",
+        "autores": [
+          "Reginaldo Veloso"
+        ],
+        "textoOriginal": "Aclamação — Música: Reginaldo Veloso"
+      },
+      "youtube": {
+        "videoId": "Sc2Pr4JOQ_k",
+        "titulo": "Aleluia, aleluia - 2º Domingo Advento (Aclamação ao Evangelho)",
+        "canal": "Edições CNBB",
+        "url": "https://www.youtube.com/watch?v=Sc2Pr4JOQ_k",
+        "score": 0.238,
+        "links": [
+          {
+            "url": "https://www.instagram.com/edicoescnbb/",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Instagram:"
+          },
+          {
+            "url": "https://www.facebook.com/edicoescnbb",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Facebook:"
+          },
+          {
+            "url": "https://x.com/EDICOESCNBB",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Facebook: https://www.facebook.com/edicoescnbb"
+          },
+          {
+            "url": "https://www.tiktok.com/@edicoescnbb",
+            "tipo": "Social (ignorar)",
+            "rotulo": "TikTok:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 58,
+      "momento": "Aclam. ao Evangelho",
+      "extraido": {
+        "titulo": "Aleluia - Preparai o caminho do Senhor",
+        "creditos": "Música: (refrão) Pe. José Raimundo Galvão - (estrofe) D.R.",
+        "autores": [
+          "(refrão) Pe. José Raimundo Galvão - (estrofe) D.R."
+        ],
+        "textoOriginal": "Aclamação — Música: (refrão) Pe. José Raimundo Galvão - (estrofe) D.R."
+      },
+      "youtube": {
+        "videoId": "dEoHVvPfNuA",
+        "titulo": "Aleluia! Preparai o caminho do Senhor",
+        "canal": "Salmos e Aclamações",
+        "url": "https://www.youtube.com/watch?v=dEoHVvPfNuA",
+        "score": 0.65,
+        "links": []
+      }
+    },
+    {
+      "ordem": 59,
+      "momento": "Aclam. ao Evangelho",
+      "extraido": {
+        "titulo": "Aleluia - Preparai o caminho do Senhor",
+        "creditos": "Música: Marcelo Koychi",
+        "autores": [
+          "Marcelo Koychi"
+        ],
+        "textoOriginal": "Aclamação — Música: Marcelo Koychi"
+      },
+      "youtube": {
+        "videoId": "34IU_eQ5QDU",
+        "titulo": "ACLAMAÇÃO | 2º Domingo do Advento | Preparai-lhe um caminho (Anos A e B)",
+        "canal": "Marcelo Koychi",
+        "url": "https://www.youtube.com/watch?v=34IU_eQ5QDU",
+        "score": 0.725,
+        "links": [
+          {
+            "url": "https://drive.google.com/file/d/1_8nxgWBWAqYk2wf1QsQKDo0PmJXhy37C",
+            "tipo": "Partitura",
+            "rotulo": "Partitura (MSC):"
+          },
+          {
+            "url": "https://drive.google.com/file/d/1aK3x6w3H_ps2CaInmy7isJBHD-4ixt2W",
+            "tipo": "Partitura",
+            "rotulo": "Partitura (PDF):"
+          },
+          {
+            "url": "https://drive.google.com/file/d/16wGsFghJczCItYusbLLb4LCOlHIjLh-3",
+            "tipo": "Cifra",
+            "rotulo": "Cifras:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 60,
+      "momento": "Aclam. ao Evangelho",
+      "extraido": {
+        "titulo": "Aleluia - Preparai o caminho do Senhor",
+        "creditos": "Música: Recolhido nos EUA",
+        "autores": [
+          "Recolhido nos EUA"
+        ],
+        "textoOriginal": "Aclamação — Música: Recolhido nos EUA"
+      },
+      "youtube": {
+        "videoId": "cFlW38ALaB8",
+        "titulo": "ALELUIA...Preparai o caminho do Senhor (*CIFRAS na Descrição)",
+        "canal": "Canto Arquidiocese de Goiânia",
+        "url": "https://www.youtube.com/watch?v=cFlW38ALaB8",
+        "score": 0.788,
+        "links": []
+      }
+    },
+    {
+      "ordem": 61,
+      "momento": "Aclam. ao Evangelho",
+      "extraido": {
+        "titulo": "Aleluia - Preparai o caminho do Senhor",
+        "creditos": "Música: Setor \"Dia do Senhor\" - Arquidiocese de Porto Alegre",
+        "autores": [
+          "Setor \"Dia do Senhor\" - Arquidiocese de Porto Alegre"
+        ],
+        "textoOriginal": "Aclamação — Música: Setor \"Dia do Senhor\" - Arquidiocese de Porto Alegre"
+      },
+      "youtube": {
+        "videoId": "mkTCtEsVvkM",
+        "titulo": "Aleluia! Preparai o caminho",
+        "canal": "Eduardo Pinzon",
+        "url": "https://www.youtube.com/watch?v=mkTCtEsVvkM",
+        "score": 0.612,
+        "links": [
+          {
+            "url": "https://chat.whatsapp.com/JzkZBVWilC5CJ9jWORR1rC?mode=ems_copy_t",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Grupo de whatsapp da música litúrgica no Brasil:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 62,
+      "momento": "Aclam. ao Evangelho",
+      "extraido": {
+        "titulo": "Aleluia - Preparai o caminho do Senhor",
+        "creditos": "Música: Valentino Miserachs Grau; Adapt. e Harm.: Thiago Choquetta - Coro Vozes de Dom Bosco",
+        "autores": [
+          "Valentino Miserachs Grau",
+          "Adapt. e Harm.: Thiago Choquetta - Coro Vozes de Dom Bosco"
+        ],
+        "textoOriginal": "Aclamação — Música: Valentino Miserachs Grau; Adapt. e Harm.: Thiago Choquetta - Coro Vozes de Dom Bosco"
+      },
+      "youtube": {
+        "videoId": "skaWmoic4j0",
+        "titulo": "Aclamação ao Evangelho - Advento",
+        "canal": "Coro Vozes de Dom Bosco",
+        "url": "https://www.youtube.com/watch?v=skaWmoic4j0",
+        "score": 0.26,
+        "links": []
+      }
+    },
+    {
+      "ordem": 63,
+      "momento": "Ofertório",
+      "extraido": {
+        "titulo": "Maranatá! Vinde, Senhor Jesus!",
+        "creditos": "Letra: Frei Telles Ramon, O. de M.; Música: Frei Wanderson Luiz Freitas, O.Carm.",
+        "autores": [
+          "Frei Telles Ramon, O. de M.",
+          "Frei Wanderson Luiz Freitas, O.Carm."
+        ],
+        "textoOriginal": "**Maranatá! Vinde, Senhor Jesus!** — Letra: Frei Telles Ramon, O. de M.; Música: Frei Wanderson Luiz Freitas, O.Carm."
+      },
+      "youtube": {
+        "videoId": "uCUnARZPyHE",
+        "titulo": "Maranatá! Vinde, Senhor Jesus (Apresentação das Oferendas)",
+        "canal": "Edições CNBB",
+        "url": "https://www.youtube.com/watch?v=uCUnARZPyHE",
+        "score": 0.581,
+        "links": [
+          {
+            "url": "https://www.instagram.com/edicoescnbb/",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Instagram:"
+          },
+          {
+            "url": "https://www.facebook.com/edicoescnbb",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Facebook:"
+          },
+          {
+            "url": "https://x.com/EDICOESCNBB",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Facebook: https://www.facebook.com/edicoescnbb"
+          },
+          {
+            "url": "https://www.tiktok.com/@edicoescnbb",
+            "tipo": "Social (ignorar)",
+            "rotulo": "TikTok:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 64,
+      "momento": "Ofertório",
+      "extraido": {
+        "titulo": "A nossa oferta apresentamos!",
+        "creditos": "Letra: Maria de Fátima de Oliveira; Música: Frei Joel Postma, OFM",
+        "autores": [
+          "Maria de Fátima de Oliveira",
+          "Frei Joel Postma, OFM"
+        ],
+        "textoOriginal": "**A nossa oferta apresentamos!** — Letra: Maria de Fátima de Oliveira; Música: Frei Joel Postma, OFM"
+      },
+      "youtube": {
+        "videoId": "3nHq2Dah2cE",
+        "titulo": "A nossa oferta apresentamos",
+        "canal": "Cantos do Hinário Litúrgico da CNBB - Topic",
+        "url": "https://www.youtube.com/watch?v=3nHq2Dah2cE",
+        "score": 0.706,
+        "links": []
+      }
+    },
+    {
+      "ordem": 65,
+      "momento": "Ofertório",
+      "extraido": {
+        "titulo": "É dom de amor (Do céu vai descer o Cordeiro)",
+        "creditos": "Letra: João de Araújo; Música: Ir. Miria T. Kolling",
+        "autores": [
+          "Ir. Miria T. Kolling"
+        ],
+        "textoOriginal": "**É dom de amor (Do céu vai descer o Cordeiro)** — Letra: João de Araújo; Música: Ir. Miria T. Kolling"
+      },
+      "youtube": {
+        "videoId": "RdvWi6iN1sg",
+        "titulo": "Coral Palestrina - Apresentação das oferendas (É dom de amor) - Missa do Advento",
+        "canal": "Paulinas-COMEP",
+        "url": "https://www.youtube.com/watch?v=RdvWi6iN1sg",
+        "score": 0.283,
+        "links": [
+          {
+            "url": "http://bit.ly/PaulinasCOMEPYouTube",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "Inscreva-se no canal da Paulinas-COMEP:"
+          },
+          {
+            "url": "https://bfan.link/mestre-onde-estas",
+            "tipo": "Audio/Playback",
+            "rotulo": "O álbum \"Mestre onde estás” está disponível nas plataformas digitais:"
+          },
+          {
+            "url": "http://www.paulinas.org.br/comep",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "Site:"
+          },
+          {
+            "url": "https://www.facebook.com/paulinascomep.gravadora",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Facebook:"
+          },
+          {
+            "url": "https://instagram.com/paulinascomep",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Instagram:"
+          },
+          {
+            "url": "https://www.youtube.com/paulinascomep",
+            "tipo": "Video",
+            "rotulo": "YouTube:"
+          },
+          {
+            "url": "https://twitter.com/paulinascomep",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Twitter:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 66,
+      "momento": "Ofertório",
+      "extraido": {
+        "titulo": "Pão e vinho apresentamos com louvor",
+        "creditos": "Letra e Música: Pe. José Weber, SVD",
+        "autores": [
+          "Pe. José Weber, SVD"
+        ],
+        "textoOriginal": "**Pão e vinho apresentamos com louvor** — Letra e Música: Pe. José Weber, SVD"
+      },
+      "youtube": {
+        "videoId": "nJvQyERTkrE",
+        "titulo": "PÃO E VINHO APRESENTAMOS COM LOUVOR",
+        "canal": "Canto Arquidiocese de Goiânia",
+        "url": "https://www.youtube.com/watch?v=nJvQyERTkrE",
+        "score": 0.7,
+        "links": []
+      }
+    },
+    {
+      "ordem": 67,
+      "momento": "Ofertório",
+      "extraido": {
+        "titulo": "Muito suspira, por ti",
+        "creditos": "Letra e Música: Pe. Geraldo Leite Bastos",
+        "autores": [
+          "Pe. Geraldo Leite Bastos"
+        ],
+        "textoOriginal": "**Muito suspira, por ti** — Letra e Música: Pe. Geraldo Leite Bastos"
+      },
+      "youtube": {
+        "videoId": "ch4f7ms9N0Y",
+        "titulo": "Muito suspira, por ti",
+        "canal": "Cantos do Hinário Litúrgico da CNBB - Topic",
+        "url": "https://www.youtube.com/watch?v=ch4f7ms9N0Y",
+        "score": 0.69,
+        "links": []
+      }
+    },
+    {
+      "ordem": 68,
+      "momento": "Ofertório",
+      "extraido": {
+        "titulo": "Deus, não vireis restituir a nossa vida?",
+        "creditos": "Texto: Liturgia das Horas; Música: Gílson Celerino",
+        "autores": [
+          "Gílson Celerino"
+        ],
+        "textoOriginal": "**Deus, não vireis restituir a nossa vida?** — Texto: Liturgia das Horas; Música: Gílson Celerino"
+      },
+      "youtube": {
+        "videoId": "IT6KEhGePEQ",
+        "titulo": "Deus, não vireis restituir (2º Domingo do Advento - Ofertório)",
+        "canal": "Coro Paulus - Topic",
+        "url": "https://www.youtube.com/watch?v=IT6KEhGePEQ",
+        "score": 0.56,
+        "links": []
+      }
+    },
+    {
+      "ordem": 69,
+      "momento": "Ofertório",
+      "extraido": {
+        "titulo": "Não vireis restituir a nossa vida",
+        "creditos": "Texto: Gradual Romano / Liturgia das Horas; Música: Angelo La Serra",
+        "autores": [
+          "Gradual Romano / Liturgia das Horas",
+          "Angelo La Serra"
+        ],
+        "textoOriginal": "**Não vireis restituir a nossa vida** — Texto: Gradual Romano / Liturgia das Horas; Música: Angelo La Serra"
+      },
+      "youtube": {
+        "videoId": "bVnaDtZBA-k",
+        "titulo": "2º DOMINGO DO ADVENTO | Apresentação das Oferendas",
+        "canal": "Angelo La Serra",
+        "url": "https://www.youtube.com/watch?v=bVnaDtZBA-k",
+        "score": 0.25,
+        "links": [
+          {
+            "url": "https://drive.google.com/file/d/12sgXS8rgkNF1rC6pno9p5pm_9IfIikqG/",
+            "tipo": "Partitura",
+            "rotulo": "Partitura:"
+          },
+          {
+            "url": "https://www.instagram.com/liturgia.musica",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Na página do Instagram você encontra formação e um conteúdo especial. Siga:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 70,
+      "momento": "Ofertório",
+      "extraido": {
+        "titulo": "Não vireis restituir a nossa vida",
+        "creditos": "Letra: Gradual Romano / Missal Romano e Liturgia das Horas; Música: Marcela Buback",
+        "autores": [
+          "Gradual Romano / Missal Romano e Liturgia das Horas",
+          "Marcela Buback"
+        ],
+        "textoOriginal": "**Não vireis restituir a nossa vida** — Letra: Gradual Romano / Missal Romano e Liturgia das Horas; Música: Marcela Buback"
+      },
+      "youtube": {
+        "videoId": "LppvoVxH25k",
+        "titulo": "Não vireis restituir a nossa vida | Antífona de Ofertório | 2º Domingo do Advento",
+        "canal": "Marcela Buback",
+        "url": "https://www.youtube.com/watch?v=LppvoVxH25k",
+        "score": 0.672,
+        "links": [
+          {
+            "url": "https://apoia.se/marcelabuback",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Torne-se um apoiador deste Canal:"
+          },
+          {
+            "url": "https://drive.google.com/file/d/1-tvdeRBH9YUY08o2nZMXAGsNp1BV-Axh/view?usp=sharing",
+            "tipo": "Partitura",
+            "rotulo": "PARTITURA:"
+          },
+          {
+            "url": "https://www.instagram.com/marcelabubackdelantonio/?hl=pt-br",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Instagram @marcelabubackdelantonio"
+          },
+          {
+            "url": "https://t.me/marcelabubacksalmoseantifonas",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Repertório Litúrgico"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 71,
+      "momento": "Ofertório",
+      "extraido": {
+        "titulo": "Não vireis restituir a nossa vida",
+        "creditos": "Texto: (R.) Sl 84, 7-8 (GR) - (E.) Sl 84, 2-6.9-14 (LH); Música: Marcelo Koychi",
+        "autores": [
+          "(R.) Sl 84, 7-8 (GR) - (E.) Sl 84, 2-6.9-14 (LH)",
+          "Marcelo Koychi"
+        ],
+        "textoOriginal": "**Não vireis restituir a nossa vida** — Texto: (R.) Sl 84, 7-8 (GR) - (E.) Sl 84, 2-6.9-14 (LH); Música: Marcelo Koychi"
+      },
+      "youtube": {
+        "videoId": "B6McBUwBXQo",
+        "titulo": "NÃO VIREIS RESTITUIR A NOSSA VIDA | 2º Domingo do Advento | Ofertório",
+        "canal": "Marcelo Koychi",
+        "url": "https://www.youtube.com/watch?v=B6McBUwBXQo",
+        "score": 0.66,
+        "links": [
+          {
+            "url": "https://drive.google.com/file/d/1zcYMvsgJGqYkvoXKVj6iXbhOfl-NRtA0",
+            "tipo": "Partitura",
+            "rotulo": "Partitura (MSCZ):"
+          },
+          {
+            "url": "https://drive.google.com/file/d/1lzlNqjYlcarLKPsqOKJooSu8tTTq0bB5",
+            "tipo": "Partitura",
+            "rotulo": "Partitura (PDF):"
+          },
+          {
+            "url": "https://datacifra.com/uDy3xhNzRz",
+            "tipo": "Cifra",
+            "rotulo": "Cifras:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 72,
+      "momento": "Ofertório",
+      "extraido": {
+        "titulo": "Não vireis restituir",
+        "creditos": "Letra: Gradual Romano e Liturgia das Horas; Música: Gabriel Coelho Soares",
+        "autores": [
+          "Gradual Romano e Liturgia das Horas",
+          "Gabriel Coelho Soares"
+        ],
+        "textoOriginal": "**Não vireis restituir** — Letra: Gradual Romano e Liturgia das Horas; Música: Gabriel Coelho Soares"
+      },
+      "youtube": {
+        "videoId": "ZLMHcySGUSg",
+        "titulo": "Antífona de Ofertório- II Domingo Advento - Graduale Romanum | Não vireis restituir (cfr Sl 84, 7-8)",
+        "canal": "Gabriel Coelho Soares - Repertório Litúrgico",
+        "url": "https://www.youtube.com/watch?v=ZLMHcySGUSg",
+        "score": 0.659,
+        "links": [
+          {
+            "url": "https://t.me/orepertorioliturgico/",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Partitura acessível pelo canal do Telegram:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 73,
+      "momento": "Ofertório",
+      "extraido": {
+        "titulo": "Não se envergonha quem em vós põe a esperança!",
+        "creditos": "Texto: Gradual Simples, Missa I / Liturgia das Horas; Música: Angelo La Serra",
+        "autores": [
+          "Gradual Simples, Missa I / Liturgia das Horas",
+          "Angelo La Serra"
+        ],
+        "textoOriginal": "**Não se envergonha quem em vós põe a esperança!** — Texto: Gradual Simples, Missa I / Liturgia das Horas; Música: Angelo La Serra"
+      },
+      "youtube": {
+        "videoId": "RXwyk0JRz6c",
+        "titulo": "ADVENTO | Apresentação das Oferendas | Missa I",
+        "canal": "Angelo La Serra",
+        "url": "https://www.youtube.com/watch?v=RXwyk0JRz6c",
+        "score": 0.275,
+        "links": [
+          {
+            "url": "https://drive.google.com/file/d/1hFvZS36CBM3dzYqjLV6YzBuWknU9Gu9V/",
+            "tipo": "Partitura",
+            "rotulo": "Partitura:"
+          },
+          {
+            "url": "https://www.instagram.com/liturgia.musica",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Na página do Instagram você encontra formação e um conteúdo especial. Siga:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 74,
+      "momento": "Ofertório",
+      "extraido": {
+        "titulo": "Os que esperam no Senhor",
+        "creditos": "Texto: Gradual Simples; Música: Paulo Neto",
+        "autores": [
+          "Gradual Simples",
+          "Paulo Neto"
+        ],
+        "textoOriginal": "**Os que esperam no Senhor** — Texto: Gradual Simples; Música: Paulo Neto"
+      },
+      "youtube": {
+        "videoId": "FJF97BAk77k",
+        "titulo": "APRESENTAÇÃO DOS DONS - 1º DOMINGO DO ADVENTO",
+        "canal": "PN LITURGIA CATÓLICA",
+        "url": "https://www.youtube.com/watch?v=FJF97BAk77k",
+        "score": 0,
+        "links": [
+          {
+            "url": "https://musescore.com/user/41070939/scores/7142391?share=copy_link",
+            "tipo": "Partitura",
+            "rotulo": "PARTITURA:"
+          },
+          {
+            "url": "https://go.hotmart.com/W62357783W",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "CURSO DE MUSICA LITÚRGICA:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 75,
+      "momento": "Ofertório",
+      "extraido": {
+        "titulo": "Desde a manhã",
+        "creditos": "Letra e Música: Frei Fabreti",
+        "autores": [
+          "Frei Fabreti"
+        ],
+        "textoOriginal": "**Desde a manhã** — Letra e Música: Frei Fabreti"
+      },
+      "youtube": {
+        "videoId": "A0rCE-7aRao",
+        "titulo": "DESDE A MANHÃ (Frei Fabreti)",
+        "canal": "Canto Arquidiocese de Goiânia",
+        "url": "https://www.youtube.com/watch?v=A0rCE-7aRao",
+        "score": 0.621,
+        "links": []
+      }
+    },
+    {
+      "ordem": 76,
+      "momento": "Ofertório",
+      "extraido": {
+        "titulo": "Brotará a rosa da terra",
+        "creditos": "Letra (francês): Olivier de la Brosse (1931-2009); Letra (português): Mosteiro de São Bento - Vinhedo/SP; Música: Hino medieval da Picardia (França - 1860); A.: Pe. Joseph Gelineau, SJ (1920-2008)",
+        "autores": [
+          "Letra (francês): Olivier de la Brosse (1931-2009)",
+          "Letra (português): Mosteiro de São Bento - Vinhedo/SP",
+          "Hino medieval da Picardia (França - 1860)",
+          "A.: Pe. Joseph Gelineau, SJ (1920-2008)"
+        ],
+        "textoOriginal": "**Brotará a rosa da terra** — Letra (francês): Olivier de la Brosse (1931-2009); Letra (português): Mosteiro de São Bento - Vinhedo/SP; Música: Hino medieval da Picardia (França - 1860); A.: Pe. Joseph Gelineau, SJ (1920-2008)"
+      },
+      "youtube": {
+        "videoId": "ZIgvxMlHbOQ",
+        "titulo": "Brotará a rosa da terra",
+        "canal": "Elaine Marchi",
+        "url": "https://www.youtube.com/watch?v=ZIgvxMlHbOQ",
+        "score": 0.55,
+        "links": []
+      }
+    },
+    {
+      "ordem": 77,
+      "momento": "Ofertório",
+      "extraido": {
+        "titulo": "Frustrado não será Senhor",
+        "creditos": "Texto: Gradual Simples; Música: Mônica Siqueira",
+        "autores": [
+          "Gradual Simples",
+          "Mônica Siqueira"
+        ],
+        "textoOriginal": "**Frustrado não será Senhor** — Texto: Gradual Simples; Música: Mônica Siqueira"
+      },
+      "youtube": {
+        "videoId": "i10Ii7A8vTw",
+        "titulo": "Frustrado não será Senhor -  Canto de Ofertório ADVENTO (Antífona do Graduale Simplex)",
+        "canal": "Mônica Siqueira",
+        "url": "https://www.youtube.com/watch?v=i10Ii7A8vTw",
+        "score": 0.73,
+        "links": [
+          {
+            "url": "https://drive.google.com/drive/folders/1UcAZ3NP6I_hD4-jQbs-BMJY_9WUz0RVQ?usp=sharing",
+            "tipo": "Cifra",
+            "rotulo": "Confira a cifra e letra completa no hinário do advento que pode ser baixado aqui:"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=jEibrU4uClo",
+            "tipo": "Video",
+            "rotulo": "A Vós elevo a minh'alma -"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=HhrYj3HSjiM",
+            "tipo": "Video",
+            "rotulo": "Senhor que viestes ao mundo -"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=i10Ii7A8vTw",
+            "tipo": "Video",
+            "rotulo": "Frustrado não será -"
+          },
+          {
+            "url": "https://youtu.be/JXqkMEAEX5M",
+            "tipo": "Video",
+            "rotulo": "O Senhor nos dará a sua benção -"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=ho7vgTUqjqU",
+            "tipo": "Video",
+            "rotulo": "Ó Mãe do Redentor -"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 78,
+      "momento": "Ofertório",
+      "extraido": {
+        "titulo": "Alegrem-se todos, o Cristo já vem",
+        "creditos": "Letra: Eurivaldo Ferreira - Inspirado no Salmo 122; Música: Bruno Clemente / Marina Tavares / Marcelo Oliveira",
+        "autores": [
+          "Eurivaldo Ferreira - Inspirado no Salmo 122",
+          "Bruno Clemente / Marina Tavares / Marcelo Oliveira"
+        ],
+        "textoOriginal": "**Alegrem-se todos, o Cristo já vem** — Letra: Eurivaldo Ferreira - Inspirado no Salmo 122; Música: Bruno Clemente / Marina Tavares / Marcelo Oliveira"
+      },
+      "youtube": {
+        "videoId": "xl6K1ylhj-A",
+        "titulo": "ALEGREM-SE TODOS, O CRISTO JÁ VEM (Oferendas - Tempo do Advento)",
+        "canal": "Um Carismático na Missa",
+        "url": "https://www.youtube.com/watch?v=xl6K1ylhj-A",
+        "score": 0.828,
+        "links": [
+          {
+            "url": "https://drive.google.com/file/d/1pIs3X3YSAB0XKED628I-DFeU_on_EoVQ/view?usp=drivesdk",
+            "tipo": "Partitura+Cifra",
+            "rotulo": "Link pra cifra e partitura:"
+          },
+          {
+            "url": "https://youtu.be/0l1Y75hfDIE?si=5_BEvIEGoCTHo1NY",
+            "tipo": "Video",
+            "rotulo": "Divisão vocal:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 79,
+      "momento": "Ofertório",
+      "extraido": {
+        "titulo": "Fregueses da esperança",
+        "creditos": "Letra: J. Thomaz Filho; Música: Wanderson de Sousa Silva",
+        "autores": [
+          "J. Thomaz Filho",
+          "Wanderson de Sousa Silva"
+        ],
+        "textoOriginal": "**Fregueses da esperança** — Letra: J. Thomaz Filho; Música: Wanderson de Sousa Silva"
+      },
+      "youtube": {
+        "videoId": "OePTkz-GErc",
+        "titulo": "Fregueses da esperança - Oferendas Tempo do Advento.",
+        "canal": "Wanderson Sousa",
+        "url": "https://www.youtube.com/watch?v=OePTkz-GErc",
+        "score": 0.924,
+        "links": []
+      }
+    },
+    {
+      "ordem": 80,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "Ouço uma voz lá no deserto (Jerusalém, povo de Deus)",
+        "creditos": "Letra: Br 5,5.4,36 / Salmo 147; Versão e Música: Reginaldo Veloso",
+        "autores": [
+          "Br 5,5.4,36 / Salmo 147",
+          "Versão e Música: Reginaldo Veloso"
+        ],
+        "textoOriginal": "**Ouço uma voz lá no deserto (Jerusalém, povo de Deus)** — Letra: Br 5,5.4,36 / Salmo 147; Versão e Música: Reginaldo Veloso"
+      },
+      "youtube": {
+        "videoId": "Bc344S5zWWU",
+        "titulo": "Ouço uma voz lá no deserto (Canto de Comunhão)",
+        "canal": "Edições CNBB",
+        "url": "https://www.youtube.com/watch?v=Bc344S5zWWU",
+        "score": 0.467,
+        "links": [
+          {
+            "url": "https://www.instagram.com/edicoescnbb/",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Instagram:"
+          },
+          {
+            "url": "https://www.facebook.com/edicoescnbb",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Facebook:"
+          },
+          {
+            "url": "https://x.com/EDICOESCNBB",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Facebook: https://www.facebook.com/edicoescnbb"
+          },
+          {
+            "url": "https://www.tiktok.com/@edicoescnbb",
+            "tipo": "Social (ignorar)",
+            "rotulo": "TikTok:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 81,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "Virá alguém depois de mim",
+        "creditos": "Letra: Mc 1,7 e Sl 71; Música: Pe. José Weber, SVD",
+        "autores": [
+          "Pe. José Weber, SVD"
+        ],
+        "textoOriginal": "**Virá alguém depois de mim** — Letra: Mc 1,7 e Sl 71; Música: Pe. José Weber, SVD"
+      },
+      "youtube": {
+        "videoId": "vLtdXM3tLVY",
+        "titulo": "Virá alguém depois de mim",
+        "canal": "Coro Paulus - Topic",
+        "url": "https://www.youtube.com/watch?v=vLtdXM3tLVY",
+        "score": 0.638,
+        "links": []
+      }
+    },
+    {
+      "ordem": 82,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "Vem, ó Senhor, com o teu povo caminhar",
+        "creditos": "Letra e Música: Pe. José Weber, SVD",
+        "autores": [
+          "Pe. José Weber, SVD"
+        ],
+        "textoOriginal": "**Vem, ó Senhor, com o teu povo caminhar** — Letra e Música: Pe. José Weber, SVD"
+      },
+      "youtube": {
+        "videoId": "_BulNkryP2c",
+        "titulo": "VEM O SENHOR COM O TEU POVO",
+        "canal": "Arquidiocese de Goiânia",
+        "url": "https://www.youtube.com/watch?v=_BulNkryP2c",
+        "score": 0.516,
+        "links": []
+      }
+    },
+    {
+      "ordem": 83,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "Salmo 147 B - Jerusalém, povo de Deus (Antífona da Comunhão)",
+        "creditos": "Letra e Música: Reginaldo Veloso",
+        "autores": [
+          "Reginaldo Veloso"
+        ],
+        "textoOriginal": "**Salmo 147 B - Jerusalém, povo de Deus (Antífona da Comunhão)** — Letra e Música: Reginaldo Veloso"
+      },
+      "youtube": {
+        "videoId": "KJ6uT4sIbqw",
+        "titulo": "Salmo 147 B: Jerusalém, Povo de Deus",
+        "canal": "Coro Edipaul - Topic",
+        "url": "https://www.youtube.com/watch?v=KJ6uT4sIbqw",
+        "score": 0.568,
+        "links": []
+      }
+    },
+    {
+      "ordem": 84,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "Jerusalém, Povo de Deus (Antífona da Comunhão)",
+        "creditos": "Letra: Reginaldo Veloso; Música: Sílvio Milanez",
+        "autores": [
+          "Reginaldo Veloso",
+          "Sílvio Milanez"
+        ],
+        "textoOriginal": "**Jerusalém, Povo de Deus (Antífona da Comunhão)** — Letra: Reginaldo Veloso; Música: Sílvio Milanez"
+      },
+      "youtube": {
+        "videoId": "X6L0Fhy1A-s",
+        "titulo": "Jerusalém, Povo de Deus - Pe. Silvio Milanez | Reginaldo Veloso",
+        "canal": "Delphim Rezende Porto",
+        "url": "https://www.youtube.com/watch?v=X6L0Fhy1A-s",
+        "score": 0.517,
+        "links": [
+          {
+            "url": "https://hinariocatolico.com.br",
+            "tipo": "Partitura",
+            "rotulo": "Acesse o Hinário Católico e encontre partituras e materiais de apoio para preparar o canto em sua comunidade:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 85,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "Convertei-vos pois o Reino está chegando (Evangelho)",
+        "creditos": "Versão da Letra e Música: Willian Damasceno",
+        "autores": [
+          "Willian Damasceno"
+        ],
+        "textoOriginal": "**Convertei-vos pois o Reino está chegando (Evangelho)** — Versão da Letra e Música: Willian Damasceno"
+      },
+      "youtube": {
+        "videoId": "AeGNGTHor84",
+        "titulo": "COMUNHÃO | 2º Domingo do Advento ANO B -Convertei-vos pois o Reino está chegando -Evangelho cf. Mc 1",
+        "canal": "Willian Damasceno",
+        "url": "https://www.youtube.com/watch?v=AeGNGTHor84",
+        "score": 0.936,
+        "links": [
+          {
+            "url": "https://www.cantodiario.com.br",
+            "tipo": "Cifra",
+            "rotulo": "Acesse este e outros cantos e músicas organizadas para as Missas de cada dia:"
+          },
+          {
+            "url": "https://www.williandamasceno.com.br",
+            "tipo": "Cifra",
+            "rotulo": "Partituras, Cifras, Livro, Aulas, Cursos, Formação Litúrgica e outros materiais:"
+          },
+          {
+            "url": "https://www.instagram.com/damasceno.will",
+            "tipo": "Social (ignorar)",
+            "rotulo": "\udcf8 Instagram:"
+          },
+          {
+            "url": "https://www.facebook.com/damasceno.will",
+            "tipo": "Social (ignorar)",
+            "rotulo": "\udcd8 Facebook:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 86,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "Visitai, Senhor, a vossa vinha (Convertei-nos Senhor Deus) (Evang.)",
+        "creditos": "Letra: Versão do Salmo 80; Música: Frei Fabreti",
+        "autores": [
+          "Versão do Salmo 80",
+          "Frei Fabreti"
+        ],
+        "textoOriginal": "**Visitai, Senhor, a vossa vinha (Convertei-nos Senhor Deus) (Evang.)** — Letra: Versão do Salmo 80; Música: Frei Fabreti"
+      },
+      "youtube": {
+        "videoId": "n9qw9-NghgM",
+        "titulo": "Coral Palestrina - Convertei-nos, Senhor Deus (Comunhão)",
+        "canal": "Coral Palestrina",
+        "url": "https://www.youtube.com/watch?v=n9qw9-NghgM",
+        "score": 0.375,
+        "links": [
+          {
+            "url": "https://www.youtube.com/@CoralPalestrinaOficial",
+            "tipo": "Video",
+            "rotulo": "Inscreva-se no canal do Coral Palestrina:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 87,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "Preparai os caminhos do Senhor (Evangelho)",
+        "creditos": "Letra e Música: Pe. José Weber, SVD",
+        "autores": [
+          "Pe. José Weber, SVD"
+        ],
+        "textoOriginal": "**Preparai os caminhos do Senhor (Evangelho)** — Letra e Música: Pe. José Weber, SVD"
+      },
+      "youtube": {
+        "videoId": "dNkh1WjqVSQ",
+        "titulo": "Preparai os caminhos do Senhor",
+        "canal": "Coro Paulus - Topic",
+        "url": "https://www.youtube.com/watch?v=dNkh1WjqVSQ",
+        "score": 0.609,
+        "links": []
+      }
+    },
+    {
+      "ordem": 88,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "Preparai os caminhos do Senhor (Evangelho)",
+        "creditos": "Letra e Música: José Acácio Santana",
+        "autores": [
+          "José Acácio Santana"
+        ],
+        "textoOriginal": "**Preparai os caminhos do Senhor (Evangelho)** — Letra e Música: José Acácio Santana"
+      },
+      "youtube": {
+        "videoId": "0aXgnp3fjbw",
+        "titulo": "Preparai os Caminhos do Senhor (Final / Advento)",
+        "canal": "Coral Imaculada Conceição - Topic",
+        "url": "https://www.youtube.com/watch?v=0aXgnp3fjbw",
+        "score": 0.581,
+        "links": []
+      }
+    },
+    {
+      "ordem": 89,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "Preparai o caminho (Evangelho)",
+        "creditos": "Letra e música: Marcelo Oliveira (adaptação de Mc 1, 1-8)",
+        "autores": [
+          "Marcelo Oliveira (adaptação de Mc 1, 1-8)"
+        ],
+        "textoOriginal": "**Preparai o caminho (Evangelho)** — Letra e música: Marcelo Oliveira (adaptação de Mc 1, 1-8)"
+      },
+      "youtube": {
+        "videoId": "mWyre-EVJIQ",
+        "titulo": "PREPARAI O CAMINHO (Comunhão - 2º Domingo do Advento)",
+        "canal": "Um Carismático na Missa",
+        "url": "https://www.youtube.com/watch?v=mWyre-EVJIQ",
+        "score": 0.729,
+        "links": [
+          {
+            "url": "https://drive.google.com/file/d/1yVHi1omxuhDfYDz8zyR4PNZG_kvep4V4/view?usp=drivesdk",
+            "tipo": "Partitura+Cifra",
+            "rotulo": "Link para cifra e partitura:"
+          },
+          {
+            "url": "https://youtu.be/jrHrXoQ5424",
+            "tipo": "Video",
+            "rotulo": "Vídeo com divisão vocal:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 90,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "Ele vem a nós, para nós irmos a Ele (Mc 1,1-8) (Evangelho)",
+        "creditos": "Letra e Música: Frei Luiz Turra, OFMCap.",
+        "autores": [
+          "Frei Luiz Turra, OFMCap."
+        ],
+        "textoOriginal": "**Ele vem a nós, para nós irmos a Ele (Mc 1,1-8) (Evangelho)** — Letra e Música: Frei Luiz Turra, OFMCap."
+      },
+      "youtube": {
+        "videoId": "jPIdX_Uzte0",
+        "titulo": "Ele vem a nós, para nós irmos a Ele (Mc 1,1-8) - 2° Domingo do Advento - Ano B",
+        "canal": "Paulinas-COMEP - Músicas Litúrgicas",
+        "url": "https://www.youtube.com/watch?v=jPIdX_Uzte0",
+        "score": 0.471,
+        "links": [
+          {
+            "url": "https://bit.ly/PaulinasCOMEPMusicasLiturgicas",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "Inscreva-se no canal de Músicas Litúrgicas da Paulinas-COMEP:"
+          },
+          {
+            "url": "https://bfan.link/cantando-os-evangelhos-advento-ano-b",
+            "tipo": "Audio/Playback",
+            "rotulo": "Ouça nas plataformas digitais a versão original:"
+          },
+          {
+            "url": "https://bfan.link/cantando-os-evangelhos-advento-ano-b-playback",
+            "tipo": "Audio/Playback",
+            "rotulo": "Ouça a versão em playback:"
+          },
+          {
+            "url": "https://bit.ly/PaulinasCOMEPMusicasLiturgicas-Telegram",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "Participe do grupo da Paulinas-COMEP sobre Músicas Litúrgicas no Telegram. Acesse:"
+          },
+          {
+            "url": "https://universo.paulinas.com.br",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "Site:"
+          },
+          {
+            "url": "https://www.facebook.com/paulinascomep.gravadora",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Facebook:"
+          },
+          {
+            "url": "https://instagram.com/paulinascomep",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Instagram:"
+          },
+          {
+            "url": "https://www.youtube.com/paulinascomep",
+            "tipo": "Video",
+            "rotulo": "YouTube:"
+          },
+          {
+            "url": "https://x.com/paulinascomep",
+            "tipo": "Social (ignorar)",
+            "rotulo": "YouTube: https://www.youtube.com/paulinascomep"
+          },
+          {
+            "url": "https://www.tiktok.com/@paulinas.comep",
+            "tipo": "Social (ignorar)",
+            "rotulo": "TikTok:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 91,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "Jerusalém, levanta-te (Antífona da Comunhão)",
+        "creditos": "Texto: Missal Romano / Liturgia das Horas; Música: Dom André Martins, OSB",
+        "autores": [
+          "Missal Romano / Liturgia das Horas",
+          "Dom André Martins, OSB"
+        ],
+        "textoOriginal": "**Jerusalém, levanta-te (Antífona da Comunhão)** — Texto: Missal Romano / Liturgia das Horas; Música: Dom André Martins, OSB"
+      },
+      "youtube": {
+        "videoId": "FYdOHEu49qo",
+        "titulo": "Comunhão do 2º Domingo do Advento - Jerusalém, levanta-te",
+        "canal": "Edições CNBB",
+        "url": "https://www.youtube.com/watch?v=FYdOHEu49qo",
+        "score": 0.652,
+        "links": []
+      }
+    },
+    {
+      "ordem": 92,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "Levanta-te, Jerusalém (Antífona da Comunhão)",
+        "creditos": "Letra: Missal Romano e Liturgia das Horas; Música: Frei Wanderson Luiz Freitas, O.Carm.",
+        "autores": [
+          "Missal Romano e Liturgia das Horas",
+          "Frei Wanderson Luiz Freitas, O.Carm."
+        ],
+        "textoOriginal": "**Levanta-te, Jerusalém (Antífona da Comunhão)** — Letra: Missal Romano e Liturgia das Horas; Música: Frei Wanderson Luiz Freitas, O.Carm."
+      },
+      "youtube": {
+        "videoId": "GmbTliao728",
+        "titulo": "Levanta-te, Jerusalém I (2º Domingo do Advento - Comunhão)",
+        "canal": "Coro Paulus - Topic",
+        "url": "https://www.youtube.com/watch?v=GmbTliao728",
+        "score": 0.616,
+        "links": []
+      }
+    },
+    {
+      "ordem": 93,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "Levanta-te, Jerusalém (Antífona da Comunhão)",
+        "creditos": "Letra: Missal Romano e Liturgia das Horas; Música: Gílson Celerino",
+        "autores": [
+          "Missal Romano e Liturgia das Horas",
+          "Gílson Celerino"
+        ],
+        "textoOriginal": "**Levanta-te, Jerusalém (Antífona da Comunhão)** — Letra: Missal Romano e Liturgia das Horas; Música: Gílson Celerino"
+      },
+      "youtube": {
+        "videoId": "v0UVrb139Cw",
+        "titulo": "Levanta-te, Jerusalém II (2º Domingo do Advento - Comunhão)",
+        "canal": "Coro Paulus - Topic",
+        "url": "https://www.youtube.com/watch?v=v0UVrb139Cw",
+        "score": 0.61,
+        "links": []
+      }
+    },
+    {
+      "ordem": 94,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "Levanta-te Jerusalém (Antífona da Comunhão)",
+        "creditos": "Texto: Gradual Romano / Tradução: Liturgia das Horas; Música: Angelo La Serra",
+        "autores": [
+          "Gradual Romano / Tradução: Liturgia das Horas",
+          "Angelo La Serra"
+        ],
+        "textoOriginal": "**Levanta-te Jerusalém (Antífona da Comunhão)** — Texto: Gradual Romano / Tradução: Liturgia das Horas; Música: Angelo La Serra"
+      },
+      "youtube": {
+        "videoId": "n2jRvTSsILI",
+        "titulo": "2º DOMINGO DO ADVENTO | Comunhão",
+        "canal": "Angelo La Serra",
+        "url": "https://www.youtube.com/watch?v=n2jRvTSsILI",
+        "score": 0.369,
+        "links": [
+          {
+            "url": "https://drive.google.com/file/d/1l4MdME0RYedNPdYbmaTpOBxIdfni7JOg/",
+            "tipo": "Partitura",
+            "rotulo": "Partitura:"
+          },
+          {
+            "url": "https://www.instagram.com/liturgia.musica",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Na página do Instagram você encontra formação e um conteúdo especial. Siga:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 95,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "Levanta-te, Jerusalém! Vem a ti a alegria (Antífona da Comunhão)",
+        "creditos": "Versão da Letra e Música: Willian Damasceno",
+        "autores": [
+          "Willian Damasceno"
+        ],
+        "textoOriginal": "**Levanta-te, Jerusalém! Vem a ti a alegria (Antífona da Comunhão)** — Versão da Letra e Música: Willian Damasceno"
+      },
+      "youtube": {
+        "videoId": "uCcOSjVVfHE",
+        "titulo": "COMUNHÃO | 2º Domingo do Advento - Antífona: Levanta-te, Jerusalém! Vem a ti a alegria (Br 5,5)",
+        "canal": "Willian Damasceno",
+        "url": "https://www.youtube.com/watch?v=uCcOSjVVfHE",
+        "score": 1,
+        "links": [
+          {
+            "url": "https://www.cantodiario.com.br",
+            "tipo": "Cifra",
+            "rotulo": "Acesse este e outros cantos e músicas organizadas para as Missas de cada dia:"
+          },
+          {
+            "url": "https://www.williandamasceno.com.br",
+            "tipo": "Cifra",
+            "rotulo": "Partituras, Cifras, Livro, Aulas, Cursos, Formação Litúrgica e outros materiais:"
+          },
+          {
+            "url": "https://www.instagram.com/damasceno.will",
+            "tipo": "Social (ignorar)",
+            "rotulo": "\udcf8 Instagram:"
+          },
+          {
+            "url": "https://www.facebook.com/damasceno.will",
+            "tipo": "Social (ignorar)",
+            "rotulo": "\udcd8 Facebook:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 96,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "Levanta-te Jerusalém (Antífona da Comunhão)",
+        "creditos": "Texto: Gradual Romano e Missal Romano / LH (Br 5 | Sl 147); Música: Vanessa Piaz",
+        "autores": [
+          "Gradual Romano e Missal Romano / LH (Br 5 | Sl 147)",
+          "Vanessa Piaz"
+        ],
+        "textoOriginal": "**Levanta-te Jerusalém (Antífona da Comunhão)** — Texto: Gradual Romano e Missal Romano / LH (Br 5 | Sl 147); Música: Vanessa Piaz"
+      },
+      "youtube": {
+        "videoId": "QTVrEM3uRt4",
+        "titulo": "Levanta-te Jerusalém | Antífona de Comunhão | 2º Dom. Advento | com cifra #missa",
+        "canal": "Vanessa Piaz",
+        "url": "https://www.youtube.com/watch?v=QTVrEM3uRt4",
+        "score": 0.72,
+        "links": [
+          {
+            "url": "https://drive.google.com/drive/folders/1_2Bi-t0XC8nCZfVew9sH3nGdnBKvfLae",
+            "tipo": "Partitura",
+            "rotulo": "Para ter acesso à partitura, acesse:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 97,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "Levanta-te, Jerusalém, põe-te no alto e vê (Antífona da Comunhão)",
+        "creditos": "Letra: Gradual Romano / Missal Romano e Liturgia das Horas; Música: Marcela Buback",
+        "autores": [
+          "Gradual Romano / Missal Romano e Liturgia das Horas",
+          "Marcela Buback"
+        ],
+        "textoOriginal": "**Levanta-te, Jerusalém, põe-te no alto e vê (Antífona da Comunhão)** — Letra: Gradual Romano / Missal Romano e Liturgia das Horas; Música: Marcela Buback"
+      },
+      "youtube": {
+        "videoId": "ci7JfVPq1rk",
+        "titulo": "Levanta-te, Jerusalém, põe-te no alto e vê | Antífona de Comunhão | 2º Domingo do Advento",
+        "canal": "Marcela Buback",
+        "url": "https://www.youtube.com/watch?v=ci7JfVPq1rk",
+        "score": 0.75,
+        "links": [
+          {
+            "url": "https://apoia.se/marcelabuback",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Torne-se um apoiador deste Canal:"
+          },
+          {
+            "url": "https://drive.google.com/file/d/1VC6zwEGmTvYxzBcLn12fxVVpoBML7U35/view?usp=sharing",
+            "tipo": "Partitura",
+            "rotulo": "PARTITURA:"
+          },
+          {
+            "url": "https://www.instagram.com/marcelabubackdelantonio/?hl=pt-br",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Instagram @marcelabubackdelantonio"
+          },
+          {
+            "url": "https://t.me/marcelabubacksalmoseantifonas",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Repertório Litúrgico"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 98,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "Levanta-te, Jerusalém (Antífona da Comunhão)",
+        "creditos": "Texto: (R.) Br 5,5.4,36 (GR/MR) - (E.) Sl 147,12-20 (LH); Música: Pe. José Fernandes da Silva; A.: Marcelo Koychi",
+        "autores": [
+          "(R.) Br 5,5.4,36 (GR/MR) - (E.) Sl 147,12-20 (LH)",
+          "Pe. José Fernandes da Silva",
+          "A.: Marcelo Koychi"
+        ],
+        "textoOriginal": "**Levanta-te, Jerusalém (Antífona da Comunhão)** — Texto: (R.) Br 5,5.4,36 (GR/MR) - (E.) Sl 147,12-20 (LH); Música: Pe. José Fernandes da Silva; A.: Marcelo Koychi"
+      },
+      "youtube": {
+        "videoId": "Shy2YKaZWRY",
+        "titulo": "LEVANTA-TE, JERUSALÉM | 2º Domingo do Advento | Comunhão",
+        "canal": "Marcelo Koychi",
+        "url": "https://www.youtube.com/watch?v=Shy2YKaZWRY",
+        "score": 0.633,
+        "links": [
+          {
+            "url": "https://youtu.be/MGU6EFL5gO8",
+            "tipo": "Video",
+            "rotulo": "Original:"
+          },
+          {
+            "url": "https://drive.google.com/file/d/1oWdGdExuyCsubdaABdplsJI6Mf5G1JlL",
+            "tipo": "Partitura",
+            "rotulo": "Partitura (MSCZ):"
+          },
+          {
+            "url": "https://drive.google.com/file/d/1IOiyBa7kcSANCAOA31GluU85UBpJtBmH",
+            "tipo": "Partitura",
+            "rotulo": "Partitura (PDF):"
+          },
+          {
+            "url": "https://datacifra.com/EftNF6jBrd",
+            "tipo": "Cifra",
+            "rotulo": "Cifras:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 99,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "Levanta-te, Jerusalém (Antífona da Comunhão)",
+        "creditos": "Letra: Missal Romano; Música: Pe. José Fernandes da Silva; Adapt.: Clayton Dias",
+        "autores": [
+          "Pe. José Fernandes da Silva",
+          "Clayton Dias"
+        ],
+        "textoOriginal": "**Levanta-te, Jerusalém (Antífona da Comunhão)** — Letra: Missal Romano; Música: Pe. José Fernandes da Silva; Adapt.: Clayton Dias"
+      },
+      "youtube": {
+        "videoId": "UryaVjxU5mg",
+        "titulo": "Levanta-te, Jerusalém (Pe. José Fernandes da Silva)",
+        "canal": "Elaine Marchi",
+        "url": "https://www.youtube.com/watch?v=UryaVjxU5mg",
+        "score": 0.483,
+        "links": []
+      }
+    },
+    {
+      "ordem": 100,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "Levanta-te Jerusalém (Antífona da Comunhão)",
+        "creditos": "Música: Vinícius C. Silveira; Intérprete: Raquel Carpejani",
+        "autores": [
+          "Vinícius C. Silveira",
+          "Intérprete: Raquel Carpejani"
+        ],
+        "textoOriginal": "**Levanta-te Jerusalém (Antífona da Comunhão)** — Música: Vinícius C. Silveira; Intérprete: Raquel Carpejani"
+      },
+      "youtube": {
+        "videoId": "HCKLQisgjcU",
+        "titulo": "[CANTO DE COMUNHÃO] | Levanta-te Jerusalém | 2° Domingo do Advento",
+        "canal": "Raquel Carpejani",
+        "url": "https://www.youtube.com/watch?v=HCKLQisgjcU",
+        "score": 0.832,
+        "links": [
+          {
+            "url": "https://drive.google.com/file/d/1mDWHy5aqv6JOKUFnOvyRQH6nDrVE0s9a/view?usp=sharing",
+            "tipo": "Cifra",
+            "rotulo": "Baixe a cifra:"
+          },
+          {
+            "url": "https://www.efacrecado.com/",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "Acesse agora:"
+          },
+          {
+            "url": "https://efacnet.online/",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "Acesse agora:"
+          },
+          {
+            "url": "https://t.me/grupodeestudosefac",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Canal exclusivo para quem é apaixonado pelas artes e pela igreja católica"
+          },
+          {
+            "url": "http://instagram.com/raquelrecado",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Siga nas outras redes: Instagram:"
+          },
+          {
+            "url": "http://facebook.com/raquelrecado",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Facebook:"
+          },
+          {
+            "url": "http://youtube.com/raquelrecado",
+            "tipo": "Video",
+            "rotulo": "YouTube:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 101,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "Levanta-te, Jerusalém (Antífona da Comunhão)",
+        "creditos": "Letra: Graduale Romanum e Missa; Música: F. Silva; Intérprete: Mônica Siqueira",
+        "autores": [
+          "Graduale Romanum e Missa",
+          "F. Silva",
+          "Intérprete: Mônica Siqueira"
+        ],
+        "textoOriginal": "**Levanta-te, Jerusalém (Antífona da Comunhão)** — Letra: Graduale Romanum e Missa; Música: F. Silva; Intérprete: Mônica Siqueira"
+      },
+      "youtube": {
+        "videoId": "MGU6EFL5gO8",
+        "titulo": "Levanta-te, Jerusalém - Canto de Comunhão (antífona) 2º Domingo do Advento (F. Silva)",
+        "canal": "Mônica Siqueira",
+        "url": "https://www.youtube.com/watch?v=MGU6EFL5gO8",
+        "score": 0.762,
+        "links": [
+          {
+            "url": "https://drive.google.com/drive/folders/1UcAZ3NP6I_hD4-jQbs-BMJY_9WUz0RVQ?usp=sharing",
+            "tipo": "Cifra",
+            "rotulo": "Confira a cifra e letra completa no hinário do advento que pode ser baixado aqui:"
+          },
+          {
+            "url": "https://youtu.be/hrYA41kfLe4",
+            "tipo": "Video",
+            "rotulo": "Povo de Sião -"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=HhrYj3HSjiM",
+            "tipo": "Video",
+            "rotulo": "Senhor que viestes ao mundo -"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=i10Ii7A8vTw",
+            "tipo": "Video",
+            "rotulo": "Frustrado não será -"
+          },
+          {
+            "url": "https://youtu.be/MGU6EFL5gO8",
+            "tipo": "Video",
+            "rotulo": "Levanta-te, Jerusalém -"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=ho7vgTUqjqU",
+            "tipo": "Video",
+            "rotulo": "Ó Mãe do Redentor -"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 102,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "Levanta-te, Jerusalém (Antífona da Comunhão)",
+        "creditos": "Letra: Gradual Romano, Missal Romano e Liturgia das Horas; Música: Gabriel Coelho Soares",
+        "autores": [
+          "Gradual Romano, Missal Romano e Liturgia das Horas",
+          "Gabriel Coelho Soares"
+        ],
+        "textoOriginal": "**Levanta-te, Jerusalém (Antífona da Comunhão)** — Letra: Gradual Romano, Missal Romano e Liturgia das Horas; Música: Gabriel Coelho Soares"
+      },
+      "youtube": {
+        "videoId": "F5mxHYcp5d4",
+        "titulo": "Antífona de Comunhão - II Domingo Advento - Graduale Romanum | Levanta-te, Jerusalém (Br 5,5; 4,36)",
+        "canal": "Gabriel Coelho Soares - Repertório Litúrgico",
+        "url": "https://www.youtube.com/watch?v=F5mxHYcp5d4",
+        "score": 0.755,
+        "links": [
+          {
+            "url": "https://t.me/orepertorioliturgico/",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Partitura acessível pelo canal do Telegram:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 103,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "As colinas vão ser abaixadas",
+        "creditos": "Letra: João de Araújo; Música: Ir. Miria T. Kolling",
+        "autores": [
+          "Ir. Miria T. Kolling"
+        ],
+        "textoOriginal": "**As colinas vão ser abaixadas** — Letra: João de Araújo; Música: Ir. Miria T. Kolling"
+      },
+      "youtube": null
+    },
+    {
+      "ordem": 104,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "Ele virá com uma pá na sua mão",
+        "creditos": "Letra e Música: Reginaldo Veloso",
+        "autores": [
+          "Reginaldo Veloso"
+        ],
+        "textoOriginal": "**Ele virá com uma pá na sua mão** — Letra e Música: Reginaldo Veloso"
+      },
+      "youtube": {
+        "videoId": "XJI4c13s4nw",
+        "titulo": "Ele virá com uma pá (Canto de Comunhão)",
+        "canal": "Edições CNBB",
+        "url": "https://www.youtube.com/watch?v=XJI4c13s4nw",
+        "score": 0.513,
+        "links": []
+      }
+    },
+    {
+      "ordem": 105,
+      "momento": "Comunhão",
+      "extraido": {
+        "titulo": "Visitai, Senhor, a vossa vinha",
+        "creditos": "Versão do Salmo 79(80); Música: Frei Fabreti, OFM",
+        "autores": [
+          "Versão do Salmo 79(80)",
+          "Frei Fabreti, OFM"
+        ],
+        "textoOriginal": "**Visitai, Senhor, a vossa vinha** — Versão do Salmo 79(80); Música: Frei Fabreti, OFM"
+      },
+      "youtube": null
+    },
+    {
+      "ordem": 106,
+      "momento": "Final",
+      "extraido": {
+        "titulo": "Maria do sonho de Deus (Saudação à Virgem Maria)",
+        "creditos": "Letra e Música: Maria do Carmo S. Ramos",
+        "autores": [
+          "Maria do Carmo S. Ramos"
+        ],
+        "textoOriginal": "**Maria do sonho de Deus (Saudação à Virgem Maria)** — Letra e Música: Maria do Carmo S. Ramos"
+      },
+      "youtube": {
+        "videoId": "hWO9CPyu2qo",
+        "titulo": "Coral Palestrina - Sonho de Deus",
+        "canal": "Paulinas-COMEP",
+        "url": "https://www.youtube.com/watch?v=hWO9CPyu2qo",
+        "score": 0.275,
+        "links": [
+          {
+            "url": "http://bit.ly/PaulinasCOMEPYouTube",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "Inscreva-se no canal da Paulinas-COMEP:"
+          },
+          {
+            "url": "https://bfan.link/mestre-onde-estas",
+            "tipo": "Audio/Playback",
+            "rotulo": "O álbum \"Mestre onde estás” está disponível nas plataformas digitais:"
+          },
+          {
+            "url": "http://www.paulinas.org.br/comep",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "Site:"
+          },
+          {
+            "url": "https://www.facebook.com/paulinascomep.gravadora",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Facebook:"
+          },
+          {
+            "url": "https://instagram.com/paulinascomep",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Instagram:"
+          },
+          {
+            "url": "https://www.youtube.com/paulinascomep",
+            "tipo": "Video",
+            "rotulo": "YouTube:"
+          },
+          {
+            "url": "https://twitter.com/paulinascomep",
+            "tipo": "Social (ignorar)",
+            "rotulo": "Twitter:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 107,
+      "momento": "Final",
+      "extraido": {
+        "titulo": "Senhora do Advento",
+        "creditos": "Letra: Ir. Maria do Rosário Nunes; Música: Mário Silva",
+        "autores": [
+          "Ir. Maria do Rosário Nunes",
+          "Mário Silva"
+        ],
+        "textoOriginal": "**Senhora do Advento** — Letra: Ir. Maria do Rosário Nunes; Música: Mário Silva"
+      },
+      "youtube": {
+        "videoId": "uforcMGY6Ms",
+        "titulo": "SENHORA DO ADVENTO",
+        "canal": "Comunidade Nossa Senhora do Carmo - PCR",
+        "url": "https://www.youtube.com/watch?v=uforcMGY6Ms",
+        "score": 0.55,
+        "links": []
+      }
+    },
+    {
+      "ordem": 108,
+      "momento": "Final",
+      "extraido": {
+        "titulo": "Ó, Mãe do Redentor",
+        "creditos": "Letra: D. Marcos Barbosa; Música: Pe. José Weber, SVD",
+        "autores": [
+          "D. Marcos Barbosa",
+          "Pe. José Weber, SVD"
+        ],
+        "textoOriginal": "**Ó, Mãe do Redentor** — Letra: D. Marcos Barbosa; Música: Pe. José Weber, SVD"
+      },
+      "youtube": {
+        "videoId": "GgA1Pfl0TLw",
+        "titulo": "Ó MÃE DO REDENTOR, DO CÉU, Ó PORTA - PE. JOSÉ WEBER - ANTÍFONA MARIANA DO ADVENTO",
+        "canal": "Delphim Rezende Porto",
+        "url": "https://www.youtube.com/watch?v=GgA1Pfl0TLw",
+        "score": 0.637,
+        "links": [
+          {
+            "url": "https://drive.google.com/drive/folders/1q5CJqpOtbsuc6EZLK3FWm-exU4hdLpEx?usp=sharing",
+            "tipo": "Partitura",
+            "rotulo": "PARTITURA E ÁUDIOS DE ESTUDO DAS VOZES SEPARADAS:"
+          },
+          {
+            "url": "https://hinariocatolico.com.br",
+            "tipo": "Partitura",
+            "rotulo": "Acesse o Hinário Católico e encontre partituras e materiais de apoio para preparar o canto em sua comunidade:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 109,
+      "momento": "Final",
+      "extraido": {
+        "titulo": "Ave, Rainha do céu",
+        "creditos": "Letra e Música: Pe. José Weber, SVD",
+        "autores": [
+          "Pe. José Weber, SVD"
+        ],
+        "textoOriginal": "**Ave, Rainha do céu** — Letra e Música: Pe. José Weber, SVD"
+      },
+      "youtube": {
+        "videoId": "xnwRGphAwxk",
+        "titulo": "Ave, Rainha do céu",
+        "canal": "São Paulo Schola Cantorum - Topic",
+        "url": "https://www.youtube.com/watch?v=xnwRGphAwxk",
+        "score": 0.643,
+        "links": []
+      }
+    },
+    {
+      "ordem": 110,
+      "momento": "Final",
+      "extraido": {
+        "titulo": "Maria, Mãe do Redentor",
+        "creditos": "Letra e Música: Frei Fabreti, OFM",
+        "autores": [
+          "Frei Fabreti, OFM"
+        ],
+        "textoOriginal": "**Maria, Mãe do Redentor** — Letra e Música: Frei Fabreti, OFM"
+      },
+      "youtube": {
+        "videoId": "Q62UovDcmlc",
+        "titulo": "Coral Palestrina - Maria, Mãe do Redentor",
+        "canal": "Coral Palestrina",
+        "url": "https://www.youtube.com/watch?v=Q62UovDcmlc",
+        "score": 0.588,
+        "links": [
+          {
+            "url": "https://www.youtube.com/@CoralPalestrinaOficial",
+            "tipo": "Video",
+            "rotulo": "Inscreva-se no canal do Coral Palestrina:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 111,
+      "momento": "Final",
+      "extraido": {
+        "titulo": "Ó Vem, Emmanuel",
+        "creditos": "Letra e Música: D.R. (CD Ofício Novena de Natal)",
+        "autores": [
+          "D.R. (CD Ofício Novena de Natal)"
+        ],
+        "textoOriginal": "**Ó Vem, Emmanuel** — Letra e Música: D.R. (CD Ofício Novena de Natal)"
+      },
+      "youtube": {
+        "videoId": "2QMgAwV4-Uw",
+        "titulo": "Ó Vem, Ó Vem, Emanuel (Hino - Advento)",
+        "canal": "Coro Edipaul - Topic",
+        "url": "https://www.youtube.com/watch?v=2QMgAwV4-Uw",
+        "score": 0.31,
+        "links": []
+      }
+    },
+    {
+      "ordem": 112,
+      "momento": "Final",
+      "extraido": {
+        "titulo": "O Senhor vem ao nosso encontro",
+        "creditos": "Letra e Música: José Acácio Santana",
+        "autores": [
+          "José Acácio Santana"
+        ],
+        "textoOriginal": "**O Senhor vem ao nosso encontro** — Letra e Música: José Acácio Santana"
+      },
+      "youtube": {
+        "videoId": "q0N_FyI9l80",
+        "titulo": "O Senhor Vem ao Nosso Encontro (feat. Deonides Chenet Ravanello, César Rech) (Comunhão...",
+        "canal": "Coral Imaculada Conceição - Topic",
+        "url": "https://www.youtube.com/watch?v=q0N_FyI9l80",
+        "score": 0.631,
+        "links": []
+      }
+    },
+    {
+      "ordem": 113,
+      "momento": "Final",
+      "extraido": {
+        "titulo": "Isaías (É tempo do meu advento)",
+        "creditos": "Letra e Música: Pe. Luizinho",
+        "autores": [
+          "Pe. Luizinho"
+        ],
+        "textoOriginal": "**Isaías (É tempo do meu advento)** — Letra e Música: Pe. Luizinho"
+      },
+      "youtube": {
+        "videoId": "BEzvRhJLxcE",
+        "titulo": "ISAIAS",
+        "canal": "Músicas para Missa - Canções católicas",
+        "url": "https://www.youtube.com/watch?v=BEzvRhJLxcE",
+        "score": 0.441,
+        "links": []
+      }
+    },
+    {
+      "ordem": 114,
+      "momento": "Final",
+      "extraido": {
+        "titulo": "Das alturas orvalhem os céus",
+        "creditos": "Letra e Música: Reginaldo Veloso",
+        "autores": [
+          "Reginaldo Veloso"
+        ],
+        "textoOriginal": "**Das alturas orvalhem os céus** — Letra e Música: Reginaldo Veloso"
+      },
+      "youtube": {
+        "videoId": "TWeZJtUdWv0",
+        "titulo": "Coral Palestrina - Das Alturas Orvalhem os Céus (Entrada)",
+        "canal": "Coral Palestrina",
+        "url": "https://www.youtube.com/watch?v=TWeZJtUdWv0",
+        "score": 0.485,
+        "links": [
+          {
+            "url": "https://www.youtube.com/@CoralPalestrinaOficial",
+            "tipo": "Video",
+            "rotulo": "Inscreva-se no canal do Coral Palestrina:"
+          }
+        ]
+      }
+    },
+    {
+      "ordem": 115,
+      "momento": "Final",
+      "extraido": {
+        "titulo": "Vigia Esperando Aurora",
+        "creditos": "Letra e Música: Monsenhor Jonas Abib",
+        "autores": [
+          "Monsenhor Jonas Abib"
+        ],
+        "textoOriginal": "**Vigia Esperando Aurora** — Letra e Música: Monsenhor Jonas Abib"
+      },
+      "youtube": {
+        "videoId": "-0RcfSrwLOY",
+        "titulo": "Monsenhor Jonas Abib | Vigia Esperando a Aurora | CD Só Pra Você",
+        "canal": "Música Canção Nova",
+        "url": "https://www.youtube.com/watch?v=-0RcfSrwLOY",
+        "score": 0.774,
+        "links": [
+          {
+            "url": "https://musica.cancaonova.com/",
+            "tipo": "Outro (avaliar)",
+            "rotulo": "SIGA-NOS NAS MÍDIAS:"
+          },
+          {
+            "url": "https://www.instagram.com/musicacancaonova/",
+            "tipo": "Social (ignorar)",
+            "rotulo": "https://musica.cancaonova.com/"
+          },
+          {
+            "url": "https://www.facebook.com/musica.cancaonova/",
+            "tipo": "Social (ignorar)",
+            "rotulo": "https://www.instagram.com/musicacancaonova/"
+          },
+          {
+            "url": "https://www.youtube.com/channel/UChYuhIFFc_EmGrk5voXah5g?sub_confirmation=1",
+            "tipo": "Video",
+            "rotulo": "INSCREVA-SE NO CANAL!"
+          }
+        ]
+      }
+    }
+  ],
+  "naoCasados": [
+    {
+      "ordem": 10,
+      "momento": "Abertura",
+      "titulo": "Eis que de longe vem o Senhor (Antífona de Entrada)",
+      "creditos": "Versão e Música: Reginaldo Veloso (Is 30, 27-29 / Salmo 80)"
+    },
+    {
+      "ordem": 42,
+      "momento": "Salmo",
+      "titulo": "Salmo 84(85) - Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei!",
+      "creditos": "Música: Paulo Neto"
+    },
+    {
+      "ordem": 51,
+      "momento": "Salmo",
+      "titulo": "Salmo 84(85) - Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei!",
+      "creditos": "Música: Pe. Agnaldo José"
+    },
+    {
+      "ordem": 56,
+      "momento": "Salmo",
+      "titulo": "Salmo 84(85) - Mostrai-nos, ó Senhor, vossa bondade, e a vossa salvação nos concedei!",
+      "creditos": "Música: Ir. Miria T. Kolling"
+    },
+    {
+      "ordem": 103,
+      "momento": "Comunhão",
+      "titulo": "As colinas vão ser abaixadas",
+      "creditos": "Letra: João de Araújo; Música: Ir. Miria T. Kolling"
+    },
+    {
+      "ordem": 105,
+      "momento": "Comunhão",
+      "titulo": "Visitai, Senhor, a vossa vinha",
+      "creditos": "Versão do Salmo 79(80); Música: Frei Fabreti, OFM"
+    }
+  ],
+  "videosSobrando": [
+    {
+      "id": "jY8-pFUNTG4",
+      "title": "VEM, SENHOR (\"Acendei a lamparina...\") * Advento",
+      "channel": "Canto Arquidiocese de Goiânia"
+    },
+    {
+      "id": "KAVGdG_N5DM",
+      "title": "Behold, the Lord Comes from Afar! (Opening Chant)",
+      "channel": "Edições CNBB"
+    },
+    {
+      "id": "hqJc3lg1Rz4",
+      "title": "Show Us Your Mercy, O Lord (Responsorial Psalm)",
+      "channel": "Edições CNBB"
+    },
+    {
+      "id": "BrJsSBoEWaw",
+      "title": "SEGUNDO DOMINGO DO ADVENTO - ANO B",
+      "channel": "PN LITURGIA CATÓLICA"
+    },
+    {
+      "id": "Wr3tvkEfVl4",
+      "title": "Mostrai-nos, ó Senhor, vossa bondade - Sl 85 (84) (15º Domingo do Tempo Comum - Ano B)",
+      "channel": "Coral Sacrashow - Topic"
+    },
+    {
+      "id": "SSySFmM3bSU",
+      "title": "Coral Palestrina - Canto de comunhão (Deus conosco, Emanuel) - Missa do Advento",
+      "channel": "Paulinas-COMEP"
+    }
+  ]
+}

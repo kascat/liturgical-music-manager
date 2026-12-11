@@ -23,8 +23,37 @@ export default defineEventHandler(async (event) => {
         momentos: true,
         genericoTempos: true,
         semanas: true,
+        createdAt: true,
         links: { select: { id: true, url: true, tipo: true, descricao: true, exibirVisualizacao: true, exibirPartitura: true } },
-        dias: { select: { diaId: true, anos: true, paridades: true } },
+        dias: {
+          select: {
+            diaId: true,
+            anos: true,
+            paridades: true,
+            dia: { select: { id: true, nome: true, slug: true, tempo: true, semanaSlug: true } },
+          },
+        },
+        conteudos: {
+          select: {
+            diaConteudoId: true,
+            observacao: true,
+            diaConteudo: {
+              select: {
+                id: true,
+                diaId: true,
+                diaSlug: true,
+                slot: true,
+                titulo: true,
+                variante: true,
+                ciclo: true,
+                ferial: true,
+                opcao: true,
+                referencia: true,
+                dia: { select: { id: true, nome: true } },
+              },
+            },
+          },
+        },
       },
     })
     if (!canto) throw createError({ statusCode: 404, statusMessage: 'Canto não encontrado' })

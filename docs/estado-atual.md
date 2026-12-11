@@ -4,7 +4,146 @@ Registro **mutável** do que foi entregue recentemente e do que está em andamen
 ao finalizar tarefas relevantes. Para o funcionamento em si, ver `docs/frontend.md`,
 `docs/arquitetura.md`, `docs/api/` e `docs/plans/`.
 
+## Contexto da entrega atual (handoff)
+
+> **Branch:** `feat/advento-2-admin-cantos` (a partir de `main`).
+> **PR:** descrição em [`docs/pr/feat-advento-2-admin-cantos.md`](pr/feat-advento-2-admin-cantos.md)
+> (a PR é aberta manualmente pelo dono).
+> **Escopo:** importação/revisão da **2ª semana do Advento** (2026-12-06…12) + melhorias de
+> **filtros/classificação**, **Configurações**, **lista/formulário de dias** e **vínculos de conteúdo**.
+> **Migration:** `20261204120000_add_configuracoes` (tabela `Configuracao`).
+
+### Importação (2ª semana do Advento)
+- **Dias:** `adv-s2-dom` (ano B) + `adv-s2-seg`…`adv-s2-sab`; paralelos **Santo Ambrósio**,
+  **Imaculada**, **São João Diego**, **N. S. de Loreto**, **São Dâmaso I**, **N. S. de Guadalupe**.
+- **Liturgia:** `adv-s2-sab` completado com o Missal (p. 109); Loreto/Dâmaso criados com Coleta
+  própria (Missal p. 875) + Comum + leituras da féria; Guadalupe importada. Reimportação:
+  **115 criados + 90 atualizados**; `liturgia:validar` 0 erros.
+- **Cantos:** post `DgVDc4QFagS` + playlist `PLVOCtzagiCr8` (Leonardo Filgueira): **115 itens**
+  (73 criados + 42 enriquecidos; 109 com vídeo, 6 sem vídeo, 7 cifras). **4 duplicatas
+  mescladas** (Eis que de longe, Maria do sonho, Ave Rainha, Salmo 147 B). `anos` dos salmos
+  corrigido para **B** e aclamações para **A/B/C**.
+- **Fontes complementares:** gradualromano (54 melodias/10 salmos + 1 salmo do sábado),
+  Hinário Católico (partituras), Edições CNBB (Drive de cadernos/áudios + playlist
+  `PLA3udg3vLd08`); criados “Por ele esperem” (#679) e “Vem, Espírito Santo, Vem” (#680).
+- **HTML do PT:** ampliado até **2026-12-12** (manifesto com **2.172** arquivos), nos dois
+  espelhos; regra local × online em `INSTRUCOES.md` §2.1 e `FONTES-WEB.md`.
+- **Base atual (2026-12-11):** `DiasLiturgicos` 653 · `Canto` 671 · `CantoDia` 623 ·
+  `CantoConteudo` 283 · `DiaConteudo` 768 · `Calendario` 6068 · `Configuracao` 1.
+  Na 2ª semana: `adv-s2-dom` 21 itens/126 cantos; férias 12/1; Guadalupe 12/12;
+  Loreto/Dâmaso 5/0.
+
+### Funcionalidades entregues
+- **Filtros admin/público:** dias em multi-seleção; tempo expandido (genérico + semanas +
+  dias do tempo, sem santos); semana litúrgica; badges de vínculos; data de cadastro no
+  admin; busca pública sem filtros internos e sem data.
+- **Configurações:** `/admin/configuracoes` (abas Geral/Drive/Backup); flag
+  `exibirLiturgiaDia`; Drive no BD; `/admin/backup` e `/admin/drive` redirecionam.
+- **Dias:** lista em linhas multi-linha (com `_count` de liturgia/cantos/datas); formulário
+  com todos os campos (`nomeLiturgicoCurto`, `categorias`), **Liturgia vinculada** para
+  editar/adicionar `DiaConteudo`; `slot`/`tipo`/`variante`/`uso`/`forma` em selects;
+  `regra`/textos em **auto-grow**.
+- **Cantos:** `CantoConteudo` visível/editável (add/editar/remover); `ConteudoPicker` com
+  título/referência/prévia (sem texto integral no seletor); observação/nota auto-grow.
+
+### Regras/decisões importantes
+- `CantoDia` = “usado neste dia”; `CantoConteudo` = “é este item da liturgia (antífona/salmo/…)
+  deste dia”. O segundo é uma **relação** com `DiaConteudo`, não texto livre.
+- `semanaSlug` e `tempo` **não são exclusivos**: a semana localiza/herda; o tempo classifica,
+  filtra e resolve dias avulsos. O runtime recompõe o tempo pela data; o formulário
+  autopreenche o tempo ao escolher a semana.
+- `regra` é **documentação** (não entra no cálculo); `slot` é vocabulário canônico
+  (`SLOTS_CONTEUDO`); novos slots/tipos entram nas constantes.
+- `sugestao` = “Sem cifra”; `rascunho` = Pendente (não oculta); `naoListar` = oculta listagens.
+- `Configuracao` é singleton (id=1); o antigo `data/drive-config.json` é migrado no primeiro acesso.
+
+### Validação e comandos
+- `docker exec liturgical-music-dev npm run liturgia:validar -- --dir=data/liturgia/conteudo`
+- `npm run test:liturgical`, `test:regras-cantos`, `test:liturgia-conteudo` e `npm run build`
+- `curl '/api/cantos?tempo=advento'`, `/api/dias/select`, `/api/admin/dias/:id/conteudos`,
+  `/api/dia/conteudo?data=2026-12-06` (flag `config.exibirLiturgiaDia`).
+
+### Pendências conhecidas
+- 6 cantos do post da 2ª semana sem vídeo; antífonas do gradualromano com nomes genéricos
+  (`rascunho`); vídeos CNBB em inglês anotados; Loreto/Dâmaso sem cantos do Comum vinculados;
+  `adv-s2-sab` é férias suprimida por Guadalupe; `tc-s34-dom` estrutural vazio (Cristo Rei);
+  leituras pt-PT provisórias (PENDENCIAS #26/#27/#36). Detalhes:
+  [`2026-advento-2/revisao-vinculos.md`](plans/cadastro-automatico-cantos/dados/2026-advento-2/revisao-vinculos.md)
+  e [`PENDENCIAS.md`](liturgia/conteudo/PENDENCIAS.md).
+
 ## Entregue recentemente
+
+- **Tempo litúrgico em dias com semana (2026-12-11):**
+  - Corrigida a regra do formulário que dizia “preencher apenas quando não houver semana”:
+    **semana e tempo podem ser preenchidos juntos**. O motor usa a semana para
+    localização/herança e o tempo para classificação/filtros, resolução de dias avulsos e
+    regras de cor/conteúdo; o runtime do dia recompõe o tempo pela data.
+  - Ao escolher uma semana, o formulário **autopreenche** o tempo com o tempo da semana
+    (antes ele era limpo), mantendo o campo editável. `docs/banco-de-dados.md` e
+    `docs/frontend.md` atualizados.
+
+- **Liturgia do dia: campos padronizados/auto-expansíveis e adicionar conteúdo (2026-12-11):**
+  - `regra` virou `AutoGrowTextarea` e foi documentada como **não usada no cálculo** (o motor
+    usa slug/tipo/semana/diaSemana/tempo/dataFixa).
+  - O editor de `DiaConteudo` (`DiaConteudoEditor`) usa **selects** para `slot`/`tipo`/`variante`/
+    `uso`/`forma` (constantes `SLOTS_CONTEUDO`, `TIPOS_CONTEUDO`, …) e **textareas auto-expansíveis**
+    para `refrão`/`texto`/`textoLatim`/`observação`.
+  - É possível **adicionar manualmente** itens de liturgia ao dia (`POST
+    /api/admin/dias/:id/conteudos`), além de editar os existentes.
+  - A observação dos vínculos de conteúdo do canto também é auto-expansível e preserva quebras de linha.
+
+- **Dias litúrgicos — lista/formulário reformulados + edição da liturgia (2026-12-11):**
+  - Lista de dias em **linhas multi-linha** (nome/nome curto/slug; badges de tipo, grau,
+    tempo, semana, data fixa, prioridade, cor; regra; Comuns e contagens `_count` de itens de
+    liturgia/cantos/datas). Filtros: busca, tempo, tipo e Comum.
+  - Formulário com **todos os campos** de `DiasLiturgicos`, incluindo `nomeLiturgicoCurto` e
+    `categorias` (checkboxes dos 7 Comuns).
+  - Seção **Liturgia vinculada** no formulário do dia: lista os `DiaConteudo` com prévia e
+    permite **editar inline** todos os campos do item (via `PUT /api/admin/dias/:id/conteudos/:id`).
+  - Formulário do canto: o seletor de conteúdo virou `ConteudoPicker` (lista multi-linha com
+    título/referência/prévia) e os vínculos já existentes agora podem ser **editados**
+    (trocar item/observação), não só removidos. A prévia usa
+    `GET /api/admin/dias/:id/conteudos?preview=1` (sem texto integral).
+  - API/`DiasLiturgicos`: `POST/PUT` gravam `categorias`/`nomeLiturgicoCurto`; listagem traz
+    `_count`; novos endpoints de conteúdos do dia. Build/testes OK.
+
+- **Vínculos `CantoConteudo` visíveis e editáveis (2026-12-11):**
+  - As listas admin/pública agora trazem `conteudos` e o `CantoVinculos` exibe badges
+    “Dia — Conteúdo” (ex.: “2º Domingo do Advento — Antífona de entrada (Gradual)”).
+  - Formulário admin ganhou a seção **Conteúdo litúrgico**: lista os vínculos atuais e
+    permite adicionar (escolher dia → `DiaConteudo` via `GET /api/admin/dias/:id`) e remover;
+    `POST/PUT` gravam `CantoConteudo` (`diaConteudoId` + `observacao`) e o clone copia.
+  - `/canto/[id]` ganhou o card **Vínculos litúrgicos** (conteúdos, dias com anos/paridade,
+    semanas e data de cadastro) e o cabeçalho passou a usar `genericoTempos`.
+  - APIs de detalhe (admin/pública) e listagem incluem `conteudos`; documentação atualizada.
+
+- **Filtros/classificação de cantos + tela de Configurações (2026-12-11):**
+  - **Admin:** dia litúrgico em **multi-seleção** (busca remota, chips, dropdown flutuante);
+    **tempo litúrgico** expandido no backend (genérico + semanas do tempo + dias do tempo,
+    sem santos com `tempo` nulo); filtro de **semana litúrgica**; cada item agora tem uma
+    3ª linha com badges de dias/anos A/B/C/paridade/semanas/tempos e a data de cadastro.
+  - **Público:** mesmos filtros (sem Pendentes/SC/NL) e mesmos badges (sem data).
+  - **Configurações:** nova tela `/admin/configuracoes` com abas **Geral/Drive/Backup**;
+    flag `exibirLiturgiaDia` (quando desligada, `/dia` mostra só o link do Pocket Terço);
+    Drive migrado de `data/drive-config.json` para o banco (model `Configuracao`).
+    `/admin/backup` e `/admin/drive` redirecionam para as abas.
+  - Migration `20261204120000_add_configuracoes`; `npm run build` e testes OK.
+
+- **2ª Semana do Advento — liturgia + cantos (2026-12-04):**
+  - **Liturgia:** `adv-s2-*` conferidos/importados; `adv-s2-sab` completado com o Missal
+    (p. 109) + extensão do domingo; **Loreto** e **Dâmaso** criados (Coleta própria p. 875 +
+    Comum + leituras da féria); **Guadalupe** importada. 115 itens criados + 90 atualizados;
+    `liturgia:validar` 0 erros. Nota em `PENDENCIAS.md` #36.
+  - **Fonte PT:** HTML de **2026-12-06 → 2026-12-12** coletado e salvo nos dois espelhos;
+    manifesto atualizado para **2.172 arquivos** (até 2026-12-12).
+  - **Cantos (post + playlist):** 115 itens (109 com vídeo, 6 sem vídeo, 7 cifras); 73 criados
+    + 42 enriquecidos; 4 duplicatas mescladas (Eis que de longe, Maria do sonho, Ave Rainha,
+    Salmo 147 B); `anos` dos salmos corrigido para **B** e aclamações para **A/B/C**.
+  - **Fontes complementares:** `cantos:gradual` (54 melodias/10 salmos), **Hinário Católico**
+    (partituras), **Edições CNBB** (Drive de cadernos/áudios + playlist `PLA3udg3vLd08`);
+    criados “Por ele esperem” (#679) e “Vem, Espírito Santo, Vem” (#680). Catálogo em
+    [`fontes/FONTES-WEB.md`](plans/cadastro-automatico-cantos/fontes/FONTES-WEB.md).
+  - Relatório: [`2026-advento-2/revisao-vinculos.md`](plans/cadastro-automatico-cantos/dados/2026-advento-2/revisao-vinculos.md).
 
 - **Revisão das 3 últimas importações + cantos (2026-12-03):**
   - **Liturgia:** os 5 arquivos sinalizados da 34ª semana (`santa-catarina`,

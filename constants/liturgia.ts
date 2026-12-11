@@ -96,6 +96,111 @@ export function semanaTempo(slug?: string | null): TempoValor | null {
   return SEMANA_POR_SLUG[slug]?.tempo ?? null
 }
 
+// Comuns sintéticos (registros `DiasLiturgicos` com tipo='comum').
+// Usados em `DiasLiturgicos.categorias` e na hierarquia de fallback de antífonas/orações.
+export const COMUNS: { slug: string; nome: string }[] = [
+  { slug: 'comum-nossa-senhora', nome: 'Comum de Nossa Senhora' },
+  { slug: 'comum-martires', nome: 'Comum dos Mártires' },
+  { slug: 'comum-pastores', nome: 'Comum dos Pastores' },
+  { slug: 'comum-doutores', nome: 'Comum dos Doutores' },
+  { slug: 'comum-virgens', nome: 'Comum das Virgens' },
+  { slug: 'comum-santos-santas', nome: 'Comum dos Santos e Santas' },
+  { slug: 'comum-geral-tempo-comum', nome: 'Comum Geral do Tempo Comum' },
+]
+
+export const COMUM_LABELS: Record<string, string> = COMUNS.reduce((acc, c) => {
+  acc[c.slug] = c.nome
+  return acc
+}, {} as Record<string, string>)
+
+export function comumLabel(slug?: string | null): string {
+  if (!slug) return ''
+  return COMUM_LABELS[slug] || slug
+}
+
+// Vocabulário canônico de `DiaConteudo` (conteúdo da liturgia importada).
+// O `slot` é usado pelo motor/tela do dia e pelos vínculos `CantoConteudo`; mantenha
+// esta lista sincronizada ao criar novos slots.
+export const SLOTS_CONTEUDO: { valor: string; label: string }[] = [
+  { valor: 'antifona_entrada', label: 'Antífona de entrada' },
+  { valor: 'coleta', label: 'Oração coleta' },
+  { valor: 'primeira_leitura', label: '1ª leitura' },
+  { valor: 'segunda_leitura', label: '2ª leitura' },
+  { valor: 'terceira_leitura', label: '3ª leitura' },
+  { valor: 'quarta_leitura', label: '4ª leitura' },
+  { valor: 'quinta_leitura', label: '5ª leitura' },
+  { valor: 'sexta_leitura', label: '6ª leitura' },
+  { valor: 'setima_leitura', label: '7ª leitura' },
+  { valor: 'salmo_1', label: 'Salmo 1' },
+  { valor: 'salmo_2', label: 'Salmo 2' },
+  { valor: 'salmo_3', label: 'Salmo 3' },
+  { valor: 'salmo_4', label: 'Salmo 4' },
+  { valor: 'salmo_5', label: 'Salmo 5' },
+  { valor: 'salmo_6', label: 'Salmo 6' },
+  { valor: 'salmo_7', label: 'Salmo 7' },
+  { valor: 'salmo_8', label: 'Salmo 8' },
+  { valor: 'canto_1', label: 'Cântico 1' },
+  { valor: 'canto_2', label: 'Cântico 2' },
+  { valor: 'canto_3', label: 'Cântico 3' },
+  { valor: 'canto_4', label: 'Cântico 4' },
+  { valor: 'canto_5', label: 'Cântico 5' },
+  { valor: 'canto_6', label: 'Cântico 6' },
+  { valor: 'canto_7', label: 'Cântico 7' },
+  { valor: 'oracao_1', label: 'Oração 1' },
+  { valor: 'oracao_2', label: 'Oração 2' },
+  { valor: 'oracao_3', label: 'Oração 3' },
+  { valor: 'oracao_4', label: 'Oração 4' },
+  { valor: 'oracao_5', label: 'Oração 5' },
+  { valor: 'oracao_6', label: 'Oração 6' },
+  { valor: 'oracao_7', label: 'Oração 7' },
+  { valor: 'aclamacao', label: 'Aclamação ao Evangelho' },
+  { valor: 'evangelho', label: 'Evangelho' },
+  { valor: 'sequencia', label: 'Sequência' },
+  { valor: 'epistola', label: 'Epístola' },
+  { valor: 'antifona_ofertorio', label: 'Antífona do ofertório' },
+  { valor: 'sobre_oferendas', label: 'Sobre as oferendas' },
+  { valor: 'antifona_comunhao', label: 'Antífona da comunhão' },
+  { valor: 'apos_comunhao', label: 'Depois da comunhão' },
+  { valor: 'extra_exulte', label: 'Exulte' },
+  { valor: 'extra_bencao_do_fogo', label: 'Bênção do fogo' },
+  { valor: 'extra_introducao_as_leituras', label: 'Introdução às leituras' },
+]
+
+export const TIPOS_CONTEUDO: { valor: string; label: string }[] = [
+  { valor: 'leitura', label: 'Leitura' },
+  { valor: 'salmo', label: 'Salmo' },
+  { valor: 'canto', label: 'Cântico' },
+  { valor: 'oracao', label: 'Oração' },
+  { valor: 'aclamacao', label: 'Aclamação' },
+  { valor: 'evangelho', label: 'Evangelho' },
+  { valor: 'sequencia', label: 'Sequência' },
+  { valor: 'antifona_entrada', label: 'Antífona de entrada' },
+  { valor: 'antifona_ofertorio', label: 'Antífona do ofertório' },
+  { valor: 'antifona_comunhao', label: 'Antífona da comunhão' },
+  { valor: 'coleta', label: 'Coleta' },
+  { valor: 'sobre_oferendas', label: 'Sobre as oferendas' },
+  { valor: 'apos_comunhao', label: 'Depois da comunhão' },
+  { valor: 'extra', label: 'Extra' },
+]
+
+export const VARIANTES_CONTEUDO: { valor: string; label: string }[] = [
+  { valor: '', label: '—' },
+  { valor: 'missal', label: 'Missal' },
+  { valor: 'gradual', label: 'Gradual' },
+  { valor: 'gradual_simplex', label: 'Gradual Simples' },
+]
+
+export const USOS_CONTEUDO: { valor: string; label: string }[] = [
+  { valor: '', label: '—' },
+  { valor: 'ad_libitum', label: 'Ad libitum' },
+]
+
+export const FORMAS_CONTEUDO: { valor: string; label: string }[] = [
+  { valor: '', label: '—' },
+  { valor: 'breve', label: 'Breve' },
+  { valor: 'longa', label: 'Longa' },
+]
+
 export const MOMENTOS: string[] = [
   'Refrão orante',
   'Abertura',

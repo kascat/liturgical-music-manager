@@ -78,7 +78,7 @@ executar vários lotes). A unidade de análise continua sendo **1 dia** (ver §1
 > ledger, pendências, chaves, template e `_progresso/`). Ao citar o canônico, use sempre
 > `docs/liturgia/conteudo/dias/<slug>.json`.
 
-Os HTMLs disponíveis cobrem **2021-01-01 → 2026-12-05** (2.165 arquivos). A extração começa do
+Os HTMLs disponíveis cobrem **2021-01-01 → 2026-12-12** (2.172 arquivos). A extração começa do
 fim e caminha para trás.
 
 ### 2.1 Fonte local × atualização online (obrigatório)

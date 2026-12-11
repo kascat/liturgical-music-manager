@@ -6,6 +6,7 @@
       class="form-input"
       :placeholder="placeholder"
       @input="onBusca"
+      @keydown.enter.prevent
     />
     <div v-if="resultados.length" class="remote-select-list">
       <button
@@ -77,12 +78,17 @@ function limpar() {
 <style scoped>
 .remote-select { position: relative; }
 .remote-select-list {
+  position: absolute;
+  top: calc(100% + 0.25rem);
+  left: 0;
+  right: 0;
+  z-index: 1200;
   border: 1px solid var(--border-color);
   border-radius: var(--radius-sm);
-  max-height: 220px;
+  max-height: 240px;
   overflow-y: auto;
-  margin-top: 0.25rem;
   background: var(--bg-primary);
+  box-shadow: var(--shadow-lg);
 }
 .remote-select-item {
   display: block;

@@ -167,9 +167,14 @@ menu expansivo **Cantos** (Buscar cantos / Listas de cantos) e botão **Entrar**
 - Subtítulo: "Toque em um dia para ver as sugestões de cantos."
 
 ### `/cantos` — Busca pública de cantos (`pages/cantos/index.vue`)
-- Reusa `GET /api/cantos` (busca acento-insensível) com filtros de tempo e momento.
-- Envia `naoListar=false` (cantos marcados como "Não listar" não aparecem). **Não** filtra
-  `sugestao` (agora “Sem cifra”); exibe o badge “Sem cifra” quando marcado.
+- Reusa `GET /api/cantos` (busca acento-insensível) com filtros: **dias litúrgicos**
+  (multi-seleção com busca remota em `/api/dias/select`), **tempo litúrgico** (expandido:
+  genérico + semanas + dias do tempo), **semana litúrgica** e **momento**.
+- Envia `naoListar=false` (cantos marcados como "Não listar" não aparecem). **Não** usa os
+  filtros internos (`rascunho`/`sugestao`/`naoListar`) nem mostra a data de cadastro.
+- Cada item exibe uma linha extra com `CantoVinculos`: badges de dias, anos A/B/C,
+  paridade, semanas, tempos (genérico) e **conteúdos litúrgicos** (`CantoConteudo`), além
+  do badge “Sem cifra”.
 - Sem ações administrativas; paginação (`Pagination`); card → `/canto/[id]`.
 - **Acesso direto** a `/canto/[id]` continua funcionando para qualquer canto.
 
@@ -207,7 +212,9 @@ menu expansivo **Cantos** (Buscar cantos / Listas de cantos) e botão **Entrar**
   própria do dia; **todos** os dias litúrgicos da data aparecem no seletor; o badge de cor
   acompanha o dia escolhido (no primeiro item, o principal)) e **seletor de Comum** (quando o
   dia tem `categorias`), + link do Pocket Terço
-  (`https://pocketterco.com.br/liturgia/dd/mm/aaaa`); **Cantos selecionados** (remover,
+  (`https://pocketterco.com.br/liturgia/dd/mm/aaaa`). **Flag `exibirLiturgiaDia`**
+  (Configurações → Geral): quando desativada, o bloco mostra apenas o link do Pocket Terço,
+  sem badges/seletores/conteúdo; **Cantos selecionados** (remover,
   reordenar e **Limpar lista**), com a seleção **persistida em `localStorage`**
   (`canto-sacro:cantos-selecionados`) para não se perder ao navegar entre dias/cantos —
   é limpa ao clicar em "Gerar lista"; **calendário compacto**
@@ -223,6 +230,10 @@ menu expansivo **Cantos** (Buscar cantos / Listas de cantos) e botão **Entrar**
   refletida na query string (`?partitura=<linkId>`).
 - Links em lista **slim**, **agrupados por tipo** (Partitura, Áudio, …), com URL em
   elipsis e ícone de acesso; download de áudio para links não-YouTube de tipo Audio/Video.
+- Card **Vínculos litúrgicos**: conteúdos (`CantoConteudo`: dia + título + variante/ciclo/
+  ferial + referência), dias (`CantoDia` com anos/paridade), semanas e data de cadastro
+  (`createdAt`). Os tempos genéricos aparecem como badges no cabeçalho (merge
+  `genericoTempos` + `tempos` legado).
 - "Editar" (só logado) e "Imprimir".
 
 ### `/lista` — Lista (visualização/edição/exportação) (`pages/lista.vue`)
@@ -280,14 +291,23 @@ Todas usam `definePageMeta({ layout: 'admin' })` (exceto `login.vue`: `layout: f
 - Atalhos: novo canto, pendentes, dias litúrgicos.
 
 ### `/admin/cantos` — Lista
-- `GET /api/cantos` com filtros (busca, rascunho, sugestao, naoListar, diaId, tempo, momento,
-  paginação 20/pág). A API também aceita `naoListar` para filtros administrativos.
+- `GET /api/cantos` com filtros (busca, rascunho, sugestao, naoListar, `diaIds`, `tempo`,
+  `semana`, `momento`, paginação 20/pág). A API também aceita `naoListar` para filtros
+  administrativos.
+- **Dias litúrgicos** em `RemoteMultiSelect` (busca remota em `/api/dias/select`, múltiplo,
+  chips e dropdown flutuante).
+- **Tempo litúrgico** expandido no backend: combina `genericoTempos`/`tempos` + qualquer
+  semana daquele tempo + cantos ligados a dias cujo `DiasLiturgicos.tempo` é o selecionado
+  (santos com `tempo` nulo não entram). **Semana litúrgica** filtra `Canto.semanas` e
+  vínculos com dias daquela semana.
 - Filtros de toggles: **Pendentes**, **Sem cifra (SC)** (campo interno `sugestao`) e
   **Não listado (NL)**.
 - **Coluna Status**: **Ok** (verde) quando nenhum dos 3 marcadores está ativo; caso contrário,
   badges compactos **P** (pendente, amarelo escuro), **SC** (sem cifra, azul) e **NL**
   (não listado, vermelho), com tooltip.
-- Select remoto de dia litúrgico (`GET /api/admin/dias/select?busca=`).
+- Cada item mostra **três linhas**: nome; artistas/fonte bíblica; e `CantoVinculos`
+  (badges de dias, anos A/B/C, paridade, semanas, tempos, **conteúdos litúrgicos** e
+  **data de cadastro/importação**).
 - Exclusão com `ConfirmDialog` (`DELETE /api/admin/cantos/{id}`).
 
 ### `/admin/cantos/[id]` — Form (novo/editar)
@@ -302,25 +322,42 @@ Todas usam `definePageMeta({ layout: 'admin' })` (exceto `login.vue`: `layout: f
 - **Uso litúrgico**: Momentos da missa, `genericoTempos`, semanas e dias. A seção
   "Tags informativas" foi removida; `Canto.tempos` está **deprecado** e não é mais editado
   (continua sendo enviado no save para preservar dados legados).
-- **Observações × Nota interna**: `observacoes` = texto auxiliar **visível ao usuário final**; `nota` = **nota interna (IA/Admin)** para importação/correções, exibida **apenas** no formulário admin (abaixo de `observacoes`). O importador grava as notas técnicas em `nota`.
+- **Observações × Nota interna**: `observacoes` = texto auxiliar **visível ao usuário final**; `nota` = **nota interna (IA/Admin)** para importação/correções, exibida **apenas** no formulário admin (abaixo de `observacoes`). O importador grava as notas técnicas em `nota`. Esses dois campos e a **observação do vínculo de conteúdo** usam `AutoGrowTextarea` (auto-expansível, preserva quebras de linha).
 - **Dias litúrgicos específicos**: multi-select com busca; cada **dia selecionado** tem
   **Anos A/B/C** e **Paridade Par/Ímpar** (vazio ou todos = todos). Persistido em
   `CantoDia.anos` e `CantoDia.paridades`; as duas dimensões são aplicadas em **AND**.
+- **Conteúdo litúrgico**: seção para vincular o canto a itens de `DiaConteudo`
+  (antífona/salmo/evangelho/oração...). Lista os vínculos atuais (dia + conteúdo +
+  variante/ciclo/ferial + observação) com **editar** e remover. Para adicionar/editar,
+  escolhe o dia (`RemoteSelect`) e o item no `ConteudoPicker`: lista multi-linha com título,
+  referência e prévia do texto (via `GET /api/admin/dias/:id/conteudos?preview=1`, sem o
+  texto integral); ao selecionar, mostra a referência + ~220 caracteres. Persistido em
+  `CantoConteudo` (`diaConteudoId` + `observacao`).
 - Toggles "Pendente", "Sugestão" e "Não listar".
 
-### `/admin/dias` — Dias litúrgicos (CRUD em modal)
-- `GET/POST/PUT/DELETE /api/admin/dias`.
-- Filtros: busca + tempo. Modal com **nome**, **slug** (kebab-case, gerado
-  automaticamente do nome e editável; chave estável dos dias), **tipo**
-  (`fixo|movel|estrutural`, `TIPOS_DIA`), **regra** (documentação livre), semana (ou
-  avulso), dia da semana, tempo, data fixa (**DD/MM com máscara**; gravada como `MM-DD`),
-  **grau** (Solenidade/Festa/Memória/Memória facultativa), **cor litúrgica** (com fallback
-  para a cor do tempo), prioridade, imagem com preview. Campos com ícone de ajuda
-  (`title`) explicando **prioridade** (desempate quando dois dias caem na mesma data).
-- A API gera/valida o `slug` (obrigatório) e devolve **409** com mensagem amigável em caso
-  de slug duplicado.
-- A listagem converte a coluna "Data fixa" de `MM-DD` para `DD/MM`, mostra **tipo**
-  (`tipoDiaLabel`) e exibe `slug`/semana/`regra` como info secundária sob o nome.
+### `/admin/dias` — Dias litúrgicos (lista + CRUD em modal)
+- `GET/POST/PUT/DELETE /api/admin/dias`; detalhe/edição da liturgia em
+  `GET/PUT /api/admin/dias/:id/conteudos[/:conteudoId]`.
+- **Listagem em linhas multi-linha** (sem tabela de colunas apertadas): nome + nome
+  litúrgico curto + slug; badges de tipo, grau, tempo, semana, data fixa, prioridade e cor;
+  regra; e uma linha de informações com **Comuns (`categorias`)** e contagens
+  `_count` de itens de liturgia (`DiaConteudo`), cantos (`CantoDia`) e datas (`Calendario`).
+- Filtros: busca (nome/slug/nome curto), tempo, tipo e **Comum**.
+- Modal com todos os campos de `DiasLiturgicos`: **nome**, **nomeLiturgicoCurto**, **slug**
+  (kebab-case, gerado do nome e editável; chave estável), **tipo**
+  (`fixo|movel|estrutural`), **regra** (documentação; auto-expansível; **não** entra no
+  cálculo), semana (ou avulso), dia da semana, **tempo** (preenchido também em dias com
+  semana; ao escolher a semana o tempo é autopreenchido, mas pode ser ajustado), data fixa
+  (**DD/MM**; gravada `MM-DD`),
+  **grau**, **cor**, prioridade, imagem com preview e **categorias** (checkboxes dos 7 Comuns).
+- **Liturgia vinculada** (em edição): lista os `DiaConteudo` do dia (slot/título/referência/
+  ciclo/ferial/opção + prévia do texto), permite **editar inline** e **adicionar** itens.
+  O editor (`DiaConteudoEditor`) tem `slot`/`tipo`/`variante`/`uso`/`forma` como **selects**
+  (constantes `SLOTS_CONTEUDO`/`TIPOS_CONTEUDO`/…), `ciclo`/`ferial`, `contextoTempo`,
+  `ordem`/`opção`, `título`/`referência`, `fonte`/`fonteId` e `refrão`/`texto`/`textoLatim`/
+  `observação` em **textareas auto-expansíveis**. O `POST/PUT` valida o dia e trata conflito
+  de chave (409).
+- A API gera/valida o `slug` (obrigatório) e devolve **409** em slug duplicado.
 - Exclusão via `ConfirmDialog`.
 
 ### `/admin/calendario` — Calendário anual
@@ -330,16 +367,17 @@ Todas usam `definePageMeta({ layout: 'admin' })` (exceto `login.vue`: `layout: f
 ### `/admin/listas` — Listas (leitura/exclusão)
 - `GET /api/listas`, `DELETE /api/listas/{id}`. Feedback via `useAppToast`.
 
-### `/admin/backup`
-- `GET /api/admin/backup` (download `.db` via fetch + blob).
-- `POST /api/admin/restore` (upload FormData, substitui banco com `.bak`).
-- Confirmação com `ConfirmDialog`.
-
-### `/admin/drive`
-- `GET/POST /api/admin/drive-config` — salva apenas **link do Drive** (`driveUrl`) e
-  **e-mail do dono** (`email`). Nenhuma credencial/senha é armazenada.
-- Card informativo: o Drive reúne áudios/partituras; acesso é solicitado pelo próprio
-  Google Drive ao administrador (dono da conta). Botão "Abrir Drive" no card informativo.
+### `/admin/configuracoes` — Configurações (abas)
+- **Geral:** flag `exibirLiturgiaDia` (modelo `Configuracao`, `GET/POST
+  /api/admin/configuracoes`). Desativada, a tela `/dia` mostra apenas o link do Pocket
+  Terço no bloco de liturgia.
+- **Drive:** `driveUrl` e `driveEmail` salvos no **banco** (não mais em
+  `data/drive-config.json`, que é migrado na primeira leitura). Botão "Abrir Drive".
+- **Backup:** `GET /api/admin/backup` (download `.db` via fetch + blob) e
+  `POST /api/admin/restore` (upload FormData, substitui banco com `.bak`), com
+  `ConfirmDialog` — componente `AdminBackupPanel`.
+- As rotas antigas `/admin/backup` e `/admin/drive` redirecionam para
+  `/admin/configuracoes?tab=backup|drive`. O menu admin tem um único item **Configurações**.
 
 ---
 
@@ -353,7 +391,13 @@ Todas usam `definePageMeta({ layout: 'admin' })` (exceto `login.vue`: `layout: f
 | `ListaSidebar.vue` | `/lista` (modo edição) | Painel de edição colapsável: opções de exibição contextuais por modo, busca/adicionar cantos (resultados flutuantes via Teleport) e ordenação (drag & drop + steppers). Props: `opcoes`, `cantos`, `modoVisualizacao`. Emite `update:cantos`, `alterado`, `remover`. |
 | `ListaModoTabs.vue` | `/lista` | Abas **Letra/Cifra/Partitura** (`v-model` de `ModoVisualizacao`). Prop `temPartitura` desabilita a aba Partitura quando não há partituras. |
 | `ListaCantoCard.vue` | `/lista` | Card de um canto: cabeçalho/meta/links, barra negrito+transposição e editor `contenteditable` (modos Letra/Cifra) ou `PartituraEmbed` (modo Partitura, com fallback para letra). Expõe `getEditorEl()`. Props: `canto`, `opcoes`, `modoEdicao`, `transpose`, `preferFlats`, `modoVisualizacao`, `partituraSelecionada`. Emite `update:transpose`, `update:preferFlats`, `update:partitura`, `reset`, `negrito`, `selecao`, `editor-input`, `abrir-midia`. |
-| `RemoteSelect.vue` | `/admin/cantos` (filtro dia), `/admin/calendario` (form) | Select com busca assíncrona (`fetchUrl` → `{ id, nome }`). Props: `modelValue`, `fetchUrl`, `selecionadoNome`. Emite `update:modelValue`, `selecionar`, `limpar`. |
+| `RemoteSelect.vue` | `/admin/calendario` (form) | Select com busca assíncrona (`fetchUrl` → `{ id, nome }`); dropdown flutuante (`position: absolute`). Props: `modelValue`, `fetchUrl`, `selecionadoNome`. Emite `update:modelValue`, `selecionar`, `limpar`. |
+| `RemoteMultiSelect.vue` | `/admin/cantos`, `/cantos` | Multi-seleção com busca assíncrona (padrão `/api/dias/select`), chips e dropdown **flutuante via Teleport** posicionado no viewport. Props: `modelValue: number[]`, `fetchUrl`, `placeholder`. Emite `update:modelValue`. |
+| `CantoVinculos.vue` | `/admin/cantos`, `/cantos`, `/canto/[id]` | Badges de vínculos do canto: dias (`CantoDia`), anos A/B/C, paridade, semanas (`Canto.semanas`), tempos genéricos, **conteúdos (`CantoConteudo` → `DiaConteudo`)** e data de cadastro (opcional via `mostrarData`). Limita dias/semanas/conteúdos e mostra `+N`. |
+| `ConteudoPicker.vue` | `/admin/cantos/[id]` | Seletor de item de conteúdo com lista multi-linha (título, referência e prévia do texto) + busca e prévia do selecionado. Props: `modelValue`, `opcoes`. |
+| `DiaConteudoEditor.vue` | `/admin/dias` | Edição/criação de um item de `DiaConteudo`: `slot`/`tipo`/`variante`/`uso`/`forma` em selects e textos em auto-grow. Emite `salvar`/`cancelar`. |
+| `AutoGrowTextarea.vue` | admin (cantos/dias) | Textarea auto-expansível que preserva quebras de linha (observações, nota, regra, textos da liturgia). |
+| `AdminBackupPanel.vue` | `/admin/configuracoes` (aba Backup) | Exportar/importar `.db` com `ConfirmDialog` + toast. |
 | `Pagination.vue` | `/admin/cantos`, `/cantos` | Botões ‹/› + "X / Y". Props: `pagina`, `totalPaginas`. Emite `update:pagina`. |
 | `TransposeControls.vue` | `/canto/[id]`, `/lista` | Controles de transposição (−/valor/+/reset `#`/`b`). Props: `modelValue`, `preferFlats`, `min`/`max`, `showReset`, `showAccidentalToggle`. Emite `update:modelValue`/`update:preferFlats`. O reset fica à esquerda do "−" e reserva espaço (não pula o layout). |
 | `Toast.vue` | várias páginas | Toast fixo inferior direito. Props: `message`, `type` (`ok|erro|info`). Exibição orquestrada por `useAppToast`. |

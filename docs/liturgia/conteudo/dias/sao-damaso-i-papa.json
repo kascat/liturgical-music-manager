@@ -1,0 +1,123 @@
+{
+  "slug": "sao-damaso-i-papa",
+  "nome": "São Dâmaso I, papa",
+  "atualizadoEm": "2026-12-03",
+  "categorias": [
+    "comum-pastores"
+  ],
+  "itens": [
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "opcao": 0,
+      "variante": "missal",
+      "uso": "",
+      "forma": "",
+      "contextoTempo": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Concedei-nos, Senhor, permanecer fiéis ao culto dos vossos mártires, que o papa São Dâmaso promoveu com tanto amor na vossa Igreja. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "Missal Romano (Brasil, 2023)",
+      "fonteId": "p. 875",
+      "observacao": "Próprio (Missal Romano, Brasil 2023, p. 875); demais antífonas/orações do Comum dos Pastores — para um papa."
+    },
+    {
+      "slot": "primeira_leitura",
+      "tipo": "leitura",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Is 48, 17-19",
+      "titulo": "Leitura do Livro do Profeta Isaías",
+      "refrao": "",
+      "texto": "Leitura do Livro do Profeta Isaías\n\n17Isto diz o Senhor, o teu libertador, o Santo de Israel: “Eu, o Senhor teu Deus, te ensino coisas úteis, te conduzo pelo caminho em que andas. 18Ah, se tivesses observado os meus mandamentos! 19Tua paz teria sido como um rio e tua justiça como as ondas do mar; tua descendência seria como a areia do mar e os filhos do teu ventre como os grãos de areia; este nome não teria desaparecido nem teria sido cancelado de minha presença”.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-12-15",
+        "2022-12-09",
+        "2021-12-10"
+      ],
+      "observacao": "Leituras da féria da II semana do Advento (a memória facultativa não tem leituras próprias no Missal; o Lecionário permite as da féria)."
+    },
+    {
+      "slot": "salmo_1",
+      "tipo": "salmo",
+      "ordem": 1,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Sl 1",
+      "titulo": "Salmo Responsorial",
+      "refrao": "Senhor, quem vos seguir terá a luz da vida.",
+      "texto": "Feliz é todo aquele que não anda conforme os conselhos dos perversos; que não entra no caminho dos malvados, nem junto aos zombadores vai sentar-se; mas encontra seu prazer na lei de Deus e a medita, dia e noite, sem cessar.\nEis que ele é semelhante a uma árvore, que à beira da torrente está plantada; ela sempre dá seus frutos a seu tempo, e jamais as suas folhas vão murchar. Eis que tudo o que ele faz vai prosperar.\nMas bem outra é a sorte dos perversos. Ao contrário, são iguais à palha seca espalhada e dispersada pelo vento. Pois Deus vigia o caminho dos eleitos, mas a estrada dos malvados leva à morte.",
+      "textoLatim": "",
+      "video": "https://www.youtube.com/embed/o7McrhUFpoY?rel=0",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-12-15",
+        "2022-12-09",
+        "2021-12-10"
+      ],
+      "observacao": "Leituras da féria da II semana do Advento (a memória facultativa não tem leituras próprias no Missal; o Lecionário permite as da féria)."
+    },
+    {
+      "slot": "aclamacao",
+      "tipo": "aclamacao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Aclamação ao Evangelho",
+      "refrao": "Aleluia, Aleluia, Aleluia.",
+      "texto": "O Senhor há de vir, acorrei-lhe ao encontro; é o Príncipe da paz.",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-12-15",
+        "2022-12-09",
+        "2021-12-10"
+      ],
+      "observacao": "Leituras da féria da II semana do Advento (a memória facultativa não tem leituras próprias no Missal; o Lecionário permite as da féria)."
+    },
+    {
+      "slot": "evangelho",
+      "tipo": "evangelho",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Mt 11, 16-19",
+      "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+      "refrao": "",
+      "texto": "Naquele tempo, disse Jesus às multidões: 16“Com quem vou comparar esta geração? São como crianças sentadas nas praças, que gritam para os colegas, dizendo: 17‘Tocamos flauta e vós não dançastes. Entoamos lamentações e vós não batestes no peito!’ 18Veio João, que nem come e nem bebe, e dizem: ‘Ele está com um demônio’. 19Veio o Filho do Homem, que come e bebe e dizem: ‘É um comilão e beberrão, amigo de cobradores de impostos e de pecadores’. Mas a sabedoria foi reconhecida com base em suas obras.”",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2023-12-15",
+        "2022-12-09",
+        "2021-12-10"
+      ],
+      "observacao": "Leituras da féria da II semana do Advento (a memória facultativa não tem leituras próprias no Missal; o Lecionário permite as da féria)."
+    }
+  ],
+  "divergencias": [
+    {
+      "data": "2026-12-11",
+      "slot": "antífonas/orações",
+      "descricao": "Memória facultativa: o PT local exibe a féria. A Coleta é PRÓPRIA (Missal Romano, Brasil 2023, p. 875); as demais antífonas/orações vêm do Comum dos Pastores — para um papa."
+    },
+    {
+      "data": "2026-12-11",
+      "slot": "leituras",
+      "descricao": "Sem leituras próprias no Missal; adotadas as leituras da féria (Is 48,17-19; Sl 1; Mt 11,16-19), permitidas para memórias facultativas. Conferir no Lecionário."
+    }
+  ]
+}

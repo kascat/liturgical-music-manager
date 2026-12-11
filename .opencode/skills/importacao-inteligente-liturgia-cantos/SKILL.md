@@ -38,7 +38,7 @@ pequenos, com atenção e rastreabilidade.
    outra celebração da mesma data. Use o seletor para cada um; o motor não usa fallback do
    principal para santos/memórias.
 11. **PT local × online:** use o HTML local (`docs/liturgia/curadoria-multifonte/dados/fontes/pocketterco/html/`,
-   até 2026-12-05) para datas cobertas. Para **datas atuais/novas** fora da cobertura, busque
+   até 2026-12-12) para datas cobertas. Para **datas atuais/novas** fora da cobertura, busque
    atualizado no site do PT e **salve o HTML localmente** (nos dois espelhos + manifesto)
    **antes** de extrair — ver `INSTRUCOES.md` §2.1. Nunca extraia sem a fonte salva.
 
@@ -143,6 +143,21 @@ Seguir o processo de [`docs/plans/cadastro-automatico-cantos/PROCESSO.md`](../..
 4. `npm run cantos:descricoes -- --dir=<pasta>` (autores/refs/links).
 5. `npm run cantos:importar -- --dir=<pasta> --data=... --dia=... --semana=...` (dry-run).
 6. Se faltar identificar dia/semana, **perguntar** (Fase 0).
+
+### Fase 2.1 — Fontes complementares de cantos (consultar quando fizer sentido)
+
+Catálogo completo em [`docs/plans/cadastro-automatico-cantos/fontes/FONTES-WEB.md`](../../../docs/plans/cadastro-automatico-cantos/fontes/FONTES-WEB.md). Resumo:
+
+- **gradualromano.com.br**: antífonas/salmos apontados pelo PT → `npm run cantos:gradual`.
+- **Hinário Católico** (`/domingos/<slug>.html`): repertório dominical + PDFs de partitura;
+  usar para conferir/enriquecer os cantos do post (link de partitura/autoria).
+- **Edições CNBB — Drive** (pastas por ano/mês; navegar via
+  `drive.google.com/embeddedfolderview?id=<id>`): cadernos (PDF) e áudios por momento;
+  anexar como `Partitura`/`Audio` aos cantos correspondentes.
+- **Edições CNBB — YouTube** (`@CNBBEDICOES/playlists`): vídeos por domingo; casar por
+  título/momento e anexar como `Video`.
+- **Leo Filgueira** (`@leo-filgueira`), **Delphimporto**, **Antifonário CNBB**: playlists de
+  apoio. Se o canto já existir, **enriquecer** (não duplicar).
 
 ## Fase 3 — Decidir os vínculos com a liturgia
 

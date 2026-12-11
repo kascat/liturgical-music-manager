@@ -40,13 +40,9 @@
           <Icon name="mdi:calendar-month" class="nav-icon" />
           <span>Calendário Anual</span>
         </NuxtLink>
-        <NuxtLink to="/admin/backup" class="nav-item" active-class="active" @click="sidebarAberta = false">
-          <Icon name="mdi:database-outline" class="nav-icon" />
-          <span>Backup</span>
-        </NuxtLink>
-        <NuxtLink to="/admin/drive" class="nav-item" active-class="active" @click="sidebarAberta = false">
-          <Icon name="mdi:folder-outline" class="nav-icon" />
-          <span>Drive</span>
+        <NuxtLink to="/admin/configuracoes" class="nav-item" active-class="active" @click="sidebarAberta = false">
+          <Icon name="mdi:cog-outline" class="nav-icon" />
+          <span>Configurações</span>
         </NuxtLink>
       </nav>
     </aside>

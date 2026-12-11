@@ -26,20 +26,39 @@ Query params:
 - `rascunho` (`true|false`) — filtro administrativo; **não** deve ser usado por telas públicas.
 - `sugestao` (`true|false`) — front **“Sem cifra (SC)”**; a busca pública não o usa como filtro.
 - `naoListar` (`true|false`) — as telas públicas enviam `false`.
-- `diaId` — filtro por dia litúrgico (relação `CantoDia`).
-- `tempo` — `tempos` OU `genericoTempos` (JSON contains token; `tempos` é legado).
+- `diaIds` (`1,2,3`) — filtro por **um ou vários** dias litúrgicos (relação `CantoDia`,
+  **OR** entre os ids). `diaId` continua aceito por compatibilidade.
+- `semana` — slug da semana (`constants/liturgia.ts`). Inclui cantos com vínculo direto
+  (`Canto.semanas`) **e** cantos ligados a um dia daquela semana (`DiasLiturgicos.semanaSlug`).
+- `tempo` — filtro expandido: inclui cantos com `genericoTempos` (ou `tempos` legado) do
+  tempo **e** cantos vinculados a qualquer semana do tempo (`Canto.semanas`) **e** cantos
+  ligados a dias litúrgicos cujo `DiasLiturgicos.tempo` é o tempo selecionado. Assim,
+  santos/celebrações com `tempo` nulo **não** entram só por caírem naquele período.
+  (`semana_santa` mapeia as férias `quaresma-6` + Domingo de Ramos.)
 - `momento` — `momentos` (JSON contains token).
-- `pagina` (default 1), `porPagina` (default 20).
+- `pagina` (default 1), `porPagina` (default 20, máx. 100).
 
 Resposta: `{ cantos[], total, pagina, porPagina, totalPaginas }`.
-`cantos` usa `select` mínimo (id, nome, artistas, fonteBiblica, momentos, rascunho, sugestao, naoListar).
+`cantos` retorna `id, nome, artistas, fonteBiblica, momentos, genericoTempos, tempos,
+semanas, createdAt, rascunho, sugestao, naoListar`, `dias[]` (`anos`, `paridades` e
+`dia { id, nome, slug, tempo, semanaSlug, nomeLiturgicoCurto }`) e `conteudos[]`
+(`observacao` + `diaConteudo { id, diaId, diaSlug, slot, titulo, variante, ciclo, ferial,
+opcao, dia { id, nome } }`).
 A rota **não** filtra `naoListar` por padrão (o admin vê tudo); telas públicas passam
 `naoListar=false`.
 
+### `GET /api/dias/select?busca=&limit=&ids=`
+Versão pública do select de dias (busca sem acento, retorna `[{ id, nome }]`). `ids`
+(`1,2,3`) força os selecionados a aparecerem; `limit` máx. 200 (default 50). Usada pelo
+filtro multi-seleção das telas de cantos.
+
 ### `GET /api/cantos/:id`
-Detalhe do canto com `links`, `dias` (`diaId`, `anos`, `paridades`) e `semanas`
-(JSON-string de slugs de semana). Inclui `naoListar`. **Acesso direto funciona mesmo
-para cantos com `naoListar=true`.**
+Detalhe do canto com `links`, `dias` (`diaId`, `anos`, `paridades`, `dia { id, nome, slug,
+tempo, semanaSlug }`), `semanas` (JSON-string de slugs), `genericoTempos`, `momentos`,
+`createdAt` e `conteudos` (vínculo com o conteúdo litúrgico: `diaConteudoId`, `observacao`
+e `diaConteudo { id, diaId, diaSlug, slot, titulo, variante, ciclo, ferial, opcao,
+referencia, dia { id, nome } }`). Inclui `naoListar`; **não** inclui `nota` (interna).
+**Acesso direto funciona mesmo para cantos com `naoListar=true`.**
 404 se não existir.
 
 ### `GET /api/cantos/artistas?q=&limit=`
@@ -125,6 +144,8 @@ Liturgia do dia (conteúdo do BD `DiaConteudo`).
 - `dias[].itens` é a contagem de `DiaConteudo` do dia (a UI usa para não oferecer dia vazio).
 - `dimensoes.ciclo`/`dimensoes.ferial` indicam se o dia realmente varia em A/B/C e/ou
   Par/Ímpar (para a UI exibir só o badge cabível).
+- `config.exibirLiturgiaDia` reflete a flag global de **Configurações**. Quando `false`, a
+  tela `/dia` mostra apenas o link do Pocket Terço no bloco de liturgia.
 
 Resposta:
 ```ts
@@ -132,6 +153,7 @@ Resposta:
   data, ciclo, ferial, tempo, modo, diaPrincipal, principal, principalNome,
   mistura: null | { leiturasSlug, leiturasNome },
   dimensoes: { ciclo: boolean, ferial: boolean },
+  config: { exibirLiturgiaDia: boolean },
   dias: [{ slug, nome, tipo, ordemDestaque, cor, categorias, comumPadrao, nomeCurto, itens }],
   mesclado: [{ slot, tipo, ordem, opcao, variante, uso, forma, contextoTempo, ciclo, ferial,
                referencia, titulo, refrao, texto, textoLatim, fonte,

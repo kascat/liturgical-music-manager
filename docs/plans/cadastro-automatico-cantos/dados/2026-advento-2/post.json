@@ -1,0 +1,102 @@
+{
+  "shortcode": "DgVDc4QFagS",
+  "url": "https://www.instagram.com/p/DgVDc4QFagS/?img_index=1",
+  "owner": "musicaliturgicaeliturgia",
+  "owner_name": "Música Litúrgica e Liturgia",
+  "published_at": "2026-11-29",
+  "caption": "Cantos para o 2º Domingo do Advento, Ano B.\n\nOuça os cantos na playlist do YouTube:\nhttps://youtube.com/playlist?list=PLVOCtzagiCr8&si=xaS2zNJLxw-PULzo\n\nLink na Bio ou nos Destaques.",
+  "carousel_count": 18,
+  "slides": [
+    {
+      "ordem": 1,
+      "shortcode": "DgVDF4wBip7",
+      "tipo": "cover"
+    },
+    {
+      "ordem": 2,
+      "shortcode": "DgVDF6Jhfod",
+      "tipo": "velas"
+    },
+    {
+      "ordem": 3,
+      "shortcode": "DgVDF78hUY4",
+      "tipo": "abertura"
+    },
+    {
+      "ordem": 4,
+      "shortcode": "DgVDF97BiRI",
+      "tipo": "abertura"
+    },
+    {
+      "ordem": 5,
+      "shortcode": "DgVDF_cBNd1",
+      "tipo": "abertura"
+    },
+    {
+      "ordem": 6,
+      "shortcode": "DgVDGBphSLF",
+      "tipo": "abertura"
+    },
+    {
+      "ordem": 7,
+      "shortcode": "DgVDGDPBqgN",
+      "tipo": "gloria-salmo"
+    },
+    {
+      "ordem": 8,
+      "shortcode": "DgVDGE8h587",
+      "tipo": "salmo"
+    },
+    {
+      "ordem": 9,
+      "shortcode": "DgVDGGuh_wt",
+      "tipo": "salmo"
+    },
+    {
+      "ordem": 10,
+      "shortcode": "DgVDGIQhMdg",
+      "tipo": "salmo-aclamacao"
+    },
+    {
+      "ordem": 11,
+      "shortcode": "DgVDGJ_BsT3",
+      "tipo": "aclamacao"
+    },
+    {
+      "ordem": 12,
+      "shortcode": "DgVDGL6BFN2",
+      "tipo": "oferendas"
+    },
+    {
+      "ordem": 13,
+      "shortcode": "DgVDGNuh5kB",
+      "tipo": "oferendas"
+    },
+    {
+      "ordem": 14,
+      "shortcode": "DgVDGPlBIk_",
+      "tipo": "santo-cordeiro-comunhao"
+    },
+    {
+      "ordem": 15,
+      "shortcode": "DgVDGRchFut",
+      "tipo": "comunhao"
+    },
+    {
+      "ordem": 16,
+      "shortcode": "DgVDGTXBsdW",
+      "tipo": "comunhao"
+    },
+    {
+      "ordem": 17,
+      "shortcode": "DgVDGVAhzsE",
+      "tipo": "comunhao-final"
+    },
+    {
+      "ordem": 18,
+      "shortcode": "DgVDGW2BG5V",
+      "tipo": "final"
+    }
+  ],
+  "extraction_note": "Transcrição visual dos 18 slides em extracao.md; imagens originais no CDN do Instagram (URLs expiram)."
+}

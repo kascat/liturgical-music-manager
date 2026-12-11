@@ -13,14 +13,37 @@
         @input="onBusca"
       />
       <div class="filtros-grid">
-        <select v-model="filtroTempo" class="form-select" @change="carregar(1)">
-          <option value="">Todos os tempos</option>
-          <option v-for="t in tempos" :key="t.valor" :value="t.valor">{{ t.label }}</option>
-        </select>
-        <select v-model="filtroMomento" class="form-select" @change="carregar(1)">
-          <option value="">Todos os momentos</option>
-          <option v-for="m in momentos" :key="m" :value="m">{{ m }}</option>
-        </select>
+        <div class="filtro filtro-dia">
+          <label class="filtro-label">Dias litúrgicos</label>
+          <RemoteMultiSelect
+            v-model="filtroDiaIds"
+            fetch-url="/api/dias/select"
+            placeholder="Digite para buscar e adicionar..."
+          />
+        </div>
+        <div class="filtro">
+          <label class="filtro-label">Tempo litúrgico</label>
+          <select v-model="filtroTempo" class="form-select" @change="carregar(1)">
+            <option value="">Todos os tempos</option>
+            <option v-for="t in tempos" :key="t.valor" :value="t.valor">{{ t.label }}</option>
+          </select>
+        </div>
+        <div class="filtro">
+          <label class="filtro-label">Semana litúrgica</label>
+          <select v-model="filtroSemana" class="form-select" @change="carregar(1)">
+            <option value="">Todas as semanas</option>
+            <optgroup v-for="grupo in semanasPorTempo" :key="grupo.tempo.valor" :label="grupo.tempo.label">
+              <option v-for="s in grupo.semanas" :key="s.slug" :value="s.slug">{{ s.nome }}</option>
+            </optgroup>
+          </select>
+        </div>
+        <div class="filtro">
+          <label class="filtro-label">Momento</label>
+          <select v-model="filtroMomento" class="form-select" @change="carregar(1)">
+            <option value="">Todos os momentos</option>
+            <option v-for="m in momentos" :key="m" :value="m">{{ m }}</option>
+          </select>
+        </div>
       </div>
     </div>
 
@@ -41,6 +64,7 @@
             <span v-for="m in parseJsonArray(canto.momentos)" :key="m" class="tag tag-momento">{{ m }}</span>
             <span v-if="canto.sugestao" class="badge-sugestao">Sem cifra</span>
           </div>
+          <CantoVinculos :canto="canto" />
         </div>
         <span class="canto-seta"><Icon name="mdi:chevron-right" /></span>
       </NuxtLink>
@@ -51,13 +75,15 @@
 </template>
 
 <script setup lang="ts">
-import { TEMPOS as tempos, MOMENTOS as momentos } from '~/constants/liturgia'
+import { TEMPOS as tempos, MOMENTOS as momentos, SEMANAS } from '~/constants/liturgia'
 import { parseJsonArray } from '~/utils/json'
 
 useHead({ title: 'Cantos' })
 
 const busca = ref('')
+const filtroDiaIds = ref<number[]>([])
 const filtroTempo = ref('')
+const filtroSemana = ref('')
 const filtroMomento = ref('')
 const loading = ref(true)
 const pagina = ref(1)
@@ -65,6 +91,12 @@ const porPagina = 20
 const total = ref(0)
 const totalPaginas = ref(1)
 const cantos = ref<any[]>([])
+
+const semanasPorTempo = computed(() =>
+  tempos
+    .map((tempo) => ({ tempo, semanas: SEMANAS.filter((s) => s.tempo === tempo.valor) }))
+    .filter((g) => g.semanas.length)
+)
 
 let buscaTimeout: ReturnType<typeof setTimeout>
 
@@ -79,7 +111,9 @@ async function carregar(p = pagina.value) {
     const res = await $fetch<any>('/api/cantos', {
       query: {
         busca: busca.value || undefined,
+        diaIds: filtroDiaIds.value.length ? filtroDiaIds.value.join(',') : undefined,
         tempo: filtroTempo.value || undefined,
+        semana: filtroSemana.value || undefined,
         momento: filtroMomento.value || undefined,
         naoListar: 'false',
         pagina: p,
@@ -99,6 +133,8 @@ function onBusca() {
   buscaTimeout = setTimeout(() => carregar(1), 300)
 }
 
+watch(filtroDiaIds, () => { carregar(1) }, { deep: true })
+
 onMounted(() => carregar(1))
 </script>
 
@@ -106,7 +142,8 @@ onMounted(() => carregar(1))
 .busca-page { max-width: 780px; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
 
 .filtros { display: flex; flex-direction: column; gap: 0.75rem; margin-bottom: 1.25rem; }
-.filtros-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+.filtros-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 0.5rem; align-items: start; }
+.filtro-label { display: block; font-size: 0.75rem; color: var(--text-muted); margin-bottom: 0.2rem; }
 
 .cantos-lista { padding: 0.5rem; display: flex; flex-direction: column; gap: 0.35rem; }
 .canto-item {
@@ -129,6 +166,9 @@ onMounted(() => carregar(1))
 .canto-artistas, .canto-biblica { font-size: 0.72rem; color: var(--text-muted); }
 .canto-seta { color: var(--text-muted); flex-shrink: 0; }
 
+@media (max-width: 900px) {
+  .filtros-grid { grid-template-columns: 1fr 1fr; }
+}
 @media (max-width: 560px) {
   .filtros-grid { grid-template-columns: 1fr; }
 }

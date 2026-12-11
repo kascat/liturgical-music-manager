@@ -157,8 +157,9 @@ bash devops/stop.sh
 │       ├── dias/index.vue     # CRUD de dias litúrgicos
 │       ├── calendario/        # Calendário anual (index)
 │       ├── listas/index.vue   # Listas (admin)
-│       ├── backup/index.vue   # Backup/restore do .db
-│       └── drive/index.vue    # Config do Google Drive
+│       ├── configuracoes/index.vue  # Abas Geral/Drive/Backup (flags + Drive + .db)
+│       ├── backup/index.vue   # redireciona para /admin/configuracoes?tab=backup
+│       └── drive/index.vue    # redireciona para /admin/configuracoes?tab=drive
 ├── components/                # Componentes Vue reutilizáveis
 │   ├── BaseModal.vue          # Modal genérico (overlay + box + título + slot actions)
 │   ├── ConfirmDialog.vue      # Modal de confirmação (sobre BaseModal)
@@ -201,7 +202,7 @@ bash devops/stop.sh
 │   │   ├── calendario/mes.get.ts  # Dados do mês (cores/tooltip/lista de dias)
 │   │   ├── destaques/proximos.get.ts
 │   │   ├── listas/            # index, [id]
-│   │   ├── admin/             # dias, cantos, calendario, destaques, backup, restore, stats, drive-config
+│   │   ├── admin/             # dias, cantos, calendario, destaques, backup, restore, stats, configuracoes, drive-config
 │   │   └── health.get.ts
 │   └── utils/
 │       ├── auth.ts            # JWT/bcrypt/requireAuth
@@ -295,7 +296,8 @@ Variáveis principais em `:root`:
 
 ### 6.5 Banco (Prisma/SQLite)
 - Modelos: `User`, `DiasLiturgicos`, `Canto`, `Link`, `CantoDia` (N:N), `Calendario`,
-  `ListaCantos`. As **semanas litúrgicas são constantes** em `constants/liturgia.ts`
+  `ListaCantos`, `Configuracao` (registro único: flag `exibirLiturgiaDia` + Drive). As
+  **semanas litúrgicas são constantes** em `constants/liturgia.ts`
   (`SEMANAS`, com slug estável) — não há tabela de semanas; os vínculos são
   `DiasLiturgicos.semanaSlug` (string) e `Canto.semanas` (JSON-string de slugs), no padrão
   de `Canto.genericoTempos`.

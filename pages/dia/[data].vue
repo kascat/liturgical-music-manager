@@ -89,55 +89,57 @@
           <!-- Liturgia do dia (conteúdo do BD) -->
           <div class="side-card">
             <h3 class="side-titulo">Liturgia do dia</h3>
-            <div class="liturgia-badges">
-              <span class="tempo-badge" :class="classeTempo">{{ tempoLabel(dados.tempo) }}</span>
-              <span v-if="liturgia?.dimensoes?.ciclo" class="badge-ano">Ano {{ anoLiturgico(data) }}</span>
-              <span v-if="liturgia?.dimensoes?.ferial" class="badge-ano">Ano {{ anoParImpar(data) }}</span>
-            </div>
+            <template v-if="exibirLiturgia">
+              <div class="liturgia-badges">
+                <span class="tempo-badge" :class="classeTempo">{{ tempoLabel(dados.tempo) }}</span>
+                <span v-if="liturgia?.dimensoes?.ciclo" class="badge-ano">Ano {{ anoLiturgico(data) }}</span>
+                <span v-if="liturgia?.dimensoes?.ferial" class="badge-ano">Ano {{ anoParImpar(data) }}</span>
+              </div>
 
-            <div v-if="liturgia?.dias?.length > 1" class="liturgia-seletor">
-              <label class="liturgia-seletor-label">Celebração</label>
-              <select :value="diaSelecionado" @change="trocarDia(($event.target as HTMLSelectElement).value)">
-                <option value="">Liturgia do dia (Missa)</option>
-                <option v-for="d in diasSeletor" :key="d.slug" :value="d.slug">{{ d.nome }}</option>
-              </select>
-              <p v-if="!diaSelecionado && liturgia?.mistura" class="liturgia-hint">
-                Missa do dia: antífonas/orações de {{ liturgia.principalNome }} + leituras da féria
-                {{ liturgia.mistura.leiturasNome }}.
-              </p>
-            </div>
+              <div v-if="liturgia?.dias?.length > 1" class="liturgia-seletor">
+                <label class="liturgia-seletor-label">Celebração</label>
+                <select :value="diaSelecionado" @change="trocarDia(($event.target as HTMLSelectElement).value)">
+                  <option value="">Liturgia do dia (Missa)</option>
+                  <option v-for="d in diasSeletor" :key="d.slug" :value="d.slug">{{ d.nome }}</option>
+                </select>
+                <p v-if="!diaSelecionado && liturgia?.mistura" class="liturgia-hint">
+                  Missa do dia: antífonas/orações de {{ liturgia.principalNome }} + leituras da féria
+                  {{ liturgia.mistura.leiturasNome }}.
+                </p>
+              </div>
 
-            <div v-if="comunsDisponiveis.length" class="liturgia-seletor">
-              <label class="liturgia-seletor-label">Comum</label>
-              <select :value="comumSelecionado" @change="trocarComum(($event.target as HTMLSelectElement).value)">
-                <option value="">Padrão{{ diaAtual?.comumPadrao ? `: ${rotuloComum(diaAtual.comumPadrao)}` : '' }}</option>
-                <option v-for="c in comunsDisponiveis" :key="c" :value="c">{{ rotuloComum(c) }}</option>
-              </select>
-            </div>
+              <div v-if="comunsDisponiveis.length" class="liturgia-seletor">
+                <label class="liturgia-seletor-label">Comum</label>
+                <select :value="comumSelecionado" @change="trocarComum(($event.target as HTMLSelectElement).value)">
+                  <option value="">Padrão{{ diaAtual?.comumPadrao ? `: ${rotuloComum(diaAtual.comumPadrao)}` : '' }}</option>
+                  <option v-for="c in comunsDisponiveis" :key="c" :value="c">{{ rotuloComum(c) }}</option>
+                </select>
+              </div>
 
-            <div v-if="liturgia?.mesclado?.length" class="liturgia-conteudo">
-              <details v-for="(item, i) in liturgia.mesclado" :key="`${item.slot}-${i}`" class="liturgia-item">
-                <summary>
-                  <span class="liturgia-slot">{{ rotuloLiturgia(item) }}</span>
-                  <span v-if="item.referencia" class="liturgia-ref">{{ item.referencia }}</span>
-                  <span v-if="item.origem !== 'proprio'" class="liturgia-origem">{{ item.origem }}</span>
-                  <button
-                    v-if="item.textoLatim"
-                    type="button"
-                    class="btn-latim"
-                    :title="mostrarLatim[i] ? 'Mostrar vernáculo' : 'Mostrar latim'"
-                    @click.stop.prevent="alternarLatim(i)"
-                  >
-                    {{ mostrarLatim[i] ? 'Vernáculo' : 'Latim' }}
-                  </button>
-                </summary>
-                <div v-if="item.refrao && !mostrarLatim[i]" class="liturgia-refrao">{{ item.refrao }}</div>
-                <div v-if="mostrarLatim[i] && item.textoLatim" class="liturgia-texto liturgia-latim">{{ item.textoLatim }}</div>
-                <div v-else-if="item.texto" class="liturgia-texto">{{ item.texto }}</div>
-                <div v-else-if="item.textoLatim" class="liturgia-texto liturgia-latim">{{ item.textoLatim }}</div>
-              </details>
-            </div>
-            <p v-else class="side-vazio">Conteúdo litúrgico ainda não importado para este dia.</p>
+              <div v-if="liturgia?.mesclado?.length" class="liturgia-conteudo">
+                <details v-for="(item, i) in liturgia.mesclado" :key="`${item.slot}-${i}`" class="liturgia-item">
+                  <summary>
+                    <span class="liturgia-slot">{{ rotuloLiturgia(item) }}</span>
+                    <span v-if="item.referencia" class="liturgia-ref">{{ item.referencia }}</span>
+                    <span v-if="item.origem !== 'proprio'" class="liturgia-origem">{{ item.origem }}</span>
+                    <button
+                      v-if="item.textoLatim"
+                      type="button"
+                      class="btn-latim"
+                      :title="mostrarLatim[i] ? 'Mostrar vernáculo' : 'Mostrar latim'"
+                      @click.stop.prevent="alternarLatim(i)"
+                    >
+                      {{ mostrarLatim[i] ? 'Vernáculo' : 'Latim' }}
+                    </button>
+                  </summary>
+                  <div v-if="item.refrao && !mostrarLatim[i]" class="liturgia-refrao">{{ item.refrao }}</div>
+                  <div v-if="mostrarLatim[i] && item.textoLatim" class="liturgia-texto liturgia-latim">{{ item.textoLatim }}</div>
+                  <div v-else-if="item.texto" class="liturgia-texto">{{ item.texto }}</div>
+                  <div v-else-if="item.textoLatim" class="liturgia-texto liturgia-latim">{{ item.textoLatim }}</div>
+                </details>
+              </div>
+              <p v-else class="side-vazio">Conteúdo litúrgico ainda não importado para este dia.</p>
+            </template>
             <a :href="linkPocketTerco" target="_blank" rel="noopener" class="btn btn-ghost btn-ghost-primary btn-sm btn-lista">
               <Icon name="mdi:book-open-variant" /> Conferir no Pocket Terço
             </a>
@@ -201,6 +203,8 @@ const { data: liturgia } = await useFetch<any>(`/api/dia/conteudo`, { query: { d
 const diaSelecionado = ref('')
 const comumSelecionado = ref('')
 const mostrarLatim = ref<Record<number, boolean>>({})
+// Configuração global: quando desativada, a tela mostra só o link do Pocket Terço.
+const exibirLiturgia = computed(() => liturgia.value?.config?.exibirLiturgiaDia !== false)
 
 const COMUM_LABELS: Record<string, string> = {
   'comum-nossa-senhora': 'Comum de Nossa Senhora',

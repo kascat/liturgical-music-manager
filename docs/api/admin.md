@@ -5,17 +5,19 @@ Todas sob `/api/admin/**`. **Toda rota de escrita exige `requireAuth(event)`**
 
 > ⚠️ **Leituras não autenticadas**: `GET /api/admin/dias`, `GET /api/admin/dias/:id`,
 > `GET /api/admin/dias/select`, `GET /api/admin/calendario`
-> e `GET /api/admin/stats` **não** chamam `requireAuth`. Apenas `GET /api/admin/backup`
-> e `GET /api/admin/drive-config` protegem a leitura. Recomenda-se proteger as demais.
+> e `GET /api/admin/stats` **não** chamam `requireAuth`. Protegem a leitura:
+> `GET /api/admin/backup`, `GET /api/admin/drive-config` e `GET /api/admin/configuracoes`.
+> Recomenda-se proteger as demais.
 
 ## Dias litúrgicos
 
 ### `GET /api/admin/dias`
 Lista dias com filtros opcionais: `tempo`, `semanaSlug`, `busca` (nome contains).
-Ordena por nome asc. Retorna registros completos.
+Ordena por nome asc. Retorna registros completos + `_count`
+(`conteudos` = itens de `DiaConteudo`, `cantos` = `CantoDia`, `calendario` = datas).
 
 ### `POST /api/admin/dias` (auth)
-Body: `{ nome, semanaSlug?, diaSemana?, tempo?, dataFixa?, slug?, tipo?, regra?, ordemDestaque?, grau?, cor?, imagemUrl? }`.
+Body: `{ nome, nomeLiturgicoCurto?, semanaSlug?, diaSemana?, tempo?, dataFixa?, slug?, tipo?, regra?, ordemDestaque?, grau?, cor?, imagemUrl?, categorias?: string[] }`.
 `grau` (`Solenidade`/`Festa`/`Memória`/`Memória facultativa`) e `cor` (`branco`/`vermelho`/
 `verde`/`roxo`/`rosa`/`preto`/`dourado`) são opcionais. Cria dia. `semanaSlug` referencia
 as semanas constantes (`constants/liturgia.ts`).
@@ -26,11 +28,29 @@ Detalhe com `cantos` (com `canto.links`). 404 se não existir.
 ### `PUT /api/admin/dias/:id` (auth)
 Body: mesmos campos do POST. Atualiza.
 
+### `GET /api/admin/dias/:id/conteudos[?preview=1]` (auth)
+Lista os itens de `DiaConteudo` do dia. Com `preview=1` retorna campos leves + `textoPreview`
+(recorte de ~220 caracteres), sem o texto integral — usado no seletor do formulário de canto.
+Sem `preview`, retorna os itens completos (edição da liturgia no formulário do dia).
+
+### `POST /api/admin/dias/:id/conteudos` (auth)
+Adiciona manualmente um item de liturgia (`DiaConteudo`) ao dia. Body com os mesmos campos
+do PUT; `diaId`/`diaSlug` vêm do dia. `slot` padrão `extra`, `tipo` padrão = `slot`;
+`ciclo`/`ferial` padrão `*`. 409 em conflito de chave única.
+
+### `PUT /api/admin/dias/:id/conteudos/:conteudoId` (auth)
+Edita um item da liturgia (`DiaConteudo`) do dia. Body com os campos do item (`slot`, `tipo`,
+`ordem`, `opcao`, `variante`, `uso`, `forma`, `contextoTempo`, `ciclo`, `ferial`,
+`referencia`, `titulo`, `refrao`, `texto`, `textoLatim`, `fonte`, `fonteId`, `observacao`).
+Valida que o item pertence ao dia; 409 em conflito de chave única.
+
 ### `DELETE /api/admin/dias/:id` (auth)
 Remove. Resposta: `{ ok: true }`.
 
-### `GET /api/admin/dias/select?busca=&limit=`
-Busca de dias para selects (sem auth). Retorna `[{ id, nome }]`, `limit` máx. 100 (default 20).
+### `GET /api/admin/dias/select?busca=&limit=&ids=`
+Busca de dias para selects (sem auth). Retorna `[{ id, nome }]`; `limit` máx. 200
+(default 50). `ids` (`1,2,3`) sempre volta no início (mantém selecionados visíveis).
+A versão pública equivalente é `GET /api/dias/select`.
 
 ## Cantos (admin)
 
@@ -47,7 +67,9 @@ Cria canto. Body:
   // Dias: anos/paridades vazios (ou todos) = todos os anos
   dias?: Array<{ diaId: number, anos: string[], paridades: string[] }>,
   diasIds?: number[], // formato antigo (retrocompatível; anos/paridades = [])
-  links?: Array<{ url, tipo, descricao?, exibirVisualizacao?, exibirPartitura? }>
+  links?: Array<{ url, tipo, descricao?, exibirVisualizacao?, exibirPartitura? }>,
+  // Vínculo com itens da liturgia importada (CantoConteudo → DiaConteudo)
+  conteudos?: Array<{ diaConteudoId: number, observacao?: string }>
 }
 ```
 Arrays são persistidos via `JSON.stringify`. Relações criadas após o canto.
@@ -56,18 +78,26 @@ A `cifra` é **sanitizada** no servidor (`sanitizarCifra`): só é permitido neg
 removidos. Resposta: canto com `links` e `dias` (com `dia`); `semanas` é o array JSON.
 
 ### `GET /api/admin/cantos/:id` (auth)
-Retorna o canto completo **incluindo `nota`** (nota interna). A API pública `GET /api/cantos/:id` **não** expõe `nota`.
+Retorna o canto completo **incluindo `nota`** (nota interna) e `conteudos` (com o
+`diaConteudo` e o `dia`). A API pública `GET /api/cantos/:id` **não** expõe `nota`.
 
 ### `PUT /api/admin/cantos/:id` (auth)
 Mesmo body do POST. Recria as relações: `deleteMany` + `createMany` de
-`CantoDia` e `Link` (as semanas vão no campo JSON `Canto.semanas`). Resposta: canto completo.
+`CantoDia`, `Link` e `CantoConteudo` (as semanas vão no campo JSON `Canto.semanas`).
+Resposta: canto completo.
 
 ### `DELETE /api/admin/cantos/:id` (auth)
 Remove o canto (cascata em links e relações N:N). Resposta: `{ ok: true }`.
 
 ### `POST /api/admin/cantos/:id/clonar` (auth)
-Duplica o canto com **todos** os dados e vínculos (`Link` e `CantoDia`, incluindo
-`anos`/`paridades`). O nome recebe o sufixo `" (Cópia)"`. Resposta: `{ id }` do novo canto.
+Duplica o canto com **todos** os dados e vínculos (`Link`, `CantoDia` incluindo
+`anos`/`paridades`, e `CantoConteudo`). O nome recebe o sufixo `" (Cópia)"`. Resposta:
+`{ id }` do novo canto.
+
+### `GET /api/admin/dias/:id`
+Além do dia e dos `cantos`, retorna `conteudos` (itens de `DiaConteudo` do dia, campos
+resumidos). Para o seletor do formulário de canto e para a edição da liturgia, use os
+endpoints dedicados `GET/PUT /api/admin/dias/:id/conteudos`.
 
 ## Destaques (ordemDestaque)
 
@@ -116,12 +146,22 @@ Baixa `data/liturgy.db` como `liturgy-backup-YYYY-MM-DD.db`
 Multipart com campo `db` (arquivo). Valida header "SQLite format 3".
 Antes de substituir, copia `liturgy.db.bak`. Resposta: `{ ok: true, message }`.
 
-## Google Drive config
+## Configurações globais
 
-### `GET /api/admin/drive-config` (auth)
-Retorna JSON de `data/drive-config.json` (ou `null` se não existir/malformado).
+Modelo `Configuracao` (registro único `id=1`) no banco.
 
-### `POST /api/admin/drive-config` (auth)
-Body: `{ driveUrl?, email? }`. Grava `data/drive-config.json` (cria `data/` se
-necessário). Apenas link do Drive e e-mail do dono são persistidos — **nenhuma
-credencial/senha é armazenada**. Resposta: `{ ok: true }`.
+### `GET /api/admin/configuracoes` (auth)
+Retorna `{ exibirLiturgiaDia, driveUrl, driveEmail }`. Na primeira leitura, migra os
+valores antigos de `data/drive-config.json` para o banco, se existirem.
+
+### `POST|PUT|PATCH /api/admin/configuracoes` (auth)
+Body parcial: `{ exibirLiturgiaDia?, driveUrl?, driveEmail? }`. Faz upsert do registro 1 e
+retorna o estado completo. `exibirLiturgiaDia=false` faz a tela `/dia` mostrar apenas o link
+do Pocket Terço no bloco de liturgia.
+
+### `GET /api/admin/drive-config` (auth, compatibilidade)
+Retorna `{ driveUrl, email }` a partir do banco (mesmo registro de Configurações).
+
+### `POST /api/admin/drive-config` (auth, compatibilidade)
+Body: `{ driveUrl?, email? }`. Salva no banco (campos `driveUrl`/`driveEmail`) e preserva a
+flag de liturgia. Nenhuma credencial/senha é armazenada. Resposta: `{ ok: true }`.
