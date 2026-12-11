@@ -43,7 +43,7 @@ Vínculos: `DiasLiturgicos.semanaSlug` (string) e `Canto.semanas` (JSON-string d
 | nome | String | ex.: "Domingo de Ramos e da Paixão do Senhor" (sem sufixo de grau) |
 | semanaSlug | String? | slug da semana (constantes). `null` = dia avulso |
 | diaSemana | Int? | 0=Dom … 6=Sáb |
-| tempo | String? | usado quando `semanaSlug` é null; nos santos fica `null` (tempo derivado pelo motor) |
+| tempo | String? | tempo do dia (`advento`, `natal`, `quaresma`, `pascal`, `tempo_comum`). **Pode — e deve — vir preenchido também em dias com `semanaSlug`**: a semana localiza/herda o dia e o tempo classifica/filtra e resolve dias avulsos (`semanaSlug=null`). Nos santos fica `null`. O runtime também recompõe o tempo pela data (`obterQueryDiaLiturgico`). |
 | dataFixa | String? | formato `MM-DD` |
 | regra | String? | documentação da regra (data-fixa, pascoa-46, ...); não consumida em runtime |
 | ordemDestaque | Int | prioridade litúrgica (0 = nenhuma; ver constantes) |
@@ -167,6 +167,20 @@ O padrão é calculado em runtime pela hierarquia (`comumPadrao`).
 
 Índices: `userId`, `publica`.
 
+### Configuracao
+Registro **único** (`id = 1`) com as configurações globais do sistema.
+
+| Campo | Tipo | Obs |
+|---|---|---|
+| id | Int PK | sempre `1` |
+| exibirLiturgiaDia | Boolean | default true. Se false, a tela `/dia` mostra só o link do Pocket Terço no bloco de liturgia |
+| driveUrl | String? | link da pasta principal do Google Drive |
+| driveEmail | String? | e-mail do projeto/dono |
+| createdAt / updatedAt | DateTime | |
+
+> O antigo `data/drive-config.json` é migrado para esta tabela na primeira leitura por
+> `server/utils/configuracoes.ts` (se a tabela ainda estiver sem os campos de Drive).
+
 ## Migrations
 
 | Migration | Conteúdo |
@@ -184,6 +198,8 @@ O padrão é calculado em runtime pela hierarquia (`comumPadrao`).
 | `20260925234500_dias_slug_unico_remove_identificador` | `slug` NOT NULL/único; remove `identificador` |
 | `20261120000702_canto_nao_listar_e_paridades` | `Canto.naoListar` + `CantoDia.paridades` |
 | `20261124170000_add_liturgia_conteudo_comuns` | `DiasLiturgicos.categorias`/`nomeLiturgicoCurto`; tabelas `DiaConteudo` e `CantoConteudo` |
+| `20261128120000_add_canto_nota` | `Canto.nota` (nota interna IA/Admin) |
+| `20261204120000_add_configuracoes` | Tabela `Configuracao` (flag `exibirLiturgiaDia` + Drive), registro único |
 
 > A migration `20260616221123_auto` acompanha o trabalho v2 do gerador. Quando a v2
 > for concluída, ela é aplicada via `prisma migrate deploy`.

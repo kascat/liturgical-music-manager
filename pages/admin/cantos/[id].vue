@@ -66,12 +66,12 @@
 
         <div class="form-group">
           <label class="form-label">Outras informações <small>(visível ao usuário final)</small></label>
-          <textarea v-model="form.observacoes" class="form-input" rows="2" placeholder="Informações auxiliares do canto para o público..." style="resize: vertical; font-family: var(--font-body); font-size: 0.875rem;" />
+          <AutoGrowTextarea v-model="form.observacoes" :rows="2" placeholder="Informações auxiliares do canto para o público..." />
         </div>
 
         <div class="form-group">
           <label class="form-label">Nota interna <small>(IA/Admin — não exibida ao usuário final)</small></label>
-          <textarea v-model="form.nota" class="form-input" rows="3" placeholder="Notas de importação, correções e detalhes técnicos..." style="resize: vertical; font-family: var(--font-body); font-size: 0.875rem;" />
+          <AutoGrowTextarea v-model="form.nota" :rows="3" placeholder="Notas de importação, correções e detalhes técnicos..." />
         </div>
       </section>
 
@@ -209,6 +209,87 @@
           </div>
         </div>
       </section>
+
+      <!-- CONTEÚDO LITÚRGICO -->
+      <section class="form-section card">
+        <h2 class="section-title">Conteúdo litúrgico <small>(antífonas, salmos, evangelho...)</small></h2>
+        <p class="section-hint">Vincula o canto ao item específico da liturgia importada (ex.: Antífona de entrada — Gradual do 2º Domingo do Advento). É uma relação com o conteúdo da liturgia, não um texto livre.</p>
+
+        <div v-if="form.conteudos.length" class="conteudos-vinculados">
+          <div v-for="(c, i) in form.conteudos" :key="`cont-${i}-${c.diaConteudoId}`">
+            <div v-if="edicaoConteudo?.idx === i" class="conteudo-edicao">
+              <div class="conteudo-edicao-titulo">
+                Editando conteúdo de <strong>{{ c.diaNome || c.diaSlug }}</strong>
+              </div>
+              <ConteudoPicker v-model="edicaoConteudo.selecionadoId" :opcoes="edicaoConteudo.opcoes" />
+              <div class="form-group">
+                <label class="form-label">Observação do vínculo <small>(opcional)</small></label>
+                <AutoGrowTextarea v-model="edicaoConteudo.observacao" :rows="2" placeholder="Observação do vínculo..." />
+              </div>
+              <div class="conteudo-edicao-acoes">
+                <button type="button" class="btn btn-secondary btn-sm" @click="cancelarEdicaoConteudo">Cancelar</button>
+                <button type="button" class="btn btn-primary btn-sm" :disabled="!edicaoConteudo.selecionadoId" @click="salvarEdicaoConteudo">
+                  Salvar vínculo
+                </button>
+              </div>
+            </div>
+            <div v-else class="conteudo-vinculo">
+              <div class="conteudo-vinculo-info">
+                <div class="conteudo-vinculo-titulo"><strong>{{ c.diaNome || c.diaSlug }}</strong> — {{ c.titulo || c.slot }}</div>
+                <div class="conteudo-vinculo-meta">
+                  {{ c.slot }}
+                  <span v-if="c.variante"> · {{ c.variante }}</span>
+                  <span v-if="c.ciclo && c.ciclo !== '*'"> · Ano {{ c.ciclo }}</span>
+                  <span v-if="c.ferial && c.ferial !== '*'"> · Ferial {{ c.ferial }}</span>
+                  <span v-if="c.opcao"> · opção {{ c.opcao + 1 }}</span>
+                </div>
+                <div v-if="c.observacao" class="conteudo-vinculo-obs">{{ c.observacao }}</div>
+              </div>
+              <div class="conteudo-vinculo-acoes">
+                <button type="button" class="btn-icon" title="Editar vínculo" @click="editarConteudo(i)">
+                  <Icon name="mdi:pencil-outline" />
+                </button>
+                <button type="button" class="btn-icon btn-icon-danger" title="Remover vínculo" @click="removerConteudo(i)">
+                  <Icon name="mdi:close" />
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p v-else class="empty-select">Nenhum conteúdo vinculado.</p>
+
+        <div class="conteudo-add">
+          <div class="form-group">
+            <label class="form-label">Dia litúrgico</label>
+            <RemoteSelect
+              v-model="conteudoDiaId"
+              fetch-url="/api/admin/dias/select"
+              placeholder="Buscar dia..."
+              :selecionado-nome="conteudoDiaNome"
+              @selecionar="carregarConteudosDia"
+              @limpar="limparConteudosDia"
+            />
+          </div>
+          <div class="form-group">
+            <label class="form-label">Item de conteúdo</label>
+            <ConteudoPicker
+              v-if="conteudosDia.length"
+              v-model="conteudoSelecionadoId"
+              :opcoes="conteudosDia"
+            />
+            <p v-else class="field-hint">Escolha um dia para carregar os conteúdos.</p>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Observação do vínculo <small>(opcional)</small></label>
+            <AutoGrowTextarea v-model="conteudoObservacao" :rows="2" placeholder="Ex.: proveniência/observação da importação" />
+          </div>
+          <div class="conteudo-add-actions">
+            <button type="button" class="btn btn-secondary btn-sm" :disabled="!conteudoSelecionadoId" @click="adicionarConteudo">
+              <Icon name="mdi:plus" /> Adicionar vínculo
+            </button>
+          </div>
+        </div>
+      </section>
     </form>
 
     <!-- Botões rodapé -->
@@ -257,6 +338,21 @@ const buscaSemana = ref('')
 const buscaDia = ref('')
 const cifraEl = ref<HTMLElement | null>(null)
 
+// Vínculo com itens de conteúdo da liturgia importada (CantoConteudo)
+const conteudoDiaId = ref<number | null>(null)
+const conteudoDiaNome = ref('')
+const conteudosDia = ref<any[]>([])
+const conteudoSelecionadoId = ref<number | null>(null)
+const conteudoObservacao = ref('')
+const edicaoConteudo = ref<null | {
+  idx: number
+  diaId: number
+  diaNome: string
+  opcoes: any[]
+  selecionadoId: number | null
+  observacao: string
+}>(null)
+
 // Renderiza o conteúdo canônico no editor quando ele monta
 watch(cifraEl, (el) => {
   if (!el || el.dataset.carregado === '1') return
@@ -293,6 +389,19 @@ const form = ref({
   links: [] as { url: string; tipo: string; descricao: string; exibirVisualizacao: boolean; exibirPartitura: boolean }[],
   diasIds: [] as number[],
   semanas: [] as string[],
+  conteudos: [] as {
+    diaConteudoId: number
+    diaId: number
+    diaSlug: string
+    diaNome: string
+    slot: string
+    titulo: string
+    variante: string
+    ciclo: string
+    ferial: string
+    opcao: number
+    observacao: string
+  }[],
 })
 
 // Restrições por dia vinculado (vazio = todos)
@@ -384,6 +493,120 @@ async function carregarDiasSelecionados() {
   }
 }
 
+// Conteúdo litúrgico (CantoConteudo)
+async function carregarOpcoesConteudo(diaId: number): Promise<any[]> {
+  try {
+    return await $fetch<any[]>(`/api/admin/dias/${diaId}/conteudos`, { query: { preview: 1 } })
+  } catch {
+    return []
+  }
+}
+
+async function carregarConteudosDia(d: { id: number; nome: string }) {
+  conteudoDiaNome.value = d.nome
+  conteudoSelecionadoId.value = null
+  conteudosDia.value = await carregarOpcoesConteudo(d.id)
+}
+
+function limparConteudosDia() {
+  conteudoDiaId.value = null
+  conteudoDiaNome.value = ''
+  conteudosDia.value = []
+  conteudoSelecionadoId.value = null
+}
+
+function rotuloDiaConteudo(dc: any): string {
+  const base = dc?.titulo || dc?.slot || 'Conteúdo'
+  const extras: string[] = []
+  const variante = String(dc?.variante || '').toLowerCase()
+  if (variante && !base.toLowerCase().includes(variante)) extras.push(dc.variante)
+  if (dc?.ciclo && dc.ciclo !== '*') extras.push(`Ano ${dc.ciclo}`)
+  if (dc?.ferial && dc.ferial !== '*') extras.push(`Ferial ${dc.ferial}`)
+  if (dc?.opcao) extras.push(`opção ${dc.opcao + 1}`)
+  return extras.length ? `${base} (${extras.join(' · ')})` : base
+}
+
+function adicionarConteudo() {
+  const dc = conteudosDia.value.find((x) => x.id === conteudoSelecionadoId.value)
+  if (!dc) return
+  if (form.value.conteudos.some((c) => c.diaConteudoId === dc.id)) {
+    mostrarToast('Este conteúdo já está vinculado.', 'info')
+    return
+  }
+  form.value.conteudos.push({
+    diaConteudoId: dc.id,
+    diaId: dc.diaId,
+    diaSlug: dc.diaSlug,
+    diaNome: conteudoDiaNome.value,
+    slot: dc.slot,
+    titulo: dc.titulo || '',
+    variante: dc.variante || '',
+    ciclo: dc.ciclo || '*',
+    ferial: dc.ferial || '*',
+    opcao: dc.opcao ?? 0,
+    observacao: conteudoObservacao.value.trim(),
+  })
+  conteudoSelecionadoId.value = null
+  conteudoObservacao.value = ''
+  mostrarToast('✓ Conteúdo vinculado.', 'ok')
+}
+
+async function editarConteudo(i: number) {
+  const c = form.value.conteudos[i]
+  if (!c) return
+  edicaoConteudo.value = {
+    idx: i,
+    diaId: c.diaId,
+    diaNome: c.diaNome,
+    opcoes: [],
+    selecionadoId: c.diaConteudoId,
+    observacao: c.observacao,
+  }
+  if (c.diaId) {
+    const opcoes = await carregarOpcoesConteudo(c.diaId)
+    if (edicaoConteudo.value?.idx === i) edicaoConteudo.value.opcoes = opcoes
+  }
+}
+
+function cancelarEdicaoConteudo() {
+  edicaoConteudo.value = null
+}
+
+function salvarEdicaoConteudo() {
+  const ed = edicaoConteudo.value
+  if (!ed) return
+  const op = ed.opcoes.find((o) => o.id === ed.selecionadoId)
+  if (!op) {
+    mostrarToast('Selecione o item de conteúdo.', 'info')
+    return
+  }
+  const atual = form.value.conteudos[ed.idx]
+  if (!atual) return
+  Object.assign(atual, {
+    diaConteudoId: op.id,
+    diaId: op.diaId,
+    diaSlug: op.diaSlug,
+    diaNome: ed.diaNome,
+    slot: op.slot,
+    titulo: op.titulo || '',
+    variante: op.variante || '',
+    ciclo: op.ciclo || '*',
+    ferial: op.ferial || '*',
+    opcao: op.opcao ?? 0,
+    observacao: ed.observacao.trim(),
+  })
+  edicaoConteudo.value = null
+  mostrarToast('✓ Vínculo atualizado.', 'ok')
+}
+
+function removerConteudo(i: number) {
+  if (edicaoConteudo.value) {
+    if (edicaoConteudo.value.idx === i) edicaoConteudo.value = null
+    else if (edicaoConteudo.value.idx > i) edicaoConteudo.value.idx--
+  }
+  form.value.conteudos.splice(i, 1)
+}
+
 // Artistas
 function adicionarArtista() { form.value.artistas.push('') }
 function removerArtista(i: number) { form.value.artistas.splice(i, 1) }
@@ -426,6 +649,19 @@ if (!isNovo) {
     })),
     diasIds: canto.dias.map((d: any) => d.diaId),
     semanas: parseJsonArray<string>(canto.semanas),
+    conteudos: (canto.conteudos || []).map((cc: any) => ({
+      diaConteudoId: cc.diaConteudoId,
+      diaId: cc.diaConteudo?.diaId ?? cc.diaConteudo?.dia?.id ?? 0,
+      diaSlug: cc.diaConteudo?.diaSlug || '',
+      diaNome: cc.diaConteudo?.dia?.nome || cc.diaConteudo?.diaSlug || '',
+      slot: cc.diaConteudo?.slot || '',
+      titulo: cc.diaConteudo?.titulo || '',
+      variante: cc.diaConteudo?.variante || '',
+      ciclo: cc.diaConteudo?.ciclo || '*',
+      ferial: cc.diaConteudo?.ferial || '*',
+      opcao: cc.diaConteudo?.opcao ?? 0,
+      observacao: cc.observacao || '',
+    })),
   }
 
   // Restrições por dia (só preenche quando houver restrição)
@@ -559,6 +795,37 @@ useHead({ title: isNovo ? 'Novo canto' : 'Editar canto' })
 .dia-anos-vazio { font-size: 0.7rem; color: var(--text-muted); font-style: italic; }
 .multi-select-divider { height: 2px; background: var(--border-color); margin: 0; }
 .empty-select { padding: 0.75rem; font-size: 0.8rem; color: var(--text-muted); text-align: center; }
+
+/* Conteúdo litúrgico vinculado */
+.conteudos-vinculados { display: flex; flex-direction: column; gap: 0.4rem; margin-bottom: 1rem; }
+.conteudo-vinculo {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.5rem 0.6rem;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  background: var(--bg-secondary);
+}
+.conteudo-vinculo-info { min-width: 0; }
+.conteudo-vinculo-titulo { font-size: 0.82rem; }
+.conteudo-vinculo-meta { font-size: 0.7rem; color: var(--text-muted); margin-top: 0.1rem; }
+.conteudo-vinculo-obs { font-size: 0.72rem; color: var(--text-muted); margin-top: 0.2rem; white-space: pre-wrap; }
+.conteudo-vinculo-acoes { display: flex; align-items: center; gap: 0.2rem; flex-shrink: 0; }
+.conteudo-edicao {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 0.6rem;
+  border: 1px solid var(--color-primary);
+  border-radius: var(--radius-sm);
+  background: var(--bg-primary);
+}
+.conteudo-edicao-titulo { font-size: 0.82rem; }
+.conteudo-edicao-acoes { display: flex; justify-content: flex-end; gap: 0.4rem; }
+.conteudo-add { display: flex; flex-direction: column; gap: 0.6rem; border-top: 1px dashed var(--border-color); padding-top: 0.75rem; }
+.conteudo-add-actions { display: flex; justify-content: flex-end; }
 
 .form-footer { display: flex; align-items: center; justify-content: space-between; margin-top: 0.5rem; padding-top: 1.25rem; border-top: 1px solid var(--border-color); }
 </style>

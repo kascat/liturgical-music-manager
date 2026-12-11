@@ -16,16 +16,13 @@
 
       <!-- Linha de selects -->
       <div class="filtros-grid">
-        <!-- Dia litúrgico (remoto) -->
+        <!-- Dias litúrgicos (remoto, múltiplo) -->
         <div class="filtro campo-dia">
-          <label class="filtro-label">Dia litúrgico</label>
-          <RemoteSelect
-            v-model="filtroDiaId"
-            fetch-url="/api/admin/dias/select"
-            placeholder="Digite para buscar..."
-            :selecionado-nome="diaSelecionadoNome"
-            @selecionar="selecionarDia"
-            @limpar="limparDia"
+          <label class="filtro-label">Dias litúrgicos</label>
+          <RemoteMultiSelect
+            v-model="filtroDiaIds"
+            fetch-url="/api/dias/select"
+            placeholder="Digite para buscar e adicionar..."
           />
         </div>
 
@@ -35,6 +32,17 @@
           <select v-model="filtroTempo" class="form-select" @change="pagina = 1; carregar()">
             <option value="">Todos</option>
             <option v-for="t in tempos" :key="t.valor" :value="t.valor">{{ t.label }}</option>
+          </select>
+        </div>
+
+        <!-- Semana litúrgica -->
+        <div class="filtro">
+          <label class="filtro-label">Semana litúrgica</label>
+          <select v-model="filtroSemana" class="form-select" @change="pagina = 1; carregar()">
+            <option value="">Todas</option>
+            <optgroup v-for="grupo in semanasPorTempo" :key="grupo.tempo.valor" :label="grupo.tempo.label">
+              <option v-for="s in grupo.semanas" :key="s.slug" :value="s.slug">{{ s.nome }}</option>
+            </optgroup>
           </select>
         </div>
 
@@ -96,6 +104,7 @@
                 <span v-if="parseJsonArray(canto.artistas).length && canto.fonteBiblica?.length"> | </span>
                 {{ canto.fonteBiblica }}
               </div>
+              <CantoVinculos :canto="canto" mostrar-data />
             </td>
             <td class="td-meta">
               <span v-for="m in parseJsonArray(canto.momentos)" :key="m" class="tag tag-momento">{{ m }}</span>
@@ -139,7 +148,7 @@
 
 <script setup lang="ts">
 import ConfirmDialog from '~/components/ConfirmDialog.vue'
-import { TEMPOS as tempos, MOMENTOS as momentos } from '~/constants/liturgia'
+import { TEMPOS as tempos, MOMENTOS as momentos, SEMANAS } from '~/constants/liturgia'
 import { parseJsonArray } from '~/utils/json'
 definePageMeta({ layout: 'admin' })
 
@@ -157,13 +166,17 @@ const cantos = ref<any[]>([])
 const cantoParaExcluir = ref<{ id: number; nome: string } | null>(null)
 
 // Filtros adicionais
-const filtroDiaId = ref<number | null>(null)
+const filtroDiaIds = ref<number[]>([])
 const filtroTempo = ref<string>('')
+const filtroSemana = ref<string>('')
 const filtroMomento = ref<string>('')
-const diaSelNome = ref('')
-const diaSelecionadoNome = computed(() => diaSelNome.value)
 
-// tempos e momentos importados de constants/liturgia
+// Semanas agrupadas por tempo (optgroup)
+const semanasPorTempo = computed(() =>
+  tempos
+    .map((tempo) => ({ tempo, semanas: SEMANAS.filter((s) => s.tempo === tempo.valor) }))
+    .filter((g) => g.semanas.length)
+)
 
 let buscaTimeout: ReturnType<typeof setTimeout>
 
@@ -175,8 +188,9 @@ async function carregar() {
       rascunho: soRascunhos.value ? 'true' : undefined,
       sugestao: soSugestoes.value ? 'true' : undefined,
       naoListar: soNaoListados.value ? 'true' : undefined,
-      diaId: filtroDiaId.value || undefined,
+      diaIds: filtroDiaIds.value.length ? filtroDiaIds.value.join(',') : undefined,
       tempo: filtroTempo.value || undefined,
+      semana: filtroSemana.value || undefined,
       momento: filtroMomento.value || undefined,
       pagina: pagina.value,
       porPagina,
@@ -193,6 +207,8 @@ function onBusca() {
   buscaTimeout = setTimeout(() => { pagina.value = 1; carregar() }, 350)
 }
 
+watch(filtroDiaIds, () => { pagina.value = 1; carregar() }, { deep: true })
+
 function irPara(p: number) { pagina.value = p; carregar() }
 
 function confirmarExcluir(canto: { id: number; nome: string }) { cantoParaExcluir.value = canto }
@@ -204,29 +220,15 @@ async function excluir() {
   await carregar()
 }
 
-// Buscar dias remotos (para filtro)
-function selecionarDia(d: { id: number; nome: string }) {
-  diaSelNome.value = d.nome
-  filtroDiaId.value = d.id
-  pagina.value = 1
-  carregar()
-}
-function limparDia() {
-  diaSelNome.value = ''
-  filtroDiaId.value = null
-  pagina.value = 1
-  carregar()
-}
-
 function limparFiltros() {
   busca.value = ''
   soRascunhos.value = false
   soSugestoes.value = false
   soNaoListados.value = false
-  filtroDiaId.value = null
+  filtroDiaIds.value = []
   filtroTempo.value = ''
+  filtroSemana.value = ''
   filtroMomento.value = ''
-  diaSelNome.value = ''
   pagina.value = 1
   carregar()
 }
@@ -238,15 +240,24 @@ useHead({ title: 'Cantos' })
 <style scoped>
 .cantos-list-page { max-width: 1000px; }
 .filtros { margin-bottom: 1.25rem; display: flex; flex-direction: column; gap: 0.75rem; }
-.filtros-grid { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 0.5rem; }
+.filtros-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 0.5rem; }
 .filtro-label { display: block; font-size: 0.75rem; color: var(--text-muted); margin-bottom: 0.2rem; }
-.filtros-row { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; }
-.filtros-toggles { display: flex; align-items: center; gap: 0.75rem; }
+.filtros-row { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap; }
+.filtros-toggles { display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap; }
 .filtros-acoes { display: flex; align-items: center; gap: 0.75rem; }
 .total-label { font-size: 0.8rem; color: var(--text-muted); }
 
-.cantos-tabela { min-width: 500px; }
+.cantos-tabela { min-width: 760px; }
 tr.rascunho { background: #fffbf0; }
+.td-nome { min-width: 280px; }
+.td-info { font-size: 0.72rem; color: var(--text-muted); }
 .td-meta .tag { margin-right: 0.2rem; }
 .status-badges { display: inline-flex; align-items: center; gap: 0.2rem; }
+
+@media (max-width: 900px) {
+  .filtros-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 560px) {
+  .filtros-grid { grid-template-columns: 1fr; }
+}
 </style>

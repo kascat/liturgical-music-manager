@@ -50,6 +50,22 @@ export default defineEventHandler(async (event) => {
       })
     }
 
+    const conteudos = Array.isArray(body.conteudos) ? body.conteudos : []
+    const vistos = new Set<number>()
+    const conteudosValidos = conteudos
+      .filter((c: any) => Number.isInteger(Number(c?.diaConteudoId)))
+      .map((c: any) => ({ diaConteudoId: Number(c.diaConteudoId), observacao: c.observacao || null }))
+      .filter((c) => {
+        if (vistos.has(c.diaConteudoId)) return false
+        vistos.add(c.diaConteudoId)
+        return true
+      })
+    if (conteudosValidos.length) {
+      await prisma.cantoConteudo.createMany({
+        data: conteudosValidos.map((c) => ({ cantoId: canto.id, ...c })),
+      })
+    }
+
     return prisma.canto.findUnique({
       where: { id: canto.id },
       include: { links: true, dias: { include: { dia: true } } },

@@ -1,30 +1,26 @@
 import { requireAuth } from '~/server/utils/auth'
-import fs from 'fs'
-import path from 'path'
+import { obterConfiguracoes, salvarConfiguracoes } from '~/server/utils/configuracoes'
 
-const configPath = () => path.resolve(process.cwd(), 'data/drive-config.json')
-
+// Compatibilidade com a tela antiga de Drive. As informações agora ficam no
+// banco (model Configuracao); o antigo data/drive-config.json é migrado na
+// primeira leitura por obterConfiguracoes().
 export default defineEventHandler(async (event) => {
+  await requireAuth(event)
   const method = event.method
 
   if (method === 'GET') {
-    await requireAuth(event)
-    const file = configPath()
-    if (!fs.existsSync(file)) return null
-    try {
-      return JSON.parse(fs.readFileSync(file, 'utf8'))
-    } catch { return null }
+    const cfg = await obterConfiguracoes()
+    return { driveUrl: cfg.driveUrl, email: cfg.driveEmail }
   }
 
-  if (method === 'POST') {
-    await requireAuth(event)
+  if (method === 'POST' || method === 'PUT' || method === 'PATCH') {
     const body = await readBody(event)
-    const dataDir = path.resolve(process.cwd(), 'data')
-    if (!fs.existsSync(dataDir)) fs.mkdirSync(dataDir, { recursive: true })
-    fs.writeFileSync(configPath(), JSON.stringify({
-      driveUrl: body.driveUrl || '',
-      email: body.email || '',
-    }, null, 2))
+    await salvarConfiguracoes({
+      driveUrl: body?.driveUrl,
+      driveEmail: body?.email,
+    })
     return { ok: true }
   }
+
+  throw createError({ statusCode: 405, statusMessage: 'Método não permitido' })
 })

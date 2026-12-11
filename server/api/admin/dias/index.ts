@@ -15,6 +15,9 @@ export default defineEventHandler(async (event) => {
     return prisma.diasLiturgicos.findMany({
       where,
       orderBy: { nome: 'asc' },
+      include: {
+        _count: { select: { conteudos: true, cantos: true, calendario: true } },
+      },
     })
   }
 
@@ -38,6 +41,8 @@ export default defineEventHandler(async (event) => {
           grau: body.grau || null,
           cor: body.cor || null,
           imagemUrl: body.imagemUrl || null,
+          categorias: JSON.stringify(Array.isArray(body.categorias) ? body.categorias : []),
+          nomeLiturgicoCurto: body.nomeLiturgicoCurto || null,
         },
       })
     } catch (e: any) {

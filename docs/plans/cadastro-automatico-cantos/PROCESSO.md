@@ -14,7 +14,16 @@
 de cadastro e primeira execução real com revisão humana.
 **Última revisão:** 2026-11-21.
 **Pasta irmã:** [`README.md`](README.md) (ideia/contexto) · [`dados/`](dados/README.md)
-(formato) · [`fontes/`](fontes/README.md) (insumos).
+(formato) · [`fontes/`](fontes/README.md) (insumos) ·
+[`fontes/FONTES-WEB.md`](fontes/FONTES-WEB.md) (**catálogo das fontes web**: Instagram,
+YouTube/Leo Filgueira, gradualromano, Hinário Católico, CNBB Drive/YouTube, Delphimporto).
+
+> **Fontes complementares (2026-12-04):** além do post+playlist, consultar o
+> **Hinário Católico** (partituras/repertório dominical), o **Drive das Edições CNBB**
+> (cadernos/áudios; navegável via `embeddedfolderview`) e as playlists da **CNBB**.
+> O **gradualromano** continua sendo a fonte das antífonas/salmos apontados pelo PT.
+> Ver [`fontes/FONTES-WEB.md`](fontes/FONTES-WEB.md) para URLs, IDs de pastas e regras
+> de enriquecimento/deduplicação.
 
 > Este é o documento que uma IA futura deve seguir para executar o processo de ponta a
 > ponta. Ele separa **extração**, **decisão** e **cadastro**, e define **quando perguntar**

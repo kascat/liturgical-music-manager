@@ -1,5 +1,9 @@
 # fontes/ — insumos da ingestão de cantos
 
+> **Catálogo de fontes web:** [`FONTES-WEB.md`](FONTES-WEB.md) — Instagram, playlist do
+> YouTube (Leo Filgueira), gradualromano, Hinário Católico, Drive/YouTube das Edições CNBB,
+> Delphimporto. Consulte antes de importar uma semana.
+
 Pasta para guardar **os insumos reais** enviados pelo dono e quaisquer capturas
 intermediárias do processo de cadastro automatizado (Instagram + YouTube).
 

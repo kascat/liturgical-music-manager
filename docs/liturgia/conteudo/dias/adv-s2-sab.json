@@ -1,8 +1,58 @@
 {
   "slug": "adv-s2-sab",
   "nome": "Sábado da 2ª Semana do Advento",
-  "atualizadoEm": "2026-10-10",
+  "atualizadoEm": "2026-12-03",
   "itens": [
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Sl 79, 4. 2",
+      "titulo": "Antífona de entrada (Missal)",
+      "refrao": "",
+      "texto": "Vinde, Senhor, que estais acima dos querubins; mostrai-nos a vossa face, e seremos salvos.",
+      "textoLatim": "",
+      "fonte": "Missal Romano (Brasil, 2023)",
+      "fonteId": "p. 109",
+      "observacao": "Formulário ferial da II semana do Advento (Missal Romano, Brasil 2023, p. 109)."
+    },
+    {
+      "slot": "antifona_entrada",
+      "tipo": "antifona_entrada",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Is 30, 19. 30; Cf. LH: Sl 79, 2ab",
+      "titulo": "Antífona de entrada (Gradual — extensão do domingo)",
+      "refrao": "",
+      "texto": "Povo de Sião, o Senhor vem para salvar as nações; e, na alegria do vosso coração, soará majestosa a sua voz. (Cf. MR: Is 30, 19. 30) Sl. Ó Pastor de Israel, prestai ouvidos. Vós, que a José apascentais qual um rebanho! (Cf. LH: Sl 79, 2ab)",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-12-06"
+      ],
+      "observacao": "Extensão do domingo (Gradual); a féria do sábado não é celebrada em 2026 (Guadalupe)."
+    },
+    {
+      "slot": "coleta",
+      "tipo": "coleta",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Coleta",
+      "refrao": "",
+      "texto": "Concedei-nos, ó Deus todo-poderoso, que desponte em nossos corações o esplendor da vossa glória, para que, dissipada toda escuridão da noite, a vinda do vosso Filho Unigênito revele que somos filhos da luz. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+      "textoLatim": "",
+      "fonte": "Missal Romano (Brasil, 2023)",
+      "fonteId": "p. 109",
+      "observacao": "Formulário ferial da II semana do Advento (Missal Romano, Brasil 2023, p. 109)."
+    },
     {
       "slot": "primeira_leitura",
       "tipo": "leitura",
@@ -75,6 +125,90 @@
         "2025-12-13"
       ],
       "observacao": ""
+    },
+    {
+      "slot": "antifona_ofertorio",
+      "tipo": "antifona_ofertorio",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. LH: Sl 84, 7-8",
+      "titulo": "Antífona do Ofertório",
+      "refrao": "",
+      "texto": "Não vireis restituir a nossa vida, para que em vós se rejubile o vosso povo? Mostrai-nos, ó Senhor, vossa bondade, concedei-nos também vossa salvação! (Cf. LH: Sl 84, 7-8)",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-12-06"
+      ],
+      "observacao": "Extensão do domingo (Gradual/LH)."
+    },
+    {
+      "slot": "sobre_oferendas",
+      "tipo": "sobre_oferendas",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Sobre as Oferendas",
+      "refrao": "",
+      "texto": "Possamos, Senhor, oferecer-vos sem cessar este nosso sacrifício, para que, ao celebrarmos o sacramento que nos destes, realizem-se em nós as maravilhas da salvação. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "Missal Romano (Brasil, 2023)",
+      "fonteId": "p. 109",
+      "observacao": "Formulário ferial da II semana do Advento (Missal Romano, Brasil 2023, p. 109)."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "missal",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. Ap 22, 12",
+      "titulo": "Antífona da Comunhão (Missal)",
+      "refrao": "",
+      "texto": "Eis que venho logo, diz o Senhor, e trago comigo a recompensa; darei a cada um segundo as suas obras.",
+      "textoLatim": "",
+      "fonte": "Missal Romano (Brasil, 2023)",
+      "fonteId": "p. 109",
+      "observacao": "Formulário ferial da II semana do Advento (Missal Romano, Brasil 2023, p. 109)."
+    },
+    {
+      "slot": "antifona_comunhao",
+      "tipo": "antifona_comunhao",
+      "ordem": 0,
+      "variante": "gradual",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "Cf. MR: Br 5, 5; 4, 36",
+      "titulo": "Antífona da Comunhão (Gradual — extensão do domingo)",
+      "refrao": "",
+      "texto": "Levanta-te, Jerusalém, põe-te no alto e vê: vem a ti a alegria do teu Deus. (Cf. MR: Br 5, 5; 4, 36)",
+      "textoLatim": "",
+      "fonte": "pocketterco",
+      "evidencias": [
+        "2026-12-06"
+      ],
+      "observacao": "Extensão do domingo (Gradual); a féria do sábado não é celebrada em 2026 (Guadalupe)."
+    },
+    {
+      "slot": "apos_comunhao",
+      "tipo": "apos_comunhao",
+      "ordem": 0,
+      "variante": "",
+      "ciclo": "*",
+      "ferial": "*",
+      "referencia": "",
+      "titulo": "Depois da Comunhão",
+      "refrao": "",
+      "texto": "Imploramos, Senhor, vossa clemência, para que estes divinos auxílios nos purifiquem dos pecados e nos preparem para as festas que se aproximam. Por Cristo, nosso Senhor.",
+      "textoLatim": "",
+      "fonte": "Missal Romano (Brasil, 2023)",
+      "fonteId": "p. 109",
+      "observacao": "Formulário ferial da II semana do Advento (Missal Romano, Brasil 2023, p. 109)."
     }
   ],
   "divergencias": []

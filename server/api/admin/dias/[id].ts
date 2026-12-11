@@ -9,7 +9,24 @@ export default defineEventHandler(async (event) => {
   if (method === 'GET') {
     const dia = await prisma.diasLiturgicos.findUnique({
       where: { id },
-      include: { cantos: { include: { canto: { include: { links: true } } } } },
+      include: {
+        cantos: { include: { canto: { include: { links: true } } } },
+        conteudos: {
+          select: {
+            id: true,
+            diaId: true,
+            diaSlug: true,
+            slot: true,
+            titulo: true,
+            variante: true,
+            ciclo: true,
+            ferial: true,
+            opcao: true,
+            ordem: true,
+            tipo: true,
+          },
+        },
+      },
     })
     if (!dia) throw createError({ statusCode: 404, statusMessage: 'Dia não encontrado' })
     return dia
@@ -37,6 +54,8 @@ export default defineEventHandler(async (event) => {
           grau: body.grau || null,
           cor: body.cor || null,
           imagemUrl: body.imagemUrl || null,
+          categorias: JSON.stringify(Array.isArray(body.categorias) ? body.categorias : []),
+          nomeLiturgicoCurto: body.nomeLiturgicoCurto || null,
         },
       })
     } catch (e: any) {

@@ -21,16 +21,18 @@ Nitro (file-based routing). Toda resposta é JSON, exceto download de arquivos
 | `/api/auth/*` | público (escrita de login) | login, logout, me |
 | `/api/cantos/*` | público (leitura) | listagem/filtros, detalhe, artistas, download de áudio, exportar docx |
 | `/api/dia/cantos` | público | rota otimizada da tela do dia (agrupada por momento) |
+| `/api/dia/conteudo` | público | liturgia do dia + flag `config.exibirLiturgiaDia` |
+| `/api/dias/select` | público | busca de dias para filtros multi-seleção (sem acento) |
 | `/api/calendario/mes` | público | dados do mês (cores/tooltip/lista de dias) |
 | `/api/destaques/proximos` | público | destaques dos próximos 30 dias (home) |
 | `/api/listas/*` | leitura pública; escrita autenticada | CRUD de listas de cantos |
-| `/api/admin/*` | **autenticado** (escrita) | dias, cantos, calendario, destaques, stats, backup, restore, drive-config |
+| `/api/admin/*` | **autenticado** (escrita) | dias, cantos, calendario, destaques, stats, backup, restore, **configuracoes**, drive-config |
 
 > ⚠️ Algumas rotas de **leitura** em `admin/**` estão **sem autenticação**:
 > `GET /api/admin/dias`, `GET /api/admin/dias/:id`, `GET /api/admin/dias/select`,
 > `GET /api/admin/calendario`, `GET /api/admin/stats`.
-> `GET /api/admin/backup` e `GET /api/admin/drive-config` exigem auth. Idealmente
-> todas as leituras admin devem ser protegidas.
+> `GET /api/admin/backup`, `GET /api/admin/configuracoes` e `GET /api/admin/drive-config`
+> exigem auth. Idealmente todas as leituras admin devem ser protegidas.
 | `/api/health` | público | healthcheck |
 
 ## Referência detalhada

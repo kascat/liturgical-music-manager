@@ -4,7 +4,7 @@
 
 | Item | Descrição |
 |---|---|
-| `html/` | **Cópia física** do HTML do PT (2.165 arquivos `AAAA-MM-DD.html`, 2021-01-01 → 2026-12-05, ~107 MB). Fica na pasta para copiar a outra máquina; é **ignorada pelo git local** via `.gitignore`. |
+| `html/` | **Cópia física** do HTML do PT (2.172 arquivos `AAAA-MM-DD.html`, 2021-01-01 → 2026-12-12, ~107 MB). Fica na pasta para copiar a outra máquina; é **ignorada pelo git local** via `.gitignore`. |
 | `manifesto-html.csv` | Índice `data,arquivo,bytes` dos HTMLs disponíveis. |
 
 > Não há dependência externa: os arquivos estão fisicamente em `html/` e acompanham a pasta
@@ -13,7 +13,7 @@
 ## 2. Por que cópia física
 
 - A pasta precisa ser **autossuficiente**: o dono vai copiá-la para outra máquina.
-- Por isso o HTML não é symlink: é uma cópia real dos 2.165 arquivos.
+- Por isso o HTML não é symlink: é uma cópia real dos 2.172 arquivos.
 - Para não inflar o git, `dados/fontes/*/html/` está no `.gitignore` local. O `manifesto-html.csv`
   (pequeno) é versionado e serve de índice.
 

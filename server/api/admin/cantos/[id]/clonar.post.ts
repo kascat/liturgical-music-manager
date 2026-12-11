@@ -13,7 +13,7 @@ export default defineEventHandler(async (event) => {
 
   const original = await prisma.canto.findUnique({
     where: { id },
-    include: { links: true, dias: true },
+    include: { links: true, dias: true, conteudos: true },
   })
   if (!original) throw createError({ statusCode: 404, statusMessage: 'Canto não encontrado' })
 
@@ -47,6 +47,12 @@ export default defineEventHandler(async (event) => {
           diaId: d.diaId,
           anos: d.anos,
           paridades: d.paridades,
+        })),
+      },
+      conteudos: {
+        create: original.conteudos.map((c) => ({
+          diaConteudoId: c.diaConteudoId,
+          observacao: c.observacao,
         })),
       },
     },

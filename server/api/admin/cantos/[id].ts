@@ -12,7 +12,30 @@ export default defineEventHandler(async (event) => {
     await requireAuth(event)
     const canto = await prisma.canto.findUnique({
       where: { id },
-      include: { links: true, dias: { select: { diaId: true, anos: true, paridades: true } } },
+      include: {
+        links: true,
+        dias: { select: { diaId: true, anos: true, paridades: true } },
+        conteudos: {
+          select: {
+            diaConteudoId: true,
+            observacao: true,
+            diaConteudo: {
+              select: {
+                id: true,
+                diaId: true,
+                diaSlug: true,
+                slot: true,
+                titulo: true,
+                variante: true,
+                ciclo: true,
+                ferial: true,
+                opcao: true,
+                dia: { select: { id: true, nome: true } },
+              },
+            },
+          },
+        },
+      },
     })
     if (!canto) throw createError({ statusCode: 404, statusMessage: 'Canto não encontrado' })
     return canto
@@ -66,7 +89,28 @@ export default defineEventHandler(async (event) => {
       })
     }
 
-    return prisma.canto.findUnique({ where: { id }, include: { links: true, dias: { include: { dia: true } } } })
+    if (body.conteudos !== undefined) {
+      await prisma.cantoConteudo.deleteMany({ where: { cantoId: id } })
+      const vistos = new Set<number>()
+      const conteudosValidos = (Array.isArray(body.conteudos) ? body.conteudos : [])
+        .filter((c: any) => Number.isInteger(Number(c?.diaConteudoId)))
+        .map((c: any) => ({ diaConteudoId: Number(c.diaConteudoId), observacao: c.observacao || null }))
+        .filter((c) => {
+          if (vistos.has(c.diaConteudoId)) return false
+          vistos.add(c.diaConteudoId)
+          return true
+        })
+      if (conteudosValidos.length) {
+        await prisma.cantoConteudo.createMany({
+          data: conteudosValidos.map((c) => ({ cantoId: id, ...c })),
+        })
+      }
+    }
+
+    return prisma.canto.findUnique({
+      where: { id },
+      include: { links: true, dias: { include: { dia: true } }, conteudos: true },
+    })
   }
 
   if (method === 'DELETE') {
