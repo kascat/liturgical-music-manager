@@ -57,6 +57,12 @@ ao finalizar tarefas relevantes. Para o funcionamento em si, ver `docs/frontend.
 - `sugestao` = “Sem cifra”; `rascunho` = Pendente (não oculta); `naoListar` = oculta listagens.
 - `Configuracao` é singleton (id=1); o antigo `data/drive-config.json` é migrado no primeiro acesso.
 
+### Deploy/build
+- `.dockerignore` (sem `data/`, `docs/`, `node_modules`, `.nuxt`, `.output`, `.git`, `.env`) e
+  `NODE_OPTIONS=--max-old-space-size=2048` no `Dockerfile` para evitar OOM de heap no Nitro
+  (default ~512 MB). O swap de 2 GB é suficiente para o build; se o host tiver pouca RAM,
+  aumentar o swap ou reduzir o heap.
+
 ### Validação e comandos
 - `docker exec liturgical-music-dev npm run liturgia:validar -- --dir=data/liturgia/conteudo`
 - `npm run test:liturgical`, `test:regras-cantos`, `test:liturgia-conteudo` e `npm run build`

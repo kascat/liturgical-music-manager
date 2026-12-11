@@ -43,6 +43,13 @@ melhorias de **curadoria, filtros e configuração** no admin e na busca públic
   `ConteudoPicker` com título/referência/prévia do texto (sem carregar o texto integral no
   seletor); observação/nota e observação do vínculo em `AutoGrowTextarea`.
 
+### Deploy/build
+- `.dockerignore` para reduzir o contexto (exclui `data/`, `docs/`, `node_modules`, `.nuxt`,
+  `.output`, `.git`, `.env`), evitando copiar ~600 MB de fontes/dados no build.
+- `NODE_OPTIONS=--max-old-space-size=2048` no `RUN npm run build`; o heap default (~512 MB)
+  causava `Reached heap limit` no Nitro em produção. O swap de 2 GB cobre esse build; se o
+  host tiver RAM muito baixa, aumentar o swap ou ajustar o valor.
+
 ### Banco/migração
 - Migration `20261204120000_add_configuracoes` (tabela `Configuracao`, registro único).
 - `GET /api/admin/dias` passou a retornar `_count`; novos endpoints
